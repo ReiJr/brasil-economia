@@ -1,0 +1,11 @@
+modelo,regra,sm_real_2036_brl,kaitz_2036_pct,bloco_fiscal_sm_2036_pct,gnd4_2036_pct,Y_2036,dPIB_vs_regra2_pct,juro_real_2036_pct,ipca_2036_pct,dbgg_2036_pct,dDBGG_vs_regra2_pp,gini_2036,dGini_vs_regra2_pp,dInformal_2036_pp,renda40_2036_idx,dRenda40_vs_regra2_pct
+Modelo_A_SFC,Regra1_Congelamento_0pct_Real,1648.45,40.13,8.85,0.55,119.49,-1.77,6.31,3.04,130.54,-10.97,50.9,1.21,0.0,108.95,-10.87
+Modelo_A_SFC,Regra2_Formula_Atual_PIB_t2,2012.59,46.34,10.27,0.55,121.64,0.0,6.87,3.15,141.51,0.0,49.69,0.0,0.71,122.24,0.0
+Modelo_A_SFC,Regra3_Agressiva_4pct_Real,2440.11,53.5,11.65,0.55,122.79,0.95,7.01,3.43,150.04,8.53,48.47,-1.22,2.97,135.77,11.07
+Modelo_A_SFC,Regra4A_Produtividade_Com_Vinculacao,1894.4,44.31,9.83,0.55,121.22,-0.35,6.61,3.1,136.54,-4.97,50.06,0.37,0.01,118.24,-3.27
+Modelo_A_SFC,Regra4B_Produtividade_Desvinc_Parcial_GND4,1923.25,44.33,9.38,0.79,123.33,1.39,6.18,3.06,128.61,-12.9,50.17,0.48,0.01,120.44,-1.47
+Modelo_B_NK,Regra1_Congelamento_0pct_Real,1648.45,40.08,8.85,0.55,119.7,-0.02,9.07,2.93,155.0,-27.49,50.9,1.13,0.0,109.12,-8.9
+Modelo_B_NK,Regra2_Formula_Atual_PIB_t2,1987.15,46.37,10.18,0.55,119.72,0.0,10.41,3.03,182.49,0.0,49.77,0.0,1.74,119.78,0.0
+Modelo_B_NK,Regra3_Agressiva_4pct_Real,2440.11,55.11,11.66,0.55,117.32,-2.0,11.23,3.55,208.64,26.15,48.5,-1.27,8.23,130.49,8.94
+Modelo_B_NK,Regra4A_Produtividade_Com_Vinculacao,1876.51,44.29,9.77,0.55,119.93,0.18,9.77,2.98,169.18,-13.31,50.12,0.35,0.1,116.58,-2.67
+Modelo_B_NK,Regra4B_Produtividade_Desvinc_Parcial_GND4,1907.29,44.32,9.36,0.8,122.15,2.03,8.92,2.96,152.51,-29.98,50.25,0.48,0.08,119.05,-0.61

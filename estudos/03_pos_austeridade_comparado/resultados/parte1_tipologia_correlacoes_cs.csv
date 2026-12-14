@@ -1,0 +1,7 @@
+relacao,n_episodios,pearson_r,pearson_p,spearman_rho,spearman_p
+Δ Exportações (% PIB) vs. Crescimento Pós pré-COVID,13,0.416,0.1569,0.423,0.1497
+Δ Exportações (% PIB) vs. PIB pc em t+10/2019,13,0.426,0.1471,0.388,0.1903
+REER mínimo Durante (<100 = desval.) vs. Δ Exportações,10,0.222,0.5376,-0.152,0.6761
+Δ Despesa Primária no ajuste vs. Δ Dívida/PIB pré-COVID,13,0.475,0.1008,0.434,0.1383
+Δ Despesa Primária no ajuste vs. PIB pc em t+10/2019,13,-0.352,0.2386,-0.41,0.1642
+Δ FBKF (% PIB) Pós vs. PTF em t+10/2019,13,0.128,0.6764,0.083,0.7887

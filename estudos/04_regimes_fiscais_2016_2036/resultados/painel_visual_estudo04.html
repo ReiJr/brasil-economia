@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Brasil Economia — Estudo 04: Regimes Fiscais (2016–2026) &amp; EC 143/2026 (2027–2036)</title>
+<style>
+  :root { --bg:#f8fafc; --card:#fff; --ink:#0f172a; --muted:#475569; --accent:#1d4ed8; --border:#e2e8f0; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); }
+  header { background:#0f172a; color:#f8fafc; padding:20px 28px; border-bottom:4px solid var(--accent); }
+  header h1 { margin:0 0 6px; font-size:20px; }
+  header p { margin:0; color:#cbd5e1; font-size:13px; }
+  .container { max-width:1240px; margin:0 auto; padding:20px; }
+  .tabs { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:16px; }
+  .tab-btn { border:1px solid var(--border); background:#fff; color:var(--muted); padding:10px 15px; border-radius:8px; cursor:pointer; font-weight:600; font-size:13px; }
+  .tab-btn.active { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .tab-panel { display:none; }
+  .tab-panel.active { display:block; }
+  .grid-2 { display:grid; grid-template-columns:repeat(auto-fit, minmax(460px, 1fr)); gap:16px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:14px; }
+  .note { background:#eff6ff; border-left:4px solid var(--accent); padding:10px 14px; border-radius:6px; font-size:12.5px; color:#1e3a8a; margin:0 0 14px; }
+  footer { text-align:center; padding:16px; font-size:12px; color:#64748b; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Brasil Economia — Estudo 04: Regimes Fiscais (2016–2026) &amp; Projeção EC 143/2026 (2027–2036)</h1>
+  <p>RTN/Tesouro Nacional (R$ bi Out/2026) + BCB + IBGE · Todos os cenários testados em Modelo A (SFC) vs. Modelo B (NK)</p>
+</header>
+<div class="container">
+  <div class="tabs">
+    <button class="tab-btn active" onclick="openTab('t1', this)">Bloco 1: Realizado (2015–2026)</button>
+    <button class="tab-btn" onclick="openTab('t2', this)">Bloco 2: Contrafactual EC 95 Rígida</button>
+    <button class="tab-btn" onclick="openTab('t3', this)">Bloco 3: PEC Transição vs. LC 200</button>
+    <button class="tab-btn" onclick="openTab('t4', this)">Bloco 4: EC 143/2026 (2027–2036)</button>
+  </div>
+  <div id="t1" class="tab-panel active">
+    <div class="note"><strong>Paradoxo do Arcabouço (2024–2026):</strong> Déficit primário RTN recuou para -0,27% PIB com receita líquida recorde (18,88% PIB), mas juros nominais de 8,99% PIB elevaram a DBGG de 73,8% (2023) para 83,7% (out/2026).</div>
+    <div class="grid-2"><div class="card"><svg viewBox="0 0 560 255" width="100%" role="img" aria-label="Bloco 1: Receita Líquida vs. Despesa Primária e Obrigatórias (RTN)">
+<rect x="0" y="0" width="560" height="255" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="56" y="20" font-size="11.6" font-weight="700" fill="#0f172a">Bloco 1: Receita Líquida vs. Despesa Primária e Obrigatórias (RTN)</text>
+<text x="542" y="20" text-anchor="end" font-size="9.5" fill="#64748b">% PIB</text>
+<line x1="56" y1="207.0" x2="542" y2="207.0" stroke="#f1f5f9"/>
+<text x="50" y="210.5" text-anchor="end" font-size="9" fill="#64748b">15.0</text>
+<line x1="56" y1="163.8" x2="542" y2="163.8" stroke="#f1f5f9"/>
+<text x="50" y="167.2" text-anchor="end" font-size="9" fill="#64748b">17.9</text>
+<line x1="56" y1="120.5" x2="542" y2="120.5" stroke="#f1f5f9"/>
+<text x="50" y="124.0" text-anchor="end" font-size="9" fill="#64748b">20.7</text>
+<line x1="56" y1="77.3" x2="542" y2="77.3" stroke="#f1f5f9"/>
+<text x="50" y="80.8" text-anchor="end" font-size="9" fill="#64748b">23.5</text>
+<line x1="56" y1="34.0" x2="542" y2="34.0" stroke="#f1f5f9"/>
+<text x="50" y="37.5" text-anchor="end" font-size="9" fill="#64748b">26.4</text>
+<polyline fill="none" stroke="#059669" stroke-width="2.2" points="56.0,170.8 100.2,171.5 144.4,168.9 188.5,168.2 232.7,158.4 276.9,195.1 321.1,169.2 365.3,155.6 409.5,171.4 453.6,156.6 497.8,157.2 542.0,148.5"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.2" points="56.0,140.1 100.2,132.1 144.4,140.1 188.5,141.9 232.7,138.7 276.9,45.9 321.1,163.3 365.3,162.7 409.5,139.6 453.6,150.9 497.8,149.7 542.0,144.3"/>
+<polyline fill="none" stroke="#d97706" stroke-width="2.2" stroke-dasharray="5,3" points="56.0,172.5 100.2,166.8 144.4,167.3 188.5,170.0 232.7,172.8 276.9,67.6 321.1,184.2 365.3,185.7 409.5,165.1 453.6,174.7 497.8,174.3 542.0,170.6"/>
+<text x="56.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2015</text>
+<text x="100.2" y="222" text-anchor="middle" font-size="9" fill="#475569">2016</text>
+<text x="144.4" y="222" text-anchor="middle" font-size="9" fill="#475569">2017</text>
+<text x="188.5" y="222" text-anchor="middle" font-size="9" fill="#475569">2018</text>
+<text x="232.7" y="222" text-anchor="middle" font-size="9" fill="#475569">2019</text>
+<text x="276.9" y="222" text-anchor="middle" font-size="9" fill="#475569">2020</text>
+<text x="321.1" y="222" text-anchor="middle" font-size="9" fill="#475569">2021</text>
+<text x="365.3" y="222" text-anchor="middle" font-size="9" fill="#475569">2022</text>
+<text x="409.5" y="222" text-anchor="middle" font-size="9" fill="#475569">2023</text>
+<text x="453.6" y="222" text-anchor="middle" font-size="9" fill="#475569">2024</text>
+<text x="497.8" y="222" text-anchor="middle" font-size="9" fill="#475569">2025</text>
+<text x="542.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2026</text>
+<line x1="56" y1="242" x2="68" y2="242" stroke="#059669" stroke-width="2.3"/>
+<text x="71" y="245" font-size="8.6" fill="#334155">Receita Líquida (% PIB)</text>
+<line x1="186.39999999999998" y1="242" x2="198.39999999999998" y2="242" stroke="#dc2626" stroke-width="2.3"/>
+<text x="201.39999999999998" y="245" font-size="8.6" fill="#334155">Despesa Primária (% PIB)</text>
+<line x1="321.59999999999997" y1="242" x2="333.59999999999997" y2="242" stroke="#d97706" stroke-width="2.3" stroke-dasharray="5,3"/>
+<text x="336.59999999999997" y="245" font-size="8.6" fill="#334155">Obrigatórias (% PIB)</text>
+</svg></div><div class="card"><svg viewBox="0 0 560 255" width="100%" role="img" aria-label="Bloco 1: DBGG (% PIB) vs. Conta de Juros Nominais (x10)">
+<rect x="0" y="0" width="560" height="255" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="56" y="20" font-size="11.6" font-weight="700" fill="#0f172a">Bloco 1: DBGG (% PIB) vs. Conta de Juros Nominais (x10)</text>
+<text x="542" y="20" text-anchor="end" font-size="9.5" fill="#64748b">% PIB / x10</text>
+<line x1="56" y1="207.0" x2="542" y2="207.0" stroke="#f1f5f9"/>
+<text x="50" y="210.5" text-anchor="end" font-size="9" fill="#64748b">37.2</text>
+<line x1="56" y1="163.8" x2="542" y2="163.8" stroke="#f1f5f9"/>
+<text x="50" y="167.2" text-anchor="end" font-size="9" fill="#64748b">51.3</text>
+<line x1="56" y1="120.5" x2="542" y2="120.5" stroke="#f1f5f9"/>
+<text x="50" y="124.0" text-anchor="end" font-size="9" fill="#64748b">65.5</text>
+<line x1="56" y1="77.2" x2="542" y2="77.2" stroke="#f1f5f9"/>
+<text x="50" y="80.8" text-anchor="end" font-size="9" fill="#64748b">79.7</text>
+<line x1="56" y1="34.0" x2="542" y2="34.0" stroke="#f1f5f9"/>
+<text x="50" y="37.5" text-anchor="end" font-size="9" fill="#64748b">93.8</text>
+<polyline fill="none" stroke="#1d4ed8" stroke-width="2.2" points="56.0,120.5 100.2,107.2 144.4,95.4 188.5,90.6 232.7,93.2 276.9,55.0 321.1,84.4 365.3,101.6 409.5,95.0 453.6,87.6 497.8,80.3 542.0,64.9"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="4,3" points="56.0,64.9 100.2,122.3 144.4,134.6 188.5,155.3 232.7,168.8 276.9,195.1 321.1,168.5 365.3,142.8 409.5,120.2 453.6,74.0 497.8,78.9 542.0,45.9"/>
+<text x="56.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2015</text>
+<text x="100.2" y="222" text-anchor="middle" font-size="9" fill="#475569">2016</text>
+<text x="144.4" y="222" text-anchor="middle" font-size="9" fill="#475569">2017</text>
+<text x="188.5" y="222" text-anchor="middle" font-size="9" fill="#475569">2018</text>
+<text x="232.7" y="222" text-anchor="middle" font-size="9" fill="#475569">2019</text>
+<text x="276.9" y="222" text-anchor="middle" font-size="9" fill="#475569">2020</text>
+<text x="321.1" y="222" text-anchor="middle" font-size="9" fill="#475569">2021</text>
+<text x="365.3" y="222" text-anchor="middle" font-size="9" fill="#475569">2022</text>
+<text x="409.5" y="222" text-anchor="middle" font-size="9" fill="#475569">2023</text>
+<text x="453.6" y="222" text-anchor="middle" font-size="9" fill="#475569">2024</text>
+<text x="497.8" y="222" text-anchor="middle" font-size="9" fill="#475569">2025</text>
+<text x="542.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2026</text>
+<line x1="56" y1="242" x2="68" y2="242" stroke="#1d4ed8" stroke-width="2.3"/>
+<text x="71" y="245" font-size="8.6" fill="#334155">DBGG BCB (% PIB)</text>
+<line x1="152.8" y1="242" x2="164.8" y2="242" stroke="#dc2626" stroke-width="2.3" stroke-dasharray="4,3"/>
+<text x="167.8" y="245" font-size="8.6" fill="#334155">Juros Nominais BCB (x10, % PIB)</text>
+</svg></div></div>
+  </div>
+  <div id="t2" class="tab-panel">
+    <div class="note"><strong>Contrafactual EC 95 Rígida:</strong> Linha tracejada cinza (R$ 80 bi) marca o limiar de <em>shutdown</em> operacional das discricionárias federais (custeio + mínimos discricionários).</div>
+    <div class="grid-2"><div class="card"><svg viewBox="0 0 560 255" width="100%" role="img" aria-label="Bloco 2 (EC 95 Rígida): Compressão das Discricionárias → Risco de Shutdown">
+<rect x="0" y="0" width="560" height="255" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="56" y="20" font-size="11.6" font-weight="700" fill="#0f172a">Bloco 2 (EC 95 Rígida): Compressão das Discricionárias → Risco de Shutdown</text>
+<text x="542" y="20" text-anchor="end" font-size="9.5" fill="#64748b">R$ bi Out/2026</text>
+<line x1="56" y1="207.0" x2="542" y2="207.0" stroke="#f1f5f9"/>
+<text x="50" y="210.5" text-anchor="end" font-size="9" fill="#64748b">-302.8</text>
+<line x1="56" y1="163.8" x2="542" y2="163.8" stroke="#f1f5f9"/>
+<text x="50" y="167.2" text-anchor="end" font-size="9" fill="#64748b">-156.0</text>
+<line x1="56" y1="120.5" x2="542" y2="120.5" stroke="#f1f5f9"/>
+<text x="50" y="124.0" text-anchor="end" font-size="9" fill="#64748b">-9.1</text>
+<line x1="56" y1="77.2" x2="542" y2="77.2" stroke="#f1f5f9"/>
+<text x="50" y="80.8" text-anchor="end" font-size="9" fill="#64748b">137.8</text>
+<line x1="56" y1="34.0" x2="542" y2="34.0" stroke="#f1f5f9"/>
+<text x="50" y="37.5" text-anchor="end" font-size="9" fill="#64748b">284.6</text>
+<line x1="56" y1="94.3" x2="542" y2="94.3" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,3"/>
+<polyline fill="none" stroke="#1d4ed8" stroke-width="2.2" points="56.0,63.0 110.0,59.7 164.0,46.8 218.0,72.3 272.0,70.2 326.0,63.8 380.0,55.6 434.0,58.0 488.0,54.3 542.0,48.3"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.2" points="56.0,56.3 110.0,62.5 164.0,67.2 218.0,107.7 272.0,45.9 326.0,81.4 380.0,137.8 434.0,155.4 488.0,179.3 542.0,195.1"/>
+<polyline fill="none" stroke="#d97706" stroke-width="2.2" stroke-dasharray="5,3" points="56.0,56.3 110.0,62.5 164.0,67.2 218.0,107.7 272.0,45.9 326.0,64.3 380.0,95.4 434.0,114.8 488.0,144.4 542.0,162.6"/>
+<text x="56.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2017</text>
+<text x="110.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2018</text>
+<text x="164.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2019</text>
+<text x="218.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2020</text>
+<text x="272.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2021</text>
+<text x="326.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2022</text>
+<text x="380.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2023</text>
+<text x="434.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2024</text>
+<text x="488.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2025</text>
+<text x="542.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2026</text>
+<line x1="56" y1="242" x2="68" y2="242" stroke="#1d4ed8" stroke-width="2.3"/>
+<text x="71" y="245" font-size="8.6" fill="#334155">Discricionárias Realizadas</text>
+<line x1="200.8" y1="242" x2="212.8" y2="242" stroke="#dc2626" stroke-width="2.3"/>
+<text x="215.8" y="245" font-size="8.6" fill="#334155">Sobra c/ Obrig. (sem extraord.)</text>
+<line x1="369.6" y1="242" x2="381.6" y2="242" stroke="#d97706" stroke-width="2.3" stroke-dasharray="5,3"/>
+<text x="384.6" y="245" font-size="8.6" fill="#334155">Sobra s/ Bolsa Fam. ampliado</text>
+</svg></div><div class="card"><svg viewBox="0 0 560 255" width="100%" role="img" aria-label="Bloco 2 (Variante 2B): DBGG Realizada vs. EC 95 Rígida Pós-Pandemia">
+<rect x="0" y="0" width="560" height="255" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="56" y="20" font-size="11.6" font-weight="700" fill="#0f172a">Bloco 2 (Variante 2B): DBGG Realizada vs. EC 95 Rígida Pós-Pandemia</text>
+<text x="542" y="20" text-anchor="end" font-size="9.5" fill="#64748b">% PIB</text>
+<line x1="56" y1="207.0" x2="542" y2="207.0" stroke="#f1f5f9"/>
+<text x="50" y="210.5" text-anchor="end" font-size="9" fill="#64748b">57.5</text>
+<line x1="56" y1="163.7" x2="542" y2="163.7" stroke="#f1f5f9"/>
+<text x="50" y="167.2" text-anchor="end" font-size="9" fill="#64748b">65.4</text>
+<line x1="56" y1="120.5" x2="542" y2="120.5" stroke="#f1f5f9"/>
+<text x="50" y="124.0" text-anchor="end" font-size="9" fill="#64748b">73.3</text>
+<line x1="56" y1="77.3" x2="542" y2="77.3" stroke="#f1f5f9"/>
+<text x="50" y="80.8" text-anchor="end" font-size="9" fill="#64748b">81.2</text>
+<line x1="56" y1="34.0" x2="542" y2="34.0" stroke="#f1f5f9"/>
+<text x="50" y="37.5" text-anchor="end" font-size="9" fill="#64748b">89.1</text>
+<polyline fill="none" stroke="#0f172a" stroke-width="2.2" stroke-dasharray="4,3" points="56.0,45.9 137.0,98.5 218.0,129.3 299.0,117.6 380.0,104.2 461.0,91.3 542.0,63.6"/>
+<polyline fill="none" stroke="#059669" stroke-width="2.2" points="56.0,45.9 137.0,99.9 218.0,133.6 299.0,131.6 380.0,130.0 461.0,132.5 542.0,124.1"/>
+<polyline fill="none" stroke="#d97706" stroke-width="2.2" points="56.0,45.9 137.0,101.9 218.0,139.7 299.0,148.3 380.0,159.6 461.0,179.8 542.0,195.1"/>
+<text x="56.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2020</text>
+<text x="137.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2021</text>
+<text x="218.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2022</text>
+<text x="299.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2023</text>
+<text x="380.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2024</text>
+<text x="461.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2025</text>
+<text x="542.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2026</text>
+<line x1="56" y1="242" x2="68" y2="242" stroke="#0f172a" stroke-width="2.3" stroke-dasharray="4,3"/>
+<text x="71" y="245" font-size="8.6" fill="#334155">DBGG Realizada</text>
+<line x1="143.2" y1="242" x2="155.2" y2="242" stroke="#059669" stroke-width="2.3"/>
+<text x="158.2" y="245" font-size="8.6" fill="#334155">EC 95 Pós-2020 (SFC)</text>
+<line x1="259.2" y1="242" x2="271.2" y2="242" stroke="#d97706" stroke-width="2.3"/>
+<text x="274.2" y="245" font-size="8.6" fill="#334155">EC 95 Pós-2020 (NK)</text>
+</svg></div></div>
+  </div>
+  <div id="t3" class="tab-panel">
+    <div class="note"><strong>Contrafactual PEC da Transição (2024–2026):</strong> Compara a trajetória da DBGG sob LC 200 realizada contra a extrapolação de +6% e +10% reais a.a. sobre a base recorrente de 2023 (ex-precatórios extraordinários).</div>
+    <div class="grid-2"><div class="card"><svg viewBox="0 0 560 255" width="100%" role="img" aria-label="Bloco 3: DBGG — LC 200 Realizada vs. Continuação da PEC da Transição">
+<rect x="0" y="0" width="560" height="255" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="56" y="20" font-size="11.6" font-weight="700" fill="#0f172a">Bloco 3: DBGG — LC 200 Realizada vs. Continuação da PEC da Transição</text>
+<text x="542" y="20" text-anchor="end" font-size="9.5" fill="#64748b">% PIB</text>
+<line x1="56" y1="207.0" x2="542" y2="207.0" stroke="#f1f5f9"/>
+<text x="50" y="210.5" text-anchor="end" font-size="9" fill="#64748b">72.3</text>
+<line x1="56" y1="163.8" x2="542" y2="163.8" stroke="#f1f5f9"/>
+<text x="50" y="167.3" text-anchor="end" font-size="9" fill="#64748b">77.9</text>
+<line x1="56" y1="120.5" x2="542" y2="120.5" stroke="#f1f5f9"/>
+<text x="50" y="124.0" text-anchor="end" font-size="9" fill="#64748b">83.5</text>
+<line x1="56" y1="77.2" x2="542" y2="77.2" stroke="#f1f5f9"/>
+<text x="50" y="80.7" text-anchor="end" font-size="9" fill="#64748b">89.2</text>
+<line x1="56" y1="34.0" x2="542" y2="34.0" stroke="#f1f5f9"/>
+<text x="50" y="37.5" text-anchor="end" font-size="9" fill="#64748b">94.8</text>
+<polyline fill="none" stroke="#0f172a" stroke-width="2.2" stroke-dasharray="4,3" points="56.0,195.1 218.0,176.3 380.0,158.1 542.0,119.3"/>
+<polyline fill="none" stroke="#d97706" stroke-width="2.2" points="56.0,195.1 218.0,173.2 380.0,146.4 542.0,92.5"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.2" points="56.0,195.1 218.0,167.8 380.0,126.7 542.0,45.9"/>
+<polyline fill="none" stroke="#059669" stroke-width="2.2" points="56.0,195.1 218.0,172.3 380.0,143.3 542.0,85.2"/>
+<text x="56.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2023</text>
+<text x="218.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2024</text>
+<text x="380.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2025</text>
+<text x="542.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2026</text>
+<line x1="56" y1="242" x2="68" y2="242" stroke="#0f172a" stroke-width="2.3" stroke-dasharray="4,3"/>
+<text x="71" y="245" font-size="8.6" fill="#334155">LC 200 Realizada</text>
+<line x1="152.8" y1="242" x2="164.8" y2="242" stroke="#d97706" stroke-width="2.3"/>
+<text x="167.8" y="245" font-size="8.6" fill="#334155">Transição +6% a.a. (NK)</text>
+<line x1="283.2" y1="242" x2="295.2" y2="242" stroke="#dc2626" stroke-width="2.3"/>
+<text x="298.2" y="245" font-size="8.6" fill="#334155">Transição +10% a.a. (NK)</text>
+<line x1="418.4" y1="242" x2="430.4" y2="242" stroke="#059669" stroke-width="2.3"/>
+<text x="433.4" y="245" font-size="8.6" fill="#334155">Transição +10% a.a. (SFC)</text>
+</svg></div></div>
+  </div>
+  <div id="t4" class="tab-panel">
+    <div class="note"><strong>Projeção EC 143/2026 (2027–2036):</strong> Como a DBGG saltou de 78,64% (2025) para 83,70% (out/2026), o gatilho dispara imediatamente em 2027. Compara Execução Plena (4A), Execução Parcial/Asfixia (4B) e Sinergia PTF+Crédito (4C) sob NK e SFC.</div>
+    <div class="grid-2">
+      <div class="card"><svg viewBox="0 0 560 255" width="100%" role="img" aria-label="Bloco 4 (Modelo B — NK): DBGG 2026–2036 sob EC 143/2026">
+<rect x="0" y="0" width="560" height="255" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="56" y="20" font-size="11.6" font-weight="700" fill="#0f172a">Bloco 4 (Modelo B — NK): DBGG 2026–2036 sob EC 143/2026</text>
+<text x="542" y="20" text-anchor="end" font-size="9.5" fill="#64748b">% PIB</text>
+<line x1="56" y1="207.0" x2="542" y2="207.0" stroke="#f1f5f9"/>
+<text x="50" y="210.5" text-anchor="end" font-size="9" fill="#64748b">77.4</text>
+<line x1="56" y1="163.8" x2="542" y2="163.8" stroke="#f1f5f9"/>
+<text x="50" y="167.2" text-anchor="end" font-size="9" fill="#64748b">100.3</text>
+<line x1="56" y1="120.5" x2="542" y2="120.5" stroke="#f1f5f9"/>
+<text x="50" y="124.0" text-anchor="end" font-size="9" fill="#64748b">123.1</text>
+<line x1="56" y1="77.2" x2="542" y2="77.2" stroke="#f1f5f9"/>
+<text x="50" y="80.7" text-anchor="end" font-size="9" fill="#64748b">146.0</text>
+<line x1="56" y1="34.0" x2="542" y2="34.0" stroke="#f1f5f9"/>
+<text x="50" y="37.5" text-anchor="end" font-size="9" fill="#64748b">168.8</text>
+<line x1="56" y1="195.1" x2="542" y2="195.1" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,3"/>
+<polyline fill="none" stroke="#64748b" stroke-width="2.2" stroke-dasharray="4,3" points="56.0,195.1 104.6,182.5 153.2,173.5 201.8,164.3 250.4,154.0 299.0,142.0 347.6,127.8 396.2,111.0 444.8,91.3 493.4,69.6 542.0,45.9"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.2" points="56.0,195.1 104.6,183.1 153.2,176.5 201.8,171.2 250.4,166.7 299.0,162.5 347.6,158.5 396.2,154.3 444.8,149.9 493.4,145.1 542.0,139.9"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.2" points="56.0,195.1 104.6,182.4 153.2,174.4 201.8,166.4 250.4,157.8 299.0,147.9 347.6,136.4 396.2,122.9 444.8,106.9 493.4,88.6 542.0,68.6"/>
+<polyline fill="none" stroke="#059669" stroke-width="2.2" points="56.0,195.1 104.6,183.7 153.2,178.1 201.8,174.5 250.4,172.6 299.0,171.6 347.6,171.4 396.2,171.9 444.8,172.8 493.4,174.2 542.0,176.2"/>
+<text x="56.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2026</text>
+<text x="104.6" y="222" text-anchor="middle" font-size="9" fill="#475569">2027</text>
+<text x="153.2" y="222" text-anchor="middle" font-size="9" fill="#475569">2028</text>
+<text x="201.8" y="222" text-anchor="middle" font-size="9" fill="#475569">2029</text>
+<text x="250.4" y="222" text-anchor="middle" font-size="9" fill="#475569">2030</text>
+<text x="299.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2031</text>
+<text x="347.6" y="222" text-anchor="middle" font-size="9" fill="#475569">2032</text>
+<text x="396.2" y="222" text-anchor="middle" font-size="9" fill="#475569">2033</text>
+<text x="444.8" y="222" text-anchor="middle" font-size="9" fill="#475569">2034</text>
+<text x="493.4" y="222" text-anchor="middle" font-size="9" fill="#475569">2035</text>
+<text x="542.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2036</text>
+<line x1="56" y1="242" x2="68" y2="242" stroke="#64748b" stroke-width="2.3" stroke-dasharray="4,3"/>
+<text x="71" y="245" font-size="8.6" fill="#334155">Base LC 200</text>
+<line x1="128.8" y1="242" x2="140.8" y2="242" stroke="#2563eb" stroke-width="2.3"/>
+<text x="143.8" y="245" font-size="8.6" fill="#334155">4A EC143 Plena</text>
+<line x1="216.0" y1="242" x2="228.0" y2="242" stroke="#dc2626" stroke-width="2.3"/>
+<text x="231.0" y="245" font-size="8.6" fill="#334155">4B EC143 Parcial</text>
+<line x1="312.8" y1="242" x2="324.8" y2="242" stroke="#059669" stroke-width="2.3"/>
+<text x="327.8" y="245" font-size="8.6" fill="#334155">4C EC143+PTF</text>
+</svg></div>
+      <div class="card"><svg viewBox="0 0 560 255" width="100%" role="img" aria-label="Bloco 4 (Modelo A — SFC): DBGG 2026–2036 sob EC 143/2026">
+<rect x="0" y="0" width="560" height="255" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="56" y="20" font-size="11.6" font-weight="700" fill="#0f172a">Bloco 4 (Modelo A — SFC): DBGG 2026–2036 sob EC 143/2026</text>
+<text x="542" y="20" text-anchor="end" font-size="9.5" fill="#64748b">% PIB</text>
+<line x1="56" y1="207.0" x2="542" y2="207.0" stroke="#f1f5f9"/>
+<text x="50" y="210.5" text-anchor="end" font-size="9" fill="#64748b">79.6</text>
+<line x1="56" y1="163.7" x2="542" y2="163.7" stroke="#f1f5f9"/>
+<text x="50" y="167.2" text-anchor="end" font-size="9" fill="#64748b">94.4</text>
+<line x1="56" y1="120.5" x2="542" y2="120.5" stroke="#f1f5f9"/>
+<text x="50" y="124.0" text-anchor="end" font-size="9" fill="#64748b">109.1</text>
+<line x1="56" y1="77.3" x2="542" y2="77.3" stroke="#f1f5f9"/>
+<text x="50" y="80.8" text-anchor="end" font-size="9" fill="#64748b">123.9</text>
+<line x1="56" y1="34.0" x2="542" y2="34.0" stroke="#f1f5f9"/>
+<text x="50" y="37.5" text-anchor="end" font-size="9" fill="#64748b">138.6</text>
+<line x1="56" y1="195.1" x2="542" y2="195.1" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,3"/>
+<polyline fill="none" stroke="#64748b" stroke-width="2.2" stroke-dasharray="4,3" points="56.0,195.1 104.6,178.8 153.2,165.9 201.8,153.6 250.4,140.8 299.0,127.2 347.6,112.9 396.2,97.6 444.8,81.3 493.4,64.0 542.0,45.9"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.2" points="56.0,195.1 104.6,179.2 153.2,169.2 201.8,160.7 250.4,153.2 299.0,145.7 347.6,138.5 396.2,131.3 444.8,124.1 493.4,116.9 542.0,109.7"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.2" points="56.0,195.1 104.6,177.5 153.2,165.8 201.8,154.4 250.4,142.7 299.0,130.3 347.6,117.1 396.2,102.8 444.8,87.5 493.4,71.0 542.0,53.6"/>
+<polyline fill="none" stroke="#059669" stroke-width="2.2" points="56.0,195.1 104.6,180.1 153.2,171.6 201.8,165.6 250.4,161.4 299.0,157.4 347.6,154.3 396.2,151.7 444.8,149.8 493.4,148.5 542.0,148.0"/>
+<text x="56.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2026</text>
+<text x="104.6" y="222" text-anchor="middle" font-size="9" fill="#475569">2027</text>
+<text x="153.2" y="222" text-anchor="middle" font-size="9" fill="#475569">2028</text>
+<text x="201.8" y="222" text-anchor="middle" font-size="9" fill="#475569">2029</text>
+<text x="250.4" y="222" text-anchor="middle" font-size="9" fill="#475569">2030</text>
+<text x="299.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2031</text>
+<text x="347.6" y="222" text-anchor="middle" font-size="9" fill="#475569">2032</text>
+<text x="396.2" y="222" text-anchor="middle" font-size="9" fill="#475569">2033</text>
+<text x="444.8" y="222" text-anchor="middle" font-size="9" fill="#475569">2034</text>
+<text x="493.4" y="222" text-anchor="middle" font-size="9" fill="#475569">2035</text>
+<text x="542.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2036</text>
+<line x1="56" y1="242" x2="68" y2="242" stroke="#64748b" stroke-width="2.3" stroke-dasharray="4,3"/>
+<text x="71" y="245" font-size="8.6" fill="#334155">Base LC 200</text>
+<line x1="128.8" y1="242" x2="140.8" y2="242" stroke="#2563eb" stroke-width="2.3"/>
+<text x="143.8" y="245" font-size="8.6" fill="#334155">4A EC143 Plena</text>
+<line x1="216.0" y1="242" x2="228.0" y2="242" stroke="#dc2626" stroke-width="2.3"/>
+<text x="231.0" y="245" font-size="8.6" fill="#334155">4B EC143 Parcial</text>
+<line x1="312.8" y1="242" x2="324.8" y2="242" stroke="#059669" stroke-width="2.3"/>
+<text x="327.8" y="245" font-size="8.6" fill="#334155">4C EC143+PTF</text>
+</svg></div>
+      <div class="card"><svg viewBox="0 0 560 255" width="100%" role="img" aria-label="Bloco 4 (Modelo B — NK): PIB Acumulado 2026–2036 (2026=100)">
+<rect x="0" y="0" width="560" height="255" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="56" y="20" font-size="11.6" font-weight="700" fill="#0f172a">Bloco 4 (Modelo B — NK): PIB Acumulado 2026–2036 (2026=100)</text>
+<text x="542" y="20" text-anchor="end" font-size="9.5" fill="#64748b">Índice</text>
+<line x1="56" y1="207.0" x2="542" y2="207.0" stroke="#f1f5f9"/>
+<text x="50" y="210.5" text-anchor="end" font-size="9" fill="#64748b">97.5</text>
+<line x1="56" y1="163.7" x2="542" y2="163.7" stroke="#f1f5f9"/>
+<text x="50" y="167.2" text-anchor="end" font-size="9" fill="#64748b">106.6</text>
+<line x1="56" y1="120.5" x2="542" y2="120.5" stroke="#f1f5f9"/>
+<text x="50" y="124.0" text-anchor="end" font-size="9" fill="#64748b">115.8</text>
+<line x1="56" y1="77.3" x2="542" y2="77.3" stroke="#f1f5f9"/>
+<text x="50" y="80.8" text-anchor="end" font-size="9" fill="#64748b">125.0</text>
+<line x1="56" y1="34.0" x2="542" y2="34.0" stroke="#f1f5f9"/>
+<text x="50" y="37.5" text-anchor="end" font-size="9" fill="#64748b">134.1</text>
+<polyline fill="none" stroke="#64748b" stroke-width="2.2" stroke-dasharray="4,3" points="56.0,195.1 104.6,191.8 153.2,180.2 201.8,168.3 250.4,156.8 299.0,145.8 347.6,135.1 396.2,124.5 444.8,115.5 493.4,106.1 542.0,96.3"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.2" points="56.0,195.1 104.6,193.3 153.2,181.6 201.8,169.1 250.4,156.7 299.0,144.7 347.6,132.3 396.2,120.0 444.8,107.8 493.4,95.4 542.0,82.9"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.2" points="56.0,195.1 104.6,194.6 153.2,183.6 201.8,172.8 250.4,162.6 299.0,152.9 347.6,143.4 396.2,134.0 444.8,125.3 493.4,117.3 542.0,108.9"/>
+<polyline fill="none" stroke="#059669" stroke-width="2.2" points="56.0,195.1 104.6,192.1 153.2,178.3 201.8,162.7 250.4,146.3 299.0,130.5 347.6,114.0 396.2,97.5 444.8,80.6 493.4,63.5 542.0,45.9"/>
+<text x="56.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2026</text>
+<text x="104.6" y="222" text-anchor="middle" font-size="9" fill="#475569">2027</text>
+<text x="153.2" y="222" text-anchor="middle" font-size="9" fill="#475569">2028</text>
+<text x="201.8" y="222" text-anchor="middle" font-size="9" fill="#475569">2029</text>
+<text x="250.4" y="222" text-anchor="middle" font-size="9" fill="#475569">2030</text>
+<text x="299.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2031</text>
+<text x="347.6" y="222" text-anchor="middle" font-size="9" fill="#475569">2032</text>
+<text x="396.2" y="222" text-anchor="middle" font-size="9" fill="#475569">2033</text>
+<text x="444.8" y="222" text-anchor="middle" font-size="9" fill="#475569">2034</text>
+<text x="493.4" y="222" text-anchor="middle" font-size="9" fill="#475569">2035</text>
+<text x="542.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2036</text>
+<line x1="56" y1="242" x2="68" y2="242" stroke="#64748b" stroke-width="2.3" stroke-dasharray="4,3"/>
+<text x="71" y="245" font-size="8.6" fill="#334155">Base LC 200</text>
+<line x1="128.8" y1="242" x2="140.8" y2="242" stroke="#2563eb" stroke-width="2.3"/>
+<text x="143.8" y="245" font-size="8.6" fill="#334155">4A EC143 Plena</text>
+<line x1="216.0" y1="242" x2="228.0" y2="242" stroke="#dc2626" stroke-width="2.3"/>
+<text x="231.0" y="245" font-size="8.6" fill="#334155">4B EC143 Parcial</text>
+<line x1="312.8" y1="242" x2="324.8" y2="242" stroke="#059669" stroke-width="2.3"/>
+<text x="327.8" y="245" font-size="8.6" fill="#334155">4C EC143+PTF</text>
+</svg></div>
+      <div class="card"><svg viewBox="0 0 560 255" width="100%" role="img" aria-label="Bloco 4 (Modelo A — SFC): PIB Acumulado 2026–2036 (2026=100)">
+<rect x="0" y="0" width="560" height="255" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="56" y="20" font-size="11.6" font-weight="700" fill="#0f172a">Bloco 4 (Modelo A — SFC): PIB Acumulado 2026–2036 (2026=100)</text>
+<text x="542" y="20" text-anchor="end" font-size="9.5" fill="#64748b">Índice</text>
+<line x1="56" y1="207.0" x2="542" y2="207.0" stroke="#f1f5f9"/>
+<text x="50" y="210.5" text-anchor="end" font-size="9" fill="#64748b">97.4</text>
+<line x1="56" y1="163.8" x2="542" y2="163.8" stroke="#f1f5f9"/>
+<text x="50" y="167.2" text-anchor="end" font-size="9" fill="#64748b">106.7</text>
+<line x1="56" y1="120.5" x2="542" y2="120.5" stroke="#f1f5f9"/>
+<text x="50" y="124.0" text-anchor="end" font-size="9" fill="#64748b">115.9</text>
+<line x1="56" y1="77.2" x2="542" y2="77.2" stroke="#f1f5f9"/>
+<text x="50" y="80.8" text-anchor="end" font-size="9" fill="#64748b">125.2</text>
+<line x1="56" y1="34.0" x2="542" y2="34.0" stroke="#f1f5f9"/>
+<text x="50" y="37.5" text-anchor="end" font-size="9" fill="#64748b">134.4</text>
+<polyline fill="none" stroke="#64748b" stroke-width="2.2" stroke-dasharray="4,3" points="56.0,195.1 104.6,188.8 153.2,179.0 201.8,168.5 250.4,158.1 299.0,147.6 347.6,137.1 396.2,126.5 444.8,115.6 493.4,104.8 542.0,93.8"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.2" points="56.0,195.1 104.6,190.4 153.2,179.6 201.8,167.9 250.4,155.9 299.0,144.4 347.6,132.5 396.2,120.5 444.8,108.3 493.4,95.9 542.0,83.3"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.2" points="56.0,195.1 104.6,192.9 153.2,183.3 201.8,173.9 250.4,164.6 299.0,155.4 347.6,146.2 396.2,137.0 444.8,127.8 493.4,118.5 542.0,109.2"/>
+<polyline fill="none" stroke="#059669" stroke-width="2.2" points="56.0,195.1 104.6,189.0 153.2,175.9 201.8,161.0 250.4,144.7 299.0,129.4 347.6,113.5 396.2,97.2 444.8,80.6 493.4,63.5 542.0,45.9"/>
+<text x="56.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2026</text>
+<text x="104.6" y="222" text-anchor="middle" font-size="9" fill="#475569">2027</text>
+<text x="153.2" y="222" text-anchor="middle" font-size="9" fill="#475569">2028</text>
+<text x="201.8" y="222" text-anchor="middle" font-size="9" fill="#475569">2029</text>
+<text x="250.4" y="222" text-anchor="middle" font-size="9" fill="#475569">2030</text>
+<text x="299.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2031</text>
+<text x="347.6" y="222" text-anchor="middle" font-size="9" fill="#475569">2032</text>
+<text x="396.2" y="222" text-anchor="middle" font-size="9" fill="#475569">2033</text>
+<text x="444.8" y="222" text-anchor="middle" font-size="9" fill="#475569">2034</text>
+<text x="493.4" y="222" text-anchor="middle" font-size="9" fill="#475569">2035</text>
+<text x="542.0" y="222" text-anchor="middle" font-size="9" fill="#475569">2036</text>
+<line x1="56" y1="242" x2="68" y2="242" stroke="#64748b" stroke-width="2.3" stroke-dasharray="4,3"/>
+<text x="71" y="245" font-size="8.6" fill="#334155">Base LC 200</text>
+<line x1="128.8" y1="242" x2="140.8" y2="242" stroke="#2563eb" stroke-width="2.3"/>
+<text x="143.8" y="245" font-size="8.6" fill="#334155">4A EC143 Plena</text>
+<line x1="216.0" y1="242" x2="228.0" y2="242" stroke="#dc2626" stroke-width="2.3"/>
+<text x="231.0" y="245" font-size="8.6" fill="#334155">4B EC143 Parcial</text>
+<line x1="312.8" y1="242" x2="324.8" y2="242" stroke="#059669" stroke-width="2.3"/>
+<text x="327.8" y="245" font-size="8.6" fill="#334155">4C EC143+PTF</text>
+</svg></div>
+    </div>
+  </div>
+</div>
+<footer>Gerado automaticamente por <code>estudos/04_regimes_fiscais_2016_2036/scripts/simular_regimes_fiscais.py</code></footer>
+<script>
+function openTab(id, btn){
+  document.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+}
+</script>
+</body>
+</html>

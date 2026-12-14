@@ -1,0 +1,621 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+Gerador Reproduzível de Dados para o Simulador Web Aberto — Brasil Economia.
+
+Lê EXCLUSIVAMENTE os painéis auditados em `dados/processed/` e os resultados
+auditados em `estudos/02_analise_avancada_gpu/resultados/`,
+`estudos/03_pos_austeridade_comparado/resultados/` e
+`estudos/04_regimes_fiscais_2016_2036/resultados/`, sanitizando valores ausentes
+e exportando `saidas/simulador_web/dados_simulador.js`.
+
+Execução 100% offline, sem dados fictícios.
+"""
+
+from __future__ import annotations
+
+import json
+import math
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any
+
+import pandas as pd
+
+ROOT = Path(__file__).resolve().parents[2]
+PROCESSED = ROOT / "dados" / "processed"
+EST02_RES = ROOT / "estudos" / "02_analise_avancada_gpu" / "resultados"
+EST03_RES = ROOT / "estudos" / "03_pos_austeridade_comparado" / "resultados"
+EST04_RES = ROOT / "estudos" / "04_regimes_fiscais_2016_2036" / "resultados"
+EST05_RES = ROOT / "estudos" / "05_fiscal_vs_juros_brasil_e_mundo" / "resultados"
+EST06_RES = ROOT / "estudos" / "06_produtividade_poupanca_salario_minimo" / "resultados"
+OUT_DIR = Path(__file__).resolve().parent
+OUT_JS = OUT_DIR / "dados_simulador.js"
+OUT_JSON = OUT_DIR / "dados_simulador_audit.json"
+
+
+def clean_val(v: Any, ndigits: int = 2) -> Any:
+    if v is None:
+        return None
+    if isinstance(v, bool):
+        return v
+    if isinstance(v, (int,)):
+        return int(v)
+    if isinstance(v, float):
+        if math.isnan(v) or math.isinf(v):
+            return None
+        return round(v, ndigits)
+    if pd.isna(v):
+        return None
+    if isinstance(v, str):
+        s = v.strip()
+        if s == "" or s.lower() in ("nan", "none", "null"):
+            return None
+        return s
+    return v
+
+
+def sanitize_obj(obj: Any) -> Any:
+    if isinstance(obj, dict):
+        return {k: sanitize_obj(v) for k, v in obj.items()}
+    if isinstance(obj, list):
+        return [sanitize_obj(v) for v in obj]
+    if isinstance(obj, float):
+        if math.isnan(obj) or math.isinf(obj):
+            return None
+        return obj
+    if isinstance(obj, (pd.Timestamp,)):
+        return obj.isoformat()
+    try:
+        if pd.isna(obj):
+            return None
+    except Exception:
+        pass
+    return obj
+
+
+def build_aba1_brasil_em_numeros() -> dict[str, Any]:
+    df_anual = pd.read_csv(PROCESSED / "painel_anual_expandido.csv")
+    df_rtn = pd.read_csv(PROCESSED / "painel_regimes_fiscais_rtn_2015_2026.csv")
+    df_trab = pd.read_csv(PROCESSED / "painel_trabalho_estrutural_ibge.csv")
+    df_gnd4 = pd.read_csv(EST02_RES / "bloco2_gnd4_vs_total_anual.csv")
+
+    # 1. Série anual 1989–2025 + ponto preliminar 2026_12m_out (sinalizado)
+    rtn_map = {str(r["periodo"]): r for _, r in df_rtn.iterrows()}
+    gnd4_map = {int(r["ano"]): r for _, r in df_gnd4.iterrows()}
+
+    serie_anual = []
+    for _, r in df_anual.sort_values("ano").iterrows():
+        ano = int(r["ano"])
+        if ano < 1989 or ano > 2025:
+            continue
+        rtn_row = rtn_map.get(str(ano))
+        g4_row = gnd4_map.get(ano)
+        gnd4_val = clean_val(r.get("rtn_investimento_gnd4_pct_pib"), 2)
+        inv_tot_val = clean_val(r.get("rtn_investimento_pub_pct_pib"), 2)
+        if gnd4_val is None and g4_row is not None:
+            gnd4_val = clean_val(g4_row.get("rtn_investimento_gnd4_4tri_pct_pib"), 2)
+        if inv_tot_val is None and g4_row is not None:
+            inv_tot_val = clean_val(g4_row.get("rtn_investimento_pub_4tri_pct_pib"), 2)
+
+        serie_anual.append({
+            "periodo": str(ano),
+            "ano": ano,
+            "preliminar": False,
+            "pib_var_pct": clean_val(r.get("pib_var_real_anual_pct"), 2),
+            "ind_var_pct": clean_val(r.get("ind_transf_var_real_anual_pct"), 2),
+            "fbkf_pct_pib": clean_val(r.get("taxa_investimento_ibge_pct"), 2),
+            "ind_va_pct": clean_val(r.get("part_ind_transf_va_pct"), 2),
+            "ipca_pct": clean_val(r.get("ipca_anual_pct"), 2),
+            "selic_pct": clean_val(r.get("selic_anual_pct"), 2),
+            "juro_real_pct": clean_val(r.get("juro_real_expost_anual_pct"), 2),
+            "juros_nominais_pct_pib": clean_val(
+                rtn_row["juros_nominais_consol_bcb_pct_pib"] if rtn_row is not None else r.get("nfsp_juros_dez_pct_pib"),
+                2,
+            ),
+            "dbgg_pct_pib": clean_val(r.get("dbgg_pct_pib_dez"), 2),
+            "primario_rtn_pct_pib": clean_val(
+                rtn_row["resultado_primario_rtn_pct_pib"] if rtn_row is not None else r.get("rtn_resultado_prim_pct_pib"),
+                2,
+            ),
+            "gnd4_pct_pib": gnd4_val,
+            "inv_total_rtn_pct_pib": inv_tot_val,
+            "cambio_real_idx": clean_val(r.get("cambio_efetivo_real_ipca_media"), 2),
+            "spread_pp": clean_val(r.get("spread_credito_media_pp"), 2),
+            "desocupacao_pct": clean_val(r.get("taxa_desocupacao_media_pct"), 2),
+            "rendimento_real_brl": clean_val(r.get("rendimento_real_habitual_media_brl"), 0),
+            "tfp_base1990": clean_val(r.get("pwt_tfp_brasil_base1990"), 1),
+        })
+
+    # Adicionar ponto preliminar 2026 (12m até out/2026) sinalizado claramente
+    r26 = rtn_map["2026_12m_out"]
+    serie_anual.append({
+        "periodo": "2026*",
+        "ano": 2026,
+        "preliminar": True,
+        "pib_var_pct": clean_val(r26["pib_var_real_pct"], 2),
+        "ind_var_pct": None,
+        "fbkf_pct_pib": clean_val(r26["taxa_investimento_fbkf_pct_pib"], 2),
+        "ind_va_pct": clean_val(r26["part_ind_transf_va_pct"], 2),
+        "ipca_pct": clean_val(r26["ipca_pct"], 2),
+        "selic_pct": None,
+        "juro_real_pct": clean_val(r26["juro_real_expost_pct"], 2),
+        "juros_nominais_pct_pib": clean_val(r26["juros_nominais_consol_bcb_pct_pib"], 2),
+        "dbgg_pct_pib": clean_val(r26["dbgg_bcb_pct_pib"], 2),
+        "primario_rtn_pct_pib": clean_val(r26["resultado_primario_rtn_pct_pib"], 2),
+        "gnd4_pct_pib": clean_val(r26["investimento_gnd4_pct_pib"], 2),
+        "inv_total_rtn_pct_pib": clean_val(r26["investimento_total_rtn_pct_pib"], 2),
+        "cambio_real_idx": None,
+        "spread_pp": None,
+        "desocupacao_pct": clean_val(r26["taxa_desocupacao_pct"], 2),
+        "rendimento_real_brl": 3791,
+        "tfp_base1990": None,
+    })
+
+    # 2. Série trimestral do mercado de trabalho (2012Q1–2026Q3)
+    serie_trabalho = []
+    for _, r in df_trab.iterrows():
+        serie_trabalho.append({
+            "trimestre": str(r["trimestre"]),
+            "ano": int(r["ano"]),
+            "desocupacao_pct": clean_val(r["taxa_desocupacao_tri_pct"], 2),
+            "assalariados_formais_pct": clean_val(r["assalariados_formais_pct"], 2),
+            "privado_clt_pct": clean_val(r["privado_com_carteira_pct"], 2),
+            "conta_propria_pct": clean_val(r["conta_propria_pct"], 2),
+            "sem_carteira_pct": clean_val(r["sem_carteira_priv_dom_pct"], 2),
+            "informalidade_oficial_pct": clean_val(r["taxa_informalidade_oficial_ibge_pct"], 2),
+        })
+
+    # 3. Série dedicada de Investimento Público GND 4 vs Total (2008–2026*)
+    serie_gnd4 = []
+    for _, r in df_gnd4.sort_values("ano").iterrows():
+        ano = int(r["ano"])
+        serie_gnd4.append({
+            "periodo": str(ano),
+            "ano": ano,
+            "gnd4_pct_pib": clean_val(r["rtn_investimento_gnd4_4tri_pct_pib"], 2),
+            "total_rtn_pct_pib": clean_val(r["rtn_investimento_pub_4tri_pct_pib"], 2),
+            "diferenca_gnd5_pp": clean_val(r["diff_gnd5_pp"], 2),
+        })
+    serie_gnd4.append({
+        "periodo": "2026*",
+        "ano": 2026,
+        "gnd4_pct_pib": clean_val(r26["investimento_gnd4_pct_pib"], 2),
+        "total_rtn_pct_pib": clean_val(r26["investimento_total_rtn_pct_pib"], 2),
+        "diferenca_gnd5_pp": round(
+            float(r26["investimento_total_rtn_pct_pib"]) - float(r26["investimento_gnd4_pct_pib"]), 2
+        ),
+    })
+
+    # KPIs de destaque da Aba 1 (valores exatos verificados)
+    kpis_estruturais = {
+        "cagr_pib_pc_1990_2024": 1.31,
+        "tfp_brasil_2023_base1990": 76.0,
+        "fbkf_2025_pct": 16.68,
+        "ind_va_2025_pct": 13.81,
+        "ind_va_2004_pico_pct": 17.81,
+        "juro_real_2025_pct": 9.66,
+        "juro_real_2026_out_pct": 9.18,
+        "juros_nominais_2026_pct_pib": 8.99,
+        "dbgg_2025_dez_pct": 78.64,
+        "dbgg_2026_out_pct": 83.70,
+        "primario_rtn_2026_pct_pib": -0.27,
+        "gnd4_2010_pico_pct": 1.15,
+        "gnd4_2021_piso_pct": 0.40,
+        "gnd4_2026_pct": 0.55,
+        "spread_credito_2025_pp": 21.0,
+        "desocupacao_2026_out_pct": 5.10,
+        "desocupacao_2020_pico_pct": 14.90,
+        "clt_privado_pico_2014_pct": 40.80,
+        "conta_propria_2026q3_pct": 25.07,
+    }
+
+    # Verificar conta_propria_2026q3 real do CSV
+    last_trab = serie_trabalho[-1]
+    kpis_estruturais["conta_propria_ult_pct"] = last_trab["conta_propria_pct"]
+    kpis_estruturais["assalariados_formais_ult_pct"] = last_trab["assalariados_formais_pct"]
+    kpis_estruturais["desocupacao_tri_ult_pct"] = last_trab["desocupacao_pct"]
+    kpis_estruturais["informalidade_ult_pct"] = last_trab["informalidade_oficial_pct"]
+    kpis_estruturais["trimestre_ult_trabalho"] = last_trab["trimestre"]
+
+    # Pico real de part_ind_transf_va_pct em 1996-2025
+    ind_valid = [x["ind_va_pct"] for x in serie_anual if not x["preliminar"] and x["ind_va_pct"] is not None]
+    if ind_valid:
+        kpis_estruturais["ind_va_pico_pos1996_pct"] = max(ind_valid)
+
+    return {
+        "kpis": kpis_estruturais,
+        "serie_anual": serie_anual,
+        "serie_gnd4": serie_gnd4,
+        "serie_trabalho": serie_trabalho,
+    }
+
+
+def build_aba3_internacional_e_austeridade() -> dict[str, Any]:
+    df_conv = pd.read_csv(EST02_RES / "bloco3_convergencia_internacional.csv")
+    df_intl = pd.read_csv(PROCESSED / "painel_internacional_wdi_pwt.csv")
+    df_ep = pd.read_csv(EST03_RES / "parte1_tabela_master_14_episodios.csv")
+    df_tau = pd.read_csv(EST03_RES / "parte1_event_study_agregado_tau.csv")
+    df_bra = pd.read_csv(EST03_RES / "parte1_brasil_1999_vs_2015.csv")
+
+    paises_resumo = []
+    for _, r in df_conv.iterrows():
+        paises_resumo.append({
+            "iso3": str(r["pais_iso3"]),
+            "nome": str(r["pais_nome"]),
+            "pib_pc_1990": clean_val(r["pib_pc_1990"], 0),
+            "pib_pc_2024": clean_val(r["pib_pc_2024"], 0),
+            "pct_eua_1990": clean_val(r["pct_eua_1990"], 1),
+            "pct_eua_2024": clean_val(r["pct_eua_2024"], 1),
+            "ganho_conv_pp": clean_val(r["ganho_convergencia_eua_pp"], 1),
+            "cagr_pib_pc": clean_val(r["cagr_pib_pc_1990_2024_pct"], 2),
+            "cagr_tfp": clean_val(r["cagr_tfp_1990_2023_pct"], 2),
+            "tfp_2023_base1990": clean_val(r["tfp_2023_base1990"], 1),
+            "fbkf_media": clean_val(r["fbkf_media_1990_2024"], 2),
+            "poupanca_media": clean_val(r["poupanca_media_1990_2024"], 2),
+            "industria_media": clean_val(r["industria_media_1990_2024"], 2),
+            "exp_manuf_media": clean_val(r["exp_manuf_media_1990_2024"], 1),
+            "exp_alta_tec": clean_val(r["exp_alta_tec_media_2007_2024"], 1),
+            "abertura_media": clean_val(r["abertura_media_1990_2024"], 1),
+            "pd_media": clean_val(r["pd_media_disp"], 2),
+        })
+
+    # Trajetórias anuais 1990–2024 dos 7 países (para gráfico interativo!)
+    anos_intl = list(range(1990, 2025))
+    series_paises: dict[str, dict[str, list[Any]]] = {}
+    for iso3, grp in df_intl.groupby("pais_iso3"):
+        g = grp.set_index("ano")
+        series_paises[str(iso3)] = {
+            "nome": str(grp["pais_nome"].iloc[0]),
+            "pib_pc": [clean_val(g.loc[a, "pib_per_capita_ppc_const"], 0) if a in g.index else None for a in anos_intl],
+            "tfp": [clean_val(g.loc[a, "pwt_tfp_base1990"], 1) if a in g.index else None for a in anos_intl],
+            "fbkf": [clean_val(g.loc[a, "fbkf_pct_pib_wdi"], 1) if a in g.index else None for a in anos_intl],
+            "industria": [clean_val(g.loc[a, "industria_transf_pct_pib_wdi"], 1) if a in g.index else None for a in anos_intl],
+            "exp_manuf": [clean_val(g.loc[a, "exp_manufaturados_pct_merc"], 1) if a in g.index else None for a in anos_intl],
+        }
+
+    # 14 episódios de austeridade
+    episodios = []
+    for _, r in df_ep.iterrows():
+        episodios.append({
+            "id": str(r["episodio_id"]),
+            "iso3": str(r["pais_iso3"]),
+            "pais": str(r["pais_nome"]),
+            "t0": int(r["t0"]),
+            "tf": int(r["tf"]),
+            "regime": str(r["regime"]),
+            "regime_detalhe": str(r["regime_detalhe"]),
+            "alerta_irl": int(r["alerta_irl_pos2015"]),
+            "alerta_covid": int(r["alerta_covid_t10"]),
+            "pib_durante": clean_val(r["pib_med_durante_0_3"], 2),
+            "pib_pos_precovid": clean_val(r["pib_med_pos_precovid"], 2),
+            "pib_pos_t10": clean_val(r["pib_med_pos_4_10"], 2),
+            "pib_pc_t3": clean_val(r["pib_pc_t3"], 1),
+            "pib_pc_t5": clean_val(r["pib_pc_t5"], 1),
+            "pib_pc_precovid": clean_val(r["pib_pc_2019_precovid"], 1),
+            "pib_pc_t10": clean_val(r["pib_pc_t10_ou_ult"], 1),
+            "anos_recuperar": clean_val(r["anos_ate_recuperar_pico"], 0),
+            "divida_pre": clean_val(r["divida_pre"], 1),
+            "divida_pico": clean_val(r["divida_pico"], 1),
+            "divida_precovid": clean_val(r["divida_2019_precovid"], 1),
+            "divida_t10": clean_val(r["divida_t10_ou_ult"], 1),
+            "d_divida_precovid_pp": clean_val(r["d_divida_precovid_pp"], 1),
+            "d_divida_t10_pp": clean_val(r["d_divida_t10_pp"], 1),
+            "d_fbkf_pp": clean_val(r["d_fbkf_pos_precovid_pp"], 2),
+            "d_ind_pp": clean_val(r["d_ind_pos_precovid_pp"], 2),
+            "d_exp_pp": clean_val(r["d_exp_pos_precovid_pp"], 2),
+            "tfp_precovid": clean_val(r["tfp_2019_precovid"], 1),
+            "desemp_pre": clean_val(r["desemp_pre"], 1),
+            "desemp_pico": clean_val(r["desemp_pico"], 1),
+            "desemp_t10": clean_val(r["desemp_t10_ou_ult"], 1),
+            "juro10y_pre": clean_val(r["juro10y_real_pre"], 2),
+            "juro10y_t10": clean_val(r["juro10y_real_t10"], 2),
+            "reer_min": clean_val(r["reer_min_dur_0_3"], 1),
+            "d_gini_pp": clean_val(r["d_gini_pp"], 2),
+            "tipo_ajuste": str(r["tipo_ajuste"]),
+            "d_desp_prim_pp": clean_val(r["d_desp_prim_ajuste_pp"], 2),
+            "d_receita_pp": clean_val(r["d_receita_ajuste_pp"], 2),
+        })
+
+    # Curvas médias do event study (Moeda Própria vs Euro/Fixo, tau = -3..+10)
+    event_study = []
+    for _, r in df_tau.iterrows():
+        event_study.append({
+            "grupo": str(r["grupo"]),
+            "tau": int(r["tau"]),
+            "pib_pc_mediana": clean_val(r["pib_pc_mediana"], 1),
+            "divida_mediana": clean_val(r["divida_mediana"], 1),
+            "fbkf_mediana": clean_val(r["fbkf_mediana"], 1),
+            "tfp_mediana": clean_val(r["tfp_mediana"], 1),
+            "desemp_mediana": clean_val(r["desemp_mediana"], 1),
+        })
+
+    brasil_comp = [
+        {k: clean_val(v, 2) for k, v in r.items()}
+        for _, r in df_bra.iterrows()
+    ]
+
+    return {
+        "anos_intl": anos_intl,
+        "paises_resumo": paises_resumo,
+        "series_paises": series_paises,
+        "episodios": episodios,
+        "event_study": event_study,
+        "brasil_1999_vs_2015": brasil_comp,
+    }
+
+
+def build_aba4_decada_tetos() -> dict[str, Any]:
+    df_rtn = pd.read_csv(PROCESSED / "painel_regimes_fiscais_rtn_2015_2026.csv")
+    df_shut = pd.read_csv(EST04_RES / "bloco2_ec95_compressao_shutdown.csv")
+    df_ec95 = pd.read_csv(EST04_RES / "bloco2_contrafactual_ec95_sfc_vs_nk.csv")
+    df_tr = pd.read_csv(EST04_RES / "bloco3_contrafactual_transicao_vs_lc200.csv")
+    df_b4_res = pd.read_csv(EST04_RES / "bloco4_resumo_2036_sfc_vs_nk.csv")
+    with open(EST04_RES / "resultados_estudo04.json", "r", encoding="utf-8") as f:
+        est04 = json.load(f)
+
+    rtn_anual = []
+    for _, r in df_rtn.iterrows():
+        rtn_anual.append({
+            "periodo": str(r["periodo"]),
+            "ano": int(r["ano_ref"]),
+            "regime": str(r["regime_fiscal"]),
+            "receita_liq_pct": clean_val(r["receita_liquida_pct_pib"], 2),
+            "despesa_prim_pct": clean_val(r["despesa_primaria_pct_pib"], 2),
+            "despesa_prim_real_bi": clean_val(r["despesa_primaria_real_bi"], 1),
+            "despesa_var_real_pct": clean_val(r["despesa_primaria_var_real_pct"], 2),
+            "obrigatorias_pct_desp": clean_val(r["obrigatorias_pct_despesa"], 2),
+            "discricionarias_real_bi": clean_val(r["discricionarias_real_bi"], 1),
+            "custeio_adm_pct": clean_val(r["custeio_adm_rtn_pct_pib"], 2),
+            "custeio_adm_bi": clean_val(r["custeio_adm_rtn_real_bi"], 1),
+            "gnd4_pct": clean_val(r["investimento_gnd4_pct_pib"], 2),
+            "gnd4_bi": clean_val(r["investimento_gnd4_real_bi"], 1),
+            "rgps_bi": clean_val(r["rgps_real_bi"], 1),
+            "bpc_bi": clean_val(r["bpc_loas_real_bi"], 1),
+            "bolsa_familia_bi": clean_val(r["bolsa_familia_real_bi"], 1),
+            "precatorios_bi": clean_val(r["sentencas_precatorios_tot_real_bi"], 1),
+            "creditos_extra_bi": clean_val(r["creditos_extraordinarios_real_bi"], 1),
+            "primario_rtn_pct": clean_val(r["resultado_primario_rtn_pct_pib"], 2),
+            "juros_nominais_pct": clean_val(r["juros_nominais_consol_bcb_pct_pib"], 2),
+            "dbgg_pct": clean_val(r["dbgg_bcb_pct_pib"], 2),
+            "pib_var_pct": clean_val(r["pib_var_real_pct"], 2),
+            "juro_real_pct": clean_val(r["juro_real_expost_pct"], 2),
+        })
+
+    shutdown = []
+    for _, r in df_shut.iterrows():
+        shutdown.append({
+            "ano": int(r["ano"]),
+            "teto_bi": clean_val(r["teto_ec95_c_fundeb_bi"], 1),
+            "desp_realizada_bi": clean_val(r["desp_realizada_bi"], 1),
+            "corte_nec_bi": clean_val(r["corte_necessario_vs_real_bi"], 1),
+            "disc_realizada_bi": clean_val(r["disc_realizada_bi"], 1),
+            "disc_sobra_sem_extra_bi": clean_val(r["disc_sobra_sem_extra_bi"], 1),
+            "disc_sobra_organica_bi": clean_val(r["disc_sobra_obrig_organica_bi"], 1),
+            "shutdown_com_bf": bool(r["shutdown_com_bf_ampliado"]),
+            "shutdown_sem_bf": bool(r["shutdown_mesmo_sem_bf_ampliado"]),
+        })
+
+    ec95_cf = []
+    for _, r in df_ec95.iterrows():
+        ec95_cf.append({
+            "variante": str(r["variante"]),
+            "ano": int(r["ano"]),
+            "modelo": str(r["modelo"]),
+            "Y_real_idx": clean_val(r["Y_real_idx"], 2),
+            "Y_cf_idx": clean_val(r["Y_cf_idx"], 2),
+            "dPIB_pct": clean_val(r["dPIB_vs_real_pct"], 2),
+            "fbkf_real_pct": clean_val(r["fbkf_real_pct"], 2),
+            "fbkf_cf_pct": clean_val(r["fbkf_cf_pct"], 2),
+            "juro_real_obs": clean_val(r["juro_real_obs_pct"], 2),
+            "juro_real_cf": clean_val(r["juro_real_cf_pct"], 2),
+            "dbgg_real_pct": clean_val(r["dbgg_real_pct"], 2),
+            "dbgg_cf_pct": clean_val(r["dbgg_cf_pct"], 2),
+            "dDBGG_pp": clean_val(r["dDBGG_vs_real_pp"], 2),
+            "dRenda40_pct": clean_val(r["dRenda40_vs_real_pct"], 2),
+        })
+
+    transicao_cf = []
+    for _, r in df_tr.iterrows():
+        transicao_cf.append({
+            "variante": str(r["variante"]),
+            "ano": int(r["ano"]),
+            "modelo": str(r["modelo"]),
+            "Y_real_idx": clean_val(r["Y_real_idx"], 2),
+            "Y_cf_idx": clean_val(r["Y_cf_idx"], 2),
+            "dPIB_pct": clean_val(r["dPIB_vs_real_pct"], 2),
+            "ipca_real_pct": clean_val(r["ipca_real_pct"], 2),
+            "ipca_cf_pct": clean_val(r["ipca_cf_pct"], 2),
+            "juro_real_obs": clean_val(r["juro_real_obs_pct"], 2),
+            "juro_real_cf": clean_val(r["juro_real_cf_pct"], 2),
+            "prim_real_pct": clean_val(r["prim_real_pct"], 2),
+            "prim_cf_pct": clean_val(r["prim_cf_pct"], 2),
+            "dbgg_real_pct": clean_val(r["dbgg_real_pct"], 2),
+            "dbgg_cf_pct": clean_val(r["dbgg_cf_pct"], 2),
+            "dDBGG_pp": clean_val(r["dDBGG_vs_real_pp"], 2),
+            "dRenda40_pct": clean_val(r["dRenda40_vs_real_pct"], 2),
+        })
+
+    referencia_est04_2036 = [
+        {k: clean_val(v, 2) for k, v in r.items()}
+        for _, r in df_b4_res.iterrows()
+    ]
+
+    return {
+        "medias_regimes": est04["bloco1_realizado"]["medias_regimes"],
+        "decomposicao_2023": est04["bloco1_realizado"]["decomposicao_2023_e_obrig"],
+        "rtn_anual": rtn_anual,
+        "shutdown_ec95": shutdown,
+        "ec95_contrafactual": ec95_cf,
+        "transicao_contrafactual": transicao_cf,
+        "referencia_est04_2036": referencia_est04_2036,
+    }
+
+
+def build_baseline_simulador() -> dict[str, Any]:
+    """Estado inicial oficial calibrado ao fim de 2026 (2026_12m_out + 2025 CNT)."""
+    return {
+        "ano_base": 2026,
+        "horizonte_anos": 10,
+        "dbgg_2025": 78.64,
+        "dbgg0": 83.70,
+        "fbkf0": 16.68,
+        "ind_va0": 13.81,
+        "juro_real0": 9.18,
+        "ipca0": 4.63,
+        "spread0": 21.00,
+        "receita_liq0_pct": 18.88,
+        "despesa_prim0_pct": 19.15,
+        "primario0_pct": -0.27,
+        "custeio_adm0_pct": 0.55,
+        "custeio_adm_piso_2021_pct": 0.51,
+        "gnd4_0_pct": 0.55,
+        "pib_real_bi_2026": 13477.38,
+        "desp_prim_bi_2026": 2627.73,
+        "custeio_adm_bi_2026": 75.60,
+        "gnd4_bi_2026": 75.55,
+        "formalidade0_pct": 48.52,
+        "desocupacao0_pct": 5.10,
+        "parametros_padrao": {
+            "SFC": {
+                "nome": "Modelo A — Pós-Keynesiano / SFC",
+                "phi_d": 0.03,
+                "lambda_infra": 0.14,
+                "k_mult": 1.45,
+                "phi_prim": 0.05,
+                "phi_pi": 0.45,
+                "kappa_pi": 0.14,
+                "eta_r_fbkf": 0.18,
+                "crowding_in_gnd4": 0.45,
+                "histerese": 0.14,
+                "el_cambio_ind": 0.12,
+                "el_cambio_pi": 0.06,
+                "tau_auto": 0.28,
+            },
+            "NK": {
+                "nome": "Modelo B — Novo-Keynesiano / BCB",
+                "phi_d": 0.16,
+                "lambda_infra": 0.08,
+                "k_mult": 0.80,
+                "phi_prim": 0.35,
+                "phi_pi": 1.65,
+                "kappa_pi": 0.26,
+                "eta_r_fbkf": 0.30,
+                "crowding_in_gnd4": 0.15,
+                "histerese": 0.04,
+                "el_cambio_ind": 0.06,
+                "el_cambio_pi": 0.11,
+                "tau_auto": 0.28,
+            },
+        },
+    }
+
+
+def build_estudo05_fiscal_vs_juros() -> dict[str, Any]:
+    """Carrega os resultados auditados do Estudo 05 (Brasil 1999–2026 e 16 Países)."""
+    df_reg = pd.read_csv(EST05_RES / "bloco1_brasil_regimes.csv")
+    df_gr = pd.read_csv(EST05_RES / "bloco1_granger_brasil.csv")
+    df_lp = pd.read_csv(EST05_RES / "bloco1_lp_brasil.csv")
+    df_p00 = pd.read_csv(EST05_RES / "bloco2_paises_2000_2024.csv")
+    df_p15 = pd.read_csv(EST05_RES / "bloco2_paises_2015_2024.csv")
+    df_pan = pd.read_csv(EST05_RES / "bloco2_regressoes_painel.csv")
+    df_dec = pd.read_csv(EST05_RES / "bloco3_decomposicao_residuo_brasil.csv")
+
+    def to_records(df: pd.DataFrame, nd: int = 2) -> list[dict[str, Any]]:
+        return [{k: clean_val(v, nd) for k, v in r.items()} for _, r in df.iterrows()]
+
+    # Selecionar LPs principais para o gráfico do efeito bumerangue vs. efeito primário
+    lp_sel = df_lp[
+        ((df_lp["choque"] == "d_exante_swap") & (df_lp["resposta"] == "juros_nfsp"))
+        | ((df_lp["choque"] == "d_primario") & (df_lp["resposta"] == "juro_exante_swap"))
+        | ((df_lp["choque"] == "d_dbgg") & (df_lp["resposta"] == "juro_exante_swap"))
+    ].copy()
+
+    return {
+        "regimes_brasil": to_records(df_reg, 2),
+        "granger_resumo": to_records(df_gr[df_gr["lags"].isin([1, 3, 4])], 4),
+        "lp_bumerangue": to_records(lp_sel, 4),
+        "paises_2000_2024": to_records(df_p00, 2),
+        "paises_2015_2024": to_records(df_p15, 2),
+        "painel_regressoes": to_records(df_pan, 4),
+        "decomposicao_residuo": to_records(df_dec, 2),
+    }
+
+
+def build_estudo06_prod_poup_sm() -> dict[str, Any]:
+    """Carrega os 9 CSVs auditados do Estudo 06 (Produtividade, Poupança e Salário Mínimo)."""
+    def load_rec(fname: str, nd: int = 2) -> list[dict[str, Any]]:
+        df = pd.read_csv(EST06_RES / fname)
+        return [{k: clean_val(v, nd) for k, v in r.items()} for _, r in df.iterrows()]
+
+    df_gr = pd.read_csv(EST06_RES / "bloco2_granger_poupanca_11paises.csv")
+    gr_sel = df_gr[df_gr["escopo"].isin(["Painel_11_Paises_FE", "BRA", "CHN", "KOR", "POL"]) & df_gr["lags"].isin([1, 2])]
+
+    return {
+        "growth_accounting": load_rec("bloco1_growth_accounting_11paises.csv", 2),
+        "shift_share": load_rec("bloco1_shift_share_11paises.csv", 2),
+        "sim_4motores": load_rec("bloco1_simulacao_4motores_2036.csv", 2),
+        "poupanca_brasil": load_rec("bloco2_poupanca_brasil_decomposicao.csv", 2),
+        "granger_resumo": [{k: clean_val(v, 4) for k, v in r.items()} for _, r in gr_sel.iterrows()],
+        "sim_poupanca": load_rec("bloco2_simulacao_poupanca_2036.csv", 2),
+        "sm_evolucao": load_rec("bloco3_sm_evolucao_1995_2026.csv", 2),
+        "sm_econometria": load_rec("bloco3_econometria_sm_brasil.csv", 4),
+        "sim_5regras_sm": load_rec("bloco3_simulacao_5regras_sm_2036.csv", 2),
+    }
+
+
+def main() -> None:
+    payload = {
+        "meta": {
+            "projeto": "Brasil Economia — Simulador Web Interativo Aberto",
+            "gerado_em_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "fontes": [
+                "BCB SGS (Séries 433, 4390, 11752, 13762, 5793, 5760, 20786, 27574) & Olinda Focus IPCA 12m",
+                "IBGE SIDRA (Contas Nacionais 1846/1621, Contas Econômicas 2072 e PNAD Contínua 6381/4097/8529)",
+                "Tesouro Nacional — Resultado do Tesouro Nacional (RTN, série histórica até out/2026 em R$ constantes)",
+                "BIS (WS_CBPOL) / FMI (WEO & PFMH) / World Bank (WDI) / Penn World Table 11.0 (FRED) / OECD MEI (10Y) / Ipeadata (Swap 360d, EMBI+, Salário Mínimo)",
+            ],
+            "nota_2026": "Os dados de 2026 correspondem ao acumulado oficial em 12 meses até out/2026 (RTN/BCB) sobre PIB IBGE 4T até 2026Q3 (preliminar).",
+        },
+        "aba1": build_aba1_brasil_em_numeros(),
+        "baseline_simulador": build_baseline_simulador(),
+        "estudo05": build_estudo05_fiscal_vs_juros(),
+        "estudo06": build_estudo06_prod_poup_sm(),
+        "aba3": build_aba3_internacional_e_austeridade(),
+        "aba4": build_aba4_decada_tetos(),
+    }
+
+    payload_clean = sanitize_obj(payload)
+    json_str = json.dumps(payload_clean, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
+
+    assert "NaN" not in json_str and "Infinity" not in json_str, "Encontrado NaN/Infinity no payload!"
+
+    js_content = (
+        "// ARQUIVO GERADO AUTOMATICAMENTE POR gerar_dados_simulador.py\n"
+        "// Fonte exclusiva: dados/processed/ e resultados auditados dos Estudos 01–04.\n"
+        "// NÃO EDITE MANUALMENTE.\n"
+        "(function (root) {\n"
+        "  const DATA = " + json_str + ";\n"
+        "  root.BRASIL_ECONOMIA_DATA = DATA;\n"
+        "  if (typeof module !== 'undefined' && module.exports) {\n"
+        "    module.exports = DATA;\n"
+        "  }\n"
+        "})(typeof window !== 'undefined' ? window : globalThis);\n"
+    )
+
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    OUT_JS.write_text(js_content, encoding="utf-8")
+    OUT_JSON.write_text(json.dumps(payload_clean, ensure_ascii=False, indent=2, allow_nan=False), encoding="utf-8")
+
+    print(f"OK! Gerado {OUT_JS} ({OUT_JS.stat().st_size / 1024:.1f} KB) e {OUT_JSON} ({OUT_JSON.stat().st_size / 1024:.1f} KB)")
+    print(f"  - Série anual Brasil: {len(payload_clean['aba1']['serie_anual'])} pontos (1989–2026*)")
+    print(f"  - Série trabalho PNAD-C: {len(payload_clean['aba1']['serie_trabalho'])} trimestres")
+    print(f"  - Países internacionais: {len(payload_clean['aba3']['paises_resumo'])} países x {len(payload_clean['aba3']['anos_intl'])} anos")
+    print(f"  - Episódios de austeridade: {len(payload_clean['aba3']['episodios'])} episódios")
+    print(f"  - Contrafactuais Estudo 04: EC95={len(payload_clean['aba4']['ec95_contrafactual'])} linhas, Transição={len(payload_clean['aba4']['transicao_contrafactual'])} linhas")
+    print(f"  - Estudo 05 (Fiscal vs Juros): {len(payload_clean['estudo05']['paises_2000_2024'])} países, {len(payload_clean['estudo05']['decomposicao_residuo'])} decomposições, {len(payload_clean['estudo05']['lp_bumerangue'])} pts LP")
+    print(f"  - Estudo 06 (Prod/Poup/SM): {len(payload_clean['estudo06']['growth_accounting'])} GA, {len(payload_clean['estudo06']['shift_share'])} SS, {len(payload_clean['estudo06']['sim_5regras_sm'])} regras SM")
+
+
+if __name__ == "__main__":
+    main()

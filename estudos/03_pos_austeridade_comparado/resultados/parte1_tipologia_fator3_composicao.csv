@@ -1,0 +1,4 @@
+tipo_ajuste,n,episodios,mediana_pib_dur,mediana_pib_pos_pc,mediana_pib_pc_2019,mediana_d_divida_pc,mediana_tfp_2019
+Baseado em Gasto,6,"SWE_1993_1998, CAN_1994_1999, IRL_1987_1990, EST_2009_2011, GBR_2010_2016, ARG_2018_2019",1.77,3.19,126.21,-6.15,108.25
+Baseado em Receita,5,"LVA_2009_2012, PRT_2011_2014, GRC_2010_2018, BRA_1999_2002, BRA_2015_2019",-1.5,2.52,109.5,18.6,94.8
+Misto / Incompleto,2,"ITA_2011_2019, ARG_1998_2001",-1.12,3.14,110.08,18.6,98.46

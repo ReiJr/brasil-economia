@@ -1,0 +1,1840 @@
+{
+  "auditoria_series_fase2": [
+    {
+      "fonte": "IBGE SIDRA",
+      "codigo": "4092",
+      "nome": "PNAD-C Força de trabalho e ocupação",
+      "n_trimestres": 59,
+      "inicio": "2012Q1",
+      "fim": "2026Q3"
+    },
+    {
+      "fonte": "IBGE SIDRA",
+      "codigo": "4097",
+      "nome": "PNAD-C Posição na ocupação e categoria",
+      "n_trimestres": 59,
+      "inicio": "2012Q1",
+      "fim": "2026Q3"
+    },
+    {
+      "fonte": "IBGE SIDRA",
+      "codigo": "8529",
+      "nome": "PNAD-C Taxa de informalidade oficial",
+      "n_trimestres": 44,
+      "inicio": "2015Q4",
+      "fim": "2026Q3"
+    },
+    {
+      "fonte": "BCB SGS",
+      "codigo": "5793",
+      "nome": "NFSP Primário 12m (% PIB)",
+      "frequencia": "mensal",
+      "n_validos": 288,
+      "n_nulos": 0,
+      "inicio": "2002-11",
+      "fim": "2026-10",
+      "minimo": -4.08,
+      "maximo": 9.24,
+      "n_lacunas": 0
+    },
+    {
+      "fonte": "BCB SGS",
+      "codigo": "5760",
+      "nome": "NFSP Juros Nominais 12m (% PIB)",
+      "frequencia": "mensal",
+      "n_validos": 288,
+      "n_nulos": 0,
+      "inicio": "2002-11",
+      "fim": "2026-10",
+      "minimo": 3.4,
+      "maximo": 9.47,
+      "n_lacunas": 0
+    },
+    {
+      "fonte": "BCB SGS",
+      "codigo": "5727",
+      "nome": "NFSP Nominal 12m (% PIB)",
+      "frequencia": "mensal",
+      "n_validos": 288,
+      "n_nulos": 0,
+      "inicio": "2002-11",
+      "fim": "2026-10",
+      "minimo": 1.32,
+      "maximo": 13.48,
+      "n_lacunas": 0
+    },
+    {
+      "fonte": "BCB SGS",
+      "codigo": "4513",
+      "nome": "DLSP (% PIB)",
+      "frequencia": "mensal",
+      "n_validos": 299,
+      "n_nulos": 0,
+      "inicio": "2001-12",
+      "fim": "2026-10",
+      "minimo": 30.01,
+      "maximo": 70.0,
+      "n_lacunas": 0
+    },
+    {
+      "fonte": "BCB SGS",
+      "codigo": "20622",
+      "nome": "Crédito Total (% PIB)",
+      "frequencia": "mensal",
+      "n_validos": 238,
+      "n_nulos": 0,
+      "inicio": "2007-01",
+      "fim": "2026-10",
+      "minimo": 30.33,
+      "maximo": 56.03,
+      "n_lacunas": 0
+    },
+    {
+      "fonte": "BCB SGS",
+      "codigo": "20625",
+      "nome": "Crédito Livre (% PIB)",
+      "frequencia": "mensal",
+      "n_validos": 236,
+      "n_nulos": 0,
+      "inicio": "2007-03",
+      "fim": "2026-10",
+      "minimo": 19.72,
+      "maximo": 32.17,
+      "n_lacunas": 0
+    },
+    {
+      "fonte": "BCB SGS",
+      "codigo": "20628",
+      "nome": "Crédito Direcionado (% PIB)",
+      "frequencia": "mensal",
+      "n_validos": 236,
+      "n_nulos": 0,
+      "inicio": "2007-03",
+      "fim": "2026-10",
+      "minimo": 10.88,
+      "maximo": 26.46,
+      "n_lacunas": 0
+    },
+    {
+      "fonte": "BCB SGS",
+      "codigo": "20714",
+      "nome": "Taxa média juros crédito (% a.a.)",
+      "frequencia": "mensal",
+      "n_validos": 188,
+      "n_nulos": 0,
+      "inicio": "2011-03",
+      "fim": "2026-10",
+      "minimo": 17.91,
+      "maximo": 33.36,
+      "n_lacunas": 0
+    },
+    {
+      "fonte": "BCB SGS",
+      "codigo": "20783",
+      "nome": "Spread médio crédito (p.p.)",
+      "frequencia": "mensal",
+      "n_validos": 188,
+      "n_nulos": 0,
+      "inicio": "2011-03",
+      "fim": "2026-10",
+      "minimo": 13.28,
+      "maximo": 23.62,
+      "n_lacunas": 0
+    },
+    {
+      "fonte": "BCB SGS",
+      "codigo": "27574",
+      "nome": "IC-Br Geral (R$)",
+      "frequencia": "mensal",
+      "n_validos": 347,
+      "n_nulos": 0,
+      "inicio": "1998-01",
+      "fim": "2026-11",
+      "minimo": 34.84,
+      "maximo": 482.57,
+      "n_lacunas": 0
+    },
+    {
+      "fonte": "BCB SGS",
+      "codigo": "29042",
+      "nome": "IC-Br Geral (US$)",
+      "frequencia": "mensal",
+      "n_validos": 347,
+      "n_nulos": 0,
+      "inicio": "1998-01",
+      "fim": "2026-11",
+      "minimo": 55.4,
+      "maximo": 207.7,
+      "n_lacunas": 0
+    },
+    {
+      "fonte": "BCB SGS",
+      "codigo": "27575",
+      "nome": "IC-Br Agropecuária (R$)",
+      "frequencia": "mensal",
+      "n_validos": 347,
+      "n_nulos": 0,
+      "inicio": "1998-01",
+      "fim": "2026-11",
+      "minimo": 41.03,
+      "maximo": 537.72,
+      "n_lacunas": 0
+    },
+    {
+      "fonte": "BCB SGS",
+      "codigo": "27576",
+      "nome": "IC-Br Metal (R$)",
+      "frequencia": "mensal",
+      "n_validos": 347,
+      "n_nulos": 0,
+      "inicio": "1998-01",
+      "fim": "2026-11",
+      "minimo": 28.44,
+      "maximo": 772.65,
+      "n_lacunas": 0
+    },
+    {
+      "fonte": "BCB SGS",
+      "codigo": "27577",
+      "nome": "IC-Br Energia (R$)",
+      "frequencia": "mensal",
+      "n_validos": 347,
+      "n_nulos": 0,
+      "inicio": "1998-01",
+      "fim": "2026-11",
+      "minimo": 16.76,
+      "maximo": 330.55,
+      "n_lacunas": 0
+    },
+    {
+      "fonte": "BCB SGS",
+      "codigo": "23079",
+      "nome": "Transações Correntes 12m (% PIB)",
+      "frequencia": "mensal",
+      "n_validos": 382,
+      "n_nulos": 0,
+      "inicio": "1995-01",
+      "fim": "2026-10",
+      "minimo": -4.94,
+      "maximo": 1.6,
+      "n_lacunas": 0
+    },
+    {
+      "fonte": "BCB SGS",
+      "codigo": "23080",
+      "nome": "IDP 12m (% PIB)",
+      "frequencia": "mensal",
+      "n_validos": 382,
+      "n_nulos": 0,
+      "inicio": "1995-01",
+      "fim": "2026-10",
+      "minimo": 0.0,
+      "maximo": 5.09,
+      "n_lacunas": 0
+    },
+    {
+      "fonte": "Ipeadata OData v4",
+      "codigo": "FUNCEX12_TTR12",
+      "nome": "Termos de Troca (Funcex, 2018=100)",
+      "frequencia": "mensal",
+      "n_validos_total": 585,
+      "n_nulos": 0,
+      "inicio_total": "1978-01-01",
+      "fim_total": "2026-09-01",
+      "n_meses_1989_atual": 453,
+      "minimo_1989_atual": 62.4,
+      "maximo_1989_atual": 122.43
+    },
+    {
+      "fonte": "Ipeadata OData v4",
+      "codigo": "JPM366_EMBI366",
+      "nome": "EMBI+ Risco-Brasil (bps)",
+      "frequencia": "diaria->mensal",
+      "n_validos_total": 7756,
+      "n_nulos": 2370,
+      "inicio_total": "1994-04-29",
+      "fim_total": "2024-07-30",
+      "n_meses_1989_atual": 364,
+      "minimo_1989_atual": 146.2727,
+      "maximo_1989_atual": 2034.2174
+    },
+    {
+      "fonte": "FRED",
+      "codigo": "FEDFUNDS",
+      "nome": "US Fed Funds Rate (% a.a.)",
+      "frequencia": "mensal",
+      "n_validos_total": 869,
+      "n_nulos": 0,
+      "inicio_total": "1954-07-01",
+      "fim_total": "2026-11-01",
+      "n_periodos_1989_atual": 455,
+      "minimo_1989_atual": 0.05,
+      "maximo_1989_atual": 9.85
+    },
+    {
+      "fonte": "FRED",
+      "codigo": "DGS10",
+      "nome": "US Treasury 10Y (% a.a.)",
+      "frequencia": "diaria->mensal",
+      "n_validos_total": 16220,
+      "n_nulos": 723,
+      "inicio_total": "1962-01-02",
+      "fim_total": "2026-12-10",
+      "n_periodos_1989_atual": 456,
+      "minimo_1989_atual": 0.6236,
+      "maximo_1989_atual": 9.3577
+    },
+    {
+      "fonte": "Tesouro Nacional (RTN - CKAN)",
+      "mensal_fiscal_1_1": {
+        "inicio": "1997-01",
+        "fim": "2026-10",
+        "n_meses": 358
+      },
+      "mensal_investimento_1_3": {
+        "inicio": "2008-01",
+        "fim": "2026-10",
+        "n_meses": 226
+      },
+      "anual_fiscal_2_2A": {
+        "inicio": 1997,
+        "fim": 2025,
+        "n_anos": 29
+      },
+      "anual_investimento_2_3A": {
+        "inicio": 2008,
+        "fim": 2025,
+        "n_anos": 18
+      }
+    },
+    {
+      "fonte": "World Bank WDI",
+      "codigo": "NY.GDP.PCAP.PP.KD",
+      "nome": "pib_per_capita_ppc_const",
+      "n_validos": 252,
+      "inicio": 1990,
+      "fim": 2025
+    },
+    {
+      "fonte": "World Bank WDI",
+      "codigo": "NE.GDI.FTOT.ZS",
+      "nome": "fbkf_pct_pib_wdi",
+      "n_validos": 251,
+      "inicio": 1989,
+      "fim": 2025
+    },
+    {
+      "fonte": "World Bank WDI",
+      "codigo": "NV.IND.MANF.ZS",
+      "nome": "industria_transf_pct_pib_wdi",
+      "n_validos": 226,
+      "inicio": 1989,
+      "fim": 2025
+    },
+    {
+      "fonte": "World Bank WDI",
+      "codigo": "TX.VAL.MANF.ZS.UN",
+      "nome": "exp_manufaturados_pct_merc",
+      "n_validos": 252,
+      "inicio": 1989,
+      "fim": 2025
+    },
+    {
+      "fonte": "World Bank WDI",
+      "codigo": "TX.VAL.TECH.MF.ZS",
+      "nome": "exp_alta_tec_pct_manuf",
+      "n_validos": 125,
+      "inicio": 2007,
+      "fim": 2024
+    },
+    {
+      "fonte": "World Bank WDI",
+      "codigo": "NY.GNS.ICTR.ZS",
+      "nome": "poupanca_bruta_pct_pib",
+      "n_validos": 251,
+      "inicio": 1989,
+      "fim": 2025
+    },
+    {
+      "fonte": "World Bank WDI",
+      "codigo": "SL.GDP.PCAP.EM.KD",
+      "nome": "pib_por_ocupado_ppc_const",
+      "n_validos": 245,
+      "inicio": 1991,
+      "fim": 2025
+    },
+    {
+      "fonte": "World Bank WDI",
+      "codigo": "NE.TRD.GNFS.ZS",
+      "nome": "abertura_comercial_pct_pib",
+      "n_validos": 252,
+      "inicio": 1989,
+      "fim": 2025
+    },
+    {
+      "fonte": "World Bank WDI",
+      "codigo": "GB.XPD.RSDV.GD.ZS",
+      "nome": "gasto_pd_pct_pib",
+      "n_validos": 181,
+      "inicio": 1996,
+      "fim": 2024
+    },
+    {
+      "fonte": "FRED",
+      "codigo": "RTFPNABRA632NRUG",
+      "nome": "PWT TFP (BRA)",
+      "frequencia": "anual",
+      "n_validos_total": 70,
+      "n_nulos": 0,
+      "inicio_total": "1954-01-01",
+      "fim_total": "2023-01-01",
+      "n_periodos_1989_atual": 35,
+      "minimo_1989_atual": 0.9698,
+      "maximo_1989_atual": 1.3841
+    },
+    {
+      "fonte": "FRED",
+      "codigo": "RTFPNAKRA632NRUG",
+      "nome": "PWT TFP (KOR)",
+      "frequencia": "anual",
+      "n_validos_total": 67,
+      "n_nulos": 0,
+      "inicio_total": "1957-01-01",
+      "fim_total": "2023-01-01",
+      "n_periodos_1989_atual": 35,
+      "minimo_1989_atual": 0.6962,
+      "maximo_1989_atual": 1.0
+    },
+    {
+      "fonte": "FRED",
+      "codigo": "RTFPNACNA632NRUG",
+      "nome": "PWT TFP (CHN)",
+      "frequencia": "anual",
+      "n_validos_total": 68,
+      "n_nulos": 0,
+      "inicio_total": "1956-01-01",
+      "fim_total": "2023-01-01",
+      "n_periodos_1989_atual": 35,
+      "minimo_1989_atual": 0.3519,
+      "maximo_1989_atual": 1.0137
+    },
+    {
+      "fonte": "FRED",
+      "codigo": "RTFPNAPLA632NRUG",
+      "nome": "PWT TFP (POL)",
+      "frequencia": "anual",
+      "n_validos_total": 50,
+      "n_nulos": 0,
+      "inicio_total": "1974-01-01",
+      "fim_total": "2023-01-01",
+      "n_periodos_1989_atual": 35,
+      "minimo_1989_atual": 0.6823,
+      "maximo_1989_atual": 1.0368
+    },
+    {
+      "fonte": "FRED",
+      "codigo": "RTFPNACLA632NRUG",
+      "nome": "PWT TFP (CHL)",
+      "frequencia": "anual",
+      "n_validos_total": 69,
+      "n_nulos": 0,
+      "inicio_total": "1955-01-01",
+      "fim_total": "2023-01-01",
+      "n_periodos_1989_atual": 35,
+      "minimo_1989_atual": 0.8972,
+      "maximo_1989_atual": 1.1176
+    },
+    {
+      "fonte": "FRED",
+      "codigo": "RTFPNAMXA632NRUG",
+      "nome": "PWT TFP (MEX)",
+      "frequencia": "anual",
+      "n_validos_total": 70,
+      "n_nulos": 0,
+      "inicio_total": "1954-01-01",
+      "fim_total": "2023-01-01",
+      "n_periodos_1989_atual": 35,
+      "minimo_1989_atual": 0.9771,
+      "maximo_1989_atual": 1.2909
+    },
+    {
+      "fonte": "FRED",
+      "codigo": "RTFPNAUSA632NRUG",
+      "nome": "PWT TFP (USA)",
+      "frequencia": "anual",
+      "n_validos_total": 70,
+      "n_nulos": 0,
+      "inicio_total": "1954-01-01",
+      "fim_total": "2023-01-01",
+      "n_periodos_1989_atual": 35,
+      "minimo_1989_atual": 0.8056,
+      "maximo_1989_atual": 1.0
+    }
+  ],
+  "validacoes_cruzadas_fase2": {
+    "nfsp_identidade_nominal_eq_primario_mais_juros": {
+      "n_meses_comuns": 288,
+      "diff_max_abs_pp": 0.01
+    },
+    "credito_total_eq_livre_mais_direcionado": {
+      "n_meses_comuns": 236,
+      "diff_max_abs_pp": 0.01
+    },
+    "rtn_investimento_4tri_Q4_vs_aba_2_3A_oficial": {
+      "n_anos_comuns": 18,
+      "periodo": "2008–2025",
+      "diff_max_abs_pp": 0.004
+    },
+    "ibge_4092_ocupados_vs_4097_total": {
+      "n_trimestres_comuns": 59,
+      "diff_max_abs_mil": 0.0
+    },
+    "brasil_ibge1846_vs_wdi_fbkf_pct_pib": {
+      "n_anos_comuns": 30,
+      "diff_media_abs_pp": 0.0054,
+      "diff_max_abs_pp": 0.16
+    },
+    "brasil_ibge1846_vs_wdi_industria_pct_pib": {
+      "n_anos_comuns": 30,
+      "diff_media_abs_pp": 0.0034,
+      "diff_max_abs_pp": 0.1005
+    }
+  },
+  "paineis_gerados_fase2": {
+    "painel_trabalho_estrutural_ibge.csv": {
+      "n_linhas": 59,
+      "n_colunas": 29,
+      "inicio": "2012Q1",
+      "fim": "2026Q3"
+    },
+    "painel_trimestral_expandido.csv": {
+      "n_linhas": 123,
+      "n_colunas": 71,
+      "inicio": "1996Q1",
+      "fim": "2026Q3"
+    },
+    "painel_anual_expandido.csv": {
+      "n_linhas": 37,
+      "n_colunas": 62,
+      "inicio": "1989",
+      "fim": "2025"
+    },
+    "painel_internacional_wdi_pwt.csv": {
+      "n_linhas": 259,
+      "n_colunas": 14,
+      "paises": 7,
+      "inicio": 1989,
+      "fim": 2025
+    }
+  },
+  "panoramica_fiscal_credito_externo_por_periodo": [
+    {
+      "periodo": "1997–2002",
+      "rtn_receita_liq_pct_pib": {
+        "media": 16.34,
+        "n": 6
+      },
+      "rtn_despesa_prim_pct_pib": {
+        "media": 14.95,
+        "n": 6
+      },
+      "rtn_resultado_prim_pct_pib": {
+        "media": 1.39,
+        "n": 6
+      },
+      "rtn_investimento_pub_pct_pib": {
+        "media": null,
+        "n": 0
+      },
+      "resultado_primario_conv_dez_pct_pib": {
+        "media": 3.19,
+        "n": 1
+      },
+      "nfsp_juros_dez_pct_pib": {
+        "media": 7.61,
+        "n": 1
+      },
+      "dlsp_dez_pct_pib": {
+        "media": 55.71,
+        "n": 2
+      },
+      "credito_total_dez_pct_pib": {
+        "media": null,
+        "n": 0
+      },
+      "credito_livre_dez_pct_pib": {
+        "media": null,
+        "n": 0
+      },
+      "credito_direcionado_dez_pct_pib": {
+        "media": null,
+        "n": 0
+      },
+      "spread_credito_media_pp": {
+        "media": null,
+        "n": 0
+      },
+      "termos_de_troca_media": {
+        "media": 89.9,
+        "n": 6
+      },
+      "embi_brasil_media_bps": {
+        "media": 876.65,
+        "n": 6
+      },
+      "transacoes_correntes_dez_pct_pib": {
+        "media": -3.75,
+        "n": 6
+      },
+      "idp_dez_pct_pib": {
+        "media": 3.78,
+        "n": 6
+      },
+      "fed_funds_media_pct": {
+        "media": 4.6,
+        "n": 6
+      }
+    },
+    {
+      "periodo": "2003–2010",
+      "rtn_receita_liq_pct_pib": {
+        "media": 18.72,
+        "n": 8
+      },
+      "rtn_despesa_prim_pct_pib": {
+        "media": 16.61,
+        "n": 8
+      },
+      "rtn_resultado_prim_pct_pib": {
+        "media": 2.11,
+        "n": 8
+      },
+      "rtn_investimento_pub_pct_pib": {
+        "media": 1.03,
+        "n": 3
+      },
+      "resultado_primario_conv_dez_pct_pib": {
+        "media": 3.12,
+        "n": 8
+      },
+      "nfsp_juros_dez_pct_pib": {
+        "media": 6.3,
+        "n": 8
+      },
+      "dlsp_dez_pct_pib": {
+        "media": 44.98,
+        "n": 8
+      },
+      "credito_total_dez_pct_pib": {
+        "media": 40.27,
+        "n": 4
+      },
+      "credito_livre_dez_pct_pib": {
+        "media": 26.03,
+        "n": 4
+      },
+      "credito_direcionado_dez_pct_pib": {
+        "media": 14.24,
+        "n": 4
+      },
+      "spread_credito_media_pp": {
+        "media": null,
+        "n": 0
+      },
+      "termos_de_troca_media": {
+        "media": 93.54,
+        "n": 8
+      },
+      "embi_brasil_media_bps": {
+        "media": 375.75,
+        "n": 8
+      },
+      "transacoes_correntes_dez_pct_pib": {
+        "media": -0.49,
+        "n": 8
+      },
+      "idp_dez_pct_pib": {
+        "media": 2.48,
+        "n": 8
+      },
+      "fed_funds_media_pct": {
+        "media": 2.24,
+        "n": 8
+      }
+    },
+    {
+      "periodo": "2011–2014",
+      "rtn_receita_liq_pct_pib": {
+        "media": 18.49,
+        "n": 4
+      },
+      "rtn_despesa_prim_pct_pib": {
+        "media": 17.29,
+        "n": 4
+      },
+      "rtn_resultado_prim_pct_pib": {
+        "media": 1.2,
+        "n": 4
+      },
+      "rtn_investimento_pub_pct_pib": {
+        "media": 1.24,
+        "n": 4
+      },
+      "resultado_primario_conv_dez_pct_pib": {
+        "media": 1.57,
+        "n": 4
+      },
+      "nfsp_juros_dez_pct_pib": {
+        "media": 4.98,
+        "n": 4
+      },
+      "dlsp_dez_pct_pib": {
+        "media": 32.44,
+        "n": 4
+      },
+      "credito_total_dez_pct_pib": {
+        "media": 49.68,
+        "n": 4
+      },
+      "credito_livre_dez_pct_pib": {
+        "media": 28.16,
+        "n": 4
+      },
+      "credito_direcionado_dez_pct_pib": {
+        "media": 21.52,
+        "n": 4
+      },
+      "spread_credito_media_pp": {
+        "media": 15.8,
+        "n": 4
+      },
+      "termos_de_troca_media": {
+        "media": 111.81,
+        "n": 4
+      },
+      "embi_brasil_media_bps": {
+        "media": 203.23,
+        "n": 4
+      },
+      "transacoes_correntes_dez_pct_pib": {
+        "media": -3.76,
+        "n": 4
+      },
+      "idp_dez_pct_pib": {
+        "media": 3.57,
+        "n": 4
+      },
+      "fed_funds_media_pct": {
+        "media": 0.11,
+        "n": 4
+      }
+    },
+    {
+      "periodo": "2015–2016",
+      "rtn_receita_liq_pct_pib": {
+        "media": 17.4,
+        "n": 2
+      },
+      "rtn_despesa_prim_pct_pib": {
+        "media": 19.69,
+        "n": 2
+      },
+      "rtn_resultado_prim_pct_pib": {
+        "media": -2.29,
+        "n": 2
+      },
+      "rtn_investimento_pub_pct_pib": {
+        "media": 0.98,
+        "n": 2
+      },
+      "resultado_primario_conv_dez_pct_pib": {
+        "media": -2.17,
+        "n": 2
+      },
+      "nfsp_juros_dez_pct_pib": {
+        "media": 7.43,
+        "n": 2
+      },
+      "dlsp_dez_pct_pib": {
+        "media": 40.89,
+        "n": 2
+      },
+      "credito_total_dez_pct_pib": {
+        "media": 51.78,
+        "n": 2
+      },
+      "credito_livre_dez_pct_pib": {
+        "media": 26.16,
+        "n": 2
+      },
+      "credito_direcionado_dez_pct_pib": {
+        "media": 25.62,
+        "n": 2
+      },
+      "spread_credito_media_pp": {
+        "media": 19.84,
+        "n": 2
+      },
+      "termos_de_troca_media": {
+        "media": 94.67,
+        "n": 2
+      },
+      "embi_brasil_media_bps": {
+        "media": 364.34,
+        "n": 2
+      },
+      "transacoes_correntes_dez_pct_pib": {
+        "media": -2.61,
+        "n": 2
+      },
+      "idp_dez_pct_pib": {
+        "media": 3.87,
+        "n": 2
+      },
+      "fed_funds_media_pct": {
+        "media": 0.26,
+        "n": 2
+      }
+    },
+    {
+      "periodo": "2017–2019",
+      "rtn_receita_liq_pct_pib": {
+        "media": 17.79,
+        "n": 3
+      },
+      "rtn_despesa_prim_pct_pib": {
+        "media": 19.42,
+        "n": 3
+      },
+      "rtn_resultado_prim_pct_pib": {
+        "media": -1.63,
+        "n": 3
+      },
+      "rtn_investimento_pub_pct_pib": {
+        "media": 0.74,
+        "n": 3
+      },
+      "resultado_primario_conv_dez_pct_pib": {
+        "media": -1.36,
+        "n": 3
+      },
+      "nfsp_juros_dez_pct_pib": {
+        "media": 5.49,
+        "n": 3
+      },
+      "dlsp_dez_pct_pib": {
+        "media": 52.95,
+        "n": 3
+      },
+      "credito_total_dez_pct_pib": {
+        "media": 46.92,
+        "n": 3
+      },
+      "credito_livre_dez_pct_pib": {
+        "media": 25.52,
+        "n": 3
+      },
+      "credito_direcionado_dez_pct_pib": {
+        "media": 21.4,
+        "n": 3
+      },
+      "spread_credito_media_pp": {
+        "media": 19.45,
+        "n": 3
+      },
+      "termos_de_troca_media": {
+        "media": 100.47,
+        "n": 3
+      },
+      "embi_brasil_media_bps": {
+        "media": 260.5,
+        "n": 3
+      },
+      "transacoes_correntes_dez_pct_pib": {
+        "media": -2.48,
+        "n": 3
+      },
+      "idp_dez_pct_pib": {
+        "media": 3.7,
+        "n": 3
+      },
+      "fed_funds_media_pct": {
+        "media": 1.66,
+        "n": 3
+      }
+    },
+    {
+      "periodo": "2020–2025",
+      "rtn_receita_liq_pct_pib": {
+        "media": 17.63,
+        "n": 6
+      },
+      "rtn_despesa_prim_pct_pib": {
+        "media": 19.74,
+        "n": 6
+      },
+      "rtn_resultado_prim_pct_pib": {
+        "media": -2.11,
+        "n": 6
+      },
+      "rtn_investimento_pub_pct_pib": {
+        "media": 0.76,
+        "n": 6
+      },
+      "resultado_primario_conv_dez_pct_pib": {
+        "media": -1.73,
+        "n": 6
+      },
+      "nfsp_juros_dez_pct_pib": {
+        "media": 6.24,
+        "n": 6
+      },
+      "dlsp_dez_pct_pib": {
+        "media": 59.93,
+        "n": 6
+      },
+      "credito_total_dez_pct_pib": {
+        "media": 53.67,
+        "n": 6
+      },
+      "credito_livre_dez_pct_pib": {
+        "media": 31.42,
+        "n": 6
+      },
+      "credito_direcionado_dez_pct_pib": {
+        "media": 22.25,
+        "n": 6
+      },
+      "spread_credito_media_pp": {
+        "media": 18.03,
+        "n": 6
+      },
+      "termos_de_troca_media": {
+        "media": 109.47,
+        "n": 6
+      },
+      "embi_brasil_media_bps": {
+        "media": 273.37,
+        "n": 5
+      },
+      "transacoes_correntes_dez_pct_pib": {
+        "media": -2.22,
+        "n": 6
+      },
+      "idp_dez_pct_pib": {
+        "media": 3.22,
+        "n": 6
+      },
+      "fed_funds_media_pct": {
+        "media": 2.75,
+        "n": 6
+      }
+    }
+  ],
+  "marcos_trabalho_estrutural": {
+    "2012": {
+      "taxa_desocupacao_tri_pct": 7.39,
+      "assalariados_formais_pct": 51.21,
+      "privado_com_carteira_pct": 39.24,
+      "sem_carteira_priv_dom_pct": 17.09,
+      "conta_propria_pct": 22.37,
+      "taxa_informalidade_oficial_ibge_pct": null
+    },
+    "2014": {
+      "taxa_desocupacao_tri_pct": 6.89,
+      "assalariados_formais_pct": 52.44,
+      "privado_com_carteira_pct": 40.7,
+      "sem_carteira_priv_dom_pct": 15.71,
+      "conta_propria_pct": 22.66,
+      "taxa_informalidade_oficial_ibge_pct": null
+    },
+    "2016": {
+      "taxa_desocupacao_tri_pct": 11.62,
+      "assalariados_formais_pct": 50.82,
+      "privado_com_carteira_pct": 38.82,
+      "sem_carteira_priv_dom_pct": 15.85,
+      "conta_propria_pct": 24.46,
+      "taxa_informalidade_oficial_ibge_pct": 38.62
+    },
+    "2019": {
+      "taxa_desocupacao_tri_pct": 11.99,
+      "assalariados_formais_pct": 47.76,
+      "privado_com_carteira_pct": 36.43,
+      "sem_carteira_priv_dom_pct": 17.31,
+      "conta_propria_pct": 25.49,
+      "taxa_informalidade_oficial_ibge_pct": 40.77
+    },
+    "2020": {
+      "taxa_desocupacao_tri_pct": 13.75,
+      "assalariados_formais_pct": 49.04,
+      "privado_com_carteira_pct": 36.76,
+      "sem_carteira_priv_dom_pct": 15.64,
+      "conta_propria_pct": 25.83,
+      "taxa_informalidade_oficial_ibge_pct": 38.35
+    },
+    "2022": {
+      "taxa_desocupacao_tri_pct": 9.27,
+      "assalariados_formais_pct": 47.34,
+      "privado_com_carteira_pct": 36.58,
+      "sem_carteira_priv_dom_pct": 17.65,
+      "conta_propria_pct": 26.05,
+      "taxa_informalidade_oficial_ibge_pct": 39.65
+    },
+    "2025": {
+      "taxa_desocupacao_tri_pct": 5.85,
+      "assalariados_formais_pct": 48.98,
+      "privado_com_carteira_pct": 38.29,
+      "sem_carteira_priv_dom_pct": 17.33,
+      "conta_propria_pct": 25.26,
+      "taxa_informalidade_oficial_ibge_pct": 37.8
+    },
+    "2026Q3": {
+      "taxa_desocupacao_tri_pct": 5.15,
+      "assalariados_formais_pct": 48.52,
+      "privado_com_carteira_pct": 38.03,
+      "sem_carteira_priv_dom_pct": 17.23,
+      "conta_propria_pct": 25.21,
+      "taxa_informalidade_oficial_ibge_pct": 37.5
+    }
+  },
+  "comparacao_internacional_7_paises": [
+    {
+      "pais_iso3": "BRA",
+      "pais": "Brasil",
+      "pib_per_capita_ppc_const": {
+        "1990": [
+          12633.29,
+          1990
+        ],
+        "2005": [
+          15221.01,
+          2005
+        ],
+        "recente": [
+          19652.37,
+          2024
+        ]
+      },
+      "fbkf_pct_pib_wdi": {
+        "1990": [
+          20.66,
+          1990
+        ],
+        "2005": [
+          17.06,
+          2005
+        ],
+        "recente": [
+          16.91,
+          2024
+        ]
+      },
+      "industria_transf_pct_pib_wdi": {
+        "1990": [
+          22.83,
+          1990
+        ],
+        "2005": [
+          14.74,
+          2005
+        ],
+        "recente": [
+          12.11,
+          2024
+        ]
+      },
+      "exp_manufaturados_pct_merc": {
+        "1990": [
+          51.76,
+          1990
+        ],
+        "2005": [
+          52.2,
+          2005
+        ],
+        "recente": [
+          23.22,
+          2024
+        ]
+      },
+      "poupanca_bruta_pct_pib": {
+        "1990": [
+          18.96,
+          1990
+        ],
+        "2005": [
+          18.11,
+          2005
+        ],
+        "recente": [
+          14.14,
+          2024
+        ]
+      },
+      "pib_por_ocupado_ppc_const": {
+        "1990": [
+          32042.38,
+          1991
+        ],
+        "2005": [
+          34309.3,
+          2005
+        ],
+        "recente": [
+          41441.04,
+          2024
+        ]
+      },
+      "gasto_pd_pct_pib": {
+        "1990": [
+          null,
+          null
+        ],
+        "2005": [
+          1.0,
+          2005
+        ],
+        "recente": [
+          1.19,
+          2023
+        ]
+      },
+      "pwt_tfp_base1990": {
+        "1990": [
+          100.0,
+          1990
+        ],
+        "2005": [
+          91.6,
+          2005
+        ],
+        "recente": [
+          76.0,
+          2023
+        ]
+      }
+    },
+    {
+      "pais_iso3": "KOR",
+      "pais": "Coreia do Sul",
+      "pib_per_capita_ppc_const": {
+        "1990": [
+          14377.88,
+          1990
+        ],
+        "2005": [
+          32886.05,
+          2005
+        ],
+        "recente": [
+          55070.94,
+          2024
+        ]
+      },
+      "fbkf_pct_pib_wdi": {
+        "1990": [
+          36.8,
+          1990
+        ],
+        "2005": [
+          30.46,
+          2005
+        ],
+        "recente": [
+          30.03,
+          2024
+        ]
+      },
+      "industria_transf_pct_pib_wdi": {
+        "1990": [
+          25.24,
+          1990
+        ],
+        "2005": [
+          26.09,
+          2005
+        ],
+        "recente": [
+          26.62,
+          2024
+        ]
+      },
+      "exp_manufaturados_pct_merc": {
+        "1990": [
+          93.23,
+          1990
+        ],
+        "2005": [
+          90.82,
+          2005
+        ],
+        "recente": [
+          87.29,
+          2024
+        ]
+      },
+      "poupanca_bruta_pct_pib": {
+        "1990": [
+          39.56,
+          1990
+        ],
+        "2005": [
+          33.84,
+          2005
+        ],
+        "recente": [
+          35.03,
+          2024
+        ]
+      },
+      "pib_por_ocupado_ppc_const": {
+        "1990": [
+          35977.94,
+          1991
+        ],
+        "2005": [
+          68541.34,
+          2005
+        ],
+        "recente": [
+          98258.57,
+          2024
+        ]
+      },
+      "gasto_pd_pct_pib": {
+        "1990": [
+          null,
+          null
+        ],
+        "2005": [
+          2.43,
+          2005
+        ],
+        "recente": [
+          4.94,
+          2023
+        ]
+      },
+      "pwt_tfp_base1990": {
+        "1990": [
+          100.0,
+          1990
+        ],
+        "2005": [
+          123.6,
+          2005
+        ],
+        "recente": [
+          137.4,
+          2023
+        ]
+      }
+    },
+    {
+      "pais_iso3": "CHN",
+      "pais": "China",
+      "pib_per_capita_ppc_const": {
+        "1990": [
+          1666.81,
+          1990
+        ],
+        "2005": [
+          6298.3,
+          2005
+        ],
+        "recente": [
+          23841.48,
+          2024
+        ]
+      },
+      "fbkf_pct_pib_wdi": {
+        "1990": [
+          23.94,
+          1990
+        ],
+        "2005": [
+          39.27,
+          2005
+        ],
+        "recente": [
+          39.65,
+          2024
+        ]
+      },
+      "industria_transf_pct_pib_wdi": {
+        "1990": [
+          null,
+          null
+        ],
+        "2005": [
+          31.66,
+          2005
+        ],
+        "recente": [
+          24.84,
+          2024
+        ]
+      },
+      "exp_manufaturados_pct_merc": {
+        "1990": [
+          78.65,
+          1992
+        ],
+        "2005": [
+          91.92,
+          2005
+        ],
+        "recente": [
+          91.16,
+          2024
+        ]
+      },
+      "poupanca_bruta_pct_pib": {
+        "1990": [
+          36.62,
+          1990
+        ],
+        "2005": [
+          45.54,
+          2005
+        ],
+        "recente": [
+          42.72,
+          2024
+        ]
+      },
+      "pib_por_ocupado_ppc_const": {
+        "1990": [
+          3280.18,
+          1991
+        ],
+        "2005": [
+          11398.76,
+          2005
+        ],
+        "recente": [
+          45833.83,
+          2024
+        ]
+      },
+      "gasto_pd_pct_pib": {
+        "1990": [
+          null,
+          null
+        ],
+        "2005": [
+          1.29,
+          2005
+        ],
+        "recente": [
+          2.58,
+          2023
+        ]
+      },
+      "pwt_tfp_base1990": {
+        "1990": [
+          100.0,
+          1990
+        ],
+        "2005": [
+          168.3,
+          2005
+        ],
+        "recente": [
+          288.1,
+          2023
+        ]
+      }
+    },
+    {
+      "pais_iso3": "POL",
+      "pais": "Polônia",
+      "pib_per_capita_ppc_const": {
+        "1990": [
+          12821.46,
+          1990
+        ],
+        "2005": [
+          21568.95,
+          2005
+        ],
+        "recente": [
+          45153.04,
+          2024
+        ]
+      },
+      "fbkf_pct_pib_wdi": {
+        "1990": [
+          null,
+          null
+        ],
+        "2005": [
+          19.12,
+          2005
+        ],
+        "recente": [
+          17.04,
+          2024
+        ]
+      },
+      "industria_transf_pct_pib_wdi": {
+        "1990": [
+          null,
+          null
+        ],
+        "2005": [
+          16.36,
+          2005
+        ],
+        "recente": [
+          16.08,
+          2024
+        ]
+      },
+      "exp_manufaturados_pct_merc": {
+        "1990": [
+          58.59,
+          1992
+        ],
+        "2005": [
+          78.16,
+          2005
+        ],
+        "recente": [
+          78.06,
+          2024
+        ]
+      },
+      "poupanca_bruta_pct_pib": {
+        "1990": [
+          null,
+          null
+        ],
+        "2005": [
+          16.79,
+          2005
+        ],
+        "recente": [
+          18.12,
+          2024
+        ]
+      },
+      "pib_por_ocupado_ppc_const": {
+        "1990": [
+          29749.8,
+          1991
+        ],
+        "2005": [
+          57192.26,
+          2005
+        ],
+        "recente": [
+          92968.0,
+          2024
+        ]
+      },
+      "gasto_pd_pct_pib": {
+        "1990": [
+          null,
+          null
+        ],
+        "2005": [
+          0.56,
+          2005
+        ],
+        "recente": [
+          1.56,
+          2023
+        ]
+      },
+      "pwt_tfp_base1990": {
+        "1990": [
+          100.0,
+          1990
+        ],
+        "2005": [
+          124.4,
+          2005
+        ],
+        "recente": [
+          140.6,
+          2023
+        ]
+      }
+    },
+    {
+      "pais_iso3": "CHL",
+      "pais": "Chile",
+      "pib_per_capita_ppc_const": {
+        "1990": [
+          10955.25,
+          1990
+        ],
+        "2005": [
+          20923.48,
+          2005
+        ],
+        "recente": [
+          30267.64,
+          2024
+        ]
+      },
+      "fbkf_pct_pib_wdi": {
+        "1990": [
+          23.77,
+          1990
+        ],
+        "2005": [
+          23.37,
+          2005
+        ],
+        "recente": [
+          23.66,
+          2024
+        ]
+      },
+      "industria_transf_pct_pib_wdi": {
+        "1990": [
+          18.35,
+          1990
+        ],
+        "2005": [
+          12.82,
+          2005
+        ],
+        "recente": [
+          9.37,
+          2024
+        ]
+      },
+      "exp_manufaturados_pct_merc": {
+        "1990": [
+          9.74,
+          1990
+        ],
+        "2005": [
+          14.62,
+          2005
+        ],
+        "recente": [
+          12.62,
+          2024
+        ]
+      },
+      "poupanca_bruta_pct_pib": {
+        "1990": [
+          24.33,
+          1990
+        ],
+        "2005": [
+          25.13,
+          2005
+        ],
+        "recente": [
+          21.95,
+          2024
+        ]
+      },
+      "pib_por_ocupado_ppc_const": {
+        "1990": [
+          32690.35,
+          1991
+        ],
+        "2005": [
+          54552.59,
+          2005
+        ],
+        "recente": [
+          64104.15,
+          2024
+        ]
+      },
+      "gasto_pd_pct_pib": {
+        "1990": [
+          null,
+          null
+        ],
+        "2005": [
+          null,
+          null
+        ],
+        "recente": [
+          0.39,
+          2022
+        ]
+      },
+      "pwt_tfp_base1990": {
+        "1990": [
+          100.0,
+          1990
+        ],
+        "2005": [
+          122.7,
+          2005
+        ],
+        "recente": [
+          103.5,
+          2023
+        ]
+      }
+    },
+    {
+      "pais_iso3": "MEX",
+      "pais": "México",
+      "pib_per_capita_ppc_const": {
+        "1990": [
+          17169.59,
+          1990
+        ],
+        "2005": [
+          20277.26,
+          2005
+        ],
+        "recente": [
+          21970.35,
+          2024
+        ]
+      },
+      "fbkf_pct_pib_wdi": {
+        "1990": [
+          17.98,
+          1990
+        ],
+        "2005": [
+          20.71,
+          2005
+        ],
+        "recente": [
+          23.76,
+          2024
+        ]
+      },
+      "industria_transf_pct_pib_wdi": {
+        "1990": [
+          19.14,
+          1990
+        ],
+        "2005": [
+          18.08,
+          2005
+        ],
+        "recente": [
+          20.13,
+          2024
+        ]
+      },
+      "exp_manufaturados_pct_merc": {
+        "1990": [
+          43.33,
+          1990
+        ],
+        "2005": [
+          77.04,
+          2005
+        ],
+        "recente": [
+          79.02,
+          2024
+        ]
+      },
+      "poupanca_bruta_pct_pib": {
+        "1990": [
+          19.82,
+          1990
+        ],
+        "2005": [
+          19.67,
+          2005
+        ],
+        "recente": [
+          18.44,
+          2024
+        ]
+      },
+      "pib_por_ocupado_ppc_const": {
+        "1990": [
+          50430.1,
+          1991
+        ],
+        "2005": [
+          51482.23,
+          2005
+        ],
+        "recente": [
+          48517.9,
+          2024
+        ]
+      },
+      "gasto_pd_pct_pib": {
+        "1990": [
+          null,
+          null
+        ],
+        "2005": [
+          0.38,
+          2005
+        ],
+        "recente": [
+          0.25,
+          2024
+        ]
+      },
+      "pwt_tfp_base1990": {
+        "1990": [
+          100.0,
+          1990
+        ],
+        "2005": [
+          92.5,
+          2005
+        ],
+        "recente": [
+          78.5,
+          2023
+        ]
+      }
+    },
+    {
+      "pais_iso3": "USA",
+      "pais": "Estados Unidos",
+      "pib_per_capita_ppc_const": {
+        "1990": [
+          44384.21,
+          1990
+        ],
+        "2005": [
+          59612.39,
+          2005
+        ],
+        "recente": [
+          75698.18,
+          2024
+        ]
+      },
+      "fbkf_pct_pib_wdi": {
+        "1990": [
+          21.29,
+          1990
+        ],
+        "2005": [
+          22.93,
+          2005
+        ],
+        "recente": [
+          21.35,
+          2024
+        ]
+      },
+      "industria_transf_pct_pib_wdi": {
+        "1990": [
+          null,
+          null
+        ],
+        "2005": [
+          12.98,
+          2005
+        ],
+        "recente": [
+          null,
+          null
+        ]
+      },
+      "exp_manufaturados_pct_merc": {
+        "1990": [
+          74.05,
+          1990
+        ],
+        "2005": [
+          73.16,
+          2005
+        ],
+        "recente": [
+          55.65,
+          2024
+        ]
+      },
+      "poupanca_bruta_pct_pib": {
+        "1990": [
+          18.76,
+          1990
+        ],
+        "2005": [
+          18.12,
+          2005
+        ],
+        "recente": [
+          16.59,
+          2024
+        ]
+      },
+      "pib_por_ocupado_ppc_const": {
+        "1990": [
+          92238.23,
+          1991
+        ],
+        "2005": [
+          121211.76,
+          2005
+        ],
+        "recente": [
+          153968.89,
+          2024
+        ]
+      },
+      "gasto_pd_pct_pib": {
+        "1990": [
+          null,
+          null
+        ],
+        "2005": [
+          2.5,
+          2005
+        ],
+        "recente": [
+          3.45,
+          2023
+        ]
+      },
+      "pwt_tfp_base1990": {
+        "1990": [
+          100.0,
+          1990
+        ],
+        "2005": [
+          115.0,
+          2005
+        ],
+        "recente": [
+          122.7,
+          2023
+        ]
+      }
+    }
+  ],
+  "marcos_pontuais_fase2": {
+    "rtn_investimento_pub_pico": [
+      2020,
+      1.38
+    ],
+    "rtn_investimento_pub_vale": [
+      2022,
+      0.45
+    ],
+    "embi_pico_mensal": [
+      "2002-10",
+      2034.2
+    ],
+    "embi_vale_mensal": [
+      "2013-01",
+      146.3
+    ],
+    "ttr_pico_mensal_1989_2026": [
+      "2021-06",
+      122.43
+    ],
+    "ttr_vale_mensal_1989_2026": [
+      "1990-11",
+      62.4
+    ]
+  }
+}

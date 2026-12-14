@@ -1,0 +1,9 @@
+modelo,cenario,economia_primaria_10a_vs_base_bi,anos_gatilho_ativo_em_10,ano_estabilizacao_dbgg,Y_2036_idx,dPIB_2036_vs_base_pct,fbkf_2036_pct,ind_va_2036_pct,juro_real_2036_pct,ipca_2036_pct,primario_rtn_2036_pct,dbgg_2036_pct,dDBGG_2036_vs_base_pp,custeio_adm_2036_pct,gnd4_2036_pct,renda40_2036_idx,dRenda40_2036_vs_base_pct
+Modelo_A_SFC,Base_LC200_sem_EC143,0.0,0,Não estabiliza,121.65,0.0,16.08,13.49,6.37,3.28,-0.38,134.56,0.0,0.5,0.53,118.54,0.0
+Modelo_A_SFC,4A_EC143_Execucao_Plena,1534.7,10,Não estabiliza,123.9,1.85,17.09,14.12,5.32,3.02,1.13,112.8,-21.76,0.32,0.83,119.84,1.1
+Modelo_A_SFC,4B_EC143_Parcial_Asfixia,486.0,10,Não estabiliza,118.37,-2.7,15.99,13.5,6.16,3.25,-0.19,131.95,-2.61,0.33,0.41,115.89,-2.24
+Modelo_A_SFC,4C_EC143_Mais_Produtividade_Credito,2400.4,10,Não estabiliza,131.89,8.42,18.08,15.01,5.06,2.62,2.12,99.76,-34.8,0.3,0.92,126.34,6.58
+Modelo_B_NK,Base_LC200_sem_EC143,0.0,0,Não estabiliza,120.93,0.0,15.06,12.96,9.71,4.37,-0.51,162.51,0.0,0.5,0.53,116.82,0.0
+Modelo_B_NK,4A_EC143_Execucao_Plena,1497.1,10,Não estabiliza,123.76,2.34,17.01,14.11,5.54,3.32,1.12,112.86,-49.65,0.32,0.83,119.74,2.5
+Modelo_B_NK,4B_EC143_Parcial_Asfixia,566.4,10,Não estabiliza,118.26,-2.21,15.24,13.12,8.85,4.06,-0.22,150.55,-11.96,0.33,0.41,115.04,-1.52
+Modelo_B_NK,4C_EC143_Mais_Produtividade_Credito,2248.7,7,2033,131.59,8.82,18.41,15.2,3.56,2.86,1.89,93.67,-68.84,0.34,0.92,126.36,8.17

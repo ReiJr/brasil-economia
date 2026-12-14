@@ -1,0 +1,44 @@
+# Licenciamento Dual — Projeto Brasil Economia
+
+Este repositório adota um modelo de licenciamento dual amplamente utilizado em projetos de **ciência aberta e jornalismo de dados**:
+
+1. **Código-fonte, scripts Python, notebooks Colab e Simulador Web** (`dados/*.py`, `modelos/`, `estudos/*/scripts/`, `estudos/*/*.ipynb`, `saidas/simulador_web/`, `.github/`): licenciados sob a **MIT License**.
+2. **Textos, estudos técnicos, pareceres críticos, artigos, documentação e especificações de agentes** (`README.md`, `PROTOCOLO_METODOLOGICO.md`, `agentes/`, `bibliografia/`, `estudos/*/*.md`, `saidas/*.md`, `saidas/artigos/`): licenciados sob **Creative Commons Attribution 4.0 International (CC BY 4.0)**.
+3. **Dados públicos oficiais** (`dados/processed/`): derivados de bases públicas primárias (IBGE, Banco Central do Brasil, Tesouro Nacional, Ipeadata, BIS, FMI, Banco Mundial, OCDE/FRED e Penn World Table 11.0), sujeitos às respectivas políticas de dados abertos e atribuição de fonte original.
+
+---
+
+## Parte 1 — MIT License (Código-Fonte e Simulador Web)
+
+Copyright (c) 2026 Projeto Brasil Economia
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Parte 2 — Creative Commons Attribution 4.0 International (CC BY 4.0) (Textos, Estudos e Artigos)
+
+Você tem o direito de:
+- **Compartilhar** — copiar e redistribuir o material em qualquer suporte ou formato;
+- **Adaptar** — remixar, transformar e criar a partir do material para qualquer fim, inclusive comercial.
+
+Sob os seguintes termos:
+- **Atribuição** — Você deve dar o crédito apropriado ao Projeto Brasil Economia, indicar as fontes oficiais primárias (IBGE, BCB, RTN, FMI, WDI, BIS, PWT), fornecer um link para a licença e indicar se foram feitas alterações.
+
+Texto integral da licença: https://creativecommons.org/licenses/by/4.0/legalcode

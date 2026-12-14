@@ -1,0 +1,947 @@
+{
+  "auditoria_series": [
+    {
+      "fonte": "BCB SGS",
+      "codigo": "432",
+      "nome": "Selic Meta (% a.a.)",
+      "frequencia": "diaria",
+      "n_raw": 10146,
+      "n_validos": 10146,
+      "n_invalidos_ou_nulos": 0,
+      "primeira_data": "1999-03-05",
+      "ultima_data": "2026-12-13",
+      "minimo": 2.0,
+      "maximo": 45.0,
+      "n_lacunas": 0,
+      "lacunas_amostra": []
+    },
+    {
+      "fonte": "BCB SGS",
+      "codigo": "1178",
+      "nome": "Selic Efetiva anualizada base 252 (% a.a.)",
+      "frequencia": "diaria",
+      "n_raw": 8266,
+      "n_validos": 8266,
+      "n_invalidos_ou_nulos": 0,
+      "primeira_data": "1989-01-02",
+      "ultima_data": "2023-12-29",
+      "minimo": 0.0,
+      "maximo": 790799.15,
+      "n_lacunas": 1,
+      "lacunas_amostra": [
+        "2006-12-29 -> 2009-01-02 (735 dias)"
+      ]
+    },
+    {
+      "fonte": "BCB SGS",
+      "codigo": "4390",
+      "nome": "Selic acumulada no mês (% a.m.)",
+      "frequencia": "mensal",
+      "n_raw": 456,
+      "n_validos": 456,
+      "n_invalidos_ou_nulos": 0,
+      "primeira_data": "1989-01-01",
+      "ultima_data": "2026-12-01",
+      "minimo": 0.13,
+      "maximo": 82.04,
+      "n_lacunas": 0,
+      "lacunas_amostra": []
+    },
+    {
+      "fonte": "BCB SGS",
+      "codigo": "433",
+      "nome": "IPCA variação mensal (%)",
+      "frequencia": "mensal",
+      "n_raw": 455,
+      "n_validos": 455,
+      "n_invalidos_ou_nulos": 0,
+      "primeira_data": "1989-01-01",
+      "ultima_data": "2026-11-01",
+      "minimo": -0.68,
+      "maximo": 82.39,
+      "n_lacunas": 0,
+      "lacunas_amostra": []
+    },
+    {
+      "fonte": "BCB SGS",
+      "codigo": "1",
+      "nome": "Câmbio nominal USD/BRL venda",
+      "frequencia": "diaria",
+      "n_raw": 9512,
+      "n_validos": 9512,
+      "n_invalidos_ou_nulos": 0,
+      "primeira_data": "1989-01-02",
+      "ultima_data": "2026-12-11",
+      "minimo": 0.829,
+      "maximo": 71153.0,
+      "n_lacunas": 0,
+      "lacunas_amostra": []
+    },
+    {
+      "fonte": "BCB SGS",
+      "codigo": "11753",
+      "nome": "Índice câmbio real bilateral USD (IPCA, Jun/1994=100)",
+      "frequencia": "mensal",
+      "n_raw": 453,
+      "n_validos": 453,
+      "n_invalidos_ou_nulos": 0,
+      "primeira_data": "1989-01-01",
+      "ultima_data": "2026-09-01",
+      "minimo": 61.56,
+      "maximo": 206.11,
+      "n_lacunas": 0,
+      "lacunas_amostra": []
+    },
+    {
+      "fonte": "BCB SGS",
+      "codigo": "11752",
+      "nome": "Índice câmbio efetivo real cesta (IPCA, Jun/1994=100)",
+      "frequencia": "mensal",
+      "n_raw": 453,
+      "n_validos": 453,
+      "n_invalidos_ou_nulos": 0,
+      "primeira_data": "1989-01-01",
+      "ultima_data": "2026-09-01",
+      "minimo": 66.32,
+      "maximo": 171.03,
+      "n_lacunas": 0,
+      "lacunas_amostra": []
+    },
+    {
+      "fonte": "BCB SGS",
+      "codigo": "13762",
+      "nome": "DBGG (% PIB, met. 2008)",
+      "frequencia": "mensal",
+      "n_raw": 239,
+      "n_validos": 239,
+      "n_invalidos_ou_nulos": 0,
+      "primeira_data": "2006-12-01",
+      "ultima_data": "2026-10-01",
+      "minimo": 51.27,
+      "maximo": 87.66,
+      "n_lacunas": 0,
+      "lacunas_amostra": []
+    },
+    {
+      "fonte": "IBGE SIDRA",
+      "codigo": "1846",
+      "nome": "CNT - Valores correntes (R$ milhões)",
+      "frequencia": "trimestral",
+      "n_raw": 2829,
+      "n_trimestres": 123,
+      "n_categorias": 23,
+      "n_invalidos_ou_nulos": 0,
+      "primeira_data": "1996Q1",
+      "ultima_data": "2026Q3",
+      "n_lacunas_trimestres": 0,
+      "lacunas_amostra": []
+    },
+    {
+      "fonte": "IBGE SIDRA",
+      "codigo": "1621",
+      "nome": "CNT - Índice de volume dessazonalizado (1995=100)",
+      "frequencia": "trimestral",
+      "n_raw": 2583,
+      "n_trimestres": 123,
+      "n_categorias": 21,
+      "n_invalidos_ou_nulos": 0,
+      "primeira_data": "1996Q1",
+      "ultima_data": "2026Q3",
+      "n_lacunas_trimestres": 0,
+      "lacunas_amostra": []
+    },
+    {
+      "fonte": "IBGE SIDRA",
+      "codigo": "6381",
+      "nome": "PNAD Contínua - Taxa de desocupação (%)",
+      "variavel_cabecalho": "Variável",
+      "frequencia": "mensal_trimestre_movel",
+      "n_raw": 176,
+      "n_validos": 176,
+      "n_invalidos_ou_nulos": 0,
+      "primeira_data": "2012-03",
+      "ultima_data": "2026-10",
+      "minimo": 5.1,
+      "maximo": 14.9,
+      "n_lacunas": 0,
+      "lacunas_amostra": []
+    },
+    {
+      "fonte": "IBGE SIDRA",
+      "codigo": "6387",
+      "nome": "PNAD Contínua - Rendimento médio real efetivo (R$)",
+      "variavel_cabecalho": "Variável",
+      "frequencia": "mensal_trimestre_movel",
+      "n_raw": 176,
+      "n_validos": 176,
+      "n_invalidos_ou_nulos": 0,
+      "primeira_data": "2012-03",
+      "ultima_data": "2026-10",
+      "minimo": 3112.0,
+      "maximo": 4219.0,
+      "n_lacunas": 0,
+      "lacunas_amostra": []
+    },
+    {
+      "fonte": "IBGE SIDRA",
+      "codigo": "6390",
+      "nome": "PNAD Contínua - Rendimento médio real habitual (R$)",
+      "variavel_cabecalho": "Variável",
+      "frequencia": "mensal_trimestre_movel",
+      "n_raw": 176,
+      "n_validos": 176,
+      "n_invalidos_ou_nulos": 0,
+      "primeira_data": "2012-03",
+      "ultima_data": "2026-10",
+      "minimo": 3080.0,
+      "maximo": 3819.0,
+      "n_lacunas": 0,
+      "lacunas_amostra": []
+    },
+    {
+      "fonte": "IBGE SIDRA",
+      "codigo": "1737",
+      "nome": "IPCA - Variação mensal (%) [Fonte primária IBGE]",
+      "variavel_cabecalho": "Variável",
+      "frequencia": "mensal",
+      "n_raw": 564,
+      "n_validos": 563,
+      "n_invalidos_ou_nulos": 1,
+      "primeira_data": "1980-01",
+      "ultima_data": "2026-11",
+      "minimo": -0.68,
+      "maximo": 82.39,
+      "n_lacunas": 0,
+      "lacunas_amostra": []
+    },
+    {
+      "fonte": "Ipeadata OData v4",
+      "codigo": "SCN10_PIBG10",
+      "nome": "PIB preços de mercado - var. real anual (%)",
+      "frequencia": "anual",
+      "n_raw": 125,
+      "n_validos_total": 125,
+      "n_validos_1989_atual": 37,
+      "n_invalidos_ou_nulos": 0,
+      "primeira_data_total": "1901",
+      "primeira_data_1989_atual": "1989",
+      "ultima_data": "2025",
+      "minimo_1989_atual": -4.35,
+      "maximo_1989_atual": 7.5282,
+      "n_lacunas": 0,
+      "lacunas_amostra": []
+    },
+    {
+      "fonte": "Ipeadata OData v4",
+      "codigo": "SCN10_VAITG10",
+      "nome": "Indústria de transformação - var. real anual (%)",
+      "frequencia": "anual",
+      "n_raw": 78,
+      "n_validos_total": 78,
+      "n_validos_1989_atual": 37,
+      "n_invalidos_ou_nulos": 0,
+      "primeira_data_total": "1948",
+      "primeira_data_1989_atual": "1989",
+      "ultima_data": "2025",
+      "minimo_1989_atual": -9.4647,
+      "maximo_1989_atual": 9.19,
+      "n_lacunas": 0,
+      "lacunas_amostra": []
+    },
+    {
+      "fonte": "Ipeadata OData v4",
+      "codigo": "SCN10_PIBPBG10",
+      "nome": "PIB preços básicos - var. real anual (%)",
+      "frequencia": "anual",
+      "n_raw": 30,
+      "n_validos_total": 30,
+      "n_validos_1989_atual": 30,
+      "n_invalidos_ou_nulos": 0,
+      "primeira_data_total": "1996",
+      "primeira_data_1989_atual": "1996",
+      "ultima_data": "2025",
+      "minimo_1989_atual": -3.1841,
+      "maximo_1989_atual": 6.9762,
+      "n_lacunas": 0,
+      "lacunas_amostra": []
+    },
+    {
+      "fonte": "Ipeadata OData v4",
+      "codigo": "SCN10_FBKFG10",
+      "nome": "FBKF - var. real anual (%)",
+      "frequencia": "anual",
+      "n_raw": 55,
+      "n_validos_total": 55,
+      "n_validos_1989_atual": 37,
+      "n_invalidos_ou_nulos": 0,
+      "primeira_data_total": "1971",
+      "primeira_data_1989_atual": "1989",
+      "ultima_data": "2025",
+      "minimo_1989_atual": -13.9465,
+      "maximo_1989_atual": 17.8539,
+      "n_lacunas": 0,
+      "lacunas_amostra": []
+    },
+    {
+      "fonte": "Ipeadata OData v4",
+      "codigo": "SCN10_FBKFPIBV10",
+      "nome": "Taxa de investimento anual SCN10 (% PIB)",
+      "frequencia": "anual",
+      "n_raw": 28,
+      "n_validos_total": 28,
+      "n_validos_1989_atual": 28,
+      "n_invalidos_ou_nulos": 0,
+      "primeira_data_total": "1995",
+      "primeira_data_1989_atual": "1995",
+      "ultima_data": "2022",
+      "minimo_1989_atual": 14.559,
+      "maximo_1989_atual": 20.9119,
+      "n_lacunas": 0,
+      "lacunas_amostra": []
+    },
+    {
+      "fonte": "Ipeadata OData v4",
+      "codigo": "GAC12_SALMINRE12",
+      "nome": "Salário mínimo real (R$ constantes)",
+      "frequencia": "mensal",
+      "n_raw": 1037,
+      "n_validos_total": 1037,
+      "n_validos_1989_atual": 455,
+      "n_invalidos_ou_nulos": 0,
+      "primeira_data_total": "1940-07",
+      "primeira_data_1989_atual": "1989-01",
+      "ultima_data": "2026-11",
+      "minimo_1989_atual": 348.2227,
+      "maximo_1989_atual": 1690.0898,
+      "n_lacunas": 0,
+      "lacunas_amostra": []
+    },
+    {
+      "fonte": "Ipeadata OData v4",
+      "codigo": "BM12_TJOVER12",
+      "nome": "Selic Over acumulada no mês (% a.m.)",
+      "frequencia": "mensal",
+      "n_raw": 636,
+      "n_validos_total": 633,
+      "n_validos_1989_atual": 456,
+      "n_invalidos_ou_nulos": 3,
+      "primeira_data_total": "1974-01",
+      "primeira_data_1989_atual": "1989-01",
+      "ultima_data": "2026-12",
+      "minimo_1989_atual": 0.13,
+      "maximo_1989_atual": 82.04,
+      "n_lacunas": 3,
+      "lacunas_amostra": [
+        "1986-03",
+        "1986-04",
+        "1986-05"
+      ]
+    },
+    {
+      "fonte": "Ipeadata OData v4",
+      "codigo": "BM12_ERC12",
+      "nome": "Câmbio comercial médio mensal (R$/US$)",
+      "frequencia": "mensal",
+      "n_raw": 887,
+      "n_validos_total": 887,
+      "n_validos_1989_atual": 455,
+      "n_invalidos_ou_nulos": 0,
+      "primeira_data_total": "1953-01",
+      "primeira_data_1989_atual": "1989-01",
+      "ultima_data": "2026-11",
+      "minimo_1989_atual": 0.0,
+      "maximo_1989_atual": 6.0964,
+      "n_lacunas": 0,
+      "lacunas_amostra": []
+    }
+  ],
+  "validacoes_cruzadas": {
+    "ipca_bcb433_vs_ibge1737": {
+      "n_meses_comuns": 455,
+      "diff_max_abs_pp": 0.0
+    },
+    "selic_bcb4390_vs_ipea_BM12_TJOVER12": {
+      "n_meses_comuns": 456,
+      "diff_max_abs_pp": 0.05
+    },
+    "selic_anual_4390_vs_1178_media": {
+      "n_anos_comuns_1995_2023": 27,
+      "diff_media_abs_pp": 0.2042,
+      "diff_max_abs_pp": 1.8746,
+      "nota": "Pequenas diferenças entre Selic composta anual (4390) e média aritmética da taxa anualizada diária (1178) decorrem de juros compostos e variação intra-anual das taxas."
+    },
+    "taxa_investimento_ibge1846_vs_ipea_SCN10_FBKFPIBV10": {
+      "n_anos_comuns": 27,
+      "periodo_comum": "1996–2022",
+      "diff_max_abs_pp": 0.0038,
+      "nota": "Diferenças decimais pequenas (<= ~0.3 p.p.) refletem revisões definitivas das Contas Nacionais Anuais vs. Contas Nacionais Trimestrais."
+    }
+  },
+  "paineis_gerados": {
+    "painel_mensal_bcb.csv": {
+      "n_linhas": 456,
+      "inicio": "1989-01",
+      "fim": "2026-12"
+    },
+    "painel_trimestral_ibge.csv": {
+      "n_linhas": 123,
+      "inicio": "1996Q1",
+      "fim": "2026Q3"
+    },
+    "painel_anual_consolidado.csv": {
+      "n_linhas": 38,
+      "inicio": 1989,
+      "fim": 2026
+    }
+  },
+  "estatisticas_por_periodo": [
+    {
+      "periodo": "1989–1994 (Pré-Real / Estabilização)",
+      "inicio": 1989,
+      "fim": 1994,
+      "pib_var_real": {
+        "media": 1.68,
+        "n_anos": 6
+      },
+      "ind_transf_var_real": {
+        "media": 0.78,
+        "n_anos": 6
+      },
+      "taxa_investimento": {
+        "media": null,
+        "n_anos": 0
+      },
+      "part_ind_transf_va": {
+        "media": null,
+        "n_anos": 0
+      },
+      "ipca_anual": {
+        "media": 1429.87,
+        "n_anos": 6
+      },
+      "juro_real_expost": {
+        "media": null,
+        "n_anos": 0
+      },
+      "cambio_efetivo_real_idx": {
+        "media": 93.02,
+        "n_anos": 6
+      },
+      "dbgg_dez": {
+        "media": null,
+        "n_anos": 0
+      },
+      "desocupacao_media": {
+        "media": null,
+        "n_anos": 0
+      },
+      "salario_minimo_real": {
+        "media": 581.69,
+        "n_anos": 6
+      }
+    },
+    {
+      "periodo": "1995–2002 (Pós-Real / Transição ao Tripé)",
+      "inicio": 1995,
+      "fim": 2002,
+      "pib_var_real": {
+        "media": 2.43,
+        "n_anos": 8
+      },
+      "ind_transf_var_real": {
+        "media": 0.8,
+        "n_anos": 8
+      },
+      "taxa_investimento": {
+        "media": 18.28,
+        "n_anos": 7
+      },
+      "part_ind_transf_va": {
+        "media": 14.7,
+        "n_anos": 7
+      },
+      "ipca_anual": {
+        "media": 9.25,
+        "n_anos": 8
+      },
+      "juro_real_expost": {
+        "media": 15.95,
+        "n_anos": 8
+      },
+      "cambio_efetivo_real_idx": {
+        "media": 92.1,
+        "n_anos": 8
+      },
+      "dbgg_dez": {
+        "media": null,
+        "n_anos": 0
+      },
+      "desocupacao_media": {
+        "media": null,
+        "n_anos": 0
+      },
+      "salario_minimo_real": {
+        "media": 699.98,
+        "n_anos": 8
+      }
+    },
+    {
+      "periodo": "2003–2010 (Ciclo Commodities / Expansão)",
+      "inicio": 2003,
+      "fim": 2010,
+      "pib_var_real": {
+        "media": 4.08,
+        "n_anos": 8
+      },
+      "ind_transf_var_real": {
+        "media": 3.18,
+        "n_anos": 8
+      },
+      "taxa_investimento": {
+        "media": 18.15,
+        "n_anos": 8
+      },
+      "part_ind_transf_va": {
+        "media": 16.5,
+        "n_anos": 8
+      },
+      "ipca_anual": {
+        "media": 5.79,
+        "n_anos": 8
+      },
+      "juro_real_expost": {
+        "media": 8.43,
+        "n_anos": 8
+      },
+      "cambio_efetivo_real_idx": {
+        "media": 103.38,
+        "n_anos": 8
+      },
+      "dbgg_dez": {
+        "media": 55.83,
+        "n_anos": 5
+      },
+      "desocupacao_media": {
+        "media": null,
+        "n_anos": 0
+      },
+      "salario_minimo_real": {
+        "media": 1027.36,
+        "n_anos": 8
+      }
+    },
+    {
+      "periodo": "2011–2014 (Desaceleração)",
+      "inicio": 2011,
+      "fim": 2014,
+      "pib_var_real": {
+        "media": 2.35,
+        "n_anos": 4
+      },
+      "ind_transf_var_real": {
+        "media": -0.45,
+        "n_anos": 4
+      },
+      "taxa_investimento": {
+        "media": 20.53,
+        "n_anos": 4
+      },
+      "part_ind_transf_va": {
+        "media": 12.67,
+        "n_anos": 4
+      },
+      "ipca_anual": {
+        "media": 6.17,
+        "n_anos": 4
+      },
+      "juro_real_expost": {
+        "media": 3.43,
+        "n_anos": 4
+      },
+      "cambio_efetivo_real_idx": {
+        "media": 85.03,
+        "n_anos": 4
+      },
+      "dbgg_dez": {
+        "media": 53.19,
+        "n_anos": 4
+      },
+      "desocupacao_media": {
+        "media": 7.16,
+        "n_anos": 3
+      },
+      "salario_minimo_real": {
+        "media": 1360.88,
+        "n_anos": 4
+      }
+    },
+    {
+      "periodo": "2015–2016 (Recessão)",
+      "inicio": 2015,
+      "fim": 2016,
+      "pib_var_real": {
+        "media": -3.41,
+        "n_anos": 2
+      },
+      "ind_transf_var_real": {
+        "media": -6.63,
+        "n_anos": 2
+      },
+      "taxa_investimento": {
+        "media": 16.68,
+        "n_anos": 2
+      },
+      "part_ind_transf_va": {
+        "media": 12.36,
+        "n_anos": 2
+      },
+      "ipca_anual": {
+        "media": 8.48,
+        "n_anos": 2
+      },
+      "juro_real_expost": {
+        "media": 4.82,
+        "n_anos": 2
+      },
+      "cambio_efetivo_real_idx": {
+        "media": 108.59,
+        "n_anos": 2
+      },
+      "dbgg_dez": {
+        "media": 67.67,
+        "n_anos": 2
+      },
+      "desocupacao_media": {
+        "media": 9.88,
+        "n_anos": 2
+      },
+      "salario_minimo_real": {
+        "media": 1420.86,
+        "n_anos": 2
+      }
+    },
+    {
+      "periodo": "2017–2019 (Recuperação Lenta)",
+      "inicio": 2017,
+      "fim": 2019,
+      "pib_var_real": {
+        "media": 1.44,
+        "n_anos": 3
+      },
+      "ind_transf_var_real": {
+        "media": 1.09,
+        "n_anos": 3
+      },
+      "taxa_investimento": {
+        "media": 15.04,
+        "n_anos": 3
+      },
+      "part_ind_transf_va": {
+        "media": 12.24,
+        "n_anos": 3
+      },
+      "ipca_anual": {
+        "media": 3.67,
+        "n_anos": 3
+      },
+      "juro_real_expost": {
+        "media": 3.65,
+        "n_anos": 3
+      },
+      "cambio_efetivo_real_idx": {
+        "media": 104.62,
+        "n_anos": 3
+      },
+      "dbgg_dez": {
+        "media": 74.48,
+        "n_anos": 3
+      },
+      "desocupacao_media": {
+        "media": 12.42,
+        "n_anos": 3
+      },
+      "salario_minimo_real": {
+        "media": 1478.2,
+        "n_anos": 3
+      }
+    },
+    {
+      "periodo": "2020–2025 (Pandemia e Pós-Pandemia)",
+      "inicio": 2020,
+      "fim": 2025,
+      "pib_var_real": {
+        "media": 2.24,
+        "n_anos": 6
+      },
+      "ind_transf_var_real": {
+        "media": 0.17,
+        "n_anos": 6
+      },
+      "taxa_investimento": {
+        "media": 17.05,
+        "n_anos": 6
+      },
+      "part_ind_transf_va": {
+        "media": 14.07,
+        "n_anos": 6
+      },
+      "ipca_anual": {
+        "media": 5.68,
+        "n_anos": 6
+      },
+      "juro_real_expost": {
+        "media": 3.82,
+        "n_anos": 6
+      },
+      "cambio_efetivo_real_idx": {
+        "media": 131.75,
+        "n_anos": 6
+      },
+      "dbgg_dez": {
+        "media": 77.45,
+        "n_anos": 6
+      },
+      "desocupacao_media": {
+        "media": 9.57,
+        "n_anos": 6
+      },
+      "salario_minimo_real": {
+        "media": 1514.55,
+        "n_anos": 6
+      }
+    }
+  ],
+  "estatisticas_por_decada": [
+    {
+      "periodo": "1990–1999",
+      "inicio": 1990,
+      "fim": 1999,
+      "pib_var_real": {
+        "media": 1.75,
+        "n_anos": 10
+      },
+      "ind_transf_var_real": {
+        "media": -0.03,
+        "n_anos": 10
+      },
+      "taxa_investimento": {
+        "media": 18.33,
+        "n_anos": 4
+      },
+      "part_ind_transf_va": {
+        "media": 14.45,
+        "n_anos": 4
+      },
+      "ipca_anual": {
+        "media": 665.41,
+        "n_anos": 10
+      },
+      "juro_real_expost": {
+        "media": 20.38,
+        "n_anos": 5
+      },
+      "cambio_efetivo_real_idx": {
+        "media": 85.2,
+        "n_anos": 10
+      },
+      "dbgg_dez": {
+        "media": null,
+        "n_anos": 0
+      },
+      "desocupacao_media": {
+        "media": null,
+        "n_anos": 0
+      },
+      "salario_minimo_real": {
+        "media": 606.84,
+        "n_anos": 10
+      }
+    },
+    {
+      "periodo": "2000–2009",
+      "inicio": 2000,
+      "fim": 2009,
+      "pib_var_real": {
+        "media": 3.39,
+        "n_anos": 10
+      },
+      "ind_transf_var_real": {
+        "media": 2.47,
+        "n_anos": 10
+      },
+      "taxa_investimento": {
+        "media": 17.93,
+        "n_anos": 10
+      },
+      "part_ind_transf_va": {
+        "media": 16.21,
+        "n_anos": 10
+      },
+      "ipca_anual": {
+        "media": 6.66,
+        "n_anos": 10
+      },
+      "juro_real_expost": {
+        "media": 8.94,
+        "n_anos": 10
+      },
+      "cambio_efetivo_real_idx": {
+        "media": 109.97,
+        "n_anos": 10
+      },
+      "dbgg_dez": {
+        "media": 56.85,
+        "n_anos": 4
+      },
+      "desocupacao_media": {
+        "media": null,
+        "n_anos": 0
+      },
+      "salario_minimo_real": {
+        "media": 925.81,
+        "n_anos": 10
+      }
+    },
+    {
+      "periodo": "2010–2019",
+      "inicio": 2010,
+      "fim": 2019,
+      "pib_var_real": {
+        "media": 1.44,
+        "n_anos": 10
+      },
+      "ind_transf_var_real": {
+        "media": -0.26,
+        "n_anos": 10
+      },
+      "taxa_investimento": {
+        "media": 18.11,
+        "n_anos": 10
+      },
+      "part_ind_transf_va": {
+        "media": 12.71,
+        "n_anos": 10
+      },
+      "ipca_anual": {
+        "media": 5.85,
+        "n_anos": 10
+      },
+      "juro_real_expost": {
+        "media": 3.8,
+        "n_anos": 10
+      },
+      "cambio_efetivo_real_idx": {
+        "media": 94.82,
+        "n_anos": 10
+      },
+      "dbgg_dez": {
+        "media": 62.33,
+        "n_anos": 10
+      },
+      "desocupacao_media": {
+        "media": 9.81,
+        "n_anos": 8
+      },
+      "salario_minimo_real": {
+        "media": 1398.05,
+        "n_anos": 10
+      }
+    },
+    {
+      "periodo": "2020–2025",
+      "inicio": 2020,
+      "fim": 2025,
+      "pib_var_real": {
+        "media": 2.24,
+        "n_anos": 6
+      },
+      "ind_transf_var_real": {
+        "media": 0.17,
+        "n_anos": 6
+      },
+      "taxa_investimento": {
+        "media": 17.05,
+        "n_anos": 6
+      },
+      "part_ind_transf_va": {
+        "media": 14.07,
+        "n_anos": 6
+      },
+      "ipca_anual": {
+        "media": 5.68,
+        "n_anos": 6
+      },
+      "juro_real_expost": {
+        "media": 3.82,
+        "n_anos": 6
+      },
+      "cambio_efetivo_real_idx": {
+        "media": 131.75,
+        "n_anos": 6
+      },
+      "dbgg_dez": {
+        "media": 77.45,
+        "n_anos": 6
+      },
+      "desocupacao_media": {
+        "media": 9.57,
+        "n_anos": 6
+      },
+      "salario_minimo_real": {
+        "media": 1514.55,
+        "n_anos": 6
+      }
+    }
+  ],
+  "marcos_verificados": {
+    "ipca_mensal_maximo_1989_2026": {
+      "ano_mes": "1990-03",
+      "valor_pct": 82.39
+    },
+    "part_ind_transf_va_1996_pct": 14.95,
+    "part_ind_transf_va_2025_pct": 13.81,
+    "part_ind_transf_va_pico_1996_2025": {
+      "ano": 2004,
+      "valor_pct": 17.79
+    },
+    "part_ind_transf_va_vale_1996_2025": {
+      "ano": 2019,
+      "valor_pct": 12.01
+    },
+    "taxa_investimento_pico_1996_2025": {
+      "ano": 2013,
+      "valor_pct": 20.91
+    },
+    "taxa_investimento_vale_1996_2025": {
+      "ano": 2017,
+      "valor_pct": 14.56
+    },
+    "dbgg_minimo_mensal": {
+      "ano_mes": "2011-12",
+      "valor_pct_pib": 51.27
+    },
+    "dbgg_maximo_mensal": {
+      "ano_mes": "2020-10",
+      "valor_pct_pib": 87.66
+    },
+    "dbgg_ultimo_mensal": {
+      "ano_mes": "2026-10",
+      "valor_pct_pib": 83.7
+    },
+    "desocupacao_minima_mensal": {
+      "ano_mes": "2025-12",
+      "valor_pct": 5.1
+    },
+    "desocupacao_maxima_mensal": {
+      "ano_mes": "2020-09",
+      "valor_pct": 14.9
+    },
+    "desocupacao_ultima_mensal": {
+      "ano_mes": "2026-10",
+      "valor_pct": 5.1
+    },
+    "juro_real_expost_media_1995_2025_pct": 8.13,
+    "pib_crescimento_medio_1989_2025_pct": 2.23,
+    "pib_crescimento_medio_1995_2025_pct": 2.34
+  }
+}

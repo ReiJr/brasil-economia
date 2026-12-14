@@ -1,0 +1,15 @@
+variavel,variavel_label,corte,amostra,n_obs,r2,beta_pos_reforma2017,se_pos_reforma2017,p_pos_reforma2017,beta_pos_pandemia2020,se_pos_pandemia2020,p_pos_pandemia2020,beta_hiato_pib,p_hiato_pib,efeito_total_pos2020_vs_pre2017
+assalariados_formais_pct,Assalariados Formais (% ocup.),Completa_ate_2026Q3,2012Q1-2026Q3,59,0.7992,-3.186,0.412,0.0,0.293,0.369,0.4307,0.064,0.6708,-2.893
+assalariados_formais_pct,Assalariados Formais (% ocup.),Fechada_ate_2025Q4,2012Q1-2025Q4,56,0.8021,-3.187,0.413,0.0,0.231,0.378,0.544,0.063,0.683,-2.956
+privado_com_carteira_pct,Setor Privado c/ Carteira (% ocup.),Completa_ate_2026Q3,2012Q1-2026Q3,59,0.7567,-2.925,0.327,0.0,0.956,0.42,0.0269,0.225,0.0164,-1.968
+privado_com_carteira_pct,Setor Privado c/ Carteira (% ocup.),Fechada_ate_2025Q4,2012Q1-2025Q4,56,0.7811,-2.929,0.326,0.0,0.833,0.418,0.0519,0.223,0.0277,-2.096
+sem_carteira_priv_dom_pct,Sem Carteira Priv.+Dom. (% ocup.),Completa_ate_2026Q3,2012Q1-2026Q3,59,0.4922,0.843,0.318,0.0106,0.221,0.237,0.355,0.179,0.1081,1.064
+sem_carteira_priv_dom_pct,Sem Carteira Priv.+Dom. (% ocup.),Fechada_ate_2025Q4,2012Q1-2025Q4,56,0.4869,0.842,0.319,0.0113,0.216,0.267,0.4231,0.179,0.1078,1.058
+conta_propria_pct,Conta Própria (% ocup.),Completa_ate_2026Q3,2012Q1-2026Q3,59,0.7483,2.026,0.366,0.0,0.283,0.392,0.4738,-0.215,0.0326,2.309
+conta_propria_pct,Conta Própria (% ocup.),Fechada_ate_2025Q4,2012Q1-2025Q4,56,0.7518,2.029,0.366,0.0,0.341,0.418,0.4187,-0.214,0.0412,2.37
+taxa_informalidade_oficial_ibge_pct,Informalidade Oficial IBGE 8529 (%),Completa_ate_2026Q3,2015Q4-2026Q3,44,0.5143,0.89,0.389,0.028,-1.551,0.471,0.0022,0.198,0.0044,-0.66
+taxa_informalidade_oficial_ibge_pct,Informalidade Oficial IBGE 8529 (%),Fechada_ate_2025Q4,2015Q4-2025Q4,41,0.5354,0.88,0.412,0.0401,-1.372,0.453,0.0048,0.204,0.0213,-0.492
+taxa_desocupacao_tri_pct,Taxa de Desocupação (%),Completa_ate_2026Q3,2012Q1-2026Q3,59,0.5617,3.745,0.494,0.0,-4.594,1.132,0.0002,-1.009,0.0,-0.85
+taxa_desocupacao_tri_pct,Taxa de Desocupação (%),Fechada_ate_2025Q4,2012Q1-2025Q4,56,0.6058,3.765,0.488,0.0,-4.136,1.117,0.0006,-1.003,0.0,-0.371
+log_rend_hab,Rendimento Real Habitual (100*ln R$),Completa_ate_2026Q3,2012Q1-2026Q3,59,0.2734,2.155,0.745,0.0056,3.274,2.57,0.2084,0.126,0.6834,5.429
+log_rend_hab,Rendimento Real Habitual (100*ln R$),Fechada_ate_2025Q4,2012Q1-2025Q4,56,0.2316,2.113,0.78,0.0093,2.084,2.298,0.369,0.11,0.7698,4.196

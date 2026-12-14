@@ -1,0 +1,60 @@
+#!/usr/bin/env node
+/**
+ * Validador automatizado de integridade do Simulador Web (CI & local).
+ * Execução: node saidas/simulador_web/validar_simulador.js
+ */
+const fs = require("fs");
+const path = require("path");
+
+const root = __dirname;
+const htmlPath = path.join(root, "index.html");
+const cssPath = path.join(root, "styles.css");
+const dataPath = path.join(root, "dados_simulador.js");
+const appPath = path.join(root, "app.js");
+
+let failures = 0;
+function assert(cond, msg) {
+  if (!cond) {
+    console.error("FALHA:", msg);
+    failures += 1;
+  } else {
+    console.log("OK   :", msg);
+  }
+}
+
+const html = fs.readFileSync(htmlPath, "utf8");
+const css = fs.readFileSync(cssPath, "utf8");
+const dataCode = fs.readFileSync(dataPath, "utf8");
+const appCode = fs.readFileSync(appPath, "utf8");
+
+// 1. Checar ausência de CDNs externos (scripts/estilos)
+const externalAssetRegex = /<(script|link)\b[^>]+(src|href)\s*=\s*["']https?:\/\//i;
+assert(!externalAssetRegex.test(html), "Zero scripts ou folhas de estilo externas (CDNs) em index.html");
+assert(!/url\(\s*["']?https?:\/\//i.test(css), "Zero recursos externos (CDNs/fontes) em styles.css");
+
+// 2. Checar ausência de NaN / Infinity no bundle de dados
+assert(!/\bNaN\b|\bInfinity\b/.test(dataCode), "Zero NaN ou Infinity em dados_simulador.js");
+
+// 3. Carregar dados_simulador.js via module.exports e validar estrutura
+const D = require(dataPath);
+assert(D && typeof D === "object", "BRASIL_ECONOMIA_DATA carregado com sucesso");
+assert(D.aba1 && Array.isArray(D.aba1.serie_anual) && D.aba1.serie_anual.length >= 35, `Série anual Brasil presente (${D.aba1?.serie_anual?.length || 0} anos)`);
+assert(D.estudo05 && Array.isArray(D.estudo05.regimes_brasil) && D.estudo05.regimes_brasil.length >= 4, "Estudo 05 embarcado (Fiscal vs. Juros)");
+assert(D.estudo06 && typeof D.estudo06 === "object", "Estudo 06 embarcado (Produtividade, Poupança e Salário Mínimo)");
+
+// 4. Checar integridade de IDs DOM referenciados em app.js
+const htmlIds = new Set([...html.matchAll(/\bid="([^"]+)"/g)].map((m) => m[1]));
+const jsIds = new Set([...appCode.matchAll(/getElementById\(\s*["']([^"']+)["']\s*\)/g)].map((m) => m[1]));
+const missingIds = [...jsIds].filter((id) => !htmlIds.has(id));
+assert(missingIds.length === 0, `Todos os IDs DOM de app.js existem em index.html (${jsIds.size} verificados; faltando: ${missingIds.join(", ") || "nenhum"})`);
+
+// 5. Checar abas da sidebar vinculadas aos painéis
+const tabButtons = [...html.matchAll(/data-tab="([^"]+)"/g)].map((m) => m[1]);
+const missingTabs = tabButtons.filter((t) => !htmlIds.has(t));
+assert(tabButtons.length === 8 && missingTabs.length === 0, `Todas as ${tabButtons.length} abas da sidebar possuem painel correspondente`);
+
+if (failures > 0) {
+  console.error(`\nTotal de falhas: ${failures}`);
+  process.exit(1);
+}
+console.log("\nValidacao completa aprovada (0 falhas).");

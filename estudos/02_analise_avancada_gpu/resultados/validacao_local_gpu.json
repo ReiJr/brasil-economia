@@ -1,0 +1,204 @@
+{
+  "status": "VALIDADO_100PCT_SEM_ERROS",
+  "device_teste": "cpu",
+  "tempo_total_teste_s": 0.79,
+  "bvar_validacao": {
+    "all_2003_2025": {
+      "T_eff": 90,
+      "pct_estaveis": 100.0,
+      "ms": 45.21,
+      "cambio_fbkf_h8": {
+        "mediana": -0.592,
+        "q16": -1.0778,
+        "q84": -0.0792
+      },
+      "juro_fbkf_h8": {
+        "mediana": -0.2962,
+        "q16": -0.6808,
+        "q84": 0.0885
+      }
+    },
+    "reg1_2003_2014": {
+      "T_eff": 46,
+      "pct_estaveis": 100.0,
+      "ms": 32.71,
+      "cambio_fbkf_h8": {
+        "mediana": -0.4886,
+        "q16": -0.8664,
+        "q84": -0.1845
+      },
+      "juro_fbkf_h8": {
+        "mediana": -0.1364,
+        "q16": -0.4664,
+        "q84": 0.1359
+      }
+    },
+    "reg2_2015_2025": {
+      "T_eff": 42,
+      "pct_estaveis": 100.0,
+      "ms": 38.26,
+      "cambio_fbkf_h8": {
+        "mediana": 0.3911,
+        "q16": -0.1512,
+        "q84": 1.0736
+      },
+      "juro_fbkf_h8": {
+        "mediana": -0.4146,
+        "q16": -0.9927,
+        "q84": 0.0966
+      }
+    },
+    "bvar10_2009_2025_gnd4_cred": {
+      "T_eff": 66,
+      "pct_estaveis": 100.0,
+      "ms": 46.21,
+      "gnd4_fbkf_h8": {
+        "mediana": 1.4283,
+        "q16": 0.67,
+        "q84": 2.247
+      },
+      "cred_fbkf_h8": {
+        "mediana": 0.6413,
+        "q16": 0.126,
+        "q84": 1.2119
+      }
+    }
+  },
+  "abm_hank_validacao": {
+    "n_households_teste": 10000,
+    "n_firms_teste": 1000,
+    "tempo_5_cenarios_ms": 423.72,
+    "baseline_2025Q4_calibrado": {
+      "dbgg_0": 78.64,
+      "fbkf_pib_0": 16.679,
+      "ind_va_0": 13.8092,
+      "r_0": 9.6566,
+      "pi_0": 4.2644,
+      "gnd4_0": 0.5455,
+      "primario_0": -0.43,
+      "spread_0": 21.0,
+      "credito_total_0": 56.03,
+      "unemp_0": 0.0507,
+      "share_formal_ft": 0.46449249000000004,
+      "share_sem_cart_ft": 0.16375425,
+      "share_conta_prop_ft": 0.32105325999999995,
+      "r_star_0": 5.5,
+      "pi_meta": 3.0,
+      "g_pot_0": 2.0
+    },
+    "resumo_T20": [
+      {
+        "cenario": "baseline",
+        "dPIB_vs_base_pct": 0.0,
+        "fbkf_pib": 17.197,
+        "ind_va": 12.708,
+        "ipca": 1.8,
+        "juro_real": 4.546,
+        "dbgg": 108.917,
+        "dDBGG_vs_base_pp": 0.0,
+        "gini": 0.5027,
+        "renda_40pobres_idx": 101.86,
+        "formalidade_pct": 41.91,
+        "conta_propria_pct": 42.31,
+        "desocupacao_pct": 8.85,
+        "falencia_ind_pct": 2.857
+      },
+      {
+        "cenario": "pacote1_austeridade",
+        "dPIB_vs_base_pct": -0.65,
+        "fbkf_pib": 17.16,
+        "ind_va": 12.729,
+        "ipca": 1.8,
+        "juro_real": 3.853,
+        "dbgg": 102.622,
+        "dDBGG_vs_base_pp": -6.3,
+        "gini": 0.506,
+        "renda_40pobres_idx": 97.45,
+        "formalidade_pct": 40.24,
+        "conta_propria_pct": 43.18,
+        "desocupacao_pct": 9.96,
+        "falencia_ind_pct": 2.143
+      },
+      {
+        "cenario": "pacote2_desenvolvimentista",
+        "dPIB_vs_base_pct": 4.2,
+        "fbkf_pib": 18.656,
+        "ind_va": 15.321,
+        "ipca": 3.255,
+        "juro_real": 7.985,
+        "dbgg": 113.932,
+        "dDBGG_vs_base_pp": 5.02,
+        "gini": 0.4962,
+        "renda_40pobres_idx": 116.08,
+        "formalidade_pct": 49.56,
+        "conta_propria_pct": 36.76,
+        "desocupacao_pct": 5.09,
+        "falencia_ind_pct": 0.0
+      },
+      {
+        "cenario": "pacote3_produtividade_credito",
+        "dPIB_vs_base_pct": 6.9,
+        "fbkf_pib": 18.307,
+        "ind_va": 14.277,
+        "ipca": 1.8,
+        "juro_real": 4.016,
+        "dbgg": 91.918,
+        "dDBGG_vs_base_pp": -17.0,
+        "gini": 0.4957,
+        "renda_40pobres_idx": 115.19,
+        "formalidade_pct": 50.83,
+        "conta_propria_pct": 36.05,
+        "desocupacao_pct": 5.54,
+        "falencia_ind_pct": 0.0
+      },
+      {
+        "cenario": "pacote4_hibrido_pacto",
+        "dPIB_vs_base_pct": 6.93,
+        "fbkf_pib": 19.028,
+        "ind_va": 14.62,
+        "ipca": 2.126,
+        "juro_real": 4.825,
+        "dbgg": 94.36,
+        "dDBGG_vs_base_pp": -14.56,
+        "gini": 0.4969,
+        "renda_40pobres_idx": 116.75,
+        "formalidade_pct": 49.96,
+        "conta_propria_pct": 36.7,
+        "desocupacao_pct": 5.32,
+        "falencia_ind_pct": 0.0
+      },
+      {
+        "cenario": "pacote2_phi002_infra016",
+        "dPIB_vs_base_pct": 5.22,
+        "fbkf_pib": 19.053,
+        "ind_va": 15.333,
+        "ipca": 3.4,
+        "juro_real": 6.077,
+        "dbgg": 107.506,
+        "dDBGG_vs_base_pp": -1.41,
+        "gini": 0.495,
+        "renda_40pobres_idx": 119.54,
+        "formalidade_pct": 50.26,
+        "conta_propria_pct": 36.16,
+        "desocupacao_pct": 4.63,
+        "falencia_ind_pct": 0.0
+      },
+      {
+        "cenario": "pacote2_phi020_infra004",
+        "dPIB_vs_base_pct": 3.07,
+        "fbkf_pib": 17.98,
+        "ind_va": 15.353,
+        "ipca": 3.143,
+        "juro_real": 11.633,
+        "dbgg": 124.046,
+        "dDBGG_vs_base_pp": 15.13,
+        "gini": 0.4983,
+        "renda_40pobres_idx": 112.31,
+        "formalidade_pct": 48.8,
+        "conta_propria_pct": 37.32,
+        "desocupacao_pct": 5.6,
+        "falencia_ind_pct": 1.429
+      }
+    ]
+  }
+}

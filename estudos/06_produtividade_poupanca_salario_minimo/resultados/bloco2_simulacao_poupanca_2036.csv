@@ -1,0 +1,7 @@
+modelo,cenario,Y_2029_curto_prazo,poup_bruta_2029_pct,Y_2036,dPIB_2036_vs_base_pct,poup_bruta_2036_pct,poup_pub_2036_pct,poup_priv_2036_pct,fbkf_2036_pct,juro_real_2036_pct,dbgg_2036_pct,dDBGG_2036_vs_base_pp,renda40_2036_idx,dRenda40_2036_vs_base_pct
+Modelo_A_SFC,Base_Inercia,105.93,15.71,121.22,0.0,14.45,-9.38,23.84,16.69,6.83,139.01,0.0,118.47,0.0
+Modelo_A_SFC,P1_Poupanca_Forcada_Arrocho_Consumo,103.03,15.86,116.16,-4.17,13.97,-10.17,24.15,16.66,6.82,147.25,8.24,102.81,-13.22
+Modelo_A_SFC,P2_Poupanca_Publica_Virtuosa_Reinvestimento,107.44,18.63,131.15,8.19,19.59,-2.79,22.38,19.48,4.48,95.61,-43.4,127.84,7.91
+Modelo_B_NK,Base_Inercia,105.59,15.17,119.75,0.0,12.0,-15.64,27.64,15.98,10.3,177.92,0.0,117.21,0.0
+Modelo_B_NK,P1_Poupanca_Forcada_Arrocho_Consumo,104.24,16.27,118.04,-1.43,12.02,-15.44,27.46,16.04,10.13,176.8,-1.12,104.31,-11.01
+Modelo_B_NK,P2_Poupanca_Publica_Virtuosa_Reinvestimento,107.48,18.62,131.55,9.85,20.01,-1.71,21.73,19.87,3.04,89.33,-88.59,128.19,9.37

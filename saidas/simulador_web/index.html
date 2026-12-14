@@ -1,0 +1,1209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brasil Economia — Simulador Macroeconômico Aberto (1989–2036)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-mode="cidadao">
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+  <div class="app-shell">
+    <!-- ====================================================================
+         SIDEBAR LATERAL FIXA (DESKTOP) / MENU GAVETA (MOBILE)
+         ==================================================================== -->
+    <aside class="sidebar" id="sidebar" aria-label="Navegação principal">
+      <div class="sidebar-brand">
+        <div class="brand-mark" aria-hidden="true">BE</div>
+        <div>
+          <h1 class="brand-title">Brasil Economia</h1>
+          <p class="brand-sub">Dados (1989–2026*) &amp; Simulador (2027–2036)</p>
+        </div>
+        <button type="button" class="sidebar-close" id="btn-sidebar-close" aria-label="Fechar menu">&times;</button>
+      </div>
+
+      <div class="sidebar-mode-box">
+        <span class="sidebar-section-lbl">Nível de Leitura</span>
+        <div class="mode-switch" id="mode-toggle" role="group" aria-label="Modo de leitura">
+          <button type="button" class="mode-btn active" data-mode="cidadao">
+            Cidadão<small>Simples</small>
+          </button>
+          <button type="button" class="mode-btn" data-mode="aprofundado">
+            Aprofundado<small>Dados &amp; Escolas</small>
+          </button>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav" role="tablist" aria-label="Seções do Simulador">
+        <span class="sidebar-section-lbl">Explorar por Tema</span>
+
+        <button type="button" class="tab-btn active" role="tab" data-tab="tab-brasil" aria-selected="true">
+          <span class="tab-num">1</span>
+          <span>O Brasil em Números (1989–2026)</span>
+        </button>
+
+        <button type="button" class="tab-btn" role="tab" data-tab="tab-simulador" aria-selected="false">
+          <span class="tab-num">2</span>
+          <span>Simulador Interativo (2027–2036)</span>
+        </button>
+
+        <button type="button" class="tab-btn" role="tab" data-tab="tab-juros" aria-selected="false">
+          <span class="tab-num">3</span>
+          <span>Superávit/Déficit vs. Juros</span>
+        </button>
+
+        <button type="button" class="tab-btn" role="tab" data-tab="tab-estudo06" aria-selected="false">
+          <span class="tab-num">4</span>
+          <span>Produtividade, Poupança &amp; SM</span>
+          <span class="tab-pill-new">Novo</span>
+        </button>
+
+        <button type="button" class="tab-btn" role="tab" data-tab="tab-mundo" aria-selected="false">
+          <span class="tab-num">5</span>
+          <span>Brasil vs. Mundo &amp; Pós-Austeridade</span>
+        </button>
+
+        <button type="button" class="tab-btn" role="tab" data-tab="tab-tetos" aria-selected="false">
+          <span class="tab-num">6</span>
+          <span>A Década dos Tetos (2016–2026)</span>
+        </button>
+
+        <button type="button" class="tab-btn" role="tab" data-tab="tab-glossario" aria-selected="false">
+          <span class="tab-num">7</span>
+          <span>Glossário Econômico (38 termos)</span>
+        </button>
+
+        <button type="button" class="tab-btn" role="tab" data-tab="tab-fontes" aria-selected="false">
+          <span class="tab-num">8</span>
+          <span>Metodologia, Fontes e Limitações</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-quick-links">
+          <button type="button" class="btn" id="btn-sb-dados" data-jump-tab="tab-fontes">Baixar Dados</button>
+          <button type="button" class="btn" id="btn-sb-topo">Topo ↑</button>
+        </div>
+        <p class="sidebar-note">
+          100% offline e aberto · Fontes: IBGE, BCB, Tesouro RTN, BIS, FMI, Banco Mundial e PWT 11.0.
+        </p>
+      </div>
+    </aside>
+
+    <!-- ====================================================================
+         ÁREA DE CONTEÚDO PRINCIPAL
+         ==================================================================== -->
+    <div class="content-area">
+      <!-- Barra Mobile -->
+      <header class="mobile-topbar">
+        <button type="button" class="menu-toggle-btn" id="btn-sidebar-open" aria-label="Abrir menu">
+          &#9776; Menu (8 Abas)
+        </button>
+        <strong style="font-family:var(--font-serif);font-size:1rem">Brasil Economia</strong>
+        <button type="button" class="btn btn-sm" data-jump-tab="tab-glossario">Glossário</button>
+      </header>
+
+      <main class="main-wrap">
+        <!-- ================================================================
+             ABA 1 — O BRASIL EM NÚMEROS (1989–2026)
+             ================================================================ -->
+        <section id="tab-brasil" class="tab-panel active" role="tabpanel">
+          <div class="hero-banner">
+            <div>
+              <h2>1. O Brasil em Números (1989–2026): Os 5 Nós da Economia</h2>
+              <p class="citizen-only">
+                Por que o Brasil cresce devagar há 35 anos mesmo tendo recursos naturais, mercado interno enorme e hoje o menor desemprego da série? Comece entendendo os fatos em números oficiais antes de simular o futuro.
+              </p>
+              <p class="deep-only">
+                Diagnóstico macroeconômico auditado a partir de <code>dados/processed/painel_anual_expandido.csv</code>, <code>painel_trabalho_estrutural_ibge.csv</code> e <code>painel_regimes_fiscais_rtn_2015_2026.csv</code>. Séries fechadas até 2025; <strong>2026*</strong> sinaliza o acumulado oficial em 12 meses até out/2026 sobre PIB 4T até 2026Q3.
+              </p>
+            </div>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-primary" data-jump-tab="tab-simulador">Simular 2027–2036 →</button>
+              <button type="button" class="btn" data-jump-tab="tab-juros">Ver Estudo Juros vs. Fiscal</button>
+            </div>
+          </div>
+
+          <div class="context-box">
+            <span class="context-kicker">Contexto · O que você está vendo aqui</span>
+            <p>
+              Os dados oficiais de quase quatro décadas mostram que o baixo crescimento brasileiro não tem um "vilão único", mas sim um <strong>entrelaçamento de cinco travas</strong>: produtividade estagnada (<button type="button" class="gloss-link" data-gloss="PTF">PTF (?)</button>), baixo investimento público e privado (<button type="button" class="gloss-link" data-gloss="FBKF">FBKF (?)</button> e <button type="button" class="gloss-link" data-gloss="GND 4">GND 4 (?)</button>), perda de peso da indústria, taxa de juros real persistentemente elevada puxando a dívida pública (<button type="button" class="gloss-link" data-gloss="DBGG">DBGG (?)</button>) e um mercado de trabalho que reduziu o desemprego mas ampliou a informalidade via conta própria.
+            </p>
+            <p>
+              Repare nos dois paradoxos de <strong>2026*</strong>: (i) o déficit nas contas antes dos juros (<button type="button" class="gloss-link" data-gloss="Resultado Primário">Resultado Primário (?)</button>) encolheu para quase zero (<code>-0,27%</code> do PIB), mas a <button type="button" class="gloss-link" data-gloss="Conta de Juros">Conta de Juros (?)</button> saltou para <code>8,99%</code> do PIB e empurrou a DBGG para <code>83,7%</code>; (ii) o desemprego bateu o piso histórico de <code>5,1%</code>, enquanto a fatia de trabalhadores com carteira assinada ainda está abaixo de 2014.
+            </p>
+          </div>
+
+          <div class="grid-5" id="a1-nodes-grid"></div>
+
+          <h3 class="section-title">Os 4 Gráficos Essenciais da Economia Brasileira</h3>
+          <p class="section-lead">Passe o mouse (ou toque no celular) sobre qualquer ano ou trimestre para ver os números oficiais exatos.</p>
+
+          <div class="grid-2">
+            <div class="chart-card">
+              <div class="chart-head">
+                <div>
+                  <h4 class="chart-title">Crescimento, Investimento (FBKF) e Indústria (1996–2025)</h4>
+                  <p class="chart-sub">Investimento preso perto de 16%–17% e indústria caindo de 17,8% para 13,8% do Valor Adicionado</p>
+                </div>
+                <div class="pill-group" id="a1-pib-mode">
+                  <button type="button" class="pill-btn active" data-val="estrutura">FBKF &amp; Indústria</button>
+                  <button type="button" class="pill-btn" data-val="crescimento">PIB % a.a. (1989–2025)</button>
+                </div>
+              </div>
+              <div class="chart-legend" id="legend-a1-pib"></div>
+              <div class="chart-box" id="chart-a1-pib-ind"></div>
+              <div class="chart-source">Fonte: IBGE Contas Nacionais Trimestrais (SIDRA 1846/1621) e Ipeadata.</div>
+            </div>
+
+            <div class="chart-card">
+              <div class="chart-head">
+                <div>
+                  <h4 class="chart-title">Juro Real, Conta de Juros e Dívida Pública — DBGG (1996–2026*)</h4>
+                  <p class="chart-sub">Em 2026*, primário quase zerado (-0,27% PIB), mas juros de 8,99% PIB puxaram a DBGG a 83,7%</p>
+                </div>
+              </div>
+              <div class="chart-legend" id="legend-a1-juros"></div>
+              <div class="chart-box" id="chart-a1-juros-dbgg"></div>
+              <div class="chart-source">Fonte: BCB SGS (433, 4390, 5760, 13762) e Tesouro Nacional (RTN). *2026 = 12m até out/2026.</div>
+            </div>
+
+            <div class="chart-card">
+              <div class="chart-head">
+                <div>
+                  <h4 class="chart-title">Obras Públicas (GND 4) vs. Investimento Total RTN (2008–2026*)</h4>
+                  <p class="chart-sub">Obras físicas caíram de 1,15% (2010) ao piso de 0,40% (2021–22) e hoje estão em 0,55% do PIB</p>
+                </div>
+              </div>
+              <div class="chart-legend" id="legend-a1-gnd4"></div>
+              <div class="chart-box" id="chart-a1-gnd4"></div>
+              <div class="chart-source">Fonte: Tesouro Nacional (RTN). Nota: o pico de 2020 no total (1,38%) foi injeção financeira (GND 5), não obras (GND 4 = 0,55%).</div>
+            </div>
+
+            <div class="chart-card">
+              <div class="chart-head">
+                <div>
+                  <h4 class="chart-title">Mercado de Trabalho: Menos Desemprego, Mais Conta Própria (2012–2026Q3)</h4>
+                  <p class="chart-sub">Desocupação no piso histórico (5,1%), mas fatia de assalariados formais caiu e conta própria avançou</p>
+                </div>
+              </div>
+              <div class="chart-legend" id="legend-a1-trab"></div>
+              <div class="chart-box" id="chart-a1-trabalho"></div>
+              <div class="chart-source">Fonte: IBGE PNAD Contínua (SIDRA 6381, 4097 e 8529, 2012Q1–2026Q3).</div>
+            </div>
+          </div>
+
+          <!-- Conclusões Aba 1 -->
+          <div class="conclusions-box">
+            <h3>Principais Conclusões — O que os Dados do Brasil Comprovam</h3>
+            <div class="conclusions-grid">
+              <div class="conc-col">
+                <h4 style="color:var(--teal)">Fatos Comprovados</h4>
+                <ul>
+                  <li>O Brasil investe pouco (<code>16,7%</code> PIB) e perdeu <code>4 p.p.</code> de indústria desde 2004, enquanto a PTF recuou <code>-24%</code> desde 1990.</li>
+                  <li>O investimento público físico (<code>GND 4</code>) encolheu pela metade desde 2010–2014 e hoje mal cobre depreciação básica.</li>
+                  <li>O desemprego recuou a <code>5,1%</code> com renda recorde, mas com mudança estrutural pós-2017 (menos CLT, mais conta própria/MEI).</li>
+                </ul>
+              </div>
+              <div class="conc-col">
+                <h4 style="color:var(--emerald)">Onde Economistas Convergem</h4>
+                <ul>
+                  <li>O Brasil não conseguirá crescer <code>3%+</code> de forma sustentada investindo apenas <code>16%–17%</code> do PIB e com spread bancário de <code>21 p.p.</code></li>
+                  <li>Juros reais próximos de <code>9%</code> drenam o orçamento público (<code>8,99%</code> PIB em juros) e asfixiam o investimento produtivo privado.</li>
+                </ul>
+              </div>
+              <div class="conc-col">
+                <h4 style="color:var(--amber)">Onde as Escolas Divergem</h4>
+                <ul>
+                  <li><strong>Ortodoxos:</strong> a trava central está na baixa poupança, na rigidez fiscal que mantém o juro neutro alto e na baixa produtividade.</li>
+                  <li><strong>Heterodoxos:</strong> juros básicos excessivos, câmbio historicamente valorizado em ciclos anteriores e o corte de obras públicas (<code>GND 4</code>) travaram a indústria e a demanda.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tabela Aprofundada Aba 1 -->
+          <div class="deep-only">
+            <div class="table-toolbar">
+              <div>
+                <h3 class="section-title" style="margin:0">Tabela Oficial Auditada — Brasil (1989–2026*)</h3>
+                <p class="section-lead" style="margin:0">Filtre por ano (ex.: "202", "199") e exporte diretamente em CSV.</p>
+              </div>
+              <div style="display:flex;gap:.5rem;flex-wrap:wrap;align-items:center">
+                <input type="text" id="a1-filter-ano" class="filter-input" placeholder="Filtrar ano (ex.: 2020, 199)..." />
+                <button type="button" class="btn btn-primary btn-sm" id="btn-csv-a1">Baixar CSV (Brasil)</button>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Ano</th><th class="num">PIB %</th><th class="num">FBKF % PIB</th><th class="num">Ind. % VA</th>
+                    <th class="num">IPCA %</th><th class="num">Juro Real %</th><th class="num">Juros Nom. % PIB</th>
+                    <th class="num">Prim. RTN %</th><th class="num">GND 4 %</th><th class="num">DBGG % PIB</th>
+                    <th class="num">Desocup. %</th><th class="num">PTF (1990=100)</th>
+                  </tr>
+                </thead>
+                <tbody id="a1-table-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             ABA 2 — SIMULADOR INTERATIVO (2027–2036)
+             ================================================================ -->
+        <section id="tab-simulador" class="tab-panel" role="tabpanel">
+          <div class="hero-banner">
+            <div>
+              <h2>2. Simulador Interativo (2027–2036): Teste Suas Escolhas</h2>
+              <p class="citizen-only">
+                Escolha um dos 6 caminhos prontos ou combine suas próprias alavancas. Veja em tempo real o impacto sobre <strong>PIB, Dívida Pública, Juros, Renda dos 40% Mais Pobres e funcionamento do Estado</strong> — comparando sempre as duas grandes escolas econômicas lado a lado.
+              </p>
+              <p class="deep-only">
+                Motor estrutural dual (<code>Modelo A — SFC</code> vs. <code>Modelo B — NK</code>) calibrado ao baseline real de fim de 2026 (<code>DBGG = 83,70%</code>, <code>FBKF = 16,68%</code>, <code>Ind./VA = 13,81%</code>, <code>Juro Real = 9,18%</code>, <code>Custeio Adm. = 0,55%</code>, <code>GND 4 = 0,55%</code>). Desvios sempre calculados contra a Inércia LC 200 sob os mesmos parâmetros.
+              </p>
+            </div>
+            <div class="hero-actions">
+              <span class="badge badge-teal">SFC (Pós-Keynesiano)</span>
+              <span class="badge badge-amber">NK (Novo-Keynesiano / BCB)</span>
+            </div>
+          </div>
+
+          <div class="context-box">
+            <span class="context-kicker">Contexto · Como usar este simulador</span>
+            <p>
+              Como a dívida bruta (<button type="button" class="gloss-link" data-gloss="DBGG">DBGG (?)</button>) subiu de <code>78,64%</code> (dez/2025) para <code>83,70%</code> (out/2026), o <button type="button" class="gloss-link" data-gloss="Gatilho Fiscal">Gatilho da EC 143/2026 (?)</button> já começa <strong>LIGADO em 2027</strong>. Cada escolha abaixo envolve trocas reais (<em>trade-offs</em>): cortar gastos sem reformas destrói serviços e crescimento; gastar muito sem âncora ou produtividade pressiona juros e inflação na visão Novo-Keynesiana.
+            </p>
+            <p class="citizen-only">
+              Repare especialmente no <strong>Termômetro da Máquina Pública</strong>: se o custeio administrativo cair abaixo do piso histórico de <code>0,51%</code> do PIB (registrado em 2021), o indicador acende alerta vermelho de asfixia de universidades, fiscalização e serviços públicos.
+            </p>
+          </div>
+
+          <div class="preset-grid" id="sim-presets"></div>
+
+          <div class="sim-layout">
+            <aside class="controls-panel">
+              <h3>
+                <span>Alavancas de Política</span>
+                <button type="button" class="btn btn-sm" id="btn-sim-reset">Resetar</button>
+              </h3>
+
+              <div class="slider-item">
+                <div class="slider-top">
+                  <label class="slider-label" for="sl-aperto">1. Aperto fiscal / Entrega da EC 143</label>
+                  <span class="slider-val" id="val-aperto">100%</span>
+                </div>
+                <input type="range" id="sl-aperto" min="0" max="100" step="5" value="100" />
+                <p class="slider-hint">0% = Inércia LC 200; 40% = execução parcial (Congresso barra renúncias); 100% = entrega plena.</p>
+              </div>
+
+              <div class="slider-item">
+                <div class="slider-top">
+                  <label class="slider-label" for="sl-gnd4">2. Obras e Infraestrutura (GND 4)</label>
+                  <span class="slider-val" id="val-gnd4">0,85% PIB</span>
+                </div>
+                <input type="range" id="sl-gnd4" min="0.40" max="1.80" step="0.05" value="0.85" />
+                <p class="slider-hint">Hoje em 0,55% PIB. Eleva PIB e produtividade futura, mas exige espaço fiscal ou Fundo Estruturante.</p>
+              </div>
+
+              <div class="slider-item">
+                <div class="slider-top">
+                  <label class="slider-label" for="sl-ptf">3. Agenda de Produtividade (PTF)</label>
+                  <span class="slider-val" id="val-ptf">+0,15 p.p./ano</span>
+                </div>
+                <input type="range" id="sl-ptf" min="0.0" max="1.5" step="0.05" value="0.15" />
+                <p class="slider-hint">Educação, reforma tributária, abertura inteligente e P&amp;D. Gera crescimento sem inflação.</p>
+              </div>
+
+              <div class="slider-item">
+                <div class="slider-top">
+                  <label class="slider-label" for="sl-spread">4. Queda do Spread Bancário</label>
+                  <span class="slider-val" id="val-spread">-1,5 p.p.</span>
+                </div>
+                <input type="range" id="sl-spread" min="-8" max="0" step="0.5" value="-1.5" />
+                <p class="slider-hint">Spread atual ~21 p.p. Reduzir juros na ponta destrava investimento privado e indústria.</p>
+              </div>
+
+              <div class="slider-item">
+                <div class="slider-top">
+                  <label class="slider-label" for="sl-cambio">5. Câmbio Real Competitivo</label>
+                  <span class="slider-val" id="val-cambio">0%</span>
+                </div>
+                <input type="range" id="sl-cambio" min="-5" max="15" step="1" value="0" />
+                <p class="slider-hint">Positivo = real mais competitivo para exportar/indústria, com pressão inflacionária de curto prazo.</p>
+              </div>
+
+              <div class="deep-controls-box deep-only">
+                <h4>Laboratório de Premissas (Aprofundado)</h4>
+                <label class="slider-label" for="sel-escola" style="display:block;margin-bottom:.3rem">Lente Econômica</label>
+                <select id="sel-escola" class="school-select">
+                  <option value="ambas">Comparar as 2 Escolas Lado a Lado</option>
+                  <option value="SFC">Apenas Modelo A — Pós-Keynesiano / SFC</option>
+                  <option value="NK">Apenas Modelo B — Novo-Keynesiano / BCB</option>
+                </select>
+                <div id="deep-param-status" class="callout callout-info" style="padding:.5rem .65rem;font-size:.73rem;margin:.2rem 0 .7rem"></div>
+
+                <div class="slider-item">
+                  <div class="slider-top">
+                    <label class="slider-label" for="sl-phi-d">Prêmio de Risco Fiscal (&phi;<sub>d</sub>)</label>
+                    <span class="slider-val" id="val-phi-d">Padrão</span>
+                  </div>
+                  <input type="range" id="sl-phi-d" min="0.02" max="0.22" step="0.01" value="0.10" />
+                </div>
+
+                <div class="slider-item">
+                  <div class="slider-top">
+                    <label class="slider-label" for="sl-lambda-infra">Retorno Infraestrutura (&lambda;<sub>infra</sub>)</label>
+                    <span class="slider-val" id="val-lambda-infra">Padrão</span>
+                  </div>
+                  <input type="range" id="sl-lambda-infra" min="0.04" max="0.18" step="0.01" value="0.11" />
+                </div>
+
+                <div class="slider-item">
+                  <div class="slider-top">
+                    <label class="slider-label" for="sl-k-mult">Multiplicador Fiscal (k)</label>
+                    <span class="slider-val" id="val-k-mult">Padrão</span>
+                  </div>
+                  <input type="range" id="sl-k-mult" min="0.70" max="1.80" step="0.05" value="1.15" />
+                </div>
+
+                <button type="button" class="btn btn-sm" id="btn-reset-params" style="width:100%;justify-content:center;margin-top:.3rem">
+                  Restaurar padrões SFC vs. NK
+                </button>
+              </div>
+            </aside>
+
+            <div>
+              <div class="kpi-grid">
+                <div class="kpi-card" id="kpi-pib"></div>
+                <div class="kpi-card" id="kpi-dbgg"></div>
+                <div class="kpi-card" id="kpi-juro"></div>
+                <div class="kpi-card" id="kpi-renda40"></div>
+                <div class="kpi-card" id="kpi-ind-fbkf"></div>
+                <div class="kpi-card" id="kpi-maquina"></div>
+              </div>
+
+              <div class="grid-2">
+                <div class="chart-card">
+                  <div class="chart-head">
+                    <div>
+                      <h4 class="chart-title">Trajetória da Dívida Pública — DBGG (2026–2036)</h4>
+                      <p class="chart-sub">% do PIB · SFC vs. NK frente à linha tracejada da Inércia LC 200</p>
+                    </div>
+                  </div>
+                  <div class="chart-legend" id="legend-sim-dbgg"></div>
+                  <div class="chart-box" id="chart-sim-dbgg"></div>
+                </div>
+
+                <div class="chart-card">
+                  <div class="chart-head">
+                    <div>
+                      <h4 class="chart-title">PIB Real e Renda dos 40% Mais Pobres (2026 = 100)</h4>
+                      <p class="chart-sub">Evolução acumulada em 10 anos sob ambas as escolas</p>
+                    </div>
+                  </div>
+                  <div class="chart-legend" id="legend-sim-pib"></div>
+                  <div class="chart-box" id="chart-sim-pib-renda"></div>
+                </div>
+              </div>
+
+              <div class="narrative-box" id="sim-narrativa"></div>
+
+              <div class="deep-only">
+                <div class="table-toolbar">
+                  <div>
+                    <h4 style="margin:0;font-size:.94rem">Projeção Ano a Ano (2027–2036) — SFC vs. NK</h4>
+                  </div>
+                  <button type="button" class="btn btn-primary btn-sm" id="btn-csv-sim">Baixar Simulação CSV</button>
+                </div>
+                <div class="table-wrap">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>Ano</th><th class="num">PIB SFC</th><th class="num">PIB NK</th>
+                        <th class="num">DBGG SFC %</th><th class="num">DBGG NK %</th>
+                        <th class="num">Juro SFC %</th><th class="num">Juro NK %</th>
+                        <th class="num">Prim. NK %</th><th class="num">Custeio %</th>
+                        <th class="num">Renda 40% (SFC|NK)</th><th>Gatilho (SFC|NK)</th>
+                      </tr>
+                    </thead>
+                    <tbody id="sim-table-body"></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="conclusions-box">
+            <h3>Principais Conclusões do Simulador (2027–2036)</h3>
+            <div class="conclusions-grid">
+              <div class="conc-col">
+                <h4 style="color:var(--teal)">Lição Central dos 6 Cenários</h4>
+                <ul>
+                  <li><strong>A pior armadilha é a Execução Parcial (40%):</strong> em ambas as escolas, o país perde PIB e renda dos 40% mais pobres, asfixia o custeio administrativo (<code>0,33%</code> PIB) e a dívida continua subindo.</li>
+                  <li><strong>Só ajuste fiscal sem produtividade (EC 143 Plena)</strong> alivia muito a inclinação da dívida, mas ainda não desliga o gatilho até 2036.</li>
+                </ul>
+              </div>
+              <div class="conc-col">
+                <h4 style="color:var(--emerald)">Onde Há Consenso (SFC = NK)</h4>
+                <ul>
+                  <li><strong>Pacto Híbrido + Produtividade + Crédito</strong> é a única estratégia que entrega simultaneamente forte ganho de PIB (<code>+12%–13%</code>), renda na base (<code>+11%–13%</code>), estabilização da DBGG (desligando o gatilho em 2032–33) e recomposição dos serviços públicos.</li>
+                </ul>
+              </div>
+              <div class="conc-col">
+                <h4 style="color:var(--amber)">Onde as Escolas Divergem</h4>
+                <ul>
+                  <li>No <strong>Impulso Desenvolvimentista</strong> (obras altas sem âncora fiscal), a SFC projeta reindustrialização com DBGG controlável, enquanto a NK projeta juros perto de <code>10%</code> e dívida acima de <code>170%</code> PIB. Use os sliders de &phi;<sub>d</sub> no Modo Aprofundado para testar esse limite!</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             ABA 3 — SUPERÁVIT/DÉFICIT VS. JUROS (ESTUDO 05 — NOVO!)
+             ================================================================ -->
+        <section id="tab-juros" class="tab-panel" role="tabpanel">
+          <div class="hero-banner">
+            <div>
+              <h2>3. Superávit/Déficit vs. Juros: Mito, Realidade e o "Resíduo Brasil"</h2>
+              <p class="citizen-only">
+                <strong>"Se o governo fizer superávit, os juros caem?"</strong> Testamos essa pergunta com dados oficiais de <strong>27 anos do Brasil (1999–2026)</strong> e um painel de <strong>16 países (1995–2025)</strong> — confrontando economias avançadas e emergentes.
+              </p>
+              <p class="deep-only">
+                Resultados auditados do <strong>Estudo 05</strong> (<code>estudos/05_fiscal_vs_juros_brasil_e_mundo/resultados/</code>): BCB `5793`, Swap DI-Pré 360d / Focus IPCA 12m, BIS `WS_CBPOL` (16 países), FRED/OECD 10Y (11 países) e IMF PFMH/WEO. Controla viés de juros brutos do FMI no Brasil (`+2,44 p.p.`) e outlier Turquia `2021–2024`.
+              </p>
+            </div>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-sm deep-only" id="btn-csv-e05">Baixar CSV (16 Países)</button>
+            </div>
+          </div>
+
+          <div class="context-box">
+            <span class="context-kicker">Contexto · O debate que divide o Brasil</span>
+            <p>
+              A <strong>tese ortodoxa</strong> afirma que déficits públicos reduzem a poupança, elevam o risco e empurram para cima o <button type="button" class="gloss-link" data-gloss="Juro Neutro">Juro Neutro (r*) (?)</button> — logo, fazer superávit seria o caminho para derrubar a <button type="button" class="gloss-link" data-gloss="Selic">Selic (?)</button>. Já a <strong>crítica heterodoxa</strong> aponta dois fatos incômodos: o Brasil fez <strong>15 anos seguidos de superávit primário (1999–2013) com os maiores juros reais do mundo</strong>, enquanto Japão, EUA, França, Reino Unido e Índia convivem com déficits crônicos e juros reais próximos de zero ou negativos.
+            </p>
+            <p>
+              O que a econometria revela quando olhamos para todos os dados sem ideologia? A resposta tem <strong>três camadas</strong> que desmontam clichês dos dois lados: (1) o <em>fluxo anual do primário</em> não derruba o juro real de forma mecânica; (2) o <em>estoque de dívida pública (DBGG)</em> e a <em>poupança doméstica</em> afetam fortemente o <strong>juro longo de 10 anos</strong> — sobretudo em emergentes; e (3) <strong>mais de 80% do excesso de juro real brasileiro é um "Resíduo Brasil" estrutural</strong> não explicado pelo fiscal sozinho!
+            </p>
+          </div>
+
+          <!-- 4 KPIs Grandes do Estudo 05 -->
+          <div class="grid-4" id="e05-kpis-grid"></div>
+
+          <!-- Gráfico 1: Scatter 16 Países -->
+          <div class="chart-card" style="margin-top:1.1rem">
+            <div class="chart-head">
+              <div>
+                <h3 class="chart-title" style="font-size:1.05rem">1. Mapa de 16 Países: Fiscal vs. Juro Real de Política (BIS)</h3>
+                <p class="chart-sub" id="e05-scatter-sub">Cada ponto é um país (média 2000–2024). Note o Brasil isolado no topo (+5,66%) apesar de ter superávit médio positivo, enquanto avançados com dívida alta operam abaixo de 0%.</p>
+              </div>
+              <div style="display:flex;flex-wrap:wrap;gap:.45rem">
+                <div class="pill-group" id="e05-scatter-period">
+                  <button type="button" class="pill-btn active" data-val="2000_2024">2000–2024</button>
+                  <button type="button" class="pill-btn" data-val="2015_2024">2015–2024</button>
+                </div>
+                <div class="pill-group" id="e05-scatter-x">
+                  <button type="button" class="pill-btn active" data-val="primario">Eixo X: Primário (% PIB)</button>
+                  <button type="button" class="pill-btn" data-val="dbgg">Eixo X: Dívida DBGG (% PIB)</button>
+                </div>
+              </div>
+            </div>
+            <div class="chart-legend" id="legend-e05-scatter"></div>
+            <div class="chart-box" id="chart-e05-scatter"></div>
+            <div class="chart-source">
+              Fontes: BIS (WS_CBPOL) / FMI (PFMH &amp; WEO). Aviso: Turquia 2021–2024 é outlier extremo (cortes heterodoxos sob inflação de 50%–70%, levando a média 2015–24 a -6,51%). No Brasil, o primário oficial BCB 5793 (sem viés de juros brutos do FMI) foi +0,70% (2002–24) e -1,84% (2015–24).
+            </div>
+          </div>
+
+          <!-- Gráficos 2 e 3 lado a lado -->
+          <div class="grid-2" style="margin-top:1.1rem">
+            <div class="chart-card">
+              <div class="chart-head">
+                <div>
+                  <h4 class="chart-title">2. Decomposição do Excesso de Juro Real do Brasil ("Resíduo Brasil")</h4>
+                  <p class="chart-sub" id="e05-decomp-sub">Excesso do Brasil sobre os outros 15 países (critério BCB 5793/DBGG): o fiscal explica uma fração pequena; o grosso é o Resíduo Brasil.</p>
+                </div>
+                <div class="pill-group" id="e05-decomp-win">
+                  <button type="button" class="pill-btn active" data-val="2000–2024 (25 anos)">2000–2024</button>
+                  <button type="button" class="pill-btn" data-val="2003–2013 (Era de Superávit)">2003–2013</button>
+                  <button type="button" class="pill-btn" data-val="2023–2024 (Ciclo Recente)">2023–2024</button>
+                </div>
+              </div>
+              <div class="chart-legend" id="legend-e05-decomp"></div>
+              <div class="chart-box" id="chart-e05-decomp"></div>
+              <div class="chart-source">Fonte: Estudo 05 Bloco 3 (regressão fora da amostra nos outros 15 países, N=374, R²=0,53, sem TUR 2021–24).</div>
+            </div>
+
+            <div class="chart-card">
+              <div class="chart-head">
+                <div>
+                  <h4 class="chart-title">3. Efeito Bumerangue no Brasil (Projeções Locais, 2003–2025)</h4>
+                  <p class="chart-sub">Choque de +1 p.p. no Juro Real Ex-Ante sobe a Conta de Juros em +0,48 a +0,60 p.p. PIB (p&lt;0,001), enquanto +1 p.p. no Primário tem efeito nulo no Juro Ex-Ante</p>
+                </div>
+              </div>
+              <div class="chart-legend" id="legend-e05-lp"></div>
+              <div class="chart-box" id="chart-e05-lp"></div>
+              <div class="chart-source">Fonte: Estudo 05 Bloco 1 (Projeções Locais de Jordà com erros HAC Newey-West, controlando por FEDFUNDS, DGS10, IPCA, PIB e IC-Br US$).</div>
+            </div>
+          </div>
+
+          <!-- Regimes Brasil 1999-2026* resumo visual -->
+          <h4 class="section-title" style="font-size:1.05rem">Linha do Tempo Fiscal e de Juros no Brasil (1999–2026*)</h4>
+          <div class="grid-4" id="e05-regimes-grid"></div>
+
+          <!-- Conclusões Aba 3 -->
+          <div class="conclusions-box">
+            <h3>Principais Conclusões — O que é Mito vs. O que é Verdade sobre Fiscal e Juros</h3>
+            <div class="conclusions-grid">
+              <div class="conc-col">
+                <h4 style="color:var(--coral)">O que os Dados Desmontam (Mitos)</h4>
+                <ul>
+                  <li><strong>Mito 1 ("Basta fazer superávit que o juro cai rápido"):</strong> o Brasil fez 15 anos seguidos de superávit (<code>+2,91%</code>) com juro real ex-ante de <code>9,03%</code>, e nos 16 países o fluxo primário não reduz o juro real de forma mecânica.</li>
+                  <li><strong>Mito 2 ("Dívida pública não importa para juros"):</strong> no painel de 11 países com título soberano de 10 anos (TWFE), <code>+10 p.p.</code> de DBGG elevam o juro real longo de forma altamente significativa (<code>p = 0,0033</code>) — e <strong>5× mais forte em emergentes</strong> (<code>+0,76 p.p.</code> vs. <code>+0,16 p.p.</code> nos avançados).</li>
+                </ul>
+              </div>
+              <div class="conc-col">
+                <h4 style="color:var(--emerald)">Fatos Robustos Comprovados</h4>
+                <ul>
+                  <li><strong>Efeito Bumerangue Financeiro:</strong> no Brasil, <code>+1 p.p.</code> no <button type="button" class="gloss-link" data-gloss="Juro Real Ex-Post vs. Ex-Ante">Juro Real Ex-Ante (?)</button> eleva a conta de juros em <code>+0,48</code> a <code>+0,60 p.p.</code> do PIB em 4–7 trimestres (<code>p &lt; 0,001</code>) por causa das LFTs e da dívida curta.</li>
+                  <li><strong>Poupança e Juro EUA pesam muito:</strong> <code>+10 p.p.</code> de poupança bruta derrubam o juro longo 10Y em <code>-1,12 p.p.</code> (<code>p = 0,0088</code>), e <code>+1 p.p.</code> no juro dos EUA repassa <code>+0,65–0,77 p.p.</code> ao mundo.</li>
+                </ul>
+              </div>
+              <div class="conc-col">
+                <h4 style="color:var(--teal)">O Enigma do "Resíduo Brasil" (+3,3 a +4,1 p.p.)</h4>
+                <ul>
+                  <li>Mesmo controlando por fiscal, inflação, poupança, EUA e status emergente, o Brasil paga <code>+3,3</code> a <code>+4,1 p.p.</code> a mais.</li>
+                  <li><strong>Ortodoxos</strong> atribuem isso à incerteza jurisdicional, rigidez constitucional futura e crédito segmentado; <strong>Heterodoxos</strong> apontam convenção conservadora de juros, meta apertada e dívida pós-fixada (LFTs). Superar esse resíduo exige reformas <em>fiscais e financeiras</em> juntas.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tabela Completa 16 Países (Modo Aprofundado) -->
+          <div class="deep-only">
+            <div class="table-toolbar">
+              <div>
+                <h4 style="margin:0;font-size:.95rem">Tabela Completa dos 16 Países (Médias 2000–2024) + Regressões TWFE</h4>
+                <p class="section-lead" style="margin:0;font-size:.78rem">No Brasil, o primário oficial BCB 5793 foi +0,70% (2002–24), vs. +3,22% no IMF PFMH (juros brutos).</p>
+              </div>
+              <button type="button" class="btn btn-primary btn-sm" id="btn-csv-e05-tbl">Baixar CSV (16 Países)</button>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>País</th><th>Grupo</th><th class="num">Primário IMF %</th><th class="num">Nominal %</th>
+                    <th class="num">DBGG IMF %</th><th class="num">Desp. Juros %</th><th class="num">Inflação (Méd/DP)</th>
+                    <th class="num">Poupança %</th><th class="num">Juro Real BIS %</th><th class="num">Juro Real 10Y %</th>
+                  </tr>
+                </thead>
+                <tbody id="e05-paises-table-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             ABA 4 — PRODUTIVIDADE, POUPANÇA & SALÁRIO MÍNIMO (ESTUDO 06 — NOVO!)
+             ================================================================ -->
+        <section id="tab-estudo06" class="tab-panel" role="tabpanel">
+          <div class="hero-banner">
+            <div>
+              <h2>4. Produtividade, Poupança &amp; Salário Mínimo (Estudo 06)</h2>
+              <p class="citizen-only">
+                Três perguntas que definem o bolso do brasileiro no longo prazo: <strong>como produzir mais riqueza por hora trabalhada</strong>, <strong>por que a poupança do país é baixa</strong> e <strong>qual regra de Salário Mínimo equilibra renda social e contas públicas</strong>.
+              </p>
+              <p class="deep-only">
+                Baseado no <strong>Estudo 06</strong> (<code>85/85</code> séries oficiais validadas: PWT 11.0 via FRED, WDI, IBGE `2072` e PNAD-C, BCB SGS, Ipeadata e RTN). Combina <em>Growth Accounting</em>, <em>Shift-Share</em> (McMillan &amp; Rodrik 2011), Granger em 11 países e simulações duais SFC vs. NK (`2027–2036`).
+              </p>
+            </div>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-sm deep-only" id="btn-csv-e06-ga">CSV Produtividade</button>
+              <button type="button" class="btn btn-sm deep-only" id="btn-csv-e06-sm">CSV 5 Regras SM</button>
+            </div>
+          </div>
+
+          <div class="context-box">
+            <span class="context-kicker">Contexto · Desmistificando os 3 pilares estruturais</span>
+            <p>
+              <strong>1. Produtividade não é "trabalhar mais horas":</strong> é gerar mais valor por trabalhador usando tecnologia, máquinas, boa logística e empresas eficientes — o que medimos via <button type="button" class="gloss-link" data-gloss="Growth Accounting">Growth Accounting (?)</button> e <button type="button" class="gloss-link" data-gloss="Shift-Share">Shift-Share (?)</button>. O Brasil educou mais trabalhadores que qualquer par, mas desperdiçou esse ganho com PTF negativa e baixa conversão de P&amp;D em patentes.
+            </p>
+            <p>
+              <strong>2. Poupança não significa apertar o cinto do consumo popular:</strong> na decomposição <button type="button" class="gloss-link" data-gloss="Poupança Pública vs. Poupança Privada">Poupança Pública vs. Privada (?)</button>, vemos que o setor privado brasileiro poupa <code>23,6%</code> do PIB — mas o governo despoupa <code>-8,96%</code> por causa dos juros, derrubando a poupança total a <code>14,65%</code>. Arrochar o consumo dos mais pobres gera o <button type="button" class="gloss-link" data-gloss="Paradoxo da Parcimônia">Paradoxo da Parcimônia (?)</button>.
+            </p>
+            <p>
+              <strong>3. O Salário Mínimo tem duas faces inseparáveis:</strong> no mercado de trabalho, ajudou a reduzir o Gini sem evidência estatística de alta do desemprego (ver <button type="button" class="gloss-link" data-gloss="Índice de Kaitz">Índice de Kaitz (?)</button>); no orçamento público, a <button type="button" class="gloss-link" data-gloss="Vinculação Previdenciária">Vinculação Previdenciária (?)</button> liga <code>9,87%</code> do PIB (RGPS + BPC + Abono) ao reajuste do piso.
+            </p>
+          </div>
+
+          <!-- 4 KPIs Grandes do Estudo 06 -->
+          <div class="grid-4" id="e06-kpis-grid"></div>
+
+          <!-- SUBSEÇÃO 1: PRODUTIVIDADE -->
+          <div class="chart-card" style="margin-top:1.15rem">
+            <div class="chart-head">
+              <div>
+                <h3 class="chart-title" style="font-size:1.05rem">1. Produtividade: Por que o Brasil Ficou para Trás e Como Virar o Jogo</h3>
+                <p class="chart-sub" id="e06-prod-sub">Alterne entre o diagnóstico dos 11 países (Growth Accounting e Shift-Share) e os 4 motores simulados para 2027–2036.</p>
+              </div>
+              <div class="pill-group" id="e06-prod-mode">
+                <button type="button" class="pill-btn active" data-val="ga">Growth Accounting (11 Países)</button>
+                <button type="button" class="pill-btn" data-val="ss">Shift-Share (Within vs. Between)</button>
+                <button type="button" class="pill-btn" data-val="motores">4 Motores (2027–2036)</button>
+              </div>
+            </div>
+            <div class="chart-legend" id="legend-e06-prod"></div>
+            <div class="chart-box" id="chart-e06-prod"></div>
+            <div class="chart-source" id="e06-prod-src">Fonte: Penn World Table 11.0 (FRED) e World Bank WDI / OIT (Estudo 06 Bloco 1).</div>
+          </div>
+
+          <!-- SUBSEÇÃO 2: POUPANÇA -->
+          <div class="grid-2" style="margin-top:1.15rem">
+            <div class="chart-card">
+              <div class="chart-head">
+                <div>
+                  <h4 class="chart-title">2. Poupança no Brasil: Espelho Contábil &amp; Paradoxo da Parcimônia</h4>
+                  <p class="chart-sub" id="e06-poup-sub">A poupança pública despencou de -1,55% para -8,96% PIB junto à conta de juros (8,99%), enquanto a privada "inflou" a 23,6% sem virar FBKF.</p>
+                </div>
+                <div class="pill-group" id="e06-poup-mode">
+                  <button type="button" class="pill-btn active" data-val="hist">Brasil 2003–2026*</button>
+                  <button type="button" class="pill-btn" data-val="sim">P1 (Arrocho) vs. P2 (Virtuosa)</button>
+                </div>
+              </div>
+              <div class="chart-legend" id="legend-e06-poup"></div>
+              <div class="chart-box" id="chart-e06-poup"></div>
+              <div class="chart-source">Fonte: IBGE Tabela 2072, BCB SGS e Tesouro RTN (Estudo 06 Bloco 2).</div>
+            </div>
+
+            <div class="card" id="e06-granger-card"></div>
+          </div>
+
+          <!-- SUBSEÇÃO 3: SALÁRIO MÍNIMO -->
+          <h3 class="section-title">3. Salário Mínimo: História Real (1995–2026*) e Comparador das 5 Regras (2027–2036)</h3>
+          <p class="section-lead">Veja como o SM cresceu +167% reais desde 1995 (contra +26,5% da produtividade) e compare os trade-offs reais das 5 regras para a próxima década.</p>
+
+          <div class="grid-2">
+            <div class="chart-card">
+              <div class="chart-head">
+                <div>
+                  <h4 class="chart-title">Salário Mínimo Real vs. Produtividade (1995=100) e Gini (1995–2026*)</h4>
+                  <p class="chart-sub">Razão SM/Produtividade dobrou (205,8 em 2025) enquanto o Gini recuou de 59,5 para 50,3</p>
+                </div>
+              </div>
+              <div class="chart-legend" id="legend-e06-sm-hist"></div>
+              <div class="chart-box" id="chart-e06-sm-hist"></div>
+              <div class="chart-source">Fonte: Ipeadata (GAC12_SALMINRE12), World Bank WDI (Produtividade e Gini) e PNAD-C.</div>
+            </div>
+
+            <!-- Comparador Interativo das 5 Regras do SM -->
+            <div class="card">
+              <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem;margin-bottom:.65rem">
+                <h4 style="margin:0;font-size:.96rem">Comparador Interativo: 5 Regras do SM (2027–2036)</h4>
+                <div class="pill-group" id="e06-sm-school-btns">
+                  <button type="button" class="pill-btn active" data-school="ambas">SFC + NK</button>
+                  <button type="button" class="pill-btn" data-school="Modelo_A_SFC">SFC</button>
+                  <button type="button" class="pill-btn" data-school="Modelo_B_NK">NK</button>
+                </div>
+              </div>
+
+              <div class="pill-group" id="e06-sm-regras-btns" style="margin-bottom:.8rem">
+                <button type="button" class="pill-btn" data-regra="Regra1_Congelamento_0pct_Real">R1: Congelamento 0%</button>
+                <button type="button" class="pill-btn" data-regra="Regra2_Formula_Atual_PIB_t2">R2: Atual (PIB t-2)</button>
+                <button type="button" class="pill-btn" data-regra="Regra3_Agressiva_4pct_Real">R3: Agressiva +4%</button>
+                <button type="button" class="pill-btn" data-regra="Regra4A_Produtividade_Com_Vinculacao">R4A: Produt. (c/ Vinc.)</button>
+                <button type="button" class="pill-btn active" data-regra="Regra4B_Produtividade_Desvinc_Parcial_GND4">R4B: Produt. (Desv. 50%→GND4)</button>
+              </div>
+
+              <div class="kpi-grid" id="e06-sm-kpis" style="margin-bottom:.75rem"></div>
+              <div id="e06-sm-tradeoff" class="callout callout-info" style="margin:0;font-size:.82rem"></div>
+            </div>
+          </div>
+
+          <!-- Conclusões Aba 4 -->
+          <div class="conclusions-box">
+            <h3>Principais Conclusões — Produtividade, Poupança e Salário Mínimo</h3>
+            <div class="conclusions-grid">
+              <div class="conc-col">
+                <h4 style="color:var(--teal)">O que os Dados Comprovam</h4>
+                <ul>
+                  <li>O Brasil é <strong>1º/11 em escolaridade</strong> mas <strong>11º/11 em PTF</strong> e <strong>10º/11 em patentes por P&amp;D</strong> — faltou eficiência <em>Within</em> na indústria/serviços e a mudança estrutural virou regressiva pós-2015.</li>
+                  <li>O SM real elevou rendimentos (<code>p = 0,0004</code>) e o bloco fiscal vinculado (<code>9,87%</code> PIB, <code>p = 0,0008</code>) sem evidência de aumento do desemprego (<code>p = 0,697</code>).</li>
+                </ul>
+              </div>
+              <div class="conc-col">
+                <h4 style="color:var(--emerald)">Onde Há Convergência (SFC = NK)</h4>
+                <ul>
+                  <li><strong>Arrochar o consumo popular (P1) fracassa</strong> em ambas as escolas (Paradoxo da Parcimônia); <strong>estancar a despoupança pública (baixando juros) + reinvestimento produtivo (P2)</strong> leva a poupança e a FBKF a ~20% PIB com forte ganho social.</li>
+                  <li><strong>Pacote Completo de Produtividade (Motor 4)</strong> gera salto consensual de <code>+14,6%</code> a <code>+15,7%</code> no PIB.</li>
+                </ul>
+              </div>
+              <div class="conc-col">
+                <h4 style="color:var(--amber)">Onde as Escolas Divergem</h4>
+                <ul>
+                  <li><strong>Na Regra 3 do SM (+4% real):</strong> SFC vê ganho moderado de PIB (+0,95%) pelo consumo; NK vê queda de PIB (-2,0%), alta da informalidade (+8,2 p.p.) e explosão da DBGG (+26,2 p.p.).</li>
+                  <li><strong>Entre Regra 4A e 4B:</strong> é uma escolha política transparente entre preservar ganho real integral nos pisos previdenciários (4A) vs. redirecionar metade para obras/creches e redução da dívida (4B).</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tabelas Aprofundadas Aba 4 -->
+          <div class="deep-only">
+            <div class="table-toolbar">
+              <h4 style="margin:0;font-size:.94rem">Tabela Auditada — 5 Regras de Salário Mínimo em 2036 (SFC vs. NK · desvios vs. Regra 2)</h4>
+              <button type="button" class="btn btn-primary btn-sm" id="btn-csv-e06-sm-tbl">Baixar CSV (5 Regras SM)</button>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Regra do SM</th><th>Modelo</th><th class="num">SM 2036 (R$)</th><th class="num">Kaitz %</th>
+                    <th class="num">Bloco SM %</th><th class="num">GND 4 %</th><th class="num">&Delta; PIB %</th>
+                    <th class="num">&Delta; DBGG p.p.</th><th class="num">&Delta; Gini</th><th class="num">&Delta; Renda 40%</th>
+                  </tr>
+                </thead>
+                <tbody id="e06-sm-table-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             ABA 5 — BRASIL VS. MUNDO & O "PÓS" DA AUSTERIDADE
+             ================================================================ -->
+        <section id="tab-mundo" class="tab-panel" role="tabpanel">
+          <div class="hero-banner">
+            <div>
+              <h2>5. Brasil vs. Mundo (1990–2024) e o "Pós" de 14 Austeridades</h2>
+              <p class="citizen-only">
+                Por que Coreia do Sul e Polônia deram um salto de renda desde 1990 enquanto o Brasil ficou para trás? E o que <strong>realmente aconteceu 10 anos depois</strong> de grandes cortes fiscais em 14 episódios internacionais?
+              </p>
+              <p class="deep-only">
+                Baseado nos Estudos 02 e 03 (World Bank WDI, Penn World Table 11.0 via FRED, FMI WEO/PFMH e OCDE). Respeita exclusão padrão de Irlanda pós-2015 (<em>Leprechaun Economics</em>), recorte pré-COVID (2019) vs. t+10 e cruzamento FMI vs. BCB/RTN no Brasil.
+              </p>
+            </div>
+          </div>
+
+          <div class="context-box">
+            <span class="context-kicker">Contexto · O que a comparação internacional ensina</span>
+            <p>
+              Em 1990, o Brasil tinha quase a mesma renda por habitante (<button type="button" class="gloss-link" data-gloss="PIB per capita PPC">PIB per capita PPC (?)</button>) que a Coreia do Sul e a Polônia (~28%–32% do nível dos EUA). Hoje, a Coreia chegou a <code>72,8%</code> dos EUA e a Polônia a <code>59,6%</code> — enquanto o Brasil recuou para <code>26,0%</code>. O diferencial não foi mágica: foi <strong>produtividade (PTF), investimento sustentado acima de 20%–32% do PIB e exportações industriais</strong>.
+            </p>
+            <p>
+              Na segunda metade desta aba, examinamos <strong>14 ajustes fiscais reais</strong> (1985–2025) para responder: <em>o que vem depois do ajuste?</em> O grande divisor de águas histórico foi ter <strong>moeda própria com câmbio competitivo e queda de juros</strong> (Suécia 1993, Canadá 1994) versus ficar preso ao Euro ou câmbio fixo (Grécia 2010, Itália 2011, Argentina 1998), onde cortes provocaram <button type="button" class="gloss-link" data-gloss="Histerese">Histerese (?)</button> duradoura.
+            </p>
+          </div>
+
+          <div class="chart-card">
+            <div class="chart-head">
+              <div>
+                <h3 class="chart-title" style="font-size:1.05rem">1. A Corrida da Convergência (1990–2024): Brasil vs. 6 Pares</h3>
+                <p class="chart-sub" id="a3-intl-sub"></p>
+              </div>
+              <div class="pill-group" id="intl-metric-btns">
+                <button type="button" class="pill-btn active" data-metric="pib_pc">PIB per capita (PPC)</button>
+                <button type="button" class="pill-btn" data-metric="tfp">Produtividade PTF</button>
+                <button type="button" class="pill-btn" data-metric="fbkf">Investimento (% PIB)</button>
+                <button type="button" class="pill-btn" data-metric="exp_manuf">Manufaturados (% Exp.)</button>
+              </div>
+            </div>
+            <div class="chart-legend" id="legend-a3-intl"></div>
+            <div class="chart-box" id="chart-a3-intl"></div>
+            <div class="chart-source">Fontes: World Bank WDI e Penn World Table 11.0 (FRED, até 2023 para PTF).</div>
+          </div>
+
+          <div class="grid-4" id="a3-paises-cards" style="margin-top:1rem"></div>
+
+          <h3 class="section-title">2. O "Pós" da Austeridade: 14 Episódios Históricos (1985–2025)</h3>
+          <p class="section-lead">
+            Apenas <strong>3 de 13 episódios válidos (23,1%)</strong> reduziram a Dívida/PIB abaixo do nível pré-ajuste em 10 anos (Suécia 1993, Canadá 1994 e Irlanda 1987).
+          </p>
+
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.75rem;margin-bottom:.85rem">
+            <div class="pill-group" id="a3-ep-filters">
+              <button type="button" class="pill-btn active" data-filter="validos">Todos os 13 Válidos</button>
+              <button type="button" class="pill-btn" data-filter="Moeda_Propria">Moeda Própria (7)</button>
+              <button type="button" class="pill-btn" data-filter="Euro_CambioFixo">Euro / Câmbio Fixo (6)</button>
+              <button type="button" class="pill-btn" data-filter="todos14">Incluir Irlanda 2010 (Alerta)</button>
+            </div>
+            <button type="button" class="btn btn-sm deep-only" id="btn-csv-a3">Baixar CSV (14 Episódios)</button>
+          </div>
+
+          <div id="a3-irl-alert" class="callout callout-warn" style="display:none">
+            <strong>Alerta Metodológico — Irlanda 2010–2014 (<em>Leprechaun Economics</em>):</strong> em 2015, a relocação contábil de propriedade intelectual de multinacionais inflou o PIB irlandês em +24,5% em 1 ano. Mantido visível por transparência, mas excluído das médias estatísticas padrão.
+          </div>
+
+          <div class="grid-2">
+            <div class="chart-card">
+              <div class="chart-head">
+                <div>
+                  <h4 class="chart-title">Durante (t0..t+3) vs. Pós (t+4..t+10 pré-COVID)</h4>
+                  <p class="chart-sub">Crescimento médio anual do PIB real (%) em cada episódio selecionado</p>
+                </div>
+              </div>
+              <div class="chart-legend" id="legend-a3-aust"></div>
+              <div class="chart-box" id="chart-a3-austeridade"></div>
+              <div class="chart-source">Fonte: World Bank WDI / FMI WEO. Para episódios 2010–2011, o "Pós" usa recorte até 2019 (pré-COVID).</div>
+            </div>
+
+            <div class="chart-card">
+              <div class="chart-head">
+                <div>
+                  <h4 class="chart-title">Trajetória Mediana: Moeda Própria vs. Euro/Câmbio Fixo</h4>
+                  <p class="chart-sub">PIB per capita real (t0-1 = 100) do ano -3 ao ano +10 após o início do ajuste</p>
+                </div>
+              </div>
+              <div class="chart-legend" id="legend-a3-es"></div>
+              <div class="chart-box" id="chart-a3-eventstudy"></div>
+              <div class="chart-source">Diferença durante o ajuste estatisticamente significativa (Mann-Whitney p = 0,0047 no PIB; p = 0,0081 na FBKF).</div>
+            </div>
+          </div>
+
+          <h4 class="section-title" style="font-size:1.05rem">Estudos de Caso em Destaque (Incluindo Brasil 1999 vs. Brasil 2015)</h4>
+          <div class="grid-3" id="a3-destaques-grid"></div>
+
+          <div class="conclusions-box">
+            <h3>Principais Conclusões — Convergência e Lições das 14 Austeridades</h3>
+            <div class="conclusions-grid">
+              <div class="conc-col">
+                <h4 style="color:var(--teal)">O que os Dados Comprovam</h4>
+                <ul>
+                  <li>O Brasil ficou em <strong>7º de 7 países</strong> em crescimento da PTF (<code>-0,83% a.a.</code>), taxa de investimento (<code>18,2%</code>), poupança (<code>16,2%</code>) e abertura comercial (<code>24,9%</code>).</li>
+                  <li>Nos 13 episódios válidos de austeridade, <strong>69% terminaram com FBKF abaixo do pré-crise</strong> e <strong>46% com cicatriz permanente de PTF</strong>.</li>
+                </ul>
+              </div>
+              <div class="conc-col">
+                <h4 style="color:var(--emerald)">O que Separou Sucesso de Armadilha</h4>
+                <ul>
+                  <li>Os casos de sucesso (Suécia 1993, Canadá 1994, Irlanda 1987) combinaram <strong>corte de gasto corrente + moeda própria competitiva + boom exportador + queda forte dos juros reais</strong>.</li>
+                  <li>O Brasil tem moeda própria — uma vantagem frente à Grécia/Itália —, mas desperdiçou essa vantagem em 2015–19 cortando obras (<code>GND 4</code>) em vez de reformar gastos correntes.</li>
+                </ul>
+              </div>
+              <div class="conc-col">
+                <h4 style="color:var(--amber)">Onde as Escolas Divergem</h4>
+                <ul>
+                  <li><strong>Ortodoxos:</strong> destacam que 100% (3/3) dos ajustes críveis de gasto corrente derrubaram dívida e juros, e que sem ajuste a inércia seria pior.</li>
+                  <li><strong>Heterodoxos:</strong> apontam que Suécia/Canadá surfaram o boom externo dos anos 1990; no pós-2008 (Reino Unido 2010), cortar gastos não impediu a dívida de subir +20 p.p.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="deep-only">
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Episódio</th><th>Regime</th><th>Tipo de Ajuste</th><th class="num">PIB Dur. %</th>
+                    <th class="num">PIB Pós %</th><th class="num">PIB pc t+10*</th><th class="num">Anos Recup.</th>
+                    <th class="num">&Delta; Dívida*</th><th class="num">&Delta; FBKF</th><th class="num">&Delta; Exp.</th><th class="num">PTF Pós</th>
+                  </tr>
+                </thead>
+                <tbody id="a3-ep-table-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             ABA 6 — A DÉCADA DOS TETOS (2016–2026)
+             ================================================================ -->
+        <section id="tab-tetos" class="tab-panel" role="tabpanel">
+          <div class="hero-banner">
+            <div>
+              <h2>6. A Década dos Tetos (2016–2026): Realizado vs. "E se...?"</h2>
+              <p class="citizen-only">
+                O Brasil mudou de regra fiscal quatro vezes em dez anos (Teto EC 95, PEC da Transição, Arcabouço LC 200 e agora EC 143/2026). Veja o que aconteceu de verdade e simule os dois grandes "e se...?" dessa década.
+              </p>
+              <p class="deep-only">
+                Reprodução auditada dos Blocos 1, 2 e 3 do Estudo 04 (<code>painel_regimes_fiscais_rtn_2015_2026.csv</code>, valores reais constantes de Out/2026, erro contábil R$ 0,000000 mi).
+              </p>
+            </div>
+            <div class="pill-group" id="a4-escola-btns">
+              <button type="button" class="pill-btn active" data-school="ambas">SFC + NK</button>
+              <button type="button" class="pill-btn" data-school="Modelo_A_SFC">Só SFC</button>
+              <button type="button" class="pill-btn" data-school="Modelo_B_NK">Só NK</button>
+            </div>
+          </div>
+
+          <div class="context-box">
+            <span class="context-kicker">Contexto · Por que o Teto da EC 95 rachou e a LC 200 disparou a EC 143?</span>
+            <p>
+              Mais de <strong>91% do orçamento federal</strong> são <button type="button" class="gloss-link" data-gloss="Despesas Obrigatórias vs. Discricionárias">Despesas Obrigatórias (?)</button> (Previdência, BPC/LOAS, pessoal, benefícios) que crescem acima da inflação por demografia e vinculações. Quando a EC 95 congelou o gasto total em 0% real, o crescimento automático das obrigatórias esmagou as discricionárias (obras e custeio) rumo ao <button type="button" class="gloss-link" data-gloss="Shutdown Orçamentário">Shutdown Orçamentário (?)</button> — levando sucessivos governos e Congressos a abrir exceções (waivers).
+            </p>
+            <p>
+              Já em 2023, a <strong>PEC da Transição</strong> elevou a despesa em <code>+12,45%</code> reais (sendo <code>R$ 103,0 bi</code> de quitação única de precatórios represados e <code>+7,74%</code> de expansão recorrente). A partir de 2024, o <strong>Arcabouço Fiscal (LC 200)</strong> reduziu o déficit primário para <code>-0,27%</code> PIB — mas com arrecadação recorde (<code>18,88%</code>) e juros nominais em <code>8,99%</code> PIB, a dívida chegou a <code>83,7%</code>, desencadeando a EC 143/2026.
+            </p>
+          </div>
+
+          <div class="grid-4" id="a4-regimes-grid"></div>
+
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:.75rem;margin-top:1.35rem">
+            <div>
+              <h3 class="section-title" style="margin:0">Contrafactual 1: E se o Teto da EC 95 tivesse sido mantido rígido?</h3>
+              <p class="section-lead" style="margin:.2rem 0 0">Abaixo da linha zero, o governo não consegue pagar custeio básico e obras sem reformar despesas obrigatórias.</p>
+            </div>
+            <div class="pill-group" id="a4-ec95-var-btns">
+              <button type="button" class="pill-btn active" data-var="2A_EC95_Rigida_Absoluta_Sem_2020">2A: Sem Orçamento de Guerra (2020)</button>
+              <button type="button" class="pill-btn" data-var="2B_EC95_Rigida_Pos_Pandemia_2021_2026">2B: Só Pós-Pandemia (2021–2026)</button>
+            </div>
+          </div>
+
+          <div id="a4-ec95-callout" class="callout callout-danger"></div>
+
+          <div class="grid-2">
+            <div class="chart-card">
+              <div class="chart-head">
+                <div>
+                  <h4 class="chart-title">Sobra de Discricionárias sob a EC 95 Rígida (R$ bi de out/2026)</h4>
+                  <p class="chart-sub">Shutdown operacional em 2023 (-R$ 67,7 bi) — e em 2024–2025 mesmo sem o Bolsa Família ampliado</p>
+                </div>
+              </div>
+              <div class="chart-legend" id="legend-a4-shut"></div>
+              <div class="chart-box" id="chart-a4-shutdown"></div>
+              <div class="chart-source">Fonte: Estudo 04 sobre Tesouro Nacional (RTN out/2026). Teto 2016 = R$ 2.054,5 bi + exceção Fundeb.</div>
+            </div>
+
+            <div class="chart-card">
+              <div class="chart-head">
+                <div>
+                  <h4 class="chart-title">DBGG (% PIB): Realizado vs. EC 95 Rígida (SFC vs. NK)</h4>
+                  <p class="chart-sub">A dívida cairia bem mais no NK (juros em 3,2%–4,6%), mas com custo severo de PIB e renda no SFC</p>
+                </div>
+              </div>
+              <div class="chart-legend" id="legend-a4-ec95"></div>
+              <div class="chart-box" id="chart-a4-ec95"></div>
+              <div class="chart-source">Fonte: Estudo 04 (<code>bloco2_contrafactual_ec95_sfc_vs_nk.csv</code>).</div>
+            </div>
+          </div>
+
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:.75rem;margin-top:1.5rem">
+            <div>
+              <h3 class="section-title" style="margin:0">Contrafactual 2: PEC da Transição Extrapolada vs. Arcabouço Fiscal (LC 200)</h3>
+              <p class="section-lead" style="margin:.2rem 0 0">Quanto a LC 200/2023 freou a dívida frente à continuidade do ritmo expansionista de 2023?</p>
+            </div>
+            <div class="pill-group" id="a4-tr-var-btns">
+              <button type="button" class="pill-btn active" data-var="3A_Transicao_Recorrente_6pct_aa">3A: Expansão Recorrente (+6% a.a.)</button>
+              <button type="button" class="pill-btn" data-var="3B_Transicao_Forte_10pct_aa">3B: Expansão Forte (+10% a.a.)</button>
+            </div>
+          </div>
+
+          <div class="grid-2" style="margin-top:.75rem">
+            <div class="chart-card">
+              <div class="chart-head">
+                <div>
+                  <h4 class="chart-title">Dívida Pública (DBGG % PIB): LC 200 Realizada vs. Transição Contínua</h4>
+                  <p class="chart-sub">Sem o freio da LC 200, a DBGG em 2026 saltaria para 85,3%–87,2% (+6%) ou 88,1%–93,3% (+10%)</p>
+                </div>
+              </div>
+              <div class="chart-legend" id="legend-a4-tr"></div>
+              <div class="chart-box" id="chart-a4-transicao"></div>
+              <div class="chart-source">Fonte: Estudo 04 (<code>bloco3_contrafactual_transicao_vs_lc200.csv</code>).</div>
+            </div>
+
+            <div class="card" id="a4-tr-summary"></div>
+          </div>
+
+          <div class="conclusions-box">
+            <h3>Principais Conclusões — Lições de 10 Anos de Regras Fiscais</h3>
+            <div class="conclusions-grid">
+              <div class="conc-col">
+                <h4 style="color:var(--coral)">Consenso sobre 2020</h4>
+                <ul>
+                  <li><strong>Ambas as escolas concordam:</strong> sem o Orçamento de Guerra de 2020 (<code>R$ 616,2 bi</code>), a renda dos 40% mais pobres teria desabado <strong>-24,4% a -26,6%</strong> e a recessão teria dobrado.</li>
+                  <li>O <em>shutdown</em> aritmético sob a EC 95 rígida ocorreria em 2023–2025 mesmo sem o Bolsa Família ampliado.</li>
+                </ul>
+              </div>
+              <div class="conc-col">
+                <h4 style="color:var(--emerald)">O Papel Real da LC 200</h4>
+                <ul>
+                  <li>A LC 200 segurou o déficit primário (<code>-0,27%</code> em 2026*) e evitou <code>+1,6</code> a <code>+9,6 p.p.</code> extras de DBGG frente à continuação da PEC da Transição.</li>
+                  <li>Mas não resolveu a pressão estrutural de <code>BPC (+55,9%)</code> e <code>RGPS</code> nem a conta de juros (<code>8,99%</code> PIB).</li>
+                </ul>
+              </div>
+              <div class="conc-col">
+                <h4 style="color:var(--amber)">Onde as Escolas Divergem</h4>
+                <ul>
+                  <li><strong>Ortodoxos:</strong> o <em>shutdown</em> da EC 95 deveria ter forçado a desindexação das obrigatórias; furar o teto manteve o juro alto.</li>
+                  <li><strong>Heterodoxos:</strong> congelar o gasto em 0% real era incompatível com demografia e infraestrutura, e a alta da DBGG em 2026 veio dos juros, não do primário.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="deep-only">
+            <div class="table-toolbar">
+              <h4 style="margin:0;font-size:.94rem">Auditoria Numérica — Contrafactuais 2026 (SFC vs. NK)</h4>
+              <button type="button" class="btn btn-primary btn-sm" id="btn-csv-a4">Baixar CSV (Contrafactuais)</button>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Contrafactual</th><th>Modelo</th><th class="num">&Delta; PIB 2026</th><th class="num">FBKF 2026</th>
+                    <th class="num">Juro Real 2026</th><th class="num">DBGG 2026</th><th class="num">&Delta; DBGG</th><th class="num">&Delta; Renda 40%</th>
+                  </tr>
+                </thead>
+                <tbody id="a4-table-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             ABA 7 — GLOSSÁRIO ECONÔMICO (38 TERMOS)
+             ================================================================ -->
+        <section id="tab-glossario" class="tab-panel" role="tabpanel">
+          <div class="hero-banner">
+            <div>
+              <h2>7. Glossário Econômico: 38 Termos Explicados sem Economês</h2>
+              <p>
+                Encontrou uma sigla estranha como <strong>DBGG</strong>, <strong>PTF</strong>, <strong>Shift-Share</strong> ou <strong>Índice de Kaitz</strong>? Busque abaixo ou filtre por categoria. Cada termo traz: o que significa, um exemplo real com números do Brasil e por que gera debate entre economistas.
+              </p>
+            </div>
+          </div>
+
+          <div class="gloss-toolbar">
+            <input type="text" id="gloss-search" class="filter-input" style="min-width:290px" placeholder="Buscar termo ou palavra-chave (ex.: juros, dívida, PTF, Kaitz, poupança)..." />
+            <div class="pill-group" id="gloss-cat-filters">
+              <button type="button" class="pill-btn active" data-cat="Todos">Todos (38)</button>
+              <button type="button" class="pill-btn" data-cat="Fiscal & Dívida">Fiscal &amp; Dívida</button>
+              <button type="button" class="pill-btn" data-cat="Juros & Moeda">Juros &amp; Moeda</button>
+              <button type="button" class="pill-btn" data-cat="Crescimento & Indústria">Crescimento &amp; Indústria</button>
+              <button type="button" class="pill-btn" data-cat="Trabalho & Social">Trabalho &amp; Social</button>
+              <button type="button" class="pill-btn" data-cat="Modelos & Estatística">Modelos &amp; Estatística</button>
+            </div>
+          </div>
+
+          <p id="gloss-count" class="section-lead" style="margin-top:-.35rem"></p>
+          <div class="gloss-grid" id="gloss-grid"></div>
+        </section>
+
+        <!-- ================================================================
+             ABA 8 — METODOLOGIA, FONTES E LIMITAÇÕES
+             ================================================================ -->
+        <section id="tab-fontes" class="tab-panel" role="tabpanel">
+          <div class="hero-banner">
+            <div>
+              <h2>8. Metodologia, Fontes Oficiais e Honestidade Intelectual</h2>
+              <p>
+                <strong>Modelos econômicos não são bolas de cristal.</strong> São calculadoras transparentes que expõem as consequências lógicas de cada premissa — por isso este projeto mostra sempre duas escolas rivais e publica as críticas mais duras contra si mesmo.
+              </p>
+            </div>
+          </div>
+
+          <div class="context-box">
+            <span class="context-kicker">Contexto · Como garantimos neutralidade científica</span>
+            <p>
+              Este projeto segue um <strong>Protocolo Metodológico Anti-Viés</strong> em 3 camadas: (1) curadoria independente apenas em fontes oficiais primárias; (2) modelagem reproduzível comparando sempre duas tradições econômicas rivais — <button type="button" class="gloss-link" data-gloss="Modelo SFC">Modelo SFC (?)</button> e <button type="button" class="gloss-link" data-gloss="Modelo NK">Modelo NK (?)</button>; e (3) revisão crítica independente ("Advogado do Diabo" — Agente 3), que aplica o princípio da caridade (<em>steelmanning</em>) aos melhores argumentos ortodoxos e heterodoxos antes da publicação.
+            </p>
+          </div>
+
+          <h3 class="section-title">Por que existem duas escolas no simulador?</h3>
+          <div class="grid-2">
+            <div class="card" style="border-top:4px solid var(--teal)">
+              <span class="badge badge-teal">Modelo A — Pós-Keynesiano / SFC</span>
+              <h4 style="margin:.5rem 0 .35rem">Foco em Demanda, Obras Públicas e Risco de Recessão</h4>
+              <p style="font-size:.86rem;color:var(--ink-soft);margin:0 0 .55rem">
+                Parte da premissa de que a economia frequentemente opera com capacidade ociosa. Cortar obras e transferências derruba o PIB e a arrecadação (multiplicador alto, <code>k ≈ 1,45</code>) e pode deixar cicatrizes (histerese), enquanto o juro responde menos mecanicamente ao nível de dívida (<code>&phi;<sub>d</sub> = 0,03</code>).
+              </p>
+              <p style="font-size:.8rem;color:var(--muted);margin:0">
+                <strong>Ponto forte:</strong> captura bem o custo social de cortes em recessão e o papel indutor de obras. <strong>Ponto cego:</strong> pode subestimar a alta de juros/inflação se o mercado perder confiança na solvência da dívida.
+              </p>
+            </div>
+
+            <div class="card" style="border-top:4px solid var(--amber)">
+              <span class="badge badge-amber">Modelo B — Novo-Keynesiano / Estilo BCB</span>
+              <h4 style="margin:.5rem 0 .35rem">Foco em Credibilidade Fiscal, Juro Neutro e Inflação</h4>
+              <p style="font-size:.86rem;color:var(--ink-soft);margin:0 0 .55rem">
+                Parte da premissa de que déficits e dívida alta elevam o prêmio de risco e o juro neutro <code>r*</code> (<code>&phi;<sub>d</sub> = 0,16</code>), forçando o BC a manter a Selic elevada (Regra de Taylor). Um ajuste crível derruba juros e destrava o investimento privado (<em>crowding-in</em>).
+              </p>
+              <p style="font-size:.8rem;color:var(--muted);margin:0">
+                <strong>Ponto forte:</strong> explica por que juros reais de 9% travam o país sob incerteza fiscal. <strong>Ponto cego:</strong> pode supor queda rápida demais de juros e subestimar o estrago social/estatal de cortes lineares.
+              </p>
+            </div>
+          </div>
+
+          <div class="deep-only" style="margin-top:1.15rem">
+            <div class="card">
+              <h3 style="margin:0 0 .55rem;font-family:var(--font-serif)">Equações Estruturais do Motor do Simulador (2027–2036)</h3>
+              <div class="eq-block">1. Dinâmica da DBGG: d_t = d_{t-1} * (1 + r_t/100) / (1 + g_t/100) - s_t + 0,25</div>
+              <div class="eq-block">2. Juro Neutro &amp; Taylor: r*_t = r*_0 + phi_d_eff * (d_{t-1} - 83,70) - cred_cut - prim_bonus - ptf_bonus ; r_t = 0,45*r_{t-1} + 0,55*(r*_t + phi_pi*(pi_t - 3,0))</div>
+              <div class="eq-block">3. Produto &amp; Hiato (IS): g_t = g_pot_t + 0,55*(hiato_t - hiato_{t-1}) + 0,15*hiato_t</div>
+              <div class="eq-block">4. PIB Potencial: g_pot_t = 1,95% + dPTF_t + lambda_infra*(GND4_t - 0,55)*2,0 + spread_pot - asfixia_drag - histerese*max(0, -hiato)</div>
+              <div class="eq-block">5. Gatilho EC 143/2026: gatilho_t = (d_{t-1} &gt; d_{t-2}) ; ativo =&gt; corte linear de -30% no custeio adm. (&lt; piso histórico 0,51% PIB)</div>
+            </div>
+          </div>
+
+          <h3 class="section-title">Auditoria Crítica Anti-Viés ("Advogado do Diabo" — Agente 3)</h3>
+          <div class="grid-2">
+            <div class="card">
+              <span class="badge badge-amber">Crítica Ortodoxa Mais Forte</span>
+              <ul style="font-size:.84rem;color:var(--ink-soft);padding-left:1.1rem;margin:.55rem 0 0">
+                <li><strong>EC 95:</strong> o <em>shutdown</em> aritmético foi desenhado para forçar desindexação das obrigatórias; furar o teto sem reformá-las levou a DBGG a 83,7% com juros &gt;9%.</li>
+                <li><strong>Austeridade:</strong> 3/3 ajustes críveis de gasto corrente (Suécia, Canadá, Irlanda 87) derrubaram dívida e juros pela metade; comparar contra <code>t0-1</code> ignora a explosão da inércia.</li>
+                <li><strong>EC 143/2026:</strong> sem desindexar pisos constitucionais, o gatilho de 1,8% não estabiliza a DBGG sozinho e o Fundo Estruturante tem risco político de virar "orçamento paralelo".</li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <span class="badge badge-teal">Crítica Heterodoxa Mais Forte</span>
+              <ul style="font-size:.84rem;color:var(--ink-soft);padding-left:1.1rem;margin:.55rem 0 0">
+                <li><strong>Juros &amp; 2026:</strong> o déficit primário já caiu a -0,27% PIB; a DBGG subiu pelos <strong>juros nominais de 8,99% PIB</strong>. O Estudo 05 confirma que o "Resíduo Brasil" é 80%+ do excesso de juro.</li>
+                <li><strong>Austeridade:</strong> Suécia/Canadá surfaram o boom externo dos anos 1990; no pós-2008 (Reino Unido 2010, Brasil 2015), cortes destruíram investimento e PTF.</li>
+                <li><strong>Economia Política da EC 143:</strong> lobbies bloqueiam cortes de renúncias fiscais, enquanto o corte linear de -30% no custeio atinge imediatamente serviços essenciais.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="callout callout-warn" style="margin-top:1rem">
+            <strong>Ressalvas Obrigatórias:</strong> (1) <code>2026*</code> é preliminar (12m até out/2026 sobre PIB 4T até 2026Q3); (2) o simulador web é semi-estrutural anual e não modela crises não-lineares súbitas (pânico cambial ou colapso externo); (3) a EC 143/2026 depende de regulamentação infraconstitucional; (4) no Estudo 05, a sensibilidade 5× maior da DBGG em emergentes no 10Y vem de 4 emergentes OCDE (`MEX, CHL, POL, ZAF`) e é sugestiva, não definitiva para o Brasil.
+          </div>
+
+          <div class="grid-2" style="margin-top:1rem">
+            <div class="card">
+              <h4 style="margin:0 0 .45rem">Fontes Oficiais Primárias</h4>
+              <ul style="font-size:.82rem;color:var(--ink-soft);padding-left:1.1rem;margin:0;line-height:1.62">
+                <li><strong>BCB (SGS &amp; Olinda):</strong> IPCA (433), Selic (4390/432), Câmbio Real (11752), DBGG (13762), NFSP (5793/5760), Crédito/Spread (20786), IC-Br (27574) e Focus IPCA 12m.</li>
+                <li><strong>IBGE (SIDRA):</strong> Contas Nacionais Trimestrais (1846/1621) e PNAD Contínua (6381, 4097, 6390, 8529).</li>
+                <li><strong>Tesouro Nacional:</strong> RTN (série histórica out/2026 em R$ constantes, GND 4 vs. GND 5 e Custeio Adm.).</li>
+                <li><strong>Bases Internacionais:</strong> BIS (`WS_CBPOL`), FMI (WEO &amp; PFMH), World Bank (WDI), Penn World Table 11.0 (FRED), OECD MEI (10Y) e Ipeadata (`SWAPDI360`, `EMBI+`, Termos de Troca).</li>
+              </ul>
+            </div>
+
+            <div class="card">
+              <h4 style="margin:0 0 .45rem">Central de Dados Abertos (Download Direto)</h4>
+              <p style="font-size:.82rem;color:var(--ink-soft);margin:0 0 .8rem">
+                Exporte qualquer base auditada diretamente do navegador para conferir em Excel, Python ou R.
+              </p>
+              <div style="display:flex;flex-wrap:wrap;gap:.5rem">
+                <button type="button" class="btn btn-primary btn-sm" id="btn-dl-json">Baixar JSON Completo</button>
+                <button type="button" class="btn btn-sm" id="btn-dl-brasil">CSV Brasil (1989–2026*)</button>
+                <button type="button" class="btn btn-sm" id="btn-dl-e05">CSV 16 Países (Estudo 05)</button>
+                <button type="button" class="btn btn-sm" id="btn-dl-e06">CSV Produtividade &amp; SM (Estudo 06)</button>
+                <button type="button" class="btn btn-sm" id="btn-dl-episodios">CSV 14 Austeridades</button>
+                <button type="button" class="btn btn-sm" id="btn-dl-tetos">CSV Contrafactuais 2016–2026</button>
+              </div>
+              <p id="meta-geracao" style="font-size:.74rem;color:var(--muted);margin:.85rem 0 0"></p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <strong>Projeto Brasil Economia</strong> · Simulador estático aberto, 100% offline e sem rastreadores · Dados oficiais IBGE, BCB, Tesouro Nacional, BIS, FMI, Banco Mundial e PWT 11.0.
+      </footer>
+    </div>
+  </div>
+
+  <!-- Tooltip flutuante global para todos os gráficos SVG -->
+  <div id="chart-tooltip" class="chart-tooltip" aria-hidden="true"></div>
+
+  <script src="dados_simulador.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

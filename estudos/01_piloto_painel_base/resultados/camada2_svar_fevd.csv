@@ -1,0 +1,41 @@
+ordem,horizonte,variavel,variavel_label,choque_dlog_pib,choque_dlog_fbkf,choque_dlog_ind_transf,choque_d_juro_real,choque_dlog_cambio_efetivo_real
+Ordem_A,1,dlog_pib,PIB,100.0,0.0,0.0,0.0,0.0
+Ordem_A,1,dlog_fbkf,FBKF,58.98,41.02,0.0,0.0,0.0
+Ordem_A,1,dlog_ind_transf,Ind. Transf.,72.33,1.22,26.46,0.0,0.0
+Ordem_A,1,d_juro_real,Juro Real,10.15,0.27,0.61,88.98,0.0
+Ordem_A,1,dlog_cambio_efetivo_real,Câmbio Real,4.88,0.48,0.23,6.6,87.81
+Ordem_A,4,dlog_pib,PIB,97.28,1.02,0.41,0.27,1.01
+Ordem_A,4,dlog_fbkf,FBKF,60.71,36.4,0.87,0.06,1.96
+Ordem_A,4,dlog_ind_transf,Ind. Transf.,65.08,5.76,27.87,0.03,1.25
+Ordem_A,4,d_juro_real,Juro Real,10.98,0.44,0.46,83.97,4.15
+Ordem_A,4,dlog_cambio_efetivo_real,Câmbio Real,5.61,4.54,1.31,7.17,81.38
+Ordem_A,8,dlog_pib,PIB,97.28,1.02,0.41,0.28,1.01
+Ordem_A,8,dlog_fbkf,FBKF,60.71,36.39,0.87,0.07,1.96
+Ordem_A,8,dlog_ind_transf,Ind. Transf.,65.08,5.76,27.87,0.03,1.25
+Ordem_A,8,d_juro_real,Juro Real,11.0,0.45,0.46,83.83,4.26
+Ordem_A,8,dlog_cambio_efetivo_real,Câmbio Real,5.62,4.53,1.31,7.26,81.28
+Ordem_A,12,dlog_pib,PIB,97.28,1.02,0.41,0.28,1.01
+Ordem_A,12,dlog_fbkf,FBKF,60.71,36.39,0.87,0.07,1.96
+Ordem_A,12,dlog_ind_transf,Ind. Transf.,65.08,5.76,27.87,0.03,1.25
+Ordem_A,12,d_juro_real,Juro Real,11.0,0.45,0.46,83.83,4.26
+Ordem_A,12,dlog_cambio_efetivo_real,Câmbio Real,5.62,4.53,1.31,7.26,81.28
+Ordem_B,1,dlog_cambio_efetivo_real,Câmbio Real,0.0,0.0,0.0,0.0,100.0
+Ordem_B,1,d_juro_real,Juro Real,0.0,0.0,0.0,97.29,2.71
+Ordem_B,1,dlog_pib,PIB,82.17,0.0,0.0,12.95,4.88
+Ordem_B,1,dlog_fbkf,FBKF,52.3,40.58,0.0,5.54,1.57
+Ordem_B,1,dlog_ind_transf,Ind. Transf.,56.51,1.33,26.13,11.82,4.21
+Ordem_B,4,dlog_cambio_efetivo_real,Câmbio Real,0.05,3.22,1.64,3.06,92.04
+Ordem_B,4,d_juro_real,Juro Real,0.96,0.36,0.16,88.84,9.68
+Ordem_B,4,dlog_pib,PIB,79.84,0.9,0.45,12.62,6.18
+Ordem_B,4,dlog_fbkf,FBKF,50.73,35.69,0.82,7.02,5.74
+Ordem_B,4,dlog_ind_transf,Ind. Transf.,51.52,5.48,27.91,10.54,4.55
+Ordem_B,8,dlog_cambio_efetivo_real,Câmbio Real,0.05,3.22,1.63,3.16,91.94
+Ordem_B,8,d_juro_real,Juro Real,0.99,0.37,0.16,88.65,9.83
+Ordem_B,8,dlog_pib,PIB,79.84,0.9,0.45,12.62,6.18
+Ordem_B,8,dlog_fbkf,FBKF,50.72,35.69,0.82,7.03,5.74
+Ordem_B,8,dlog_ind_transf,Ind. Transf.,51.52,5.48,27.91,10.54,4.55
+Ordem_B,12,dlog_cambio_efetivo_real,Câmbio Real,0.05,3.22,1.63,3.16,91.94
+Ordem_B,12,d_juro_real,Juro Real,0.99,0.37,0.16,88.65,9.83
+Ordem_B,12,dlog_pib,PIB,79.84,0.9,0.45,12.62,6.18
+Ordem_B,12,dlog_fbkf,FBKF,50.72,35.69,0.82,7.03,5.74
+Ordem_B,12,dlog_ind_transf,Ind. Transf.,51.52,5.48,27.91,10.54,4.55

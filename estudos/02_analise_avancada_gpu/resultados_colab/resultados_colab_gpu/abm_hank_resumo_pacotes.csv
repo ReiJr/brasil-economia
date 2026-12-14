@@ -1,0 +1,6 @@
+Pacote,ΔPIB_T20_%,FBKF_%PIB,Ind_%VA,IPCA_%,JuroReal_%,DBGG_%PIB,ΔDBGG_pp,Gini,Renda_40pobres,Formal_%,ContaProp_%,Desocup_%,FalenciaInd_%
+Baseline (Inércia 2025),0.0,17.161,12.924,1.842,4.694,108.539,0.0,0.5075,101.95,42.54,41.79,8.63,1.687
+Pacote 1: Consolidação Fiscal Pura,-0.84,17.161,12.98,1.8,3.835,102.176,-6.36,0.5112,97.34,40.43,43.35,9.92,1.546
+Pacote 2: Impulso Desenvolvimentista (GND4 + Crédito Dir. + Câmbio),4.08,18.622,15.576,3.311,8.121,113.981,5.44,0.5018,114.81,49.98,36.35,5.42,0.843
+Pacote 3: Agenda de Produtividade & Crédito (Neutro Fiscal),6.84,18.278,14.53,1.8,4.115,92.009,-16.53,0.5018,114.23,51.31,35.64,5.84,0.141
+Pacote 4: Estratégia Híbrida ('Pacto de Saída'),6.82,18.994,14.841,2.188,4.967,94.404,-14.14,0.5023,115.72,50.39,36.15,5.64,0.141

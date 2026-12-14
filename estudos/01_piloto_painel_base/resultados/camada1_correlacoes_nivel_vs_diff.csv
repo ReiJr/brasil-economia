@@ -1,0 +1,16 @@
+par,var1_nivel,var2_nivel,r_nivel,p_nivel_ingenuo,n_nivel,r_diferenca,p_diferenca,n_diferenca,mudanca_abs_r,inversao_sinal
+PIB (100*ln) vs. FBKF (100*ln),log_pib,log_fbkf,0.9237,0.0,120,0.732,0.0,119,0.1917,False
+PIB (100*ln) vs. Ind. Transf. (100*ln),log_pib,log_ind_transf,0.6693,0.0,120,0.8186,0.0,119,0.1493,False
+PIB (100*ln) vs. Juro Real (% a.a.),log_pib,juro_real,-0.7583,0.0,120,-0.2096,0.0221,119,0.5486,False
+PIB (100*ln) vs. Câmbio Efet. Real (100*ln),log_pib,log_cambio_efetivo_real,0.2701,0.0029,120,-0.2524,0.0056,119,0.5225,True
+"PIB (100*ln) vs. DBGG (% PIB, 2007Q1+)",log_pib,dbgg,0.453,0.0,76,-0.1581,0.1756,75,0.6111,True
+FBKF (100*ln) vs. Ind. Transf. (100*ln),log_fbkf,log_ind_transf,0.75,0.0,120,0.6094,0.0,119,0.1406,False
+FBKF (100*ln) vs. Juro Real (% a.a.),log_fbkf,juro_real,-0.7031,0.0,120,-0.1877,0.041,119,0.5154,False
+FBKF (100*ln) vs. Câmbio Efet. Real (100*ln),log_fbkf,log_cambio_efetivo_real,0.0085,0.9265,120,-0.1972,0.0316,119,0.2057,True
+"FBKF (100*ln) vs. DBGG (% PIB, 2007Q1+)",log_fbkf,dbgg,-0.2578,0.0245,76,-0.1233,0.2918,75,0.1345,False
+Ind. Transf. (100*ln) vs. Juro Real (% a.a.),log_ind_transf,juro_real,-0.5967,0.0,120,-0.1899,0.0386,119,0.4068,False
+Ind. Transf. (100*ln) vs. Câmbio Efet. Real (100*ln),log_ind_transf,log_cambio_efetivo_real,-0.1488,0.1047,120,-0.2582,0.0046,119,0.1094,False
+"Ind. Transf. (100*ln) vs. DBGG (% PIB, 2007Q1+)",log_ind_transf,dbgg,-0.7741,0.0,76,0.0509,0.6643,75,0.825,True
+Juro Real (% a.a.) vs. Câmbio Efet. Real (100*ln),juro_real,log_cambio_efetivo_real,-0.3991,0.0,120,-0.0542,0.5583,119,0.3449,False
+"Juro Real (% a.a.) vs. DBGG (% PIB, 2007Q1+)",juro_real,dbgg,-0.2296,0.046,76,-0.0159,0.8921,75,0.2137,False
+"Câmbio Efet. Real (100*ln) vs. DBGG (% PIB, 2007Q1+)",log_cambio_efetivo_real,dbgg,0.869,0.0,76,0.2807,0.0147,75,0.5883,False

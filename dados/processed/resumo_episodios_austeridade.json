@@ -1,0 +1,1152 @@
+{
+  "auditoria_fontes": [
+    {
+      "fonte": "World Bank WDI",
+      "codigo": "NY.GDP.MKTP.KD.ZG",
+      "coluna": "pib_var_real_wdi_pct",
+      "n_validos": 439,
+      "n_paises": 11,
+      "inicio": 1985,
+      "fim": 2025
+    },
+    {
+      "fonte": "World Bank WDI",
+      "codigo": "NY.GDP.PCAP.PP.KD",
+      "coluna": "pib_per_capita_ppc_const",
+      "n_validos": 396,
+      "n_paises": 11,
+      "inicio": 1990,
+      "fim": 2025
+    },
+    {
+      "fonte": "World Bank WDI",
+      "codigo": "NY.GDP.PCAP.KD",
+      "coluna": "pib_per_capita_usd2015",
+      "n_validos": 441,
+      "n_paises": 11,
+      "inicio": 1985,
+      "fim": 2025
+    },
+    {
+      "fonte": "World Bank WDI",
+      "codigo": "NE.GDI.FTOT.ZS",
+      "coluna": "fbkf_pct_pib",
+      "n_validos": 433,
+      "n_paises": 11,
+      "inicio": 1985,
+      "fim": 2025
+    },
+    {
+      "fonte": "World Bank WDI",
+      "codigo": "NV.IND.MANF.ZS",
+      "coluna": "industria_transf_pct_pib",
+      "n_validos": 376,
+      "n_paises": 11,
+      "inicio": 1985,
+      "fim": 2025
+    },
+    {
+      "fonte": "World Bank WDI",
+      "codigo": "SL.UEM.TOTL.ZS",
+      "coluna": "desemprego_wdi_pct",
+      "n_validos": 385,
+      "n_paises": 11,
+      "inicio": 1991,
+      "fim": 2025
+    },
+    {
+      "fonte": "World Bank WDI",
+      "codigo": "NE.CON.GOVT.ZS",
+      "coluna": "consumo_governo_pct_pib",
+      "n_validos": 431,
+      "n_paises": 11,
+      "inicio": 1985,
+      "fim": 2025
+    },
+    {
+      "fonte": "World Bank WDI",
+      "codigo": "NE.EXP.GNFS.ZS",
+      "coluna": "exportacoes_pct_pib",
+      "n_validos": 433,
+      "n_paises": 11,
+      "inicio": 1985,
+      "fim": 2025
+    },
+    {
+      "fonte": "World Bank WDI",
+      "codigo": "FP.CPI.TOTL.ZG",
+      "coluna": "inflacao_cpi_wdi_pct",
+      "n_validos": 402,
+      "n_paises": 11,
+      "inicio": 1985,
+      "fim": 2025
+    },
+    {
+      "fonte": "World Bank WDI",
+      "codigo": "FR.INR.RINR",
+      "coluna": "juro_real_wdi_pct",
+      "n_validos": 158,
+      "n_paises": 6,
+      "inicio": 1985,
+      "fim": 2025
+    },
+    {
+      "fonte": "World Bank WDI",
+      "codigo": "PX.REX.REER",
+      "coluna": "reer_idx",
+      "n_validos": 361,
+      "n_paises": 9,
+      "inicio": 1985,
+      "fim": 2025
+    },
+    {
+      "fonte": "World Bank WDI",
+      "codigo": "SI.POV.GINI",
+      "coluna": "gini_idx",
+      "n_validos": 329,
+      "n_paises": 11,
+      "inicio": 1985,
+      "fim": 2024
+    },
+    {
+      "fonte": "World Bank WDI",
+      "codigo": "GC.DOD.TOTL.GD.ZS",
+      "coluna": "divida_central_wdi_pct_pib",
+      "n_validos": 90,
+      "n_paises": 6,
+      "inicio": 1990,
+      "fim": 2024
+    },
+    {
+      "fonte": "IMF DataMapper (WEO/PFMH)",
+      "codigo": "GGXWDG_NGDP",
+      "coluna": "divida_bruta_imf_pct_pib",
+      "n_validos": 380,
+      "n_paises": 11,
+      "inicio": 1985,
+      "fim": 2025
+    },
+    {
+      "fonte": "IMF DataMapper (WEO/PFMH)",
+      "codigo": "GGXCNL_NGDP",
+      "coluna": "resultado_nominal_imf_pct_pib",
+      "n_validos": 390,
+      "n_paises": 11,
+      "inicio": 1985,
+      "fim": 2025
+    },
+    {
+      "fonte": "IMF DataMapper (WEO/PFMH)",
+      "codigo": "pb",
+      "coluna": "resultado_primario_imf_pct_pib",
+      "n_validos": 408,
+      "n_paises": 11,
+      "inicio": 1985,
+      "fim": 2024
+    },
+    {
+      "fonte": "IMF DataMapper (WEO/PFMH)",
+      "codigo": "rev",
+      "coluna": "receita_geral_imf_pct_pib",
+      "n_validos": 408,
+      "n_paises": 11,
+      "inicio": 1985,
+      "fim": 2024
+    },
+    {
+      "fonte": "IMF DataMapper (WEO/PFMH)",
+      "codigo": "exp",
+      "coluna": "despesa_geral_imf_pct_pib",
+      "n_validos": 408,
+      "n_paises": 11,
+      "inicio": 1985,
+      "fim": 2024
+    },
+    {
+      "fonte": "IMF DataMapper (WEO/PFMH)",
+      "codigo": "prim_exp",
+      "coluna": "despesa_primaria_imf_pct_pib",
+      "n_validos": 408,
+      "n_paises": 11,
+      "inicio": 1985,
+      "fim": 2024
+    },
+    {
+      "fonte": "IMF DataMapper (WEO/PFMH)",
+      "codigo": "ie",
+      "coluna": "juros_divida_imf_pct_pib",
+      "n_validos": 408,
+      "n_paises": 11,
+      "inicio": 1985,
+      "fim": 2024
+    },
+    {
+      "fonte": "IMF DataMapper (WEO/PFMH)",
+      "codigo": "NGDP_RPCH",
+      "coluna": "pib_var_real_imf_pct",
+      "n_validos": 434,
+      "n_paises": 11,
+      "inicio": 1985,
+      "fim": 2025
+    },
+    {
+      "fonte": "IMF DataMapper (WEO/PFMH)",
+      "codigo": "LUR",
+      "coluna": "desemprego_imf_pct",
+      "n_validos": 430,
+      "n_paises": 11,
+      "inicio": 1985,
+      "fim": 2025
+    },
+    {
+      "fonte": "IMF DataMapper (WEO/PFMH)",
+      "codigo": "PCPIPCH",
+      "coluna": "inflacao_cpi_imf_pct",
+      "n_validos": 418,
+      "n_paises": 11,
+      "inicio": 1985,
+      "fim": 2025
+    }
+  ],
+  "validacoes_cruzadas": {
+    "pib_real_wdi_vs_imf": {
+      "n_obs_comuns": 434,
+      "diff_media_abs_pp": 0.1838,
+      "diff_mediana_abs_pp": 0.0291
+    },
+    "desemprego_wdi_ilo_vs_imf_weo": {
+      "n_obs_comuns": 382,
+      "diff_media_abs_pp": 0.3871,
+      "diff_mediana_abs_pp": 0.088
+    },
+    "imf_identidade_pb_eq_rev_menos_prim_exp": {
+      "n_obs_comuns": 408,
+      "diff_max_abs_pp": 0.0
+    }
+  },
+  "paineis_gerados": {
+    "painel_austeridade_internacional.csv": {
+      "n_linhas": 451,
+      "n_colunas": 32,
+      "paises": 11,
+      "anos": "1985–2025"
+    },
+    "painel_event_study_episodios.csv": {
+      "n_linhas": 192,
+      "n_colunas": 22,
+      "n_episodios": 14
+    }
+  },
+  "episodios": [
+    {
+      "id": "SWE_1993_1998",
+      "nome": "Suécia (1993–1998)",
+      "pais": "SWE",
+      "t0": 1993,
+      "tf": 1998,
+      "regime_monetario": "Moeda própria / câmbio flutuante (pós-nov/1992)",
+      "literatura_ref": "Ortodoxa (Alesina et al.)",
+      "ajuste_fiscal_t0m1_a_tf": {
+        "delta_primario_pp": 8.41,
+        "delta_despesa_primaria_pp": 11.82,
+        "delta_receita_pp": 20.23,
+        "primario_t0m1": -3.25,
+        "primario_tf": 5.16
+      },
+      "divida_bruta_pct_pib": {
+        "t0m1": null,
+        "tf": 65.4,
+        "t0_mais_5": 65.4,
+        "t0_mais_10_ou_ult": [
+          49.5,
+          2003
+        ]
+      },
+      "crescimento_pib_medio_pct": {
+        "durante_ajuste": 2.51,
+        "pos_ajuste_tfp1_a_tfp5": 2.87
+      },
+      "pib_pc_real_base_t0m1_100": {
+        "tf": 113.5,
+        "t0_mais_5": 113.5,
+        "t0_mais_10_ou_ult": [
+          129.1,
+          2003
+        ]
+      },
+      "fbkf_pct_pib": {
+        "t0m1": 22.75,
+        "durante_media": 19.72,
+        "pos_tfp1_a_tfp5": 21.57
+      },
+      "desemprego_pct": {
+        "t0m1": 5.72,
+        "pico_ajuste": 10.36,
+        "t0_mais_10_ou_ult": [
+          5.55,
+          2003
+        ]
+      },
+      "juro_10y_nom_pct": {
+        "t0m1": 10.02,
+        "tf": 4.99,
+        "t0_mais_10_ou_ult": [
+          4.64,
+          2003
+        ]
+      },
+      "pwt_tfp_base_t0m1_100": {
+        "tf": 109.8,
+        "t0_mais_10_ou_2023": [
+          116.6,
+          2003
+        ]
+      }
+    },
+    {
+      "id": "CAN_1994_1999",
+      "nome": "Canadá (1994–1999)",
+      "pais": "CAN",
+      "t0": 1994,
+      "tf": 1999,
+      "regime_monetario": "Moeda própria / câmbio flutuante",
+      "literatura_ref": "Ortodoxa (Alesina et al.)",
+      "ajuste_fiscal_t0m1_a_tf": {
+        "delta_primario_pp": 8.77,
+        "delta_despesa_primaria_pp": -7.99,
+        "delta_receita_pp": 0.78,
+        "primario_t0m1": 0.48,
+        "primario_tf": 9.25
+      },
+      "divida_bruta_pct_pib": {
+        "t0m1": 94.7,
+        "tf": 89.0,
+        "t0_mais_5": 89.0,
+        "t0_mais_10_ou_ult": [
+          71.9,
+          2004
+        ]
+      },
+      "crescimento_pib_medio_pct": {
+        "durante_ajuste": 3.7,
+        "pos_ajuste_tfp1_a_tfp5": 2.98
+      },
+      "pib_pc_real_base_t0m1_100": {
+        "tf": 117.3,
+        "t0_mais_5": 117.3,
+        "t0_mais_10_ou_ult": [
+          129.2,
+          2004
+        ]
+      },
+      "fbkf_pct_pib": {
+        "t0m1": 18.66,
+        "durante_media": 19.6,
+        "pos_tfp1_a_tfp5": 20.12
+      },
+      "desemprego_pct": {
+        "t0m1": 11.38,
+        "pico_ajuste": 10.39,
+        "t0_mais_10_ou_ult": [
+          7.18,
+          2004
+        ]
+      },
+      "juro_10y_nom_pct": {
+        "t0m1": 7.25,
+        "tf": 5.54,
+        "t0_mais_10_ou_ult": [
+          4.58,
+          2004
+        ]
+      },
+      "pwt_tfp_base_t0m1_100": {
+        "tf": 103.2,
+        "t0_mais_10_ou_2023": [
+          105.5,
+          2004
+        ]
+      }
+    },
+    {
+      "id": "IRL_1987_1990",
+      "nome": "Irlanda (1987–1990)",
+      "pais": "IRL",
+      "t0": 1987,
+      "tf": 1990,
+      "regime_monetario": "SME / realinhamento cambial (1986) + abertura UE",
+      "literatura_ref": "Ortodoxa (Giavazzi & Pagano 1990)",
+      "ajuste_fiscal_t0m1_a_tf": {
+        "delta_primario_pp": 6.31,
+        "delta_despesa_primaria_pp": -8.71,
+        "delta_receita_pp": -2.4,
+        "primario_t0m1": -1.3,
+        "primario_tf": 5.01
+      },
+      "divida_bruta_pct_pib": {
+        "t0m1": null,
+        "tf": null,
+        "t0_mais_5": null,
+        "t0_mais_10_ou_ult": [
+          61.6,
+          1997
+        ]
+      },
+      "crescimento_pib_medio_pct": {
+        "durante_ajuste": 6.04,
+        "pos_ajuste_tfp1_a_tfp5": 4.67
+      },
+      "pib_pc_real_base_t0m1_100": {
+        "tf": 127.3,
+        "t0_mais_5": 132.4,
+        "t0_mais_10_ou_ult": [
+          182.1,
+          1997
+        ]
+      },
+      "fbkf_pct_pib": {
+        "t0m1": 17.77,
+        "durante_media": 17.73,
+        "pos_tfp1_a_tfp5": 17.17
+      },
+      "desemprego_pct": {
+        "t0m1": 18.1,
+        "pico_ajuste": 18.8,
+        "t0_mais_10_ou_ult": [
+          10.19,
+          1997
+        ]
+      },
+      "juro_10y_nom_pct": {
+        "t0m1": 11.4,
+        "tf": 10.44,
+        "t0_mais_10_ou_ult": [
+          6.3,
+          1997
+        ]
+      },
+      "pwt_tfp_base_t0m1_100": {
+        "tf": 117.3,
+        "t0_mais_10_ou_2023": [
+          150.7,
+          1997
+        ]
+      }
+    },
+    {
+      "id": "IRL_2010_2014",
+      "nome": "Irlanda (2010–2014)",
+      "pais": "IRL",
+      "t0": 2010,
+      "tf": 2014,
+      "regime_monetario": "Zona do Euro (sem moeda própria)",
+      "literatura_ref": "Debate misto (alerta PIB pós-2015)",
+      "ajuste_fiscal_t0m1_a_tf": {
+        "delta_primario_pp": 12.41,
+        "delta_despesa_primaria_pp": -14.09,
+        "delta_receita_pp": -1.68,
+        "primario_t0m1": -12.15,
+        "primario_tf": 0.27
+      },
+      "divida_bruta_pct_pib": {
+        "t0m1": 61.8,
+        "tf": 101.5,
+        "t0_mais_5": 74.1,
+        "t0_mais_10_ou_ult": [
+          57.1,
+          2020
+        ]
+      },
+      "crescimento_pib_medio_pct": {
+        "durante_ajuste": 2.89,
+        "pos_ajuste_tfp1_a_tfp5": 9.72
+      },
+      "pib_pc_real_base_t0m1_100": {
+        "tf": 112.0,
+        "t0_mais_5": 138.3,
+        "t0_mais_10_ou_ult": [
+          174.2,
+          2020
+        ]
+      },
+      "fbkf_pct_pib": {
+        "t0m1": 21.16,
+        "durante_media": 18.43,
+        "pos_tfp1_a_tfp5": 34.4
+      },
+      "desemprego_pct": {
+        "t0m1": 12.61,
+        "pico_ajuste": 15.45,
+        "t0_mais_10_ou_ult": [
+          5.62,
+          2020
+        ]
+      },
+      "juro_10y_nom_pct": {
+        "t0m1": 5.23,
+        "tf": 2.37,
+        "t0_mais_10_ou_ult": [
+          -0.06,
+          2020
+        ]
+      },
+      "pwt_tfp_base_t0m1_100": {
+        "tf": 106.6,
+        "t0_mais_10_ou_2023": [
+          113.5,
+          2020
+        ]
+      }
+    },
+    {
+      "id": "LVA_2009_2012",
+      "nome": "Letônia (2009–2012)",
+      "pais": "LVA",
+      "t0": 2009,
+      "tf": 2012,
+      "regime_monetario": "Câmbio fixo ao Euro (desvalorização interna)",
+      "literatura_ref": "Ortodoxa / Debate Báltico",
+      "ajuste_fiscal_t0m1_a_tf": {
+        "delta_primario_pp": 4.66,
+        "delta_despesa_primaria_pp": -0.82,
+        "delta_receita_pp": 3.84,
+        "primario_t0m1": -2.9,
+        "primario_tf": 1.76
+      },
+      "divida_bruta_pct_pib": {
+        "t0m1": 19.3,
+        "tf": 44.4,
+        "t0_mais_5": 43.1,
+        "t0_mais_10_ou_ult": [
+          37.9,
+          2019
+        ]
+      },
+      "crescimento_pib_medio_pct": {
+        "durante_ajuste": -2.34,
+        "pos_ajuste_tfp1_a_tfp5": 2.79
+      },
+      "pib_pc_real_base_t0m1_100": {
+        "tf": 95.7,
+        "t0_mais_5": 101.8,
+        "t0_mais_10_ou_ult": [
+          122.6,
+          2019
+        ]
+      },
+      "fbkf_pct_pib": {
+        "t0m1": 33.42,
+        "durante_media": 23.29,
+        "pos_tfp1_a_tfp5": 22.52
+      },
+      "desemprego_pct": {
+        "t0m1": 7.74,
+        "pico_ajuste": 19.48,
+        "t0_mais_10_ou_ult": [
+          6.31,
+          2019
+        ]
+      },
+      "juro_10y_nom_pct": {
+        "t0m1": null,
+        "tf": null,
+        "t0_mais_10_ou_ult": [
+          null,
+          2019
+        ]
+      },
+      "pwt_tfp_base_t0m1_100": {
+        "tf": 101.7,
+        "t0_mais_10_ou_2023": [
+          112.9,
+          2019
+        ]
+      }
+    },
+    {
+      "id": "EST_2009_2011",
+      "nome": "Estônia (2009–2011)",
+      "pais": "EST",
+      "t0": 2009,
+      "tf": 2011,
+      "regime_monetario": "Currency board / entrada no Euro (2011)",
+      "literatura_ref": "Ortodoxa / Debate Báltico",
+      "ajuste_fiscal_t0m1_a_tf": {
+        "delta_primario_pp": 2.9,
+        "delta_despesa_primaria_pp": -1.82,
+        "delta_receita_pp": 1.08,
+        "primario_t0m1": -2.71,
+        "primario_tf": 0.19
+      },
+      "divida_bruta_pct_pib": {
+        "t0m1": 4.7,
+        "tf": 7.6,
+        "t0_mais_5": 11.6,
+        "t0_mais_10_ou_ult": [
+          9.0,
+          2019
+        ]
+      },
+      "crescimento_pib_medio_pct": {
+        "durante_ajuste": -1.52,
+        "pos_ajuste_tfp1_a_tfp5": 2.74
+      },
+      "pib_pc_real_base_t0m1_100": {
+        "tf": 94.8,
+        "t0_mais_5": 104.3,
+        "t0_mais_10_ou_ult": [
+          123.3,
+          2019
+        ]
+      },
+      "fbkf_pct_pib": {
+        "t0m1": 31.13,
+        "durante_media": 23.42,
+        "pos_tfp1_a_tfp5": 25.86
+      },
+      "desemprego_pct": {
+        "t0m1": 5.46,
+        "pico_ajuste": 16.71,
+        "t0_mais_10_ou_ult": [
+          4.51,
+          2019
+        ]
+      },
+      "juro_10y_nom_pct": {
+        "t0m1": null,
+        "tf": null,
+        "t0_mais_10_ou_ult": [
+          null,
+          2019
+        ]
+      },
+      "pwt_tfp_base_t0m1_100": {
+        "tf": 99.4,
+        "t0_mais_10_ou_2023": [
+          111.0,
+          2019
+        ]
+      }
+    },
+    {
+      "id": "PRT_2011_2014",
+      "nome": "Portugal (2011–2014)",
+      "pais": "PRT",
+      "t0": 2011,
+      "tf": 2014,
+      "regime_monetario": "Zona do Euro (programa Troika → reversão parcial pós-2015)",
+      "literatura_ref": "Mista / Heterodoxa (pós-2015)",
+      "ajuste_fiscal_t0m1_a_tf": {
+        "delta_primario_pp": 4.25,
+        "delta_despesa_primaria_pp": -1.47,
+        "delta_receita_pp": 2.78,
+        "primario_t0m1": -6.76,
+        "primario_tf": -2.5
+      },
+      "divida_bruta_pct_pib": {
+        "t0m1": 99.9,
+        "tf": 132.5,
+        "t0_mais_5": 131.2,
+        "t0_mais_10_ou_ult": [
+          123.9,
+          2021
+        ]
+      },
+      "crescimento_pib_medio_pct": {
+        "durante_ajuste": -1.5,
+        "pos_ajuste_tfp1_a_tfp5": 2.52
+      },
+      "pib_pc_real_base_t0m1_100": {
+        "tf": 95.6,
+        "t0_mais_5": 99.8,
+        "t0_mais_10_ou_ult": [
+          105.3,
+          2021
+        ]
+      },
+      "fbkf_pct_pib": {
+        "t0m1": 20.65,
+        "durante_media": 16.08,
+        "pos_tfp1_a_tfp5": 16.95
+      },
+      "desemprego_pct": {
+        "t0m1": 10.77,
+        "pico_ajuste": 16.24,
+        "t0_mais_10_ou_ult": [
+          6.71,
+          2021
+        ]
+      },
+      "juro_10y_nom_pct": {
+        "t0m1": 5.4,
+        "tf": 3.75,
+        "t0_mais_10_ou_ult": [
+          0.29,
+          2021
+        ]
+      },
+      "pwt_tfp_base_t0m1_100": {
+        "tf": 97.9,
+        "t0_mais_10_ou_2023": [
+          96.8,
+          2021
+        ]
+      }
+    },
+    {
+      "id": "GRC_2010_2018",
+      "nome": "Grécia (2010–2018)",
+      "pais": "GRC",
+      "t0": 2010,
+      "tf": 2018,
+      "regime_monetario": "Zona do Euro (sem moeda própria)",
+      "literatura_ref": "Heterodoxa / Novo-Keynesiana crítica",
+      "ajuste_fiscal_t0m1_a_tf": {
+        "delta_primario_pp": 14.46,
+        "delta_despesa_primaria_pp": -4.51,
+        "delta_receita_pp": 9.95,
+        "primario_t0m1": -10.31,
+        "primario_tf": 4.14
+      },
+      "divida_bruta_pct_pib": {
+        "t0m1": 128.5,
+        "tf": 189.6,
+        "t0_mais_5": 180.0,
+        "t0_mais_10_ou_ult": [
+          209.9,
+          2020
+        ]
+      },
+      "crescimento_pib_medio_pct": {
+        "durante_ajuste": -2.46,
+        "pos_ajuste_tfp1_a_tfp5": 1.88
+      },
+      "pib_pc_real_base_t0m1_100": {
+        "tf": 82.0,
+        "t0_mais_5": 78.6,
+        "t0_mais_10_ou_ult": [
+          76.4,
+          2020
+        ]
+      },
+      "fbkf_pct_pib": {
+        "t0m1": 20.44,
+        "durante_media": 12.41,
+        "pos_tfp1_a_tfp5": 13.73
+      },
+      "desemprego_pct": {
+        "t0m1": 9.55,
+        "pico_ajuste": 27.69,
+        "t0_mais_10_ou_ult": [
+          15.9,
+          2020
+        ]
+      },
+      "juro_10y_nom_pct": {
+        "t0m1": 5.17,
+        "tf": 4.18,
+        "t0_mais_10_ou_ult": [
+          1.27,
+          2020
+        ]
+      },
+      "pwt_tfp_base_t0m1_100": {
+        "tf": 82.1,
+        "t0_mais_10_ou_2023": [
+          81.7,
+          2020
+        ]
+      }
+    },
+    {
+      "id": "ITA_2011_2019",
+      "nome": "Itália (2011–2019)",
+      "pais": "ITA",
+      "t0": 2011,
+      "tf": 2019,
+      "regime_monetario": "Zona do Euro (sem moeda própria)",
+      "literatura_ref": "Heterodoxa / Histerese (Fatás & Summers)",
+      "ajuste_fiscal_t0m1_a_tf": {
+        "delta_primario_pp": 2.01,
+        "delta_despesa_primaria_pp": -0.79,
+        "delta_receita_pp": 1.21,
+        "primario_t0m1": -0.12,
+        "primario_tf": 1.89
+      },
+      "divida_bruta_pct_pib": {
+        "t0m1": 118.8,
+        "tf": 133.9,
+        "t0_mais_5": 134.2,
+        "t0_mais_10_ou_ult": [
+          145.8,
+          2021
+        ]
+      },
+      "crescimento_pib_medio_pct": {
+        "durante_ajuste": 0.08,
+        "pos_ajuste_tfp1_a_tfp5": 1.32
+      },
+      "pib_pc_real_base_t0m1_100": {
+        "tf": 100.8,
+        "t0_mais_5": 97.3,
+        "t0_mais_10_ou_ult": [
+          101.1,
+          2021
+        ]
+      },
+      "fbkf_pct_pib": {
+        "t0m1": 20.24,
+        "durante_media": 17.84,
+        "pos_tfp1_a_tfp5": 20.98
+      },
+      "desemprego_pct": {
+        "t0m1": 8.36,
+        "pico_ajuste": 12.68,
+        "t0_mais_10_ou_ult": [
+          9.5,
+          2021
+        ]
+      },
+      "juro_10y_nom_pct": {
+        "t0m1": 4.04,
+        "tf": 1.95,
+        "t0_mais_10_ou_ult": [
+          0.81,
+          2021
+        ]
+      },
+      "pwt_tfp_base_t0m1_100": {
+        "tf": 95.7,
+        "t0_mais_10_ou_2023": [
+          94.6,
+          2021
+        ]
+      }
+    },
+    {
+      "id": "GBR_2010_2016",
+      "nome": "Reino Unido (2010–2016)",
+      "pais": "GBR",
+      "t0": 2010,
+      "tf": 2016,
+      "regime_monetario": "Moeda própria / câmbio flutuante + QE BoE",
+      "literatura_ref": "Debate intenso (Blyth / Wren-Lewis vs. Alesina)",
+      "ajuste_fiscal_t0m1_a_tf": {
+        "delta_primario_pp": 8.68,
+        "delta_despesa_primaria_pp": -12.42,
+        "delta_receita_pp": -3.74,
+        "primario_t0m1": -9.52,
+        "primario_tf": -0.84
+      },
+      "divida_bruta_pct_pib": {
+        "t0m1": 64.6,
+        "tf": 87.2,
+        "t0_mais_5": 87.3,
+        "t0_mais_10_ou_ult": [
+          104.4,
+          2020
+        ]
+      },
+      "crescimento_pib_medio_pct": {
+        "durante_ajuste": 1.98,
+        "pos_ajuste_tfp1_a_tfp5": 0.87
+      },
+      "pib_pc_real_base_t0m1_100": {
+        "tf": 108.9,
+        "t0_mais_5": 107.4,
+        "t0_mais_10_ou_ult": [
+          102.0,
+          2020
+        ]
+      },
+      "fbkf_pct_pib": {
+        "t0m1": 16.99,
+        "durante_media": 17.05,
+        "pos_tfp1_a_tfp5": 18.65
+      },
+      "desemprego_pct": {
+        "t0m1": 7.68,
+        "pico_ajuste": 8.28,
+        "t0_mais_10_ou_ult": [
+          4.47,
+          2020
+        ]
+      },
+      "juro_10y_nom_pct": {
+        "t0m1": 3.65,
+        "tf": 1.31,
+        "t0_mais_10_ou_ult": [
+          0.37,
+          2020
+        ]
+      },
+      "pwt_tfp_base_t0m1_100": {
+        "tf": 101.4,
+        "t0_mais_10_ou_2023": [
+          97.1,
+          2020
+        ]
+      }
+    },
+    {
+      "id": "ARG_1998_2001",
+      "nome": "Argentina (1998–2001)",
+      "pais": "ARG",
+      "t0": 1998,
+      "tf": 2001,
+      "regime_monetario": "Conversibilidade / câmbio fixo ao USD (colapso 2002)",
+      "literatura_ref": "Heterodoxa / Crise de câmbio fixo",
+      "ajuste_fiscal_t0m1_a_tf": {
+        "delta_primario_pp": -1.5,
+        "delta_despesa_primaria_pp": 1.82,
+        "delta_receita_pp": 0.32,
+        "primario_t0m1": 0.25,
+        "primario_tf": -1.25
+      },
+      "divida_bruta_pct_pib": {
+        "t0m1": 31.7,
+        "tf": 48.0,
+        "t0_mais_5": 125.2,
+        "t0_mais_10_ou_ult": [
+          53.8,
+          2008
+        ]
+      },
+      "crescimento_pib_medio_pct": {
+        "durante_ajuste": -1.18,
+        "pos_ajuste_tfp1_a_tfp5": 4.77
+      },
+      "pib_pc_real_base_t0m1_100": {
+        "tf": 90.9,
+        "t0_mais_5": 86.3,
+        "t0_mais_10_ou_ult": [
+          119.4,
+          2008
+        ]
+      },
+      "fbkf_pct_pib": {
+        "t0m1": 19.37,
+        "durante_media": 17.08,
+        "pos_tfp1_a_tfp5": 15.73
+      },
+      "desemprego_pct": {
+        "t0m1": 14.82,
+        "pico_ajuste": 17.32,
+        "t0_mais_10_ou_ult": [
+          7.84,
+          2008
+        ]
+      },
+      "juro_10y_nom_pct": {
+        "t0m1": null,
+        "tf": null,
+        "t0_mais_10_ou_ult": [
+          null,
+          2008
+        ]
+      },
+      "pwt_tfp_base_t0m1_100": {
+        "tf": 89.0,
+        "t0_mais_10_ou_2023": [
+          101.2,
+          2008
+        ]
+      }
+    },
+    {
+      "id": "ARG_2018_2019",
+      "nome": "Argentina (2018–2019)",
+      "pais": "ARG",
+      "t0": 2018,
+      "tf": 2019,
+      "regime_monetario": "Moeda própria / acordo FMI + desvalorização",
+      "literatura_ref": "Heterodoxa / Restrição externa",
+      "ajuste_fiscal_t0m1_a_tf": {
+        "delta_primario_pp": 3.82,
+        "delta_despesa_primaria_pp": -4.57,
+        "delta_receita_pp": -0.74,
+        "primario_t0m1": -4.23,
+        "primario_tf": -0.41
+      },
+      "divida_bruta_pct_pib": {
+        "t0m1": 57.0,
+        "tf": 89.8,
+        "t0_mais_5": 153.4,
+        "t0_mais_10_ou_ult": [
+          80.1,
+          2025
+        ]
+      },
+      "crescimento_pib_medio_pct": {
+        "durante_ajuste": -2.31,
+        "pos_ajuste_tfp1_a_tfp5": 0.67
+      },
+      "pib_pc_real_base_t0m1_100": {
+        "tf": 94.0,
+        "t0_mais_5": 96.1,
+        "t0_mais_10_ou_ult": [
+          98.3,
+          2025
+        ]
+      },
+      "fbkf_pct_pib": {
+        "t0m1": 15.16,
+        "durante_media": 14.73,
+        "pos_tfp1_a_tfp5": 16.72
+      },
+      "desemprego_pct": {
+        "t0m1": 8.35,
+        "pico_ajuste": 9.84,
+        "t0_mais_10_ou_ult": [
+          7.14,
+          2025
+        ]
+      },
+      "juro_10y_nom_pct": {
+        "t0m1": null,
+        "tf": null,
+        "t0_mais_10_ou_ult": [
+          null,
+          2025
+        ]
+      },
+      "pwt_tfp_base_t0m1_100": {
+        "tf": 92.8,
+        "t0_mais_10_ou_2023": [
+          87.3,
+          2023
+        ]
+      }
+    },
+    {
+      "id": "BRA_1999_2002",
+      "nome": "Brasil (1999–2002)",
+      "pais": "BRA",
+      "t0": 1999,
+      "tf": 2002,
+      "regime_monetario": "Moeda própria / câmbio flutuante (Tripé Macro)",
+      "literatura_ref": "Ortodoxa moderada / Transição",
+      "ajuste_fiscal_t0m1_a_tf": {
+        "delta_primario_pp": 8.26,
+        "delta_despesa_primaria_pp": -1.59,
+        "delta_receita_pp": 6.67,
+        "primario_t0m1": -0.15,
+        "primario_tf": 8.11
+      },
+      "divida_bruta_pct_pib": {
+        "t0m1": null,
+        "tf": 76.1,
+        "t0_mais_5": 68.0,
+        "t0_mais_10_ou_ult": [
+          64.7,
+          2009
+        ]
+      },
+      "crescimento_pib_medio_pct": {
+        "durante_ajuste": 2.32,
+        "pos_ajuste_tfp1_a_tfp5": 4.03
+      },
+      "pib_pc_real_base_t0m1_100": {
+        "tf": 103.8,
+        "t0_mais_5": 108.5,
+        "t0_mais_10_ou_ult": [
+          123.3,
+          2009
+        ]
+      },
+      "fbkf_pct_pib": {
+        "t0m1": 18.54,
+        "durante_media": 17.92,
+        "pos_tfp1_a_tfp5": 17.24
+      },
+      "desemprego_pct": {
+        "t0m1": 10.15,
+        "pico_ajuste": 11.12,
+        "t0_mais_10_ou_ult": [
+          9.42,
+          2009
+        ]
+      },
+      "juro_10y_nom_pct": {
+        "t0m1": null,
+        "tf": null,
+        "t0_mais_10_ou_ult": [
+          null,
+          2009
+        ]
+      },
+      "pwt_tfp_base_t0m1_100": {
+        "tf": 94.3,
+        "t0_mais_10_ou_2023": [
+          94.8,
+          2009
+        ]
+      }
+    },
+    {
+      "id": "BRA_2015_2019",
+      "nome": "Brasil (2015–2019)",
+      "pais": "BRA",
+      "t0": 2015,
+      "tf": 2019,
+      "regime_monetario": "Moeda própria / câmbio flutuante + Teto de Gastos (2016)",
+      "literatura_ref": "Debate central brasileiro (Lisboa/Barbosa vs. Carvalho/Dweck)",
+      "ajuste_fiscal_t0m1_a_tf": {
+        "delta_primario_pp": 1.1,
+        "delta_despesa_primaria_pp": 1.93,
+        "delta_receita_pp": 3.03,
+        "primario_t0m1": 1.24,
+        "primario_tf": 2.34
+      },
+      "divida_bruta_pct_pib": {
+        "t0m1": 61.6,
+        "tf": 87.1,
+        "t0_mais_5": 96.0,
+        "t0_mais_10_ou_ult": [
+          93.3,
+          2025
+        ]
+      },
+      "crescimento_pib_medio_pct": {
+        "durante_ajuste": -0.5,
+        "pos_ajuste_tfp1_a_tfp5": 2.23
+      },
+      "pib_pc_real_base_t0m1_100": {
+        "tf": 93.9,
+        "t0_mais_5": 90.3,
+        "t0_mais_10_ou_ult": [
+          104.4,
+          2025
+        ]
+      },
+      "fbkf_pct_pib": {
+        "t0m1": 19.87,
+        "durante_media": 15.7,
+        "pos_tfp1_a_tfp5": 17.12
+      },
+      "desemprego_pct": {
+        "t0m1": 6.75,
+        "pico_ajuste": 12.79,
+        "t0_mais_10_ou_ult": [
+          5.97,
+          2025
+        ]
+      },
+      "juro_10y_nom_pct": {
+        "t0m1": null,
+        "tf": null,
+        "t0_mais_10_ou_ult": [
+          null,
+          2025
+        ]
+      },
+      "pwt_tfp_base_t0m1_100": {
+        "tf": 89.6,
+        "t0_mais_10_ou_2023": [
+          86.5,
+          2023
+        ]
+      }
+    }
+  ]
+}

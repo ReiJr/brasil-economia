@@ -1,0 +1,13 @@
+frequencia,variavel_dependente,regressor_sm,amostra,T_eff,beta_sm,se_hac,p_valor,sig_5pct,sig_10pct,r2
+Anual_Consec_Obs,"Δ Gini (WDI, anos consecutivos)",Δln(SM Real) (+1%),1996–2024,25,-0.109,0.1054,0.3124,False,False,0.1009
+Anual_Interp_Curta,"Δ Gini (WDI, interp. máx 2a)",Δln(SM Real) (+1%),1996–2024,29,-0.0878,0.0902,0.3391,False,False,0.077
+Anual_PNAD,Δln Rendimento Médio Real (%),Δln(SM Real) (+1%),2013–2025,13,1.1816,0.3524,0.0073,True,True,0.5342
+Anual_PNAD,Δ Taxa de Desocupação (p.p.),Δln(SM Real) (+1%),2013–2025,13,-0.017,0.1893,0.9304,False,False,0.4972
+Anual_PNAD,Δ Conta Própria (p.p.),Δln(SM Real) (+1%),2013–2025,13,-0.191,0.0717,0.0237,True,True,0.4303
+Anual_RTN,Δ Bloco Fiscal SM (% PIB),Δln(SM Real) (+1%),2016–2025,10,0.1533,0.0312,0.0017,True,True,0.8297
+Anual_RTN,Δln Bloco Fiscal SM Real (%),Δln(SM Real) (+1%),2016–2025,10,1.1057,0.195,0.0008,True,True,0.7342
+Trimestral_YoY_HAC,Δ4 ln Rendimento Real Habitual (%),Δ4 ln(SM Real) (+1%),2013Q1–2026Q3,55,1.2962,0.3454,0.0004,True,True,0.5203
+Trimestral_YoY_HAC,Δ4 Taxa de Desocupação (p.p.),Δ4 ln(SM Real) (+1%),2013Q1–2026Q3,55,0.0526,0.1343,0.6966,False,False,0.3219
+Trimestral_YoY_HAC,Δ4 Assalariados Formais (p.p.),Δ4 ln(SM Real) (+1%),2013Q1–2026Q3,55,0.2062,0.0747,0.008,True,True,0.232
+Trimestral_YoY_HAC,Δ4 Conta Própria (p.p.),Δ4 ln(SM Real) (+1%),2013Q1–2026Q3,55,-0.1508,0.0547,0.008,True,True,0.2429
+Trimestral_YoY_HAC,Δ4 Informalidade Oficial IBGE (p.p.),Δ4 ln(SM Real) (+1%),2016Q4–2026Q3,40,-0.176,0.0887,0.0547,False,True,0.4308

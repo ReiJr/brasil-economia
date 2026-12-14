@@ -1,0 +1,25 @@
+# Python caches & ambientes locais
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Dados brutos baixados das APIs (100% recriáveis pelos scripts dados/coletar_*.py)
+# Os painéis auditados e prontos para uso permanecem versionados em dados/processed/
+dados/raw/
+
+# Pacotes zip redundantes já descompactados no repositório
+estudos/02_analise_avancada_gpu/resultados_colab/resultados_colab_gpu.zip
+
+# Arquivos temporários de SO / editores
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+.vscode/
+.idea/

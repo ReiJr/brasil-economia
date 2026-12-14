@@ -1,0 +1,6 @@
+regime,n_tri,taxa_desocupacao_tri_pct,assalariados_formais_pct,privado_com_carteira_pct,sem_carteira_priv_dom_pct,conta_propria_pct,taxa_informalidade_oficial_ibge_pct,rendimento_real_habitual_brl
+2012Q1-2017Q3 (Pré-Reforma),23,8.97,51.25,39.44,16.17,23.32,39.01,3283.51
+2017Q4-2020Q1 (Pós-Reforma / Pré-Covid),10,12.17,48.1,36.65,17.13,25.24,40.5,3354.83
+2020Q2-2021Q4 (Pandemia),7,13.65,48.23,36.28,16.0,26.69,39.23,3394.48
+2022Q1-2025Q4 (Pós-Pandemia Fechado),16,7.48,48.16,37.51,17.68,25.45,38.83,3437.85
+2026Q1-2026Q3 (Parcial 2026),3,5.53,48.77,38.23,17.17,25.33,37.4,3788.44

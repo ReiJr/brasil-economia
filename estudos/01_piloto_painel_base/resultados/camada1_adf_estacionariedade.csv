@@ -1,0 +1,19 @@
+serie,transformacao,coluna,n_obs_eff,lags_aic,gamma,adf_stat,cv_1pct,cv_5pct,cv_10pct,significancia,conclusao,regression
+PIB real (100*ln vol. dessaz.),Nível (constante),log_pib,119,0,-0.009517,-1.3085,-3.4865,-2.8862,-2.5799,NS,Não estacionária (não rejeita H0 a 10%),c
+PIB real (100*ln vol. dessaz.),Nível (const. + tendência),log_pib,119,0,-0.034166,-1.46,-4.0369,-3.448,-3.1491,NS,Não estacionária (não rejeita H0 a 10%),ct
+PIB real (100*ln vol. dessaz.),1ª Diferença (constante),dlog_pib,117,1,-1.102712,-8.7737,-3.4875,-2.8866,-2.5801,1%,Estacionária (rejeita H0 a 1%),c
+FBKF real (100*ln vol. dessaz.),Nível (constante),log_fbkf,118,1,-0.024378,-1.465,-3.487,-2.8864,-2.58,NS,Não estacionária (não rejeita H0 a 10%),c
+FBKF real (100*ln vol. dessaz.),Nível (const. + tendência),log_fbkf,118,1,-0.051391,-1.8771,-4.0376,-3.4484,-3.1493,NS,Não estacionária (não rejeita H0 a 10%),ct
+FBKF real (100*ln vol. dessaz.),1ª Diferença (constante),dlog_fbkf,118,0,-0.835363,-9.061,-3.487,-2.8864,-2.58,1%,Estacionária (rejeita H0 a 1%),c
+Indústria de Transf. (100*ln vol. dessaz.),Nível (constante),log_ind_transf,119,0,-0.090478,-2.4887,-3.4865,-2.8862,-2.5799,NS,Não estacionária (não rejeita H0 a 10%),c
+Indústria de Transf. (100*ln vol. dessaz.),Nível (const. + tendência),log_ind_transf,119,0,-0.102133,-2.5096,-4.0369,-3.448,-3.1491,NS,Não estacionária (não rejeita H0 a 10%),ct
+Indústria de Transf. (100*ln vol. dessaz.),1ª Diferença (constante),dlog_ind_transf,117,1,-1.334921,-9.6928,-3.4875,-2.8866,-2.5801,1%,Estacionária (rejeita H0 a 1%),c
+Juro Real ex-post 12m (% a.a.),Nível (constante),juro_real,111,8,-0.048498,-2.6284,-3.4907,-2.888,-2.5809,10%,Rejeita H0 apenas a 10% (limítrofe),c
+Juro Real ex-post 12m (% a.a.),Nível (const. + tendência),juro_real,111,8,-0.048926,-1.4434,-4.0427,-3.4508,-3.1507,NS,Não estacionária (não rejeita H0 a 10%),ct
+Juro Real ex-post 12m (% a.a.),1ª Diferença (constante),d_juro_real,110,8,-0.670049,-3.9494,-3.4912,-2.8882,-2.581,1%,Estacionária (rejeita H0 a 1%),c
+"Câmbio Efetivo Real (100*ln, BCB 11752)",Nível (constante),log_cambio_efetivo_real,118,1,-0.067347,-2.4659,-3.487,-2.8864,-2.58,NS,Não estacionária (não rejeita H0 a 10%),c
+"Câmbio Efetivo Real (100*ln, BCB 11752)",Nível (const. + tendência),log_cambio_efetivo_real,118,1,-0.077923,-2.547,-4.0376,-3.4484,-3.1493,NS,Não estacionária (não rejeita H0 a 10%),ct
+"Câmbio Efetivo Real (100*ln, BCB 11752)",1ª Diferença (constante),dlog_cambio_efetivo_real,118,0,-0.767311,-8.4955,-3.487,-2.8864,-2.58,1%,Estacionária (rejeita H0 a 1%),c
+"DBGG (% PIB, 2007Q1–2025Q4)",Nível (constante),dbgg,73,2,-0.010899,-0.7773,-3.5233,-2.902,-2.5884,NS,Não estacionária (não rejeita H0 a 10%),c
+"DBGG (% PIB, 2007Q1–2025Q4)",Nível (const. + tendência),dbgg,74,1,-0.063303,-2.5253,-4.0866,-3.4716,-3.1628,NS,Não estacionária (não rejeita H0 a 10%),ct
+"DBGG (% PIB, 2007Q1–2025Q4)",1ª Diferença (constante),d_dbgg,73,1,-0.504148,-4.7361,-3.5233,-2.902,-2.5884,1%,Estacionária (rejeita H0 a 1%),c

@@ -1,0 +1,18 @@
+modelo,n,r2,variavel,beta,se,p_val
+Painel_5a_Pooled_Base,48,0.8474,const,11.5561,2.3699,0.0
+Painel_5a_Pooled_Base,48,0.8474,log_y_inicial (convergência),-1.1718,0.2414,0.0
+Painel_5a_Pooled_Base,48,0.8474,g_tfp (% a.a.),0.8714,0.1317,0.0
+Painel_5a_Pooled_Base,48,0.8474,fbkf (% PIB),0.0851,0.0187,0.0
+Painel_5a_Pooled_Base,48,0.8474,abertura (% PIB),0.0151,0.0073,0.0459
+Painel_5a_Pooled_Estrutura,45,0.8242,const,12.6375,2.8863,0.0001
+Painel_5a_Pooled_Estrutura,45,0.8242,log_y_inicial,-1.2523,0.3113,0.0003
+Painel_5a_Pooled_Estrutura,45,0.8242,g_tfp (% a.a.),0.9605,0.1446,0.0
+Painel_5a_Pooled_Estrutura,45,0.8242,fbkf (% PIB),0.1391,0.0274,0.0
+Painel_5a_Pooled_Estrutura,45,0.8242,industria (% PIB),-0.1018,0.0449,0.029
+Painel_5a_Pooled_Estrutura,45,0.8242,exp_manuf (% merc.),-0.0004,0.0101,0.9692
+Painel_5a_Pooled_Estrutura,45,0.8242,abertura (% PIB),0.0198,0.0072,0.009
+Painel_5a_EfeitosFixos_Pais,48,0.8826,const,17.0503,4.5615,0.0006
+Painel_5a_EfeitosFixos_Pais,48,0.8826,log_y_inicial (convergência),-1.8502,0.6354,0.0061
+Painel_5a_EfeitosFixos_Pais,48,0.8826,g_tfp (% a.a.),0.6545,0.1493,0.0001
+Painel_5a_EfeitosFixos_Pais,48,0.8826,fbkf (% PIB),0.1231,0.0843,0.1528
+Painel_5a_EfeitosFixos_Pais,48,0.8826,abertura (% PIB),0.0258,0.0162,0.1204

@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Brasil Economia — Estudo 02 (Econometria Expandida + Arquitetura GPU)</title>
+<style>
+  :root { --bg:#f8fafc; --card:#fff; --ink:#0f172a; --muted:#475569; --accent:#1d4ed8; --border:#e2e8f0; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); }
+  header { background:#0f172a; color:#f8fafc; padding:20px 28px; border-bottom:4px solid var(--accent); }
+  header h1 { margin:0 0 6px; font-size:20px; }
+  header p { margin:0; color:#cbd5e1; font-size:13px; }
+  .container { max-width:1240px; margin:0 auto; padding:20px; }
+  .tabs { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:16px; }
+  .tab-btn { border:1px solid var(--border); background:#fff; color:var(--muted); padding:10px 15px; border-radius:8px; cursor:pointer; font-weight:600; font-size:13px; }
+  .tab-btn.active { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .tab-panel { display:none; }
+  .tab-panel.active { display:block; }
+  .grid-2 { display:grid; grid-template-columns:repeat(auto-fit, minmax(460px, 1fr)); gap:16px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:14px; }
+  .note { background:#eff6ff; border-left:4px solid var(--accent); padding:10px 14px; border-radius:6px; font-size:12.5px; color:#1e3a8a; margin:0 0 14px; }
+  footer { text-align:center; padding:16px; font-size:12px; color:#64748b; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Brasil Economia — Estudo 02: Econometria Expandida (Fase 2) &amp; Preparação GPU Colab Pro</h1>
+  <p>40/40 séries oficiais validadas (IBGE, BCB, Tesouro RTN, Ipeadata, WDI, FRED/PWT 11.0) · 100% offline e reproduzível (SVG puro)</p>
+</header>
+<div class="container">
+  <div class="tabs">
+    <button class="tab-btn active" onclick="openTab('t1', this)">Bloco 1: Controles Externos (SVAR-X &amp; LP)</button>
+    <button class="tab-btn" onclick="openTab('t2', this)">Bloco 2: Fiscal GND 4 &amp; Canal de Crédito</button>
+    <button class="tab-btn" onclick="openTab('t3', this)">Bloco 3: Convergência Internacional (7 Países)</button>
+    <button class="tab-btn" onclick="openTab('t4', this)">Bloco 4: Trabalho Estrutural &amp; Reformas</button>
+  </div>
+  <div id="t1" class="tab-panel active">
+    <div class="note"><strong>Teste Central do Bloco 1:</strong> Comparação direta na mesma amostra (1998–2024Q2 e 1998–2025Q4) do efeito de +10% no câmbio efetivo real <strong>sem controles externos</strong> (Piloto 01) vs. <strong>com controles de IC-Br US$, Termos de Troca, Fed Funds e EMBI+</strong>.</div>
+    <div class="grid-2"><div class="card"><svg viewBox="0 0 560 250" width="100%" role="img" aria-label="Bloco 1 (LP): +10% Câmbio Real → FBKF (Sem vs. Com Controles Ext.)">
+<rect x="0" y="0" width="560" height="250" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="56" y="20" font-size="12" font-weight="700" fill="#0f172a">Bloco 1 (LP): +10% Câmbio Real → FBKF (Sem vs. Com Controles Ext.)</text>
+<text x="542" y="20" text-anchor="end" font-size="9.5" fill="#64748b">% acum. (+10% câmbio)</text>
+<line x1="56" y1="204.0" x2="542" y2="204.0" stroke="#f1f5f9"/>
+<text x="50" y="207.5" text-anchor="end" font-size="9" fill="#64748b">-7.2</text>
+<line x1="56" y1="161.5" x2="542" y2="161.5" stroke="#f1f5f9"/>
+<text x="50" y="165.0" text-anchor="end" font-size="9" fill="#64748b">-3.8</text>
+<line x1="56" y1="119.0" x2="542" y2="119.0" stroke="#f1f5f9"/>
+<text x="50" y="122.5" text-anchor="end" font-size="9" fill="#64748b">-0.3</text>
+<line x1="56" y1="76.5" x2="542" y2="76.5" stroke="#f1f5f9"/>
+<text x="50" y="80.0" text-anchor="end" font-size="9" fill="#64748b">3.1</text>
+<line x1="56" y1="34.0" x2="542" y2="34.0" stroke="#f1f5f9"/>
+<text x="50" y="37.5" text-anchor="end" font-size="9" fill="#64748b">6.6</text>
+<line x1="56" y1="114.9" x2="542" y2="114.9" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,3"/>
+<polygon points="56.0,114.9 96.5,120.3 137.0,104.1 177.5,81.1 218.0,77.4 258.5,58.5 299.0,45.7 339.5,50.4 380.0,62.7 420.5,64.0 461.0,72.0 501.5,78.2 542.0,86.5 542.0,192.3 501.5,181.0 461.0,175.0 420.5,150.9 380.0,136.5 339.5,111.5 299.0,98.2 258.5,104.6 218.0,124.2 177.5,125.5 137.0,135.8 96.5,137.0 56.0,114.9" fill="#10b981" fill-opacity="0.22"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="5,3" points="56.0,114.9 96.5,128.4 137.0,141.6 177.5,143.8 218.0,149.3 258.5,140.9 299.0,138.5 339.5,142.6 380.0,153.4 420.5,165.5 461.0,172.4 501.5,174.7 542.0,181.4"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.2" points="56.0,114.9 96.5,123.2 137.0,133.8 177.5,131.5 218.0,146.7 258.5,136.8 299.0,130.6 339.5,129.1 380.0,141.0 420.5,155.2 461.0,162.8 501.5,166.4 542.0,164.4"/>
+<polyline fill="none" stroke="#059669" stroke-width="2.2" points="56.0,114.9 96.5,128.7 137.0,119.9 177.5,103.3 218.0,100.8 258.5,81.6 299.0,72.0 339.5,81.0 380.0,99.6 420.5,107.4 461.0,123.5 501.5,129.6 542.0,139.4"/>
+<text x="56.0" y="219" text-anchor="middle" font-size="9" fill="#475569">h=0</text>
+<text x="137.0" y="219" text-anchor="middle" font-size="9" fill="#475569">h=2</text>
+<text x="218.0" y="219" text-anchor="middle" font-size="9" fill="#475569">h=4</text>
+<text x="299.0" y="219" text-anchor="middle" font-size="9" fill="#475569">h=6</text>
+<text x="380.0" y="219" text-anchor="middle" font-size="9" fill="#475569">h=8</text>
+<text x="461.0" y="219" text-anchor="middle" font-size="9" fill="#475569">h=10</text>
+<text x="542.0" y="219" text-anchor="middle" font-size="9" fill="#475569">h=12</text>
+<line x1="56" y1="237" x2="69" y2="237" stroke="#dc2626" stroke-width="2.3" stroke-dasharray="5,3"/>
+<text x="73" y="240" font-size="9" fill="#334155">Sem Controles Ext. (Piloto 01)</text>
+<line x1="236.0" y1="237" x2="249.0" y2="237" stroke="#2563eb" stroke-width="2.3"/>
+<text x="253.0" y="240" font-size="9" fill="#334155">Com IC-Br+TTR+Fed (98-25)</text>
+<line x1="390.0" y1="237" x2="403.0" y2="237" stroke="#059669" stroke-width="2.3"/>
+<text x="407.0" y="240" font-size="9" fill="#334155">Com +EMBI (98-24Q2)</text>
+</svg></div><div class="card"><svg viewBox="0 0 560 250" width="100%" role="img" aria-label="Bloco 1 (LP): +10% Câmbio Real → Indústria (Sem vs. Com Controles Ext.)">
+<rect x="0" y="0" width="560" height="250" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="56" y="20" font-size="12" font-weight="700" fill="#0f172a">Bloco 1 (LP): +10% Câmbio Real → Indústria (Sem vs. Com Controles Ext.)</text>
+<text x="542" y="20" text-anchor="end" font-size="9.5" fill="#64748b">% acum. (+10% câmbio)</text>
+<line x1="56" y1="204.0" x2="542" y2="204.0" stroke="#f1f5f9"/>
+<text x="50" y="207.5" text-anchor="end" font-size="9" fill="#64748b">-1.6</text>
+<line x1="56" y1="161.5" x2="542" y2="161.5" stroke="#f1f5f9"/>
+<text x="50" y="165.0" text-anchor="end" font-size="9" fill="#64748b">0.3</text>
+<line x1="56" y1="119.0" x2="542" y2="119.0" stroke="#f1f5f9"/>
+<text x="50" y="122.5" text-anchor="end" font-size="9" fill="#64748b">2.2</text>
+<line x1="56" y1="76.5" x2="542" y2="76.5" stroke="#f1f5f9"/>
+<text x="50" y="80.0" text-anchor="end" font-size="9" fill="#64748b">4.0</text>
+<line x1="56" y1="34.0" x2="542" y2="34.0" stroke="#f1f5f9"/>
+<text x="50" y="37.5" text-anchor="end" font-size="9" fill="#64748b">5.9</text>
+<line x1="56" y1="168.0" x2="542" y2="168.0" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,3"/>
+<polygon points="56.0,168.0 96.5,146.7 137.0,124.5 177.5,94.6 218.0,77.4 258.5,45.7 299.0,52.7 339.5,59.0 380.0,53.6 420.5,76.5 461.0,84.6 501.5,87.6 542.0,93.6 542.0,188.0 501.5,180.3 461.0,165.2 420.5,145.5 380.0,122.9 339.5,129.8 299.0,122.7 258.5,108.0 218.0,132.0 177.5,143.6 137.0,166.8 96.5,175.7 56.0,168.0" fill="#10b981" fill-opacity="0.22"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="5,3" points="56.0,168.0 96.5,183.9 137.0,192.3 177.5,187.3 218.0,179.8 258.5,173.9 299.0,174.6 339.5,181.0 380.0,175.3 420.5,179.8 461.0,174.8 501.5,176.3 542.0,186.4"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.2" points="56.0,168.0 96.5,173.8 137.0,180.8 177.5,173.1 218.0,170.0 258.5,159.3 299.0,166.4 339.5,164.7 380.0,156.4 420.5,165.7 461.0,172.0 501.5,171.0 542.0,171.2"/>
+<polyline fill="none" stroke="#059669" stroke-width="2.2" points="56.0,168.0 96.5,161.2 137.0,145.7 177.5,119.1 218.0,104.7 258.5,76.9 299.0,87.7 339.5,94.4 380.0,88.3 420.5,111.0 461.0,124.9 501.5,133.9 542.0,140.8"/>
+<text x="56.0" y="219" text-anchor="middle" font-size="9" fill="#475569">h=0</text>
+<text x="137.0" y="219" text-anchor="middle" font-size="9" fill="#475569">h=2</text>
+<text x="218.0" y="219" text-anchor="middle" font-size="9" fill="#475569">h=4</text>
+<text x="299.0" y="219" text-anchor="middle" font-size="9" fill="#475569">h=6</text>
+<text x="380.0" y="219" text-anchor="middle" font-size="9" fill="#475569">h=8</text>
+<text x="461.0" y="219" text-anchor="middle" font-size="9" fill="#475569">h=10</text>
+<text x="542.0" y="219" text-anchor="middle" font-size="9" fill="#475569">h=12</text>
+<line x1="56" y1="237" x2="69" y2="237" stroke="#dc2626" stroke-width="2.3" stroke-dasharray="5,3"/>
+<text x="73" y="240" font-size="9" fill="#334155">Sem Controles Ext. (Piloto 01)</text>
+<line x1="236.0" y1="237" x2="249.0" y2="237" stroke="#2563eb" stroke-width="2.3"/>
+<text x="253.0" y="240" font-size="9" fill="#334155">Com IC-Br+TTR+Fed (98-25)</text>
+<line x1="390.0" y1="237" x2="403.0" y2="237" stroke="#059669" stroke-width="2.3"/>
+<text x="407.0" y="240" font-size="9" fill="#334155">Com +EMBI (98-24Q2)</text>
+</svg></div></div>
+  </div>
+  <div id="t2" class="tab-panel">
+    <div class="note"><strong>Bloco 2 — Fiscal e Crédito:</strong> Separa explicitamente <code>GND 4</code> (obras/capital fixo) do Investimento Total contaminado por <code>GND 5</code> em 2020 (1,38% vs. 0,55% PIB), e contrasta o canal de crédito livre, direcionado e spread bancário sobre a FBKF.</div>
+    <div class="grid-2"><div class="card"><svg viewBox="0 0 560 250" width="100%" role="img" aria-label="RTN Federal: Contaminação do GND 5 em 2020 vs. GND 4 Real">
+<rect x="0" y="0" width="560" height="250" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="56" y="20" font-size="12" font-weight="700" fill="#0f172a">RTN Federal: Contaminação do GND 5 em 2020 vs. GND 4 Real</text>
+<text x="542" y="20" text-anchor="end" font-size="9.5" fill="#64748b">% do PIB</text>
+<line x1="56" y1="204.0" x2="542" y2="204.0" stroke="#f1f5f9"/>
+<text x="50" y="207.5" text-anchor="end" font-size="9" fill="#64748b">0.3</text>
+<line x1="56" y1="161.5" x2="542" y2="161.5" stroke="#f1f5f9"/>
+<text x="50" y="165.0" text-anchor="end" font-size="9" fill="#64748b">0.6</text>
+<line x1="56" y1="119.0" x2="542" y2="119.0" stroke="#f1f5f9"/>
+<text x="50" y="122.5" text-anchor="end" font-size="9" fill="#64748b">0.9</text>
+<line x1="56" y1="76.5" x2="542" y2="76.5" stroke="#f1f5f9"/>
+<text x="50" y="80.0" text-anchor="end" font-size="9" fill="#64748b">1.2</text>
+<line x1="56" y1="34.0" x2="542" y2="34.0" stroke="#f1f5f9"/>
+<text x="50" y="37.5" text-anchor="end" font-size="9" fill="#64748b">1.5</text>
+<polyline fill="none" stroke="#d97706" stroke-width="2.2" stroke-dasharray="5,3" points="56.0,116.8 84.6,99.4 113.2,79.7 141.8,72.1 170.4,67.3 198.9,74.6 227.5,51.2 256.1,113.5 284.7,97.3 313.3,148.2 341.9,138.5 370.5,137.5 399.1,45.7 427.6,157.7 456.2,185.2 484.8,140.8 513.4,142.7 542.0,154.7"/>
+<polyline fill="none" stroke="#1d4ed8" stroke-width="2.2" points="56.0,126.4 84.6,107.7 113.2,80.0 141.8,108.7 170.4,106.4 198.9,119.3 227.5,103.9 256.1,154.9 284.7,137.4 313.3,166.1 341.9,163.8 370.5,175.5 399.1,169.4 427.6,192.3 456.2,191.8 484.8,171.7 513.4,175.7 542.0,170.4"/>
+<text x="56.0" y="219" text-anchor="middle" font-size="9" fill="#475569">2008</text>
+<text x="113.2" y="219" text-anchor="middle" font-size="9" fill="#475569">2010</text>
+<text x="170.4" y="219" text-anchor="middle" font-size="9" fill="#475569">2012</text>
+<text x="227.5" y="219" text-anchor="middle" font-size="9" fill="#475569">2014</text>
+<text x="284.7" y="219" text-anchor="middle" font-size="9" fill="#475569">2016</text>
+<text x="341.9" y="219" text-anchor="middle" font-size="9" fill="#475569">2018</text>
+<text x="399.1" y="219" text-anchor="middle" font-size="9" fill="#475569">2020</text>
+<text x="456.2" y="219" text-anchor="middle" font-size="9" fill="#475569">2022</text>
+<text x="513.4" y="219" text-anchor="middle" font-size="9" fill="#475569">2024</text>
+<text x="542.0" y="219" text-anchor="middle" font-size="9" fill="#475569">2025</text>
+<line x1="56" y1="237" x2="69" y2="237" stroke="#d97706" stroke-width="2.3" stroke-dasharray="5,3"/>
+<text x="73" y="240" font-size="9" fill="#334155">Inv. Púb. Total RTN (c/ GND 5)</text>
+<line x1="236.0" y1="237" x2="249.0" y2="237" stroke="#1d4ed8" stroke-width="2.3"/>
+<text x="253.0" y="240" font-size="9" fill="#334155">Inv. Púb. GND 4 (Obras/Cap. Fixo)</text>
+</svg></div><div class="card"><svg viewBox="0 0 560 250" width="100%" role="img" aria-label="Bloco 2 (LP Fiscal): Resposta da FBKF a Inv. Público GND 4 vs. Total">
+<rect x="0" y="0" width="560" height="250" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="56" y="20" font-size="12" font-weight="700" fill="#0f172a">Bloco 2 (LP Fiscal): Resposta da FBKF a Inv. Público GND 4 vs. Total</text>
+<text x="542" y="20" text-anchor="end" font-size="9.5" fill="#64748b">% acum.</text>
+<line x1="56" y1="204.0" x2="542" y2="204.0" stroke="#f1f5f9"/>
+<text x="50" y="207.5" text-anchor="end" font-size="9" fill="#64748b">-14.7</text>
+<line x1="56" y1="161.5" x2="542" y2="161.5" stroke="#f1f5f9"/>
+<text x="50" y="165.0" text-anchor="end" font-size="9" fill="#64748b">15.9</text>
+<line x1="56" y1="119.0" x2="542" y2="119.0" stroke="#f1f5f9"/>
+<text x="50" y="122.5" text-anchor="end" font-size="9" fill="#64748b">46.5</text>
+<line x1="56" y1="76.5" x2="542" y2="76.5" stroke="#f1f5f9"/>
+<text x="50" y="80.0" text-anchor="end" font-size="9" fill="#64748b">77.1</text>
+<line x1="56" y1="34.0" x2="542" y2="34.0" stroke="#f1f5f9"/>
+<text x="50" y="37.5" text-anchor="end" font-size="9" fill="#64748b">107.7</text>
+<line x1="56" y1="183.5" x2="542" y2="183.5" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,3"/>
+<polygon points="56.0,167.0 116.8,131.7 177.5,90.2 238.2,79.1 299.0,61.0 359.8,45.7 420.5,61.3 481.2,49.8 542.0,60.1 542.0,144.1 481.2,140.4 420.5,149.7 359.8,130.6 299.0,133.2 238.2,149.7 177.5,152.8 116.8,175.4 56.0,192.3" fill="#10b981" fill-opacity="0.22"/>
+<polyline fill="none" stroke="#059669" stroke-width="2.2" points="56.0,179.6 116.8,153.5 177.5,121.5 238.2,114.4 299.0,97.1 359.8,88.2 420.5,105.5 481.2,95.1 542.0,102.1"/>
+<polyline fill="none" stroke="#d97706" stroke-width="2.2" stroke-dasharray="5,3" points="56.0,181.6 116.8,157.5 177.5,142.9 238.2,134.5 299.0,133.5 359.8,125.8 420.5,133.9 481.2,123.4 542.0,119.8"/>
+<text x="56.0" y="219" text-anchor="middle" font-size="9" fill="#475569">h=0</text>
+<text x="116.8" y="219" text-anchor="middle" font-size="9" fill="#475569">h=1</text>
+<text x="177.5" y="219" text-anchor="middle" font-size="9" fill="#475569">h=2</text>
+<text x="238.2" y="219" text-anchor="middle" font-size="9" fill="#475569">h=3</text>
+<text x="299.0" y="219" text-anchor="middle" font-size="9" fill="#475569">h=4</text>
+<text x="359.8" y="219" text-anchor="middle" font-size="9" fill="#475569">h=5</text>
+<text x="420.5" y="219" text-anchor="middle" font-size="9" fill="#475569">h=6</text>
+<text x="481.2" y="219" text-anchor="middle" font-size="9" fill="#475569">h=7</text>
+<text x="542.0" y="219" text-anchor="middle" font-size="9" fill="#475569">h=8</text>
+<line x1="56" y1="237" x2="69" y2="237" stroke="#059669" stroke-width="2.3"/>
+<text x="73" y="240" font-size="9" fill="#334155">Choque +1 p.p. GND 4 → FBKF (%)</text>
+<line x1="241.20000000000002" y1="237" x2="254.20000000000002" y2="237" stroke="#d97706" stroke-width="2.3" stroke-dasharray="5,3"/>
+<text x="258.20000000000005" y="240" font-size="9" fill="#334155">Choque +1 p.p. Total (c/ GND5) → FBKF</text>
+</svg></div><div class="card"><svg viewBox="0 0 560 250" width="100%" role="img" aria-label="Bloco 2 (LP Crédito): Resposta da FBKF a Crédito Livre, Direcionado e Spread">
+<rect x="0" y="0" width="560" height="250" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="56" y="20" font-size="12" font-weight="700" fill="#0f172a">Bloco 2 (LP Crédito): Resposta da FBKF a Crédito Livre, Direcionado e Spread</text>
+<text x="542" y="20" text-anchor="end" font-size="9.5" fill="#64748b">% acum.</text>
+<line x1="56" y1="204.0" x2="542" y2="204.0" stroke="#f1f5f9"/>
+<text x="50" y="207.5" text-anchor="end" font-size="9" fill="#64748b">-7.6</text>
+<line x1="56" y1="161.5" x2="542" y2="161.5" stroke="#f1f5f9"/>
+<text x="50" y="165.0" text-anchor="end" font-size="9" fill="#64748b">-3.6</text>
+<line x1="56" y1="119.0" x2="542" y2="119.0" stroke="#f1f5f9"/>
+<text x="50" y="122.5" text-anchor="end" font-size="9" fill="#64748b">0.4</text>
+<line x1="56" y1="76.5" x2="542" y2="76.5" stroke="#f1f5f9"/>
+<text x="50" y="80.0" text-anchor="end" font-size="9" fill="#64748b">4.4</text>
+<line x1="56" y1="34.0" x2="542" y2="34.0" stroke="#f1f5f9"/>
+<text x="50" y="37.5" text-anchor="end" font-size="9" fill="#64748b">8.4</text>
+<line x1="56" y1="123.2" x2="542" y2="123.2" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,3"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.2" points="56.0,107.8 116.8,99.0 177.5,101.5 238.2,88.2 299.0,88.4 359.8,77.8 420.5,86.7 481.2,59.5 542.0,45.7"/>
+<polyline fill="none" stroke="#7c3aed" stroke-width="2.2" points="56.0,95.7 116.8,76.1 177.5,63.5 238.2,61.2 299.0,69.4 359.8,82.9 420.5,96.5 481.2,98.8 542.0,92.6"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="5,3" points="56.0,125.1 116.8,141.9 177.5,153.7 238.2,174.4 299.0,178.1 359.8,192.3 420.5,191.8 481.2,181.8 542.0,172.5"/>
+<text x="56.0" y="219" text-anchor="middle" font-size="9" fill="#475569">h=0</text>
+<text x="116.8" y="219" text-anchor="middle" font-size="9" fill="#475569">h=1</text>
+<text x="177.5" y="219" text-anchor="middle" font-size="9" fill="#475569">h=2</text>
+<text x="238.2" y="219" text-anchor="middle" font-size="9" fill="#475569">h=3</text>
+<text x="299.0" y="219" text-anchor="middle" font-size="9" fill="#475569">h=4</text>
+<text x="359.8" y="219" text-anchor="middle" font-size="9" fill="#475569">h=5</text>
+<text x="420.5" y="219" text-anchor="middle" font-size="9" fill="#475569">h=6</text>
+<text x="481.2" y="219" text-anchor="middle" font-size="9" fill="#475569">h=7</text>
+<text x="542.0" y="219" text-anchor="middle" font-size="9" fill="#475569">h=8</text>
+<line x1="56" y1="237" x2="69" y2="237" stroke="#2563eb" stroke-width="2.3"/>
+<text x="73" y="240" font-size="9" fill="#334155">+1 p.p. Crédito Livre → FBKF</text>
+<line x1="225.6" y1="237" x2="238.6" y2="237" stroke="#7c3aed" stroke-width="2.3"/>
+<text x="242.6" y="240" font-size="9" fill="#334155">+1 p.p. Crédito Direcionado → FBKF</text>
+<line x1="426.4" y1="237" x2="439.4" y2="237" stroke="#dc2626" stroke-width="2.3" stroke-dasharray="5,3"/>
+<text x="443.4" y="240" font-size="9" fill="#334155">+1 p.p. Spread Bancário → FBKF</text>
+</svg></div></div>
+  </div>
+  <div id="t3" class="tab-panel">
+    <div class="note"><strong>Bloco 3 — Diagnóstico Internacional (1990–2024):</strong> Brasil (em vermelho) comparado a Coreia do Sul, China, Polônia, Chile, México e EUA em PIB per capita PPC (WDI) e PTF a preços nacionais constantes (Penn World Table 11.0).</div>
+    <div class="grid-2"><div class="card"><svg viewBox="0 0 560 250" width="100%" role="img" aria-label="Crescimento Anualizado PIB per capita PPC (1990–2024)">
+<rect x="0" y="0" width="560" height="250" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="16" y="20" font-size="12" font-weight="700" fill="#0f172a">Crescimento Anualizado PIB per capita PPC (1990–2024)</text>
+<line x1="110.0" y1="34" x2="110.0" y2="226" stroke="#94a3b8" stroke-width="1"/>
+<text x="102" y="51.6" text-anchor="end" font-size="10" fill="#1e293b">Brasil</text>
+<rect x="110.0" y="38.8" width="63.4" height="17.8" rx="3" fill="#dc2626"/>
+<text x="178.4" y="51.6" text-anchor="start" font-size="9.5" font-weight="600" fill="#0f172a">+1.3 % a.a.</text>
+<text x="102" y="79.1" text-anchor="end" font-size="10" fill="#1e293b">Coreia do Sul</text>
+<rect x="110.0" y="66.2" width="195.1" height="17.8" rx="3" fill="#2563eb"/>
+<text x="310.1" y="79.1" text-anchor="start" font-size="9.5" font-weight="600" fill="#0f172a">+4.0 % a.a.</text>
+<text x="102" y="106.5" text-anchor="end" font-size="10" fill="#1e293b">China</text>
+<rect x="110.0" y="93.7" width="394.0" height="17.8" rx="3" fill="#2563eb"/>
+<text x="509.0" y="106.5" text-anchor="start" font-size="9.5" font-weight="600" fill="#0f172a">+8.1 % a.a.</text>
+<text x="102" y="133.9" text-anchor="end" font-size="10" fill="#1e293b">Polônia</text>
+<rect x="110.0" y="121.1" width="182.5" height="17.8" rx="3" fill="#2563eb"/>
+<text x="297.5" y="133.9" text-anchor="start" font-size="9.5" font-weight="600" fill="#0f172a">+3.8 % a.a.</text>
+<text x="102" y="161.4" text-anchor="end" font-size="10" fill="#1e293b">Chile</text>
+<rect x="110.0" y="148.5" width="146.7" height="17.8" rx="3" fill="#2563eb"/>
+<text x="261.7" y="161.4" text-anchor="start" font-size="9.5" font-weight="600" fill="#0f172a">+3.0 % a.a.</text>
+<text x="102" y="188.8" text-anchor="end" font-size="10" fill="#1e293b">México</text>
+<rect x="110.0" y="175.9" width="35.3" height="17.8" rx="3" fill="#2563eb"/>
+<text x="150.3" y="188.8" text-anchor="start" font-size="9.5" font-weight="600" fill="#0f172a">+0.7 % a.a.</text>
+<text x="102" y="216.2" text-anchor="end" font-size="10" fill="#1e293b">Estados Unidos</text>
+<rect x="110.0" y="203.4" width="76.5" height="17.8" rx="3" fill="#2563eb"/>
+<text x="191.5" y="216.2" text-anchor="start" font-size="9.5" font-weight="600" fill="#0f172a">+1.6 % a.a.</text>
+</svg></div><div class="card"><svg viewBox="0 0 560 250" width="100%" role="img" aria-label="Crescimento Anualizado da PTF (Penn World Table 11.0, 1990–2023)">
+<rect x="0" y="0" width="560" height="250" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="16" y="20" font-size="12" font-weight="700" fill="#0f172a">Crescimento Anualizado da PTF (Penn World Table 11.0, 1990–2023)</text>
+<line x1="190.0" y1="34" x2="190.0" y2="226" stroke="#94a3b8" stroke-width="1"/>
+<text x="102" y="51.6" text-anchor="end" font-size="10" fill="#1e293b">Brasil</text>
+<rect x="110.0" y="38.8" width="80.0" height="17.8" rx="3" fill="#dc2626"/>
+<text x="105.0" y="51.6" text-anchor="end" font-size="9.5" font-weight="600" fill="#0f172a">-0.8 % a.a.</text>
+<text x="102" y="79.1" text-anchor="end" font-size="10" fill="#1e293b">Coreia do Sul</text>
+<rect x="190.0" y="66.2" width="93.4" height="17.8" rx="3" fill="#2563eb"/>
+<text x="288.4" y="79.1" text-anchor="start" font-size="9.5" font-weight="600" fill="#0f172a">+1.0 % a.a.</text>
+<text x="102" y="106.5" text-anchor="end" font-size="10" fill="#1e293b">China</text>
+<rect x="190.0" y="93.7" width="314.0" height="17.8" rx="3" fill="#2563eb"/>
+<text x="509.0" y="106.5" text-anchor="start" font-size="9.5" font-weight="600" fill="#0f172a">+3.3 % a.a.</text>
+<text x="102" y="133.9" text-anchor="end" font-size="10" fill="#1e293b">Polônia</text>
+<rect x="190.0" y="121.1" width="100.2" height="17.8" rx="3" fill="#2563eb"/>
+<text x="295.1" y="133.9" text-anchor="start" font-size="9.5" font-weight="600" fill="#0f172a">+1.0 % a.a.</text>
+<text x="102" y="161.4" text-anchor="end" font-size="10" fill="#1e293b">Chile</text>
+<rect x="190.0" y="148.5" width="10.6" height="17.8" rx="3" fill="#2563eb"/>
+<text x="205.6" y="161.4" text-anchor="start" font-size="9.5" font-weight="600" fill="#0f172a">+0.1 % a.a.</text>
+<text x="102" y="188.8" text-anchor="end" font-size="10" fill="#1e293b">México</text>
+<rect x="119.6" y="175.9" width="70.3" height="17.8" rx="3" fill="#2563eb"/>
+<text x="114.6" y="188.8" text-anchor="end" font-size="9.5" font-weight="600" fill="#0f172a">-0.7 % a.a.</text>
+<text x="102" y="216.2" text-anchor="end" font-size="10" fill="#1e293b">Estados Unidos</text>
+<rect x="190.0" y="203.4" width="59.7" height="17.8" rx="3" fill="#2563eb"/>
+<text x="254.7" y="216.2" text-anchor="start" font-size="9.5" font-weight="600" fill="#0f172a">+0.6 % a.a.</text>
+</svg></div></div>
+  </div>
+  <div id="t4" class="tab-panel">
+    <div class="note"><strong>Bloco 4 — Trabalho Estrutural (2012Q1–2026Q3):</strong> Evolução de desocupação, formalidade, conta própria ("uberização"), sem carteira e informalidade oficial IBGE 8529 (com 2026Q1–Q3 sinalizado separadamente).</div>
+    <div class="grid-2"><div class="card"><svg viewBox="0 0 560 250" width="100%" role="img" aria-label="Mercado de Trabalho Estrutural IBGE (2012Q1–2026Q3)">
+<rect x="0" y="0" width="560" height="250" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="56" y="20" font-size="12" font-weight="700" fill="#0f172a">Mercado de Trabalho Estrutural IBGE (2012Q1–2026Q3)</text>
+<text x="542" y="20" text-anchor="end" font-size="9.5" fill="#64748b">% dos ocupados</text>
+<line x1="56" y1="204.0" x2="542" y2="204.0" stroke="#f1f5f9"/>
+<text x="50" y="207.5" text-anchor="end" font-size="9" fill="#64748b">11.5</text>
+<line x1="56" y1="161.5" x2="542" y2="161.5" stroke="#f1f5f9"/>
+<text x="50" y="165.0" text-anchor="end" font-size="9" fill="#64748b">22.5</text>
+<line x1="56" y1="119.0" x2="542" y2="119.0" stroke="#f1f5f9"/>
+<text x="50" y="122.5" text-anchor="end" font-size="9" fill="#64748b">33.6</text>
+<line x1="56" y1="76.5" x2="542" y2="76.5" stroke="#f1f5f9"/>
+<text x="50" y="80.0" text-anchor="end" font-size="9" fill="#64748b">44.7</text>
+<line x1="56" y1="34.0" x2="542" y2="34.0" stroke="#f1f5f9"/>
+<text x="50" y="37.5" text-anchor="end" font-size="9" fill="#64748b">55.7</text>
+<polyline fill="none" stroke="#1d4ed8" stroke-width="2.2" points="56.0,52.1 64.4,51.8 72.8,51.1 81.1,50.6 89.5,49.8 97.9,50.5 106.3,49.8 114.7,49.6 123.0,46.3 131.4,45.7 139.8,46.6 148.2,48.0 156.6,48.3 164.9,49.6 173.3,51.5 181.7,51.7 190.1,51.9 198.4,53.2 206.8,52.5 215.2,53.9 223.6,54.6 232.0,58.2 240.3,60.4 248.7,61.9 257.1,60.3 265.5,61.7 273.9,63.7 282.2,64.4 290.6,62.6 299.0,64.4 307.4,66.4 315.8,65.2 324.1,62.7 332.5,54.9 340.9,58.5 349.3,62.7 357.7,62.1 366.0,65.0 374.4,67.8 382.8,68.7 391.2,66.2 399.6,67.0 407.9,67.0 416.3,64.7 424.7,62.9 433.1,64.3 441.4,63.9 449.8,63.6 458.2,62.0 466.6,62.5 475.0,62.7 483.3,62.8 491.7,59.0 500.1,60.3 508.5,60.3 516.9,60.1 525.2,59.6 533.6,60.9 542.0,61.7"/>
+<polyline fill="none" stroke="#d97706" stroke-width="2.2" points="181.7,101.0 190.1,101.0 198.4,99.4 206.8,100.6 215.2,97.9 223.6,97.1 232.0,95.2 240.3,93.7 248.7,93.3 257.1,93.7 265.5,93.3 273.9,91.7 282.2,91.4 290.6,92.5 299.0,91.0 307.4,90.6 315.8,91.7 324.1,96.0 332.5,107.5 340.9,101.7 349.3,97.9 357.7,97.5 366.0,94.0 374.4,91.7 382.8,91.4 391.2,93.7 399.6,94.4 407.9,96.4 416.3,98.7 424.7,98.3 433.1,97.5 441.4,97.9 449.8,97.5 458.2,98.7 466.6,99.4 475.0,99.0 483.3,99.8 491.7,102.1 500.1,102.9 508.5,102.9 516.9,103.7 525.2,104.8 533.6,104.4 542.0,104.0"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.2" points="56.0,160.1 64.4,162.7 72.8,163.5 81.1,162.3 89.5,162.0 97.9,161.7 106.3,161.5 114.7,161.0 123.0,161.8 131.4,161.9 139.8,160.6 148.2,160.0 156.6,159.2 164.9,158.2 173.3,157.4 181.7,154.7 190.1,151.7 198.4,153.0 206.8,156.3 215.2,155.5 223.6,154.0 232.0,153.7 240.3,153.2 248.7,152.8 257.1,152.3 265.5,152.6 273.9,152.4 282.2,151.3 290.6,150.4 299.0,150.5 307.4,149.8 315.8,150.0 324.1,149.4 332.5,150.3 340.9,148.9 349.3,146.9 357.7,144.0 366.0,142.1 374.4,142.8 382.8,144.0 391.2,146.1 399.6,147.6 407.9,148.8 416.3,149.7 424.7,149.2 433.1,150.3 441.4,150.2 449.8,150.8 458.2,150.8 466.6,151.9 475.0,153.6 483.3,152.0 491.7,151.2 500.1,151.3 508.5,151.0 516.9,150.7 525.2,150.3 533.6,150.8 542.0,151.2"/>
+<polyline fill="none" stroke="#64748b" stroke-width="2.2" stroke-dasharray="4,3" points="56.0,181.9 64.4,182.3 72.8,182.1 81.1,183.4 89.5,183.6 97.9,184.4 106.3,184.5 114.7,186.0 123.0,186.9 131.4,187.8 139.8,188.4 148.2,187.8 156.6,188.9 164.9,188.9 173.3,188.3 181.7,188.7 190.1,189.4 198.4,187.6 206.8,186.4 215.2,185.4 223.6,186.1 232.0,184.7 240.3,183.7 248.7,182.8 257.1,184.0 265.5,183.0 273.9,181.6 282.2,181.7 290.6,183.1 299.0,181.8 307.4,180.6 315.8,180.9 324.1,183.6 332.5,192.3 340.9,189.8 349.3,186.4 357.7,187.6 366.0,186.7 374.4,182.9 382.8,180.8 391.2,181.7 399.6,179.8 407.9,179.8 416.3,179.9 424.7,181.1 433.1,180.1 441.4,180.1 449.8,178.9 458.2,179.6 466.6,179.3 475.0,177.6 483.3,178.8 491.7,181.3 500.1,181.1 508.5,181.9 516.9,181.8 525.2,182.4 533.6,182.1 542.0,181.9"/>
+<text x="56.0" y="219" text-anchor="middle" font-size="9" fill="#475569">2012Q1</text>
+<text x="131.4" y="219" text-anchor="middle" font-size="9" fill="#475569">2014Q2</text>
+<text x="206.8" y="219" text-anchor="middle" font-size="9" fill="#475569">2016Q3</text>
+<text x="282.2" y="219" text-anchor="middle" font-size="9" fill="#475569">2018Q4</text>
+<text x="357.7" y="219" text-anchor="middle" font-size="9" fill="#475569">2021Q1</text>
+<text x="433.1" y="219" text-anchor="middle" font-size="9" fill="#475569">2023Q2</text>
+<text x="508.5" y="219" text-anchor="middle" font-size="9" fill="#475569">2025Q3</text>
+<text x="542.0" y="219" text-anchor="middle" font-size="9" fill="#475569">2026Q3</text>
+<line x1="56" y1="237" x2="69" y2="237" stroke="#1d4ed8" stroke-width="2.3"/>
+<text x="73" y="240" font-size="9" fill="#334155">Assalariados Formais (%)</text>
+<line x1="204.8" y1="237" x2="217.8" y2="237" stroke="#d97706" stroke-width="2.3"/>
+<text x="221.8" y="240" font-size="9" fill="#334155">Informalidade Oficial 8529 (%)</text>
+<line x1="384.8" y1="237" x2="397.8" y2="237" stroke="#dc2626" stroke-width="2.3"/>
+<text x="401.8" y="240" font-size="9" fill="#334155">Conta Própria (%)</text>
+<line x1="497.20000000000005" y1="237" x2="510.20000000000005" y2="237" stroke="#64748b" stroke-width="2.3" stroke-dasharray="4,3"/>
+<text x="514.2" y="240" font-size="9" fill="#334155">Sem Carteira (%)</text>
+</svg></div><div class="card"><svg viewBox="0 0 560 250" width="100%" role="img" aria-label="Taxa de Desocupação Trimestral (2012Q1–2026Q3)">
+<rect x="0" y="0" width="560" height="250" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="56" y="20" font-size="12" font-weight="700" fill="#0f172a">Taxa de Desocupação Trimestral (2012Q1–2026Q3)</text>
+<text x="542" y="20" text-anchor="end" font-size="9.5" fill="#64748b">%</text>
+<line x1="56" y1="204.0" x2="542" y2="204.0" stroke="#f1f5f9"/>
+<text x="50" y="207.5" text-anchor="end" font-size="9" fill="#64748b">4.3</text>
+<line x1="56" y1="161.5" x2="542" y2="161.5" stroke="#f1f5f9"/>
+<text x="50" y="165.0" text-anchor="end" font-size="9" fill="#64748b">7.1</text>
+<line x1="56" y1="119.0" x2="542" y2="119.0" stroke="#f1f5f9"/>
+<text x="50" y="122.5" text-anchor="end" font-size="9" fill="#64748b">10.0</text>
+<line x1="56" y1="76.5" x2="542" y2="76.5" stroke="#f1f5f9"/>
+<text x="50" y="80.0" text-anchor="end" font-size="9" fill="#64748b">12.8</text>
+<line x1="56" y1="34.0" x2="542" y2="34.0" stroke="#f1f5f9"/>
+<text x="50" y="37.5" text-anchor="end" font-size="9" fill="#64748b">15.7</text>
+<polyline fill="none" stroke="#7c3aed" stroke-width="2.2" points="56.0,148.8 64.4,155.0 72.8,161.7 81.1,165.0 89.5,148.0 97.9,155.9 106.3,163.4 114.7,174.9 123.0,160.3 131.4,164.9 139.8,165.9 148.2,170.1 156.6,148.3 164.9,142.5 173.3,133.7 181.7,132.9 190.1,103.4 198.4,97.7 206.8,90.6 215.2,87.1 223.6,61.5 232.0,72.8 240.3,81.5 248.7,90.9 257.1,70.7 265.5,80.9 273.9,89.1 282.2,93.5 290.6,76.6 299.0,87.1 307.4,90.7 315.8,102.8 324.1,83.6 332.5,65.5 340.9,46.3 349.3,56.9 357.7,45.7 366.0,55.7 374.4,79.4 382.8,101.7 391.2,101.9 399.6,129.1 407.9,138.4 416.3,149.5 424.7,136.9 433.1,148.2 441.4,153.4 449.8,157.4 458.2,149.8 466.6,165.2 475.0,173.2 483.3,176.0 491.7,163.5 500.1,182.0 508.5,184.8 516.9,192.3 525.2,177.5 533.6,187.7 542.0,191.1"/>
+<text x="56.0" y="219" text-anchor="middle" font-size="9" fill="#475569">2012Q1</text>
+<text x="131.4" y="219" text-anchor="middle" font-size="9" fill="#475569">2014Q2</text>
+<text x="206.8" y="219" text-anchor="middle" font-size="9" fill="#475569">2016Q3</text>
+<text x="282.2" y="219" text-anchor="middle" font-size="9" fill="#475569">2018Q4</text>
+<text x="357.7" y="219" text-anchor="middle" font-size="9" fill="#475569">2021Q1</text>
+<text x="433.1" y="219" text-anchor="middle" font-size="9" fill="#475569">2023Q2</text>
+<text x="508.5" y="219" text-anchor="middle" font-size="9" fill="#475569">2025Q3</text>
+<text x="542.0" y="219" text-anchor="middle" font-size="9" fill="#475569">2026Q3</text>
+<line x1="56" y1="237" x2="69" y2="237" stroke="#7c3aed" stroke-width="2.3"/>
+<text x="73" y="240" font-size="9" fill="#334155">Taxa de Desocupação PNAD-C (%)</text>
+</svg></div></div>
+  </div>
+</div>
+<footer>Gerado automaticamente por <code>estudos/02_analise_avancada_gpu/scripts/rodar_econometria_expandida.py</code> · Projeto Brasil Economia</footer>
+<script>
+function openTab(id, btn){
+  document.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+}
+</script>
+</body>
+</html>

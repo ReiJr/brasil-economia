@@ -1,0 +1,1998 @@
+{
+  "gerado_em_utc": "2026-12-14T10:27:38.890406+00:00",
+  "arquivos_gerados": {
+    "painel_16_paises": "dados\\processed\\painel_fiscal_vs_juros_16paises.csv",
+    "painel_16_paises_dim": {
+      "linhas": 496,
+      "colunas": 41
+    },
+    "painel_brasil_exante_mensal": "dados\\processed\\painel_brasil_juro_real_exante_mensal.csv",
+    "painel_brasil_exante_mensal_dim": {
+      "linhas": 328,
+      "colunas": 14
+    }
+  },
+  "fred_10y_paises_disponiveis": [
+    "MEX",
+    "CHL",
+    "POL",
+    "ZAF",
+    "USA",
+    "JPN",
+    "DEU",
+    "FRA",
+    "GBR",
+    "ITA",
+    "KOR"
+  ],
+  "fred_10y_paises_indisponiveis_404": [
+    "BRA",
+    "COL",
+    "IND",
+    "IDN",
+    "TUR"
+  ],
+  "bis_metadados_por_area": {
+    "CO": {
+      "compilation": "1 day repo rate.",
+      "source_ref": "Central Bank of Colombia",
+      "supp_info_breaks": "Prior to the adoption of the inflation targeting framework, there was no an explicit policy rate, but a system of monetary targeting with bands  for interest rates and the exchange rate.",
+      "min_period": "1995-04",
+      "max_period": "2026-11",
+      "n_obs_total": 380
+    },
+    "CL": {
+      "compilation": "From 1997 onwards: official monetary policy rate.",
+      "source_ref": "Central Bank of Chile",
+      "supp_info_breaks": "Monetary policy was nominalized as from 9 Aug 2001, and the monetary policy interest rate was initially set at an annual 6.5%. Before that date, the monetary policy rate was defined in terms of a commonly used unit of account, indexed to one-month-lagged CPI.",
+      "min_period": "1997-02",
+      "max_period": "2026-11",
+      "n_obs_total": 358
+    },
+    "GB": {
+      "compilation": "From 3 Aug 2006 onwards: official bank rate; from 6 May 1997 to 2 Aug 2006: repo rate; from 20 Aug 1981 to 5 May 1997: minimum Bank of England Band 1 dealing rate; from 16 Oct 1972 to 19 Aug 1981: minimum lending rate; from 1 Jan 1946 to 15 Oct 1972: bank rate.",
+      "source_ref": "Bank of England",
+      "supp_info_breaks": "",
+      "min_period": "1995-01",
+      "max_period": "2026-11",
+      "n_obs_total": 383
+    },
+    "FR": {
+      "compilation": "From 1 Jan 1999 onwards: the series is discontinued as France joined the euro area; from 4 Jan 1982 to 31 Dec 1998: the rate corresponds to the repo rate; from 5 Jul 1973 to 3 Jan 1982: the rate corresponds to the repo rate on call for tenders, firm purchases or repos before purchases on public and private bills of 1st category (\"taux des interventions effectuées par la Banque de France sur appels d'offres, achats fermes ou pensions avant achats, effets publics et effets privés à court terme de 1ère catégorie\"). Whenever multiple rates were available for a given period, the rate with the shortest maturity has been selected; from 20 Jan 1945 to 4 Jul 1973: the rate was the official discount rate set by the Bank of France.",
+      "source_ref": "Bank of France, Bank for International Settlements",
+      "supp_info_breaks": "",
+      "min_period": "1995-01",
+      "max_period": "1998-12",
+      "n_obs_total": 48
+    },
+    "DE": {
+      "compilation": "From 1 Jan 1999 onwards: the series is discontinued as Germany joined the euro area; from 1 Jan 1985 to 31 Dec 1998: repo rate; from 1 Jan 1979 to 31 Dec 1984: Lombard rate; prior to 31 Dec 1978: discount rate.",
+      "source_ref": "Deutsche Bundesbank, Bank for International Settlements",
+      "supp_info_breaks": "Until the end of 1998, the refinancing policy of the Deutsche Bundesbank was essentially based on discount and marginal lending (Lombard) operations as well as on open market operations in the form of repurchase (repo) transactions. Because of changes overtime in the relevance of these types of credit for steering money market rates, the series features several policy rates across time.",
+      "min_period": "1995-01",
+      "max_period": "1998-12",
+      "n_obs_total": 48
+    },
+    "JP": {
+      "compilation": "From 24 Sep 2026: the BOJ encourages the uncollateralized overnight call rate to remain at around 1.25 percent; From 17 Jun 2026 to 23 Sep 2026: the BOJ encourages the uncollateralized overnight call rate to remain at around 1.00 percent; From 22 Dec 2025 to 16 Jun 2026: the BOJ encourages the uncollateralized overnight call rate to remain at around 0.75 percent; From 27 Jan 2025 to 21 Dec 2025: the BOJ encourages the uncollateralized overnight call rate to remain at around 0.50 percent; From 1 Aug 2024 to 26 Jan 2025: the BOJ encouraged the UOCR to remain at around 0.25% ; From 21 Mar 2024 to 31 July: the BOJ encouraged the UOCR to remain at around 0 to 0.1 %; from 21 Sep 2016 to 20 Mar 2024: the BOJ set the guideline for market operations which specifies a short-term policy interest rate at minus 0.1% and a target level of 10-year JGB yields at around 0%. Short-term policy interest rate; from 4 Apr 2013 to 20 Sep 2016: no policy rate; from 5 Oct 2010 to 3 Apr 2013: the BOJ encouraged the UOCR to remain at around 0 to 0.1%; from 19 Dec 2008 to 4 Oct 2010: the BOJ encouraged the UOCR to remain at around 0. %; from 31 Oct 2008 to 18 Dec 2008: the BOJ encouraged the UOCR to remain at around 0.3%; before 30 Oct 2008, refer to https://data.bis.org/topics/CBPOL",
+      "source_ref": "Bank of Japan",
+      "supp_info_breaks": "For details see: http://www.bis.org/statistics/cbpol/cbpol_doc.pdf  ; https://www.boj.or.jp/en/mopo/mpmdeci/mpr_1998/k980909c.htm ; https://www.boj.or.jp/en/mopo/mpmdeci/mpr_1999/k990212c.htm ; https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2000/k000811.htm ; https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2001/k010228a.htm ; https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2006/k060309.htm ; https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2006/k060714.pdf ; https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2007/k070221.pdf ; https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2008/k081031.pdf ; https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2008/k081219.pdf ; https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2010/k101005.pdf ; https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2016/k160921a.pdf ; https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2024/k240319a.pdf ; https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2024/mpr240731c.pdf ; https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2025/mpr250124a.pdf ; https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2025/k251219a.pdf ; https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k260616a.pdf ; https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k260918a.pdf",
+      "min_period": "1995-01",
+      "max_period": "2026-11",
+      "n_obs_total": 267
+    },
+    "KR": {
+      "compilation": "From 7 Mar 2008 onwards: Bank of Korea base rate; from 6 May 1999 to 6 Mar 2008: target overnight call rate(base rate).",
+      "source_ref": "Bank of Korea",
+      "supp_info_breaks": "The Bank of Korea base rate has been changed from the overnight call rate to 7 day repurchase agreements rate since Feb 2008.",
+      "min_period": "1999-05",
+      "max_period": "2026-10",
+      "n_obs_total": 330
+    },
+    "IT": {
+      "compilation": "From 1 Jan 1999 onwards: the series is discontinued as Italy joined the euro area; from 1 Jan 1992 to 31 Dec 1998: the official discount rate and the rate for fixed-term advances were respectively the lower and upper limits of the so-called corridor of official rates; from 1 Jan 1945 to 31 Dec 1991: the official interest rate of Bank of Italy was applied to the discounting of banks' ordinary portfolios.",
+      "source_ref": "Bank of Italy, Bank for International Settlements",
+      "supp_info_breaks": "",
+      "min_period": "1995-01",
+      "max_period": "1998-12",
+      "n_obs_total": 48
+    },
+    "IN": {
+      "compilation": "From 3 Apr 2001 onwards: official repo overnight rate; from 1 Jan 1946 to 2 Apr 2001: oank rate.",
+      "source_ref": "Reserve Bank of India",
+      "supp_info_breaks": "This rate can be considered the official policy rate as from 2001. The Reserve Bank of India (RBI) did not have a single policy rate prior to 2001.",
+      "min_period": "1995-01",
+      "max_period": "2026-09",
+      "n_obs_total": 381
+    },
+    "ID": {
+      "compilation": "From 19 Aug 2016 onwards: 7 day reverse repo rate; from 5 Jul 2005 to 18 Aug 2016: official base rate (BI rate).",
+      "source_ref": "Bank Indonesia",
+      "supp_info_breaks": "The rate shift from 6.5% to 5.25% on 19 Aug 2016 does not represent a cut in the policy rate (i.e. loosened monetary policy). On this date, Bank Indonesia (BI) changed the policy rate from BI rate to the BI-7 day reverse repo rate. The BI rate is the weighted average of the 12 month rate of monetary operation instruments auctioned in the market. The BI-7 day reverse repo rate has a stronger relationship with the short term money market rate.",
+      "min_period": "2005-07",
+      "max_period": "2026-11",
+      "n_obs_total": 257
+    },
+    "MX": {
+      "compilation": "From 21 Jan 2008 onwards: Central Bank target, money-market overnight rate; from 3 Nov 1998 to 20 Jan 2008: bank funding rate.",
+      "source_ref": "Bank of Mexico",
+      "supp_info_breaks": "As from 21 Jan 2008, the central bank target rate is used, which can be considered the official policy rate. From 3 Nov 1998 until 20 Jan 2008: the bank funding rate.",
+      "min_period": "1998-11",
+      "max_period": "2026-11",
+      "n_obs_total": 337
+    },
+    "PL": {
+      "compilation": "From 26 Feb 1998 onwards: official 7 day central bank bill yield; from 1 Jan 1993 to 25 Feb 1998: Lombard rate.",
+      "source_ref": "National Bank of Poland",
+      "supp_info_breaks": "This rate can be considered the official policy rate as from 26 Feb 1998 onwards. Prior to that, monetary policy was based on money supply control, not on targeting the interest rate. The Lombard rate was the reference rate for the interbank market, but the open market operations yield resulted from tenders. From 26 Feb 1998 onwards: 7 day central bank bill yield; 1 Jan 1993 until 25 Feb 1998: Lombard rate.",
+      "min_period": "1995-01",
+      "max_period": "2026-11",
+      "n_obs_total": 383
+    },
+    "XM": {
+      "compilation": "From 18 Sep 2024 onwards: official central bank steering rate is the deposit facility rate, fixed rate; from 15 Oct 2008 to 17 Sep 2024: official central bank liquidity providing, main refinancing operations, fixed rate; from 28 Jun 2000 to 14 Oct 2008: official central bank liquidity providing, main refinancing operations, minimum bid rate; from 5 Jan 1999 to 27 Jun 2000: official central bank liquidity providing, main refinancing operations, fixed rate.",
+      "source_ref": "European Central Bank",
+      "supp_info_breaks": "",
+      "min_period": "1999-01",
+      "max_period": "2026-11",
+      "n_obs_total": 335
+    },
+    "ZA": {
+      "compilation": "Official repo rate.",
+      "source_ref": "South African Reserve Bank",
+      "supp_info_breaks": "",
+      "min_period": "1995-01",
+      "max_period": "2026-11",
+      "n_obs_total": 383
+    },
+    "TR": {
+      "compilation": "From 20 May 2010 onwards: 1 week official repo rate; from 20 Feb 2002 to 19 May 2010: Central Bank overnight borrowing rate.",
+      "source_ref": "Central Bank of the Republic of Turkey",
+      "supp_info_breaks": "This rate can be considered the official policy rate as from 20 May 2010.  http://www.tcmb.gov.tr/wps/wcm/connect/en/tcmb+en/main+menu/announcements/press+releases/2018/ano2018-21",
+      "min_period": "2002-02",
+      "max_period": "2026-11",
+      "n_obs_total": 298
+    },
+    "US": {
+      "compilation": "From 19 Dec 1985 onwards: mid-point of the Federal Reserve target rate; from 1 Jul 1954 to 18 Dec 1985: US Fed Funds effective rate.",
+      "source_ref": "US Federal Reserve System",
+      "supp_info_breaks": "",
+      "min_period": "1995-01",
+      "max_period": "2026-11",
+      "n_obs_total": 383
+    },
+    "BR": {
+      "compilation": "From 5 Mar 1999 onwards Central Bank target, money market (SELIC) overnight rate; from 1 Jul 1996 to 4 Mar 1999: Central Bank official rediscount rate; from 4 Jun 1986 to 30 Jun 1996: official market intervention rate, representative rate.",
+      "source_ref": "Central Bank of Brazil",
+      "supp_info_breaks": "This rate can be considered the official policy rate as from 5 Mar 1999. From Jul 1996 to 4 Mar 1999, the TBC rate (basic interest rate) was used; from Mar 1999 onwards, the TARGET for the SELIC rate was used, which defines a threshold for the open market operations. The SELIC rate is a daily interest rate for overnight interbank loans collateralised by government bonds (overnight federal funds) registered and traded at the SELIC (Sistema Especial de Liquidação e Custódia - Special System for Settlement and Custody).",
+      "min_period": "1995-01",
+      "max_period": "2026-11",
+      "n_obs_total": 383
+    }
+  },
+  "focus_auditoria": {
+    "n_registros_brutos": 9513,
+    "n_datas_unicas": 6269,
+    "n_datas_com_multiplas_bases_calculo": 3244,
+    "dispersao_media_pp_entre_bases": 0.0619,
+    "dispersao_max_pp_entre_bases": 0.4894,
+    "nota": "A partir de 2021, a API Olinda do Focus passou a publicar duas entradas por dia (baseCalculo=0 últimos 30 dias e baseCalculo=1 últimos 5 dias úteis). Foi adotada a média das bases no dia antes da agregação mensal; a dispersão média entre bases é residual."
+  },
+  "brasil_exante_cobertura": {
+    "swap_focus_inicio": "2001-12",
+    "swap_focus_fim": "2025-11",
+    "swap_focus_n_meses": 288,
+    "selic_focus_inicio": "2001-12",
+    "selic_focus_fim": "2026-12",
+    "selic_focus_n_meses": 301,
+    "ultimo_swap_focus": {
+      "ano_mes": "2025-11",
+      "ano": 2025,
+      "mes": 11,
+      "focus_ipca_12m_mediana_pct": 4.099431578947368,
+      "focus_ipca_12m_media_pct": 4.113707894736842,
+      "n_dias_focus": 19,
+      "swap_di_pre_360d_pct_aa": 13.8821052631579,
+      "selic_meta_media_pct_aa": 15.0,
+      "ipca_12m_realizado_pct": 4.4618,
+      "juro_real_exante_swap_focus_pct": 9.397432373866032,
+      "juro_real_exante_selic_focus_pct": 10.471304459319564,
+      "juro_real_expost_12m_bcb_pct": 9.1357,
+      "spread_exante_expost_pp": 0.26173237386603176,
+      "dbgg_pct_pib": 78.95
+    },
+    "ultimo_selic_focus": {
+      "ano_mes": "2026-12",
+      "ano": 2026,
+      "mes": 12,
+      "focus_ipca_12m_mediana_pct": 5.4658125,
+      "focus_ipca_12m_media_pct": 5.4332875000000005,
+      "n_dias_focus": 4,
+      "swap_di_pre_360d_pct_aa": null,
+      "selic_meta_media_pct_aa": 13.75,
+      "ipca_12m_realizado_pct": null,
+      "juro_real_exante_swap_focus_pct": null,
+      "juro_real_exante_selic_focus_pct": 7.8548558093173515,
+      "juro_real_expost_12m_bcb_pct": null,
+      "spread_exante_expost_pp": null,
+      "dbgg_pct_pib": null
+    }
+  },
+  "validacoes_cruzadas": {
+    "imf_cpi_vs_wdi_cpi": {
+      "n": 495,
+      "correlacao": 0.99956,
+      "mae_pp": 0.1418
+    },
+    "imf_pfmh_identidade_pb_igual_rev_menos_prim_exp": {
+      "n": 479,
+      "erro_maximo_pp": 0.0,
+      "erro_medio_pp": 0.0
+    },
+    "bis_brasil_vs_bcb_selic_meta_2000_2025": {
+      "n": 26,
+      "correlacao": 0.99938,
+      "mae_pp": 0.1328
+    },
+    "imf_pb_brasil_vs_bcb_5793_primario": {
+      "n": 23,
+      "correlacao": 0.9095,
+      "diferenca_media_imf_menos_bcb_pp": 2.4386,
+      "alerta": "IMF PFMH `pb` para o Brasil adiciona despesas de juros BRUTAS (sem abater receitas financeiras do setor público/reservas), resultando em saldo primário sistematicamente superior ao oficial BCB 5793 (critério abaixo da linha). O Agente 2 deve reportar análises do Brasil usando BCB 5793 / RTN para série doméstica e IMF `pb` apenas na comparação internacional padronizada (com teste de sensibilidade)."
+    },
+    "brasil_exante_swap_focus_vs_expost_bcb_2002_2025": {
+      "n": 24,
+      "correlacao": 0.729,
+      "diferenca_media_exante_menos_expost_pp": 1.3896
+    }
+  },
+  "brasil_subperiodos_fiscais": [
+    {
+      "periodo": "1999-2002",
+      "n_anos": 4,
+      "primario_bcb_pct_pib_media": 3.19,
+      "primario_imf_pct_pib_media": 4.89,
+      "juros_nfsp_bcb_pct_pib_media": 7.61,
+      "juro_real_expost_bcb_media": 10.24,
+      "juro_real_exante_swap_focus_media": 17.45,
+      "juro_politica_real_bis_imf_media": 11.99,
+      "dbgg_bcb_fim_pct_pib": null
+    },
+    {
+      "periodo": "2003-2010",
+      "n_anos": 8,
+      "primario_bcb_pct_pib_media": 3.12,
+      "primario_imf_pct_pib_media": 4.38,
+      "juros_nfsp_bcb_pct_pib_media": 6.3,
+      "juro_real_expost_bcb_media": 8.43,
+      "juro_real_exante_swap_focus_media": 9.12,
+      "juro_politica_real_bis_imf_media": 7.82,
+      "dbgg_bcb_fim_pct_pib": 51.77
+    },
+    {
+      "periodo": "2011-2013",
+      "n_anos": 3,
+      "primario_bcb_pct_pib_media": 2.28,
+      "primario_imf_pct_pib_media": 4.35,
+      "juros_nfsp_bcb_pct_pib_media": 4.84,
+      "juro_real_expost_bcb_media": 3.16,
+      "juro_real_exante_swap_focus_media": 3.83,
+      "juro_politica_real_bis_imf_media": 3.29,
+      "dbgg_bcb_fim_pct_pib": 51.54
+    },
+    {
+      "periodo": "1999-2013",
+      "n_anos": 15,
+      "primario_bcb_pct_pib_media": 2.91,
+      "primario_imf_pct_pib_media": 4.51,
+      "juros_nfsp_bcb_pct_pib_media": 6.05,
+      "juro_real_expost_bcb_media": 7.86,
+      "juro_real_exante_swap_focus_media": 8.49,
+      "juro_politica_real_bis_imf_media": 8.03,
+      "dbgg_bcb_fim_pct_pib": 51.54
+    },
+    {
+      "periodo": "2014-2019",
+      "n_anos": 6,
+      "primario_bcb_pct_pib_media": -1.5,
+      "primario_imf_pct_pib_media": 1.84,
+      "juros_nfsp_bcb_pct_pib_media": 6.12,
+      "juro_real_expost_bcb_media": 4.14,
+      "juro_real_exante_swap_focus_media": 4.75,
+      "juro_politica_real_bis_imf_media": 4.15,
+      "dbgg_bcb_fim_pct_pib": 74.44
+    },
+    {
+      "periodo": "2020-2022",
+      "n_anos": 3,
+      "primario_bcb_pct_pib_media": -2.42,
+      "primario_imf_pct_pib_media": 0.81,
+      "juros_nfsp_bcb_pct_pib_media": 4.97,
+      "juro_real_expost_bcb_media": -0.19,
+      "juro_real_exante_swap_focus_media": 3.29,
+      "juro_politica_real_bis_imf_media": -0.18,
+      "dbgg_bcb_fim_pct_pib": 71.68
+    },
+    {
+      "periodo": "2023-2025",
+      "n_anos": 3,
+      "primario_bcb_pct_pib_media": -1.04,
+      "primario_imf_pct_pib_media": 1.25,
+      "juros_nfsp_bcb_pct_pib_media": 7.51,
+      "juro_real_expost_bcb_media": 7.82,
+      "juro_real_exante_swap_focus_media": 7.86,
+      "juro_politica_real_bis_imf_media": 7.89,
+      "dbgg_bcb_fim_pct_pib": 78.64
+    },
+    {
+      "periodo": "2014-2025",
+      "n_anos": 12,
+      "primario_bcb_pct_pib_media": -1.61,
+      "primario_imf_pct_pib_media": 1.45,
+      "juros_nfsp_bcb_pct_pib_media": 6.18,
+      "juro_real_expost_bcb_media": 3.98,
+      "juro_real_exante_swap_focus_media": 5.16,
+      "juro_politica_real_bis_imf_media": 4.0,
+      "dbgg_bcb_fim_pct_pib": 78.64
+    }
+  ],
+  "cobertura_por_pais": {
+    "BRA": {
+      "nome": "Brasil",
+      "grupo": "Emergente",
+      "resultado_primario_imf_pct_pib": {
+        "n": 29,
+        "min_ano": 1996,
+        "max_ano": 2024
+      },
+      "resultado_nominal_imf_pct_pib": {
+        "n": 25,
+        "min_ano": 2001,
+        "max_ano": 2025
+      },
+      "divida_bruta_imf_pct_pib": {
+        "n": 26,
+        "min_ano": 2000,
+        "max_ano": 2025
+      },
+      "despesa_juros_imf_pct_pib": {
+        "n": 29,
+        "min_ano": 1996,
+        "max_ano": 2024
+      },
+      "juro_politica_media_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_politica_real_imf_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_10y_nominal_pct": {
+        "n": 0,
+        "min_ano": null,
+        "max_ano": null
+      },
+      "juro_10y_real_imf_pct": {
+        "n": 0,
+        "min_ano": null,
+        "max_ano": null
+      },
+      "juro_real_wdi_pct": {
+        "n": 29,
+        "min_ano": 1997,
+        "max_ano": 2025
+      },
+      "poupanca_bruta_wdi_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      }
+    },
+    "MEX": {
+      "nome": "México",
+      "grupo": "Emergente",
+      "resultado_primario_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1995,
+        "max_ano": 2024
+      },
+      "resultado_nominal_imf_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "divida_bruta_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1996,
+        "max_ano": 2025
+      },
+      "despesa_juros_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1995,
+        "max_ano": 2024
+      },
+      "juro_politica_media_pct": {
+        "n": 28,
+        "min_ano": 1998,
+        "max_ano": 2025
+      },
+      "juro_politica_real_imf_pct": {
+        "n": 28,
+        "min_ano": 1998,
+        "max_ano": 2025
+      },
+      "juro_10y_nominal_pct": {
+        "n": 25,
+        "min_ano": 2001,
+        "max_ano": 2025
+      },
+      "juro_10y_real_imf_pct": {
+        "n": 25,
+        "min_ano": 2001,
+        "max_ano": 2025
+      },
+      "juro_real_wdi_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "poupanca_bruta_wdi_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      }
+    },
+    "CHL": {
+      "nome": "Chile",
+      "grupo": "Emergente",
+      "resultado_primario_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1995,
+        "max_ano": 2024
+      },
+      "resultado_nominal_imf_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "divida_bruta_imf_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "despesa_juros_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1995,
+        "max_ano": 2024
+      },
+      "juro_politica_media_pct": {
+        "n": 29,
+        "min_ano": 1997,
+        "max_ano": 2025
+      },
+      "juro_politica_real_imf_pct": {
+        "n": 29,
+        "min_ano": 1997,
+        "max_ano": 2025
+      },
+      "juro_10y_nominal_pct": {
+        "n": 22,
+        "min_ano": 2004,
+        "max_ano": 2025
+      },
+      "juro_10y_real_imf_pct": {
+        "n": 22,
+        "min_ano": 2004,
+        "max_ano": 2025
+      },
+      "juro_real_wdi_pct": {
+        "n": 24,
+        "min_ano": 1995,
+        "max_ano": 2018
+      },
+      "poupanca_bruta_wdi_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      }
+    },
+    "COL": {
+      "nome": "Colômbia",
+      "grupo": "Emergente",
+      "resultado_primario_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1995,
+        "max_ano": 2024
+      },
+      "resultado_nominal_imf_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "divida_bruta_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1996,
+        "max_ano": 2025
+      },
+      "despesa_juros_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1995,
+        "max_ano": 2024
+      },
+      "juro_politica_media_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_politica_real_imf_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_10y_nominal_pct": {
+        "n": 0,
+        "min_ano": null,
+        "max_ano": null
+      },
+      "juro_10y_real_imf_pct": {
+        "n": 0,
+        "min_ano": null,
+        "max_ano": null
+      },
+      "juro_real_wdi_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "poupanca_bruta_wdi_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      }
+    },
+    "POL": {
+      "nome": "Polônia",
+      "grupo": "Emergente",
+      "resultado_primario_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1995,
+        "max_ano": 2024
+      },
+      "resultado_nominal_imf_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "divida_bruta_imf_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "despesa_juros_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1995,
+        "max_ano": 2024
+      },
+      "juro_politica_media_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_politica_real_imf_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_10y_nominal_pct": {
+        "n": 25,
+        "min_ano": 2001,
+        "max_ano": 2025
+      },
+      "juro_10y_real_imf_pct": {
+        "n": 25,
+        "min_ano": 2001,
+        "max_ano": 2025
+      },
+      "juro_real_wdi_pct": {
+        "n": 0,
+        "min_ano": null,
+        "max_ano": null
+      },
+      "poupanca_bruta_wdi_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      }
+    },
+    "IND": {
+      "nome": "Índia",
+      "grupo": "Emergente",
+      "resultado_primario_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1995,
+        "max_ano": 2024
+      },
+      "resultado_nominal_imf_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "divida_bruta_imf_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "despesa_juros_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1995,
+        "max_ano": 2024
+      },
+      "juro_politica_media_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_politica_real_imf_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_10y_nominal_pct": {
+        "n": 0,
+        "min_ano": null,
+        "max_ano": null
+      },
+      "juro_10y_real_imf_pct": {
+        "n": 0,
+        "min_ano": null,
+        "max_ano": null
+      },
+      "juro_real_wdi_pct": {
+        "n": 28,
+        "min_ano": 1995,
+        "max_ano": 2022
+      },
+      "poupanca_bruta_wdi_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      }
+    },
+    "IDN": {
+      "nome": "Indonésia",
+      "grupo": "Emergente",
+      "resultado_primario_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1995,
+        "max_ano": 2024
+      },
+      "resultado_nominal_imf_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "divida_bruta_imf_pct_pib": {
+        "n": 26,
+        "min_ano": 2000,
+        "max_ano": 2025
+      },
+      "despesa_juros_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1995,
+        "max_ano": 2024
+      },
+      "juro_politica_media_pct": {
+        "n": 21,
+        "min_ano": 2005,
+        "max_ano": 2025
+      },
+      "juro_politica_real_imf_pct": {
+        "n": 21,
+        "min_ano": 2005,
+        "max_ano": 2025
+      },
+      "juro_10y_nominal_pct": {
+        "n": 0,
+        "min_ano": null,
+        "max_ano": null
+      },
+      "juro_10y_real_imf_pct": {
+        "n": 0,
+        "min_ano": null,
+        "max_ano": null
+      },
+      "juro_real_wdi_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "poupanca_bruta_wdi_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      }
+    },
+    "ZAF": {
+      "nome": "África do Sul",
+      "grupo": "Emergente",
+      "resultado_primario_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1995,
+        "max_ano": 2024
+      },
+      "resultado_nominal_imf_pct_pib": {
+        "n": 26,
+        "min_ano": 2000,
+        "max_ano": 2025
+      },
+      "divida_bruta_imf_pct_pib": {
+        "n": 26,
+        "min_ano": 2000,
+        "max_ano": 2025
+      },
+      "despesa_juros_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1995,
+        "max_ano": 2024
+      },
+      "juro_politica_media_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_politica_real_imf_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_10y_nominal_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_10y_real_imf_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_real_wdi_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "poupanca_bruta_wdi_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      }
+    },
+    "TUR": {
+      "nome": "Turquia",
+      "grupo": "Emergente",
+      "resultado_primario_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1995,
+        "max_ano": 2024
+      },
+      "resultado_nominal_imf_pct_pib": {
+        "n": 26,
+        "min_ano": 2000,
+        "max_ano": 2025
+      },
+      "divida_bruta_imf_pct_pib": {
+        "n": 26,
+        "min_ano": 2000,
+        "max_ano": 2025
+      },
+      "despesa_juros_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1995,
+        "max_ano": 2024
+      },
+      "juro_politica_media_pct": {
+        "n": 24,
+        "min_ano": 2002,
+        "max_ano": 2025
+      },
+      "juro_politica_real_imf_pct": {
+        "n": 24,
+        "min_ano": 2002,
+        "max_ano": 2025
+      },
+      "juro_10y_nominal_pct": {
+        "n": 0,
+        "min_ano": null,
+        "max_ano": null
+      },
+      "juro_10y_real_imf_pct": {
+        "n": 0,
+        "min_ano": null,
+        "max_ano": null
+      },
+      "juro_real_wdi_pct": {
+        "n": 0,
+        "min_ano": null,
+        "max_ano": null
+      },
+      "poupanca_bruta_wdi_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      }
+    },
+    "USA": {
+      "nome": "Estados Unidos",
+      "grupo": "Avançado",
+      "resultado_primario_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1995,
+        "max_ano": 2024
+      },
+      "resultado_nominal_imf_pct_pib": {
+        "n": 25,
+        "min_ano": 2001,
+        "max_ano": 2025
+      },
+      "divida_bruta_imf_pct_pib": {
+        "n": 25,
+        "min_ano": 2001,
+        "max_ano": 2025
+      },
+      "despesa_juros_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1995,
+        "max_ano": 2024
+      },
+      "juro_politica_media_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_politica_real_imf_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_10y_nominal_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_10y_real_imf_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_real_wdi_pct": {
+        "n": 27,
+        "min_ano": 1995,
+        "max_ano": 2021
+      },
+      "poupanca_bruta_wdi_pct_pib": {
+        "n": 30,
+        "min_ano": 1995,
+        "max_ano": 2024
+      }
+    },
+    "JPN": {
+      "nome": "Japão",
+      "grupo": "Avançado",
+      "resultado_primario_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1995,
+        "max_ano": 2024
+      },
+      "resultado_nominal_imf_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "divida_bruta_imf_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "despesa_juros_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1995,
+        "max_ano": 2024
+      },
+      "juro_politica_media_pct": {
+        "n": 25,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_politica_real_imf_pct": {
+        "n": 25,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_10y_nominal_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_10y_real_imf_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_real_wdi_pct": {
+        "n": 23,
+        "min_ano": 1995,
+        "max_ano": 2017
+      },
+      "poupanca_bruta_wdi_pct_pib": {
+        "n": 29,
+        "min_ano": 1996,
+        "max_ano": 2024
+      }
+    },
+    "DEU": {
+      "nome": "Alemanha",
+      "grupo": "Avançado",
+      "resultado_primario_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1995,
+        "max_ano": 2024
+      },
+      "resultado_nominal_imf_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "divida_bruta_imf_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "despesa_juros_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1995,
+        "max_ano": 2024
+      },
+      "juro_politica_media_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_politica_real_imf_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_10y_nominal_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_10y_real_imf_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_real_wdi_pct": {
+        "n": 0,
+        "min_ano": null,
+        "max_ano": null
+      },
+      "poupanca_bruta_wdi_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      }
+    },
+    "FRA": {
+      "nome": "França",
+      "grupo": "Avançado",
+      "resultado_primario_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1995,
+        "max_ano": 2024
+      },
+      "resultado_nominal_imf_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "divida_bruta_imf_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "despesa_juros_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1995,
+        "max_ano": 2024
+      },
+      "juro_politica_media_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_politica_real_imf_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_10y_nominal_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_10y_real_imf_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_real_wdi_pct": {
+        "n": 0,
+        "min_ano": null,
+        "max_ano": null
+      },
+      "poupanca_bruta_wdi_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      }
+    },
+    "GBR": {
+      "nome": "Reino Unido",
+      "grupo": "Avançado",
+      "resultado_primario_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1995,
+        "max_ano": 2024
+      },
+      "resultado_nominal_imf_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "divida_bruta_imf_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "despesa_juros_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1995,
+        "max_ano": 2024
+      },
+      "juro_politica_media_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_politica_real_imf_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_10y_nominal_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_10y_real_imf_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_real_wdi_pct": {
+        "n": 20,
+        "min_ano": 1995,
+        "max_ano": 2014
+      },
+      "poupanca_bruta_wdi_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      }
+    },
+    "ITA": {
+      "nome": "Itália",
+      "grupo": "Avançado",
+      "resultado_primario_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1995,
+        "max_ano": 2024
+      },
+      "resultado_nominal_imf_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "divida_bruta_imf_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "despesa_juros_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1995,
+        "max_ano": 2024
+      },
+      "juro_politica_media_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_politica_real_imf_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_10y_nominal_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_10y_real_imf_pct": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      },
+      "juro_real_wdi_pct": {
+        "n": 29,
+        "min_ano": 1995,
+        "max_ano": 2023
+      },
+      "poupanca_bruta_wdi_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      }
+    },
+    "KOR": {
+      "nome": "Coreia do Sul",
+      "grupo": "Avançado",
+      "resultado_primario_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1995,
+        "max_ano": 2024
+      },
+      "resultado_nominal_imf_pct_pib": {
+        "n": 14,
+        "min_ano": 2012,
+        "max_ano": 2025
+      },
+      "divida_bruta_imf_pct_pib": {
+        "n": 14,
+        "min_ano": 2012,
+        "max_ano": 2025
+      },
+      "despesa_juros_imf_pct_pib": {
+        "n": 30,
+        "min_ano": 1995,
+        "max_ano": 2024
+      },
+      "juro_politica_media_pct": {
+        "n": 27,
+        "min_ano": 1999,
+        "max_ano": 2025
+      },
+      "juro_politica_real_imf_pct": {
+        "n": 27,
+        "min_ano": 1999,
+        "max_ano": 2025
+      },
+      "juro_10y_nominal_pct": {
+        "n": 26,
+        "min_ano": 2000,
+        "max_ano": 2025
+      },
+      "juro_10y_real_imf_pct": {
+        "n": 26,
+        "min_ano": 2000,
+        "max_ano": 2025
+      },
+      "juro_real_wdi_pct": {
+        "n": 30,
+        "min_ano": 1996,
+        "max_ano": 2025
+      },
+      "poupanca_bruta_wdi_pct_pib": {
+        "n": 31,
+        "min_ano": 1995,
+        "max_ano": 2025
+      }
+    }
+  },
+  "resumo_paises_1995_2024": [
+    {
+      "iso3": "BRA",
+      "nome": "Brasil",
+      "grupo": "Emergente",
+      "primario_imf_pct_pib": 2.86,
+      "nominal_imf_pct_pib": -5.06,
+      "divida_bruta_imf_pct_pib": 72.6,
+      "despesa_juros_imf_pct_pib": 7.95,
+      "inflacao_cpi_imf_pct": 8.45,
+      "juro_politica_nom_pct": 15.43,
+      "juro_politica_real_pct": 6.69,
+      "juro_10y_real_pct": null,
+      "juro_real_wdi_pct": 38.59,
+      "poupanca_bruta_pct_pib": 15.69
+    },
+    {
+      "iso3": "MEX",
+      "nome": "México",
+      "grupo": "Emergente",
+      "primario_imf_pct_pib": 0.64,
+      "nominal_imf_pct_pib": -3.04,
+      "divida_bruta_imf_pct_pib": 45.06,
+      "despesa_juros_imf_pct_pib": 3.61,
+      "inflacao_cpi_imf_pct": 8.05,
+      "juro_politica_nom_pct": 8.57,
+      "juro_politica_real_pct": 2.74,
+      "juro_10y_real_pct": 3.14,
+      "juro_real_wdi_pct": 3.16,
+      "poupanca_bruta_pct_pib": 20.37
+    },
+    {
+      "iso3": "CHL",
+      "nome": "Chile",
+      "grupo": "Emergente",
+      "primario_imf_pct_pib": 0.75,
+      "nominal_imf_pct_pib": -0.19,
+      "divida_bruta_imf_pct_pib": 17.52,
+      "despesa_juros_imf_pct_pib": 0.92,
+      "inflacao_cpi_imf_pct": 4.16,
+      "juro_politica_nom_pct": 4.45,
+      "juro_politica_real_pct": 0.55,
+      "juro_10y_real_pct": 1.38,
+      "juro_real_wdi_pct": 5.1,
+      "poupanca_bruta_pct_pib": 22.63
+    },
+    {
+      "iso3": "COL",
+      "nome": "Colômbia",
+      "grupo": "Emergente",
+      "primario_imf_pct_pib": 0.1,
+      "nominal_imf_pct_pib": -2.92,
+      "divida_bruta_imf_pct_pib": 42.94,
+      "despesa_juros_imf_pct_pib": 3.24,
+      "inflacao_cpi_imf_pct": 7.47,
+      "juro_politica_nom_pct": 10.62,
+      "juro_politica_real_pct": 2.74,
+      "juro_10y_real_pct": null,
+      "juro_real_wdi_pct": 9.1,
+      "poupanca_bruta_pct_pib": 16.19
+    },
+    {
+      "iso3": "POL",
+      "nome": "Polônia",
+      "grupo": "Emergente",
+      "primario_imf_pct_pib": -1.48,
+      "nominal_imf_pct_pib": -4.0,
+      "divida_bruta_imf_pct_pib": 47.83,
+      "despesa_juros_imf_pct_pib": 2.53,
+      "inflacao_cpi_imf_pct": 5.69,
+      "juro_politica_nom_pct": 7.87,
+      "juro_politica_real_pct": 2.04,
+      "juro_10y_real_pct": 1.69,
+      "juro_real_wdi_pct": null,
+      "poupanca_bruta_pct_pib": 18.54
+    },
+    {
+      "iso3": "IND",
+      "nome": "Índia",
+      "grupo": "Emergente",
+      "primario_imf_pct_pib": -3.09,
+      "nominal_imf_pct_pib": -8.16,
+      "divida_bruta_imf_pct_pib": 75.62,
+      "despesa_juros_imf_pct_pib": 5.2,
+      "inflacao_cpi_imf_pct": 6.43,
+      "juro_politica_nom_pct": 7.25,
+      "juro_politica_real_pct": 0.82,
+      "juro_10y_real_pct": null,
+      "juro_real_wdi_pct": 5.26,
+      "poupanca_bruta_pct_pib": 31.65
+    },
+    {
+      "iso3": "IDN",
+      "nome": "Indonésia",
+      "grupo": "Emergente",
+      "primario_imf_pct_pib": 0.56,
+      "nominal_imf_pct_pib": -1.5,
+      "divida_bruta_imf_pct_pib": 38.87,
+      "despesa_juros_imf_pct_pib": 2.05,
+      "inflacao_cpi_imf_pct": 8.26,
+      "juro_politica_nom_pct": 6.61,
+      "juro_politica_real_pct": 1.3,
+      "juro_10y_real_pct": null,
+      "juro_real_wdi_pct": 4.64,
+      "poupanca_bruta_pct_pib": 28.48
+    },
+    {
+      "iso3": "ZAF",
+      "nome": "África do Sul",
+      "grupo": "Emergente",
+      "primario_imf_pct_pib": 0.47,
+      "nominal_imf_pct_pib": -3.23,
+      "divida_bruta_imf_pct_pib": 43.84,
+      "despesa_juros_imf_pct_pib": 3.77,
+      "inflacao_cpi_imf_pct": 5.81,
+      "juro_politica_nom_pct": 8.96,
+      "juro_politica_real_pct": 2.97,
+      "juro_10y_real_pct": 4.38,
+      "juro_real_wdi_pct": 5.35,
+      "poupanca_bruta_pct_pib": 15.47
+    },
+    {
+      "iso3": "TUR",
+      "nome": "Turquia",
+      "grupo": "Emergente",
+      "primario_imf_pct_pib": 2.14,
+      "nominal_imf_pct_pib": -3.82,
+      "divida_bruta_imf_pct_pib": 39.58,
+      "despesa_juros_imf_pct_pib": 6.83,
+      "inflacao_cpi_imf_pct": 31.72,
+      "juro_politica_nom_pct": 16.49,
+      "juro_politica_real_pct": -1.01,
+      "juro_10y_real_pct": null,
+      "juro_real_wdi_pct": null,
+      "poupanca_bruta_pct_pib": 26.76
+    },
+    {
+      "iso3": "USA",
+      "nome": "Estados Unidos",
+      "grupo": "Avançado",
+      "primario_imf_pct_pib": -1.82,
+      "nominal_imf_pct_pib": -6.14,
+      "divida_bruta_imf_pct_pib": 93.98,
+      "despesa_juros_imf_pct_pib": 2.85,
+      "inflacao_cpi_imf_pct": 2.54,
+      "juro_politica_nom_pct": 2.5,
+      "juro_politica_real_pct": -0.03,
+      "juro_10y_real_pct": 1.19,
+      "juro_real_wdi_pct": 3.39,
+      "poupanca_bruta_pct_pib": 18.38
+    },
+    {
+      "iso3": "JPN",
+      "nome": "Japão",
+      "grupo": "Avançado",
+      "primario_imf_pct_pib": -3.2,
+      "nominal_imf_pct_pib": -5.49,
+      "divida_bruta_imf_pct_pib": 167.44,
+      "despesa_juros_imf_pct_pib": 2.33,
+      "inflacao_cpi_imf_pct": 0.42,
+      "juro_politica_nom_pct": 0.16,
+      "juro_politica_real_pct": -0.26,
+      "juro_10y_real_pct": 0.69,
+      "juro_real_wdi_pct": 2.42,
+      "poupanca_bruta_pct_pib": 30.18
+    },
+    {
+      "iso3": "DEU",
+      "nome": "Alemanha",
+      "grupo": "Avançado",
+      "primario_imf_pct_pib": 0.41,
+      "nominal_imf_pct_pib": -1.91,
+      "divida_bruta_imf_pct_pib": 65.54,
+      "despesa_juros_imf_pct_pib": 2.2,
+      "inflacao_cpi_imf_pct": 1.91,
+      "juro_politica_nom_pct": 1.95,
+      "juro_politica_real_pct": 0.07,
+      "juro_10y_real_pct": 0.94,
+      "juro_real_wdi_pct": null,
+      "poupanca_bruta_pct_pib": 25.55
+    },
+    {
+      "iso3": "FRA",
+      "nome": "França",
+      "grupo": "Avançado",
+      "primario_imf_pct_pib": -1.68,
+      "nominal_imf_pct_pib": -4.16,
+      "divida_bruta_imf_pct_pib": 82.63,
+      "despesa_juros_imf_pct_pib": 2.48,
+      "inflacao_cpi_imf_pct": 1.82,
+      "juro_politica_nom_pct": 1.99,
+      "juro_politica_real_pct": 0.18,
+      "juro_10y_real_pct": 1.34,
+      "juro_real_wdi_pct": null,
+      "poupanca_bruta_pct_pib": 22.27
+    },
+    {
+      "iso3": "GBR",
+      "nome": "Reino Unido",
+      "grupo": "Avançado",
+      "primario_imf_pct_pib": -1.65,
+      "nominal_imf_pct_pib": -4.25,
+      "divida_bruta_imf_pct_pib": 66.14,
+      "despesa_juros_imf_pct_pib": 2.68,
+      "inflacao_cpi_imf_pct": 2.43,
+      "juro_politica_nom_pct": 3.05,
+      "juro_politica_real_pct": 0.64,
+      "juro_10y_real_pct": 1.32,
+      "juro_real_wdi_pct": 1.38,
+      "poupanca_bruta_pct_pib": 15.51
+    },
+    {
+      "iso3": "ITA",
+      "nome": "Itália",
+      "grupo": "Avançado",
+      "primario_imf_pct_pib": 1.36,
+      "nominal_imf_pct_pib": -3.93,
+      "divida_bruta_imf_pct_pib": 122.03,
+      "despesa_juros_imf_pct_pib": 5.33,
+      "inflacao_cpi_imf_pct": 2.27,
+      "juro_politica_nom_pct": 2.43,
+      "juro_politica_real_pct": 0.17,
+      "juro_10y_real_pct": 1.98,
+      "juro_real_wdi_pct": 3.37,
+      "poupanca_bruta_pct_pib": 20.84
+    },
+    {
+      "iso3": "KOR",
+      "nome": "Coreia do Sul",
+      "grupo": "Avançado",
+      "primario_imf_pct_pib": 2.0,
+      "nominal_imf_pct_pib": 0.52,
+      "divida_bruta_imf_pct_pib": 41.89,
+      "despesa_juros_imf_pct_pib": 0.84,
+      "inflacao_cpi_imf_pct": 2.82,
+      "juro_politica_nom_pct": 2.93,
+      "juro_politica_real_pct": 0.49,
+      "juro_10y_real_pct": 1.48,
+      "juro_real_wdi_pct": 3.86,
+      "poupanca_bruta_pct_pib": 34.76
+    }
+  ],
+  "resumo_paises_2000_2024": [
+    {
+      "iso3": "BRA",
+      "nome": "Brasil",
+      "grupo": "Emergente",
+      "primario_imf_pct_pib": 3.22,
+      "nominal_imf_pct_pib": -5.06,
+      "divida_bruta_imf_pct_pib": 72.6,
+      "despesa_juros_imf_pct_pib": 8.2,
+      "inflacao_cpi_imf_pct": 6.26,
+      "juro_politica_nom_pct": 12.28,
+      "juro_politica_real_pct": 5.66,
+      "juro_10y_real_pct": null,
+      "juro_real_wdi_pct": 34.81,
+      "poupanca_bruta_pct_pib": 16.07
+    },
+    {
+      "iso3": "MEX",
+      "nome": "México",
+      "grupo": "Emergente",
+      "primario_imf_pct_pib": 0.73,
+      "nominal_imf_pct_pib": -2.91,
+      "divida_bruta_imf_pct_pib": 45.75,
+      "despesa_juros_imf_pct_pib": 3.63,
+      "inflacao_cpi_imf_pct": 4.76,
+      "juro_politica_nom_pct": 7.01,
+      "juro_politica_real_pct": 2.15,
+      "juro_10y_real_pct": 3.14,
+      "juro_real_wdi_pct": 2.08,
+      "poupanca_bruta_pct_pib": 20.09
+    },
+    {
+      "iso3": "CHL",
+      "nome": "Chile",
+      "grupo": "Emergente",
+      "primario_imf_pct_pib": 0.37,
+      "nominal_imf_pct_pib": -0.45,
+      "divida_bruta_imf_pct_pib": 18.22,
+      "despesa_juros_imf_pct_pib": 0.82,
+      "inflacao_cpi_imf_pct": 3.78,
+      "juro_politica_nom_pct": 4.12,
+      "juro_politica_real_pct": 0.34,
+      "juro_10y_real_pct": 1.38,
+      "juro_real_wdi_pct": 3.2,
+      "poupanca_bruta_pct_pib": 22.32
+    },
+    {
+      "iso3": "COL",
+      "nome": "Colômbia",
+      "grupo": "Emergente",
+      "primario_imf_pct_pib": 0.57,
+      "nominal_imf_pct_pib": -2.86,
+      "divida_bruta_imf_pct_pib": 45.41,
+      "despesa_juros_imf_pct_pib": 3.44,
+      "inflacao_cpi_imf_pct": 5.37,
+      "juro_politica_nom_pct": 6.48,
+      "juro_politica_real_pct": 1.05,
+      "juro_10y_real_pct": null,
+      "juro_real_wdi_pct": 7.19,
+      "poupanca_bruta_pct_pib": 16.49
+    },
+    {
+      "iso3": "POL",
+      "nome": "Polônia",
+      "grupo": "Emergente",
+      "primario_imf_pct_pib": -1.83,
+      "nominal_imf_pct_pib": -3.99,
+      "divida_bruta_imf_pct_pib": 48.92,
+      "despesa_juros_imf_pct_pib": 2.17,
+      "inflacao_cpi_imf_pct": 3.56,
+      "juro_politica_nom_pct": 4.8,
+      "juro_politica_real_pct": 1.25,
+      "juro_10y_real_pct": 1.69,
+      "juro_real_wdi_pct": null,
+      "poupanca_bruta_pct_pib": 17.99
+    },
+    {
+      "iso3": "IND",
+      "nome": "Índia",
+      "grupo": "Emergente",
+      "primario_imf_pct_pib": -3.13,
+      "nominal_imf_pct_pib": -8.18,
+      "divida_bruta_imf_pct_pib": 76.84,
+      "despesa_juros_imf_pct_pib": 5.21,
+      "inflacao_cpi_imf_pct": 6.0,
+      "juro_politica_nom_pct": 6.62,
+      "juro_politica_real_pct": 0.63,
+      "juro_10y_real_pct": null,
+      "juro_real_wdi_pct": 4.89,
+      "poupanca_bruta_pct_pib": 32.66
+    },
+    {
+      "iso3": "IDN",
+      "nome": "Indonésia",
+      "grupo": "Emergente",
+      "primario_imf_pct_pib": 0.37,
+      "nominal_imf_pct_pib": -1.7,
+      "divida_bruta_imf_pct_pib": 38.87,
+      "despesa_juros_imf_pct_pib": 2.07,
+      "inflacao_cpi_imf_pct": 5.81,
+      "juro_politica_nom_pct": 6.61,
+      "juro_politica_real_pct": 1.3,
+      "juro_10y_real_pct": null,
+      "juro_real_wdi_pct": 5.03,
+      "poupanca_bruta_pct_pib": 29.35
+    },
+    {
+      "iso3": "ZAF",
+      "nome": "África do Sul",
+      "grupo": "Emergente",
+      "primario_imf_pct_pib": 0.1,
+      "nominal_imf_pct_pib": -3.23,
+      "divida_bruta_imf_pct_pib": 43.84,
+      "despesa_juros_imf_pct_pib": 3.34,
+      "inflacao_cpi_imf_pct": 5.5,
+      "juro_politica_nom_pct": 7.53,
+      "juro_politica_real_pct": 1.94,
+      "juro_10y_real_pct": 3.78,
+      "juro_real_wdi_pct": 4.38,
+      "poupanca_bruta_pct_pib": 15.51
+    },
+    {
+      "iso3": "TUR",
+      "nome": "Turquia",
+      "grupo": "Emergente",
+      "primario_imf_pct_pib": 1.8,
+      "nominal_imf_pct_pib": -3.82,
+      "divida_bruta_imf_pct_pib": 39.58,
+      "despesa_juros_imf_pct_pib": 5.41,
+      "inflacao_cpi_imf_pct": 21.86,
+      "juro_politica_nom_pct": 16.49,
+      "juro_politica_real_pct": -1.01,
+      "juro_10y_real_pct": null,
+      "juro_real_wdi_pct": null,
+      "poupanca_bruta_pct_pib": 26.74
+    },
+    {
+      "iso3": "USA",
+      "nome": "Estados Unidos",
+      "grupo": "Avançado",
+      "primario_imf_pct_pib": -2.97,
+      "nominal_imf_pct_pib": -6.14,
+      "divida_bruta_imf_pct_pib": 93.98,
+      "despesa_juros_imf_pct_pib": 2.79,
+      "inflacao_cpi_imf_pct": 2.58,
+      "juro_politica_nom_pct": 1.93,
+      "juro_politica_real_pct": -0.62,
+      "juro_10y_real_pct": 0.71,
+      "juro_real_wdi_pct": 2.66,
+      "poupanca_bruta_pct_pib": 18.0
+    },
+    {
+      "iso3": "JPN",
+      "nome": "Japão",
+      "grupo": "Avançado",
+      "primario_imf_pct_pib": -3.32,
+      "nominal_imf_pct_pib": -5.43,
+      "divida_bruta_imf_pct_pib": 182.03,
+      "despesa_juros_imf_pct_pib": 2.13,
+      "inflacao_cpi_imf_pct": 0.42,
+      "juro_politica_nom_pct": 0.06,
+      "juro_politica_real_pct": -0.37,
+      "juro_10y_real_pct": 0.42,
+      "juro_real_wdi_pct": 2.24,
+      "poupanca_bruta_pct_pib": 29.61
+    },
+    {
+      "iso3": "DEU",
+      "nome": "Alemanha",
+      "grupo": "Avançado",
+      "primario_imf_pct_pib": 0.6,
+      "nominal_imf_pct_pib": -1.48,
+      "divida_bruta_imf_pct_pib": 67.0,
+      "despesa_juros_imf_pct_pib": 1.96,
+      "inflacao_cpi_imf_pct": 2.06,
+      "juro_politica_nom_pct": 1.68,
+      "juro_politica_real_pct": -0.35,
+      "juro_10y_real_pct": 0.25,
+      "juro_real_wdi_pct": null,
+      "poupanca_bruta_pct_pib": 26.09
+    },
+    {
+      "iso3": "FRA",
+      "nome": "França",
+      "grupo": "Avançado",
+      "primario_imf_pct_pib": -1.99,
+      "nominal_imf_pct_pib": -4.32,
+      "divida_bruta_imf_pct_pib": 87.0,
+      "despesa_juros_imf_pct_pib": 2.31,
+      "inflacao_cpi_imf_pct": 1.92,
+      "juro_politica_nom_pct": 1.68,
+      "juro_politica_real_pct": -0.23,
+      "juro_10y_real_pct": 0.73,
+      "juro_real_wdi_pct": null,
+      "poupanca_bruta_pct_pib": 22.15
+    },
+    {
+      "iso3": "GBR",
+      "nome": "Reino Unido",
+      "grupo": "Avançado",
+      "primario_imf_pct_pib": -2.2,
+      "nominal_imf_pct_pib": -4.7,
+      "divida_bruta_imf_pct_pib": 70.82,
+      "despesa_juros_imf_pct_pib": 2.54,
+      "inflacao_cpi_imf_pct": 2.53,
+      "juro_politica_nom_pct": 2.4,
+      "juro_politica_real_pct": -0.1,
+      "juro_10y_real_pct": 0.65,
+      "juro_real_wdi_pct": 0.88,
+      "poupanca_bruta_pct_pib": 15.31
+    },
+    {
+      "iso3": "ITA",
+      "nome": "Itália",
+      "grupo": "Avançado",
+      "primario_imf_pct_pib": 0.64,
+      "nominal_imf_pct_pib": -3.85,
+      "divida_bruta_imf_pct_pib": 123.17,
+      "despesa_juros_imf_pct_pib": 4.51,
+      "inflacao_cpi_imf_pct": 2.14,
+      "juro_politica_nom_pct": 1.68,
+      "juro_politica_real_pct": -0.43,
+      "juro_10y_real_pct": 1.48,
+      "juro_real_wdi_pct": 2.62,
+      "poupanca_bruta_pct_pib": 20.53
+    },
+    {
+      "iso3": "KOR",
+      "nome": "Coreia do Sul",
+      "grupo": "Avançado",
+      "primario_imf_pct_pib": 1.93,
+      "nominal_imf_pct_pib": 0.52,
+      "divida_bruta_imf_pct_pib": 41.89,
+      "despesa_juros_imf_pct_pib": 0.9,
+      "inflacao_cpi_imf_pct": 2.5,
+      "juro_politica_nom_pct": 2.86,
+      "juro_politica_real_pct": 0.36,
+      "juro_10y_real_pct": 1.48,
+      "juro_real_wdi_pct": 3.05,
+      "poupanca_bruta_pct_pib": 34.38
+    }
+  ],
+  "resumo_paises_2015_2024": [
+    {
+      "iso3": "BRA",
+      "nome": "Brasil",
+      "grupo": "Emergente",
+      "primario_imf_pct_pib": 1.47,
+      "nominal_imf_pct_pib": -6.94,
+      "divida_bruta_imf_pct_pib": 84.35,
+      "despesa_juros_imf_pct_pib": 8.4,
+      "inflacao_cpi_imf_pct": 5.83,
+      "juro_politica_nom_pct": 9.46,
+      "juro_politica_real_pct": 3.45,
+      "juro_10y_real_pct": null,
+      "juro_real_wdi_pct": 31.71,
+      "poupanca_bruta_pct_pib": 14.37
+    },
+    {
+      "iso3": "MEX",
+      "nome": "México",
+      "grupo": "Emergente",
+      "primario_imf_pct_pib": 1.2,
+      "nominal_imf_pct_pib": -3.44,
+      "divida_bruta_imf_pct_pib": 54.33,
+      "despesa_juros_imf_pct_pib": 4.64,
+      "inflacao_cpi_imf_pct": 4.72,
+      "juro_politica_nom_pct": 6.93,
+      "juro_politica_real_pct": 2.12,
+      "juro_10y_real_pct": 2.76,
+      "juro_real_wdi_pct": 2.36,
+      "poupanca_bruta_pct_pib": 20.41
+    },
+    {
+      "iso3": "CHL",
+      "nome": "Chile",
+      "grupo": "Emergente",
+      "primario_imf_pct_pib": -2.08,
+      "nominal_imf_pct_pib": -2.99,
+      "divida_bruta_imf_pct_pib": 30.42,
+      "despesa_juros_imf_pct_pib": 0.91,
+      "inflacao_cpi_imf_pct": 4.55,
+      "juro_politica_nom_pct": 4.16,
+      "juro_politica_real_pct": -0.36,
+      "juro_10y_real_pct": 0.11,
+      "juro_real_wdi_pct": 0.95,
+      "poupanca_bruta_pct_pib": 19.77
+    },
+    {
+      "iso3": "COL",
+      "nome": "Colômbia",
+      "grupo": "Emergente",
+      "primario_imf_pct_pib": -1.21,
+      "nominal_imf_pct_pib": -4.62,
+      "divida_bruta_imf_pct_pib": 55.99,
+      "despesa_juros_imf_pct_pib": 3.42,
+      "inflacao_cpi_imf_pct": 5.8,
+      "juro_politica_nom_pct": 6.31,
+      "juro_politica_real_pct": 0.48,
+      "juro_10y_real_pct": null,
+      "juro_real_wdi_pct": 7.36,
+      "poupanca_bruta_pct_pib": 15.27
+    },
+    {
+      "iso3": "POL",
+      "nome": "Polônia",
+      "grupo": "Emergente",
+      "primario_imf_pct_pib": -1.54,
+      "nominal_imf_pct_pib": -3.1,
+      "divida_bruta_imf_pct_pib": 51.17,
+      "despesa_juros_imf_pct_pib": 1.6,
+      "inflacao_cpi_imf_pct": 4.23,
+      "juro_politica_nom_pct": 2.59,
+      "juro_politica_real_pct": -1.44,
+      "juro_10y_real_pct": -0.5,
+      "juro_real_wdi_pct": null,
+      "poupanca_bruta_pct_pib": 19.54
+    },
+    {
+      "iso3": "IND",
+      "nome": "Índia",
+      "grupo": "Emergente",
+      "primario_imf_pct_pib": -3.12,
+      "nominal_imf_pct_pib": -8.32,
+      "divida_bruta_imf_pct_pib": 78.8,
+      "despesa_juros_imf_pct_pib": 5.0,
+      "inflacao_cpi_imf_pct": 4.95,
+      "juro_politica_nom_pct": 5.81,
+      "juro_politica_real_pct": 0.83,
+      "juro_10y_real_pct": null,
+      "juro_real_wdi_pct": 5.17,
+      "poupanca_bruta_pct_pib": 31.8
+    },
+    {
+      "iso3": "IDN",
+      "nome": "Indonésia",
+      "grupo": "Emergente",
+      "primario_imf_pct_pib": -0.98,
+      "nominal_imf_pct_pib": -2.81,
+      "divida_bruta_imf_pct_pib": 34.61,
+      "despesa_juros_imf_pct_pib": 1.82,
+      "inflacao_cpi_imf_pct": 3.35,
+      "juro_politica_nom_pct": 5.25,
+      "juro_politica_real_pct": 1.85,
+      "juro_10y_real_pct": null,
+      "juro_real_wdi_pct": 6.61,
+      "poupanca_bruta_pct_pib": 32.32
+    },
+    {
+      "iso3": "ZAF",
+      "nome": "África do Sul",
+      "grupo": "Emergente",
+      "primario_imf_pct_pib": -1.16,
+      "nominal_imf_pct_pib": -5.15,
+      "divida_bruta_imf_pct_pib": 60.61,
+      "despesa_juros_imf_pct_pib": 4.01,
+      "inflacao_cpi_imf_pct": 5.0,
+      "juro_politica_nom_pct": 6.21,
+      "juro_politica_real_pct": 1.16,
+      "juro_10y_real_pct": 4.56,
+      "juro_real_wdi_pct": 4.28,
+      "poupanca_bruta_pct_pib": 14.38
+    },
+    {
+      "iso3": "TUR",
+      "nome": "Turquia",
+      "grupo": "Emergente",
+      "primario_imf_pct_pib": -0.66,
+      "nominal_imf_pct_pib": -3.5,
+      "divida_bruta_imf_pct_pib": 29.89,
+      "despesa_juros_imf_pct_pib": 2.37,
+      "inflacao_cpi_imf_pct": 27.48,
+      "juro_politica_nom_pct": 16.92,
+      "juro_politica_real_pct": -6.51,
+      "juro_10y_real_pct": null,
+      "juro_real_wdi_pct": null,
+      "poupanca_bruta_pct_pib": 30.35
+    },
+    {
+      "iso3": "USA",
+      "nome": "Estados Unidos",
+      "grupo": "Avançado",
+      "primario_imf_pct_pib": -4.01,
+      "nominal_imf_pct_pib": -6.88,
+      "divida_bruta_imf_pct_pib": 115.51,
+      "despesa_juros_imf_pct_pib": 2.88,
+      "inflacao_cpi_imf_pct": 2.88,
+      "juro_politica_nom_pct": 1.81,
+      "juro_politica_real_pct": -1.0,
+      "juro_10y_real_pct": -0.35,
+      "juro_real_wdi_pct": 2.02,
+      "poupanca_bruta_pct_pib": 18.4
+    },
+    {
+      "iso3": "JPN",
+      "nome": "Japão",
+      "grupo": "Avançado",
+      "primario_imf_pct_pib": -2.22,
+      "nominal_imf_pct_pib": -3.92,
+      "divida_bruta_imf_pct_pib": 212.84,
+      "despesa_juros_imf_pct_pib": 1.69,
+      "inflacao_cpi_imf_pct": 1.1,
+      "juro_politica_nom_pct": -0.08,
+      "juro_politica_real_pct": -1.18,
+      "juro_10y_real_pct": -0.87,
+      "juro_real_wdi_pct": 0.17,
+      "poupanca_bruta_pct_pib": 30.58
+    },
+    {
+      "iso3": "DEU",
+      "nome": "Alemanha",
+      "grupo": "Avançado",
+      "primario_imf_pct_pib": 0.12,
+      "nominal_imf_pct_pib": -0.78,
+      "divida_bruta_imf_pct_pib": 64.38,
+      "despesa_juros_imf_pct_pib": 0.92,
+      "inflacao_cpi_imf_pct": 2.69,
+      "juro_politica_nom_pct": 0.86,
+      "juro_politica_real_pct": -1.74,
+      "juro_10y_real_pct": -1.98,
+      "juro_real_wdi_pct": null,
+      "poupanca_bruta_pct_pib": 28.35
+    },
+    {
+      "iso3": "FRA",
+      "nome": "França",
+      "grupo": "Avançado",
+      "primario_imf_pct_pib": -2.97,
+      "nominal_imf_pct_pib": -4.72,
+      "divida_bruta_imf_pct_pib": 105.18,
+      "despesa_juros_imf_pct_pib": 1.75,
+      "inflacao_cpi_imf_pct": 2.15,
+      "juro_politica_nom_pct": 0.86,
+      "juro_politica_real_pct": -1.24,
+      "juro_10y_real_pct": -1.05,
+      "juro_real_wdi_pct": null,
+      "poupanca_bruta_pct_pib": 21.97
+    },
+    {
+      "iso3": "GBR",
+      "nome": "Reino Unido",
+      "grupo": "Avançado",
+      "primario_imf_pct_pib": -2.5,
+      "nominal_imf_pct_pib": -5.19,
+      "divida_bruta_imf_pct_pib": 93.24,
+      "despesa_juros_imf_pct_pib": 2.74,
+      "inflacao_cpi_imf_pct": 3.01,
+      "juro_politica_nom_pct": 1.42,
+      "juro_politica_real_pct": -1.49,
+      "juro_10y_real_pct": -1.06,
+      "juro_real_wdi_pct": null,
+      "poupanca_bruta_pct_pib": 15.63
+    },
+    {
+      "iso3": "ITA",
+      "nome": "Itália",
+      "grupo": "Avançado",
+      "primario_imf_pct_pib": -1.09,
+      "nominal_imf_pct_pib": -4.8,
+      "divida_bruta_imf_pct_pib": 137.8,
+      "despesa_juros_imf_pct_pib": 3.71,
+      "inflacao_cpi_imf_pct": 2.08,
+      "juro_politica_nom_pct": 0.86,
+      "juro_politica_real_pct": -1.14,
+      "juro_10y_real_pct": 0.27,
+      "juro_real_wdi_pct": 1.11,
+      "poupanca_bruta_pct_pib": 21.71
+    },
+    {
+      "iso3": "KOR",
+      "nome": "Coreia do Sul",
+      "grupo": "Avançado",
+      "primario_imf_pct_pib": 0.97,
+      "nominal_imf_pct_pib": 0.3,
+      "divida_bruta_imf_pct_pib": 43.72,
+      "despesa_juros_imf_pct_pib": 0.78,
+      "inflacao_cpi_imf_pct": 1.95,
+      "juro_politica_nom_pct": 1.77,
+      "juro_politica_real_pct": -0.16,
+      "juro_10y_real_pct": 0.49,
+      "juro_real_wdi_pct": 1.72,
+      "poupanca_bruta_pct_pib": 35.33
+    }
+  ],
+  "correlacoes_descritivas_nao_causais": {
+    "nota_metodologica": "Correlações simples (Pearson) descritivas — NÃO implicam causalidade. Estão sujeitas a causalidade reversa, variáveis omitidas, regimes monetários e choques globais (a serem modelados econometricamente pelo Agente 2).",
+    "pooled_1995_2024_primario_vs_juro_politica_real": {
+      "todos_16_paises": {
+        "n": 447,
+        "r": 0.294
+      },
+      "todos_sem_tur_2021_2024": {
+        "n": 443,
+        "r": 0.3376
+      },
+      "emergentes_todos": {
+        "n": 247,
+        "r": 0.2712
+      },
+      "emergentes_sem_tur_2021_2024": {
+        "n": 243,
+        "r": 0.3177
+      },
+      "avancados": {
+        "n": 200,
+        "r": 0.3928
+      }
+    },
+    "pooled_1995_2024_divida_vs_juro_politica_real": {
+      "todos_sem_tur_2021_2024": {
+        "n": 430,
+        "r": -0.2732
+      },
+      "emergentes_sem_tur_2021_2024": {
+        "n": 242,
+        "r": 0.1003
+      },
+      "avancados": {
+        "n": 188,
+        "r": -0.3092
+      }
+    },
+    "pooled_1995_2024_primario_vs_juro_10y_real": {
+      "11_paises_com_10y": {
+        "n": 304,
+        "r": 0.3102
+      },
+      "avancados_7": {
+        "n": 205,
+        "r": 0.3459
+      },
+      "emergentes_4_com_10y": {
+        "n": 99,
+        "r": 0.207
+      }
+    },
+    "cross_section_medias_2000_2024": {
+      "primario_vs_juro_politica_real_16paises": {
+        "n": 16,
+        "r": 0.4733
+      },
+      "primario_vs_juro_politica_real_15paises_sem_tur": {
+        "n": 15,
+        "r": 0.6039
+      },
+      "primario_vs_juro_10y_real_11paises": {
+        "n": 11,
+        "r": 0.4529
+      }
+    }
+  }
+}

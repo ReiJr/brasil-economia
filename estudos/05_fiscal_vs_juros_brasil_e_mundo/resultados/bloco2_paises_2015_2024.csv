@@ -1,0 +1,17 @@
+pais_iso3,pais_nome,grupo,primario_imf_pct,primario_bra_bcb_pct,nominal_imf_pct,dbgg_imf_pct,desp_juros_imf_pct,inflacao_media_pct,inflacao_dp_pp,pib_cresc_pct,poupanca_wdi_pct,juro_real_politica_bis_pct,juro_real_10y_fred_pct
+BRA,Brasil,Emergente,1.47,-1.84,-6.94,84.35,8.4,5.83,2.62,0.86,14.37,3.45,
+MEX,México,Emergente,1.2,,-3.44,54.33,4.64,4.72,1.64,1.39,20.41,2.12,2.76
+IDN,Indonésia,Emergente,-0.98,,-2.81,34.61,1.82,3.35,1.35,4.21,32.32,1.85,
+ZAF,África do Sul,Emergente,-1.16,,-5.15,60.61,4.01,5.0,1.09,0.72,14.38,1.16,4.56
+IND,Índia,Emergente,-3.12,,-8.32,78.8,5.0,4.95,1.02,5.95,31.8,0.83,
+COL,Colômbia,Emergente,-1.21,,-4.62,55.99,3.42,5.8,3.14,2.55,15.27,0.48,
+KOR,Coreia do Sul,Avançado,0.97,,0.3,43.72,0.78,1.95,1.5,2.56,35.33,-0.16,0.49
+CHL,Chile,Emergente,-2.08,,-2.99,30.42,0.91,4.55,2.95,2.08,19.77,-0.36,0.11
+USA,Estados Unidos,Avançado,-4.01,,-6.88,115.51,2.88,2.88,2.25,2.53,18.4,-1.0,-0.35
+ITA,Itália,Avançado,-1.09,,-4.8,137.8,3.71,2.08,2.91,1.14,21.71,-1.14,0.27
+JPN,Japão,Avançado,-2.22,,-3.92,212.84,1.69,1.1,1.27,0.61,30.58,-1.18,-0.87
+FRA,França,Avançado,-2.97,,-4.72,105.18,1.75,2.15,2.07,1.29,21.97,-1.24,-1.05
+POL,Polônia,Emergente,-1.54,,-3.1,51.17,1.6,4.23,4.97,3.71,19.54,-1.44,-0.5
+GBR,Reino Unido,Avançado,-2.5,,-5.19,93.24,2.74,3.01,2.92,1.57,15.63,-1.49,-1.06
+DEU,Alemanha,Avançado,0.12,,-0.78,64.38,0.92,2.69,2.69,1.02,28.35,-1.74,-1.98
+TUR,Turquia,Emergente,-0.66,,-3.5,29.89,2.37,27.48,24.22,4.92,30.35,-6.51,

@@ -1,0 +1,14 @@
+etapa,tempo_ms
+carregamento_dados_ms,193.3
+camada1_ms,576.95
+camada2_svar_estimacao_fevd_ms,368.75
+camada2_svar_bootstrap_1000x_ordemA_ms,6425.84
+camada2_svar_bootstrap_1000x_ordemB_ms,6232.89
+camada2_local_projections_hac_ms,489.59
+camada3_simulacoes_comparadas_ms,55.44
+camada3_monte_carlo_2000x_ms,278.03
+geracao_html_svg_ms,101.41
+tempo_total_pipeline_economico_ms,14722.0
+stress_mc_100k_trajetorias_20tri_cpu_ms,2851.36
+stress_matmul_2000x2000_fp64_cpu_ms,545.11
+inspecao_ambiente_torch_jax_ms,37961.63

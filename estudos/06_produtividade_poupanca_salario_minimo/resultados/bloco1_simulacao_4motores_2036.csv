@@ -1,0 +1,11 @@
+modelo,cenario,Y_2036,dPIB_vs_base_pct,fbkf_2036_pct,ind_va_2036_pct,juro_real_2036_pct,dbgg_2036_pct,dDBGG_vs_base_pp,renda40_2036_idx,dRenda40_vs_base_pct
+Modelo_A_SFC,Base_Inercia,121.22,0.0,16.69,13.81,6.83,139.01,0.0,118.47,0.0
+Modelo_A_SFC,Motor1_Reforma_Tributaria_Alocacao,124.81,2.96,16.86,14.04,6.42,130.54,-8.47,121.56,2.61
+Modelo_A_SFC,Motor2_Infraestrutura_GND4,123.67,2.02,17.7,14.05,6.84,142.25,3.24,122.46,3.37
+Modelo_A_SFC,Motor3_Credito_Produtivo_Spread,127.22,4.95,17.88,14.56,6.27,126.54,-12.47,123.64,4.36
+Modelo_A_SFC,Motor4_Pacote_Completo_Salto_PTF,138.92,14.6,19.4,15.35,4.37,96.73,-42.28,135.68,14.53
+Modelo_B_NK,Base_Inercia,119.75,0.0,15.98,13.5,10.3,177.92,0.0,117.21,0.0
+Modelo_B_NK,Motor1_Reforma_Tributaria_Alocacao,123.66,3.27,16.3,13.84,9.43,159.27,-18.65,120.57,2.87
+Modelo_B_NK,Motor2_Infraestrutura_GND4,121.12,1.14,16.77,13.73,10.37,184.93,7.01,120.24,2.59
+Modelo_B_NK,Motor3_Credito_Produtivo_Spread,126.15,5.34,17.28,14.35,9.6,156.03,-21.89,122.72,4.7
+Modelo_B_NK,Motor4_Pacote_Completo_Salto_PTF,138.59,15.73,19.67,15.35,3.0,92.35,-85.57,135.39,15.51

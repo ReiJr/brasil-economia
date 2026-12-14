@@ -1,0 +1,5 @@
+regime,n_anos,receita_liq_pct_pib,despesa_prim_pct_pib,despesa_prim_real_bi,obrigatorias_pct_desp,discricionarias_real_bi,custeio_adm_real_bi,gnd4_pct_pib,gnd4_real_bi,primario_rtn_pct_pib,primario_bcb_pct_pib,juros_nominais_bcb_pct_pib,dbgg_fim_periodo_pct_pib,pib_var_real_media_pct,fbkf_media_pct_pib,juro_real_medio_pct,desocupacao_fim_pct
+2017–2019 (EC 95 Pré-COVID),3,17.79,19.42,2078.2,89.96,208.2,70.4,0.56,59.6,-1.63,-1.36,5.49,74.44,1.44,15.04,3.65,12.03
+2020–2022 (EC 95 Pandemia + Waivers),3,17.25,20.48,2370.8,92.78,166.5,62.4,0.45,51.9,-3.23,-2.42,4.97,71.68,1.5,17.43,-0.19,9.51
+2023 (EC 126 PEC da Transição),1,17.38,19.46,2460.6,91.39,211.3,65.8,0.54,67.7,-2.09,-2.28,6.56,73.83,3.24,16.41,8.04,8.04
+2024–2026_12m_out (LC 200 Arcabouço Fiscal),3,18.51,18.89,2532.4,91.38,218.2,71.8,0.54,71.8,-0.37,-0.45,8.32,83.7,2.57,16.6,8.21,5.1
