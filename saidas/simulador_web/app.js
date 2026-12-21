@@ -347,6 +347,62 @@
       exemplo: "Em 2026*, RGPS (8,15%) + BPC (1,02%) + Abono/Seguro (0,70%) somam 9,87% do PIB; cada +1% real no SM eleva o gasto obrigatório permanente em ~+0,070% do PIB (~R$ 9,5 bi/ano).",
       debate: "É o núcleo do dilema entre as Regras 4A e 4B: manter vinculação plena protege idosos/vulneráveis, mas consome espaço orçamentário que poderia financiar obras (GND 4) e creches.",
     },
+    {
+      termo: "Copom (Comitê de Política Monetária)",
+      cat: "Juros & Moeda",
+      oquee: "Colegiado formado pelo presidente e diretores do Banco Central que se reúne a cada 45 dias para definir a meta da taxa Selic com base nas projeções de inflação.",
+      exemplo: "Criado em 1996, conduz o regime de metas desde 1999. Entre 2021 e 2026, elevou a Selic de 2,0% até 15,0% (2025) e iniciou recuo gradual a 13,75% (dez/2026).",
+      debate: "Críticos questionam o peso quase exclusivo dado às expectativas Focus pós-2016; defensores destacam que a colegialidade técnica blindou o Brasil contra volta da hiperinflação.",
+    },
+    {
+      termo: "Autonomia do Banco Central (LC 179/2021)",
+      cat: "Juros & Moeda",
+      oquee: "Lei Complementar que fixou mandatos de 4 anos não coincidentes com o Presidente da República para os dirigentes do BCB, visando blindar a política monetária do ciclo eleitoral.",
+      exemplo: "Na primeira transição sob a nova lei (Campos Neto → Galípolo em 2025), a Selic subiu para 15,0% e permaneceu +1,19 p.p. acima da Regra de Taylor histórica em 2025–26.",
+      debate: "Defensores veem ganho de credibilidade e blindagem institucional; críticos argumentam que a autonomia operacional sem coordenação fiscal pode prolongar conflitos de juros altos.",
+    },
+    {
+      termo: "Meta Contínua de Inflação (Decreto 12.079/2024)",
+      cat: "Juros & Moeda",
+      oquee: "Novo formato vigente desde 2025 em que a meta (3,0%, banda 1,5%–4,5%) é verificada mês a mês no IPCA em 12 meses; o descumprimento ocorre após 6 meses seguidos fora da banda.",
+      exemplo: "O BCB descumpriu a Meta Contínua em jun/2025 (6º mês seguido acima de 4,5%, 5,35% → Carta Aberta em jul/2025), retornou à banda em nov–dez/2025 e somou 3 meses fora em set–nov/2026.",
+      debate: "Elimina a distorção artificial de perseguir o IPCA apenas em 31 de dezembro, mas pode tornar a comunicação mais rígida quando choques de oferta duram mais de dois trimestres.",
+    },
+    {
+      termo: "Princípio de Taylor",
+      cat: "Modelos & Estatística",
+      oquee: "Regra de estabilidade monetária segundo a qual o Banco Central deve elevar a taxa nominal de juros MAIS do que 1 para 1 quando as expectativas de inflação sobem (φ_π > 1), elevando o juro real.",
+      exemplo: "No Estudo 07 (2002–2026), o BCB satisfez com folga o Princípio de Taylor (φ_π ≈ 5,53*** frente ao Focus); na simulação BC-3 (φ_π = 0,85 < 1), o modelo NK dispara espiral inflacionária.",
+      debate: "É um pilar da macroeconomia Novo-Keynesiana para ancorar expectativas; pós-keynesianos argumentam que inflação de custos nem sempre cede apenas subindo juros acima da inflação.",
+    },
+    {
+      termo: "Reservas Internacionais",
+      cat: "Juros & Moeda",
+      oquee: "Colchão de dólares, títulos soberanos estrangeiros e ouro mantido pelo Banco Central como seguro contra crises cambiais, fugas de capital e ataques especulativos.",
+      exemplo: "Saltaram de US$ 38,8 bi (2003) para US$ 288,6 bi (2010) e hoje somam US$ 359,8 bi (nov/2026), eliminando o risco clássico de calote externo dos anos 1980–90.",
+      debate: "São consenso como seguro macroeconômico, mas carregam custo fiscal de carregamento (diferença entre o juro pago em reais no Brasil e o rendimento dos títulos em dólar).",
+    },
+    {
+      termo: "Política Macroprudencial",
+      cat: "Juros & Moeda",
+      oquee: "Conjunto de regras preventivas sobre bancos (exigência de capital, compulsórios, limites de crédito/garantias) para conter bolhas e inadimplência sem depender só da taxa Selic.",
+      exemplo: "No Estudo 07 (BC-4), combinar política macroprudencial ativa com redução de spread bancário derruba a inadimplência de 4,26%–5,10% para ~2,1%–2,2% sem desancorar a inflação.",
+      debate: "Amplamente apoiada pelo BIS e pela literatura pós-2008 (Regra de Tinbergen: usar instrumentos próprios para estabilidade financeira em vez de sobrecarregar a Selic).",
+    },
+    {
+      termo: "Dominância Fiscal",
+      cat: "Fiscal & Dívida",
+      oquee: "Situação extrema em que a dívida pública cresce tanto que subir a Selic piora ainda mais o risco de calote, deprecia o câmbio e passa a AUMENTAR (em vez de reduzir) a inflação.",
+      exemplo: "No Estudo 07, a partir de 2021–2026 (Era LC 179), o coeficiente da variação da DBGG na Regra de Taylor do BCB virou positivo (φ_d = +0,40*), sinalizando atenção crescente ao risco fiscal.",
+      debate: "Economistas debatem se o Brasil já beira dominância fiscal parcial (conta de juros em 8,99% PIB puxando a DBGG a 83,7%) ou se a política monetária ainda preserva tração plena.",
+    },
+    {
+      termo: "Infraestrutura Pública Digital (Pix, Open Finance & Drex)",
+      cat: "Juros & Moeda",
+      oquee: "Plataformas digitais abertas operadas pelo Banco Central para baratear pagamentos instantâneos (Pix), compartilhar histórico de crédito (Open Finance) e tokenizar ativos/garantias (Drex).",
+      exemplo: "O Pix consolidou o BCB como referência mundial em inovação financeira; no modelo BC-4, a agenda de Open Finance + garantias digitais ajuda a cortar o spread bancário em -6 p.p.",
+      debate: "É um dos raros consensos entre todas as escolas econômicas sobre o BCB — o desafio atual é converter a inclusão digital em redução efetiva dos spreads de crédito (ainda em 20,9 p.p.).",
+    },
   ];
 
   function clamp(v, lo, hi) {
@@ -1916,7 +1972,368 @@
   }
 
   // ========================================================================
-  // 9. ABA 5 — BRASIL VS. MUNDO & 14 EPISÓDIOS DE AUSTERIDADE
+  // 8B. ABA 5 — BANCO CENTRAL DO BRASIL (1989–2026 · ESTUDO 07 — NOVO!)
+  // ========================================================================
+  const e07State = {
+    timelineMode: "metas",
+    epCode: "EP5_2023_2026",
+    bcCode: "BC4_Nova_Geracao_Integrado",
+    bcSchool: "ambas",
+    bcMetric: "dbgg_pct_pib",
+  };
+
+  function initAba5BancoCentral() {
+    const e07 = DATA.estudo07;
+    if (!e07) return;
+
+    // 4 KPIs grandes no topo
+    const kpis = [
+      { kicker: "Metas de Inflação (1999–26*)", big: "18 / 26 + Contínua", desc: "18 de 26 anos dentro da banda (2011 = 6,50% cumprida). Na Meta Contínua: estouro em jun/25, retorno dez/25 e 3m fora em nov/26.", cls: "accent-teal" },
+      { kicker: "Blindagem Externa (Reservas)", big: "US$ 38,8 → 359,8 bi", desc: "Salto histórico de +US$ 250 bi sob Meirelles (2003–10) encerrou a era de crises cambiais externas recorrentes.", cls: "accent-emerald" },
+      { kicker: "Inadimplência Recorde (Out/26)", big: "5,10% (Méd. 4,26%)", desc: "Com Selic a 13,75%–15,0% e spread de 20,9 p.p., inadimplência total bateu o maior nível desde 2011 (PF 6,13%).", cls: "accent-coral" },
+      { kicker: "Regra de Taylor Pós-2016", big: "φ_π = 5,8–6,8 | φ_y ≈ 0", desc: "Peso sobre expectativas Focus dobrou na Era LC 179 (2021–26), peso no hiato zerou e ΔDBGG entrou positivo (+0,40*).", cls: "accent-indigo" },
+    ];
+    document.getElementById("e07-kpis-grid").innerHTML = kpis
+      .map((k) => `<div class="node-card ${k.cls}"><span class="node-kicker">${k.kicker}</span><div class="node-big">${k.big}</div><p class="node-desc">${k.desc}</p></div>`)
+      .join("");
+
+    // Eventos Timeline (Metas / Taylor / Reservas)
+    document.querySelectorAll("#e07-timeline-mode .pill-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#e07-timeline-mode .pill-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        e07State.timelineMode = btn.dataset.val;
+        renderE07Timeline();
+      });
+    });
+
+    // Eventos 5 Episódios
+    document.querySelectorAll("#e07-ep-btns .pill-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#e07-ep-btns .pill-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        e07State.epCode = btn.dataset.ep;
+        renderE07Episodio();
+      });
+    });
+
+    // Eventos Comparador 4 Modelos de BC
+    document.querySelectorAll("#e07-bc-btns .pill-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#e07-bc-btns .pill-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        e07State.bcCode = btn.dataset.bc;
+        renderE07BcComparator();
+        renderE07BcTraj();
+      });
+    });
+    document.querySelectorAll("#e07-bc-school-btns .pill-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#e07-bc-school-btns .pill-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        e07State.bcSchool = btn.dataset.school;
+        renderE07BcComparator();
+        renderE07BcTraj();
+      });
+    });
+    document.querySelectorAll("#e07-bc-chart-metric .pill-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#e07-bc-chart-metric .pill-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        e07State.bcMetric = btn.dataset.val;
+        renderE07BcTraj();
+      });
+    });
+
+    // Downloads CSV
+    const dlSc = () => downloadText("estudo07_bcb_scorecard_8fases.csv", toCSV(e07.scorecard_8fases, Object.keys(e07.scorecard_8fases[0])), "text/csv;charset=utf-8");
+    const dlTay = () => downloadText("estudo07_bcb_selic_vs_taylor_2002_2026.csv", toCSV(e07.taylor_trimestral, Object.keys(e07.taylor_trimestral[0])), "text/csv;charset=utf-8");
+    const dlSim = () => downloadText("estudo07_bcb_4modelos_2036.csv", toCSV(e07.sim_4modelos_2036, Object.keys(e07.sim_4modelos_2036[0])), "text/csv;charset=utf-8");
+    document.getElementById("btn-csv-e07-sc").addEventListener("click", dlSc);
+    document.getElementById("btn-csv-e07-taylor").addEventListener("click", dlTay);
+    document.getElementById("btn-csv-e07-sim").addEventListener("click", dlSim);
+    document.getElementById("btn-csv-e07-sim-tbl").addEventListener("click", dlSim);
+
+    renderE07Timeline();
+    renderE07TaylorCard();
+    renderE07Episodio();
+    renderE07ScorecardTable();
+    renderE07BcComparator();
+    renderE07BcTraj();
+    renderE07Fronteiras();
+    renderE07SimTable();
+  }
+
+  function renderE07Timeline() {
+    const e07 = DATA.estudo07;
+    if (e07State.timelineMode === "metas") {
+      const rows = e07.metas_anuais;
+      document.getElementById("e07-timeline-sub").textContent =
+        "IPCA efetivo vs. Centro e Teto da Meta CMN (1999–2026*): meta caiu de 8,0% para 3,0%, com 18 cumprimentos em 26 anos calendário.";
+      document.getElementById("e07-timeline-src").textContent =
+        "Fonte: BCB SGS (433, 13521) e CMN. Nota: 2011 (6,50%) cumpriu o teto oficial; 2026* = IPCA 12m até nov/2026 (4,82%).";
+      renderLegend("legend-e07-timeline", [
+        { label: "IPCA Efetivo (% a.a.)", color: COLORS.coral },
+        { label: "Teto da Banda CMN (%)", color: COLORS.amber, dashed: true },
+        { label: "Centro da Meta CMN (%)", color: COLORS.teal },
+      ]);
+      renderLineChart("chart-e07-timeline", {
+        labels: rows.map((r) => r.periodo),
+        ySuffix: "%",
+        yDec: 1,
+        series: [
+          { label: "IPCA Efetivo", color: COLORS.coral, width: 2.7, values: rows.map((r) => r.ipca) },
+          { label: "Teto da Banda", color: COLORS.amber, dashed: true, values: rows.map((r) => r.meta_teto) },
+          { label: "Centro da Meta", color: COLORS.teal, width: 2.1, values: rows.map((r) => r.meta_centro) },
+        ],
+      });
+    } else if (e07State.timelineMode === "taylor") {
+      const rows = e07.taylor_trimestral;
+      document.getElementById("e07-timeline-sub").textContent =
+        "Selic Observada vs. Selic Implícita pela Regra de Taylor Dinâmica (2002Q1–2026Q3): Tombini ficou -2,58 p.p. abaixo (pico -5,0 p.p. em 2013Q2); Galípolo ficou +1,19 p.p. acima.";
+      document.getElementById("e07-timeline-src").textContent =
+        "Fonte: Estimação OLS-HAC (M2: Selic - Meta, HP 1600, R² = 0,964, robusta a Hamilton e 2SLS-HAC) no Estudo 07 Bloco 2.";
+      renderLegend("legend-e07-timeline", [
+        { label: "Selic Observada (% a.a.)", color: COLORS.teal },
+        { label: "Regra de Taylor Dinâmica Histórica (% a.a.)", color: COLORS.amber, dashed: true },
+      ]);
+      renderLineChart("chart-e07-timeline", {
+        labels: rows.map((r) => r.trimestre),
+        ySuffix: "%",
+        yDec: 1,
+        series: [
+          { label: "Selic Observada", color: COLORS.teal, width: 2.7, values: rows.map((r) => r.selic_observada_pct) },
+          { label: "Taylor Dinâmica Histórica", color: COLORS.amber, width: 2.3, dashed: true, values: rows.map((r) => r.selic_taylor_dinamica_pct) },
+        ],
+      });
+    } else {
+      const rows = e07.metas_anuais;
+      document.getElementById("e07-timeline-sub").textContent =
+        "Reservas Internacionais (US$ bi, fim de período): salto estrutural de US$ 38 bi (2002) para US$ 289 bi (2010) e consolidação acima de US$ 325–375 bi.";
+      document.getElementById("e07-timeline-src").textContent = "Fonte: BCB SGS (3546 — Reservas Internacionais conceito liquidez). 2026* = nov/2026 (US$ 359,8 bi).";
+      renderLegend("legend-e07-timeline", [
+        { label: "Reservas Internacionais (US$ bilhões)", color: COLORS.emerald },
+      ]);
+      renderLineChart("chart-e07-timeline", {
+        labels: rows.map((r) => r.periodo),
+        ySuffix: " bi",
+        yDec: 0,
+        series: [
+          { label: "Reservas (US$ bi)", color: COLORS.emerald, width: 2.9, values: rows.map((r) => r.reservas_usd_bi) },
+        ],
+      });
+    }
+  }
+
+  function renderE07TaylorCard() {
+    document.getElementById("e07-taylor-card").innerHTML = `
+      <span class="badge badge-indigo">Regra de Taylor Estimada · 2002Q1–2026Q3 (T = 99)</span>
+      <h4 style="margin:.55rem 0 .4rem;font-family:var(--font-serif)">Como Mudou o Comportamento do Copom entre Gestões?</h4>
+      <p style="font-size:.83rem;color:#3a4650;margin:0 0 .65rem">
+        No agregado de 25 anos, o BCB cumpriu o <strong>Princípio de Taylor</strong> com folga (<code>&phi;<sub>&pi;</sub> = 5,53***</code>, <code>p = 0,0019</code>; robusto em Hamilton e IV/2SLS). Mas os subperíodos revelam uma virada estrutural:
+      </p>
+      <div class="case-stats" style="background:var(--bg);padding:.72rem;border-radius:8px;border:1px solid var(--border)">
+        <div><span>Fraga/Meirelles (02–10):</span><br/><strong>&phi;<sub>&pi;</sub> = 4,14*** · &phi;<sub>y</sub> = 1,83*</strong></div>
+        <div><span>Tombini (11–16Q2):</span><br/><strong style="color:${COLORS.coral}">&theta;<sub>&pi;</sub> n.s. · &rho; = 1,095 (instável)</strong></div>
+        <div><span>Goldfajn + RCN (16–24):</span><br/><strong>&phi;<sub>&pi;</sub> = 5,82*** · &phi;<sub>y</sub> = 0,07 (zero)</strong></div>
+        <div><span>Autonomia LC 179 (21–26):</span><br/><strong style="color:${COLORS.indigo}">&phi;<sub>&pi;</sub> = 6,28*** · &phi;<sub>d</sub> = +0,40*</strong></div>
+      </div>
+      <p style="font-size:.80rem;color:#3a4650;margin:.65rem 0 0">
+        <strong>Desvio médio à própria regra histórica:</strong> Meirelles (<code>+1,68 p.p.</code>), Fraga (<code>+1,44</code>) e <strong>Galípolo (<code>+1,19 p.p.</code>, acima em 7/7 tri)</strong> foram os mais apertados; <strong>Tombini (<code>-2,58 p.p.</code>, pico -5,0 em 2013Q2)</strong> e Goldfajn (<code>-1,82</code>) ficaram abaixo; Campos Neto fechou em <code>+0,01</code> somando dois extremos (<code>-1,78</code> em 2021Q1 vs. <code>+3,11</code> em 2022Q3).
+      </p>
+    `;
+  }
+
+  function renderE07Episodio() {
+    const ep = DATA.estudo07.anatomia_5episodios.find((r) => r.codigo === e07State.epCode);
+    if (!ep) return;
+    const leituras = {
+      EP1_1994_1999: {
+        orto: "Plano Real + PROER encerraram décadas de hiperinflação (2.477% → 1,66% em 1998) e blindaram o sistema bancário sem crise sistêmica; a defesa da banda foi um seguro anti-reversão durante as crises da Ásia e Rússia.",
+        hetero: "Segurar o câmbio sobrevalorizado até jan/1999 exigiu juros reais médios de 20,65% a.a., estagnou a indústria, queimou reservas (US$ 60 → 35,5 bi) e disparou a dívida pública antes da flutuação inevitável.",
+      },
+      EP2_2003_2010: {
+        orto: "Postura firme (+1,68 p.p. acima da regra) construiu credibilidade sólida, multiplicou reservas em +US$ 250 bi, evitou quebra bancária em 2008 e conviveu com crescimento médio de 4,08% a.a.",
+        hetero: "Aperto excessivo em 2005 e 2008Q4–2009Q1 (+3,9 a +4,8 p.p. acima da regra) manteve juro real ex-ante de 9,24% mesmo com superávit primário de ~3% PIB, valorizou o real (R$ 3,44 → 1,69) e acelerou a desindustrialização.",
+      },
+      EP3_2011_2016: {
+        orto: "Caso-escola de perda de credibilidade: cortar a Selic a 7,25% com serviços em 8,56% (-2,55 p.p. abaixo da regra; pico -5,0 em 2013Q2) e represamento de monitorados desancorou o Focus e cobrou IPCA de 10,67% e Selic a 14,25% em recessão.",
+        hetero: "Testar juro estrutural mais baixo (spread caiu a 13,8 p.p. em 2013) fazia sentido macroeconômico; o salto inflacionário de 2015 foi amplificado pelo realinhamento abrupto de monitorados (+18,07%), choque hídrico/cambial e ajuste fiscal pró-cíclico.",
+      },
+      EP4_2020_2022: {
+        orto: "O BCB acertou na agenda estrutural (Pix/Open Finance) e no aperto pioneiro de 2021–22 (2% → 13,75%, +3,11 p.p. acima da regra em 2022Q3), mas errou na dose do corte a 2,0% com forward guidance rígido, gerando IPCA de 10,06%.",
+        hetero: "Em 2020, com queda de -10,3% no hiato do PIB, o corte a 2,0% acompanhou Fed e BCE; a inflação de 2021 veio de choque global de cadeias e monitorados (+16,90% vs. serviços 4,75%), e o aperto subsequente foi prolongado demais.",
+      },
+      EP5_2023_2026: {
+        orto: "A autonomia legal (LC 179) passou no teste na transição Campos Neto → Galípolo; com serviços persistentes em 5,4%–6,0%, desemprego em 5,1% e DBGG subindo de 71,4% a 83,7%, a Selic em 13,75%–15,0% evitou espiral inflacionária.",
+        hetero: "Perseguir meta reduzida de 3,0% com juro real de 8,5%–9,4% por 4 anos levou a conta de juros a 8,99% PIB — realimentando a própria DBGG que assusta o Focus (5,47% em dez/26) —, travou a FBKF (16,2%) e bateu recorde de inadimplência (5,10%).",
+      },
+    };
+    const L = leituras[ep.codigo] || { orto: ep.destaque_acerto, hetero: ep.destaque_erro };
+    document.getElementById("e07-ep-detail").innerHTML = `
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.5rem;margin-bottom:.65rem">
+        <h5 style="margin:0;font-family:var(--font-serif);font-size:1rem">${ep.titulo}</h5>
+        <span class="badge badge-muted">${ep.periodo}</span>
+      </div>
+      <div class="case-stats" style="background:var(--bg);padding:.72rem;border-radius:8px;border:1px solid var(--border);margin-bottom:.75rem">
+        <div><span>IPCA Méd. (Pico):</span><br/><strong>${ep.codigo === "EP1_1994_1999" ? "272,9%* → 1,66% (98)" : `${fmt(ep.ipca_12m_media_pct, 2)}% (${fmt(ep.ipca_12m_pico_pct, 1)}%)`}</strong></div>
+        <div><span>Serviços / Monit.:</span><br/><strong>${ep.codigo === "EP1_1994_1999" ? "Hiper→Estabiliz." : `${fmt(ep.ipca_servicos_media_pct, 2)}% / ${fmt(ep.ipca_monitorados_media_pct, 2)}%`}</strong></div>
+        <div><span>Selic [Mín–Máx] / Real:</span><br/><strong>${ep.selic_media_pct !== null ? `${fmt(ep.selic_media_pct, 2)}% [${fmt(ep.selic_min_pct, 2)}–${fmt(ep.selic_max_pct, 2)}]` : "Real ex-post 20,65%"}</strong></div>
+        <div><span>Desvio Taylor / Reservas:</span><br/><strong>${ep.desvio_taylor_dinamico_medio_pp !== null ? fmtSigned(ep.desvio_taylor_dinamico_medio_pp, 2, " p.p.") : "Pré-Taylor"} · US$ ${fmt(ep.reservas_ini_usd_bi, 0)}→${fmt(ep.reservas_fim_usd_bi, 0)} bi</strong></div>
+      </div>
+      <div class="grid-2" style="gap:.75rem">
+        <div style="background:#fdf8f0;border:1px solid #eed9b7;border-left:4px solid var(--amber);border-radius:8px;padding:.75rem">
+          <strong style="color:var(--amber);font-size:.82rem">Leitura Ortodoxa (Ênfase em Credibilidade &amp; Âncora)</strong>
+          <p style="font-size:.82rem;color:#3a4650;margin:.35rem 0 0">${L.orto}</p>
+        </div>
+        <div style="background:#f2f9f9;border:1px solid #c3e0e0;border-left:4px solid var(--teal);border-radius:8px;padding:.75rem">
+          <strong style="color:var(--teal);font-size:.82rem">Leitura Heterodoxa (Ênfase em Custo Real, Câmbio &amp; Fiscal)</strong>
+          <p style="font-size:.82rem;color:#3a4650;margin:.35rem 0 0">${L.hetero}</p>
+        </div>
+      </div>
+    `;
+  }
+
+  function renderE07ScorecardTable() {
+    document.getElementById("e07-scorecard-body").innerHTML = DATA.estudo07.scorecard_8fases
+      .map(
+        (r) => `<tr class="${r.codigo === "F8_Galipolo" ? "row-highlight" : ""}">
+          <td><strong>${r.gestao}</strong><br/><small style="color:var(--muted)">${r.periodo} (${r.n_meses}m)</small></td>
+          <td class="num">${r.ordem <= 2 ? `${fmt(r.ipca_12m_media_pct, 0)}% <small>(med ${fmt(r.ipca_12m_mediana_pct, 1)}%)</small>` : `${fmt(r.ipca_12m_media_pct, 2)}%`}</td>
+          <td class="num">${r.ordem <= 2 ? "—" : `${fmt(r.ipca_servicos_12m_media_pct, 2)}% / ${fmt(r.ipca_monitorados_12m_media_pct, 2)}%`}</td>
+          <td class="num">${r.desvio_focus_meta_media_pp !== null ? fmtSigned(r.desvio_focus_meta_media_pp, 2) : "—"}</td>
+          <td class="num">${r.selic_meta_media_pct !== null ? `${fmt(r.selic_meta_media_pct, 2)}%` : "—"}</td>
+          <td class="num">${r.juro_real_exante_selic_media_pct !== null ? `<strong>${fmt(r.juro_real_exante_selic_media_pct, 2)}%</strong>` : r.juro_real_expost_media_pct !== null ? `${fmt(r.juro_real_expost_media_pct, 2)}% <small>(ex-p)</small>` : "—"}</td>
+          <td class="num">US$ ${fmt(r.reservas_fim_usd_bi, 1)} bi</td>
+          <td class="num">${r.inadimplencia_total_media_pct !== null ? `${fmt(r.inadimplencia_total_media_pct, 2)}%${r.codigo === "F8_Galipolo" ? " <small>(fim 5,1%)</small>" : ""}` : "—"}</td>
+          <td class="num">${r.dbgg_fim_pct_pib !== null ? `${fmt(r.dbgg_fim_pct_pib, 1)}%` : "—"}</td>
+          <td class="num">${fmt(r.pib_anual_medio_pct, 2)}%${r.pib_trim_anualizado_pct !== null ? ` <small>(${fmt(r.pib_trim_anualizado_pct, 2)}%)</small>` : ""}</td>
+        </tr>`
+      )
+      .join("");
+  }
+
+  function renderE07BcComparator() {
+    const all = DATA.estudo07.sim_4modelos_2036;
+    const sfc = all.find((r) => r.codigo_bc === e07State.bcCode && r.escola === "SFC");
+    const nk = all.find((r) => r.codigo_bc === e07State.bcCode && r.escola === "NK");
+    if (!sfc || !nk) return;
+
+    const sch = e07State.bcSchool;
+    const pick = sch === "NK" ? nk : sfc;
+    const dual = (a, b) => (sch === "ambas" ? `<div class="kpi-dual"><span class="kpi-tag-sfc">SFC: ${a}</span>·<span class="kpi-tag-nk">NK: ${b}</span></div>` : `<div class="kpi-dual"><span>Lente: <strong>${sch}</strong></span></div>`);
+
+    document.getElementById("e07-bc-kpis").innerHTML = `
+      <div class="kpi-card">
+        <div class="kpi-label"><span>IPCA 2036 (% a.a.)</span></div>
+        <div class="kpi-main" style="color:${nk.ipca_pct > 7 ? COLORS.coral : COLORS.ink}">${sch === "ambas" ? `${fmt(sfc.ipca_pct, 2)}% | ${fmt(nk.ipca_pct, 2)}%` : `${fmt(pick.ipca_pct, 2)}%`}</div>
+        ${dual(`Focus ${fmtSigned(sfc.desvio_expectativa_pp, 2)}`, `Focus ${fmtSigned(nk.desvio_expectativa_pp, 2)}`)}
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label"><span>Juro Real Ex-Ante 2036</span></div>
+        <div class="kpi-main">${sch === "ambas" ? `${fmt(sfc.selic_real_exante_pct, 2)}% | ${fmt(nk.selic_real_exante_pct, 2)}%` : `${fmt(pick.selic_real_exante_pct, 2)}%`}</div>
+        ${dual(`Selic ${fmt(sfc.selic_nominal_pct, 1)}%`, `Selic ${fmt(nk.selic_nominal_pct, 1)}%`)}
+      </div>
+      <div class="kpi-card ${pick.inadimplencia_pct < 2.6 ? "alert-ok" : pick.inadimplencia_pct > 4.2 ? "alert-danger" : ""}">
+        <div class="kpi-label"><span>Inadimplência 2036</span></div>
+        <div class="kpi-main" style="color:${pick.inadimplencia_pct < 2.6 ? COLORS.emerald : pick.inadimplencia_pct > 4.2 ? COLORS.coral : COLORS.ink}">${sch === "ambas" ? `${fmt(sfc.inadimplencia_pct, 2)}% | ${fmt(nk.inadimplencia_pct, 2)}%` : `${fmt(pick.inadimplencia_pct, 2)}%`}</div>
+        ${dual(`Spread ${fmt(sfc.spread_pp, 1)}`, `Spread ${fmt(nk.spread_pp, 1)}`)}
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label"><span>PIB Acumulado 10 anos</span></div>
+        <div class="kpi-main" style="color:${COLORS.teal}">${sch === "ambas" ? `+${fmt(sfc.pib_acumulado_pct, 1)}% | +${fmt(nk.pib_acumulado_pct, 1)}%` : `+${fmt(pick.pib_acumulado_pct, 1)}%`}</div>
+        ${dual(`FBKF ${fmt(sfc.fbkf_pct_pib, 1)}%`, `FBKF ${fmt(nk.fbkf_pct_pib, 1)}%`)}
+      </div>
+      <div class="kpi-card ${pick.dbgg_pct_pib < 92 ? "alert-ok" : "alert-danger"}">
+        <div class="kpi-label"><span>DBGG 2036 (% PIB)</span></div>
+        <div class="kpi-main" style="color:${pick.dbgg_pct_pib < 92 ? COLORS.emerald : COLORS.coral}">${sch === "ambas" ? `${fmt(sfc.dbgg_pct_pib, 1)}% | ${fmt(nk.dbgg_pct_pib, 1)}%` : `${fmt(pick.dbgg_pct_pib, 1)}%`}</div>
+        ${dual(`vs BC1 ${fmtSigned(sfc.delta_dbgg_vs_bc1_pp, 1)}`, `vs BC1 ${fmtSigned(nk.delta_dbgg_vs_bc1_pp, 1)}`)}
+      </div>
+      <div class="kpi-card ${pick.renda_40p_acumulada_pct > 30 ? "alert-ok" : nk.renda_40p_acumulada_pct < 0 ? "alert-danger" : ""}">
+        <div class="kpi-label"><span>Renda 40% Pobres (10a)</span></div>
+        <div class="kpi-main" style="color:${nk.renda_40p_acumulada_pct < 0 ? COLORS.coral : pick.renda_40p_acumulada_pct > 30 ? COLORS.emerald : COLORS.ink}">${sch === "ambas" ? `${fmtSigned(sfc.renda_40p_acumulada_pct, 1, "%")} | ${fmtSigned(nk.renda_40p_acumulada_pct, 1, "%")}` : fmtSigned(pick.renda_40p_acumulada_pct, 1, "%")}</div>
+        <div class="kpi-dual"><span>Base 2026 = 100</span></div>
+      </div>`;
+
+    const texts = {
+      BC1_Hawkish_Estrito: "<strong>BC-1 (Hawkish Estrito — meta 3,0%, φ_π=2,2, sem reforma de spread/fiscal):</strong> entrega a inflação mais baixa (3,04%–3,35%), mas à custa do menor PIB (+21,9%–22,8%), inadimplência ainda elevada (3,7%–4,2%) e <strong>DBGG explodindo a 105%–119% PIB</strong> porque a política monetária isolada alimenta a conta de juros.",
+      BC2_Mandato_Dual_Flexivel: "<strong>BC-2 (Mandato Dual Flexível — meta 3,5%, φ_π=1,55, φ_y=0,65):</strong> reduz levemente o sacrifício de atividade (+0,4 a +0,5 p.p. de PIB e -1,1 a -3,2 p.p. de DBGG vs. BC-1), mas sem reduzir spread nem coordenar o fiscal a DBGG ainda escala para 104%–116% PIB.",
+      BC3_Desenvolvimentista: "<strong>BC-3 (Desenvolvimentista — φ_π=0,85 &lt; 1 + crédito direcionado sem âncora fiscal):</strong> <em>divergência radical entre escolas!</em> Em SFC eleva PIB (+30,6%) e FBKF (18,7%), mas com IPCA de 7,82% corroendo parte da renda dos 40% (+19,0%). Em NK, violar o Princípio de Taylor dispara <strong>IPCA de 15,65%, Selic forçada a 19,2% e perda real de -6,36% na renda dos 40% mais pobres!</strong>",
+      BC4_Nova_Geracao_Integrado: "<strong>BC-4 (Nova Geração Integrado — Regra de Tinbergen):</strong> <em>vencedor consensual em SFC e NK!</em> Meta contínua flexível (3,25%) + macroprudencial ativo + redução estrutural de spread (-6 p.p. via Open Finance/Drex/garantias) + coordenação fiscal crível → IPCA ancorado (3,4%–3,6%), inadimplência cortada à metade (2,1%–2,2%), <strong>PIB +8,4 a +8,9 p.p. maior, DBGG estabilizada (83,5%–90,1%) e renda dos 40% saltando +35%</strong>.",
+    };
+    const box = document.getElementById("e07-bc-tradeoff");
+    box.className = "callout " + (e07State.bcCode === "BC3_Desenvolvimentista" ? "callout-danger" : e07State.bcCode === "BC4_Nova_Geracao_Integrado" ? "callout-ok" : "callout-info");
+    box.innerHTML = texts[e07State.bcCode] || "";
+  }
+
+  function renderE07BcTraj() {
+    const traj = DATA.estudo07.sim_4modelos_trajetorias.filter((r) => r.codigo_bc === e07State.bcCode);
+    const sfc = traj.filter((r) => r.escola === "SFC");
+    const nk = traj.filter((r) => r.escola === "NK");
+    const metric = e07State.bcMetric;
+    const labels = sfc.map((r) => String(r.ano));
+    const mTitles = {
+      dbgg_pct_pib: "Trajetória da DBGG (% PIB, 2027–2036) no modelo selecionado (baseline fim de 2026 = 83,70%)",
+      ipca_pct: "Trajetória do IPCA (% a.a., 2027–2036) no modelo selecionado (baseline nov/2026 = 4,82%)",
+      selic_real_exante_pct: "Trajetória do Juro Real Ex-Ante (% a.a., 2027–2036) no modelo selecionado",
+    };
+    document.getElementById("e07-bc-chart-sub").textContent = mTitles[metric] || "";
+
+    const series = [];
+    const leg = [];
+    if (e07State.bcSchool === "ambas" || e07State.bcSchool === "SFC") {
+      series.push({ label: "Fechamento SFC (Pós-Keynesiano)", color: COLORS.teal, width: 2.8, values: sfc.map((r) => r[metric]) });
+      leg.push({ label: "SFC (Pós-Keynesiano)", color: COLORS.teal });
+    }
+    if (e07State.bcSchool === "ambas" || e07State.bcSchool === "NK") {
+      series.push({ label: "Fechamento NK (Novo-Keynesiano)", color: e07State.bcCode === "BC3_Desenvolvimentista" ? COLORS.coral : COLORS.amber, width: 2.8, dashed: true, values: nk.map((r) => r[metric]) });
+      leg.push({ label: "NK (Novo-Keynesiano)", color: e07State.bcCode === "BC3_Desenvolvimentista" ? COLORS.coral : COLORS.amber, dashed: true });
+    }
+    const refLines = metric === "dbgg_pct_pib"
+      ? [{ value: 83.7, color: COLORS.slate, label: "2026 = 83,7%", dash: "3,3" }]
+      : metric === "ipca_pct"
+      ? [{ value: sfc[0]?.meta_pct || 3.25, color: COLORS.emerald, label: `Meta ${fmt(sfc[0]?.meta_pct || 3.25, 2)}%`, dash: "3,3" }]
+      : [];
+
+    renderLegend("legend-e07-bc-traj", leg);
+    renderLineChart("chart-e07-bc-traj", { labels, ySuffix: "%", yDec: 1, refLines, series });
+  }
+
+  function renderE07Fronteiras() {
+    const fronts = [
+      { kicker: "Fronteira 1 · Digital", big: "Pix, Open Finance & Drex", desc: "Usar infraestrutura pública digital e tokenização de garantias para derrubar o spread bancário de 20,9 p.p. sem inflacionar.", cls: "accent-teal" },
+      { kicker: "Fronteira 2 · Tinbergen", big: "Macroprudencial Ativo", desc: "Conter bolhas de crédito e inadimplência (5,1% em 2026) com regras de capital/garantias, evitando sobrecarregar a Selic.", cls: "accent-indigo" },
+      { kicker: "Fronteira 3 · Coordenação", big: "Fiscal + Monetário", desc: "Autonomia operacional preservada, mas em diálogo transparente com o Tesouro para neutralizar o risco de dominância fiscal.", cls: "accent-emerald" },
+      { kicker: "Fronteira 4 · Clima & Oferta", big: "Choques Climáticos", desc: "Secas, energia e transição verde elevam volatilidade de alimentos/tarifas — exigindo horizontes flexíveis na Meta Contínua.", cls: "accent-amber" },
+      { kicker: "Fronteira 5 · IA & Dados", big: "Supervisão em Tempo Real", desc: "Uso de microdados do Pix, notas fiscais e IA para medir inflação de serviços e risco bancário antes das defasagens tradicionais.", cls: "" },
+    ];
+    document.getElementById("e07-fronteiras-grid").innerHTML = fronts
+      .map((f) => `<div class="node-card ${f.cls}"><span class="node-kicker">${f.kicker}</span><div class="node-big" style="font-size:1rem">${f.big}</div><p class="node-desc">${f.desc}</p></div>`)
+      .join("");
+  }
+
+  function renderE07SimTable() {
+    document.getElementById("e07-sim-table-body").innerHTML = DATA.estudo07.sim_4modelos_2036
+      .map(
+        (r) => `<tr class="${r.codigo_bc === "BC4_Nova_Geracao_Integrado" ? "row-highlight" : r.codigo_bc === "BC3_Desenvolvimentista" && r.escola === "NK" ? "row-alert" : ""}">
+          <td><strong>${r.modelo_bc}</strong></td>
+          <td><span class="badge ${r.escola === "SFC" ? "badge-teal" : "badge-amber"}">${r.escola}</span></td>
+          <td class="num">${fmt(r.ipca_pct, 2)}%</td>
+          <td class="num">${fmtSigned(r.desvio_expectativa_pp, 2)}</td>
+          <td class="num">${fmt(r.selic_nominal_pct, 1)}% / <strong>${fmt(r.selic_real_exante_pct, 2)}%</strong></td>
+          <td class="num">${fmt(r.spread_pp, 1)}</td>
+          <td class="num">${fmt(r.inadimplencia_pct, 2)}%</td>
+          <td class="num"><strong>+${fmt(r.pib_acumulado_pct, 1)}%</strong></td>
+          <td class="num">${fmt(r.fbkf_pct_pib, 2)}%</td>
+          <td class="num">${fmt(r.dbgg_pct_pib, 1)}%</td>
+          <td class="num" style="color:${r.renda_40p_acumulada_pct < 0 ? COLORS.coral : COLORS.emerald};font-weight:700">${fmtSigned(r.renda_40p_acumulada_pct, 1, "%")}</td>
+        </tr>`
+      )
+      .join("");
+  }
+
+  // ========================================================================
+  // 9. ABA 6 — BRASIL VS. MUNDO & 14 EPISÓDIOS DE AUSTERIDADE
   // ========================================================================
   let a3Metric = "pib_pc";
   let a3EpFilter = "validos";
@@ -2260,7 +2677,7 @@
   // ========================================================================
   function initGlobalNavigation() {
     document.getElementById("meta-geracao").textContent =
-      `Base embarcada gerada em ${DATA.meta.gerado_em_utc} (100% offline a partir de dados/processed/ e resultados auditados dos Estudos 01–06).`;
+      `Base embarcada gerada em ${DATA.meta.gerado_em_utc} (100% offline a partir de dados/processed/ e resultados auditados dos Estudos 01–07).`;
 
     document.getElementById("btn-dl-json").addEventListener("click", () => {
       downloadText("brasil_economia_dados_completos.json", JSON.stringify(DATA, null, 2), "application/json;charset=utf-8");
@@ -2268,6 +2685,7 @@
     document.getElementById("btn-dl-brasil").addEventListener("click", () => document.getElementById("btn-csv-a1").click());
     document.getElementById("btn-dl-e05").addEventListener("click", () => document.getElementById("btn-csv-e05").click());
     document.getElementById("btn-dl-e06").addEventListener("click", () => document.getElementById("btn-csv-e06-ga").click());
+    document.getElementById("btn-dl-e07").addEventListener("click", () => document.getElementById("btn-csv-e07-sc").click());
     document.getElementById("btn-dl-episodios").addEventListener("click", () => document.getElementById("btn-csv-a3").click());
     document.getElementById("btn-dl-tetos").addEventListener("click", () => document.getElementById("btn-csv-a4").click());
 
@@ -2320,6 +2738,24 @@
         renderGlossario(term);
       });
     });
+    // Deep-link via URL (?tab=tab-bc&q=Copom) para integração com o Portal BrasilConhece
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const qTab = params.get("tab");
+      const qSearch = params.get("q");
+      if (qTab && document.getElementById(qTab)) {
+        switchTab(qTab);
+        if (qTab === "tab-glossario" && qSearch) {
+          glossCat = "Todos";
+          glossQuery = qSearch;
+          const inp = document.getElementById("gloss-search");
+          if (inp) inp.value = qSearch;
+          renderGlossario(qSearch);
+        }
+      }
+    } catch (_err) {
+      // ignora em ambientes sem URLSearchParams
+    }
   }
 
   document.addEventListener("DOMContentLoaded", () => {
@@ -2327,6 +2763,7 @@
     initAba2();
     initAba3Estudo05();
     initAba4Estudo06();
+    initAba5BancoCentral();
     initAba4Mundo();
     initAba5Tetos();
     initAba6Glossario();

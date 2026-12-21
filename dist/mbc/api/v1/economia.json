@@ -1,15 +1,15 @@
 {
   "meta": {
     "projeto": "Brasil Economia — Simulador Web Interativo Aberto",
-    "gerado_em_utc": "2026-12-21T15:57:12.167Z",
+    "gerado_em_utc": "2026-12-21T17:11:44.767Z",
     "fontes": [
-      "BCB SGS (Séries 433, 4390, 11752, 13762, 5793, 5760, 20786, 27574) & Olinda Focus IPCA 12m",
+      "BCB SGS (Séries 433, 4390, 432, 13521, 10844, 4449, 11427, 11752, 13762, 5793, 5760, 20786, 21082, 3546, 27574) & Olinda Focus IPCA 12m",
       "IBGE SIDRA (Contas Nacionais 1846/1621, Contas Econômicas 2072 e PNAD Contínua 6381/4097/8529)",
       "Tesouro Nacional — Resultado do Tesouro Nacional (RTN, série histórica até out/2026 em R$ constantes)",
       "BIS (WS_CBPOL) / FMI (WEO & PFMH) / World Bank (WDI) / Penn World Table 11.0 (FRED) / OECD MEI (10Y) / Ipeadata (Swap 360d, EMBI+, Salário Mínimo)"
     ],
-    "nota_2026": "Os dados de 2026 correspondem ao acumulado oficial em 12 meses até out/2026 (RTN/BCB) sobre PIB IBGE 4T até 2026Q3 (preliminar).",
-    "raw_sha256": "69c48425b41a33c4430b6f0c67d5fc37194bc109f1d5d88129a46054453d1106"
+    "nota_2026": "Os dados de 2026 correspondem ao acumulado oficial em 12 meses até out/nov/dez de 2026 (RTN/BCB/IBGE) sobre PIB 4T até 2026Q3 (preliminar).",
+    "raw_sha256": "af78645880ce6ac1b3cdd06bc5b31787421fafccf5e570a36fe49d466634f9d7"
   },
   "kpis": {
     "cagr_pib_pc_1990_2024": 1.31,
@@ -66,6 +66,13 @@
       "aba": "tab-estudo06",
       "resumo": "Growth Accounting em 11 países, decomposição da poupança brasileira e simulações de 5 regras de salário mínimo até 2036.",
       "url": "economia/index.html?tab=tab-estudo06"
+    },
+    {
+      "id": "estudo_07",
+      "titulo": "Banco Central do Brasil (1989–2026): Metas, Regra de Taylor e Futuro",
+      "aba": "tab-bc",
+      "resumo": "Scorecard das 8 gestões, Regra de Taylor estimada (2002–2026), anatomia de 5 episódios e simulação de 4 modelos de BC até 2036.",
+      "url": "economia/index.html?tab=tab-bc"
     },
     {
       "id": "estudo_03",
@@ -995,6 +1002,70 @@
       "o_que_e": "Regra constitucional brasileira que impede qualquer aposentadoria do INSS (RGPS) ou benefício assistencial (BPC/LOAS) de ficar abaixo do Salário Mínimo vigente.",
       "exemplo": "Em 2026*, RGPS (8,15%) + BPC (1,02%) + Abono/Seguro (0,70%) somam 9,87% do PIB; cada +1% real no SM eleva o gasto obrigatório permanente em ~+0,070% do PIB (~R$ 9,5 bi/ano).",
       "debate": "É o núcleo do dilema entre as Regras 4A e 4B: manter vinculação plena protege idosos/vulneráveis, mas consome espaço orçamentário que poderia financiar obras (GND 4) e creches.",
+      "pilar": "economia"
+    },
+    {
+      "termo": "Copom (Comitê de Política Monetária)",
+      "categoria": "Juros & Moeda",
+      "o_que_e": "Colegiado formado pelo presidente e diretores do Banco Central que se reúne a cada 45 dias para definir a meta da taxa Selic com base nas projeções de inflação.",
+      "exemplo": "Criado em 1996, conduz o regime de metas desde 1999. Entre 2021 e 2026, elevou a Selic de 2,0% até 15,0% (2025) e iniciou recuo gradual a 13,75% (dez/2026).",
+      "debate": "Críticos questionam o peso quase exclusivo dado às expectativas Focus pós-2016; defensores destacam que a colegialidade técnica blindou o Brasil contra volta da hiperinflação.",
+      "pilar": "economia"
+    },
+    {
+      "termo": "Autonomia do Banco Central (LC 179/2021)",
+      "categoria": "Juros & Moeda",
+      "o_que_e": "Lei Complementar que fixou mandatos de 4 anos não coincidentes com o Presidente da República para os dirigentes do BCB, visando blindar a política monetária do ciclo eleitoral.",
+      "exemplo": "Na primeira transição sob a nova lei (Campos Neto → Galípolo em 2025), a Selic subiu para 15,0% e permaneceu +1,19 p.p. acima da Regra de Taylor histórica em 2025–26.",
+      "debate": "Defensores veem ganho de credibilidade e blindagem institucional; críticos argumentam que a autonomia operacional sem coordenação fiscal pode prolongar conflitos de juros altos.",
+      "pilar": "economia"
+    },
+    {
+      "termo": "Meta Contínua de Inflação (Decreto 12.079/2024)",
+      "categoria": "Juros & Moeda",
+      "o_que_e": "Novo formato vigente desde 2025 em que a meta (3,0%, banda 1,5%–4,5%) é verificada mês a mês no IPCA em 12 meses; o descumprimento ocorre após 6 meses seguidos fora da banda.",
+      "exemplo": "O BCB descumpriu a Meta Contínua em jun/2025 (6º mês seguido acima de 4,5%, 5,35% → Carta Aberta em jul/2025), retornou à banda em nov–dez/2025 e somou 3 meses fora em set–nov/2026.",
+      "debate": "Elimina a distorção artificial de perseguir o IPCA apenas em 31 de dezembro, mas pode tornar a comunicação mais rígida quando choques de oferta duram mais de dois trimestres.",
+      "pilar": "economia"
+    },
+    {
+      "termo": "Princípio de Taylor",
+      "categoria": "Modelos & Estatística",
+      "o_que_e": "Regra de estabilidade monetária segundo a qual o Banco Central deve elevar a taxa nominal de juros MAIS do que 1 para 1 quando as expectativas de inflação sobem (φ_π > 1), elevando o juro real.",
+      "exemplo": "No Estudo 07 (2002–2026), o BCB satisfez com folga o Princípio de Taylor (φ_π ≈ 5,53*** frente ao Focus); na simulação BC-3 (φ_π = 0,85 < 1), o modelo NK dispara espiral inflacionária.",
+      "debate": "É um pilar da macroeconomia Novo-Keynesiana para ancorar expectativas; pós-keynesianos argumentam que inflação de custos nem sempre cede apenas subindo juros acima da inflação.",
+      "pilar": "economia"
+    },
+    {
+      "termo": "Reservas Internacionais",
+      "categoria": "Juros & Moeda",
+      "o_que_e": "Colchão de dólares, títulos soberanos estrangeiros e ouro mantido pelo Banco Central como seguro contra crises cambiais, fugas de capital e ataques especulativos.",
+      "exemplo": "Saltaram de US$ 38,8 bi (2003) para US$ 288,6 bi (2010) e hoje somam US$ 359,8 bi (nov/2026), eliminando o risco clássico de calote externo dos anos 1980–90.",
+      "debate": "São consenso como seguro macroeconômico, mas carregam custo fiscal de carregamento (diferença entre o juro pago em reais no Brasil e o rendimento dos títulos em dólar).",
+      "pilar": "economia"
+    },
+    {
+      "termo": "Política Macroprudencial",
+      "categoria": "Juros & Moeda",
+      "o_que_e": "Conjunto de regras preventivas sobre bancos (exigência de capital, compulsórios, limites de crédito/garantias) para conter bolhas e inadimplência sem depender só da taxa Selic.",
+      "exemplo": "No Estudo 07 (BC-4), combinar política macroprudencial ativa com redução de spread bancário derruba a inadimplência de 4,26%–5,10% para ~2,1%–2,2% sem desancorar a inflação.",
+      "debate": "Amplamente apoiada pelo BIS e pela literatura pós-2008 (Regra de Tinbergen: usar instrumentos próprios para estabilidade financeira em vez de sobrecarregar a Selic).",
+      "pilar": "economia"
+    },
+    {
+      "termo": "Dominância Fiscal",
+      "categoria": "Fiscal & Dívida",
+      "o_que_e": "Situação extrema em que a dívida pública cresce tanto que subir a Selic piora ainda mais o risco de calote, deprecia o câmbio e passa a AUMENTAR (em vez de reduzir) a inflação.",
+      "exemplo": "No Estudo 07, a partir de 2021–2026 (Era LC 179), o coeficiente da variação da DBGG na Regra de Taylor do BCB virou positivo (φ_d = +0,40*), sinalizando atenção crescente ao risco fiscal.",
+      "debate": "Economistas debatem se o Brasil já beira dominância fiscal parcial (conta de juros em 8,99% PIB puxando a DBGG a 83,7%) ou se a política monetária ainda preserva tração plena.",
+      "pilar": "economia"
+    },
+    {
+      "termo": "Infraestrutura Pública Digital (Pix, Open Finance & Drex)",
+      "categoria": "Juros & Moeda",
+      "o_que_e": "Plataformas digitais abertas operadas pelo Banco Central para baratear pagamentos instantâneos (Pix), compartilhar histórico de crédito (Open Finance) e tokenizar ativos/garantias (Drex).",
+      "exemplo": "O Pix consolidou o BCB como referência mundial em inovação financeira; no modelo BC-4, a agenda de Open Finance + garantias digitais ajuda a cortar o spread bancário em -6 p.p.",
+      "debate": "É um dos raros consensos entre todas as escolas econômicas sobre o BCB — o desafio atual é converter a inclusão digital em redução efetiva dos spreads de crédito (ainda em 20,9 p.p.).",
       "pilar": "economia"
     }
   ]

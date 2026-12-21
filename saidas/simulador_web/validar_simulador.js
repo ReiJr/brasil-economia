@@ -41,6 +41,7 @@ assert(D && typeof D === "object", "BRASIL_ECONOMIA_DATA carregado com sucesso")
 assert(D.aba1 && Array.isArray(D.aba1.serie_anual) && D.aba1.serie_anual.length >= 35, `Série anual Brasil presente (${D.aba1?.serie_anual?.length || 0} anos)`);
 assert(D.estudo05 && Array.isArray(D.estudo05.regimes_brasil) && D.estudo05.regimes_brasil.length >= 4, "Estudo 05 embarcado (Fiscal vs. Juros)");
 assert(D.estudo06 && typeof D.estudo06 === "object", "Estudo 06 embarcado (Produtividade, Poupança e Salário Mínimo)");
+assert(D.estudo07 && Array.isArray(D.estudo07.metas_anuais) && D.estudo07.metas_anuais.length >= 26 && Array.isArray(D.estudo07.taylor_trimestral) && D.estudo07.taylor_trimestral.length >= 95 && Array.isArray(D.estudo07.sim_4modelos_2036) && D.estudo07.sim_4modelos_2036.length === 8, "Estudo 07 embarcado (Banco Central 1989–2026, Regra de Taylor e 4 Modelos BC)");
 
 // 4. Checar integridade de IDs DOM referenciados em app.js
 const htmlIds = new Set([...html.matchAll(/\bid="([^"]+)"/g)].map((m) => m[1]));
@@ -51,7 +52,11 @@ assert(missingIds.length === 0, `Todos os IDs DOM de app.js existem em index.htm
 // 5. Checar abas da sidebar vinculadas aos painéis
 const tabButtons = [...html.matchAll(/data-tab="([^"]+)"/g)].map((m) => m[1]);
 const missingTabs = tabButtons.filter((t) => !htmlIds.has(t));
-assert(tabButtons.length === 8 && missingTabs.length === 0, `Todas as ${tabButtons.length} abas da sidebar possuem painel correspondente`);
+assert(tabButtons.length === 9 && missingTabs.length === 0, `Todas as ${tabButtons.length} abas da sidebar possuem painel correspondente`);
+
+// 6. Checar contagem de termos do Glossário (46 termos)
+const glossCount = (appCode.match(/termo:\s*"/g) || []).length;
+assert(glossCount === 46, `Glossário atualizado com exatamente ${glossCount} termos (esperado: 46)`);
 
 if (failures > 0) {
   console.error(`\nTotal de falhas: ${failures}`);

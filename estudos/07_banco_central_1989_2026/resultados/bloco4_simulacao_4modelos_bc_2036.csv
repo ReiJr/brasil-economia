@@ -1,0 +1,9 @@
+modelo_bc,codigo_bc,escola,ano,meta_pct,ipca_pct,focus_pct,desvio_expectativa_pp,selic_nominal_pct,selic_real_exante_pct,selic_real_expost_pct,r_star_pct,spread_pp,inadimplencia_pct,pib_cresc_pct,pib_idx_2026_100,fbkf_pct_pib,primario_pct_pib,dbgg_pct_pib,renda_40p_idx_2026_100,ipca_medio_10a_pct,selic_real_media_10a_pct,pib_cresc_medio_10a_pct,pib_acumulado_pct,renda_40p_acumulada_pct,delta_pib_vs_bc1_pp,delta_dbgg_vs_bc1_pp
+BC-1: Hawkish Estrito,BC1_Hawkish_Estrito,SFC,2036,3.0,3.04,3.07,0.07,7.77,4.55,4.59,4.64,20.57,3.69,2.19,122.82,17.07,-0.32,105.04,121.87,3.42,5.09,2.08,22.82,21.87,0.0,0.0
+BC-1: Hawkish Estrito,BC1_Hawkish_Estrito,NK,2036,3.0,3.35,3.6,0.6,10.91,7.06,7.35,6.96,20.79,4.16,1.96,121.94,16.25,-0.39,119.13,120.44,3.42,6.58,2.0,21.94,20.44,0.0,0.0
+BC-2: Mandato Dual Flexivel,BC2_Mandato_Dual_Flexivel,SFC,2036,3.5,3.57,3.58,0.08,8.17,4.44,4.44,4.63,20.47,3.5,2.22,123.21,17.14,-0.31,103.96,122.59,3.83,4.94,2.11,23.21,22.59,0.39,-1.08
+BC-2: Mandato Dual Flexivel,BC2_Mandato_Dual_Flexivel,NK,2036,3.5,3.92,4.04,0.54,10.61,6.31,6.47,6.85,20.64,3.85,2.05,122.45,16.44,-0.36,115.93,121.36,3.88,6.21,2.05,22.45,21.36,0.51,-3.2
+BC-3: Desenvolvimentista / Intervencionista,BC3_Desenvolvimentista,SFC,2036,4.5,7.82,6.99,2.49,10.72,3.48,2.72,4.77,17.8,3.2,2.86,130.61,18.74,-0.88,94.82,119.01,6.57,3.71,2.71,30.61,19.01,7.79,-10.22
+BC-3: Desenvolvimentista / Intervencionista,BC3_Desenvolvimentista,NK,2036,4.5,15.65,15.33,10.83,19.2,3.36,3.15,8.13,18.41,4.46,1.8,123.9,15.23,-1.28,109.95,93.64,10.45,3.85,2.17,23.9,-6.36,1.96,-9.18
+BC-4: Nova Geracao Integrado (Tinbergen),BC4_Nova_Geracao_Integrado,SFC,2036,3.25,3.44,3.31,0.06,6.98,3.56,3.43,3.46,13.73,2.08,3.13,131.26,19.42,0.91,83.45,135.5,3.62,4.3,2.76,31.26,35.5,8.44,-21.59
+BC-4: Nova Geracao Integrado (Tinbergen),BC4_Nova_Geracao_Integrado,NK,2036,3.25,3.56,3.35,0.1,8.37,4.86,4.65,4.76,13.81,2.24,2.99,130.84,18.48,0.92,90.06,134.82,3.66,5.39,2.73,30.84,34.82,8.9,-29.07

@@ -29,6 +29,7 @@ EST03_RES = ROOT / "estudos" / "03_pos_austeridade_comparado" / "resultados"
 EST04_RES = ROOT / "estudos" / "04_regimes_fiscais_2016_2036" / "resultados"
 EST05_RES = ROOT / "estudos" / "05_fiscal_vs_juros_brasil_e_mundo" / "resultados"
 EST06_RES = ROOT / "estudos" / "06_produtividade_poupanca_salario_minimo" / "resultados"
+EST07_RES = ROOT / "estudos" / "07_banco_central_1989_2026" / "resultados"
 OUT_DIR = Path(__file__).resolve().parent
 OUT_JS = OUT_DIR / "dados_simulador.js"
 OUT_JSON = OUT_DIR / "dados_simulador_audit.json"
@@ -564,23 +565,71 @@ def build_estudo06_prod_poup_sm() -> dict[str, Any]:
     }
 
 
+def build_estudo07_banco_central() -> dict[str, Any]:
+    """Carrega os dados auditados do Estudo 07 (Banco Central do Brasil 1989–2026)."""
+    def load_rec(fname: str, nd: int = 2) -> list[dict[str, Any]]:
+        df = pd.read_csv(EST07_RES / fname)
+        return [{k: clean_val(v, nd) for k, v in r.items()} for _, r in df.iterrows()]
+
+    df_metas = pd.read_csv(PROCESSED / "painel_bcb_anual_metas_1989_2026.csv")
+    df_m99 = df_metas[df_metas["ano"] >= 1999].sort_values("ano")
+    metas_anuais = []
+    for _, r in df_m99.iterrows():
+        metas_anuais.append({
+            "ano": int(r["ano"]),
+            "periodo": f"{int(r['ano'])}*" if int(r["ano_fechado"]) == 0 else str(int(r["ano"])),
+            "presidente": clean_val(r["presidente_predominante"]),
+            "regime_meta": clean_val(r["regime_meta"]),
+            "meta_centro": clean_val(r["meta_centro_pct"], 2),
+            "meta_piso": clean_val(r["meta_piso_pct"], 2),
+            "meta_teto": clean_val(r["meta_teto_pct"], 2),
+            "ipca": clean_val(r["ipca_efetivo_pct"], 2),
+            "servicos": clean_val(r["ipca_servicos_efetivo_pct"], 2),
+            "monitorados": clean_val(r["ipca_monitorados_efetivo_pct"], 2),
+            "status_meta": clean_val(r["status_meta"]),
+            "carta_aberta": int(r["carta_aberta_flag"]) if pd.notna(r["carta_aberta_flag"]) else 0,
+            "selic_media": clean_val(r["selic_meta_media_pct"], 2),
+            "selic_fim": clean_val(r["selic_meta_fim_pct"], 2),
+            "juro_real_expost": clean_val(r["juro_real_expost_anual_pct"], 2),
+            "juro_real_exante": clean_val(r["juro_real_exante_selic_focus_media_pct"], 2),
+            "reservas_usd_bi": clean_val(r["reservas_usd_bi_fim"], 1),
+            "cambio": clean_val(r["cambio_usd_brl_media"], 2),
+            "dbgg": clean_val(r["dbgg_pct_pib_fim"], 2),
+            "spread": clean_val(r["spread_credito_media_pp"], 2),
+            "inadimplencia": clean_val(r["inadimplencia_total_media_pct"], 2),
+            "pib": clean_val(r["pib_var_real_pct"], 2),
+        })
+
+    return {
+        "metas_anuais": metas_anuais,
+        "scorecard_8fases": load_rec("bloco1_scorecard_8fases.csv", 2),
+        "taylor_estimacoes": load_rec("bloco2_taylor_estimacoes.csv", 3),
+        "taylor_trimestral": load_rec("bloco2_selic_obs_vs_taylor_trimestral.csv", 2),
+        "maiores_desvios": load_rec("bloco2_maiores_desvios_taylor.csv", 2),
+        "anatomia_5episodios": load_rec("bloco3_anatomia_5episodios.csv", 2),
+        "sim_4modelos_2036": load_rec("bloco4_simulacao_4modelos_bc_2036.csv", 2),
+        "sim_4modelos_trajetorias": load_rec("bloco4_trajetorias_4modelos_bc.csv", 2),
+    }
+
+
 def main() -> None:
     payload = {
         "meta": {
             "projeto": "Brasil Economia — Simulador Web Interativo Aberto",
             "gerado_em_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "fontes": [
-                "BCB SGS (Séries 433, 4390, 11752, 13762, 5793, 5760, 20786, 27574) & Olinda Focus IPCA 12m",
+                "BCB SGS (Séries 433, 4390, 432, 13521, 10844, 4449, 11427, 11752, 13762, 5793, 5760, 20786, 21082, 3546, 27574) & Olinda Focus IPCA 12m",
                 "IBGE SIDRA (Contas Nacionais 1846/1621, Contas Econômicas 2072 e PNAD Contínua 6381/4097/8529)",
                 "Tesouro Nacional — Resultado do Tesouro Nacional (RTN, série histórica até out/2026 em R$ constantes)",
                 "BIS (WS_CBPOL) / FMI (WEO & PFMH) / World Bank (WDI) / Penn World Table 11.0 (FRED) / OECD MEI (10Y) / Ipeadata (Swap 360d, EMBI+, Salário Mínimo)",
             ],
-            "nota_2026": "Os dados de 2026 correspondem ao acumulado oficial em 12 meses até out/2026 (RTN/BCB) sobre PIB IBGE 4T até 2026Q3 (preliminar).",
+            "nota_2026": "Os dados de 2026 correspondem ao acumulado oficial em 12 meses até out/nov/dez de 2026 (RTN/BCB/IBGE) sobre PIB 4T até 2026Q3 (preliminar).",
         },
         "aba1": build_aba1_brasil_em_numeros(),
         "baseline_simulador": build_baseline_simulador(),
         "estudo05": build_estudo05_fiscal_vs_juros(),
         "estudo06": build_estudo06_prod_poup_sm(),
+        "estudo07": build_estudo07_banco_central(),
         "aba3": build_aba3_internacional_e_austeridade(),
         "aba4": build_aba4_decada_tetos(),
     }
@@ -615,6 +664,7 @@ def main() -> None:
     print(f"  - Contrafactuais Estudo 04: EC95={len(payload_clean['aba4']['ec95_contrafactual'])} linhas, Transição={len(payload_clean['aba4']['transicao_contrafactual'])} linhas")
     print(f"  - Estudo 05 (Fiscal vs Juros): {len(payload_clean['estudo05']['paises_2000_2024'])} países, {len(payload_clean['estudo05']['decomposicao_residuo'])} decomposições, {len(payload_clean['estudo05']['lp_bumerangue'])} pts LP")
     print(f"  - Estudo 06 (Prod/Poup/SM): {len(payload_clean['estudo06']['growth_accounting'])} GA, {len(payload_clean['estudo06']['shift_share'])} SS, {len(payload_clean['estudo06']['sim_5regras_sm'])} regras SM")
+    print(f"  - Estudo 07 (Banco Central 1989–2026): {len(payload_clean['estudo07']['metas_anuais'])} anos metas, {len(payload_clean['estudo07']['taylor_trimestral'])} tri Taylor, {len(payload_clean['estudo07']['sim_4modelos_2036'])} cenários BC")
 
 
 if __name__ == "__main__":

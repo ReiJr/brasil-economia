@@ -1,6 +1,6 @@
 {
-  "gerado_em_utc": "2026-12-21T15:57:12.167Z",
-  "total_itens": 685,
+  "gerado_em_utc": "2026-12-21T17:11:44.767Z",
+  "total_itens": 694,
   "itens": [
     {
       "id": "eco:estudo_01",
@@ -37,6 +37,15 @@
       "subtitulo": "Growth Accounting em 11 países, decomposição da poupança brasileira e simulações de 5 regras de salário mínimo até 2036.",
       "url": "economia/index.html?tab=tab-estudo06",
       "keywords": "produtividade, poupanca e salario minimo growth accounting em 11 paises, decomposicao da poupanca brasileira e simulacoes de 5 regras de salario minimo ate 2036. economia simulador brasil"
+    },
+    {
+      "id": "eco:estudo_07",
+      "tipo": "estudo",
+      "pilar": "economia",
+      "titulo": "Banco Central do Brasil (1989–2026): Metas, Regra de Taylor e Futuro",
+      "subtitulo": "Scorecard das 8 gestões, Regra de Taylor estimada (2002–2026), anatomia de 5 episódios e simulação de 4 modelos de BC até 2036.",
+      "url": "economia/index.html?tab=tab-bc",
+      "keywords": "banco central do brasil (1989–2026): metas, regra de taylor e futuro scorecard das 8 gestoes, regra de taylor estimada (2002–2026), anatomia de 5 episodios e simulacao de 4 modelos de bc ate 2036. economia simulador brasil"
     },
     {
       "id": "eco:estudo_03",
@@ -424,6 +433,78 @@
       "subtitulo": "Fiscal & Dívida · Regra constitucional brasileira que impede qualquer aposentadoria do INSS (RGPS) ou benefício assistencial (BPC/LOAS) de",
       "url": "economia/index.html?tab=tab-glossario&q=Vincula%C3%A7%C3%A3o%20Previdenci%C3%A1ria%20do%20Sal%C3%A1rio%20M%C3%ADnimo",
       "keywords": "vinculacao previdenciaria do salario minimo fiscal & divida regra constitucional brasileira que impede qualquer aposentadoria do inss (rgps) ou beneficio assistencial (bpc/loas) de ficar abaixo do salario minimo vigente."
+    },
+    {
+      "id": "g_eco:copom (comite de politica monetaria)",
+      "tipo": "glossario_economia",
+      "pilar": "economia",
+      "titulo": "Copom (Comitê de Política Monetária)",
+      "subtitulo": "Juros & Moeda · Colegiado formado pelo presidente e diretores do Banco Central que se reúne a cada 45 dias para definir a meta da taxa S",
+      "url": "economia/index.html?tab=tab-glossario&q=Copom",
+      "keywords": "copom (comite de politica monetaria) juros & moeda colegiado formado pelo presidente e diretores do banco central que se reune a cada 45 dias para definir a meta da taxa selic com base nas projecoes de inflacao."
+    },
+    {
+      "id": "g_eco:autonomia do banco central (lc 179/2021)",
+      "tipo": "glossario_economia",
+      "pilar": "economia",
+      "titulo": "Autonomia do Banco Central (LC 179/2021)",
+      "subtitulo": "Juros & Moeda · Lei Complementar que fixou mandatos de 4 anos não coincidentes com o Presidente da República para os dirigentes do BCB, ",
+      "url": "economia/index.html?tab=tab-glossario&q=Autonomia%20do%20Banco%20Central",
+      "keywords": "autonomia do banco central (lc 179/2021) juros & moeda lei complementar que fixou mandatos de 4 anos nao coincidentes com o presidente da republica para os dirigentes do bcb, visando blindar a politica monetaria do ciclo eleitoral."
+    },
+    {
+      "id": "g_eco:meta continua de inflacao (decreto 12.07",
+      "tipo": "glossario_economia",
+      "pilar": "economia",
+      "titulo": "Meta Contínua de Inflação (Decreto 12.079/2024)",
+      "subtitulo": "Juros & Moeda · Novo formato vigente desde 2025 em que a meta (3,0%, banda 1,5%–4,5%) é verificada mês a mês no IPCA em 12 meses; o desc",
+      "url": "economia/index.html?tab=tab-glossario&q=Meta%20Cont%C3%ADnua%20de%20Infla%C3%A7%C3%A3o",
+      "keywords": "meta continua de inflacao (decreto 12.079/2024) juros & moeda novo formato vigente desde 2025 em que a meta (3,0%, banda 1,5%–4,5%) e verificada mes a mes no ipca em 12 meses; o descumprimento ocorre apos 6 meses seguidos fora da banda."
+    },
+    {
+      "id": "g_eco:principio de taylor",
+      "tipo": "glossario_economia",
+      "pilar": "economia",
+      "titulo": "Princípio de Taylor",
+      "subtitulo": "Modelos & Estatística · Regra de estabilidade monetária segundo a qual o Banco Central deve elevar a taxa nominal de juros MAIS do que 1 para 1 ",
+      "url": "economia/index.html?tab=tab-glossario&q=Princ%C3%ADpio%20de%20Taylor",
+      "keywords": "principio de taylor modelos & estatistica regra de estabilidade monetaria segundo a qual o banco central deve elevar a taxa nominal de juros mais do que 1 para 1 quando as expectativas de inflacao sobem (φ_π > 1), elevando o juro real."
+    },
+    {
+      "id": "g_eco:reservas internacionais",
+      "tipo": "glossario_economia",
+      "pilar": "economia",
+      "titulo": "Reservas Internacionais",
+      "subtitulo": "Juros & Moeda · Colchão de dólares, títulos soberanos estrangeiros e ouro mantido pelo Banco Central como seguro contra crises cambiais,",
+      "url": "economia/index.html?tab=tab-glossario&q=Reservas%20Internacionais",
+      "keywords": "reservas internacionais juros & moeda colchao de dolares, titulos soberanos estrangeiros e ouro mantido pelo banco central como seguro contra crises cambiais, fugas de capital e ataques especulativos."
+    },
+    {
+      "id": "g_eco:politica macroprudencial",
+      "tipo": "glossario_economia",
+      "pilar": "economia",
+      "titulo": "Política Macroprudencial",
+      "subtitulo": "Juros & Moeda · Conjunto de regras preventivas sobre bancos (exigência de capital, compulsórios, limites de crédito/garantias) para cont",
+      "url": "economia/index.html?tab=tab-glossario&q=Pol%C3%ADtica%20Macroprudencial",
+      "keywords": "politica macroprudencial juros & moeda conjunto de regras preventivas sobre bancos (exigencia de capital, compulsorios, limites de credito/garantias) para conter bolhas e inadimplencia sem depender so da taxa selic."
+    },
+    {
+      "id": "g_eco:dominancia fiscal",
+      "tipo": "glossario_economia",
+      "pilar": "economia",
+      "titulo": "Dominância Fiscal",
+      "subtitulo": "Fiscal & Dívida · Situação extrema em que a dívida pública cresce tanto que subir a Selic piora ainda mais o risco de calote, deprecia o c",
+      "url": "economia/index.html?tab=tab-glossario&q=Domin%C3%A2ncia%20Fiscal",
+      "keywords": "dominancia fiscal fiscal & divida situacao extrema em que a divida publica cresce tanto que subir a selic piora ainda mais o risco de calote, deprecia o cambio e passa a aumentar (em vez de reduzir) a inflacao."
+    },
+    {
+      "id": "g_eco:infraestrutura publica digital (pix, ope",
+      "tipo": "glossario_economia",
+      "pilar": "economia",
+      "titulo": "Infraestrutura Pública Digital (Pix, Open Finance & Drex)",
+      "subtitulo": "Juros & Moeda · Plataformas digitais abertas operadas pelo Banco Central para baratear pagamentos instantâneos (Pix), compartilhar histó",
+      "url": "economia/index.html?tab=tab-glossario&q=Infraestrutura%20P%C3%BAblica%20Digital",
+      "keywords": "infraestrutura publica digital (pix, open finance & drex) juros & moeda plataformas digitais abertas operadas pelo banco central para baratear pagamentos instantaneos (pix), compartilhar historico de credito (open finance) e tokenizar ativos/garantias (drex)."
     },
     {
       "id": "g_eme:emenda individual / transferencia especi",

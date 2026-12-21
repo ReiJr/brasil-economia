@@ -219,6 +219,13 @@ function construirContratoApi({ sim, radar, cong, boletins, geradoEm }) {
       url: 'economia/index.html?tab=tab-estudo06',
     },
     {
+      id: 'estudo_07',
+      titulo: 'Banco Central do Brasil (1989–2026): Metas, Regra de Taylor e Futuro',
+      aba: 'tab-bc',
+      resumo: 'Scorecard das 8 gestões, Regra de Taylor estimada (2002–2026), anatomia de 5 episódios e simulação de 4 modelos de BC até 2036.',
+      url: 'economia/index.html?tab=tab-bc',
+    },
+    {
       id: 'estudo_03',
       titulo: 'Brasil vs. Mundo & O Pós da Austeridade (14 Episódios)',
       aba: 'tab-mundo',
@@ -410,7 +417,7 @@ function construirContratoApi({ sim, radar, cong, boletins, geradoEm }) {
     economia: {
       periodo_historico: '1989–2026*',
       horizonte_simulador: '2027–2036',
-      total_estudos: 6,
+      total_estudos: 7,
       total_termos_glossario: sim.glossario.length,
       kpis: {
         dbgg_2026_out_pct: simKpis.dbgg_2026_out_pct ?? null,

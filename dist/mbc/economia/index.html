@@ -58,26 +58,31 @@
         <button type="button" class="tab-btn" role="tab" data-tab="tab-estudo06" aria-selected="false">
           <span class="tab-num">4</span>
           <span>Produtividade, Poupança &amp; SM</span>
+        </button>
+
+        <button type="button" class="tab-btn" role="tab" data-tab="tab-bc" aria-selected="false">
+          <span class="tab-num">5</span>
+          <span>Banco Central (1989–2026)</span>
           <span class="tab-pill-new">Novo</span>
         </button>
 
         <button type="button" class="tab-btn" role="tab" data-tab="tab-mundo" aria-selected="false">
-          <span class="tab-num">5</span>
+          <span class="tab-num">6</span>
           <span>Brasil vs. Mundo &amp; Pós-Austeridade</span>
         </button>
 
         <button type="button" class="tab-btn" role="tab" data-tab="tab-tetos" aria-selected="false">
-          <span class="tab-num">6</span>
+          <span class="tab-num">7</span>
           <span>A Década dos Tetos (2016–2026)</span>
         </button>
 
         <button type="button" class="tab-btn" role="tab" data-tab="tab-glossario" aria-selected="false">
-          <span class="tab-num">7</span>
-          <span>Glossário Econômico (38 termos)</span>
+          <span class="tab-num">8</span>
+          <span>Glossário Econômico (46 termos)</span>
         </button>
 
         <button type="button" class="tab-btn" role="tab" data-tab="tab-fontes" aria-selected="false">
-          <span class="tab-num">8</span>
+          <span class="tab-num">9</span>
           <span>Metodologia, Fontes e Limitações</span>
         </button>
       </nav>
@@ -100,7 +105,7 @@
       <!-- Barra Mobile -->
       <header class="mobile-topbar">
         <button type="button" class="menu-toggle-btn" id="btn-sidebar-open" aria-label="Abrir menu">
-          &#9776; Menu (8 Abas)
+          &#9776; Menu (9 Abas)
         </button>
         <strong style="font-family:var(--font-serif);font-size:1rem">Brasil Economia</strong>
         <button type="button" class="btn btn-sm" data-jump-tab="tab-glossario">Glossário</button>
@@ -775,12 +780,210 @@
         </section>
 
         <!-- ================================================================
-             ABA 5 — BRASIL VS. MUNDO & O "PÓS" DA AUSTERIDADE
+             ABA 5 — BANCO CENTRAL DO BRASIL (1989–2026 · ESTUDO 07 — NOVO!)
+             ================================================================ -->
+        <section id="tab-bc" class="tab-panel" role="tabpanel">
+          <div class="hero-banner">
+            <div>
+              <h2>5. Banco Central do Brasil (1989–2026): Metas, Regra de Taylor e Futuro</h2>
+              <p class="citizen-only">
+                Como o Banco Central saiu da hiperinflação de 2.477% ao ano para o Pix e a Meta Contínua? Onde ele acertou, onde errou nos últimos 37 anos e qual modelo de Banco Central funciona melhor para o Brasil entre 2027 e 2036?
+              </p>
+              <p class="deep-only">
+                Baseado no <strong>Estudo 07</strong> (<code>painel_bcb_mensal_1989_2026.csv</code>, <code>painel_bcb_anual_metas_1989_2026.csv</code> e <code>rodar_estudo_banco_central.py</code>): Scorecard das 8 fases, Regra de Taylor estimada (OLS-HAC, 2SLS-HAC, HP e Hamilton, <code>2002Q1–2026Q3</code>), anatomia de 5 episódios e simulação de 4 arquiteturas de BC (40 trimestres, SFC vs. NK).
+              </p>
+            </div>
+            <div class="hero-actions deep-only">
+              <button type="button" class="btn btn-sm" id="btn-csv-e07-sc">CSV 8 Fases</button>
+              <button type="button" class="btn btn-sm" id="btn-csv-e07-taylor">CSV Regra de Taylor</button>
+              <button type="button" class="btn btn-sm" id="btn-csv-e07-sim">CSV 4 Modelos BC</button>
+            </div>
+          </div>
+
+          <div class="context-box">
+            <span class="context-kicker">Contexto · O que faz o Banco Central e por que ele mexe no seu bolso</span>
+            <p>
+              A cada 45 dias, o <button type="button" class="gloss-link" data-gloss="Copom">Copom (?)</button> define a taxa Selic para manter a inflação dentro da <button type="button" class="gloss-link" data-gloss="Meta Contínua">Meta Contínua (?)</button> (centro de <code>3,0%</code>, banda de <code>1,5%</code> a <code>4,5%</code>). Quando a Selic sobe, o crédito fica mais caro e os preços desaceleram — mas o financiamento da casa, o cartão de crédito, as empresas e a conta de juros do governo também sentem o golpe. Além dos juros, o BCB guarda as <button type="button" class="gloss-link" data-gloss="Reservas Internacionais">Reservas Internacionais (?)</button>, supervisiona bancos via <button type="button" class="gloss-link" data-gloss="Política Macroprudencial">Política Macroprudencial (?)</button> e opera a <button type="button" class="gloss-link" data-gloss="Infraestrutura Pública Digital">Infraestrutura Pública Digital (?)</button> (Pix, Open Finance e Drex).
+            </p>
+            <p>
+              Nesta aba, trocamos opiniões partidárias por uma <strong>régua empírica objetiva</strong>: estimamos a própria Regra de Taylor histórica do BCB (<code>2002–2026</code>), verificamos se o <button type="button" class="gloss-link" data-gloss="Princípio de Taylor">Princípio de Taylor (?)</button> foi cumprido sob a <button type="button" class="gloss-link" data-gloss="Autonomia do Banco Central">Autonomia (LC 179) (?)</button>, comparamos o risco de <button type="button" class="gloss-link" data-gloss="Dominância Fiscal">Dominância Fiscal (?)</button> e testamos 4 desenhos de Banco Central para a próxima década.
+            </p>
+          </div>
+
+          <!-- 4 KPIs de Destaque -->
+          <div class="grid-4" id="e07-kpis-grid" style="margin-bottom:1.15rem"></div>
+
+          <!-- BLOCO VISUAL 1: LINHA DO TEMPO (METAS / TAYLOR / RESERVAS) + QUEBRA ESTRUTURAL -->
+          <div class="grid-2">
+            <div class="chart-card">
+              <div class="chart-head">
+                <div>
+                  <h3 class="chart-title" style="font-size:1.02rem">1. Linha do Tempo do BCB (1999–2026*)</h3>
+                  <p class="chart-sub" id="e07-timeline-sub"></p>
+                </div>
+                <div class="pill-group" id="e07-timeline-mode">
+                  <button type="button" class="pill-btn active" data-val="metas">Metas vs. IPCA</button>
+                  <button type="button" class="pill-btn" data-val="taylor">Selic vs. Taylor</button>
+                  <button type="button" class="pill-btn" data-val="reservas">Reservas (US$ bi)</button>
+                </div>
+              </div>
+              <div class="chart-legend" id="legend-e07-timeline"></div>
+              <div class="chart-box" id="chart-e07-timeline"></div>
+              <div class="chart-source" id="e07-timeline-src">Fonte: BCB SGS (433, 432, 13521, 3546) &amp; Olinda Focus. Nota: em 2011, IPCA 6,50% (2 casas) cumpriu a meta oficial.</div>
+            </div>
+
+            <div class="card" id="e07-taylor-card"></div>
+          </div>
+
+          <!-- BLOCO VISUAL 2: SCORECARD DAS 8 FASES + ANATOMIA DOS 5 EPISÓDIOS -->
+          <h3 class="section-title">2. Scorecard das 8 Fases (1989–2026*) &amp; Anatomia de 5 Episódios ("Erros e Acertos")</h3>
+          <p class="section-lead">Compare os números oficiais de cada fase institucional e selecione um dos 5 grandes episódios controvertidos para ler os fatos e os melhores argumentos de cada lado.</p>
+
+          <div class="card" style="margin-bottom:1rem">
+            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem;margin-bottom:.7rem">
+              <h4 style="margin:0;font-size:.96rem">Explorador dos 5 Grandes Episódios Controvertidos</h4>
+              <div class="pill-group" id="e07-ep-btns">
+                <button type="button" class="pill-btn" data-ep="EP1_1994_1999">1994–99: Real &amp; Banda</button>
+                <button type="button" class="pill-btn" data-ep="EP2_2003_2010">2003–10: Reservas &amp; Juro</button>
+                <button type="button" class="pill-btn" data-ep="EP3_2011_2016">2011–16: 7,25% → 10,67%</button>
+                <button type="button" class="pill-btn" data-ep="EP4_2020_2022">2020–22: Pix &amp; Selic 2%</button>
+                <button type="button" class="pill-btn active" data-ep="EP5_2023_2026">2023–26*: LC 179 &amp; 9% PIB</button>
+              </div>
+            </div>
+            <div id="e07-ep-detail"></div>
+          </div>
+
+          <div class="table-wrap" style="margin-bottom:1.25rem">
+            <table>
+              <thead>
+                <tr>
+                  <th>Fase / Gestão (Período)</th>
+                  <th class="num">IPCA 12m (Med.)</th>
+                  <th class="num">Serv. / Monit.</th>
+                  <th class="num">Focus-Meta</th>
+                  <th class="num">Selic Méd.</th>
+                  <th class="num">Real Ex-Ante</th>
+                  <th class="num">Reservas Fim</th>
+                  <th class="num">Inad. Méd.</th>
+                  <th class="num">DBGG Fim</th>
+                  <th class="num">PIB (Trim. Anual.)</th>
+                </tr>
+              </thead>
+              <tbody id="e07-scorecard-body"></tbody>
+            </table>
+          </div>
+
+          <!-- BLOCO VISUAL 3: COMPARADOR DOS 4 MODELOS DE BC (2027–2036) + FUTURO DOS BCs -->
+          <h3 class="section-title">3. Comparador de 4 Modelos de Banco Central (2027–2036) &amp; Para Onde Vão os BCs</h3>
+          <p class="section-lead">Partindo do baseline real de fim de 2026 (Selic 13,75%, IPCA 4,82%, Focus 5,47%, DBGG 83,70%, Spread 20,88 p.p., Inadimplência 4,26%), teste 4 arquiteturas sob as duas escolas econômicas.</p>
+
+          <div class="grid-2">
+            <div class="card">
+              <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem;margin-bottom:.65rem">
+                <h4 style="margin:0;font-size:.96rem">Seletor de Modelo de Banco Central (2036)</h4>
+                <div class="pill-group" id="e07-bc-school-btns">
+                  <button type="button" class="pill-btn active" data-school="ambas">SFC + NK</button>
+                  <button type="button" class="pill-btn" data-school="SFC">SFC</button>
+                  <button type="button" class="pill-btn" data-school="NK">NK</button>
+                </div>
+              </div>
+
+              <div class="pill-group" id="e07-bc-btns" style="margin-bottom:.8rem">
+                <button type="button" class="pill-btn" data-bc="BC1_Hawkish_Estrito">BC-1: Hawkish (3,0%)</button>
+                <button type="button" class="pill-btn" data-bc="BC2_Mandato_Dual_Flexivel">BC-2: Mandato Dual (3,5%)</button>
+                <button type="button" class="pill-btn" data-bc="BC3_Desenvolvimentista">BC-3: Desenvolvimentista</button>
+                <button type="button" class="pill-btn active" data-bc="BC4_Nova_Geracao_Integrado">BC-4: Nova Geração (Tinbergen)</button>
+              </div>
+
+              <div class="kpi-grid" id="e07-bc-kpis" style="margin-bottom:.75rem"></div>
+              <div id="e07-bc-tradeoff" class="callout callout-info" style="margin:0;font-size:.82rem"></div>
+            </div>
+
+            <div class="chart-card">
+              <div class="chart-head">
+                <div>
+                  <h4 class="chart-title">Trajetória 2027–2036: IPCA e DBGG no Modelo Selecionado</h4>
+                  <p class="chart-sub" id="e07-bc-chart-sub">Compare como SFC (azul-petróleo) e NK (âmbar/coral) projetam a trajetória até 2036.</p>
+                </div>
+                <div class="pill-group" id="e07-bc-chart-metric">
+                  <button type="button" class="pill-btn active" data-val="dbgg_pct_pib">DBGG (% PIB)</button>
+                  <button type="button" class="pill-btn" data-val="ipca_pct">IPCA (% a.a.)</button>
+                  <button type="button" class="pill-btn" data-val="selic_real_exante_pct">Juro Real (%)</button>
+                </div>
+              </div>
+              <div class="chart-legend" id="legend-e07-bc-traj"></div>
+              <div class="chart-box" id="chart-e07-bc-traj"></div>
+              <div class="chart-source">Fonte: Simulação estrutural trimestral de 40 trimestres (Estudo 07 Bloco 4, SFC vs. NK).</div>
+            </div>
+          </div>
+
+          <!-- CARD EDITORIAL: 5 FRONTEIRAS DO FUTURO DOS BANCOS CENTRAIS (2025–2035) -->
+          <div class="card" style="margin-top:1.15rem;border-top:4px solid var(--indigo)">
+            <span class="badge badge-indigo">Tendências Globais · Para Onde Vão os Bancos Centrais (2025–2035)</span>
+            <h4 style="margin:.5rem 0 .65rem;font-family:var(--font-serif)">As 5 Fronteiras do Banco Central de Nova Geração</h4>
+            <div class="grid-5" id="e07-fronteiras-grid"></div>
+          </div>
+
+          <!-- Conclusões Aba 5 -->
+          <div class="conclusions-box">
+            <h3>Principais Conclusões — Banco Central do Brasil (1989–2036)</h3>
+            <div class="conclusions-grid">
+              <div class="conc-col">
+                <h4 style="color:var(--teal)">O que os Dados Comprovam</h4>
+                <ul>
+                  <li>O BCB cumpriu <strong>18/26 metas</strong> (1999–2024), blindou o país com <strong>US$ 359,8 bi em reservas</strong> e seguiu o Princípio de Taylor (<code>&phi;<sub>&pi;</sub> ≈ 5,53***</code>).</li>
+                  <li>Pós-2016 e sob a <strong>LC 179 (2021–26)</strong>, o peso do hiato do produto caiu a zero estatístico, enquanto o avanço da DBGG passou a entrar positivamente (<code>&phi;<sub>d</sub> = +0,40*</code>).</li>
+                  <li>Em <code>2025–26</code>, a gestão Galípolo operou <strong>+1,19 p.p. acima</strong> da regra histórica (7/7 trimestres), refutando a hipótese de leniência monetária.</li>
+                </ul>
+              </div>
+              <div class="conc-col">
+                <h4 style="color:var(--emerald)">Onde Há Convergência (SFC = NK)</h4>
+                <ul>
+                  <li><strong>Política monetária isolada (BC-1 ou BC-2) não resolve o Brasil:</strong> sem agenda de spread e sem coordenação fiscal, a DBGG sobe para <code>104%–119%</code> PIB e a FBKF fica presa em <code>16%–17%</code>.</li>
+                  <li><strong>BC-4 (Nova Geração — Regra de Tinbergen) vence em ambas as escolas:</strong> reduz inadimplência à metade (<code>2,1%–2,2%</code>), estabiliza a DBGG (<code>83,5%–90,1%</code>), eleva o PIB em <code>+8,4 a +8,9 p.p.</code> e faz a renda dos 40% mais pobres saltar <code>+35%</code>.</li>
+                </ul>
+              </div>
+              <div class="conc-col">
+                <h4 style="color:var(--amber)">Onde as Escolas Divergem</h4>
+                <ul>
+                  <li><strong>No BC-3 (Desenvolvimentista, &phi;<sub>&pi;</sub> &lt; 1):</strong> SFC vê forte expansão de PIB (<code>+30,6%</code>) e FBKF (<code>18,7%</code>) com inflação de <code>7,8%</code>; NK projeta espiral de desancoragem (<code>IPCA 15,7%</code>, Selic <code>19,2%</code>) e perda de <code>-6,4%</code> na renda dos 40% mais pobres.</li>
+                  <li><strong>Meta de 3,0% vs. 3,5%:</strong> ortodoxos defendem manter 3,0% para preservar credibilidade; heterodoxos apontam que perseguir 3,0% com serviços a 5,8% gerou juros de 8,99% PIB e inadimplência recorde de 5,10%.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tabela Aprofundada Aba 5 -->
+          <div class="deep-only">
+            <div class="callout callout-warn" style="margin-bottom:.85rem;font-size:.82rem">
+              <strong>Alerta de Escopo (<code>BCB 1839</code>):</strong> a série <code>compromissadas_m3_*</code> (<code>R$ 161,2 bi / 1,19%</code> PIB em out/2026) mede apenas compromissadas em poder do público não-financeiro, e <strong>não</strong> o estoque total de operações compromissadas do BCB com bancos (incluído na DBGG <code>BCB 13762</code>).
+            </div>
+            <div class="table-toolbar">
+              <h4 style="margin:0;font-size:.94rem">Tabela Auditada — 4 Modelos de Banco Central em 2036 (SFC vs. NK)</h4>
+              <button type="button" class="btn btn-primary btn-sm" id="btn-csv-e07-sim-tbl">Baixar CSV (4 Modelos BC)</button>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Modelo de BC</th><th>Escola</th><th class="num">IPCA 2036</th><th class="num">Desv. Focus</th>
+                    <th class="num">Selic / Real</th><th class="num">Spread</th><th class="num">Inad.</th>
+                    <th class="num">PIB 10a</th><th class="num">FBKF</th><th class="num">DBGG</th><th class="num">Renda 40%</th>
+                  </tr>
+                </thead>
+                <tbody id="e07-sim-table-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             ABA 6 — BRASIL VS. MUNDO & O "PÓS" DA AUSTERIDADE
              ================================================================ -->
         <section id="tab-mundo" class="tab-panel" role="tabpanel">
           <div class="hero-banner">
             <div>
-              <h2>5. Brasil vs. Mundo (1990–2024) e o "Pós" de 14 Austeridades</h2>
+              <h2>6. Brasil vs. Mundo (1990–2024) e o "Pós" de 14 Austeridades</h2>
               <p class="citizen-only">
                 Por que Coreia do Sul e Polônia deram um salto de renda desde 1990 enquanto o Brasil ficou para trás? E o que <strong>realmente aconteceu 10 anos depois</strong> de grandes cortes fiscais em 14 episódios internacionais?
               </p>
@@ -912,12 +1115,12 @@
         </section>
 
         <!-- ================================================================
-             ABA 6 — A DÉCADA DOS TETOS (2016–2026)
+             ABA 7 — A DÉCADA DOS TETOS (2016–2026)
              ================================================================ -->
         <section id="tab-tetos" class="tab-panel" role="tabpanel">
           <div class="hero-banner">
             <div>
-              <h2>6. A Década dos Tetos (2016–2026): Realizado vs. "E se...?"</h2>
+              <h2>7. A Década dos Tetos (2016–2026): Realizado vs. "E se...?"</h2>
               <p class="citizen-only">
                 O Brasil mudou de regra fiscal quatro vezes em dez anos (Teto EC 95, PEC da Transição, Arcabouço LC 200 e agora EC 143/2026). Veja o que aconteceu de verdade e simule os dois grandes "e se...?" dessa década.
               </p>
@@ -1057,22 +1260,22 @@
         </section>
 
         <!-- ================================================================
-             ABA 7 — GLOSSÁRIO ECONÔMICO (38 TERMOS)
+             ABA 8 — GLOSSÁRIO ECONÔMICO (46 TERMOS)
              ================================================================ -->
         <section id="tab-glossario" class="tab-panel" role="tabpanel">
           <div class="hero-banner">
             <div>
-              <h2>7. Glossário Econômico: 38 Termos Explicados sem Economês</h2>
+              <h2>8. Glossário Econômico: 46 Termos Explicados sem Economês</h2>
               <p>
-                Encontrou uma sigla estranha como <strong>DBGG</strong>, <strong>PTF</strong>, <strong>Shift-Share</strong> ou <strong>Índice de Kaitz</strong>? Busque abaixo ou filtre por categoria. Cada termo traz: o que significa, um exemplo real com números do Brasil e por que gera debate entre economistas.
+                Encontrou uma sigla estranha como <strong>DBGG</strong>, <strong>PTF</strong>, <strong>Copom</strong>, <strong>Princípio de Taylor</strong> ou <strong>Dominância Fiscal</strong>? Busque abaixo ou filtre por categoria. Cada termo traz: o que significa, um exemplo real com números do Brasil e por que gera debate entre economistas.
               </p>
             </div>
           </div>
 
           <div class="gloss-toolbar">
-            <input type="text" id="gloss-search" class="filter-input" style="min-width:290px" placeholder="Buscar termo ou palavra-chave (ex.: juros, dívida, PTF, Kaitz, poupança)..." />
+            <input type="text" id="gloss-search" class="filter-input" style="min-width:290px" placeholder="Buscar termo ou palavra-chave (ex.: juros, Copom, Taylor, dívida, PTF, Pix)..." />
             <div class="pill-group" id="gloss-cat-filters">
-              <button type="button" class="pill-btn active" data-cat="Todos">Todos (38)</button>
+              <button type="button" class="pill-btn active" data-cat="Todos">Todos (46)</button>
               <button type="button" class="pill-btn" data-cat="Fiscal & Dívida">Fiscal &amp; Dívida</button>
               <button type="button" class="pill-btn" data-cat="Juros & Moeda">Juros &amp; Moeda</button>
               <button type="button" class="pill-btn" data-cat="Crescimento & Indústria">Crescimento &amp; Indústria</button>
@@ -1086,12 +1289,12 @@
         </section>
 
         <!-- ================================================================
-             ABA 8 — METODOLOGIA, FONTES E LIMITAÇÕES
+             ABA 9 — METODOLOGIA, FONTES E LIMITAÇÕES
              ================================================================ -->
         <section id="tab-fontes" class="tab-panel" role="tabpanel">
           <div class="hero-banner">
             <div>
-              <h2>8. Metodologia, Fontes Oficiais e Honestidade Intelectual</h2>
+              <h2>9. Metodologia, Fontes Oficiais e Honestidade Intelectual</h2>
               <p>
                 <strong>Modelos econômicos não são bolas de cristal.</strong> São calculadoras transparentes que expõem as consequências lógicas de cada premissa — por isso este projeto mostra sempre duas escolas rivais e publica as críticas mais duras contra si mesmo.
               </p>
@@ -1187,6 +1390,7 @@
                 <button type="button" class="btn btn-sm" id="btn-dl-brasil">CSV Brasil (1989–2026*)</button>
                 <button type="button" class="btn btn-sm" id="btn-dl-e05">CSV 16 Países (Estudo 05)</button>
                 <button type="button" class="btn btn-sm" id="btn-dl-e06">CSV Produtividade &amp; SM (Estudo 06)</button>
+                <button type="button" class="btn btn-sm" id="btn-dl-e07">CSV Banco Central (Estudo 07)</button>
                 <button type="button" class="btn btn-sm" id="btn-dl-episodios">CSV 14 Austeridades</button>
                 <button type="button" class="btn btn-sm" id="btn-dl-tetos">CSV Contrafactuais 2016–2026</button>
               </div>
