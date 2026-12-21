@@ -1,0 +1,462 @@
+{
+  "resumo": {
+    "id": "946429-112",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/946429-112",
+    "data": "2026-12-16",
+    "dataHoraRegistro": "2026-12-16T22:33:28",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Rejeitada a Emenda de Plenário nº 1.",
+    "aprovacao": 0
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 946429,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/946429",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 294,
+        "ano": 2015,
+        "ementa": "Altera as Leis nos 8.212 e 8.213, ambas de 24 de julho de 1991, que dispõem sobre os Planos de Custeio e de Benefícios da Previdência Social, para incluir o ministro de confissão religiosa de matriz africana como segurado individual.",
+        "dataApresentacao": "2015-02-10T18:05"
+      }
+    ],
+    "id": "946429-112",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/946429-112",
+    "data": "2026-12-16",
+    "dataHoraRegistro": "2026-12-16T22:33:28",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+    "idEvento": 85774,
+    "descricao": "Rejeitada a Emenda de Plenário nº 1.",
+    "aprovacao": 0,
+    "descUltimaAberturaVotacao": "Votação do DTQ 1 (UNIÃO, PP, PSD, REPUBLICANOS, MDB, Federação PSDB CIDADANIA, PODE): Emenda de Plenário nº 1 (161, II).",
+    "dataHoraUltimaAberturaVotacao": "2026-12-16T22:33:06",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-12-16T22:30:56",
+      "descricao": "Parecer à Emenda de Plenário proferido pela Relatora Dep. Benedita da Silva (PT/RJ) pela:\r\n• Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, que conclui pela aprovação parcial da Emenda de Plenário nº 1, na forma da Subemenda Substitutiva adotada.\r\n• Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária da Emenda de Plenário nº 1 e da Subemenda Substitutiva adotada pela relatora da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa da Emenda de Plenário nº 1 e da Subemenda Substitutiva adotada pela relatora da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667049"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2667048,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667048",
+        "siglaTipo": "SSP",
+        "codTipo": 509,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "PROJETO DE LEI Nº 294, DE 2015\nApensados: PL nº 333/2015 e PL nº 4046/2025\nAltera as Leis nos 8.212 e 8.213, ambas de 24 de julho de 1991, que dispõem sobre os Planos de Custeio e de Benefícios da Previdência Social, para incluir o ministro de confissão religiosa de matriz africana como segurado individual.",
+        "dataApresentacao": "2026-12-16T22:30"
+      },
+      {
+        "id": 2667044,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667044",
+        "siglaTipo": "SBT",
+        "codTipo": 255,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "PROJETO DE LEI Nº 294, DE 2015- Apensados: PL nº 333/2015 e PL nº 4.046/2025- Altera as Leis nos 8.212 e 8.213, ambas de 24 de julho de 1991, que dispõem sobre os Planos de Custeio e de Benefícios da Previdência Social, para incluir o ministro de confissão religiosa de matriz africana como segurado individual.",
+        "dataApresentacao": "2026-12-16T22:27"
+      },
+      {
+        "id": 2666993,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666993",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 28,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 294/2015",
+        "dataApresentacao": "2026-12-16T20:07"
+      },
+      {
+        "id": 2666857,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666857",
+        "siglaTipo": "PRLE",
+        "codTipo": 1001,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "PROJETO DE LEI Nº 294, DE 2015\nApensados: PL nº 333/2015 e PL nº 4046/2025\nAltera as Leis nos 8.212 e 8.213, ambas de 24 de julho de 1991, que dispõem sobre os Planos de Custeio e de Benefícios da Previdência Social, para incluir o ministro de confissão religiosa de matriz africana como segurado individual.",
+        "dataApresentacao": "2026-12-16T18:29"
+      },
+      {
+        "id": 2666853,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666853",
+        "siglaTipo": "PRLE",
+        "codTipo": 1001,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "PROJETO DE LEI Nº 294, DE 2015\nApensados: PL nº 333/2015 e PL nº 4046/2025\nAltera as Leis nos 8.212 e 8.213, ambas de 24 de julho de 1991, que dispõem sobre os Planos de Custeio e de Benefícios da Previdência Social, para incluir o ministro de confissão religiosa de matriz africana como segurado individual.",
+        "dataApresentacao": "2026-12-16T18:12"
+      },
+      {
+        "id": 2666829,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666829",
+        "siglaTipo": "PRLE",
+        "codTipo": 1001,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "PROJETO DE LEI Nº 294, DE 2015\nApensados: PL nº 333/2015 e PL nº 4046/2025\nAltera as Leis nos 8.212 e 8.213, ambas de 24 de julho de 1991, que dispõem sobre os Planos de Custeio e de Benefícios da Previdência Social, para incluir o ministro de confissão religiosa de matriz africana como segurado individual.",
+        "dataApresentacao": "2026-12-16T18:05"
+      },
+      {
+        "id": 2666778,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666778",
+        "siglaTipo": "PRLE",
+        "codTipo": 1001,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "PROJETO DE LEI Nº 294, DE 2015\nApensados: PL nº 333/2015 e PL nº 4046/2025\nAltera as Leis nos 8.212 e 8.213, ambas de 24 de julho de 1991, que dispõem sobre os Planos de Custeio e de Benefícios da Previdência Social, para incluir o ministro de confissão religiosa de matriz africana como segurado individual",
+        "dataApresentacao": "2026-12-16T16:52"
+      },
+      {
+        "id": 2667049,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667049",
+        "siglaTipo": "PEP",
+        "codTipo": 442,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer à Emenda de Plenário proferido pela Relatora Dep. Benedita da Silva (PT/RJ) pela:\n• Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, que conclui pela aprovação parcial da Emenda de Plenário nº 1, na forma da Subemenda Substitutiva adotada.\n• Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária da Emenda de Plenário nº 1 e da Subemenda Substitutiva adotada pela relatora da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família.\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa da Emenda de Plenário nº 1 e da Subemenda Substitutiva adotada pela relatora da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família.",
+        "dataApresentacao": "2026-12-16T12:00"
+      },
+      {
+        "id": 2667045,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667045",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pela Relatora Dep. Benedita da Silva (PT/RJ) pela:\n• Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, que conclui pela aprovação dos Projetos de Lei nº 294, de 2015, e nº 333, de 2015, apensado, na forma do Substitutivo adotado; e pela rejeição do Projeto de Lei nº 4.046, de 2025, apensado.\n• Comissão de Finanças e Tributação, que conclui pela não implicação da matéria em aumento ou diminuição da receita ou da despesa públicas, não cabendo pronunciamento quanto à adequação financeira e orçamentária dos Projetos de Lei nº 294, de 2015, e nº 333, de 2015; e pela incompatibilidade e inadequação financeira e orçamentária do Projeto de Lei nº 4.046, de 2025, apensado.\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa dos Projetos de Lei nº 294, de 2015, nº 333, de 2015, e nº 4.046, de 2025, na forma do Substitutivo adotado pela relatora da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família.",
+        "dataApresentacao": "2026-12-16T12:00"
+      },
+      {
+        "id": 2666486,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666486",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 27,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 294/2015-Requerimento de Retirada de Matéria da Pauta - PL 294/2015",
+        "dataApresentacao": "2026-12-16T10:23"
+      },
+      {
+        "id": 2666484,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666484",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 26,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 294/2015",
+        "dataApresentacao": "2026-12-16T10:23"
+      },
+      {
+        "id": 2665791,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665791",
+        "siglaTipo": "PRLE",
+        "codTipo": 1001,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "PROJETO DE LEI Nº 294, DE 2015\nApensados: PL nº 333/2015 e PL nº 4046/2025\nAltera as Leis nos 8.212 e 8.213, ambas de 24 de julho de 1991, que dispõem sobre os Planos de Custeio e de Benefícios da Previdência Social, para incluir o ministro de confissão religiosa de matriz africana como segurado individual.",
+        "dataApresentacao": "2026-12-15T18:48"
+      },
+      {
+        "id": 2662210,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662210",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 25,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 294/2015-Requerimento de Retirada de Matéria da Pauta - PL 294/2015",
+        "dataApresentacao": "2026-12-04T09:41"
+      },
+      {
+        "id": 2662205,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662205",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 24,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 294/2015",
+        "dataApresentacao": "2026-12-04T09:41"
+      },
+      {
+        "id": 2662127,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662127",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 23,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 294/2015-Requerimento de Retirada de Matéria da Pauta - PL 294/2015",
+        "dataApresentacao": "2026-12-03T17:18"
+      },
+      {
+        "id": 2662126,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662126",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 22,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 294/2015",
+        "dataApresentacao": "2026-12-03T17:18"
+      },
+      {
+        "id": 2661628,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661628",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 21,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 294/2015-Requerimento de Retirada de Matéria da Pauta - PL 294/2015",
+        "dataApresentacao": "2026-12-02T18:39"
+      },
+      {
+        "id": 2661625,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661625",
+        "siglaTipo": "RPD",
+        "codTipo": 1043,
+        "numero": 20,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Votação Matéria Urgente - PL 294/2015-Requerimento de Adiamento da Votação Matéria Urgente - PL 294/2015",
+        "dataApresentacao": "2026-12-02T18:39"
+      },
+      {
+        "id": 2661623,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661623",
+        "siglaTipo": "RPD",
+        "codTipo": 1041,
+        "numero": 19,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão Matéria Urgente - PL 294/2015-Requerimento de Adiamento da Discussão Matéria Urgente - PL 294/2015",
+        "dataApresentacao": "2026-12-02T18:39"
+      },
+      {
+        "id": 2661622,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661622",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 18,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal - PL 294/2015",
+        "dataApresentacao": "2026-12-02T18:39"
+      },
+      {
+        "id": 2661621,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661621",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 17,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 294/2015",
+        "dataApresentacao": "2026-12-02T18:39"
+      },
+      {
+        "id": 2661620,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661620",
+        "siglaTipo": "RPD",
+        "codTipo": 467,
+        "numero": 16,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação Matéria Urgente - PL 294/2015",
+        "dataApresentacao": "2026-12-02T18:39"
+      },
+      {
+        "id": 2661619,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661619",
+        "siglaTipo": "RPD",
+        "codTipo": 892,
+        "numero": 15,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - PL 294/2015",
+        "dataApresentacao": "2026-12-02T18:39"
+      },
+      {
+        "id": 2661572,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661572",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 14,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 294/2015-Destaque de Emenda",
+        "dataApresentacao": "2026-12-02T18:16"
+      },
+      {
+        "id": 2661565,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661565",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 13,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 294/2015",
+        "dataApresentacao": "2026-12-02T18:16"
+      },
+      {
+        "id": 2661564,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661564",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Destaque de Emenda",
+        "dataApresentacao": "2026-12-02T18:16"
+      },
+      {
+        "id": 2661501,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661501",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 12,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 294/2015-Requerimento de Retirada de Matéria da Pauta - PL 294/2015",
+        "dataApresentacao": "2026-12-02T17:52"
+      },
+      {
+        "id": 2661499,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661499",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 11,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 294/2015",
+        "dataApresentacao": "2026-12-02T17:52"
+      },
+      {
+        "id": 2659988,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659988",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 10,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 294/2015-Requerimento de Retirada de Matéria da Pauta - PL 294/2015",
+        "dataApresentacao": "2026-11-25T16:10"
+      },
+      {
+        "id": 2659986,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659986",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 9,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 294/2015",
+        "dataApresentacao": "2026-11-25T16:10"
+      },
+      {
+        "id": 2659254,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659254",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 294/2015-Requerimento de Retirada de Matéria da Pauta - PL 294/2015",
+        "dataApresentacao": "2026-11-24T15:30"
+      },
+      {
+        "id": 2659253,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659253",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 294/2015",
+        "dataApresentacao": "2026-11-24T15:30"
+      },
+      {
+        "id": 2659047,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659047",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "EMENDA DE PLENÁRIO",
+        "dataApresentacao": "2026-11-23T21:03"
+      },
+      {
+        "id": 2659041,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659041",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 294/2015-Requerimento de Retirada de Matéria da Pauta - PL 294/2015",
+        "dataApresentacao": "2026-11-23T21:03"
+      },
+      {
+        "id": 2659039,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659039",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 294/2015",
+        "dataApresentacao": "2026-11-23T21:03"
+      },
+      {
+        "id": 2659046,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659046",
+        "siglaTipo": "RPD",
+        "codTipo": 1043,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Votação Matéria Urgente - PL 294/2015-Requerimento de Adiamento da Votação Matéria Urgente",
+        "dataApresentacao": "2026-11-23T21:02"
+      },
+      {
+        "id": 2659043,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659043",
+        "siglaTipo": "RPD",
+        "codTipo": 467,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação Matéria Urgente",
+        "dataApresentacao": "2026-11-23T21:02"
+      },
+      {
+        "id": 2659037,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659037",
+        "siglaTipo": "RPD",
+        "codTipo": 1041,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão Matéria Urgente - PL 294/2015-Requerimento de Adiamento da Discussão Matéria Urgente",
+        "dataApresentacao": "2026-11-23T21:02"
+      },
+      {
+        "id": 2659035,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2659035",
+        "siglaTipo": "RPD",
+        "codTipo": 892,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente",
+        "dataApresentacao": "2026-11-23T21:02"
+      },
+      {
+        "id": 2658917,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2658917",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "PROJETO DE LEI Nº 294, DE 2015- Apensados: PL nº 333/2015 e PL nº 4.046/2025- Altera as Leis nos 8.212 e 8.213, ambas de 24 de julho de 1991, que dispõem sobre os Planos de Custeio e de Benefícios da Previdência Social, para incluir o ministro de confissão religiosa de matriz africana como segurado individual.",
+        "dataApresentacao": "2026-11-23T18:15"
+      },
+      {
+        "id": 2654310,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2654310",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 4467,
+        "ano": 2026,
+        "ementa": "Com base no art. 155 do Regimento Interno, requeremos regime de urgência para a apreciação do PL 294/2015.",
+        "dataApresentacao": "2026-11-16T19:43"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

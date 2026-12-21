@@ -1,0 +1,242 @@
+{
+  "resumo": {
+    "id": "2457270-52",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2457270-52",
+    "data": "2026-12-16",
+    "dataHoraRegistro": "2026-12-17T00:34:47",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Mantido o texto.",
+    "aprovacao": null
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2457270,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2457270",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 3485,
+        "ano": 2024,
+        "ementa": "Cria e regulamenta a profissão de Brigadista Florestal.",
+        "dataApresentacao": "2024-09-09T17:53"
+      }
+    ],
+    "id": "2457270-52",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2457270-52",
+    "data": "2026-12-16",
+    "dataHoraRegistro": "2026-12-17T00:34:47",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+    "idEvento": 85774,
+    "descricao": "Mantido o texto.",
+    "aprovacao": null,
+    "descUltimaAberturaVotacao": "Votação do DTQ 2 (PL): Destaque para Votação em Separado do art. 12, apresentado ao PL 3485/2024 (161, I).",
+    "dataHoraUltimaAberturaVotacao": "2026-12-17T00:34:40",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-12-17T00:27:45",
+      "descricao": "Parecer à Emenda de Plenário proferido pelo Relator Dep. Airton Faleiro (PT/PA) pela:\r\n• Comissão de Trabalho, que conclui pela rejeição da Emenda de Plenário nº 1.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa da Emenda de Plenário nº 1.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667071"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2667070,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667070",
+        "siglaTipo": "SBT",
+        "codTipo": 255,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Dispõe sobre a criação, a regulamentação e a valorização da profissão de Brigadista Florestal e dá outras providências.",
+        "dataApresentacao": "2026-12-17T00:18"
+      },
+      {
+        "id": 2667066,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667066",
+        "siglaTipo": "PRLE",
+        "codTipo": 1001,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Cria e regulamenta a profissão de Brigadista Florestal.",
+        "dataApresentacao": "2026-12-16T23:34"
+      },
+      {
+        "id": 2667054,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667054",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Dispõe sobre a criação, a regulamentação e a valorização da profissão de Brigadista Florestal e dá outras providências.",
+        "dataApresentacao": "2026-12-16T22:41"
+      },
+      {
+        "id": 2666946,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666946",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 3485/2024",
+        "dataApresentacao": "2026-12-16T19:46"
+      },
+      {
+        "id": 2666947,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666947",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 3485/2024-Destaque para Votação em Separado - PL 3485/2024",
+        "dataApresentacao": "2026-12-16T19:46"
+      },
+      {
+        "id": 2666864,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666864",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 3485/2024",
+        "dataApresentacao": "2026-12-16T18:33"
+      },
+      {
+        "id": 2666865,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666865",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 3485/2024-Destaque para Votação em Separado - PL 3485/2024",
+        "dataApresentacao": "2026-12-16T18:33"
+      },
+      {
+        "id": 2666800,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666800",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Dispõe sobre a criação, a regulamentação e a valorização da profissão de Brigadista Florestal e dá outras providências.",
+        "dataApresentacao": "2026-12-16T17:13"
+      },
+      {
+        "id": 2666784,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666784",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 3485/2024",
+        "dataApresentacao": "2026-12-16T16:56"
+      },
+      {
+        "id": 2666785,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666785",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 3485/2024",
+        "dataApresentacao": "2026-12-16T16:56"
+      },
+      {
+        "id": 2666787,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666787",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 3485/2024-Destaque para Votação em Separado - PL 3485/2024",
+        "dataApresentacao": "2026-12-16T16:56"
+      },
+      {
+        "id": 2666789,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666789",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 3485/2024-Destaque para Votação em Separado - PL 3485/2024",
+        "dataApresentacao": "2026-12-16T16:56"
+      },
+      {
+        "id": 2666718,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666718",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Dispõe sobre a criação, a regulamentação e a valorização da profissão de Brigadista Florestal e dá outras providências.",
+        "dataApresentacao": "2026-12-16T15:50"
+      },
+      {
+        "id": 2667069,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667069",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pelo Relator Dep. Airton Faleiro (PT/PA) pela: • Comissão de Trabalho, que conclui pela aprovação do Projeto de Lei nº 3.485, de 2024, e do apensado Projeto de Lei nº 3.621, de 2024, na forma do Substitutivo adotado. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.485, de 2024, do apensado Projeto de Lei nº 3.621, de 2024, e do Substitutivo adotado pelo relator da Comissão de Trabalho.",
+        "dataApresentacao": "2026-12-16T12:00"
+      },
+      {
+        "id": 2667071,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667071",
+        "siglaTipo": "PEP",
+        "codTipo": 442,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer à Emenda de Plenário proferido pelo Relator Dep. Airton Faleiro (PT/PA) pela:\n• Comissão de Trabalho, que conclui pela rejeição da Emenda de Plenário nº 1.\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa da Emenda de Plenário nº 1.",
+        "dataApresentacao": "2026-12-16T12:00"
+      },
+      {
+        "id": 2665801,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665801",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Dispõe sobre a criação, a regulamentação e a valorização da profissão de Brigadista Florestal.",
+        "dataApresentacao": "2026-12-15T19:16"
+      },
+      {
+        "id": 2664023,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664023",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Dispõe sobre a criação, a regulamentação e a valorização da profissão de Brigadista Florestal.",
+        "dataApresentacao": "2026-12-09T18:11"
+      },
+      {
+        "id": 2661968,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661968",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 4618,
+        "ano": 2026,
+        "ementa": "REQUER a tramitação, em regime de urgência, do Projeto de Lei nº 3.485/2024, que “Cria e regulamenta a profissão de Brigadista Florestal”.",
+        "dataApresentacao": "2026-12-03T13:55"
+      },
+      {
+        "id": 2591080,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2591080",
+        "siglaTipo": "REQ",
+        "codTipo": 313,
+        "numero": 5280,
+        "ano": 2025,
+        "ementa": "Inclusão de Coautoria - Projeto de Lei nº 3485/2024, que “Cria e regulamenta a profissão de Brigadista Florestal”",
+        "dataApresentacao": "2025-12-02T18:52"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

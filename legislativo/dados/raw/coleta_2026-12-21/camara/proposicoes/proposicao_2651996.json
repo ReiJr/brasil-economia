@@ -1,0 +1,41 @@
+{
+  "proposicao": {
+    "id": 2651996,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651996",
+    "siglaTipo": "REQ",
+    "codTipo": 392,
+    "numero": 4417,
+    "ano": 2026,
+    "ementa": "Requerimento de Urgência ao PL nº 2.561/2024, que “Altera a Lei nº 13.019, de 31 de julho de 2014, para dispor sobre as hipóteses de dispensa de chamamento público para a celebração de parcerias com as organizações da sociedade civil”.",
+    "dataApresentacao": "2026-11-10T12:16",
+    "uriOrgaoNumerador": null,
+    "statusProposicao": {
+      "dataHora": "2026-11-10T13:55",
+      "sequencia": 7,
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriUltimoRelator": null,
+      "regime": ".",
+      "descricaoTramitacao": "Aprovação de Proposição (Plenário)",
+      "codTipoTramitacao": "1235",
+      "descricaoSituacao": "Pronta para Pauta",
+      "codSituacao": 924,
+      "despacho": "Aprovado o Requerimento de Urgência (Art. 155 do RICD).",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Indefinida"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651996/autores",
+    "descricaoTipo": "Requerimento de Urgência (Art. 155 do RICD)",
+    "ementaDetalhada": null,
+    "keywords": null,
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3192423",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": []
+}

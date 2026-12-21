@@ -1,0 +1,17 @@
+.git
+.github
+.env
+.vscode
+node_modules
+__pycache__
+dados/raw
+transparencia/dados/raw
+legislativo/dados/raw
+estudos
+bibliografia
+modelos
+agentes
+saidas/artigos
+saidas/radar_emendas/video
+*.log
+*.zip

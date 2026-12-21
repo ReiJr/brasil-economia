@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2631311,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2631311",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 3024,
+    "ano": 2026,
+    "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
+    "dataApresentacao": "2026-06-10T15:11",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+    "statusProposicao": {
+      "dataHora": "2026-12-17T00:00",
+      "sequencia": 63,
+      "siglaOrgao": "CCP",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/186",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/141531",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Publicação de Proposição",
+      "codTipoTramitacao": "604",
+      "descricaoSituacao": "Aguardando Deliberação",
+      "codSituacao": 903,
+      "despacho": "Encaminhada à publicação. Parecer Proferido em Plenário, Emendas de Plenário e Parecer às Emendas de Plenário Publicados em avulso e no DCD de 17/12/2026, Letra A.",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2631311/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": null,
+    "keywords": "Alteração, Lei dos Registros Públicos (1973), regulamentação, representação, ambiente virtual, direitos, imóvel, anterioridade, registro, averbação, matrícula, registro de imóvel, Sistema de Registro Eletrônico de Imóveis (SREI), diretrizes.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3144391",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Administração Pública",
+    "Cidades e Desenvolvimento Urbano",
+    "Direito Civil e Processual Civil"
+  ]
+}

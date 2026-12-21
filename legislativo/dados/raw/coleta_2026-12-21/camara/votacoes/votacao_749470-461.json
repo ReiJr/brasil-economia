@@ -1,0 +1,1142 @@
+{
+  "resumo": {
+    "id": "749470-461",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/749470-461",
+    "data": "2026-12-16",
+    "dataHoraRegistro": "2026-12-16T23:50:27",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 8.085, de 2014, adotada pelo relator da Comissão Especial, ressalvados os destaques.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 749470,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/749470",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 8085,
+        "ano": 2014,
+        "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores.",
+        "dataApresentacao": "2014-11-12T10:59"
+      }
+    ],
+    "id": "749470-461",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/749470-461",
+    "data": "2026-12-16",
+    "dataHoraRegistro": "2026-12-16T23:50:27",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+    "idEvento": 85774,
+    "descricao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 8.085, de 2014, adotada pelo relator da Comissão Especial, ressalvados os destaques.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-12-16T23:50:11",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-12-16T23:20:22",
+      "descricao": "Parecer às Emendas de Plenário proferido pelo Relator Dep. Aureo Ribeiro (SOLIDARI/RJ) pela:\r\n• Comissão Especial, que conclui pela adequação financeira e orçamentária, constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário com apoiamento regimental; e, no mérito, pela aprovação das Emendas nºs 2, 3, 5, 10, 11 e 12, na forma da Subemenda Substitutiva adotada, e pela rejeição das demais.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667063"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2667064,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667064",
+        "siglaTipo": "SSP",
+        "codTipo": 509,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores.",
+        "dataApresentacao": "2026-12-16T23:20"
+      },
+      {
+        "id": 2667062,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667062",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 47,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 8085/2014-Destaque para Votação em Separado - PL 8085/2014",
+        "dataApresentacao": "2026-12-16T23:17"
+      },
+      {
+        "id": 2667061,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667061",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 10,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 8085/2014",
+        "dataApresentacao": "2026-12-16T23:17"
+      },
+      {
+        "id": 2666893,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666893",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 46,
+        "ano": 0,
+        "ementa": "Requerimento para Retirada de Tramitação de RPD/DTQ - PL 8085/2014",
+        "dataApresentacao": "2026-12-16T19:06"
+      },
+      {
+        "id": 2666861,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666861",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 45,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 8085/2014",
+        "dataApresentacao": "2026-12-16T18:31"
+      },
+      {
+        "id": 2666854,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666854",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 44,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 8085/2014",
+        "dataApresentacao": "2026-12-16T18:22"
+      },
+      {
+        "id": 2666846,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666846",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 43,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 8085/2014-Destaque para Votação em Separado - PL 8085/2014",
+        "dataApresentacao": "2026-12-16T18:12"
+      },
+      {
+        "id": 2666845,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666845",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 9,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 8085/2014",
+        "dataApresentacao": "2026-12-16T18:12"
+      },
+      {
+        "id": 2666837,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666837",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 8085/2014",
+        "dataApresentacao": "2026-12-16T18:08"
+      },
+      {
+        "id": 2666838,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666838",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 42,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 8085/2014-Destaque de Emenda - PL 8085/2014",
+        "dataApresentacao": "2026-12-16T18:08"
+      },
+      {
+        "id": 2666833,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666833",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 8085/2014",
+        "dataApresentacao": "2026-12-16T18:08"
+      },
+      {
+        "id": 2666835,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666835",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 41,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 8085/2014-Destaque de Emenda - PL 8085/2014",
+        "dataApresentacao": "2026-12-16T18:08"
+      },
+      {
+        "id": 2666805,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666805",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 40,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 8085/2014-Destaque de Emenda - PL 8085/2014",
+        "dataApresentacao": "2026-12-16T17:18"
+      },
+      {
+        "id": 2666804,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666804",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 8085/2014",
+        "dataApresentacao": "2026-12-16T17:18"
+      },
+      {
+        "id": 2666783,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666783",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 39,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 8085/2014-Destaque de Emenda - PL 8085/2014",
+        "dataApresentacao": "2026-12-16T16:55"
+      },
+      {
+        "id": 2666782,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666782",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 8085/2014",
+        "dataApresentacao": "2026-12-16T16:55"
+      },
+      {
+        "id": 2666716,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666716",
+        "siglaTipo": "PRLE",
+        "codTipo": 1001,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores.",
+        "dataApresentacao": "2026-12-16T15:41"
+      },
+      {
+        "id": 2666715,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666715",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 38,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 8085/2014",
+        "dataApresentacao": "2026-12-16T15:40"
+      },
+      {
+        "id": 2666706,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666706",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 37,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 8085/2014-Destaque para Votação em Separado - PL 8085/2014",
+        "dataApresentacao": "2026-12-16T15:15"
+      },
+      {
+        "id": 2666704,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666704",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 8085/2014",
+        "dataApresentacao": "2026-12-16T15:15"
+      },
+      {
+        "id": 2666698,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666698",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 36,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 8085/2014-Requerimento de Retirada de Matéria da Pauta - PL 8085/2014",
+        "dataApresentacao": "2026-12-16T15:03"
+      },
+      {
+        "id": 2666696,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666696",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 35,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 8085/2014",
+        "dataApresentacao": "2026-12-16T15:03"
+      },
+      {
+        "id": 2666636,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666636",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 34,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 8085/2014-Destaque para Votação em Separado - PL 8085/2014",
+        "dataApresentacao": "2026-12-16T13:05"
+      },
+      {
+        "id": 2666635,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666635",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 8085/2014",
+        "dataApresentacao": "2026-12-16T13:05"
+      },
+      {
+        "id": 2666612,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666612",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 33,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 8085/2014-Requerimento de Retirada de Matéria da Pauta - PL 8085/2014",
+        "dataApresentacao": "2026-12-16T12:20"
+      },
+      {
+        "id": 2666609,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666609",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 32,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 8085/2014",
+        "dataApresentacao": "2026-12-16T12:20"
+      },
+      {
+        "id": 2667063,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667063",
+        "siglaTipo": "PEP",
+        "codTipo": 442,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer às Emendas de Plenário proferido pelo Relator Dep. Aureo Ribeiro (SOLIDARI/RJ) pela: • Comissão Especial, que conclui pela adequação financeira e orçamentária, constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário com apoiamento regimental; e, no mérito, pela aprovação das Emendas nºs 2, 3, 5, 10, 11 e 12, na forma da Subemenda Substitutiva adotada, e pela rejeição das demais.",
+        "dataApresentacao": "2026-12-16T12:00"
+      },
+      {
+        "id": 2666437,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666437",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 13,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores.",
+        "dataApresentacao": "2026-12-16T10:16"
+      },
+      {
+        "id": 2666443,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666443",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 14,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores.",
+        "dataApresentacao": "2026-12-16T10:16"
+      },
+      {
+        "id": 2666474,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666474",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 16,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores.",
+        "dataApresentacao": "2026-12-16T10:16"
+      },
+      {
+        "id": 2666448,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666448",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 15,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores.",
+        "dataApresentacao": "2026-12-16T10:16"
+      },
+      {
+        "id": 2666487,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666487",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 30,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 8085/2014",
+        "dataApresentacao": "2026-12-16T10:14"
+      },
+      {
+        "id": 2666489,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666489",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 31,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 8085/2014-Requerimento de Retirada de Matéria da Pauta - PL 8085/2014",
+        "dataApresentacao": "2026-12-16T10:14"
+      },
+      {
+        "id": 2665829,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665829",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 12,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 9.503, de 1997, que institui o\nCódigo de Trânsito Brasileiro, e a Lei nº 12.302,\nde 2010, que regulamenta o exercício da\nprofissão de Instrutor de Trânsito, e cria o\nPrograma Emergencial de Apoio Financeiro às\nAutoescolas.",
+        "dataApresentacao": "2026-12-15T19:49"
+      },
+      {
+        "id": 2665816,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665816",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 11,
+        "ano": 0,
+        "ementa": "O CONTRAN regulamentará o credenciamento para prestação de serviço pelas Escolas de Trânsito, pelo Serviço Nacional de Aprendizagem do Transporte – SENAT e por outras entidades destinadas à formação de condutores, bem como as exigências necessárias para o exercício das atividades de instrutor e examinador.” (NR)",
+        "dataApresentacao": "2026-12-15T19:37"
+      },
+      {
+        "id": 2665756,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665756",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 10,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores.",
+        "dataApresentacao": "2026-12-15T18:32"
+      },
+      {
+        "id": 2665639,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665639",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 29,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 8085/2014",
+        "dataApresentacao": "2026-12-15T16:28"
+      },
+      {
+        "id": 2665600,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665600",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 9,
+        "ano": 0,
+        "ementa": "Altera Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores.",
+        "dataApresentacao": "2026-12-15T15:23"
+      },
+      {
+        "id": 2665593,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665593",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Acrescentem-se os §§ 3º e 4º ao art. 156-A e o § 4º ao art. 156-B da Lei nº 9.503, de 23 de setembro de 1997, na forma do art. 2º do Substitutivo adotado pela Comissão Especial.",
+        "dataApresentacao": "2026-12-15T15:06"
+      },
+      {
+        "id": 2665582,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665582",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 9.503, de 1997, que institui o Código de Trânsito Brasileiro, e a Lei nº 12.302, de 2010, que regulamenta o exercício da profissão de Instrutor de Trânsito, e cria o Programa Emergencial de Apoio Financeiro às Autoescolas.",
+        "dataApresentacao": "2026-12-15T14:34"
+      },
+      {
+        "id": 2665581,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665581",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 9.503, de 1997, que institui o Código de Trânsito Brasileiro, e a Lei nº 12.302, de 2010, que regulamenta o exercício da profissão de Instrutor de Trânsito, e cria o Programa Emergencial de Apoio Financeiro às Autoescolas.",
+        "dataApresentacao": "2026-12-15T14:31"
+      },
+      {
+        "id": 2665515,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665515",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 28,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 8085/2014-Requerimento de Retirada de Matéria da Pauta - PL 8085/2014",
+        "dataApresentacao": "2026-12-15T13:59"
+      },
+      {
+        "id": 2665512,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665512",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 27,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 8085/2014",
+        "dataApresentacao": "2026-12-15T13:59"
+      },
+      {
+        "id": 2665494,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665494",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 26,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 8085/2014-Requerimento de Retirada de Matéria da Pauta - PL 8085/2014",
+        "dataApresentacao": "2026-12-15T13:52"
+      },
+      {
+        "id": 2665493,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665493",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 25,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 8085/2014",
+        "dataApresentacao": "2026-12-15T13:52"
+      },
+      {
+        "id": 2665484,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665484",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 24,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 8085/2014-Destaque de Emenda - PL 8085/2014",
+        "dataApresentacao": "2026-12-15T13:33"
+      },
+      {
+        "id": 2665483,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665483",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 8085/2014",
+        "dataApresentacao": "2026-12-15T13:33"
+      },
+      {
+        "id": 2665472,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665472",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores.",
+        "dataApresentacao": "2026-12-15T13:24"
+      },
+      {
+        "id": 2665463,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665463",
+        "siglaTipo": "RPD",
+        "codTipo": 1056,
+        "numero": 23,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Preferência - PL 8085/2014-Destaque de Preferência - PL 8085/2014",
+        "dataApresentacao": "2026-12-15T13:09"
+      },
+      {
+        "id": 2665462,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665462",
+        "siglaTipo": "DTQ",
+        "codTipo": 1012,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Destaque de Preferência - PL 8085/2014",
+        "dataApresentacao": "2026-12-15T13:09"
+      },
+      {
+        "id": 2665460,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665460",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores.",
+        "dataApresentacao": "2026-12-15T12:56"
+      },
+      {
+        "id": 2665459,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665459",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores.",
+        "dataApresentacao": "2026-12-15T12:56"
+      },
+      {
+        "id": 2665454,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665454",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 22,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal - PL 8085/2014",
+        "dataApresentacao": "2026-12-15T12:53"
+      },
+      {
+        "id": 2665453,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665453",
+        "siglaTipo": "RPD",
+        "codTipo": 1043,
+        "numero": 21,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Votação Matéria Urgente - PL 8085/2014-Requerimento de Adiamento da Votação Matéria Urgente - PL 8085/2014",
+        "dataApresentacao": "2026-12-15T12:53"
+      },
+      {
+        "id": 2665452,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665452",
+        "siglaTipo": "RPD",
+        "codTipo": 467,
+        "numero": 20,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação Matéria Urgente - PL 8085/2014",
+        "dataApresentacao": "2026-12-15T12:53"
+      },
+      {
+        "id": 2665451,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665451",
+        "siglaTipo": "RPD",
+        "codTipo": 1041,
+        "numero": 19,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão Matéria Urgente - PL 8085/2014-Requerimento de Adiamento da Discussão Matéria Urgente - PL 8085/2014",
+        "dataApresentacao": "2026-12-15T12:53"
+      },
+      {
+        "id": 2665450,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665450",
+        "siglaTipo": "RPD",
+        "codTipo": 892,
+        "numero": 18,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - PL 8085/2014",
+        "dataApresentacao": "2026-12-15T12:53"
+      },
+      {
+        "id": 2665449,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665449",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 17,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 8085/2014-Requerimento de Retirada de Matéria da Pauta - PL 8085/2014",
+        "dataApresentacao": "2026-12-15T12:53"
+      },
+      {
+        "id": 2665448,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665448",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 16,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 8085/2014",
+        "dataApresentacao": "2026-12-15T12:53"
+      },
+      {
+        "id": 2665430,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665430",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores.",
+        "dataApresentacao": "2026-12-15T12:24"
+      },
+      {
+        "id": 2665429,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665429",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores.",
+        "dataApresentacao": "2026-12-15T12:15"
+      },
+      {
+        "id": 2615735,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2615735",
+        "siglaTipo": "REQ",
+        "codTipo": 304,
+        "numero": 2058,
+        "ano": 2026,
+        "ementa": "Requer a apensação de proposições que tratam de alterações na Lei nº 9.503, de 23 de setembro de 1997, Código de Trânsito Brasileiro, ao PL nº 8.085/2014, por versarem sobre matérias correlatas.",
+        "dataApresentacao": "2026-04-14T11:37"
+      },
+      {
+        "id": 2605860,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2605860",
+        "siglaTipo": "REQ",
+        "codTipo": 305,
+        "numero": 1214,
+        "ano": 2026,
+        "ementa": "Requer a desapensação do Projeto de Lei nº 7.299 de 2017, do Projeto de Lei nº 8.085 de 2014.",
+        "dataApresentacao": "2026-03-03T10:18"
+      },
+      {
+        "id": 2605692,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2605692",
+        "siglaTipo": "REQ",
+        "codTipo": 305,
+        "numero": 1207,
+        "ano": 2026,
+        "ementa": "Requeiro a Vossa Excelência, com base no artigo 142 do Regimento Interno da Câmara dos Deputados, que os Projetos de Lei nº 4.173 de 2015, 4.058 de 2012, 1.499 de 2015, 8.589 de 2017, 2.226 de 2019 e 3.516 de 2019 sejam desapensados da proposição principal, qual seja, o PL 8.085 de 2014.",
+        "dataApresentacao": "2026-03-02T18:18"
+      },
+      {
+        "id": 2551318,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2551318",
+        "siglaTipo": "REQ",
+        "codTipo": 305,
+        "numero": 3430,
+        "ano": 2025,
+        "ementa": "Requer a desapensação do Projeto de Lei nº 920/2015, apensado ao Projeto de Lei nº 8085/2014.",
+        "dataApresentacao": "2025-08-22T11:06"
+      },
+      {
+        "id": 2435818,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2435818",
+        "siglaTipo": "REQ",
+        "codTipo": 305,
+        "numero": 1753,
+        "ano": 2024,
+        "ementa": "Requer a desapensação do Projeto de Lei n°  920/2015, juntamente com sua árvore de apensados, do Projeto de Lei nº 608/2015, por se tratar de matéria distinta, para que passe a tramitar de forma independente.",
+        "dataApresentacao": "2024-05-22T16:33"
+      },
+      {
+        "id": 2409669,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2409669",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 15,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal-Requerimento de Retirada de Matéria da Pauta - PL 8085/2014",
+        "dataApresentacao": "2023-12-05T18:30"
+      },
+      {
+        "id": 2409668,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2409668",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 14,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 8085/2014",
+        "dataApresentacao": "2023-12-05T18:30"
+      },
+      {
+        "id": 2409354,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2409354",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 13,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal-Requerimento de Retirada de Matéria da Pauta - PL 8085/2014",
+        "dataApresentacao": "2023-12-05T14:07"
+      },
+      {
+        "id": 2409345,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2409345",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 12,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 8085/2014",
+        "dataApresentacao": "2023-12-05T14:07"
+      },
+      {
+        "id": 2409264,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2409264",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 11,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal-Requerimento de Retirada de Matéria da Pauta - PL 8085/2014",
+        "dataApresentacao": "2023-12-05T13:32"
+      },
+      {
+        "id": 2409261,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2409261",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 10,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal - PL 8085/2014",
+        "dataApresentacao": "2023-12-05T13:32"
+      },
+      {
+        "id": 2409256,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2409256",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 9,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 8085/2014",
+        "dataApresentacao": "2023-12-05T13:32"
+      },
+      {
+        "id": 2409050,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2409050",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal-Requerimento de Retirada de Matéria da Pauta - PL 8085/2014",
+        "dataApresentacao": "2023-12-04T15:51"
+      },
+      {
+        "id": 2409049,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2409049",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 8085/2014",
+        "dataApresentacao": "2023-12-04T15:51"
+      },
+      {
+        "id": 2408202,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2408202",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal-Requerimento de Adiamento da Discussão Matéria Urgente - PL 8085/2014",
+        "dataApresentacao": "2023-11-29T16:52"
+      },
+      {
+        "id": 2408199,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2408199",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal-Requerimento de Retirada de Matéria da Pauta - PL 8085/2014",
+        "dataApresentacao": "2023-11-29T16:52"
+      },
+      {
+        "id": 2408198,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2408198",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal-Requerimento de Adiamento da Votação Matéria Urgente - PL 8085/2014",
+        "dataApresentacao": "2023-11-29T16:52"
+      },
+      {
+        "id": 2408196,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2408196",
+        "siglaTipo": "RPD",
+        "codTipo": 467,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação Matéria Urgente - PL 8085/2014",
+        "dataApresentacao": "2023-11-29T16:52"
+      },
+      {
+        "id": 2408195,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2408195",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 8085/2014",
+        "dataApresentacao": "2023-11-29T16:52"
+      },
+      {
+        "id": 2408194,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2408194",
+        "siglaTipo": "RPD",
+        "codTipo": 892,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - PL 8085/2014",
+        "dataApresentacao": "2023-11-29T16:52"
+      },
+      {
+        "id": 2373027,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2373027",
+        "siglaTipo": "REQ",
+        "codTipo": 305,
+        "numero": 2221,
+        "ano": 2023,
+        "ementa": "Requer a desapensação do Projeto de Lei nº 2789, de 2023 que tramita conjuntamente com o Projeto de Lei nº 920 de 2015 na árvore de apensados do Projeto de Lei nº 8085 de 2014, que altera o Código de Trânsito Brasileiro.",
+        "dataApresentacao": "2023-07-06T19:45"
+      },
+      {
+        "id": 2307978,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2307978",
+        "siglaTipo": "REQ",
+        "codTipo": 305,
+        "numero": 2429,
+        "ano": 2021,
+        "ementa": "Requer que os Projetos de Lei nº 4.013, de 2015, e nº 4.929, de 2020, sejam desapensados do Projeto de Lei nº 8.085, de 2014.",
+        "dataApresentacao": "2021-11-22T10:49"
+      },
+      {
+        "id": 2266417,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2266417",
+        "siglaTipo": "REQ",
+        "codTipo": 305,
+        "numero": 2889,
+        "ano": 2020,
+        "ementa": "Requer a desapensação do Projeto de Lei nº 10.155 de 2018 que tramita conjuntamente ao Projeto de Lei nº 2.869 de 2015 e demais apensos no bloco de apensados ao PL 8.085 de 2014.",
+        "dataApresentacao": "2020-12-09T11:11"
+      },
+      {
+        "id": 2238360,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2238360",
+        "siglaTipo": "REQ",
+        "codTipo": 521,
+        "numero": 344,
+        "ano": 2020,
+        "ementa": "Requer a constituição de Comissão Especial para analisar o Projeto de Lei nº 8.085, de 2014, e seus apensos.",
+        "dataApresentacao": "2020-03-04T14:52"
+      },
+      {
+        "id": 2220123,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2220123",
+        "siglaTipo": "REQ",
+        "codTipo": 308,
+        "numero": 2388,
+        "ano": 2019,
+        "ementa": "Requer a revisão de despacho de tramitação conjunta do PL nº 8.085, de 2014, e seus apensados, para desapensação do PL nº 3.053, de 2019.",
+        "dataApresentacao": "2019-09-12T11:37"
+      },
+      {
+        "id": 2208500,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2208500",
+        "siglaTipo": "REQ",
+        "codTipo": 305,
+        "numero": 1776,
+        "ano": 2019,
+        "ementa": "Requer a revisão dos despachos de tramitação conjunta do bloco formado pelo PL 8085/2014, e seus apensados, para desapensação do PL 2837/2016 de minha autoria",
+        "dataApresentacao": "2019-06-18T14:18"
+      },
+      {
+        "id": 2197771,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2197771",
+        "siglaTipo": "REQ",
+        "codTipo": 305,
+        "numero": 1171,
+        "ano": 2019,
+        "ementa": "Requer a revisão dos despachos de tramitação conjunta do bloco formado pelo PL 8.085/2014, e seus apensados, para desapensação do PL 8.917/2017 de minha autoria.",
+        "dataApresentacao": "2019-04-11T11:01"
+      },
+      {
+        "id": 2137823,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2137823",
+        "siglaTipo": "REQ",
+        "codTipo": 305,
+        "numero": 6469,
+        "ano": 2017,
+        "ementa": "Requer a desapensação do projeto de lei nº 5.576, de 2016, do projeto de lei nº 8.085, de 2014 e, por consequência, do conjunto de projetos sob a responsabilidade de análise desta Comissão Especial",
+        "dataApresentacao": "2017-05-17T14:53"
+      },
+      {
+        "id": 2129726,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2129726",
+        "siglaTipo": "REQ",
+        "codTipo": 305,
+        "numero": 6286,
+        "ano": 2017,
+        "ementa": "Requer a desapensação dos projetos de lei nº 7.909, de 2010, nº 5.849, de 2013, nº 2.220, de 2015 e nº 5.743, de 2016 (apensados entre si), do projeto de lei nº 8.085, de 2014 e, por consequência, do conjunto de projetos sob a responsabilidade de análise desta Comissão Especial.",
+        "dataApresentacao": "2017-04-18T18:07"
+      },
+      {
+        "id": 2121111,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2121111",
+        "siglaTipo": "REQ",
+        "codTipo": 305,
+        "numero": 5706,
+        "ano": 2016,
+        "ementa": "Requer seja corrigido equívoco, e então desapensado o PL nº 2.317/2015, que altera a Lei nº 9.503, de 1997, e a Lei nº 12.527, de 2011, para dispor sobre o acesso a informações relativas ao uso de veículos oficiais ou a serviço do poder público.",
+        "dataApresentacao": "2016-12-14T11:10"
+      },
+      {
+        "id": 2090299,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2090299",
+        "siglaTipo": "REQ",
+        "codTipo": 304,
+        "numero": 4828,
+        "ano": 2016,
+        "ementa": "Requer revisão do despacho aposto ao Projeto de Lei nº 822/15, para apensá-lo ao projeto de lei nº8085/14, que está na Comissão Especial para revisão da legislação de trânsito",
+        "dataApresentacao": "2016-07-05T17:38"
+      },
+      {
+        "id": 2086616,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2086616",
+        "siglaTipo": "REQ",
+        "codTipo": 308,
+        "numero": 4578,
+        "ano": 2016,
+        "ementa": "Requer a revisão de despacho de distribuição do PL nº 5301/2016, assim como sua apensação ao PL nº 8.085 de 2014, nos termos dos arts. 139, 142 e 143 do Regimento Interno.",
+        "dataApresentacao": "2016-06-02T12:11"
+      },
+      {
+        "id": 2086437,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2086437",
+        "siglaTipo": "REQ",
+        "codTipo": 304,
+        "numero": 4568,
+        "ano": 2016,
+        "ementa": "Requeremos o encaminhamento do Projeto de Lei nº 6.351 de 2013, para a Comissão Especial de Alteração do Código de Trânsito - PL 8085/2014",
+        "dataApresentacao": "2016-06-01T18:41"
+      },
+      {
+        "id": 2084679,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2084679",
+        "siglaTipo": "REQ",
+        "codTipo": 304,
+        "numero": 4476,
+        "ano": 2016,
+        "ementa": "Requer a apensação do Projeto de Lei nº 5.231/2016, do Deputado João Rodrigues ao Projeto de Lei nº 8.085/2014, da Senadora Ana Amélia.",
+        "dataApresentacao": "2016-05-17T16:55"
+      },
+      {
+        "id": 2084336,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2084336",
+        "siglaTipo": "REQ",
+        "codTipo": 304,
+        "numero": 4470,
+        "ano": 2016,
+        "ementa": "Requer apensação, nos termos dos arts. 142 e 143 do Regimento Interno, do Projeto de Lei nº 5.231/2016 ao Projeto de Lei nº 8.085/2014.",
+        "dataApresentacao": "2016-05-12T16:19"
+      },
+      {
+        "id": 2083974,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2083974",
+        "siglaTipo": "REQ",
+        "codTipo": 304,
+        "numero": 4450,
+        "ano": 2016,
+        "ementa": "Requer apensação, nos termos dos arts. 142 e 143 do Regimento Interno, de Projetos de Leis ao Projeto de Lei nº 8.085 de 2014.",
+        "dataApresentacao": "2016-05-10T18:12"
+      },
+      {
+        "id": 2083560,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2083560",
+        "siglaTipo": "REQ",
+        "codTipo": 348,
+        "numero": 4429,
+        "ano": 2016,
+        "ementa": "Requer a prorrogação do prazo da Comissão Especial destinada a proferir parecer ao Projeto de Lei nº 8085, de 2014, do Senado Federal, que \"altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores\", e apensados.",
+        "dataApresentacao": "2016-05-05T14:29"
+      },
+      {
+        "id": 2082212,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2082212",
+        "siglaTipo": "REQ",
+        "codTipo": 304,
+        "numero": 4355,
+        "ano": 2016,
+        "ementa": "Requer a apensação, nos termos do art. 142 do Regimento Interno, do Projeto de Lei nº 4.013 de 2015 ao Projeto de Lei nº 8.085 de 2014.",
+        "dataApresentacao": "2016-04-18T14:39"
+      },
+      {
+        "id": 2080811,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2080811",
+        "siglaTipo": "REQ",
+        "codTipo": 348,
+        "numero": 4244,
+        "ano": 2016,
+        "ementa": "Requer a prorrogação do prazo da Comissão Especial destinada a proferir parecer ao Projeto de Lei nº 8085, de 2014, do Senado Federal, que \"altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores\", e apensados.",
+        "dataApresentacao": "2016-03-30T16:56"
+      },
+      {
+        "id": 2079959,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2079959",
+        "siglaTipo": "REQ",
+        "codTipo": 304,
+        "numero": 4171,
+        "ano": 2016,
+        "ementa": "Requer a apensação, nos termos do art. 142 do Regimento Interno, do Projeto de Lei nº 6.351 de 2013.",
+        "dataApresentacao": "2016-03-18T10:04"
+      },
+      {
+        "id": 2079958,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2079958",
+        "siglaTipo": "REQ",
+        "codTipo": 304,
+        "numero": 4170,
+        "ano": 2016,
+        "ementa": "Requer a apensação, nos termos do art. 142 do Regimento Interno, do Projeto de Lei nº 3.414 de 2015 ao PL nº 8.085 de 2014",
+        "dataApresentacao": "2016-03-18T10:01"
+      },
+      {
+        "id": 2079532,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2079532",
+        "siglaTipo": "REQ",
+        "codTipo": 304,
+        "numero": 4147,
+        "ano": 2016,
+        "ementa": "Requer a apensação, nos termos do art. 142 do Regimento Interno, do Projeto de lei nº 4.326 de 2016 e do Projeto de Lei nº 3.414 de 2015 ao PL nº 8.085 de 2014.",
+        "dataApresentacao": "2016-03-15T16:13"
+      },
+      {
+        "id": 2078290,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2078290",
+        "siglaTipo": "REQ",
+        "codTipo": 348,
+        "numero": 4034,
+        "ano": 2016,
+        "ementa": "Requer a prorrogação do prazo da Comissão Especial destinada a proferir parecer ao Projeto de Lei nº 8085, de 2014, do Senado Federal, que \"altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores\", e apensados",
+        "dataApresentacao": "2016-02-25T17:53"
+      },
+      {
+        "id": 2057305,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2057305",
+        "siglaTipo": "REQ",
+        "codTipo": 304,
+        "numero": 3645,
+        "ano": 2015,
+        "ementa": "Requer a apensação do Projeto de Lei 2012/2015, do Deputado Marcelo Belinati ao Projeto de Lei 8085/2014, da Senadora Ana Amélia",
+        "dataApresentacao": "2015-12-01T18:06"
+      },
+      {
+        "id": 2056374,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2056374",
+        "siglaTipo": "REQ",
+        "codTipo": 304,
+        "numero": 3607,
+        "ano": 2015,
+        "ementa": "Requer a apensação do Projeto de Lei nº.  3558/2015, ao Projeto de Lei nº 8.085/2014, por similitude de proposições.",
+        "dataApresentacao": "2015-11-24T18:28"
+      },
+      {
+        "id": 2055585,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2055585",
+        "siglaTipo": "REQ",
+        "codTipo": 348,
+        "numero": 3574,
+        "ano": 2015,
+        "ementa": "Requer a prorrogação do prazo da Comissão Especial destinada a proferir parecer ao Projeto de Lei nº 8085, de 2014, do Senado Federal, que \"altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores\", e apensados",
+        "dataApresentacao": "2015-11-18T09:07"
+      },
+      {
+        "id": 2055101,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2055101",
+        "siglaTipo": "REQ",
+        "codTipo": 305,
+        "numero": 3544,
+        "ano": 2015,
+        "ementa": "Requer a desapensação do Projeto de Lei nº 1.745, de 2015, que altera a redação do art. art. 328 da Lei nº 9.503, de 23 de setembro de 1997, para disciplinar a \"Quando a apreensão, remoção e guarda do veículo ou animal levado à hasta pública houver sido realizada pela Polícia Rodoviária Federal, os valores devidos a título de despesas com remoção e guarda destes bens serão destinados à Superintendência da Polícia Rodoviária Federal do Estado onde a apreensão, retenção e guarda ocorreu\".",
+        "dataApresentacao": "2015-11-12T15:12"
+      },
+      {
+        "id": 2018515,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2018515",
+        "siglaTipo": "REQ",
+        "codTipo": 304,
+        "numero": 3315,
+        "ano": 2015,
+        "ementa": "Requer a apensação, nos termos do art. 142 e 143 do Regimento Interno, das proposições relacionadas neste requerimento, ao PL 2.741 de 2003.",
+        "dataApresentacao": "2015-10-20T15:33"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

@@ -1,0 +1,43 @@
+{
+  "proposicao": {
+    "id": 946034,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/946034",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 215,
+    "ano": 2015,
+    "ementa": "Acrescenta inciso V ao art. 141 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940.",
+    "dataApresentacao": "2015-02-05T14:44",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2003",
+    "statusProposicao": {
+      "dataHora": "2026-11-11T13:55",
+      "sequencia": 137,
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/204379",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Encerramentos",
+      "codTipoTramitacao": "1244",
+      "descricaoSituacao": "Pronta para Pauta",
+      "codSituacao": 924,
+      "despacho": "Matéria não apreciada em face do encerramento da Sessão.",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/946034/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "Pune os crimes contra a honra praticados nas redes sociais.",
+    "keywords": "Alteração, Código Penal, crime contra a honra, aumento da pena, utilização, rede social, internet.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1298301",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Direito Penal e Processual Penal"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "proposicao": {
+    "id": 2652241,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2652241",
+    "siglaTipo": "PAR",
+    "codTipo": 187,
+    "numero": 1,
+    "ano": 2026,
+    "ementa": "PARECER n° 1/2026  Da COMISSÃO MISTA DA MEDIDA PROVISÓRIA N° 1376, DE 2026, sobre Medida Provisória n° 1376, de 2026, de Presidência da República, que Autoriza a criação de linhas de crédito para composição de dívidas para liquidação ou amortização de operações de crédito rural e de Cédulas de Produto Rural e autoriza a participação da União em fundo garantidor destinado à cobertura de operações de crédito rural contratadas por produtores rurais afetados por eventos climáticos adversos.",
+    "dataApresentacao": "2026-11-10T17:52",
+    "uriOrgaoNumerador": null,
+    "statusProposicao": {
+      "dataHora": "2026-11-10T17:52",
+      "sequencia": 1,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": null,
+      "regime": ".",
+      "descricaoTramitacao": "Apresentação de Proposição",
+      "codTipoTramitacao": "100",
+      "descricaoSituacao": null,
+      "codSituacao": null,
+      "despacho": "Apresentação do PAR n. 1/2026 MESA (Parecer de Comissão), pelo Comissão Mista da MPV .",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3192866",
+      "ambito": "Regimental",
+      "apreciacao": "Indefinida"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2652241/autores",
+    "descricaoTipo": "Parecer de Comissão",
+    "ementaDetalhada": null,
+    "keywords": null,
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3192866",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": []
+}

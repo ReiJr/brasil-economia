@@ -1,0 +1,44 @@
+{
+  "proposicao": {
+    "id": 2349176,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2349176",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 636,
+    "ano": 2023,
+    "ementa": "Altera a Lei n. 12.340, de 1° de Dezembro de 2010, para dar maior efetividade ao Plano de Contingência de Proteção e Defesa Civil. \r\n\r\nNOVA EMENTA: Altera a Lei nº 12.340, de 1º de dezembro de 2010, para dar mais efetividade ao Plano de Contingência de Proteção e Defesa Civil.",
+    "dataApresentacao": "2023-02-23T16:52",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "statusProposicao": {
+      "dataHora": "2026-12-15T19:46",
+      "sequencia": 46,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/220578",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Distribuição",
+      "codTipoTramitacao": "110",
+      "descricaoSituacao": "Aguardando Encaminhamento",
+      "codSituacao": 910,
+      "despacho": "EMENDAS DO SENADO FEDERALÀs Comissões deDesenvolvimento Urbano;Integração Nacional e Desenvolvimento Regional eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação do Plenário.Regime de Tramitação: Urgência (Art. 155, RICD).",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2349176/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Alteração, Lei Federal, inclusão, diretrizes, Plano de Contingência de Proteção e Defesa Civil, efetividade, prevenção, Desastre ambiental, Município.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2236867",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Administração Pública",
+    "Defesa e Segurança"
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "descricao": "Recorte piloto inicial baseado em dados públicos verificáveis do Painel das Transferências e Emendas – Versão Cidadão (TCU, atualizado até 24/11/2026) para três municípios de Mato Grosso. Campos ainda não consultados ao vivo nas APIs (BrasilAPI/PNCP/CGU) permanecem explicitamente nulos (zero invenção de dados).",
+  "fonte_tcu_url": "https://app.powerbi.com/view?r=eyJrIjoiZjRkMzVhZDEtMWQ0Yi00YzVlLTg1YjgtZTE5NjlhM2QzYmEzIiwidCI6ImJmMTU4MTg4LTlhMTEtNDRjMi1iN2ZjLTIxZTg1NjEzYmEyNyJ9&pageName=b9f123c8201ed4b59107",
+  "data_referencia_painel": "2026-11-24",
+  "municipios": [
+    {
+      "codigo_ibge": "5107107",
+      "nome": "São José dos Quatro Marcos",
+      "uf": "MT",
+      "fonte_sistema": "IBGE",
+      "fonte_url": "https://cidades.ibge.gov.br/brasil/mt/sao-jose-dos-quatro-marcos"
+    },
+    {
+      "codigo_ibge": "5107008",
+      "nome": "Poxoréu",
+      "uf": "MT",
+      "fonte_sistema": "IBGE",
+      "fonte_url": "https://cidades.ibge.gov.br/brasil/mt/poxoreu"
+    },
+    {
+      "codigo_ibge": "5102504",
+      "nome": "Cáceres",
+      "uf": "MT",
+      "fonte_sistema": "IBGE",
+      "fonte_url": "https://cidades.ibge.gov.br/brasil/mt/caceres"
+    }
+  ],
+  "parlamentares": [
+    {
+      "id": "PARL-ABILIO-BRUNINI",
+      "nome": "Abilio Brunini",
+      "cargo": "Ex-Deputado Federal (autor de emendas 2024)",
+      "partido": "PL",
+      "uf": "MT",
+      "fonte_sistema": "TCU_PAINEL_CIDADAO",
+      "fonte_url": "https://app.powerbi.com/view?r=eyJrIjoiZjRkMzVhZDEtMWQ0Yi00YzVlLTg1YjgtZTE5NjlhM2QzYmEzIiwidCI6ImJmMTU4MTg4LTlhMTEtNDRjMi1iN2ZjLTIxZTg1NjEzYmEyNyJ9&pageName=b9f123c8201ed4b59107"
+    },
+    {
+      "id": "PARL-RODRIGO-DA-ZAELI",
+      "nome": "Rodrigo Da Zaeli (sucessor de emenda de Abilio Brunini, Art. 78 LDO 2025)",
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "uf": "MT",
+      "fonte_sistema": "TCU_PAINEL_CIDADAO",
+      "fonte_url": "https://app.powerbi.com/view?r=eyJrIjoiZjRkMzVhZDEtMWQ0Yi00YzVlLTg1YjgtZTE5NjlhM2QzYmEzIiwidCI6ImJmMTU4MTg4LTlhMTEtNDRjMi1iN2ZjLTIxZTg1NjEzYmEyNyJ9&pageName=b9f123c8201ed4b59107"
+    }
+  ],
+  "emendas": [
+    {
+      "codigo_emenda": "TCU-2024-MT-5107107-317000",
+      "ano_emenda": 2024,
+      "ano_pago": 2025,
+      "parlamentar_id": "PARL-ABILIO-BRUNINI",
+      "tipo_emenda": "Emenda Parlamentar (Fundo a Fundo - Saúde)",
+      "valor_alocado": 317000.0,
+      "valor_empenhado": 317000.0,
+      "valor_liquidado": 317000.0,
+      "valor_pago": 317000.0,
+      "funcao_governo": "Saúde",
+      "modalidade_execucao": "Fundo Municipal de Saúde (Conta Bancária Exclusiva)"
+    },
+    {
+      "codigo_emenda": "TCU-2025-MT-5107008-330000",
+      "ano_emenda": 2025,
+      "ano_pago": 2025,
+      "parlamentar_id": "PARL-RODRIGO-DA-ZAELI",
+      "tipo_emenda": "Emenda Parlamentar (Fundo a Fundo - Saúde)",
+      "valor_alocado": 330000.0,
+      "valor_empenhado": 330000.0,
+      "valor_liquidado": 330000.0,
+      "valor_pago": 330000.0,
+      "funcao_governo": "Saúde",
+      "modalidade_execucao": "Fundo Municipal de Saúde (Conta Bancária Exclusiva)"
+    },
+    {
+      "codigo_emenda": "TCU-2024-MT-5102504-100000",
+      "ano_emenda": 2024,
+      "ano_pago": 2025,
+      "parlamentar_id": "PARL-ABILIO-BRUNINI",
+      "tipo_emenda": "Emenda Parlamentar (Fundo a Fundo - Saúde)",
+      "valor_alocado": 100000.0,
+      "valor_empenhado": 100000.0,
+      "valor_liquidado": 100000.0,
+      "valor_pago": 100000.0,
+      "funcao_governo": "Saúde",
+      "modalidade_execucao": "Fundo Municipal de Saúde (Conta Bancária Exclusiva)"
+    }
+  ],
+  "repasses": [
+    {
+      "id": "REP-2024-5107107-FMS",
+      "codigo_emenda": "TCU-2024-MT-5107107-317000",
+      "codigo_ibge": "5107107",
+      "titular_conta": "Fundo Municipal De Saude",
+      "conta_bancaria_exclusiva": 1,
+      "ano_pago": 2025,
+      "valor_repassado": 317000.0,
+      "numero_plano_trabalho": null,
+      "status_execucao": "Pagamentos parciais identificados na conta exclusiva (R$ 329.855,84 somados nos registros visíveis até 24/11/2026)"
+    },
+    {
+      "id": "REP-2025-5107008-FMS",
+      "codigo_emenda": "TCU-2025-MT-5107008-330000",
+      "codigo_ibge": "5107008",
+      "titular_conta": "Fundo Municipal De Saude",
+      "conta_bancaria_exclusiva": 1,
+      "ano_pago": 2025,
+      "valor_repassado": 330000.0,
+      "numero_plano_trabalho": null,
+      "status_execucao": "Repasse identificado no painel TCU; detalhamento de pagamentos na ponta pendente de exportação/integração"
+    },
+    {
+      "id": "REP-2024-5102504-FMS",
+      "codigo_emenda": "TCU-2024-MT-5102504-100000",
+      "codigo_ibge": "5102504",
+      "titular_conta": "Fundo Municipal De Saude",
+      "conta_bancaria_exclusiva": 1,
+      "ano_pago": 2025,
+      "valor_repassado": 100000.0,
+      "numero_plano_trabalho": null,
+      "status_execucao": "Repasse identificado no painel TCU; detalhamento de pagamentos na ponta pendente de exportação/integração"
+    }
+  ],
+  "entidades_cnpj": [
+    {
+      "cnpj": "36629597000185",
+      "razao_social": "Saframed Hospitalar Ltda",
+      "nome_fantasia": null,
+      "cnae_principal_codigo": null,
+      "cnae_principal_descricao": null,
+      "natureza_juridica": "Sociedade Empresária Limitada",
+      "municipio": null,
+      "uf": "MT",
+      "fonte_sistema": "TCU_PAINEL_CIDADAO"
+    },
+    {
+      "cnpj": "15376437000100",
+      "razao_social": "Sociedade Hospitalar Quatro Marcos Ltda",
+      "nome_fantasia": null,
+      "cnae_principal_codigo": null,
+      "cnae_principal_descricao": null,
+      "natureza_juridica": "Sociedade Empresária Limitada",
+      "municipio": "São José dos Quatro Marcos",
+      "uf": "MT",
+      "fonte_sistema": "TCU_PAINEL_CIDADAO"
+    },
+    {
+      "cnpj": "17194877000163",
+      "razao_social": "Douglas Da Cunha Barros",
+      "nome_fantasia": "Laborclin",
+      "cnae_principal_codigo": "8640202",
+      "cnae_principal_descricao": "Laboratórios clínicos",
+      "natureza_juridica": "Empresário (Individual) — CNPJ Pessoa Jurídica",
+      "municipio": "Araputanga",
+      "uf": "MT",
+      "fonte_sistema": "RFB_CONSULTA_PUBLICA"
+    },
+    {
+      "cnpj": "18213735000169",
+      "razao_social": "Sarah Argenti Alvarenga Ltda",
+      "nome_fantasia": null,
+      "cnae_principal_codigo": null,
+      "cnae_principal_descricao": null,
+      "natureza_juridica": "Sociedade Empresária Limitada",
+      "municipio": null,
+      "uf": "MT",
+      "fonte_sistema": "TCU_PAINEL_CIDADAO"
+    },
+    {
+      "cnpj": "05359481000140",
+      "razao_social": "Conexao Medica Comercial Ltda",
+      "nome_fantasia": null,
+      "cnae_principal_codigo": null,
+      "cnae_principal_descricao": null,
+      "natureza_juridica": "Sociedade Empresária Limitada",
+      "municipio": null,
+      "uf": "MT",
+      "fonte_sistema": "TCU_PAINEL_CIDADAO"
+    },
+    {
+      "cnpj": "15024029000180",
+      "razao_social": "Municipio De Sao Jose Dos Quatro Marcos",
+      "nome_fantasia": "Prefeitura Municipal de São José dos Quatro Marcos",
+      "cnae_principal_codigo": "8411600",
+      "cnae_principal_descricao": "Administração pública em geral",
+      "natureza_juridica": "Município (Ente Público)",
+      "municipio": "São José dos Quatro Marcos",
+      "uf": "MT",
+      "fonte_sistema": "TCU_PAINEL_CIDADAO"
+    },
+    {
+      "cnpj": "54843246000154",
+      "razao_social": "Med Oeste Distribuidora De Medicamentos Ltda",
+      "nome_fantasia": null,
+      "cnae_principal_codigo": null,
+      "cnae_principal_descricao": null,
+      "natureza_juridica": "Sociedade Empresária Limitada",
+      "municipio": null,
+      "uf": "MT",
+      "fonte_sistema": "TCU_PAINEL_CIDADAO"
+    }
+  ],
+  "pagamentos_ponta": [
+    {
+      "id": "PG-REP-2024-5107107-36629597000185",
+      "repasse_id": "REP-2024-5107107-FMS",
+      "cnpj_beneficiario": "36629597000185",
+      "nome_beneficiario_extrato": "Saframed Hospitalar Ltda",
+      "valor_pago": 121688.15,
+      "data_referencia": "2026-11-24"
+    },
+    {
+      "id": "PG-REP-2024-5107107-15376437000100",
+      "repasse_id": "REP-2024-5107107-FMS",
+      "cnpj_beneficiario": "15376437000100",
+      "nome_beneficiario_extrato": "Sociedade Hospitalar Quatro Marcos Ltda",
+      "valor_pago": 106134.7,
+      "data_referencia": "2026-11-24"
+    },
+    {
+      "id": "PG-REP-2024-5107107-17194877000163",
+      "repasse_id": "REP-2024-5107107-FMS",
+      "cnpj_beneficiario": "17194877000163",
+      "nome_beneficiario_extrato": "Douglas Da Cunha Barros",
+      "valor_pago": 47057.04,
+      "data_referencia": "2026-11-24"
+    },
+    {
+      "id": "PG-REP-2024-5107107-18213735000169",
+      "repasse_id": "REP-2024-5107107-FMS",
+      "cnpj_beneficiario": "18213735000169",
+      "nome_beneficiario_extrato": "Sarah Argenti Alvarenga Ltda",
+      "valor_pago": 22073.06,
+      "data_referencia": "2026-11-24"
+    },
+    {
+      "id": "PG-REP-2024-5107107-05359481000140",
+      "repasse_id": "REP-2024-5107107-FMS",
+      "cnpj_beneficiario": "05359481000140",
+      "nome_beneficiario_extrato": "Conexao Medica Comercial Ltda",
+      "valor_pago": 11856.0,
+      "data_referencia": "2026-11-24"
+    },
+    {
+      "id": "PG-REP-2024-5107107-15024029000180",
+      "repasse_id": "REP-2024-5107107-FMS",
+      "cnpj_beneficiario": "15024029000180",
+      "nome_beneficiario_extrato": "Municipio De Sao Jose Dos Quatro Marcos",
+      "valor_pago": 10734.89,
+      "data_referencia": "2026-11-24"
+    },
+    {
+      "id": "PG-REP-2024-5107107-54843246000154",
+      "repasse_id": "REP-2024-5107107-FMS",
+      "cnpj_beneficiario": "54843246000154",
+      "nome_beneficiario_extrato": "Med Oeste Distribuidora De Medicamentos Ltda",
+      "valor_pago": 10152.0,
+      "data_referencia": "2026-11-24"
+    }
+  ]
+}

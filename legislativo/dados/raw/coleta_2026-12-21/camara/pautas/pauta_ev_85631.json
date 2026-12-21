@@ -1,0 +1,1313 @@
+{
+  "dados": [
+    {
+      "ordem": 1,
+      "topico": "Requerimentos de Urgência Art. 155",
+      "regime": "Matéria Sobre a Mesa",
+      "codRegime": 99,
+      "titulo": "REQ 4437/2026",
+      "proposicao_": {
+        "id": 2652979,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2652979",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 4437,
+        "ano": 2026,
+        "ementa": "Requer, nos termos do artigo 155 do Regimento Interno, tramitação sob o regime urgência do Projeto de Lei 4.754, de 2024.",
+        "dataApresentacao": "2026-11-11T17:25"
+      },
+      "relator": {
+        "id": 73441,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/73441",
+        "nome": "Celso Russomanno",
+        "siglaPartido": "REPUBLICANOS",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37908",
+        "siglaUf": "SP",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/73441.jpg",
+        "email": "dep.celsorussomanno@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2476909,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2476909",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "4754",
+        "ano": "2024",
+        "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para prever a perda automática de cargo, função pública ou mandato eletivo em caso de condenação por estupro de vulnerável.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2652979-7/",
+      "situacaoItem": "Matéria sobre a Mesa. Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD)."
+    },
+    {
+      "ordem": 2,
+      "topico": "Requerimentos de Urgência Art. 155",
+      "regime": "Matéria Sobre a Mesa",
+      "codRegime": 99,
+      "titulo": "REQ 4559/2026",
+      "proposicao_": {
+        "id": 2660334,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660334",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 4559,
+        "ano": 2026,
+        "ementa": "Requer, nos termos do art. 155 do Regimento Interno da Câmara dos Deputados, regime de urgência para apreciação do Projeto de Lei nº 2.500, de 2025.",
+        "dataApresentacao": "2026-11-26T16:09"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2515664,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2515664",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "2500",
+        "ano": "2025",
+        "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, e a Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para endurecer os requisitos de progressão de regime e livramento condicional de reincidentes em crimes patrimoniais praticados com violência ou grave ameaça à pessoa.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2660334-7/",
+      "situacaoItem": "Matéria sobre a Mesa. Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD)."
+    },
+    {
+      "ordem": 3,
+      "topico": "Requerimentos de Urgência Art. 155",
+      "regime": "Matéria Sobre a Mesa",
+      "codRegime": 99,
+      "titulo": "REQ 4603/2026",
+      "proposicao_": {
+        "id": 2661355,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661355",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 4603,
+        "ano": 2026,
+        "ementa": "Requer regime de urgência para do Projeto de Lei nº 6.063, de 2026, que “altera o art. 40 da Lei nº 9.096, de 19 de setembro de 1995, para determinar a consignação da previsão orçamentária do Fundo Partidário no Anexo do Poder Executivo”.",
+        "dataApresentacao": "2026-12-02T16:46"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2661298,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661298",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "6063",
+        "ano": "2026",
+        "ementa": "Altera o art. 40 da Lei nº 9.096, de 19 de setembro de 1995, para determinar a consignação da previsão orçamentária do Fundo Partidário no Anexo do Poder Executivo.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Sessão."
+    },
+    {
+      "ordem": 4,
+      "topico": "Requerimentos de Urgência Art. 155",
+      "regime": "Matéria Sobre a Mesa",
+      "codRegime": 99,
+      "titulo": "REQ 4612/2026",
+      "proposicao_": {
+        "id": 2661809,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661809",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 4612,
+        "ano": 2026,
+        "ementa": "Requer a urgência, nos termos do art. 155 do Regimento Interno da Câmara dos Deputados, para apreciação do Projeto de Lei Complementar PLP 321/2026 que altera a Lei Complementar n° 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e altera a legislação tributária, para elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no fornecimento de resíduos sólidos e de serviços por eles realizados para contribuintes do regime regular.",
+        "dataApresentacao": "2026-12-03T10:15"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2660024,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660024",
+        "siglaTipo": "PLP",
+        "codTipo": "140",
+        "numero": "321",
+        "ano": "2026",
+        "ementa": "Altera a Lei Complementar n° 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e altera a legislação tributária, para elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no fornecimento de resíduos sólidos e de serviços por eles realizados para contribuintes do regime regular.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661809-7/",
+      "situacaoItem": "Matéria sobre a Mesa. Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD)."
+    },
+    {
+      "ordem": 5,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 64, CF)",
+      "codRegime": 22,
+      "titulo": "PL 5742/2026",
+      "proposicao_": {
+        "id": 2661957,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661957",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pela Relatora Dep. Soraya Santos (PL/RJ) pela: • Comissão do Esporte, que conclui pela aprovação do Projeto de Lei nº 5.742, de 2026. • Comissão de Desenvolvimento Econômico, que conclui pela aprovação do Projeto de Lei nº 5.742, de 2026. • Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 5.742, de 2026; e, no mérito, pela aprovação. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.742, de 2026.",
+        "dataApresentacao": "2026-11-03T17:58"
+      },
+      "relator": {
+        "id": 178946,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178946",
+        "nome": "Soraya Santos",
+        "siglaPartido": "PL",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
+        "siglaUf": "RJ",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/178946.jpg",
+        "email": "dep.sorayasantos@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2650051,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2650051",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "5742",
+        "ano": "2026",
+        "ementa": "Dispõe sobre medidas tributárias e aduaneiras referentes à realização da Copa do Mundo Feminina da Fédération Internationale de Football Association – FIFA 2027 na República Federativa do Brasil.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": null,
+      "situacaoItem": "Discussão em turno único. Parecer proferido em Plenário pela Relatora Dep. Soraya Santos (PL/RJ) pela:• Comissão do Esporte, que conclui pela aprovação do Projeto de Lei nº 5.742, de 2026.• Comissão de Desenvolvimento Econômico, que conclui pela aprovação do Projeto de Lei nº 5.742, de 2026.• Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 5.742, de 2026; e, no mérito, pela aprovação.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.742, de 2026. Encerrada a discussão.  Adiada a votação, por acordo em plenário."
+    },
+    {
+      "ordem": 6,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 724/2003",
+      "proposicao_": {
+        "id": 2661963,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661963",
+        "siglaTipo": "PEP",
+        "codTipo": 442,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer às Emendas de Plenário proferido pelo Relator Dep. Tião Medeiros (PP/PR) pela: • Comissão de Viação e Transportes, que conclui pela aprovação parcial das Emendas de Plenário nº 2 e nº 3 e pela aprovação da Emenda de Plenário nº 5, na forma da Subemenda Substitutiva de Plenário adotada pelo relator da Comissão de Constituição e Justiça e de Cidadania e pela rejeição das demais emendas. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário; e, no mérito, pela aprovação parcial das Emendas de Plenário nº 2 e nº 3 e pela aprovação da Emenda de Plenário nº 5, na forma da Subemenda Substitutiva de Plenário adotada, e pela rejeição das demais emendas.",
+        "dataApresentacao": "2003-04-09T19:46"
+      },
+      "relator": {
+        "id": 220684,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220684",
+        "nome": "Tião Medeiros",
+        "siglaPartido": "PP",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37903",
+        "siglaUf": "PR",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220684.jpg",
+        "email": "dep.tiaomedeiros@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 110593,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/110593",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "724",
+        "ano": "2003",
+        "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que \"Institui o Código de Trânsito Brasileiro\", para dispor sobre circulação de veículos de tração e crimes de trânsito.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/110593-119/",
+      "situacaoItem": "Discussão em turno único. Encerrada a discussão.  O Projeto foi emendado. Foram apresentadas as Emendas de Plenários n°s 1 a 5.  Parecer às Emendas de Plenário proferido pelo Relator Dep. Tião Medeiros (PP/PR) pela:• Comissão de Viação e Transportes, que conclui pela aprovação parcial das Emendas de Plenário nº 2 e nº 3 e pela aprovação da Emenda de Plenário nº 5, na forma da Subemenda Substitutiva de Plenário adotada pelo relator da Comissão de Constituição e Justiça e de Cidadania e pela rejeição das demais emendas.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário; e, no mérito, pela aprovação parcial das Emendas de Plenário nº 2 e nº 3 e pela aprovação da Emenda de Plenário nº 5, na forma da Subemenda Substitutiva de Plenário adotada, e pela rejeição das demais emendas. Votação em turno único. Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 8.841, de 2017,  adotada pelo relator da Comissão de Constituição e Justiça e de Cidadania. Votação da Redação Final. Aprovada a Redação Final assinada pela relator, Dep. Tião Medeiros (PP-PR). A matéria vai ao Senado Federal (PL 8.841-A/2017). Em consequência, ficam prejudicados o Substitutivo, a proposição inicial, as demais apensadas e as emendas apresentadas."
+    },
+    {
+      "ordem": 6,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 724/2003",
+      "proposicao_": {
+        "id": 2661963,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661963",
+        "siglaTipo": "PEP",
+        "codTipo": 442,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer às Emendas de Plenário proferido pelo Relator Dep. Tião Medeiros (PP/PR) pela: • Comissão de Viação e Transportes, que conclui pela aprovação parcial das Emendas de Plenário nº 2 e nº 3 e pela aprovação da Emenda de Plenário nº 5, na forma da Subemenda Substitutiva de Plenário adotada pelo relator da Comissão de Constituição e Justiça e de Cidadania e pela rejeição das demais emendas. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário; e, no mérito, pela aprovação parcial das Emendas de Plenário nº 2 e nº 3 e pela aprovação da Emenda de Plenário nº 5, na forma da Subemenda Substitutiva de Plenário adotada, e pela rejeição das demais emendas.",
+        "dataApresentacao": "2003-04-09T19:46"
+      },
+      "relator": {
+        "id": 220684,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220684",
+        "nome": "Tião Medeiros",
+        "siglaPartido": "PP",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37903",
+        "siglaUf": "PR",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220684.jpg",
+        "email": "dep.tiaomedeiros@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 110593,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/110593",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "724",
+        "ano": "2003",
+        "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que \"Institui o Código de Trânsito Brasileiro\", para dispor sobre circulação de veículos de tração e crimes de trânsito.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/110593-121/",
+      "situacaoItem": "Discussão em turno único. Encerrada a discussão.  O Projeto foi emendado. Foram apresentadas as Emendas de Plenários n°s 1 a 5.  Parecer às Emendas de Plenário proferido pelo Relator Dep. Tião Medeiros (PP/PR) pela:• Comissão de Viação e Transportes, que conclui pela aprovação parcial das Emendas de Plenário nº 2 e nº 3 e pela aprovação da Emenda de Plenário nº 5, na forma da Subemenda Substitutiva de Plenário adotada pelo relator da Comissão de Constituição e Justiça e de Cidadania e pela rejeição das demais emendas.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário; e, no mérito, pela aprovação parcial das Emendas de Plenário nº 2 e nº 3 e pela aprovação da Emenda de Plenário nº 5, na forma da Subemenda Substitutiva de Plenário adotada, e pela rejeição das demais emendas. Votação em turno único. Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 8.841, de 2017,  adotada pelo relator da Comissão de Constituição e Justiça e de Cidadania. Votação da Redação Final. Aprovada a Redação Final assinada pela relator, Dep. Tião Medeiros (PP-PR). A matéria vai ao Senado Federal (PL 8.841-A/2017). Em consequência, ficam prejudicados o Substitutivo, a proposição inicial, as demais apensadas e as emendas apresentadas."
+    },
+    {
+      "ordem": 7,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 294/2015",
+      "proposicao_": {
+        "id": 946429,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/946429",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 294,
+        "ano": 2015,
+        "ementa": "Altera as Leis nos 8.212 e 8.213, ambas de 24 de julho de 1991, que dispõem sobre os Planos de Custeio e de Benefícios da Previdência Social, para incluir o ministro de confissão religiosa de matriz africana como segurado individual.",
+        "dataApresentacao": "2015-02-10T18:05"
+      },
+      "relator": {
+        "id": 73701,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/73701",
+        "nome": "Benedita da Silva",
+        "siglaPartido": "PT",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
+        "siglaUf": "RJ",
+        "idLegislatura": 55,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/73701.jpg",
+        "email": "dep.beneditadasilva@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Sessão."
+    },
+    {
+      "ordem": 8,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 7687/2017",
+      "proposicao_": {
+        "id": 2138680,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2138680",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 7687,
+        "ano": 2017,
+        "ementa": "Estabelece sanções para a discriminação contra profissionais de limpeza pública.",
+        "dataApresentacao": "2017-05-22T11:09"
+      },
+      "relator": {
+        "id": 220606,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220606",
+        "nome": "Reimont",
+        "siglaPartido": null,
+        "uriPartido": null,
+        "siglaUf": null,
+        "idLegislatura": null,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220606.jpg",
+        "email": "dep.reimont@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Sessão."
+    },
+    {
+      "ordem": 9,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 3965/2024",
+      "proposicao_": {
+        "id": 2662155,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662155",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Leitura realizada em Plenário pela Dep. Sônia Guajajara (PSOL/SP) do parecer da Relatora pela:\n• Comissão de Cultura, que conclui pela aprovação do Projeto de Lei nº 3.965, de 2024, na forma do Substitutivo da Comissão de Educação.\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.965, de 2024, e do Substitutivo da Comissão de Educação, com substitutivo.",
+        "dataApresentacao": "2024-10-15T21:21"
+      },
+      "relator": {
+        "id": 220629,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220629",
+        "nome": "Dandara",
+        "siglaPartido": "PT",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
+        "siglaUf": "MG",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220629.jpg",
+        "email": "dep.dandara@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2462635,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2462635",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "3965",
+        "ano": "2024",
+        "ementa": "Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-57/",
+      "situacaoItem": "Discussão em turno único. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita votação nominal para o Requerimento de retirada de pauta. Rejeitado o Requerimento. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita a retirada de pauta deste Projeto de Lei. Rejeitado o Requerimento. Leitura realizada em Plenário pela Dep. Sônia Guajajara (PSOL/SP) do parecer da Relatora pela:• Comissão de Cultura, que conclui pela aprovação do Projeto de Lei nº 3.965, de 2024, na forma do Substitutivo da Comissão de Educação.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.965, de 2024, e do Substitutivo da Comissão de Educação, com substitutivo. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da discussão por uma sessão. Rejeitado o Requerimento. Encerrada a discussão.  Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita adiamento da votação por uma sessão. Rejeitado o Requerimento. Votação em turno único. Aprovado o Substitutivo ao Projeto de Lei nº 3.965, de 2024, da Comissão de Educação.  Em consequência, fica prejudicada a proposição inicial. Votação da Redação Final. Aprovada a Redação Final assinada pela relatora, Dep. Dandara (PT-MG). A matéria vai ao Senado Federal (PL 3.965-B/2024)."
+    },
+    {
+      "ordem": 9,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 3965/2024",
+      "proposicao_": {
+        "id": 2662155,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662155",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Leitura realizada em Plenário pela Dep. Sônia Guajajara (PSOL/SP) do parecer da Relatora pela:\n• Comissão de Cultura, que conclui pela aprovação do Projeto de Lei nº 3.965, de 2024, na forma do Substitutivo da Comissão de Educação.\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.965, de 2024, e do Substitutivo da Comissão de Educação, com substitutivo.",
+        "dataApresentacao": "2024-10-15T21:21"
+      },
+      "relator": {
+        "id": 220629,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220629",
+        "nome": "Dandara",
+        "siglaPartido": "PT",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
+        "siglaUf": "MG",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220629.jpg",
+        "email": "dep.dandara@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2462635,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2462635",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "3965",
+        "ano": "2024",
+        "ementa": "Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-59/",
+      "situacaoItem": "Discussão em turno único. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita votação nominal para o Requerimento de retirada de pauta. Rejeitado o Requerimento. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita a retirada de pauta deste Projeto de Lei. Rejeitado o Requerimento. Leitura realizada em Plenário pela Dep. Sônia Guajajara (PSOL/SP) do parecer da Relatora pela:• Comissão de Cultura, que conclui pela aprovação do Projeto de Lei nº 3.965, de 2024, na forma do Substitutivo da Comissão de Educação.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.965, de 2024, e do Substitutivo da Comissão de Educação, com substitutivo. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da discussão por uma sessão. Rejeitado o Requerimento. Encerrada a discussão.  Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita adiamento da votação por uma sessão. Rejeitado o Requerimento. Votação em turno único. Aprovado o Substitutivo ao Projeto de Lei nº 3.965, de 2024, da Comissão de Educação.  Em consequência, fica prejudicada a proposição inicial. Votação da Redação Final. Aprovada a Redação Final assinada pela relatora, Dep. Dandara (PT-MG). A matéria vai ao Senado Federal (PL 3.965-B/2024)."
+    },
+    {
+      "ordem": 9,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 3965/2024",
+      "proposicao_": {
+        "id": 2662155,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662155",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Leitura realizada em Plenário pela Dep. Sônia Guajajara (PSOL/SP) do parecer da Relatora pela:\n• Comissão de Cultura, que conclui pela aprovação do Projeto de Lei nº 3.965, de 2024, na forma do Substitutivo da Comissão de Educação.\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.965, de 2024, e do Substitutivo da Comissão de Educação, com substitutivo.",
+        "dataApresentacao": "2024-10-15T21:21"
+      },
+      "relator": {
+        "id": 220629,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220629",
+        "nome": "Dandara",
+        "siglaPartido": "PT",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
+        "siglaUf": "MG",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220629.jpg",
+        "email": "dep.dandara@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2462635,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2462635",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "3965",
+        "ano": "2024",
+        "ementa": "Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-62/",
+      "situacaoItem": "Discussão em turno único. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita votação nominal para o Requerimento de retirada de pauta. Rejeitado o Requerimento. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita a retirada de pauta deste Projeto de Lei. Rejeitado o Requerimento. Leitura realizada em Plenário pela Dep. Sônia Guajajara (PSOL/SP) do parecer da Relatora pela:• Comissão de Cultura, que conclui pela aprovação do Projeto de Lei nº 3.965, de 2024, na forma do Substitutivo da Comissão de Educação.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.965, de 2024, e do Substitutivo da Comissão de Educação, com substitutivo. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da discussão por uma sessão. Rejeitado o Requerimento. Encerrada a discussão.  Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita adiamento da votação por uma sessão. Rejeitado o Requerimento. Votação em turno único. Aprovado o Substitutivo ao Projeto de Lei nº 3.965, de 2024, da Comissão de Educação.  Em consequência, fica prejudicada a proposição inicial. Votação da Redação Final. Aprovada a Redação Final assinada pela relatora, Dep. Dandara (PT-MG). A matéria vai ao Senado Federal (PL 3.965-B/2024)."
+    },
+    {
+      "ordem": 9,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 3965/2024",
+      "proposicao_": {
+        "id": 2662155,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662155",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Leitura realizada em Plenário pela Dep. Sônia Guajajara (PSOL/SP) do parecer da Relatora pela:\n• Comissão de Cultura, que conclui pela aprovação do Projeto de Lei nº 3.965, de 2024, na forma do Substitutivo da Comissão de Educação.\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.965, de 2024, e do Substitutivo da Comissão de Educação, com substitutivo.",
+        "dataApresentacao": "2024-10-15T21:21"
+      },
+      "relator": {
+        "id": 220629,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220629",
+        "nome": "Dandara",
+        "siglaPartido": "PT",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
+        "siglaUf": "MG",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220629.jpg",
+        "email": "dep.dandara@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2462635,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2462635",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "3965",
+        "ano": "2024",
+        "ementa": "Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-65/",
+      "situacaoItem": "Discussão em turno único. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita votação nominal para o Requerimento de retirada de pauta. Rejeitado o Requerimento. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita a retirada de pauta deste Projeto de Lei. Rejeitado o Requerimento. Leitura realizada em Plenário pela Dep. Sônia Guajajara (PSOL/SP) do parecer da Relatora pela:• Comissão de Cultura, que conclui pela aprovação do Projeto de Lei nº 3.965, de 2024, na forma do Substitutivo da Comissão de Educação.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.965, de 2024, e do Substitutivo da Comissão de Educação, com substitutivo. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da discussão por uma sessão. Rejeitado o Requerimento. Encerrada a discussão.  Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita adiamento da votação por uma sessão. Rejeitado o Requerimento. Votação em turno único. Aprovado o Substitutivo ao Projeto de Lei nº 3.965, de 2024, da Comissão de Educação.  Em consequência, fica prejudicada a proposição inicial. Votação da Redação Final. Aprovada a Redação Final assinada pela relatora, Dep. Dandara (PT-MG). A matéria vai ao Senado Federal (PL 3.965-B/2024)."
+    },
+    {
+      "ordem": 9,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 3965/2024",
+      "proposicao_": {
+        "id": 2662155,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662155",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Leitura realizada em Plenário pela Dep. Sônia Guajajara (PSOL/SP) do parecer da Relatora pela:\n• Comissão de Cultura, que conclui pela aprovação do Projeto de Lei nº 3.965, de 2024, na forma do Substitutivo da Comissão de Educação.\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.965, de 2024, e do Substitutivo da Comissão de Educação, com substitutivo.",
+        "dataApresentacao": "2024-10-15T21:21"
+      },
+      "relator": {
+        "id": 220629,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220629",
+        "nome": "Dandara",
+        "siglaPartido": "PT",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
+        "siglaUf": "MG",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220629.jpg",
+        "email": "dep.dandara@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2462635,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2462635",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "3965",
+        "ano": "2024",
+        "ementa": "Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-67/",
+      "situacaoItem": "Discussão em turno único. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita votação nominal para o Requerimento de retirada de pauta. Rejeitado o Requerimento. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita a retirada de pauta deste Projeto de Lei. Rejeitado o Requerimento. Leitura realizada em Plenário pela Dep. Sônia Guajajara (PSOL/SP) do parecer da Relatora pela:• Comissão de Cultura, que conclui pela aprovação do Projeto de Lei nº 3.965, de 2024, na forma do Substitutivo da Comissão de Educação.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.965, de 2024, e do Substitutivo da Comissão de Educação, com substitutivo. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da discussão por uma sessão. Rejeitado o Requerimento. Encerrada a discussão.  Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita adiamento da votação por uma sessão. Rejeitado o Requerimento. Votação em turno único. Aprovado o Substitutivo ao Projeto de Lei nº 3.965, de 2024, da Comissão de Educação.  Em consequência, fica prejudicada a proposição inicial. Votação da Redação Final. Aprovada a Redação Final assinada pela relatora, Dep. Dandara (PT-MG). A matéria vai ao Senado Federal (PL 3.965-B/2024)."
+    },
+    {
+      "ordem": 9,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 3965/2024",
+      "proposicao_": {
+        "id": 2662155,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662155",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Leitura realizada em Plenário pela Dep. Sônia Guajajara (PSOL/SP) do parecer da Relatora pela:\n• Comissão de Cultura, que conclui pela aprovação do Projeto de Lei nº 3.965, de 2024, na forma do Substitutivo da Comissão de Educação.\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.965, de 2024, e do Substitutivo da Comissão de Educação, com substitutivo.",
+        "dataApresentacao": "2024-10-15T21:21"
+      },
+      "relator": {
+        "id": 220629,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220629",
+        "nome": "Dandara",
+        "siglaPartido": "PT",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
+        "siglaUf": "MG",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220629.jpg",
+        "email": "dep.dandara@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2462635,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2462635",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "3965",
+        "ano": "2024",
+        "ementa": "Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2462635-70/",
+      "situacaoItem": "Discussão em turno único. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita votação nominal para o Requerimento de retirada de pauta. Rejeitado o Requerimento. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita a retirada de pauta deste Projeto de Lei. Rejeitado o Requerimento. Leitura realizada em Plenário pela Dep. Sônia Guajajara (PSOL/SP) do parecer da Relatora pela:• Comissão de Cultura, que conclui pela aprovação do Projeto de Lei nº 3.965, de 2024, na forma do Substitutivo da Comissão de Educação.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.965, de 2024, e do Substitutivo da Comissão de Educação, com substitutivo. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da discussão por uma sessão. Rejeitado o Requerimento. Encerrada a discussão.  Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita adiamento da votação por uma sessão. Rejeitado o Requerimento. Votação em turno único. Aprovado o Substitutivo ao Projeto de Lei nº 3.965, de 2024, da Comissão de Educação.  Em consequência, fica prejudicada a proposição inicial. Votação da Redação Final. Aprovada a Redação Final assinada pela relatora, Dep. Dandara (PT-MG). A matéria vai ao Senado Federal (PL 3.965-B/2024)."
+    },
+    {
+      "ordem": 10,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 4754/2024",
+      "proposicao_": {
+        "id": 2476909,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2476909",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 4754,
+        "ano": 2024,
+        "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para prever a perda automática de cargo, função pública ou mandato eletivo em caso de condenação por estupro de vulnerável.",
+        "dataApresentacao": "2024-12-09T14:04"
+      },
+      "relator": {
+        "id": 73441,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/73441",
+        "nome": "Celso Russomanno",
+        "siglaPartido": "REPUBLICANOS",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37908",
+        "siglaUf": "SP",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/73441.jpg",
+        "email": "dep.celsorussomanno@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Sessão."
+    },
+    {
+      "ordem": 11,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 2500/2025",
+      "proposicao_": {
+        "id": 2515664,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2515664",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 2500,
+        "ano": 2025,
+        "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, e a Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para endurecer os requisitos de progressão de regime e livramento condicional de reincidentes em crimes patrimoniais praticados com violência ou grave ameaça à pessoa.",
+        "dataApresentacao": "2025-05-22T20:02"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Sessão."
+    },
+    {
+      "ordem": 12,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 4675/2025",
+      "proposicao_": {
+        "id": 2662038,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662038",
+        "siglaTipo": "PEP",
+        "codTipo": 442,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer às Emendas de Plenário proferido pelo Relator Dep. Aliel Machado (PV/PR) pela: • Comissão de Desenvolvimento Econômico, que conclui pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada, e pela rejeição das demais Emendas. • Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas.",
+        "dataApresentacao": "2025-09-18T20:09"
+      },
+      "relator": {
+        "id": 178927,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178927",
+        "nome": "Aliel Machado",
+        "siglaPartido": "PV",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36851",
+        "siglaUf": "PR",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/178927.jpg",
+        "email": "dep.alielmachado@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2562481,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2562481",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "4675",
+        "ano": "2025",
+        "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2562481-25/",
+      "situacaoItem": "Discussão em turno único. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita votação nominal para o Requerimento de retirada de pauta deste Projeto de Lei. Rejeitado o Requerimento. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita a retirada de pauta deste Projeto de Lei. Rejeitado o Requerimento. Parecer proferido em Plenário pelo Relator Dep. Aliel Machado (PV/PR) pela:• Comissão de Desenvolvimento Econômico, que conclui pela aprovação do Projeto de Lei nº 4.675, de 2025, na forma do Substitutivo adotado.• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária do Projeto de Lei nº 4.675, de 2025, e do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico; e, no mérito, pela sua aprovação, na forma do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade e juridicidade do Projeto de Lei nº 4.675, de 2025, e do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico; e, no mérito, pela sua aprovação, na forma do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico. Encaminhou a Votação a Deputada Soraya Santos (PL/RJ). Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da discussão por uma sessão. Retirado pelo autor. Discutiram a Matéria: os Deputados Bia Kicis (PL/DF), Tarcísio Motta (PSOL/RJ), Gilson Marques (NOVO/SC), Jandira Feghali (PCdoB/RJ), Kim Kataguiri (MISSÃO/SP) e Florentino Neto (PT/PI). Encerrada a discussão.  O Projeto foi emendado. Foram apresentadas as Emendas de Plenário n°s 1 a 45.  Parecer às Emendas de Plenário proferido pelo Relator Dep. Aliel Machado (PV/PR) pela:• Comissão de Desenvolvimento Econômico, que conclui pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada, e pela rejeição das demais Emendas.• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita adiamento da votação por uma sessão. Encaminharam a Votação: os Deputados Gilson Marques (NOVO/SC) e Túlio Gadêlha (PSD/PE). Rejeitado o Requerimento. Sim: 166; Não: 277; Abstenção: 2; Total: 445. Votação em turno único. Encaminharam a Votação da Matéria: Dep. Túlio Gadêlha (PSD-PE), Dep. Gilson Marques (NOVO-SC) e Dep. Kim Kataguiri (MISSÃO-SP). Verificação da votação, solicitada pelos Deputados, Líderes, em razão do resultado proclamado pela Mesa: \"Aprovado\", passando-se à votação pelo processo nominal. Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.675, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvados os destaques. Sim: 311; Não: 160; Abstenção: 2; Total: 473. Votação do DTQ 12 (PL): Emenda de Plenário n. 21. (161, II) Votação do DTQ 9 (PL): Emenda de Plenário n. 26. (161, II)  Encaminhou a Votação a Deputada Bia Kicis (PL/DF). Rejeitada a Emenda de Plenário nº 21. Em consequência, ficam prejudicados o Substitutivo, a proposição inicial e as emendas apresentadas. Rejeitada a Emenda de Plenário nº 26. Votação do DTQ 11 (PL): Emenda de Plenário n. 29. (161, II)  Encaminhou a Votação o Deputado Gilson Marques (NOVO/SC). Rejeitada a Emenda de Plenário nº 29. Votação do DTQ 8 (PL): Emenda de Plenário n. 12. (161, II)  Encaminhou a Votação a Deputada Bia Kicis (PL/DF). Rejeitada a Emenda de Plenário nº 12. Votação do DTQ 3 (NOVO): Emenda de Plenário n. 24. (161, II) Encaminhou a Votação o Deputado Gilson Marques (NOVO/SC). Rejeitada a Emenda de Plenário nº 24. Votação do DTQ 2 (Fdr PSOL-REDE): Destaque para Votação em Separado da expressão “ou onerosa”, constante da alínea “b” do inciso II do art. 47-E da Lei nº 12.529, de 30 de novembro de 2011, inserido pelo art. 1º do Substitutivo, apresentado ao PL 4675/2025. (161, I) Encaminhou a Votação o Deputado Tarcísio Motta (PSOL/RJ). Mantido o texto. Votação da Redação Final. Aprovada a Redação Final assinada pelo relator, Dep. Aliel Machado (PV-PR). A matéria vai ao Senado Federal (PL 4.675-A/2025). Retirado o DTQ 1 (NOVO): Destaque para Votação em Separado do Título V-A da Lei n. 12.529/2011, incluído pelo art. 1° do PL 4675/2025, com fins de supressão, apresentado ao PL 4675/2025. (161, I)  Retirado o DTQ 5 (PL): Emenda de Plenário n. 6. (161, II) Retirado o DTQ 4 (PL): Emenda de Plenário n. 5. (161, II) Retirado o DTQ 6 (PL): Emenda de plenário n. 2. (161, II) Retirado o DTQ 7 (PL): Emenda de Plenário n. 22. (161, II) Retirado o DTQ 10 (PL): Emenda de Plenário n. 27. (161, II)"
+    },
+    {
+      "ordem": 12,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 4675/2025",
+      "proposicao_": {
+        "id": 2662038,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662038",
+        "siglaTipo": "PEP",
+        "codTipo": 442,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer às Emendas de Plenário proferido pelo Relator Dep. Aliel Machado (PV/PR) pela: • Comissão de Desenvolvimento Econômico, que conclui pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada, e pela rejeição das demais Emendas. • Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas.",
+        "dataApresentacao": "2025-09-18T20:09"
+      },
+      "relator": {
+        "id": 178927,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178927",
+        "nome": "Aliel Machado",
+        "siglaPartido": "PV",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36851",
+        "siglaUf": "PR",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/178927.jpg",
+        "email": "dep.alielmachado@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2562481,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2562481",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "4675",
+        "ano": "2025",
+        "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2562481-27/",
+      "situacaoItem": "Discussão em turno único. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita votação nominal para o Requerimento de retirada de pauta deste Projeto de Lei. Rejeitado o Requerimento. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita a retirada de pauta deste Projeto de Lei. Rejeitado o Requerimento. Parecer proferido em Plenário pelo Relator Dep. Aliel Machado (PV/PR) pela:• Comissão de Desenvolvimento Econômico, que conclui pela aprovação do Projeto de Lei nº 4.675, de 2025, na forma do Substitutivo adotado.• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária do Projeto de Lei nº 4.675, de 2025, e do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico; e, no mérito, pela sua aprovação, na forma do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade e juridicidade do Projeto de Lei nº 4.675, de 2025, e do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico; e, no mérito, pela sua aprovação, na forma do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico. Encaminhou a Votação a Deputada Soraya Santos (PL/RJ). Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da discussão por uma sessão. Retirado pelo autor. Discutiram a Matéria: os Deputados Bia Kicis (PL/DF), Tarcísio Motta (PSOL/RJ), Gilson Marques (NOVO/SC), Jandira Feghali (PCdoB/RJ), Kim Kataguiri (MISSÃO/SP) e Florentino Neto (PT/PI). Encerrada a discussão.  O Projeto foi emendado. Foram apresentadas as Emendas de Plenário n°s 1 a 45.  Parecer às Emendas de Plenário proferido pelo Relator Dep. Aliel Machado (PV/PR) pela:• Comissão de Desenvolvimento Econômico, que conclui pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada, e pela rejeição das demais Emendas.• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita adiamento da votação por uma sessão. Encaminharam a Votação: os Deputados Gilson Marques (NOVO/SC) e Túlio Gadêlha (PSD/PE). Rejeitado o Requerimento. Sim: 166; Não: 277; Abstenção: 2; Total: 445. Votação em turno único. Encaminharam a Votação da Matéria: Dep. Túlio Gadêlha (PSD-PE), Dep. Gilson Marques (NOVO-SC) e Dep. Kim Kataguiri (MISSÃO-SP). Verificação da votação, solicitada pelos Deputados, Líderes, em razão do resultado proclamado pela Mesa: \"Aprovado\", passando-se à votação pelo processo nominal. Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.675, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvados os destaques. Sim: 311; Não: 160; Abstenção: 2; Total: 473. Votação do DTQ 12 (PL): Emenda de Plenário n. 21. (161, II) Votação do DTQ 9 (PL): Emenda de Plenário n. 26. (161, II)  Encaminhou a Votação a Deputada Bia Kicis (PL/DF). Rejeitada a Emenda de Plenário nº 21. Em consequência, ficam prejudicados o Substitutivo, a proposição inicial e as emendas apresentadas. Rejeitada a Emenda de Plenário nº 26. Votação do DTQ 11 (PL): Emenda de Plenário n. 29. (161, II)  Encaminhou a Votação o Deputado Gilson Marques (NOVO/SC). Rejeitada a Emenda de Plenário nº 29. Votação do DTQ 8 (PL): Emenda de Plenário n. 12. (161, II)  Encaminhou a Votação a Deputada Bia Kicis (PL/DF). Rejeitada a Emenda de Plenário nº 12. Votação do DTQ 3 (NOVO): Emenda de Plenário n. 24. (161, II) Encaminhou a Votação o Deputado Gilson Marques (NOVO/SC). Rejeitada a Emenda de Plenário nº 24. Votação do DTQ 2 (Fdr PSOL-REDE): Destaque para Votação em Separado da expressão “ou onerosa”, constante da alínea “b” do inciso II do art. 47-E da Lei nº 12.529, de 30 de novembro de 2011, inserido pelo art. 1º do Substitutivo, apresentado ao PL 4675/2025. (161, I) Encaminhou a Votação o Deputado Tarcísio Motta (PSOL/RJ). Mantido o texto. Votação da Redação Final. Aprovada a Redação Final assinada pelo relator, Dep. Aliel Machado (PV-PR). A matéria vai ao Senado Federal (PL 4.675-A/2025). Retirado o DTQ 1 (NOVO): Destaque para Votação em Separado do Título V-A da Lei n. 12.529/2011, incluído pelo art. 1° do PL 4675/2025, com fins de supressão, apresentado ao PL 4675/2025. (161, I)  Retirado o DTQ 5 (PL): Emenda de Plenário n. 6. (161, II) Retirado o DTQ 4 (PL): Emenda de Plenário n. 5. (161, II) Retirado o DTQ 6 (PL): Emenda de plenário n. 2. (161, II) Retirado o DTQ 7 (PL): Emenda de Plenário n. 22. (161, II) Retirado o DTQ 10 (PL): Emenda de Plenário n. 27. (161, II)"
+    },
+    {
+      "ordem": 12,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 4675/2025",
+      "proposicao_": {
+        "id": 2662038,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662038",
+        "siglaTipo": "PEP",
+        "codTipo": 442,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer às Emendas de Plenário proferido pelo Relator Dep. Aliel Machado (PV/PR) pela: • Comissão de Desenvolvimento Econômico, que conclui pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada, e pela rejeição das demais Emendas. • Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas.",
+        "dataApresentacao": "2025-09-18T20:09"
+      },
+      "relator": {
+        "id": 178927,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178927",
+        "nome": "Aliel Machado",
+        "siglaPartido": "PV",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36851",
+        "siglaUf": "PR",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/178927.jpg",
+        "email": "dep.alielmachado@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2562481,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2562481",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "4675",
+        "ano": "2025",
+        "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2562481-42/",
+      "situacaoItem": "Discussão em turno único. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita votação nominal para o Requerimento de retirada de pauta deste Projeto de Lei. Rejeitado o Requerimento. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita a retirada de pauta deste Projeto de Lei. Rejeitado o Requerimento. Parecer proferido em Plenário pelo Relator Dep. Aliel Machado (PV/PR) pela:• Comissão de Desenvolvimento Econômico, que conclui pela aprovação do Projeto de Lei nº 4.675, de 2025, na forma do Substitutivo adotado.• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária do Projeto de Lei nº 4.675, de 2025, e do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico; e, no mérito, pela sua aprovação, na forma do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade e juridicidade do Projeto de Lei nº 4.675, de 2025, e do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico; e, no mérito, pela sua aprovação, na forma do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico. Encaminhou a Votação a Deputada Soraya Santos (PL/RJ). Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da discussão por uma sessão. Retirado pelo autor. Discutiram a Matéria: os Deputados Bia Kicis (PL/DF), Tarcísio Motta (PSOL/RJ), Gilson Marques (NOVO/SC), Jandira Feghali (PCdoB/RJ), Kim Kataguiri (MISSÃO/SP) e Florentino Neto (PT/PI). Encerrada a discussão.  O Projeto foi emendado. Foram apresentadas as Emendas de Plenário n°s 1 a 45.  Parecer às Emendas de Plenário proferido pelo Relator Dep. Aliel Machado (PV/PR) pela:• Comissão de Desenvolvimento Econômico, que conclui pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada, e pela rejeição das demais Emendas.• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita adiamento da votação por uma sessão. Encaminharam a Votação: os Deputados Gilson Marques (NOVO/SC) e Túlio Gadêlha (PSD/PE). Rejeitado o Requerimento. Sim: 166; Não: 277; Abstenção: 2; Total: 445. Votação em turno único. Encaminharam a Votação da Matéria: Dep. Túlio Gadêlha (PSD-PE), Dep. Gilson Marques (NOVO-SC) e Dep. Kim Kataguiri (MISSÃO-SP). Verificação da votação, solicitada pelos Deputados, Líderes, em razão do resultado proclamado pela Mesa: \"Aprovado\", passando-se à votação pelo processo nominal. Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.675, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvados os destaques. Sim: 311; Não: 160; Abstenção: 2; Total: 473. Votação do DTQ 12 (PL): Emenda de Plenário n. 21. (161, II) Votação do DTQ 9 (PL): Emenda de Plenário n. 26. (161, II)  Encaminhou a Votação a Deputada Bia Kicis (PL/DF). Rejeitada a Emenda de Plenário nº 21. Em consequência, ficam prejudicados o Substitutivo, a proposição inicial e as emendas apresentadas. Rejeitada a Emenda de Plenário nº 26. Votação do DTQ 11 (PL): Emenda de Plenário n. 29. (161, II)  Encaminhou a Votação o Deputado Gilson Marques (NOVO/SC). Rejeitada a Emenda de Plenário nº 29. Votação do DTQ 8 (PL): Emenda de Plenário n. 12. (161, II)  Encaminhou a Votação a Deputada Bia Kicis (PL/DF). Rejeitada a Emenda de Plenário nº 12. Votação do DTQ 3 (NOVO): Emenda de Plenário n. 24. (161, II) Encaminhou a Votação o Deputado Gilson Marques (NOVO/SC). Rejeitada a Emenda de Plenário nº 24. Votação do DTQ 2 (Fdr PSOL-REDE): Destaque para Votação em Separado da expressão “ou onerosa”, constante da alínea “b” do inciso II do art. 47-E da Lei nº 12.529, de 30 de novembro de 2011, inserido pelo art. 1º do Substitutivo, apresentado ao PL 4675/2025. (161, I) Encaminhou a Votação o Deputado Tarcísio Motta (PSOL/RJ). Mantido o texto. Votação da Redação Final. Aprovada a Redação Final assinada pelo relator, Dep. Aliel Machado (PV-PR). A matéria vai ao Senado Federal (PL 4.675-A/2025). Retirado o DTQ 1 (NOVO): Destaque para Votação em Separado do Título V-A da Lei n. 12.529/2011, incluído pelo art. 1° do PL 4675/2025, com fins de supressão, apresentado ao PL 4675/2025. (161, I)  Retirado o DTQ 5 (PL): Emenda de Plenário n. 6. (161, II) Retirado o DTQ 4 (PL): Emenda de Plenário n. 5. (161, II) Retirado o DTQ 6 (PL): Emenda de plenário n. 2. (161, II) Retirado o DTQ 7 (PL): Emenda de Plenário n. 22. (161, II) Retirado o DTQ 10 (PL): Emenda de Plenário n. 27. (161, II)"
+    },
+    {
+      "ordem": 12,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 4675/2025",
+      "proposicao_": {
+        "id": 2662038,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662038",
+        "siglaTipo": "PEP",
+        "codTipo": 442,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer às Emendas de Plenário proferido pelo Relator Dep. Aliel Machado (PV/PR) pela: • Comissão de Desenvolvimento Econômico, que conclui pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada, e pela rejeição das demais Emendas. • Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas.",
+        "dataApresentacao": "2025-09-18T20:09"
+      },
+      "relator": {
+        "id": 178927,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178927",
+        "nome": "Aliel Machado",
+        "siglaPartido": "PV",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36851",
+        "siglaUf": "PR",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/178927.jpg",
+        "email": "dep.alielmachado@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2562481,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2562481",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "4675",
+        "ano": "2025",
+        "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2562481-46/",
+      "situacaoItem": "Discussão em turno único. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita votação nominal para o Requerimento de retirada de pauta deste Projeto de Lei. Rejeitado o Requerimento. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita a retirada de pauta deste Projeto de Lei. Rejeitado o Requerimento. Parecer proferido em Plenário pelo Relator Dep. Aliel Machado (PV/PR) pela:• Comissão de Desenvolvimento Econômico, que conclui pela aprovação do Projeto de Lei nº 4.675, de 2025, na forma do Substitutivo adotado.• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária do Projeto de Lei nº 4.675, de 2025, e do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico; e, no mérito, pela sua aprovação, na forma do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade e juridicidade do Projeto de Lei nº 4.675, de 2025, e do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico; e, no mérito, pela sua aprovação, na forma do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico. Encaminhou a Votação a Deputada Soraya Santos (PL/RJ). Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da discussão por uma sessão. Retirado pelo autor. Discutiram a Matéria: os Deputados Bia Kicis (PL/DF), Tarcísio Motta (PSOL/RJ), Gilson Marques (NOVO/SC), Jandira Feghali (PCdoB/RJ), Kim Kataguiri (MISSÃO/SP) e Florentino Neto (PT/PI). Encerrada a discussão.  O Projeto foi emendado. Foram apresentadas as Emendas de Plenário n°s 1 a 45.  Parecer às Emendas de Plenário proferido pelo Relator Dep. Aliel Machado (PV/PR) pela:• Comissão de Desenvolvimento Econômico, que conclui pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada, e pela rejeição das demais Emendas.• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita adiamento da votação por uma sessão. Encaminharam a Votação: os Deputados Gilson Marques (NOVO/SC) e Túlio Gadêlha (PSD/PE). Rejeitado o Requerimento. Sim: 166; Não: 277; Abstenção: 2; Total: 445. Votação em turno único. Encaminharam a Votação da Matéria: Dep. Túlio Gadêlha (PSD-PE), Dep. Gilson Marques (NOVO-SC) e Dep. Kim Kataguiri (MISSÃO-SP). Verificação da votação, solicitada pelos Deputados, Líderes, em razão do resultado proclamado pela Mesa: \"Aprovado\", passando-se à votação pelo processo nominal. Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.675, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvados os destaques. Sim: 311; Não: 160; Abstenção: 2; Total: 473. Votação do DTQ 12 (PL): Emenda de Plenário n. 21. (161, II) Votação do DTQ 9 (PL): Emenda de Plenário n. 26. (161, II)  Encaminhou a Votação a Deputada Bia Kicis (PL/DF). Rejeitada a Emenda de Plenário nº 21. Em consequência, ficam prejudicados o Substitutivo, a proposição inicial e as emendas apresentadas. Rejeitada a Emenda de Plenário nº 26. Votação do DTQ 11 (PL): Emenda de Plenário n. 29. (161, II)  Encaminhou a Votação o Deputado Gilson Marques (NOVO/SC). Rejeitada a Emenda de Plenário nº 29. Votação do DTQ 8 (PL): Emenda de Plenário n. 12. (161, II)  Encaminhou a Votação a Deputada Bia Kicis (PL/DF). Rejeitada a Emenda de Plenário nº 12. Votação do DTQ 3 (NOVO): Emenda de Plenário n. 24. (161, II) Encaminhou a Votação o Deputado Gilson Marques (NOVO/SC). Rejeitada a Emenda de Plenário nº 24. Votação do DTQ 2 (Fdr PSOL-REDE): Destaque para Votação em Separado da expressão “ou onerosa”, constante da alínea “b” do inciso II do art. 47-E da Lei nº 12.529, de 30 de novembro de 2011, inserido pelo art. 1º do Substitutivo, apresentado ao PL 4675/2025. (161, I) Encaminhou a Votação o Deputado Tarcísio Motta (PSOL/RJ). Mantido o texto. Votação da Redação Final. Aprovada a Redação Final assinada pelo relator, Dep. Aliel Machado (PV-PR). A matéria vai ao Senado Federal (PL 4.675-A/2025). Retirado o DTQ 1 (NOVO): Destaque para Votação em Separado do Título V-A da Lei n. 12.529/2011, incluído pelo art. 1° do PL 4675/2025, com fins de supressão, apresentado ao PL 4675/2025. (161, I)  Retirado o DTQ 5 (PL): Emenda de Plenário n. 6. (161, II) Retirado o DTQ 4 (PL): Emenda de Plenário n. 5. (161, II) Retirado o DTQ 6 (PL): Emenda de plenário n. 2. (161, II) Retirado o DTQ 7 (PL): Emenda de Plenário n. 22. (161, II) Retirado o DTQ 10 (PL): Emenda de Plenário n. 27. (161, II)"
+    },
+    {
+      "ordem": 12,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 4675/2025",
+      "proposicao_": {
+        "id": 2662038,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662038",
+        "siglaTipo": "PEP",
+        "codTipo": 442,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer às Emendas de Plenário proferido pelo Relator Dep. Aliel Machado (PV/PR) pela: • Comissão de Desenvolvimento Econômico, que conclui pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada, e pela rejeição das demais Emendas. • Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas.",
+        "dataApresentacao": "2025-09-18T20:09"
+      },
+      "relator": {
+        "id": 178927,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178927",
+        "nome": "Aliel Machado",
+        "siglaPartido": "PV",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36851",
+        "siglaUf": "PR",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/178927.jpg",
+        "email": "dep.alielmachado@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2562481,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2562481",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "4675",
+        "ano": "2025",
+        "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2562481-50/",
+      "situacaoItem": "Discussão em turno único. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita votação nominal para o Requerimento de retirada de pauta deste Projeto de Lei. Rejeitado o Requerimento. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita a retirada de pauta deste Projeto de Lei. Rejeitado o Requerimento. Parecer proferido em Plenário pelo Relator Dep. Aliel Machado (PV/PR) pela:• Comissão de Desenvolvimento Econômico, que conclui pela aprovação do Projeto de Lei nº 4.675, de 2025, na forma do Substitutivo adotado.• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária do Projeto de Lei nº 4.675, de 2025, e do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico; e, no mérito, pela sua aprovação, na forma do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade e juridicidade do Projeto de Lei nº 4.675, de 2025, e do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico; e, no mérito, pela sua aprovação, na forma do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico. Encaminhou a Votação a Deputada Soraya Santos (PL/RJ). Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da discussão por uma sessão. Retirado pelo autor. Discutiram a Matéria: os Deputados Bia Kicis (PL/DF), Tarcísio Motta (PSOL/RJ), Gilson Marques (NOVO/SC), Jandira Feghali (PCdoB/RJ), Kim Kataguiri (MISSÃO/SP) e Florentino Neto (PT/PI). Encerrada a discussão.  O Projeto foi emendado. Foram apresentadas as Emendas de Plenário n°s 1 a 45.  Parecer às Emendas de Plenário proferido pelo Relator Dep. Aliel Machado (PV/PR) pela:• Comissão de Desenvolvimento Econômico, que conclui pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada, e pela rejeição das demais Emendas.• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita adiamento da votação por uma sessão. Encaminharam a Votação: os Deputados Gilson Marques (NOVO/SC) e Túlio Gadêlha (PSD/PE). Rejeitado o Requerimento. Sim: 166; Não: 277; Abstenção: 2; Total: 445. Votação em turno único. Encaminharam a Votação da Matéria: Dep. Túlio Gadêlha (PSD-PE), Dep. Gilson Marques (NOVO-SC) e Dep. Kim Kataguiri (MISSÃO-SP). Verificação da votação, solicitada pelos Deputados, Líderes, em razão do resultado proclamado pela Mesa: \"Aprovado\", passando-se à votação pelo processo nominal. Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.675, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvados os destaques. Sim: 311; Não: 160; Abstenção: 2; Total: 473. Votação do DTQ 12 (PL): Emenda de Plenário n. 21. (161, II) Votação do DTQ 9 (PL): Emenda de Plenário n. 26. (161, II)  Encaminhou a Votação a Deputada Bia Kicis (PL/DF). Rejeitada a Emenda de Plenário nº 21. Em consequência, ficam prejudicados o Substitutivo, a proposição inicial e as emendas apresentadas. Rejeitada a Emenda de Plenário nº 26. Votação do DTQ 11 (PL): Emenda de Plenário n. 29. (161, II)  Encaminhou a Votação o Deputado Gilson Marques (NOVO/SC). Rejeitada a Emenda de Plenário nº 29. Votação do DTQ 8 (PL): Emenda de Plenário n. 12. (161, II)  Encaminhou a Votação a Deputada Bia Kicis (PL/DF). Rejeitada a Emenda de Plenário nº 12. Votação do DTQ 3 (NOVO): Emenda de Plenário n. 24. (161, II) Encaminhou a Votação o Deputado Gilson Marques (NOVO/SC). Rejeitada a Emenda de Plenário nº 24. Votação do DTQ 2 (Fdr PSOL-REDE): Destaque para Votação em Separado da expressão “ou onerosa”, constante da alínea “b” do inciso II do art. 47-E da Lei nº 12.529, de 30 de novembro de 2011, inserido pelo art. 1º do Substitutivo, apresentado ao PL 4675/2025. (161, I) Encaminhou a Votação o Deputado Tarcísio Motta (PSOL/RJ). Mantido o texto. Votação da Redação Final. Aprovada a Redação Final assinada pelo relator, Dep. Aliel Machado (PV-PR). A matéria vai ao Senado Federal (PL 4.675-A/2025). Retirado o DTQ 1 (NOVO): Destaque para Votação em Separado do Título V-A da Lei n. 12.529/2011, incluído pelo art. 1° do PL 4675/2025, com fins de supressão, apresentado ao PL 4675/2025. (161, I)  Retirado o DTQ 5 (PL): Emenda de Plenário n. 6. (161, II) Retirado o DTQ 4 (PL): Emenda de Plenário n. 5. (161, II) Retirado o DTQ 6 (PL): Emenda de plenário n. 2. (161, II) Retirado o DTQ 7 (PL): Emenda de Plenário n. 22. (161, II) Retirado o DTQ 10 (PL): Emenda de Plenário n. 27. (161, II)"
+    },
+    {
+      "ordem": 12,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 4675/2025",
+      "proposicao_": {
+        "id": 2662038,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662038",
+        "siglaTipo": "PEP",
+        "codTipo": 442,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer às Emendas de Plenário proferido pelo Relator Dep. Aliel Machado (PV/PR) pela: • Comissão de Desenvolvimento Econômico, que conclui pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada, e pela rejeição das demais Emendas. • Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas.",
+        "dataApresentacao": "2025-09-18T20:09"
+      },
+      "relator": {
+        "id": 178927,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178927",
+        "nome": "Aliel Machado",
+        "siglaPartido": "PV",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36851",
+        "siglaUf": "PR",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/178927.jpg",
+        "email": "dep.alielmachado@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2562481,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2562481",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "4675",
+        "ano": "2025",
+        "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2562481-52/",
+      "situacaoItem": "Discussão em turno único. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita votação nominal para o Requerimento de retirada de pauta deste Projeto de Lei. Rejeitado o Requerimento. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita a retirada de pauta deste Projeto de Lei. Rejeitado o Requerimento. Parecer proferido em Plenário pelo Relator Dep. Aliel Machado (PV/PR) pela:• Comissão de Desenvolvimento Econômico, que conclui pela aprovação do Projeto de Lei nº 4.675, de 2025, na forma do Substitutivo adotado.• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária do Projeto de Lei nº 4.675, de 2025, e do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico; e, no mérito, pela sua aprovação, na forma do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade e juridicidade do Projeto de Lei nº 4.675, de 2025, e do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico; e, no mérito, pela sua aprovação, na forma do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico. Encaminhou a Votação a Deputada Soraya Santos (PL/RJ). Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da discussão por uma sessão. Retirado pelo autor. Discutiram a Matéria: os Deputados Bia Kicis (PL/DF), Tarcísio Motta (PSOL/RJ), Gilson Marques (NOVO/SC), Jandira Feghali (PCdoB/RJ), Kim Kataguiri (MISSÃO/SP) e Florentino Neto (PT/PI). Encerrada a discussão.  O Projeto foi emendado. Foram apresentadas as Emendas de Plenário n°s 1 a 45.  Parecer às Emendas de Plenário proferido pelo Relator Dep. Aliel Machado (PV/PR) pela:• Comissão de Desenvolvimento Econômico, que conclui pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada, e pela rejeição das demais Emendas.• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita adiamento da votação por uma sessão. Encaminharam a Votação: os Deputados Gilson Marques (NOVO/SC) e Túlio Gadêlha (PSD/PE). Rejeitado o Requerimento. Sim: 166; Não: 277; Abstenção: 2; Total: 445. Votação em turno único. Encaminharam a Votação da Matéria: Dep. Túlio Gadêlha (PSD-PE), Dep. Gilson Marques (NOVO-SC) e Dep. Kim Kataguiri (MISSÃO-SP). Verificação da votação, solicitada pelos Deputados, Líderes, em razão do resultado proclamado pela Mesa: \"Aprovado\", passando-se à votação pelo processo nominal. Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.675, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvados os destaques. Sim: 311; Não: 160; Abstenção: 2; Total: 473. Votação do DTQ 12 (PL): Emenda de Plenário n. 21. (161, II) Votação do DTQ 9 (PL): Emenda de Plenário n. 26. (161, II)  Encaminhou a Votação a Deputada Bia Kicis (PL/DF). Rejeitada a Emenda de Plenário nº 21. Em consequência, ficam prejudicados o Substitutivo, a proposição inicial e as emendas apresentadas. Rejeitada a Emenda de Plenário nº 26. Votação do DTQ 11 (PL): Emenda de Plenário n. 29. (161, II)  Encaminhou a Votação o Deputado Gilson Marques (NOVO/SC). Rejeitada a Emenda de Plenário nº 29. Votação do DTQ 8 (PL): Emenda de Plenário n. 12. (161, II)  Encaminhou a Votação a Deputada Bia Kicis (PL/DF). Rejeitada a Emenda de Plenário nº 12. Votação do DTQ 3 (NOVO): Emenda de Plenário n. 24. (161, II) Encaminhou a Votação o Deputado Gilson Marques (NOVO/SC). Rejeitada a Emenda de Plenário nº 24. Votação do DTQ 2 (Fdr PSOL-REDE): Destaque para Votação em Separado da expressão “ou onerosa”, constante da alínea “b” do inciso II do art. 47-E da Lei nº 12.529, de 30 de novembro de 2011, inserido pelo art. 1º do Substitutivo, apresentado ao PL 4675/2025. (161, I) Encaminhou a Votação o Deputado Tarcísio Motta (PSOL/RJ). Mantido o texto. Votação da Redação Final. Aprovada a Redação Final assinada pelo relator, Dep. Aliel Machado (PV-PR). A matéria vai ao Senado Federal (PL 4.675-A/2025). Retirado o DTQ 1 (NOVO): Destaque para Votação em Separado do Título V-A da Lei n. 12.529/2011, incluído pelo art. 1° do PL 4675/2025, com fins de supressão, apresentado ao PL 4675/2025. (161, I)  Retirado o DTQ 5 (PL): Emenda de Plenário n. 6. (161, II) Retirado o DTQ 4 (PL): Emenda de Plenário n. 5. (161, II) Retirado o DTQ 6 (PL): Emenda de plenário n. 2. (161, II) Retirado o DTQ 7 (PL): Emenda de Plenário n. 22. (161, II) Retirado o DTQ 10 (PL): Emenda de Plenário n. 27. (161, II)"
+    },
+    {
+      "ordem": 12,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 4675/2025",
+      "proposicao_": {
+        "id": 2662038,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662038",
+        "siglaTipo": "PEP",
+        "codTipo": 442,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer às Emendas de Plenário proferido pelo Relator Dep. Aliel Machado (PV/PR) pela: • Comissão de Desenvolvimento Econômico, que conclui pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada, e pela rejeição das demais Emendas. • Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas.",
+        "dataApresentacao": "2025-09-18T20:09"
+      },
+      "relator": {
+        "id": 178927,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178927",
+        "nome": "Aliel Machado",
+        "siglaPartido": "PV",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36851",
+        "siglaUf": "PR",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/178927.jpg",
+        "email": "dep.alielmachado@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2562481,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2562481",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "4675",
+        "ano": "2025",
+        "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2562481-55/",
+      "situacaoItem": "Discussão em turno único. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita votação nominal para o Requerimento de retirada de pauta deste Projeto de Lei. Rejeitado o Requerimento. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita a retirada de pauta deste Projeto de Lei. Rejeitado o Requerimento. Parecer proferido em Plenário pelo Relator Dep. Aliel Machado (PV/PR) pela:• Comissão de Desenvolvimento Econômico, que conclui pela aprovação do Projeto de Lei nº 4.675, de 2025, na forma do Substitutivo adotado.• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária do Projeto de Lei nº 4.675, de 2025, e do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico; e, no mérito, pela sua aprovação, na forma do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade e juridicidade do Projeto de Lei nº 4.675, de 2025, e do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico; e, no mérito, pela sua aprovação, na forma do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico. Encaminhou a Votação a Deputada Soraya Santos (PL/RJ). Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da discussão por uma sessão. Retirado pelo autor. Discutiram a Matéria: os Deputados Bia Kicis (PL/DF), Tarcísio Motta (PSOL/RJ), Gilson Marques (NOVO/SC), Jandira Feghali (PCdoB/RJ), Kim Kataguiri (MISSÃO/SP) e Florentino Neto (PT/PI). Encerrada a discussão.  O Projeto foi emendado. Foram apresentadas as Emendas de Plenário n°s 1 a 45.  Parecer às Emendas de Plenário proferido pelo Relator Dep. Aliel Machado (PV/PR) pela:• Comissão de Desenvolvimento Econômico, que conclui pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada, e pela rejeição das demais Emendas.• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita adiamento da votação por uma sessão. Encaminharam a Votação: os Deputados Gilson Marques (NOVO/SC) e Túlio Gadêlha (PSD/PE). Rejeitado o Requerimento. Sim: 166; Não: 277; Abstenção: 2; Total: 445. Votação em turno único. Encaminharam a Votação da Matéria: Dep. Túlio Gadêlha (PSD-PE), Dep. Gilson Marques (NOVO-SC) e Dep. Kim Kataguiri (MISSÃO-SP). Verificação da votação, solicitada pelos Deputados, Líderes, em razão do resultado proclamado pela Mesa: \"Aprovado\", passando-se à votação pelo processo nominal. Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.675, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvados os destaques. Sim: 311; Não: 160; Abstenção: 2; Total: 473. Votação do DTQ 12 (PL): Emenda de Plenário n. 21. (161, II) Votação do DTQ 9 (PL): Emenda de Plenário n. 26. (161, II)  Encaminhou a Votação a Deputada Bia Kicis (PL/DF). Rejeitada a Emenda de Plenário nº 21. Em consequência, ficam prejudicados o Substitutivo, a proposição inicial e as emendas apresentadas. Rejeitada a Emenda de Plenário nº 26. Votação do DTQ 11 (PL): Emenda de Plenário n. 29. (161, II)  Encaminhou a Votação o Deputado Gilson Marques (NOVO/SC). Rejeitada a Emenda de Plenário nº 29. Votação do DTQ 8 (PL): Emenda de Plenário n. 12. (161, II)  Encaminhou a Votação a Deputada Bia Kicis (PL/DF). Rejeitada a Emenda de Plenário nº 12. Votação do DTQ 3 (NOVO): Emenda de Plenário n. 24. (161, II) Encaminhou a Votação o Deputado Gilson Marques (NOVO/SC). Rejeitada a Emenda de Plenário nº 24. Votação do DTQ 2 (Fdr PSOL-REDE): Destaque para Votação em Separado da expressão “ou onerosa”, constante da alínea “b” do inciso II do art. 47-E da Lei nº 12.529, de 30 de novembro de 2011, inserido pelo art. 1º do Substitutivo, apresentado ao PL 4675/2025. (161, I) Encaminhou a Votação o Deputado Tarcísio Motta (PSOL/RJ). Mantido o texto. Votação da Redação Final. Aprovada a Redação Final assinada pelo relator, Dep. Aliel Machado (PV-PR). A matéria vai ao Senado Federal (PL 4.675-A/2025). Retirado o DTQ 1 (NOVO): Destaque para Votação em Separado do Título V-A da Lei n. 12.529/2011, incluído pelo art. 1° do PL 4675/2025, com fins de supressão, apresentado ao PL 4675/2025. (161, I)  Retirado o DTQ 5 (PL): Emenda de Plenário n. 6. (161, II) Retirado o DTQ 4 (PL): Emenda de Plenário n. 5. (161, II) Retirado o DTQ 6 (PL): Emenda de plenário n. 2. (161, II) Retirado o DTQ 7 (PL): Emenda de Plenário n. 22. (161, II) Retirado o DTQ 10 (PL): Emenda de Plenário n. 27. (161, II)"
+    },
+    {
+      "ordem": 12,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 4675/2025",
+      "proposicao_": {
+        "id": 2662038,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662038",
+        "siglaTipo": "PEP",
+        "codTipo": 442,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer às Emendas de Plenário proferido pelo Relator Dep. Aliel Machado (PV/PR) pela: • Comissão de Desenvolvimento Econômico, que conclui pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada, e pela rejeição das demais Emendas. • Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas.",
+        "dataApresentacao": "2025-09-18T20:09"
+      },
+      "relator": {
+        "id": 178927,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178927",
+        "nome": "Aliel Machado",
+        "siglaPartido": "PV",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36851",
+        "siglaUf": "PR",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/178927.jpg",
+        "email": "dep.alielmachado@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2562481,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2562481",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "4675",
+        "ano": "2025",
+        "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2562481-60/",
+      "situacaoItem": "Discussão em turno único. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita votação nominal para o Requerimento de retirada de pauta deste Projeto de Lei. Rejeitado o Requerimento. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita a retirada de pauta deste Projeto de Lei. Rejeitado o Requerimento. Parecer proferido em Plenário pelo Relator Dep. Aliel Machado (PV/PR) pela:• Comissão de Desenvolvimento Econômico, que conclui pela aprovação do Projeto de Lei nº 4.675, de 2025, na forma do Substitutivo adotado.• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária do Projeto de Lei nº 4.675, de 2025, e do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico; e, no mérito, pela sua aprovação, na forma do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade e juridicidade do Projeto de Lei nº 4.675, de 2025, e do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico; e, no mérito, pela sua aprovação, na forma do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico. Encaminhou a Votação a Deputada Soraya Santos (PL/RJ). Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da discussão por uma sessão. Retirado pelo autor. Discutiram a Matéria: os Deputados Bia Kicis (PL/DF), Tarcísio Motta (PSOL/RJ), Gilson Marques (NOVO/SC), Jandira Feghali (PCdoB/RJ), Kim Kataguiri (MISSÃO/SP) e Florentino Neto (PT/PI). Encerrada a discussão.  O Projeto foi emendado. Foram apresentadas as Emendas de Plenário n°s 1 a 45.  Parecer às Emendas de Plenário proferido pelo Relator Dep. Aliel Machado (PV/PR) pela:• Comissão de Desenvolvimento Econômico, que conclui pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada, e pela rejeição das demais Emendas.• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita adiamento da votação por uma sessão. Encaminharam a Votação: os Deputados Gilson Marques (NOVO/SC) e Túlio Gadêlha (PSD/PE). Rejeitado o Requerimento. Sim: 166; Não: 277; Abstenção: 2; Total: 445. Votação em turno único. Encaminharam a Votação da Matéria: Dep. Túlio Gadêlha (PSD-PE), Dep. Gilson Marques (NOVO-SC) e Dep. Kim Kataguiri (MISSÃO-SP). Verificação da votação, solicitada pelos Deputados, Líderes, em razão do resultado proclamado pela Mesa: \"Aprovado\", passando-se à votação pelo processo nominal. Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.675, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvados os destaques. Sim: 311; Não: 160; Abstenção: 2; Total: 473. Votação do DTQ 12 (PL): Emenda de Plenário n. 21. (161, II) Votação do DTQ 9 (PL): Emenda de Plenário n. 26. (161, II)  Encaminhou a Votação a Deputada Bia Kicis (PL/DF). Rejeitada a Emenda de Plenário nº 21. Em consequência, ficam prejudicados o Substitutivo, a proposição inicial e as emendas apresentadas. Rejeitada a Emenda de Plenário nº 26. Votação do DTQ 11 (PL): Emenda de Plenário n. 29. (161, II)  Encaminhou a Votação o Deputado Gilson Marques (NOVO/SC). Rejeitada a Emenda de Plenário nº 29. Votação do DTQ 8 (PL): Emenda de Plenário n. 12. (161, II)  Encaminhou a Votação a Deputada Bia Kicis (PL/DF). Rejeitada a Emenda de Plenário nº 12. Votação do DTQ 3 (NOVO): Emenda de Plenário n. 24. (161, II) Encaminhou a Votação o Deputado Gilson Marques (NOVO/SC). Rejeitada a Emenda de Plenário nº 24. Votação do DTQ 2 (Fdr PSOL-REDE): Destaque para Votação em Separado da expressão “ou onerosa”, constante da alínea “b” do inciso II do art. 47-E da Lei nº 12.529, de 30 de novembro de 2011, inserido pelo art. 1º do Substitutivo, apresentado ao PL 4675/2025. (161, I) Encaminhou a Votação o Deputado Tarcísio Motta (PSOL/RJ). Mantido o texto. Votação da Redação Final. Aprovada a Redação Final assinada pelo relator, Dep. Aliel Machado (PV-PR). A matéria vai ao Senado Federal (PL 4.675-A/2025). Retirado o DTQ 1 (NOVO): Destaque para Votação em Separado do Título V-A da Lei n. 12.529/2011, incluído pelo art. 1° do PL 4675/2025, com fins de supressão, apresentado ao PL 4675/2025. (161, I)  Retirado o DTQ 5 (PL): Emenda de Plenário n. 6. (161, II) Retirado o DTQ 4 (PL): Emenda de Plenário n. 5. (161, II) Retirado o DTQ 6 (PL): Emenda de plenário n. 2. (161, II) Retirado o DTQ 7 (PL): Emenda de Plenário n. 22. (161, II) Retirado o DTQ 10 (PL): Emenda de Plenário n. 27. (161, II)"
+    },
+    {
+      "ordem": 12,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 4675/2025",
+      "proposicao_": {
+        "id": 2662038,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662038",
+        "siglaTipo": "PEP",
+        "codTipo": 442,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer às Emendas de Plenário proferido pelo Relator Dep. Aliel Machado (PV/PR) pela: • Comissão de Desenvolvimento Econômico, que conclui pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada, e pela rejeição das demais Emendas. • Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas.",
+        "dataApresentacao": "2025-09-18T20:09"
+      },
+      "relator": {
+        "id": 178927,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178927",
+        "nome": "Aliel Machado",
+        "siglaPartido": "PV",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36851",
+        "siglaUf": "PR",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/178927.jpg",
+        "email": "dep.alielmachado@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2562481,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2562481",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "4675",
+        "ano": "2025",
+        "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2562481-63/",
+      "situacaoItem": "Discussão em turno único. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita votação nominal para o Requerimento de retirada de pauta deste Projeto de Lei. Rejeitado o Requerimento. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita a retirada de pauta deste Projeto de Lei. Rejeitado o Requerimento. Parecer proferido em Plenário pelo Relator Dep. Aliel Machado (PV/PR) pela:• Comissão de Desenvolvimento Econômico, que conclui pela aprovação do Projeto de Lei nº 4.675, de 2025, na forma do Substitutivo adotado.• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária do Projeto de Lei nº 4.675, de 2025, e do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico; e, no mérito, pela sua aprovação, na forma do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade e juridicidade do Projeto de Lei nº 4.675, de 2025, e do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico; e, no mérito, pela sua aprovação, na forma do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico. Encaminhou a Votação a Deputada Soraya Santos (PL/RJ). Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da discussão por uma sessão. Retirado pelo autor. Discutiram a Matéria: os Deputados Bia Kicis (PL/DF), Tarcísio Motta (PSOL/RJ), Gilson Marques (NOVO/SC), Jandira Feghali (PCdoB/RJ), Kim Kataguiri (MISSÃO/SP) e Florentino Neto (PT/PI). Encerrada a discussão.  O Projeto foi emendado. Foram apresentadas as Emendas de Plenário n°s 1 a 45.  Parecer às Emendas de Plenário proferido pelo Relator Dep. Aliel Machado (PV/PR) pela:• Comissão de Desenvolvimento Econômico, que conclui pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada, e pela rejeição das demais Emendas.• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita adiamento da votação por uma sessão. Encaminharam a Votação: os Deputados Gilson Marques (NOVO/SC) e Túlio Gadêlha (PSD/PE). Rejeitado o Requerimento. Sim: 166; Não: 277; Abstenção: 2; Total: 445. Votação em turno único. Encaminharam a Votação da Matéria: Dep. Túlio Gadêlha (PSD-PE), Dep. Gilson Marques (NOVO-SC) e Dep. Kim Kataguiri (MISSÃO-SP). Verificação da votação, solicitada pelos Deputados, Líderes, em razão do resultado proclamado pela Mesa: \"Aprovado\", passando-se à votação pelo processo nominal. Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.675, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvados os destaques. Sim: 311; Não: 160; Abstenção: 2; Total: 473. Votação do DTQ 12 (PL): Emenda de Plenário n. 21. (161, II) Votação do DTQ 9 (PL): Emenda de Plenário n. 26. (161, II)  Encaminhou a Votação a Deputada Bia Kicis (PL/DF). Rejeitada a Emenda de Plenário nº 21. Em consequência, ficam prejudicados o Substitutivo, a proposição inicial e as emendas apresentadas. Rejeitada a Emenda de Plenário nº 26. Votação do DTQ 11 (PL): Emenda de Plenário n. 29. (161, II)  Encaminhou a Votação o Deputado Gilson Marques (NOVO/SC). Rejeitada a Emenda de Plenário nº 29. Votação do DTQ 8 (PL): Emenda de Plenário n. 12. (161, II)  Encaminhou a Votação a Deputada Bia Kicis (PL/DF). Rejeitada a Emenda de Plenário nº 12. Votação do DTQ 3 (NOVO): Emenda de Plenário n. 24. (161, II) Encaminhou a Votação o Deputado Gilson Marques (NOVO/SC). Rejeitada a Emenda de Plenário nº 24. Votação do DTQ 2 (Fdr PSOL-REDE): Destaque para Votação em Separado da expressão “ou onerosa”, constante da alínea “b” do inciso II do art. 47-E da Lei nº 12.529, de 30 de novembro de 2011, inserido pelo art. 1º do Substitutivo, apresentado ao PL 4675/2025. (161, I) Encaminhou a Votação o Deputado Tarcísio Motta (PSOL/RJ). Mantido o texto. Votação da Redação Final. Aprovada a Redação Final assinada pelo relator, Dep. Aliel Machado (PV-PR). A matéria vai ao Senado Federal (PL 4.675-A/2025). Retirado o DTQ 1 (NOVO): Destaque para Votação em Separado do Título V-A da Lei n. 12.529/2011, incluído pelo art. 1° do PL 4675/2025, com fins de supressão, apresentado ao PL 4675/2025. (161, I)  Retirado o DTQ 5 (PL): Emenda de Plenário n. 6. (161, II) Retirado o DTQ 4 (PL): Emenda de Plenário n. 5. (161, II) Retirado o DTQ 6 (PL): Emenda de plenário n. 2. (161, II) Retirado o DTQ 7 (PL): Emenda de Plenário n. 22. (161, II) Retirado o DTQ 10 (PL): Emenda de Plenário n. 27. (161, II)"
+    },
+    {
+      "ordem": 12,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 4675/2025",
+      "proposicao_": {
+        "id": 2662038,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662038",
+        "siglaTipo": "PEP",
+        "codTipo": 442,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer às Emendas de Plenário proferido pelo Relator Dep. Aliel Machado (PV/PR) pela: • Comissão de Desenvolvimento Econômico, que conclui pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada, e pela rejeição das demais Emendas. • Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas.",
+        "dataApresentacao": "2025-09-18T20:09"
+      },
+      "relator": {
+        "id": 178927,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178927",
+        "nome": "Aliel Machado",
+        "siglaPartido": "PV",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36851",
+        "siglaUf": "PR",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/178927.jpg",
+        "email": "dep.alielmachado@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2562481,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2562481",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "4675",
+        "ano": "2025",
+        "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2562481-68/",
+      "situacaoItem": "Discussão em turno único. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita votação nominal para o Requerimento de retirada de pauta deste Projeto de Lei. Rejeitado o Requerimento. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita a retirada de pauta deste Projeto de Lei. Rejeitado o Requerimento. Parecer proferido em Plenário pelo Relator Dep. Aliel Machado (PV/PR) pela:• Comissão de Desenvolvimento Econômico, que conclui pela aprovação do Projeto de Lei nº 4.675, de 2025, na forma do Substitutivo adotado.• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária do Projeto de Lei nº 4.675, de 2025, e do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico; e, no mérito, pela sua aprovação, na forma do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade e juridicidade do Projeto de Lei nº 4.675, de 2025, e do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico; e, no mérito, pela sua aprovação, na forma do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Econômico. Encaminhou a Votação a Deputada Soraya Santos (PL/RJ). Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da discussão por uma sessão. Retirado pelo autor. Discutiram a Matéria: os Deputados Bia Kicis (PL/DF), Tarcísio Motta (PSOL/RJ), Gilson Marques (NOVO/SC), Jandira Feghali (PCdoB/RJ), Kim Kataguiri (MISSÃO/SP) e Florentino Neto (PT/PI). Encerrada a discussão.  O Projeto foi emendado. Foram apresentadas as Emendas de Plenário n°s 1 a 45.  Parecer às Emendas de Plenário proferido pelo Relator Dep. Aliel Machado (PV/PR) pela:• Comissão de Desenvolvimento Econômico, que conclui pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada, e pela rejeição das demais Emendas.• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário; e, no mérito, pela aprovação das Emendas n°s 2, 6, 10 e 27, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Desenvolvimento Econômico, e pela rejeição das demais Emendas. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita adiamento da votação por uma sessão. Encaminharam a Votação: os Deputados Gilson Marques (NOVO/SC) e Túlio Gadêlha (PSD/PE). Rejeitado o Requerimento. Sim: 166; Não: 277; Abstenção: 2; Total: 445. Votação em turno único. Encaminharam a Votação da Matéria: Dep. Túlio Gadêlha (PSD-PE), Dep. Gilson Marques (NOVO-SC) e Dep. Kim Kataguiri (MISSÃO-SP). Verificação da votação, solicitada pelos Deputados, Líderes, em razão do resultado proclamado pela Mesa: \"Aprovado\", passando-se à votação pelo processo nominal. Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.675, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvados os destaques. Sim: 311; Não: 160; Abstenção: 2; Total: 473. Votação do DTQ 12 (PL): Emenda de Plenário n. 21. (161, II) Votação do DTQ 9 (PL): Emenda de Plenário n. 26. (161, II)  Encaminhou a Votação a Deputada Bia Kicis (PL/DF). Rejeitada a Emenda de Plenário nº 21. Em consequência, ficam prejudicados o Substitutivo, a proposição inicial e as emendas apresentadas. Rejeitada a Emenda de Plenário nº 26. Votação do DTQ 11 (PL): Emenda de Plenário n. 29. (161, II)  Encaminhou a Votação o Deputado Gilson Marques (NOVO/SC). Rejeitada a Emenda de Plenário nº 29. Votação do DTQ 8 (PL): Emenda de Plenário n. 12. (161, II)  Encaminhou a Votação a Deputada Bia Kicis (PL/DF). Rejeitada a Emenda de Plenário nº 12. Votação do DTQ 3 (NOVO): Emenda de Plenário n. 24. (161, II) Encaminhou a Votação o Deputado Gilson Marques (NOVO/SC). Rejeitada a Emenda de Plenário nº 24. Votação do DTQ 2 (Fdr PSOL-REDE): Destaque para Votação em Separado da expressão “ou onerosa”, constante da alínea “b” do inciso II do art. 47-E da Lei nº 12.529, de 30 de novembro de 2011, inserido pelo art. 1º do Substitutivo, apresentado ao PL 4675/2025. (161, I) Encaminhou a Votação o Deputado Tarcísio Motta (PSOL/RJ). Mantido o texto. Votação da Redação Final. Aprovada a Redação Final assinada pelo relator, Dep. Aliel Machado (PV-PR). A matéria vai ao Senado Federal (PL 4.675-A/2025). Retirado o DTQ 1 (NOVO): Destaque para Votação em Separado do Título V-A da Lei n. 12.529/2011, incluído pelo art. 1° do PL 4675/2025, com fins de supressão, apresentado ao PL 4675/2025. (161, I)  Retirado o DTQ 5 (PL): Emenda de Plenário n. 6. (161, II) Retirado o DTQ 4 (PL): Emenda de Plenário n. 5. (161, II) Retirado o DTQ 6 (PL): Emenda de plenário n. 2. (161, II) Retirado o DTQ 7 (PL): Emenda de Plenário n. 22. (161, II) Retirado o DTQ 10 (PL): Emenda de Plenário n. 27. (161, II)"
+    },
+    {
+      "ordem": 13,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 2427/2026",
+      "proposicao_": {
+        "id": 2625306,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2625306",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 2427,
+        "ano": 2026,
+        "ementa": "Dispõe sobre a possibilidade dos fundos constitucionais de que trata o art. 159, inciso I, alínea c da Constituição Federal, e do Fundo de Desenvolvimento do Nordeste (FDNE), instituído pela Medida Provisória 2.156-5, de 24 de agosto de 2001, oferecerem garantias a operações de crédito voltadas à execução de projetos estruturantes.",
+        "dataApresentacao": "2026-05-18T09:57"
+      },
+      "relator": {
+        "id": 62881,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/62881",
+        "nome": "Danilo Forte",
+        "siglaPartido": null,
+        "uriPartido": null,
+        "siglaUf": "CE",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/62881.jpg",
+        "email": "dep.daniloforte@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Sessão."
+    },
+    {
+      "ordem": 14,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 2653/2026",
+      "proposicao_": {
+        "id": 2662125,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662125",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Leitura realizada em Plenário pelo Dep. Tarcísio Motta (PSOL/RJ) do parecer da Relatora pela: • Comissão de Defesa dos Direitos da Mulher, que conclui pela aprovação do Projeto de Lei nº 2.653, de 2026. • Comissão do Esporte, que conclui pela aprovação do Projeto de Lei nº 2.653, de 2026. • Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 2.653, de 2026. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 2.653, de 2026.",
+        "dataApresentacao": "2026-05-28T18:32"
+      },
+      "relator": {
+        "id": 139285,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/139285",
+        "nome": "Lídice da Mata",
+        "siglaPartido": "PSB",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36832",
+        "siglaUf": "BA",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/139285.jpg",
+        "email": "dep.lidicedamata@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2629121,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629121",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "2653",
+        "ano": "2026",
+        "ementa": "Dispõe sobre a concessão de prêmio às jogadoras da Seleção Brasileira da Copa do Mundo Feminina FIFA 1995.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2629121-19/",
+      "situacaoItem": "Discussão em turno único. Leitura realizada em Plenário pelo Dep. Tarcísio Motta (PSOL/RJ) do parecer da Relatora pela:• Comissão de Defesa dos Direitos da Mulher, que conclui pela aprovação do Projeto de Lei nº 2.653, de 2026.• Comissão do Esporte, que conclui pela aprovação do Projeto de Lei nº 2.653, de 2026.• Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 2.653, de 2026.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 2.653, de 2026. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita votação nominal para o requerimento de adiamento da discussão.  Encaminhou a Votação o Deputado Marcel van Hattem (NOVO/RS). Rejeitado o Requerimento. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da discussão por uma sessão. Rejeitado o Requerimento. Discutiram a Matéria: os Deputados Gilson Marques (NOVO/SC) e Marcel van Hattem (NOVO/RS). Encerrada a discussão.  Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da votação por uma sessão. Votação em turno único. Rejeitado o Requerimento. Aprovado o Projeto de Lei nº 2.653, de 2026. Fica dispensada a Redação Final, nos termos do inciso III do § 2º do artigo 195 do RICD. A matéria vai à Sanção (PL 2.653/2026)."
+    },
+    {
+      "ordem": 14,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 2653/2026",
+      "proposicao_": {
+        "id": 2662125,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662125",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Leitura realizada em Plenário pelo Dep. Tarcísio Motta (PSOL/RJ) do parecer da Relatora pela: • Comissão de Defesa dos Direitos da Mulher, que conclui pela aprovação do Projeto de Lei nº 2.653, de 2026. • Comissão do Esporte, que conclui pela aprovação do Projeto de Lei nº 2.653, de 2026. • Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 2.653, de 2026. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 2.653, de 2026.",
+        "dataApresentacao": "2026-05-28T18:32"
+      },
+      "relator": {
+        "id": 139285,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/139285",
+        "nome": "Lídice da Mata",
+        "siglaPartido": "PSB",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36832",
+        "siglaUf": "BA",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/139285.jpg",
+        "email": "dep.lidicedamata@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2629121,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629121",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "2653",
+        "ano": "2026",
+        "ementa": "Dispõe sobre a concessão de prêmio às jogadoras da Seleção Brasileira da Copa do Mundo Feminina FIFA 1995.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2629121-21/",
+      "situacaoItem": "Discussão em turno único. Leitura realizada em Plenário pelo Dep. Tarcísio Motta (PSOL/RJ) do parecer da Relatora pela:• Comissão de Defesa dos Direitos da Mulher, que conclui pela aprovação do Projeto de Lei nº 2.653, de 2026.• Comissão do Esporte, que conclui pela aprovação do Projeto de Lei nº 2.653, de 2026.• Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 2.653, de 2026.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 2.653, de 2026. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita votação nominal para o requerimento de adiamento da discussão.  Encaminhou a Votação o Deputado Marcel van Hattem (NOVO/RS). Rejeitado o Requerimento. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da discussão por uma sessão. Rejeitado o Requerimento. Discutiram a Matéria: os Deputados Gilson Marques (NOVO/SC) e Marcel van Hattem (NOVO/RS). Encerrada a discussão.  Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da votação por uma sessão. Votação em turno único. Rejeitado o Requerimento. Aprovado o Projeto de Lei nº 2.653, de 2026. Fica dispensada a Redação Final, nos termos do inciso III do § 2º do artigo 195 do RICD. A matéria vai à Sanção (PL 2.653/2026)."
+    },
+    {
+      "ordem": 14,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 2653/2026",
+      "proposicao_": {
+        "id": 2662125,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662125",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Leitura realizada em Plenário pelo Dep. Tarcísio Motta (PSOL/RJ) do parecer da Relatora pela: • Comissão de Defesa dos Direitos da Mulher, que conclui pela aprovação do Projeto de Lei nº 2.653, de 2026. • Comissão do Esporte, que conclui pela aprovação do Projeto de Lei nº 2.653, de 2026. • Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 2.653, de 2026. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 2.653, de 2026.",
+        "dataApresentacao": "2026-05-28T18:32"
+      },
+      "relator": {
+        "id": 139285,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/139285",
+        "nome": "Lídice da Mata",
+        "siglaPartido": "PSB",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36832",
+        "siglaUf": "BA",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/139285.jpg",
+        "email": "dep.lidicedamata@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2629121,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629121",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "2653",
+        "ano": "2026",
+        "ementa": "Dispõe sobre a concessão de prêmio às jogadoras da Seleção Brasileira da Copa do Mundo Feminina FIFA 1995.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2629121-26/",
+      "situacaoItem": "Discussão em turno único. Leitura realizada em Plenário pelo Dep. Tarcísio Motta (PSOL/RJ) do parecer da Relatora pela:• Comissão de Defesa dos Direitos da Mulher, que conclui pela aprovação do Projeto de Lei nº 2.653, de 2026.• Comissão do Esporte, que conclui pela aprovação do Projeto de Lei nº 2.653, de 2026.• Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 2.653, de 2026.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 2.653, de 2026. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita votação nominal para o requerimento de adiamento da discussão.  Encaminhou a Votação o Deputado Marcel van Hattem (NOVO/RS). Rejeitado o Requerimento. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da discussão por uma sessão. Rejeitado o Requerimento. Discutiram a Matéria: os Deputados Gilson Marques (NOVO/SC) e Marcel van Hattem (NOVO/RS). Encerrada a discussão.  Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da votação por uma sessão. Votação em turno único. Rejeitado o Requerimento. Aprovado o Projeto de Lei nº 2.653, de 2026. Fica dispensada a Redação Final, nos termos do inciso III do § 2º do artigo 195 do RICD. A matéria vai à Sanção (PL 2.653/2026)."
+    },
+    {
+      "ordem": 14,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 2653/2026",
+      "proposicao_": {
+        "id": 2662125,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662125",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Leitura realizada em Plenário pelo Dep. Tarcísio Motta (PSOL/RJ) do parecer da Relatora pela: • Comissão de Defesa dos Direitos da Mulher, que conclui pela aprovação do Projeto de Lei nº 2.653, de 2026. • Comissão do Esporte, que conclui pela aprovação do Projeto de Lei nº 2.653, de 2026. • Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 2.653, de 2026. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 2.653, de 2026.",
+        "dataApresentacao": "2026-05-28T18:32"
+      },
+      "relator": {
+        "id": 139285,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/139285",
+        "nome": "Lídice da Mata",
+        "siglaPartido": "PSB",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36832",
+        "siglaUf": "BA",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/139285.jpg",
+        "email": "dep.lidicedamata@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2629121,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629121",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "2653",
+        "ano": "2026",
+        "ementa": "Dispõe sobre a concessão de prêmio às jogadoras da Seleção Brasileira da Copa do Mundo Feminina FIFA 1995.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2629121-27/",
+      "situacaoItem": "Discussão em turno único. Leitura realizada em Plenário pelo Dep. Tarcísio Motta (PSOL/RJ) do parecer da Relatora pela:• Comissão de Defesa dos Direitos da Mulher, que conclui pela aprovação do Projeto de Lei nº 2.653, de 2026.• Comissão do Esporte, que conclui pela aprovação do Projeto de Lei nº 2.653, de 2026.• Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 2.653, de 2026.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 2.653, de 2026. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita votação nominal para o requerimento de adiamento da discussão.  Encaminhou a Votação o Deputado Marcel van Hattem (NOVO/RS). Rejeitado o Requerimento. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da discussão por uma sessão. Rejeitado o Requerimento. Discutiram a Matéria: os Deputados Gilson Marques (NOVO/SC) e Marcel van Hattem (NOVO/RS). Encerrada a discussão.  Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da votação por uma sessão. Votação em turno único. Rejeitado o Requerimento. Aprovado o Projeto de Lei nº 2.653, de 2026. Fica dispensada a Redação Final, nos termos do inciso III do § 2º do artigo 195 do RICD. A matéria vai à Sanção (PL 2.653/2026)."
+    },
+    {
+      "ordem": 15,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 3716/2026",
+      "proposicao_": {
+        "id": 2639692,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2639692",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 3716,
+        "ano": 2026,
+        "ementa": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004.",
+        "dataApresentacao": "2026-07-15T12:40"
+      },
+      "relator": {
+        "id": 62881,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/62881",
+        "nome": "Danilo Forte",
+        "siglaPartido": null,
+        "uriPartido": null,
+        "siglaUf": "CE",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/62881.jpg",
+        "email": "dep.daniloforte@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Sessão."
+    },
+    {
+      "ordem": 16,
+      "topico": "Discussão",
+      "regime": "Especial (Art. 202 c/c 191, I, RICD)",
+      "codRegime": 106,
+      "titulo": "PEC 34/2024",
+      "proposicao_": {
+        "id": 2458742,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458742",
+        "siglaTipo": "PEC",
+        "codTipo": 136,
+        "numero": 34,
+        "ano": 2024,
+        "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+        "dataApresentacao": "2024-09-19T13:19"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Sessão."
+    },
+    {
+      "ordem": 17,
+      "topico": "Discussão",
+      "regime": "Ordinário (Art. 151, III, RICD)",
+      "codRegime": 14,
+      "titulo": "PL 2826/2024",
+      "proposicao_": {
+        "id": 2448532,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2448532",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 2826,
+        "ano": 2024,
+        "ementa": "Altera o artigo 261 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal Brasileiro, para dispor sobre aquisição, preparação ou utilização de embarcação ou aeronave para ato de violência, inclui o art. 261-A à referida lei, para estabelecer como crime a direção de aeronave sem o devido licenciamento,  revoga os artigos 33 e 35 da Lei nº 3.688, de 3 de outubro de  1941,e dá outras providências.",
+        "dataApresentacao": "2024-07-10T13:41"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2448532-39/",
+      "situacaoItem": "Discussão em turno único. Encerrada a discussão.  Votação em turno único. Aprovado o Substitutivo ao Projeto de Lei nº 2.826, de 2024, da Comissão de Constituição e Justiça e de Cidadania. Em consequência, fica prejudicada a proposição inicial.   A matéria vai à Comissão de Constituição e Justiça e de Cidadania, para elaboração da Redação Final."
+    }
+  ],
+  "links": [
+    {
+      "rel": "self",
+      "href": "https://dadosabertos.camara.leg.br/api/v2/eventos/85631/pauta"
+    }
+  ]
+}

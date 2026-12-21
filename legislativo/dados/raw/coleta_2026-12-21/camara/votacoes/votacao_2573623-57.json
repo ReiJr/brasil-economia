@@ -1,0 +1,172 @@
+{
+  "resumo": {
+    "id": "2573623-57",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2573623-57",
+    "data": "2026-12-16",
+    "dataHoraRegistro": "2026-12-17T01:10:28",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Inácio Arruda (PCdoB/CE).",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2573623,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2573623",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 5294,
+        "ano": 2025,
+        "ementa": "Institui a Política Nacional de Tecnologia e Inovação Social, define suas diretrizes e objetivos, estabelece atribuições para instituições de ciência e tecnologia, cria o Comitê Técnico de Avaliação de Conformidade, disciplina mecanismos de compras públicas e o regime de propriedade intelectual, e dá outras providências.",
+        "dataApresentacao": "2025-10-21T12:14"
+      }
+    ],
+    "id": "2573623-57",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2573623-57",
+    "data": "2026-12-16",
+    "dataHoraRegistro": "2026-12-17T01:10:28",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+    "idEvento": 85774,
+    "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Inácio Arruda (PCdoB/CE).",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação da Redação Final.",
+    "dataHoraUltimaAberturaVotacao": "2026-12-17T01:10:08",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-12-17T01:06:56",
+      "descricao": "Parecer proferido em Plenário pelo Relator Dep. Inácio Arruda (PCdoB/CE) pela:\r\n• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária, observadas as verificações técnicas pertinentes; e, no mérito, pela aprovação do Projeto de Lei nº 5.294, de 2025, nos termos do Substitutivo da Comissão de Ciência, Tecnologia e Inovação.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.294, de 2025, nos termos do Substitutivo da Comissão de Ciência, Tecnologia e Inovação.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667083"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2667078,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667078",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Requerimento para Retirada de Tramitação de RPD/DTQ - PL 5294/2025",
+        "dataApresentacao": "2026-12-17T00:50"
+      },
+      {
+        "id": 2667076,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667076",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 5294/2025",
+        "dataApresentacao": "2026-12-17T00:45"
+      },
+      {
+        "id": 2667077,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667077",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 5294/2025-Destaque para Votação em Separado - PL 5294/2025",
+        "dataApresentacao": "2026-12-17T00:45"
+      },
+      {
+        "id": 2667072,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667072",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 5294/2025",
+        "dataApresentacao": "2026-12-17T00:31"
+      },
+      {
+        "id": 2667073,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667073",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 5294/2025-Destaque para Votação em Separado - PL 5294/2025",
+        "dataApresentacao": "2026-12-17T00:31"
+      },
+      {
+        "id": 2666658,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666658",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Institui a Política Nacional de Tecnologia e Inovação Social, define suas diretrizes e objetivos, estabelece atribuições para instituições de ciência e tecnologia, cria o Comitê Técnico de Avaliação de Conformidade, disciplina mecanismos de compras públicas e o regime de propriedade intelectual, e dá outras providências.\nAutora: Deputada Jandira Feghali\nRelator: Deputado Inácio Arruda",
+        "dataApresentacao": "2026-12-16T14:11"
+      },
+      {
+        "id": 2667083,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667083",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pelo Relator Dep. Inácio Arruda (PCdoB/CE) pela:\n• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária, observadas as verificações técnicas pertinentes; e, no mérito, pela aprovação do Projeto de Lei nº 5.294, de 2025, nos termos do Substitutivo da Comissão de Ciência, Tecnologia e Inovação.\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.294, de 2025, nos termos do Substitutivo da Comissão de Ciência, Tecnologia e Inovação.",
+        "dataApresentacao": "2026-12-16T12:00"
+      },
+      {
+        "id": 2664643,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664643",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 5294/2025",
+        "dataApresentacao": "2026-12-11T09:27"
+      },
+      {
+        "id": 2664644,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664644",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 5294/2025-Requerimento de Retirada de Matéria da Pauta - PL 5294/2025",
+        "dataApresentacao": "2026-12-11T09:27"
+      },
+      {
+        "id": 2664344,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664344",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 5294/2025",
+        "dataApresentacao": "2026-12-10T16:25"
+      },
+      {
+        "id": 2664345,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664345",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 5294/2025-Requerimento de Retirada de Matéria da Pauta - PL 5294/2025",
+        "dataApresentacao": "2026-12-10T16:25"
+      },
+      {
+        "id": 2660033,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660033",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 4538,
+        "ano": 2026,
+        "ementa": "Requer urgência para o PL nº 5294 de 2025",
+        "dataApresentacao": "2026-11-25T18:10"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

@@ -1,0 +1,41 @@
+{
+  "proposicao": {
+    "id": 2652282,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2652282",
+    "siglaTipo": "PAR",
+    "codTipo": 187,
+    "numero": 1,
+    "ano": 0,
+    "ementa": "PARECER 1 /2026 Da COMISSÃO MISTA DA MEDIDA PROVISÓRIA N° 1379, DE 2026, sobre Medida Provisória n° 1379, de 2026, de Presidência da República, que Altera a Lei nº 15.473, de 22 de julho de 2026, que altera a Lei nº 9.818, de 23 de agosto de 1999, e a Lei nº 12.712, de 30 de agosto de 2012, para fortalecer e modernizar o sistema brasileiro de apoio oficial ao crédito à exportação.",
+    "dataApresentacao": "2026-11-10T18:11",
+    "uriOrgaoNumerador": null,
+    "statusProposicao": {
+      "dataHora": "2026-11-10T18:11",
+      "sequencia": 1,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": null,
+      "regime": ".",
+      "descricaoTramitacao": "Apresentação de Proposição",
+      "codTipoTramitacao": "100",
+      "descricaoSituacao": null,
+      "codSituacao": null,
+      "despacho": "Apresentação do PAR n. 1 MESA (Parecer de Comissão), pelo Comissão Mista da MPV .",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3192916",
+      "ambito": "Regimental",
+      "apreciacao": "Indefinida"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2652282/autores",
+    "descricaoTipo": "Parecer de Comissão",
+    "ementaDetalhada": null,
+    "keywords": null,
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3192916",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": []
+}

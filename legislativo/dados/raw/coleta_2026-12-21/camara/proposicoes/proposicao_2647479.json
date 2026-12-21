@@ -1,0 +1,41 @@
+{
+  "proposicao": {
+    "id": 2647479,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2647479",
+    "siglaTipo": "REQ",
+    "codTipo": 392,
+    "numero": 4290,
+    "ano": 2026,
+    "ementa": "Requer, nos termos do art. 155 do RICD, urgência para o Projeto de Lei Complementar nº 131, de 2026 que altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para permitir a adesão ao regime de transição aplicável à alienação de imóvel decorrente de parcelamento do solo aos parcelamentos em relação aos quais haja contrato de parceria averbado na matrícula do imóvel.",
+    "dataApresentacao": "2026-10-13T17:05",
+    "uriOrgaoNumerador": null,
+    "statusProposicao": {
+      "dataHora": "2026-11-10T13:55",
+      "sequencia": 7,
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriUltimoRelator": null,
+      "regime": ".",
+      "descricaoTramitacao": "Aprovação de Proposição (Plenário)",
+      "codTipoTramitacao": "1235",
+      "descricaoSituacao": "Pronta para Pauta",
+      "codSituacao": 924,
+      "despacho": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Indefinida"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2647479/autores",
+    "descricaoTipo": "Requerimento de Urgência (Art. 155 do RICD)",
+    "ementaDetalhada": null,
+    "keywords": null,
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3183576",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": []
+}

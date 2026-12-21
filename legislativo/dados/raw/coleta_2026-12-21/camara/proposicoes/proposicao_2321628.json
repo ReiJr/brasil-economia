@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2321628,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2321628",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 423,
+    "ano": 2022,
+    "ementa": "Reconhece o extermínio de ucranianos por meio da fome (Holodomor) como genocídio e institui o quarto sábado de novembro como Dia de Memória às Vítimas do Holodomor.",
+    "dataApresentacao": "2022-05-04T20:20",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "statusProposicao": {
+      "dataHora": "2026-11-11T13:55",
+      "sequencia": 65,
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/220654",
+      "regime": "Prioridade (Art. 151, II, RICD)",
+      "descricaoTramitacao": "Encerramentos",
+      "codTipoTramitacao": "1244",
+      "descricaoSituacao": "Pronta para Pauta",
+      "codSituacao": 924,
+      "despacho": "Matéria não apreciada em face do encerramento da Sessão.",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2321628/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Reconhecimento, extermínio, povo, Ucrânia, fome, genocídio. _Criação, Dia de Memória às Vítimas do Holodomor, efemérides, novembro.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2164639",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Direitos Humanos e Minorias",
+    "Homenagens e Datas Comemorativas",
+    "Relações Internacionais e Comércio Exterior"
+  ]
+}

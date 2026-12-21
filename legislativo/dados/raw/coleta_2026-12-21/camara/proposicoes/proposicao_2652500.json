@@ -1,0 +1,41 @@
+{
+  "proposicao": {
+    "id": 2652500,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2652500",
+    "siglaTipo": "PPP",
+    "codTipo": 192,
+    "numero": 1,
+    "ano": 0,
+    "ementa": "Parecer proferido em Plenário pelo Relator Dep. Rodrigo da Zaeli (PL/MT) pela:\r\n• Comissão de Segurança Pública e Combate ao Crime Organizado, que conclui pela aprovação do Projeto de Lei nº 4.480, de 2025, na forma do Substitutivo adotado.\r\n• Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 4.480, de 2025, e do Substitutivo adotado pelo relator da Comissão de Segurança Pública e Combate ao Crime Organizado; e, no mérito, pela sua aprovação, na forma do Substitutivo adotado pelo relator da Comissão de Segurança Pública e Combate ao Crime Organizado.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 4.480, de 2025, e do Substitutivo adotado pelo relator da Comissão de Segurança Pública e Combate ao Crime Organizado.",
+    "dataApresentacao": "2026-11-10T13:55",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "statusProposicao": {
+      "dataHora": null,
+      "sequencia": null,
+      "siglaOrgao": null,
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/null",
+      "uriUltimoRelator": null,
+      "regime": ".",
+      "descricaoTramitacao": null,
+      "codTipoTramitacao": null,
+      "descricaoSituacao": null,
+      "codSituacao": null,
+      "despacho": "",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Indefinida"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2652500/autores",
+    "descricaoTipo": "Parecer Proferido em Plenário",
+    "ementaDetalhada": null,
+    "keywords": null,
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3182123",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": []
+}

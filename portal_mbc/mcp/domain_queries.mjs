@@ -1,0 +1,682 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import vm from 'node:vm';
+import { fileURLToPath } from 'node:url';
+import { DatabaseSync } from 'node:sqlite';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const ROOT = path.resolve(__dirname, '..', '..');
+
+const API_DIR = path.join(ROOT, 'dist', 'mbc', 'api', 'v1');
+const SQLITE_PATH = path.join(ROOT, 'transparencia', 'dados', 'processed', 'radar_emendas.sqlite');
+const SQLITE_CONGRESSO_PATH = path.join(ROOT, 'legislativo', 'dados', 'processed', 'congresso.sqlite');
+const RADAR_JS_PATH = path.join(ROOT, 'saidas', 'radar_emendas', 'dados_radar.js');
+const CONGRESSO_JS_PATH = path.join(ROOT, 'saidas', 'congresso_web', 'dados_congresso.js');
+
+const AVISO_NAO_ACUSACAO =
+  'Ferramenta estritamente consultiva e apartidária (Movimento Brasil Conhece). Exibe fatos públicos verificáveis com fonte oficial e identifica lacunas de transparência ativa sem emitir acusações ou juízo de valor.';
+
+function norm(s) {
+  return String(s || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .trim();
+}
+
+function lerJsonApi(nome) {
+  const full = path.join(API_DIR, nome);
+  if (!fs.existsSync(full)) {
+    throw new Error(`Arquivo ${nome} não encontrado em dist/mbc/api/v1/. Execute: node portal_mbc/scripts/build_portal.mjs`);
+  }
+  return JSON.parse(fs.readFileSync(full, 'utf8'));
+}
+
+let radarCache = null;
+function carregarRadarFallback() {
+  if (radarCache) return radarCache;
+  const code = fs.readFileSync(RADAR_JS_PATH, 'utf8');
+  const ctx = { window: {} };
+  vm.createContext(ctx);
+  vm.runInContext(code, ctx);
+  radarCache = ctx.window.RADAR_EMENDAS_DATA;
+  return radarCache;
+}
+
+let congressoCache = null;
+function carregarCongressoFallback() {
+  if (congressoCache) return congressoCache;
+  const code = fs.readFileSync(CONGRESSO_JS_PATH, 'utf8');
+  const ctx = { window: {} };
+  vm.createContext(ctx);
+  vm.runInContext(code, ctx);
+  congressoCache = ctx.window.CONGRESSO_MBC_DATA;
+  return congressoCache;
+}
+
+export function obterResumoPortal() {
+  const catalog = lerJsonApi('catalog.json');
+  const resumo = lerJsonApi('resumo.json');
+  return {
+    portal: catalog.nome,
+    versao_api: catalog.versao_api,
+    aviso_metodologico: AVISO_NAO_ACUSACAO,
+    pilares: catalog.pilares,
+    resumo,
+  };
+}
+
+export function buscarGeral({ termo, pilar = null, limite = 12 } = {}) {
+  const q = norm(termo);
+  if (!q || q.length < 2) {
+    return {
+      termo: termo || '',
+      total_encontrados: 0,
+      resultados: [],
+      aviso: 'Informe um termo com pelo menos 2 caracteres (ex.: Osasco, Selic, Emenda Pix, DBGG).',
+    };
+  }
+  const lim = Math.max(1, Math.min(Number(limite) || 12, 50));
+  const idx = lerJsonApi('search_index.json');
+  const tokens = q.split(/\s+/).filter(Boolean);
+
+  const filtrados = (idx.itens || [])
+    .filter((item) => !pilar || item.pilar === pilar)
+    .map((item) => {
+      const tNorm = norm(item.titulo);
+      let score = 0;
+      for (const tk of tokens) {
+        if (tNorm.startsWith(tk)) score += 12;
+        else if (tNorm.includes(tk)) score += 7;
+        else if (item.keywords && item.keywords.includes(tk)) score += 3;
+        else return null;
+      }
+      return { item, score };
+    })
+    .filter(Boolean)
+    .sort((a, b) => b.score - a.score);
+
+  return {
+    termo,
+    pilar: pilar || 'todos',
+    total_encontrados: filtrados.length,
+    exibidos: Math.min(filtrados.length, lim),
+    resultados: filtrados.slice(0, lim).map(({ item }) => ({
+      id: item.id,
+      tipo: item.tipo,
+      pilar: item.pilar,
+      titulo: item.titulo,
+      subtitulo: item.subtitulo,
+      rota_portal: item.url,
+    })),
+    aviso_metodologico: AVISO_NAO_ACUSACAO,
+  };
+}
+
+export function consultarEmendas({ uf, municipio, parlamentar, partido, ano, limite = 15 } = {}) {
+  const lim = Math.max(1, Math.min(Number(limite) || 15, 50));
+  const ufNorm = uf ? String(uf).trim().toUpperCase() : null;
+  const munNorm = municipio ? norm(municipio) : null;
+  const parlNorm = parlamentar ? norm(parlamentar) : null;
+  const partNorm = partido ? norm(partido) : null;
+  const anoNum = ano ? Number(ano) : null;
+
+  let linhas = [];
+
+  if (fs.existsSync(SQLITE_PATH)) {
+    const db = new DatabaseSync(SQLITE_PATH, { readOnly: true });
+    try {
+      const rows = db.prepare(`
+        SELECT
+          e.codigo_emenda,
+          e.ano_emenda,
+          e.tipo_emenda,
+          e.funcao_governo,
+          e.valor_alocado,
+          e.valor_empenhado,
+          e.valor_pago AS valor_executado,
+          e.fonte_sistema,
+          e.fonte_url,
+          e.coletado_em,
+          e.raw_sha256,
+          p.id AS parlamentar_id,
+          p.nome AS parlamentar_nome,
+          p.partido AS parlamentar_partido,
+          p.uf AS parlamentar_uf,
+          p.cargo AS parlamentar_cargo,
+          m.codigo_ibge,
+          m.nome AS municipio_nome,
+          m.uf AS municipio_uf,
+          r.valor_repassado,
+          r.conta_bancaria_exclusiva,
+          r.status_execucao
+        FROM repasses r
+        JOIN emendas e ON e.codigo_emenda = r.codigo_emenda
+        JOIN parlamentares p ON p.id = e.parlamentar_id
+        JOIN municipios m ON m.codigo_ibge = r.codigo_ibge
+        ORDER BY r.valor_repassado DESC, e.ano_emenda DESC
+      `).all();
+      linhas = rows;
+    } finally {
+      db.close();
+    }
+  } else {
+    const radar = carregarRadarFallback();
+    const emMap = new Map((radar.emendas || []).map((e) => [e.codigo_emenda, e]));
+    linhas = (radar.repasses || []).map((r) => {
+      const e = emMap.get(r.codigo_emenda) || {};
+      return {
+        codigo_emenda: r.codigo_emenda,
+        ano_emenda: e.ano_emenda,
+        tipo_emenda: e.tipo_emenda,
+        funcao_governo: e.funcao_governo,
+        valor_alocado: e.valor_alocado,
+        valor_empenhado: e.valor_empenhado,
+        valor_executado: e.valor_pago,
+        fonte_sistema: r.fonte_sistema || e.fonte_sistema,
+        fonte_url: r.fonte_url || e.fonte_url,
+        coletado_em: r.coletado_em || e.coletado_em,
+        raw_sha256: r.raw_sha256 || e.raw_sha256,
+        parlamentar_id: e.parlamentar_id,
+        parlamentar_nome: e.parlamentar_nome,
+        parlamentar_partido: e.parlamentar_partido,
+        parlamentar_uf: e.parlamentar_uf,
+        parlamentar_cargo: e.parlamentar_cargo,
+        codigo_ibge: r.codigo_ibge,
+        municipio_nome: r.municipio_nome,
+        municipio_uf: r.municipio_uf,
+        valor_repassado: r.valor_repassado,
+        conta_bancaria_exclusiva: r.conta_bancaria_exclusiva,
+        status_execucao: r.status_execucao,
+      };
+    });
+  }
+
+  const filtradas = linhas.filter((l) => {
+    if (ufNorm && String(l.municipio_uf || '').toUpperCase() !== ufNorm && String(l.parlamentar_uf || '').toUpperCase() !== ufNorm) {
+      return false;
+    }
+    if (anoNum && Number(l.ano_emenda) !== anoNum) return false;
+    if (munNorm && !norm(l.municipio_nome).includes(munNorm) && String(l.codigo_ibge) !== munNorm) return false;
+    if (parlNorm && !norm(l.parlamentar_nome).includes(parlNorm) && norm(l.parlamentar_id) !== parlNorm) return false;
+    if (partNorm && norm(l.parlamentar_partido) !== partNorm) return false;
+    return true;
+  });
+
+  const somaRepassado = filtradas.reduce((acc, x) => acc + Number(x.valor_repassado || 0), 0);
+  const somaEmpenhado = filtradas.reduce((acc, x) => acc + Number(x.valor_empenhado || 0), 0);
+  const somaExecutado = filtradas.reduce((acc, x) => acc + Number(x.valor_executado || 0), 0);
+
+  return {
+    filtros_aplicados: { uf: ufNorm, municipio: municipio || null, parlamentar: parlamentar || null, partido: partido || null, ano: anoNum },
+    total_registros_encontrados: filtradas.length,
+    exibidos: Math.min(filtradas.length, lim),
+    totais_recorte_brl: {
+      valor_previsto_repassado: Math.round(somaRepassado * 100) / 100,
+      valor_empenhado_emendas: Math.round(somaEmpenhado * 100) / 100,
+      valor_executado_emendas: Math.round(somaExecutado * 100) / 100,
+    },
+    registros: filtradas.slice(0, lim).map((x) => ({
+      codigo_emenda: x.codigo_emenda,
+      ano_emenda: x.ano_emenda,
+      tipo_emenda: x.tipo_emenda,
+      funcao_governo: x.funcao_governo,
+      parlamentar: {
+        id: x.parlamentar_id,
+        nome: x.parlamentar_nome,
+        partido: x.parlamentar_partido,
+        uf: x.parlamentar_uf,
+        cargo: x.parlamentar_cargo,
+      },
+      municipio: {
+        codigo_ibge: x.codigo_ibge,
+        nome: x.municipio_nome,
+        uf: x.municipio_uf,
+      },
+      valores_brl: {
+        previsto_repasse: x.valor_repassado,
+        empenhado: x.valor_empenhado,
+        executado: x.valor_executado,
+      },
+      conta_bancaria_exclusiva: Boolean(x.conta_bancaria_exclusiva),
+      status_execucao: x.status_execucao,
+      proveniencia: {
+        fonte_sistema: x.fonte_sistema,
+        fonte_url: x.fonte_url,
+        coletado_em: x.coletado_em,
+        raw_sha256: x.raw_sha256,
+      },
+    })),
+    aviso_metodologico: AVISO_NAO_ACUSACAO,
+  };
+}
+
+export function consultarLacunasTransparencia({ uf, municipio, tipo_lacuna, limite = 15 } = {}) {
+  const lim = Math.max(1, Math.min(Number(limite) || 15, 50));
+  const ufNorm = uf ? String(uf).trim().toUpperCase() : null;
+  const munNorm = municipio ? norm(municipio) : null;
+  const tipoNorm = tipo_lacuna ? String(tipo_lacuna).trim().toUpperCase() : null;
+
+  let lacunas = [];
+  if (fs.existsSync(SQLITE_PATH)) {
+    const db = new DatabaseSync(SQLITE_PATH, { readOnly: true });
+    try {
+      lacunas = db.prepare(`
+        SELECT l.id, l.tipo_lacuna, l.severidade, l.descricao_objetiva, l.hipoteses_legitimas,
+               l.orgao_responsavel, l.canal_lai, l.detectado_em,
+               l.codigo_emenda, l.codigo_ibge, m.nome AS municipio_nome, m.uf AS municipio_uf,
+               e.ano_emenda, e.valor_alocado, p.nome AS parlamentar_nome, p.partido AS parlamentar_partido,
+               e.fonte_sistema, e.fonte_url, e.coletado_em
+        FROM lacunas_transparencia l
+        JOIN municipios m ON m.codigo_ibge = l.codigo_ibge
+        JOIN emendas e ON e.codigo_emenda = l.codigo_emenda
+        JOIN parlamentares p ON p.id = e.parlamentar_id
+        ORDER BY CASE l.severidade WHEN 'lacuna_critica' THEN 1 WHEN 'atencao' THEN 2 ELSE 3 END, e.valor_alocado DESC
+      `).all();
+    } finally {
+      db.close();
+    }
+  } else {
+    const radar = carregarRadarFallback();
+    lacunas = radar.lacunas || [];
+  }
+
+  const filtradas = lacunas.filter((l) => {
+    if (ufNorm && String(l.municipio_uf || '').toUpperCase() !== ufNorm) return false;
+    if (munNorm && !norm(l.municipio_nome).includes(munNorm) && String(l.codigo_ibge) !== munNorm) return false;
+    if (tipoNorm && String(l.tipo_lacuna || '').toUpperCase() !== tipoNorm) return false;
+    return true;
+  });
+
+  return {
+    filtros_aplicados: { uf: ufNorm, municipio: municipio || null, tipo_lacuna: tipoNorm },
+    total_lacunas_encontradas: filtradas.length,
+    exibidas: Math.min(filtradas.length, lim),
+    nota_nao_acusacao:
+      'Uma lacuna indica ausência de vínculo público localizável nas bases federais/estaduais consultadas — NÃO constitui acusação de irregularidade. Sempre verifique as hipóteses legítimas e, se necessário, utilize a Lei de Acesso à Informação (Lei nº 12.527/2011).',
+    lacunas: filtradas.slice(0, lim),
+  };
+}
+
+export function consultarEconomia({ ano_inicio = 2015, ano_fim = 2026 } = {}) {
+  const eco = lerJsonApi('economia.json');
+  const ini = Number(ano_inicio) || 2015;
+  const fim = Number(ano_fim) || 2026;
+  const serie = (eco.serie_anual || []).filter((p) => Number(p.ano) >= ini && Number(p.ano) <= fim);
+
+  return {
+    meta: eco.meta,
+    kpis_destaque: eco.kpis,
+    periodo_filtrado: { ano_inicio: ini, ano_fim: fim, total_pontos: serie.length },
+    serie_anual: serie,
+    estudos_disponiveis: eco.estudos,
+    aviso_metodologico:
+      'Dados oficiais primários (IBGE, BCB, Tesouro RTN, BIS, FMI, WDI, PWT 11.0). Valores de 2026* são preliminares (acumulado 12m até out/2026 sobre PIB 4T até 2026Q3).',
+  };
+}
+
+export function consultarGlossario({ termo, pilar = null } = {}) {
+  const q = norm(termo);
+  const eco = lerJsonApi('economia.json');
+  const eme = lerJsonApi('emendas.json');
+  const cong = lerJsonApi('congresso.json');
+  const todos = [...(eco.glossario || []), ...(eme.glossario || []), ...(cong.glossario || [])].filter(
+    (g) => !pilar || g.pilar === pilar
+  );
+
+  if (!q) {
+    return {
+      total_termos: todos.length,
+      termos: todos.slice(0, 20),
+    };
+  }
+
+  const encontrados = todos.filter((g) =>
+    norm(`${g.termo} ${g.categoria} ${g.o_que_e} ${g.exemplo || ''} ${g.importancia || ''} ${g.debate || ''}`).includes(q)
+  );
+
+  return {
+    termo_buscado: termo,
+    total_encontrados: encontrados.length,
+    termos: encontrados.slice(0, 15),
+  };
+}
+
+export function consultarPautaCongresso({ casa = null, limite = 10 } = {}) {
+  const lim = Math.max(1, Math.min(Number(limite) || 10, 30));
+  const casaNorm = casa ? String(casa).trim().toLowerCase() : null;
+
+  let sessoes = [];
+  if (fs.existsSync(SQLITE_CONGRESSO_PATH)) {
+    const db = new DatabaseSync(SQLITE_CONGRESSO_PATH, { readOnly: true });
+    try {
+      const sRows = db
+        .prepare('SELECT * FROM sessoes_plenarias ORDER BY data_inicio DESC LIMIT 40')
+        .all()
+        .filter((s) => !casaNorm || s.casa === casaNorm)
+        .slice(0, lim);
+
+      const getItens = db.prepare(`
+        SELECT pi.ordem, pi.titulo_item, pi.regime, pi.situacao_item, pi.relator_nome,
+               pr.proposicao_id, pr.identificacao, pr.ementa, pr.url_oficial, pr.tem_tema_fiscal
+        FROM pauta_itens pi
+        LEFT JOIN proposicoes pr ON pr.proposicao_id = pi.proposicao_id
+        WHERE pi.sessao_id = ?
+        ORDER BY pi.ordem ASC
+      `);
+
+      sessoes = sRows.map((s) => ({
+        sessao_id: s.id,
+        casa: s.casa,
+        data_inicio: s.data_inicio,
+        tipo_evento: s.tipo_evento,
+        situacao: s.situacao,
+        descricao: s.descricao,
+        url_oficial: s.url_oficial,
+        itens: getItens.all(s.id).slice(0, 15),
+        proveniencia: {
+          fonte_sistema: s.fonte_sistema,
+          fonte_url: s.fonte_url,
+          coletado_em: s.coletado_em,
+          raw_sha256: s.raw_sha256,
+        },
+      }));
+    } finally {
+      db.close();
+    }
+  } else {
+    const cong = carregarCongressoFallback();
+    sessoes = (cong.sessoes_pauta || [])
+      .filter((s) => !casaNorm || s.casa === casaNorm)
+      .slice(0, lim);
+  }
+
+  return {
+    filtros_aplicados: { casa: casaNorm },
+    total_sessoes_retornadas: sessoes.length,
+    sessoes,
+    aviso_metodologico: AVISO_NAO_ACUSACAO,
+  };
+}
+
+export function consultarVotacoesRecentes({
+  casa = null,
+  tema = null,
+  apenas_nominais = false,
+  apenas_merito = true,
+  limite = 15,
+} = {}) {
+  const lim = Math.max(1, Math.min(Number(limite) || 15, 50));
+  const casaNorm = casa ? String(casa).trim().toLowerCase() : null;
+  const temaNorm = tema ? norm(tema) : null;
+
+  let rows = [];
+  if (fs.existsSync(SQLITE_CONGRESSO_PATH)) {
+    const db = new DatabaseSync(SQLITE_CONGRESSO_PATH, { readOnly: true });
+    try {
+      rows = db.prepare(`
+        SELECT v.*, p.identificacao AS prop_ident, p.ementa AS prop_ementa, p.temas_json,
+               p.url_oficial AS prop_url, p.tem_tema_fiscal
+        FROM votacoes v
+        LEFT JOIN proposicoes p ON p.proposicao_id = v.proposicao_id
+        ORDER BY v.data_hora DESC
+      `).all();
+    } finally {
+      db.close();
+    }
+  } else {
+    const cong = carregarCongressoFallback();
+    rows = (cong.votacoes || []).map((v) => ({
+      ...v,
+      prop_ident: v.proposicao?.identificacao || null,
+      prop_ementa: v.proposicao?.ementa || null,
+      temas_json: JSON.stringify(v.proposicao?.temas || []),
+      prop_url: v.proposicao?.url_oficial || null,
+      tem_tema_fiscal: v.proposicao?.tem_tema_fiscal ? 1 : 0,
+    }));
+  }
+
+  const filtradas = rows.filter((v) => {
+    if (casaNorm && v.casa !== casaNorm) return false;
+    if (apenas_nominais && v.tipo_votacao !== 'nominal') return false;
+    if (apenas_merito && Number(v.eh_votacao_principal) === 0) return false;
+    if (temaNorm) {
+      const hay = norm(`${v.prop_ident || ''} ${v.prop_ementa || ''} ${v.descricao_oficial || ''} ${v.temas_json || ''}`);
+      if (!hay.includes(temaNorm)) return false;
+    }
+    return true;
+  });
+
+  return {
+    filtros_aplicados: { casa: casaNorm, tema: tema || null, apenas_nominais: Boolean(apenas_nominais), apenas_merito: Boolean(apenas_merito) },
+    total_encontradas: filtradas.length,
+    exibidas: Math.min(filtradas.length, lim),
+    votacoes: filtradas.slice(0, lim).map((v) => ({
+      votacao_id: v.votacao_id,
+      casa: v.casa,
+      data_dia: v.data_dia,
+      tipo_votacao: v.tipo_votacao,
+      eh_votacao_principal: Boolean(v.eh_votacao_principal),
+      resultado: v.resultado_texto,
+      proposicao: v.prop_ident || null,
+      ementa_oficial: v.prop_ementa || null,
+      descricao_oficial: v.descricao_oficial,
+      placar: {
+        sim: v.placar_sim,
+        nao: v.placar_nao,
+        abstencao: v.placar_abstencao,
+        obstrucao: v.placar_obstrucao,
+        total_nominais: v.total_votos_nominais,
+      },
+      url_oficial: v.url_oficial,
+      url_proposicao: v.prop_url,
+      proveniencia: {
+        fonte_sistema: v.fonte_sistema,
+        fonte_url: v.fonte_url,
+        coletado_em: v.coletado_em,
+        raw_sha256: v.raw_sha256,
+      },
+    })),
+    aviso_metodologico: AVISO_NAO_ACUSACAO,
+  };
+}
+
+export function consultarComoVotouParlamentar({ parlamentar, casa = null, uf = null, tema = null, limite = 20 } = {}) {
+  const lim = Math.max(1, Math.min(Number(limite) || 20, 50));
+  const parlNorm = norm(parlamentar);
+  const casaNorm = casa ? String(casa).trim().toLowerCase() : null;
+  const ufNorm = uf ? String(uf).trim().toUpperCase() : null;
+  const temaNorm = tema ? norm(tema) : null;
+
+  if (!parlNorm || parlNorm.length < 2) {
+    return { erro: 'Informe o nome ou ID canônico do parlamentar (mínimo 2 caracteres).' };
+  }
+
+  let votos = [];
+  if (fs.existsSync(SQLITE_CONGRESSO_PATH)) {
+    const db = new DatabaseSync(SQLITE_CONGRESSO_PATH, { readOnly: true });
+    try {
+      votos = db.prepare(`
+        SELECT
+          vp.votacao_id, vp.parlamentar_id, vp.voto_bruto, vp.voto_normalizado,
+          COALESCE(vp.partido_no_dia, p.partido) AS partido_no_dia,
+          COALESCE(vp.uf_no_dia, p.uf) AS uf_no_dia,
+          vp.alinhado_partido,
+          vp.fonte_sistema, vp.fonte_url, vp.coletado_em, vp.raw_sha256,
+          p.nome AS parlamentar_nome, p.casa, p.url_perfil,
+          v.data_dia, v.descricao_oficial, v.resultado_texto, v.url_oficial AS vot_url,
+          pr.identificacao AS prop_ident, pr.ementa AS prop_ementa
+        FROM votos_parlamentares vp
+        JOIN parlamentares_leg p ON p.parlamentar_id = vp.parlamentar_id
+        JOIN votacoes v ON v.votacao_id = vp.votacao_id
+        LEFT JOIN proposicoes pr ON pr.proposicao_id = v.proposicao_id
+        ORDER BY v.data_hora DESC
+      `).all();
+    } finally {
+      db.close();
+    }
+  }
+
+  const filtrados = votos.filter((r) => {
+    if (!norm(r.parlamentar_nome).includes(parlNorm) && norm(r.parlamentar_id) !== parlNorm) return false;
+    if (casaNorm && r.casa !== casaNorm) return false;
+    if (ufNorm && String(r.uf_no_dia || '').toUpperCase() !== ufNorm) return false;
+    if (temaNorm && !norm(`${r.prop_ident || ''} ${r.prop_ementa || ''} ${r.descricao_oficial || ''}`).includes(temaNorm)) return false;
+    return true;
+  });
+
+  return {
+    filtros_aplicados: { parlamentar, casa: casaNorm, uf: ufNorm, tema: tema || null },
+    total_votos_encontrados: filtrados.length,
+    exibidos: Math.min(filtrados.length, lim),
+    votos: filtrados.slice(0, lim).map((r) => ({
+      parlamentar_id: r.parlamentar_id,
+      parlamentar_nome: r.parlamentar_nome,
+      casa: r.casa,
+      partido_no_dia: r.partido_no_dia,
+      uf_no_dia: r.uf_no_dia,
+      data_dia: r.data_dia,
+      proposicao: r.prop_ident || null,
+      ementa_oficial: r.prop_ementa || null,
+      descricao_votacao: r.descricao_oficial,
+      voto: r.voto_bruto,
+      voto_normalizado: r.voto_normalizado,
+      alinhado_partido: r.alinhado_partido === null ? null : Boolean(r.alinhado_partido),
+      url_votacao: r.vot_url,
+      proveniencia: {
+        fonte_sistema: r.fonte_sistema,
+        fonte_url: r.fonte_url,
+        coletado_em: r.coletado_em,
+        raw_sha256: r.raw_sha256,
+      },
+    })),
+    aviso_metodologico: AVISO_NAO_ACUSACAO,
+  };
+}
+
+export function consultarPerfilParlamentarCompleto({ parlamentar, uf = null } = {}) {
+  const parlNorm = norm(parlamentar);
+  const ufNorm = uf ? String(uf).trim().toUpperCase() : null;
+  if (!parlNorm || parlNorm.length < 2) {
+    return { erro: 'Informe o nome ou ID canônico do parlamentar.' };
+  }
+
+  let match = null;
+  let votosRecentes = [];
+
+  if (fs.existsSync(SQLITE_CONGRESSO_PATH)) {
+    const db = new DatabaseSync(SQLITE_CONGRESSO_PATH, { readOnly: true });
+    try {
+      const todos = db.prepare(`
+        SELECT p.*, c.qtd_emendas, c.valor_alocado, c.valor_empenhado, c.valor_pago,
+               c.qtd_municipios_atendidos, c.qtd_votacoes_nominais, c.taxa_alinhamento_partido_pct
+        FROM parlamentares_leg p
+        LEFT JOIN cruzamento_parlamentar_emendas c ON c.parlamentar_id = p.parlamentar_id
+        ORDER BY COALESCE(c.qtd_votacoes_nominais, 0) DESC, COALESCE(c.valor_alocado, 0) DESC
+      `).all();
+
+      match = todos.find((p) => {
+        if (ufNorm && String(p.uf || '').toUpperCase() !== ufNorm) return false;
+        return norm(p.parlamentar_id) === parlNorm || norm(p.nome).includes(parlNorm);
+      });
+
+      if (match) {
+        votosRecentes = db.prepare(`
+          SELECT vp.data_dia, vp.voto_bruto, vp.voto_normalizado, vp.alinhado_partido,
+                 vp.descricao_oficial, vp.prop_ident, vp.vot_url
+          FROM (
+            SELECT v.data_dia, v.data_hora, vp.voto_bruto, vp.voto_normalizado, vp.alinhado_partido,
+                   v.descricao_oficial, pr.identificacao AS prop_ident, v.url_oficial AS vot_url
+            FROM votos_parlamentares vp
+            JOIN votacoes v ON v.votacao_id = vp.votacao_id
+            LEFT JOIN proposicoes pr ON pr.proposicao_id = v.proposicao_id
+            WHERE vp.parlamentar_id = ?
+            ORDER BY v.data_hora DESC
+            LIMIT 10
+          ) vp
+        `).all(match.parlamentar_id);
+      }
+    } finally {
+      db.close();
+    }
+  }
+
+  if (!match) {
+    return {
+      parlamentar_buscado: parlamentar,
+      encontrado: false,
+      aviso: 'Nenhum parlamentar localizado no cadastro legislativo atual com esse filtro.',
+    };
+  }
+
+  const resumoEmendas = match.emendas_parlamentar_id
+    ? consultarEmendas({ parlamentar: match.emendas_parlamentar_id, limite: 8 })
+    : { total_registros_encontrados: 0, totais_recorte_brl: null, registros: [] };
+
+  return {
+    encontrado: true,
+    parlamentar: {
+      parlamentar_id: match.parlamentar_id,
+      emendas_parlamentar_id: match.emendas_parlamentar_id,
+      nome: match.nome,
+      cargo: match.cargo,
+      casa: match.casa,
+      partido: match.partido,
+      uf: match.uf,
+      em_exercicio: Boolean(match.em_exercicio),
+      url_perfil: match.url_perfil,
+      proveniencia: {
+        fonte_sistema: match.fonte_sistema,
+        fonte_url: match.fonte_url,
+        coletado_em: match.coletado_em,
+        raw_sha256: match.raw_sha256,
+      },
+    },
+    congresso: {
+      qtd_votacoes_nominais_janela: Number(match.qtd_votacoes_nominais || 0),
+      taxa_alinhamento_partido_pct: match.taxa_alinhamento_partido_pct ?? null,
+      votos_recentes: votosRecentes,
+    },
+    emendas: {
+      qtd_emendas_base: Number(match.qtd_emendas || 0),
+      valor_alocado_brl: Number(match.valor_alocado || 0),
+      valor_empenhado_brl: Number(match.valor_empenhado || 0),
+      valor_pago_brl: Number(match.valor_pago || 0),
+      qtd_municipios_atendidos: Number(match.qtd_municipios_atendidos || 0),
+      amostra_repasses: resumoEmendas.registros || [],
+    },
+    aviso_metodologico: AVISO_NAO_ACUSACAO,
+  };
+}
+
+export function consultarBoletins({ tema = null, limite = 10 } = {}) {
+  const data = lerJsonApi('boletins.json');
+  const lim = Math.max(1, Math.min(Number(limite) || 10, 30));
+  const temaNorm = tema ? norm(tema) : null;
+  const filtrados = (data.boletins || []).filter((b) => {
+    if (!temaNorm) return true;
+    return norm(`${b.tema} ${b.titulo} ${b.subtitulo}`).includes(temaNorm);
+  });
+
+  return {
+    meta: data.meta,
+    total_encontrados: filtrados.length,
+    exibidos: Math.min(filtrados.length, lim),
+    boletins: filtrados.slice(0, lim),
+    aviso_metodologico: AVISO_NAO_ACUSACAO,
+  };
+}
+
+export function lerProtocoloTexto(tipo) {
+  if (tipo === 'transparencia') {
+    return fs.readFileSync(path.join(ROOT, 'transparencia', 'PROTOCOLO_TRANSPARENCIA.md'), 'utf8');
+  }
+  if (tipo === 'legislativo') {
+    return fs.readFileSync(path.join(ROOT, 'legislativo', 'PROTOCOLO_LEGISLATIVO.md'), 'utf8');
+  }
+  if (tipo === 'escritor') {
+    return fs.readFileSync(path.join(ROOT, 'escritor', 'PROTOCOLO_ESCRITOR.md'), 'utf8');
+  }
+  return fs.readFileSync(path.join(ROOT, 'PROTOCOLO_METODOLOGICO.md'), 'utf8');
+}

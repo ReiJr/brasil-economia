@@ -1,0 +1,143 @@
+name: Validar, Atualizar e Publicar Portal MBC no Azure
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  schedule:
+    # Todo dia às 06:00 BRT (09:00 UTC) — atualiza pauta/votações, boletins e portal
+    - cron: "0 9 * * *"
+  workflow_dispatch:
+    inputs:
+      coletar_congresso_ao_vivo:
+        description: "Coletar dados recentes da Câmara e Senado antes do build?"
+        required: false
+        default: "true"
+        type: choice
+        options: ["true", "false"]
+
+permissions:
+  id-token: write
+  contents: read
+
+concurrency:
+  group: "mbc-azure-deploy"
+  cancel-in-progress: false
+
+jobs:
+  build_and_validate:
+    name: Build Determinístico & Validação Completa (3 Pilares + Escritor + MCP)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: (Opcional/Agendado) Coletar Dia Legislativo Federal ao vivo
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.coletar_congresso_ao_vivo == 'true')
+        run: |
+          node legislativo/conectores/coletar_dia_legislativo.mjs --dias=45
+          node legislativo/rodar_pipeline.mjs
+
+      - name: Gerar Boletins Cross-Pilar (Agente Escritor Determinístico)
+        run: |
+          node escritor/gerar_boletins.mjs
+          node escritor/testes/rodar_testes.mjs
+
+      - name: Montar Portal Unificado (dist/mbc + api/v1)
+        run: node portal_mbc/scripts/build_portal.mjs
+
+      - name: Rodar suíte completa de validações e testes E2E
+        run: |
+          node saidas/simulador_web/validar_simulador.js
+          node saidas/radar_emendas/validar_radar.js
+          node saidas/congresso_web/validar_congresso.js
+          node legislativo/testes/rodar_testes.mjs
+          node portal_mbc/scripts/validar_portal.mjs
+          node portal_mbc/scripts/testar_mcp.mjs
+
+      - name: Publicar artefato dist/mbc para os jobs de deploy
+        uses: actions/upload-artifact@v4
+        with:
+          name: dist-mbc
+          path: dist/mbc
+          retention-days: 3
+
+  deploy_static_web_app:
+    name: Deploy Portal Web/PWA (Azure Static Web Apps)
+    if: github.event_name != 'pull_request'
+    needs: build_and_validate
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar artefato dist/mbc
+        uses: actions/download-artifact@v4
+        with:
+          name: dist-mbc
+          path: dist/mbc
+
+      - name: Deploy no Azure Static Web Apps (se secret configurado)
+        if: env.SWA_TOKEN != ''
+        uses: Azure/static-web-apps-deploy@v1
+        with:
+          azure_static_web_apps_api_token: ${{ secrets.AZURE_STATIC_WEB_APPS_API_TOKEN }}
+          action: "upload"
+          app_location: "dist/mbc"
+          skip_app_build: true
+        env:
+          SWA_TOKEN: ${{ secrets.AZURE_STATIC_WEB_APPS_API_TOKEN }}
+
+  deploy_mcp_container_app:
+    name: Deploy MCP Remoto & API (Azure Container Apps via OIDC)
+    if: github.event_name != 'pull_request'
+    needs: build_and_validate
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+
+      - name: Baixar artefato dist/mbc
+        uses: actions/download-artifact@v4
+        with:
+          name: dist-mbc
+          path: dist/mbc
+
+      - name: Login no Azure via OIDC (sem senha)
+        if: env.AZURE_CLIENT_ID != '' && env.AZURE_ACR_NAME != ''
+        uses: azure/login@v2
+        with:
+          client-id: ${{ secrets.AZURE_CLIENT_ID }}
+          tenant-id: ${{ secrets.AZURE_TENANT_ID }}
+          subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+        env:
+          AZURE_CLIENT_ID: ${{ secrets.AZURE_CLIENT_ID }}
+          AZURE_ACR_NAME: ${{ vars.AZURE_ACR_NAME }}
+
+      - name: Build remoto no ACR e atualização do Container App (scale-to-zero)
+        if: env.AZURE_CLIENT_ID != '' && env.AZURE_ACR_NAME != ''
+        run: |
+          IMAGE_TAG="${GITHUB_SHA::8}"
+          ACR_SERVER="${AZURE_ACR_NAME}.azurecr.io"
+          az acr build \
+            --registry "${AZURE_ACR_NAME}" \
+            --image "mbc-mcp-api:${IMAGE_TAG}" \
+            --image "mbc-mcp-api:latest" \
+            --file portal_mbc/Dockerfile .
+          az containerapp registry set \
+            --name "${AZURE_CONTAINER_APP_NAME}" \
+            --resource-group "${AZURE_RESOURCE_GROUP}" \
+            --server "${ACR_SERVER}" \
+            --identity system
+          az containerapp update \
+            --name "${AZURE_CONTAINER_APP_NAME}" \
+            --resource-group "${AZURE_RESOURCE_GROUP}" \
+            --image "${ACR_SERVER}/mbc-mcp-api:${IMAGE_TAG}"
+        env:
+          AZURE_CLIENT_ID: ${{ secrets.AZURE_CLIENT_ID }}
+          AZURE_ACR_NAME: ${{ vars.AZURE_ACR_NAME }}
+          AZURE_CONTAINER_APP_NAME: ${{ vars.AZURE_CONTAINER_APP_NAME }}
+          AZURE_RESOURCE_GROUP: ${{ vars.AZURE_RESOURCE_GROUP }}

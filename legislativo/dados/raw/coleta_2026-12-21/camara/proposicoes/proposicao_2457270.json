@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2457270,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2457270",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 3485,
+    "ano": 2024,
+    "ementa": "Cria e regulamenta a profissão de Brigadista Florestal.",
+    "dataApresentacao": "2024-09-09T17:53",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+    "statusProposicao": {
+      "dataHora": "2026-12-17T00:00",
+      "sequencia": 62,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/204495",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Expedição de Documento",
+      "codTipoTramitacao": "190",
+      "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
+      "codSituacao": 926,
+      "despacho": "Remessa ao Senado Federal por meio do Of. nº 350/2026/SGM-P.",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2457270/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Regulamentação profissional, brigadista florestal, profissão, combate, incêndio florestal.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2474145",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Defesa e Segurança",
+    "Meio Ambiente e Desenvolvimento Sustentável",
+    "Trabalho e Emprego"
+  ]
+}

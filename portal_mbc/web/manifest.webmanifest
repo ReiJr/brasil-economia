@@ -1,0 +1,21 @@
+{
+  "name": "Movimento Brasil Conhece (MBC)",
+  "short_name": "Brasil Conhece",
+  "description": "Portal cívico aberto sobre Economia Brasileira, Emendas Parlamentares e o Dia Legislativo Federal — com dados oficiais, linguagem clara e proveniência auditável.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f6f8f7",
+  "theme_color": "#0b4f3a",
+  "categories": ["government", "education", "finance", "news"],
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "federal": {
+    "nome": "Informa.BR — Plataforma Oficial de Acesso à Informação (CGU, substituiu Fala.BR para LAI)",
+    "url": "https://informabr.cgu.gov.br",
+    "email": null,
+    "observacao": "Canal oficial obrigatório para pedidos LAI a órgãos federais (STN, MGI, Ministérios, Marinha, Universidades Federais)."
+  },
+  "municipios": {
+    "3534401": {
+      "municipio": "Osasco",
+      "uf": "SP",
+      "url_esic": "https://e-sic.osasco.sp.gov.br",
+      "email_ouvidoria": "ouvidoria.geral@osasco.sp.gov.br",
+      "telefone": "0800 77 111 75 / 156"
+    },
+    "3541000": {
+      "municipio": "Praia Grande",
+      "uf": "SP",
+      "url_esic": "http://ouvidoria.praiagrande.sp.gov.br",
+      "email_ouvidoria": null,
+      "telefone": "162 / (13) 3496-2281"
+    },
+    "3515004": {
+      "municipio": "Embu das Artes",
+      "uf": "SP",
+      "url_esic": "https://e-sic.cidadeembudasartes.sp.gov.br",
+      "email_ouvidoria": "esic@embudasartes.sp.gov.br",
+      "email_secundario": "ouvidoria@embudasartes.sp.gov.br",
+      "telefone": "0800 770 4114"
+    },
+    "3505500": {
+      "municipio": "Barretos",
+      "uf": "SP",
+      "url_esic": "https://barretos.g2canal.com.br",
+      "email_ouvidoria": "ouvidoria@barretos.sp.gov.br",
+      "telefone": "(17) 3612-2100"
+    },
+    "3501608": {
+      "municipio": "Americana",
+      "uf": "SP",
+      "url_esic": "https://www.americana.sp.gov.br",
+      "email_ouvidoria": "ouvidoria@americana.sp.gov.br",
+      "telefone": "(19) 3475-9021"
+    },
+    "3550308": {
+      "municipio": "São Paulo",
+      "uf": "SP",
+      "url_esic": "https://esic.prefeitura.sp.gov.br",
+      "email_ouvidoria": null,
+      "telefone": "156"
+    },
+    "3528502": {
+      "municipio": "Mairiporã",
+      "uf": "SP",
+      "url_esic": "https://www.mairipora.sp.gov.br",
+      "email_ouvidoria": "ouvidoria@mairipora.sp.gov.br",
+      "telefone": "(11) 4419-8027"
+    },
+    "3530607": {
+      "municipio": "Mogi das Cruzes",
+      "uf": "SP",
+      "url_esic": "https://lai.mogidascruzes.sp.gov.br",
+      "email_ouvidoria": "lai@mogidascruzes.sp.gov.br",
+      "telefone": "(11) 4798-5159"
+    },
+    "3510609": {
+      "municipio": "Carapicuíba",
+      "uf": "SP",
+      "url_esic": "https://www.carapicuiba.sp.gov.br",
+      "email_ouvidoria": null,
+      "telefone": "(11) 4164-5500"
+    },
+    "3548906": {
+      "municipio": "São Carlos",
+      "uf": "SP",
+      "url_esic": "https://www.saocarlos.sp.gov.br",
+      "email_ouvidoria": null,
+      "telefone": null
+    },
+    "3304557": {
+      "municipio": "Rio de Janeiro",
+      "uf": "RJ",
+      "url_esic": "https://transparencia.prefeitura.rio",
+      "email_ouvidoria": null,
+      "telefone": "1746"
+    },
+    "3106200": {
+      "municipio": "Belo Horizonte",
+      "uf": "MG",
+      "url_esic": "https://transparencia.pbh.gov.br",
+      "email_ouvidoria": "ouvidoria@pbh.gov.br",
+      "telefone": "156"
+    },
+    "5300108": {
+      "municipio": "Brasília",
+      "uf": "DF",
+      "url_esic": "https://www.participa.df.gov.br",
+      "email_ouvidoria": null,
+      "telefone": "162"
+    },
+    "5103403": {
+      "municipio": "Cuiabá",
+      "uf": "MT",
+      "url_esic": "https://transparencia.cuiaba.mt.gov.br",
+      "email_ouvidoria": "ouvidoria@cuiaba.mt.gov.br",
+      "telefone": "(65) 3645-6000"
+    }
+  }
+}

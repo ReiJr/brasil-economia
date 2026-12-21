@@ -1,0 +1,47 @@
+{
+  "proposicao": {
+    "id": 2624348,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2624348",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 2366,
+    "ano": 2026,
+    "ementa": "Esta Lei dispõe sobre procedimentos de investigação digital e interação entre órgãos públicos e empresas privadas na repressão a crimes",
+    "dataApresentacao": "2026-05-13T11:34",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+    "statusProposicao": {
+      "dataHora": "2026-12-16T12:00",
+      "sequencia": 61,
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/178989",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Encaminhamento (Plenário)",
+      "codTipoTramitacao": "1243",
+      "descricaoSituacao": "Aguardando Envio ao Senado Federal",
+      "codSituacao": 1293,
+      "despacho": "A matéria vai ao Senado Federal (PL 2.366-A/2026).",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2624348/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "Altera a Lei nº 8.069, de 13 de julho de 1990, e o Decreto-Lei nº 2.848, de 7 de dezembro de 1940.",
+    "keywords": "Alteração, Estatuto da Criança e do Adolescente (ECA) (1990), Código Penal (1940), revogação, dispositivo legal, Abuso sexual, menor de idade, transmissão ao vivo, espectador, responsabilização, tipificação de conduta, tipicidade penal, inteligência artificial, software aplicativo, aumento da pena, interferência, fraude, autoridade pública, guarda documental, preservação, prova digital (direito), acesso, caráter eventual, indício, crime, registro, conexão, plataforma digital, fornecimento, dados, ambiente virtual, internet, obrigatoriedade, canal, comunicação, provedor de aplicações, perfil de usuário, maus-tratos, animal, condição, recursos, Fundo Nacional de Segurança Pública (FNSP), ente federado, segurança da informação, transparência.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3128549",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Administração Pública",
+    "Ciência, Tecnologia e Inovação",
+    "Comunicações",
+    "Direito Penal e Processual Penal",
+    "Direitos Humanos e Minorias"
+  ]
+}

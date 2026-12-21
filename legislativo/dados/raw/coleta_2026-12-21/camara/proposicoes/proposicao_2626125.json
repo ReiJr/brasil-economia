@@ -1,0 +1,41 @@
+{
+  "proposicao": {
+    "id": 2626125,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2626125",
+    "siglaTipo": "REQ",
+    "codTipo": 392,
+    "numero": 2994,
+    "ano": 2026,
+    "ementa": "Requer a urgência para a apreciação do PLP nº 226/2025",
+    "dataApresentacao": "2026-05-20T08:20",
+    "uriOrgaoNumerador": null,
+    "statusProposicao": {
+      "dataHora": "2026-11-10T13:55",
+      "sequencia": 7,
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriUltimoRelator": null,
+      "regime": ".",
+      "descricaoTramitacao": "Aprovação de Proposição (Plenário)",
+      "codTipoTramitacao": "1235",
+      "descricaoSituacao": "Pronta para Pauta",
+      "codSituacao": 924,
+      "despacho": "Aprovado o Requerimento de Urgência (Art. 155 do RICD).",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Indefinida"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2626125/autores",
+    "descricaoTipo": "Requerimento de Urgência (Art. 155 do RICD)",
+    "ementaDetalhada": null,
+    "keywords": null,
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3132962",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": []
+}

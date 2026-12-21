@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b4f3a" />
+  <meta name="description" content="Movimento Brasil Conhece (MBC): portal cívico aberto para entender Economia, Emendas Parlamentares e o Dia Legislativo Federal com dados oficiais e sem viés." />
+  <title>Movimento Brasil Conhece (MBC) — Dados Oficiais para o Cidadão</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="mbc-shell.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- HERO + BUSCA CIDADÃ GLOBAL -->
+  <header class="hero">
+    <div class="container hero-inner">
+      <div>
+        <div class="hero-eyebrow">
+          <span class="hero-dot" aria-hidden="true"></span>
+          <span>Portal Cívico Aberto · Apartidário · 100% Auditável</span>
+        </div>
+        <h1>Entenda o Brasil com dados oficiais, linguagem clara e zero viés.</h1>
+        <p class="hero-lead">
+          O <strong>Movimento Brasil Conhece (MBC)</strong> reúne em um só lugar a economia brasileira, o caminho das emendas parlamentares e o dia a dia das votações no Congresso Nacional — sempre com link para a fonte primária.
+        </p>
+
+        <div class="search-shell" id="global-search-shell">
+          <div class="search-box" role="search">
+            <span class="search-icon" aria-hidden="true">&#128269;</span>
+            <input
+              type="search"
+              id="mbc-search-input"
+              class="search-input"
+              autocomplete="off"
+              aria-label="Buscar município, deputado, senador, partido, PL, PEC ou termo econômico"
+              placeholder="Busque cidade, deputado, PL/PEC, partido ou termo (ex.: Osasco, Selic, PLP, Emenda Pix)..."
+            />
+            <button type="button" id="mbc-search-clear" class="search-clear hidden">Limpar</button>
+          </div>
+          <div id="mbc-search-results" class="search-results" role="listbox" aria-label="Resultados da busca global"></div>
+        </div>
+
+        <div class="quick-questions">
+          <span class="quick-label">Comece por uma pergunta:</span>
+          <a class="q-chip" href="congresso/index.html">O que o Congresso votou recentemente?</a>
+          <a class="q-chip" href="congresso/index.html?tab=tab-parlamentares">Como meu deputado votou × emendas?</a>
+          <a class="q-chip" href="emendas/index.html">Quanto minha cidade recebeu em emendas?</a>
+          <a class="q-chip" href="economia/index.html?tab=tab-juros">Por que os juros no Brasil são tão altos?</a>
+          <a class="q-chip" href="economia/index.html?tab=tab-simulador">Simular a economia até 2036</a>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="Números ao vivo do portal">
+        <p class="hero-card-title">Base Auditada Carregada Agora</p>
+        <div class="hero-stats" id="hero-live-stats">
+          <div class="hero-stat">
+            <strong id="kpi-emendas-total">—</strong>
+            <span>Emendas rastreadas</span>
+          </div>
+          <div class="hero-stat">
+            <strong id="kpi-emendas-valor">—</strong>
+            <span>Alocados em emendas</span>
+          </div>
+          <div class="hero-stat">
+            <strong id="kpi-hero-votacoes">—</strong>
+            <span>Votações no Congresso</span>
+          </div>
+          <div class="hero-stat">
+            <strong id="kpi-hero-votos">—</strong>
+            <span>Votos nominais auditados</span>
+          </div>
+          <div class="hero-stat">
+            <strong id="kpi-economia-anos">1989–2026*</strong>
+            <span>Séries macro oficiais</span>
+          </div>
+          <div class="hero-stat">
+            <strong id="kpi-glossario-total">—</strong>
+            <span>Termos sem economês</span>
+          </div>
+        </div>
+        <div class="hero-card-foot">
+          <span id="hero-meta-sync">Carregando metadados...</span>
+          <button type="button" id="btn-install-pwa" class="btn btn-sm btn-ghost-light" style="display:none">Instalar no Celular</button>
+        </div>
+      </aside>
+    </div>
+  </header>
+
+  <main>
+    <!-- OS 3 PILARES DO MBC -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Pilares do Movimento Brasil Conhece</span>
+            <h2>Escolha por onde começar a explorar</h2>
+            <p class="section-desc">
+              Todos os módulos funcionam em dois modos de leitura: <strong>Cidadão</strong> (direto ao ponto, sem jargões) e <strong>Aprofundado / Auditoria</strong> (dados brutos, equações, hashes SHA-256 e downloads em CSV/JSON).
+            </p>
+          </div>
+        </div>
+
+        <div class="pillars-grid">
+          <!-- PILAR 1: ECONOMIA -->
+          <article class="pillar-card pillar-economia">
+            <div class="pillar-top">
+              <span class="pillar-num">Pilar 1 · Macroeconomia</span>
+              <span class="status-badge status-ativo">Ativo</span>
+            </div>
+            <h3>Economia Brasileira &amp; Simulador (1989–2036)</h3>
+            <p>
+              Entenda PIB, juros, dívida pública, produtividade, poupança e salário mínimo com 6 estudos auditados e um simulador que coloca <strong>escolas econômicas rivais lado a lado</strong>.
+            </p>
+            <div class="pillar-metrics">
+              <div class="p-metric">
+                <strong id="eco-kpi-dbgg">—</strong>
+                <span>Dívida Bruta (2026*)</span>
+              </div>
+              <div class="p-metric">
+                <strong id="eco-kpi-juro">—</strong>
+                <span>Juro Real ex-post</span>
+              </div>
+              <div class="p-metric">
+                <strong id="eco-kpi-desemp">—</strong>
+                <span>Desocupação IBGE</span>
+              </div>
+              <div class="p-metric">
+                <strong id="eco-kpi-termos">—</strong>
+                <span>Termos no Glossário</span>
+              </div>
+            </div>
+            <div class="pillar-actions">
+              <a class="btn btn-primary" href="economia/index.html">Abrir Economia</a>
+              <a class="btn btn-sm" href="economia/index.html?tab=tab-simulador">Simulador 2036</a>
+              <a class="btn btn-sm" href="economia/index.html?tab=tab-glossario">Glossário</a>
+            </div>
+          </article>
+
+          <!-- PILAR 2: EMENDAS -->
+          <article class="pillar-card pillar-emendas">
+            <div class="pillar-top">
+              <span class="pillar-num">Pilar 2 · Orçamento Público</span>
+              <span class="status-badge status-ativo">Ativo</span>
+            </div>
+            <h3>Radar Consultivo de Emendas &amp; Transparência</h3>
+            <p>
+              Acompanhe para onde vão as emendas parlamentares, filtre por cidade, parlamentar ou partido, veja lacunas objetivas de transparência e gere minutas de pedidos via <strong>LAI</strong>.
+            </p>
+            <div class="pillar-metrics">
+              <div class="p-metric">
+                <strong id="eme-kpi-municipios">—</strong>
+                <span>Municípios na base</span>
+              </div>
+              <div class="p-metric">
+                <strong id="eme-kpi-parlamentares">—</strong>
+                <span>Parlamentares</span>
+              </div>
+              <div class="p-metric">
+                <strong id="eme-kpi-lacunas">—</strong>
+                <span>Lacunas mapeadas</span>
+              </div>
+              <div class="p-metric">
+                <strong id="eme-kpi-lai">—</strong>
+                <span>Minutas LAI prontas</span>
+              </div>
+            </div>
+            <div class="pillar-actions">
+              <a class="btn btn-blue" href="emendas/index.html">Abrir Radar de Emendas</a>
+              <a class="btn btn-sm" href="emendas/index.html?tab=tab-bancada">Bancada</a>
+              <a class="btn btn-sm" href="emendas/index.html?tab=tab-lai">Lacunas &amp; LAI</a>
+            </div>
+          </article>
+
+          <!-- PILAR 3: CONGRESSO -->
+          <article class="pillar-card pillar-congresso">
+            <div class="pillar-top">
+              <span class="pillar-num">Pilar 3 · Dia Legislativo Federal</span>
+              <span class="status-badge status-ativo">Ativo</span>
+            </div>
+            <h3>Congresso Hoje: Votações na Câmara &amp; Senado</h3>
+            <p>
+              Pauta do plenário, votações nominais auditáveis em português claro e cruzamento direto entre <strong>como o parlamentar votou</strong> e <strong>para onde mandou emendas</strong>.
+            </p>
+            <div class="pillar-metrics">
+              <div class="p-metric">
+                <strong id="cong-kpi-votacoes">—</strong>
+                <span>Votações auditadas</span>
+              </div>
+              <div class="p-metric">
+                <strong id="cong-kpi-votos">—</strong>
+                <span>Votos nominais</span>
+              </div>
+              <div class="p-metric">
+                <strong id="cong-kpi-pauta">—</strong>
+                <span>Itens de pauta</span>
+              </div>
+              <div class="p-metric">
+                <strong id="cong-kpi-cruzados">—</strong>
+                <span>Cruzados c/ Emendas</span>
+              </div>
+            </div>
+            <div class="pillar-actions">
+              <a class="btn btn-gold" href="congresso/index.html">Abrir Congresso</a>
+              <a class="btn btn-sm" href="congresso/index.html?tab=tab-pauta">Pauta</a>
+              <a class="btn btn-sm" href="congresso/index.html?tab=tab-parlamentares">Votos × Emendas</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PULSO CÍVICO AO VIVO (DADOS REAIS DOS TRÊS PILARES) -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Pulso Cívico em Dados Reais · 3 Pilares Ativos</span>
+            <h2>Atalhos diretos para o que já está auditado</h2>
+          </div>
+          <a class="btn btn-sm" href="sobre/index.html">Ver Contrato API v1 &amp; MCP →</a>
+        </div>
+
+        <div class="card" style="margin-bottom:18px">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:10px">
+            <div>
+              <h3>Últimas Votações de Mérito no Congresso Nacional</h3>
+              <p class="card-sub" style="margin-bottom:0">Placar oficial da Câmara e do Senado em linguagem clara — filtre por tema ou abra a lista de votos nominais.</p>
+            </div>
+            <a class="btn btn-gold btn-sm" href="congresso/index.html">Ver todas no Congresso →</a>
+          </div>
+          <div class="tag-row" id="chips-temas-congresso" style="margin:0 0 14px"></div>
+          <ul class="pulse-list" id="lista-votacoes-congresso"></ul>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>Municípios com Maior Volume Rastreado (Emendas)</h3>
+            <p class="card-sub">Clique em qualquer município para abrir o Radar de Emendas já filtrado pela cidade.</p>
+            <ul class="pulse-list" id="lista-top-municipios"></ul>
+          </div>
+
+          <div class="card">
+            <h3>Estudos Econômicos Auditados (1989–2036)</h3>
+            <p class="card-sub">Cada estudo confronta hipóteses ortodoxas e heterodoxas contra as mesmas séries do IBGE, BCB e Tesouro.</p>
+            <ul class="pulse-list" id="lista-estudos-economia"></ul>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:18px">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:10px">
+            <div>
+              <h3>Boletins MBC — Os 3 Pilares Conectados em Linguagem Cidadã</h3>
+              <p class="card-sub" style="margin-bottom:0">Sínteses determinísticas ligando Congresso, Economia e Emendas com hashes SHA-256 e texto pronto para compartilhar.</p>
+            </div>
+            <a class="btn btn-primary btn-sm" href="boletins/index.html">Ler Boletins Completos →</a>
+          </div>
+          <ul class="pulse-list" id="lista-boletins-home"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PACTO DE CREDIBILIDADE + ECOSSISTEMA MULTI-CANAL -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Engenharia de Confiança &amp; Multi-Canal</span>
+            <h2>Feito para Web hoje, pronto para Mobile, ChatGPT e Gemini</h2>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <h3>1. Apartidarismo &amp; Não-Acusação</h3>
+            <p class="card-sub" style="margin-bottom:0">
+              Separamos rigorosamente <strong>fato público oficial</strong>, premissa teórica e interpretação. Nenhuma página ou ferramenta acusa pessoas ou partidos — mostramos a fonte oficial e, quando falta dado público, oferecemos o caminho legal da LAI.
+            </p>
+          </div>
+          <div class="card">
+            <h3>2. Dados Determinísticos + API Aberta</h3>
+            <p class="card-sub" style="margin-bottom:0">
+              Todos os números vêm de scripts auditáveis e banco SQLite com hash <code>SHA-256</code>. O contrato <code>api/v1/*.json</code> e a especificação <code>openapi.json</code> permitem que o futuro App Mobile e integrações consumam a mesma verdade única.
+            </p>
+          </div>
+          <div class="card">
+            <h3>3. MCP Server &amp; Assistentes de IA</h3>
+            <p class="card-sub" style="margin-bottom:0">
+              Com o servidor <strong>MCP somente-leitura</strong> do MBC, assistentes como ChatGPT, Claude e futuras integrações Gemini/Android consultam nossos dados oficiais via ferramentas determinísticas — citando sempre o link oficial, sem inventar números.
+            </p>
+          </div>
+        </div>
+
+        <div class="notice-box" style="margin-top:18px" id="aviso-institucional-mbc">
+          <strong>Compromisso de Transparência:</strong> Ferramenta estritamente consultiva e educacional. Todos os dados são oriundos de fontes oficiais (BCB, IBGE, Tesouro Nacional, CGU, Transferegov, PNCP, TCE-SP, Receita Federal, Câmara dos Deputados e Senado Federal) e respeitam integralmente a LGPD (Lei nº 13.709/2018).
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Movimento Brasil Conhece (MBC)</h4>
+          <p style="margin:0;color:#b2d1c4">
+            Infraestrutura cívica aberta, auditável e apartidária para aproximar o povo brasileiro da Economia, do Orçamento Público e do Congresso Nacional.
+          </p>
+        </div>
+        <div>
+          <h4>Pilares</h4>
+          <ul>
+            <li><a href="economia/index.html">Economia Brasileira (1989–2036)</a></li>
+            <li><a href="emendas/index.html">Radar de Emendas &amp; Transparência</a></li>
+            <li><a href="congresso/index.html">Dia Legislativo Federal (Congresso)</a></li>
+            <li><a href="boletins/index.html">Boletins &amp; Explicadores MBC</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Dados Abertos &amp; Integrações</h4>
+          <ul>
+            <li><a href="sobre/index.html">Metodologia, Protocolos &amp; MCP</a></li>
+            <li><a href="api/v1/catalog.json">Catálogo JSON (api/v1/catalog.json)</a></li>
+            <li><a href="api/v1/openapi.json">OpenAPI 3.1 (api/v1/openapi.json)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-meta">
+        <span id="footer-build-info">Movimento Brasil Conhece · Código MIT · Conteúdo CC BY 4.0</span>
+        <span>100% livre de rastreadores e anúncios</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="dados_portal.js"></script>
+  <script src="mbc-shell.js" data-mbc-module="inicio" data-mbc-root="./"></script>
+  <script src="app.js"></script>
+</body>
+</html>

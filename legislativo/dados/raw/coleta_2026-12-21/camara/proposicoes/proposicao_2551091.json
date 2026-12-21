@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2551091,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2551091",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 4159,
+    "ano": 2025,
+    "ementa": "Inscreve o nome de Padre Inácio de Sousa Rolim no Livro dos Heróis e Heroínas da Pátria.",
+    "dataApresentacao": "2025-08-21T11:32",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/536996",
+    "statusProposicao": {
+      "dataHora": "2026-11-13T00:00",
+      "sequencia": 59,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/178873",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Expedição de Documento",
+      "codTipoTramitacao": "190",
+      "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
+      "codSituacao": 926,
+      "despacho": "Remessa ao Senado Federal por meio do Of. nº 254/2026/SGM-P.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3193561",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2551091/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Inscrição, sacerdote, educador, Livro dos Heróis e Heroínas da Pátria, homenagem póstuma, título honorífico.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2982390",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Arte, Cultura e Religião",
+    "Educação",
+    "Homenagens e Datas Comemorativas"
+  ]
+}

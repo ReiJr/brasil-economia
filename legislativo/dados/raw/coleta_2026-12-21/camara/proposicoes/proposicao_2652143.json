@@ -1,0 +1,41 @@
+{
+  "proposicao": {
+    "id": 2652143,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2652143",
+    "siglaTipo": "REQ",
+    "codTipo": 392,
+    "numero": 4422,
+    "ano": 2026,
+    "ementa": "Requeiro urgência na apreciação do PL nº 1.572 de 2026, que “Denomina “Rodovia Prefeito Antônio Carlos Barbosa” o trecho da rodovia BR-146 compreendido entre os Municípios de Guaxupé e São Pedro da União, no Estado de Minas Gerais. “",
+    "dataApresentacao": "2026-11-10T14:14",
+    "uriOrgaoNumerador": null,
+    "statusProposicao": {
+      "dataHora": "2026-11-10T13:55",
+      "sequencia": 8,
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriUltimoRelator": null,
+      "regime": ".",
+      "descricaoTramitacao": "Aprovação de Proposição (Plenário)",
+      "codTipoTramitacao": "1235",
+      "descricaoSituacao": "Pronta para Pauta",
+      "codSituacao": 924,
+      "despacho": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Indefinida"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2652143/autores",
+    "descricaoTipo": "Requerimento de Urgência (Art. 155 do RICD)",
+    "ementaDetalhada": null,
+    "keywords": null,
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3192606",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": []
+}

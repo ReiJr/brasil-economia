@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2629310,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629310",
+    "siglaTipo": "PDL",
+    "codTipo": 554,
+    "numero": 557,
+    "ano": 2026,
+    "ementa": "Aprova o texto da Convenção Internacional de Hong Kong para a Reciclagem Segura e Ambientalmente Adequada de Navios de 2009 (HKC), para fins de adesão brasileira ao referido instrumento.",
+    "dataApresentacao": "2026-05-29T16:11",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2016",
+    "statusProposicao": {
+      "dataHora": "2026-11-12T00:00",
+      "sequencia": 53,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/160508",
+      "regime": "Urgência (Art. 151, I \"j\", RICD)",
+      "descricaoTramitacao": "Expedição de Documento",
+      "codTipoTramitacao": "190",
+      "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
+      "codSituacao": 926,
+      "despacho": "Remessa ao Senado Federal por meio do Of. nº 256/2026/SGM-P.",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629310/autores",
+    "descricaoTipo": "Projeto de Decreto Legislativo de Acordos, tratados ou atos internacionais",
+    "ementaDetalhada": "",
+    "keywords": "Aprovação, ato internacional, Convenção Internacional de Hong Kong para a Reciclagem Segura e Ambientalmente Adequada de Navio (HKC) (2009), Brasil, País signatário, cooperação internacional, País signatário, Destinação final ambientalmente adequada, Navio.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3139887",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Meio Ambiente e Desenvolvimento Sustentável",
+    "Relações Internacionais e Comércio Exterior",
+    "Viação, Transporte e Mobilidade"
+  ]
+}

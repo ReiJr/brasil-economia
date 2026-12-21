@@ -1,0 +1,44 @@
+{
+  "proposicao": {
+    "id": 2515664,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2515664",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 2500,
+    "ano": 2025,
+    "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, e a Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para endurecer os requisitos de progressão de regime e livramento condicional de reincidentes em crimes patrimoniais praticados com violência ou grave ameaça à pessoa.",
+    "dataApresentacao": "2025-05-22T20:02",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2003",
+    "statusProposicao": {
+      "dataHora": "2026-12-16T00:00",
+      "sequencia": 58,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/73579",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Expedição de Documento",
+      "codTipoTramitacao": "190",
+      "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
+      "codSituacao": 926,
+      "despacho": "Remessa ao Senado Federal por meio do Of. nº  324/2026/SGM-P.",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2515664/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Alteração, Código Penal (1940), Lei de Execução Penal (1984), Livramento condicional, requisito, pena privativa de liberdade, critério, tempo mínimo, cumprimento, pena, progressão de regime, crime contra o patrimônio, utilização, violência, grave ameaça.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2916635",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Defesa e Segurança",
+    "Direito Penal e Processual Penal"
+  ]
+}

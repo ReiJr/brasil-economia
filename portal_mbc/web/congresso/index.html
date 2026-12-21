@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b4f3a" />
+  <title>Dia Legislativo Federal (Congresso) — Movimento Brasil Conhece (MBC)</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icon.svg" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <link rel="stylesheet" href="../mbc-shell.css" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header class="hero" style="padding:36px 0 40px">
+    <div class="container">
+      <div class="hero-eyebrow">
+        <span class="hero-dot" aria-hidden="true"></span>
+        <span>Pilar 3 · Próxima Expansão do Movimento Brasil Conhece</span>
+      </div>
+      <h1>Dia Legislativo Federal: o Congresso em português claro</h1>
+      <p class="hero-lead" style="margin-bottom:0">
+        Estamos preparando a integração direta com os <strong>Dados Abertos da Câmara dos Deputados e do Senado Federal</strong> para acompanhar pautas, votações nominais e projetos de lei — conectados pelo mesmo <code>parlamentar_id</code> já usado no Radar de Emendas.
+      </p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="grid-2">
+          <div class="card">
+            <span class="section-kicker">O que o cidadão vai encontrar aqui</span>
+            <h3>Entregas Planejadas para o Pilar 3</h3>
+            <ul class="pulse-list" style="margin-top:12px">
+              <li class="pulse-item">
+                <div>
+                  <strong>1. Pauta do Dia (Câmara &amp; Senado)</strong>
+                  <small>Quais PLs, PECs e MPs entram em votação hoje, com resumo neutro do que muda na vida real.</small>
+                </div>
+                <span class="status-badge status-breve">Fase 2</span>
+              </li>
+              <li class="pulse-item">
+                <div>
+                  <strong>2. Placar e Voto Nominal Auditável</strong>
+                  <small>Como votou cada deputado e senador (Sim, Não, Abstenção, Obstrução, Ausente) com link direto à ata oficial.</small>
+                </div>
+                <span class="status-badge status-breve">Fase 2</span>
+              </li>
+              <li class="pulse-item">
+                <div>
+                  <strong>3. Cruzamento Votos × Emendas × Economia</strong>
+                  <small>No perfil de um parlamentar, veja como votou em temas fiscais e para quais municípios enviou emendas.</small>
+                </div>
+                <span class="status-badge status-breve">Fase 2</span>
+              </li>
+              <li class="pulse-item">
+                <div>
+                  <strong>4. Alertas Mobile &amp; Tools MCP</strong>
+                  <small>Pergunte no ChatGPT, Claude ou App MBC: "Como votou a bancada do meu estado nesta semana?"</small>
+                </div>
+                <span class="status-badge status-breve">Fase 3</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <span class="section-kicker">Prévia da Experiência Cidadã</span>
+            <h3>Como será um Card de Votação no MBC</h3>
+            <div class="demo-banner">
+              <strong>Protótipo de interface (dados ilustrativos):</strong> seguindo o Protocolo de Proveniência do MBC, nenhum dado real de votação é exibido até que os conectores oficiais da Câmara e do Senado sejam validados.
+            </div>
+            <div style="border:1px solid var(--border);border-radius:10px;padding:14px;background:var(--surface-warm)">
+              <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center">
+                <strong>[Exemplo] PL XXXX/2026 — Transparência Orçamentária</strong>
+                <span class="pill">Plenário da Câmara</span>
+              </div>
+              <p style="font-size:0.86rem;color:var(--ink-soft);margin:8px 0">
+                <strong>Em 1 frase (Modo Cidadão):</strong> espaço reservado para tradução neutra da ementa oficial, sempre acompanhada dos argumentos favoráveis e contrários registrados no debate em plenário.
+              </p>
+              <div class="vote-bar" aria-label="Exemplo ilustrativo de barra de placar">
+                <div class="vote-sim" style="width:62%"></div>
+                <div class="vote-nao" style="width:28%"></div>
+                <div class="vote-abs" style="width:10%"></div>
+              </div>
+              <div style="display:flex;justify-content:space-between;font-size:0.78rem;color:var(--muted)">
+                <span>Sim (exemplo)</span>
+                <span>Não (exemplo)</span>
+                <span>Abstenção / Ausência</span>
+              </div>
+              <div class="tag-row">
+                <span class="pill">Fonte: API Câmara v2</span>
+                <span class="pill">Chave: parlamentar_id</span>
+                <span class="pill">Hash SHA-256 obrigatório</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Arquitetura Técnica</span>
+            <h2>Fontes Oficiais &amp; Tools MCP Planejadas</h2>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>APIs Oficiais Mapeadas</h3>
+            <p class="card-sub">Mesmo padrão determinístico de <code>transparencia/</code> (Node.js + SQLite + <code>raw_sha256</code>).</p>
+            <div class="code-block">Câmara dos Deputados (API v2):
+  • GET /api/v2/eventos (agenda do plenário e comissões)
+  • GET /api/v2/votacoes &amp; /votacoes/{id}/votos
+  • GET /api/v2/proposicoes/{id} &amp; /deputados
+
+Senado Federal (Dados Abertos):
+  • GET /dadosabertos/plenario/agenda/dia/{data}
+  • GET /dadosabertos/votacao &amp; /materia/{codigo}
+  • GET /dadosabertos/senador/lista/atual</div>
+          </div>
+
+          <div class="card">
+            <h3>Novas Ferramentas MCP Previstas</h3>
+            <p class="card-sub">Prontas para plugar no mesmo servidor em <code>portal_mbc/mcp/server.mjs</code>.</p>
+            <div class="code-block">• mbc_pauta_congresso_hoje(casa)
+• mbc_votacoes_recentes(casa, tema, dias)
+• mbc_como_votou_parlamentar(parlamentar, tema)
+• mbc_perfil_parlamentar_completo(parlamentar)
+  └─ cruza: Dados Oficiais + Emendas + Votações</div>
+            <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap">
+              <a class="btn btn-primary btn-sm" href="../emendas/index.html">Explorar Radar de Emendas Hoje</a>
+              <a class="btn btn-sm" href="../sobre/index.html">Ver API v1 &amp; MCP Atual</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-meta" style="margin-top:0;padding-top:0;border-top:0">
+        <span>Movimento Brasil Conhece (MBC) · Pilar 3: Dia Legislativo Federal (Em Desenvolvimento)</span>
+        <a href="../index.html">← Voltar à Home do Portal MBC</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../mbc-shell.js" data-mbc-module="congresso" data-mbc-root="../"></script>
+</body>
+</html>

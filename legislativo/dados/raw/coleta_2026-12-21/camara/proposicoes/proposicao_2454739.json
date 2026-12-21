@@ -1,0 +1,41 @@
+{
+  "proposicao": {
+    "id": 2454739,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2454739",
+    "siglaTipo": "REC",
+    "codTipo": 373,
+    "numero": 20,
+    "ano": 2024,
+    "ementa": "Recurso contra tramitação conclusiva do Projeto de Lei nº 2168/2021 que “Altera a Lei 12.651/2012, para considerar como de utilidade pública as obras de infraestrutura de irrigação e dessedentação animal”.",
+    "dataApresentacao": "2024-08-23T12:00",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "statusProposicao": {
+      "dataHora": "2026-11-10T13:55",
+      "sequencia": 16,
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriUltimoRelator": null,
+      "regime": ".",
+      "descricaoTramitacao": "Acessórios",
+      "codTipoTramitacao": "1245",
+      "descricaoSituacao": null,
+      "codSituacao": null,
+      "despacho": "A matéria segue a tramitação inicialmente prevista.",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2454739/autores",
+    "descricaoTipo": "Recurso contra apreciação conclusiva de comissão (Art. 58, § 1º c/c art. 132, § 2º, RICD)",
+    "ementaDetalhada": null,
+    "keywords": null,
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2468649",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": []
+}

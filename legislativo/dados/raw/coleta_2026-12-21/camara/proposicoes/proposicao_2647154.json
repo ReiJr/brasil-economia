@@ -1,0 +1,46 @@
+{
+  "proposicao": {
+    "id": 2647154,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2647154",
+    "siglaTipo": "MPV",
+    "codTipo": 291,
+    "numero": 1393,
+    "ano": 2026,
+    "ementa": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências.",
+    "dataApresentacao": "2026-09-25T00:00",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+    "statusProposicao": {
+      "dataHora": "2026-12-18T11:28",
+      "sequencia": 81,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": null,
+      "regime": "Urgência (Art. 62, CF)",
+      "descricaoTramitacao": "Apresentação de Proposição",
+      "codTipoTramitacao": "100",
+      "descricaoSituacao": "Aguardando Sanção",
+      "codSituacao": 1150,
+      "despacho": "Remessa do Ofício nº 949/2026/PS-GSE ao Senado Federal, comunicando envio à sanção",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2647154/autores",
+    "descricaoTipo": "Medida Provisória",
+    "ementaDetalhada": null,
+    "keywords": "alteração; Lei federal; Medida provisória; Código de Defesa do Consumidor (1990); criação; Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes (Desenrola Brasil 3.0); Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes (Desenrola Adimplentes); finalidade; renegociação; regularização; Pessoa física; Dívida; Inadimplente; Crédito responsável; Adimplente; Defesa do consumidor; Banco do Brasil (BB); Caixa Econômica Federal (CEF); aumento; Multa; Conduta abusiva; Revenda; Combustível; Biocombustível",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3182103",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Finanças Públicas e Orçamento",
+    "Direito e Defesa do Consumidor",
+    "Economia",
+    "Direitos Humanos e Minorias"
+  ]
+}

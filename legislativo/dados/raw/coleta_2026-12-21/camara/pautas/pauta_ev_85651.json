@@ -1,0 +1,449 @@
+{
+  "dados": [
+    {
+      "ordem": 1,
+      "topico": "Requerimentos de Urgência Art. 155",
+      "regime": "Matéria Sobre a Mesa",
+      "codRegime": 99,
+      "titulo": "REQ 4603/2026",
+      "proposicao_": {
+        "id": 2661355,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661355",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 4603,
+        "ano": 2026,
+        "ementa": "Requer regime de urgência para do Projeto de Lei nº 6.063, de 2026, que “altera o art. 40 da Lei nº 9.096, de 19 de setembro de 1995, para determinar a consignação da previsão orçamentária do Fundo Partidário no Anexo do Poder Executivo”.",
+        "dataApresentacao": "2026-12-02T16:46"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2661298,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661298",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "6063",
+        "ano": "2026",
+        "ementa": "Altera o art. 40 da Lei nº 9.096, de 19 de setembro de 1995, para determinar a consignação da previsão orçamentária do Fundo Partidário no Anexo do Poder Executivo.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Sessão."
+    },
+    {
+      "ordem": 2,
+      "topico": "Requerimentos de autoria de Deputados",
+      "regime": "Matéria Sobre a Mesa",
+      "codRegime": 99,
+      "titulo": "REQ 4611/2026",
+      "proposicao_": {
+        "id": 2661740,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661740",
+        "siglaTipo": "REQ",
+        "codTipo": 323,
+        "numero": 4611,
+        "ano": 2026,
+        "ementa": "REQUERIMENTO DE QUEBRA DE INTERSTÍCIO DA PEC 34/2024, QUE Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+        "dataApresentacao": "2026-12-02T20:42"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2458742,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458742",
+        "siglaTipo": "PEC",
+        "codTipo": "136",
+        "numero": "34",
+        "ano": "2024",
+        "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661740-5/",
+      "situacaoItem": "Matéria sobre a Mesa. Aprovado o Requerimento nº 4.611/2026, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC 34, de 2024."
+    },
+    {
+      "ordem": 3,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 64, CF)",
+      "codRegime": 22,
+      "titulo": "PL 5742/2026",
+      "proposicao_": {
+        "id": 2661957,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661957",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pela Relatora Dep. Soraya Santos (PL/RJ) pela: • Comissão do Esporte, que conclui pela aprovação do Projeto de Lei nº 5.742, de 2026. • Comissão de Desenvolvimento Econômico, que conclui pela aprovação do Projeto de Lei nº 5.742, de 2026. • Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 5.742, de 2026; e, no mérito, pela aprovação. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.742, de 2026.",
+        "dataApresentacao": "2026-11-03T17:58"
+      },
+      "relator": {
+        "id": 178946,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178946",
+        "nome": "Soraya Santos",
+        "siglaPartido": "PL",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
+        "siglaUf": "RJ",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/178946.jpg",
+        "email": "dep.sorayasantos@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2650051,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2650051",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "5742",
+        "ano": "2026",
+        "ementa": "Dispõe sobre medidas tributárias e aduaneiras referentes à realização da Copa do Mundo Feminina da Fédération Internationale de Football Association – FIFA 2027 na República Federativa do Brasil.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Sessão."
+    },
+    {
+      "ordem": 4,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 294/2015",
+      "proposicao_": {
+        "id": 946429,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/946429",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 294,
+        "ano": 2015,
+        "ementa": "Altera as Leis nos 8.212 e 8.213, ambas de 24 de julho de 1991, que dispõem sobre os Planos de Custeio e de Benefícios da Previdência Social, para incluir o ministro de confissão religiosa de matriz africana como segurado individual.",
+        "dataApresentacao": "2015-02-10T18:05"
+      },
+      "relator": {
+        "id": 73701,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/73701",
+        "nome": "Benedita da Silva",
+        "siglaPartido": "PT",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
+        "siglaUf": "RJ",
+        "idLegislatura": 55,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/73701.jpg",
+        "email": "dep.beneditadasilva@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Sessão."
+    },
+    {
+      "ordem": 5,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 7687/2017",
+      "proposicao_": {
+        "id": 2138680,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2138680",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 7687,
+        "ano": 2017,
+        "ementa": "Estabelece sanções para a discriminação contra profissionais de limpeza pública.",
+        "dataApresentacao": "2017-05-22T11:09"
+      },
+      "relator": {
+        "id": 220606,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220606",
+        "nome": "Reimont",
+        "siglaPartido": null,
+        "uriPartido": null,
+        "siglaUf": null,
+        "idLegislatura": null,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220606.jpg",
+        "email": "dep.reimont@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Sessão."
+    },
+    {
+      "ordem": 6,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 4754/2024",
+      "proposicao_": {
+        "id": 2476909,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2476909",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 4754,
+        "ano": 2024,
+        "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para prever a perda automática de cargo, função pública ou mandato eletivo em caso de condenação por estupro de vulnerável.",
+        "dataApresentacao": "2024-12-09T14:04"
+      },
+      "relator": {
+        "id": 73441,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/73441",
+        "nome": "Celso Russomanno",
+        "siglaPartido": "REPUBLICANOS",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37908",
+        "siglaUf": "SP",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/73441.jpg",
+        "email": "dep.celsorussomanno@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Sessão."
+    },
+    {
+      "ordem": 7,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 2500/2025",
+      "proposicao_": {
+        "id": 2515664,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2515664",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 2500,
+        "ano": 2025,
+        "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, e a Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para endurecer os requisitos de progressão de regime e livramento condicional de reincidentes em crimes patrimoniais praticados com violência ou grave ameaça à pessoa.",
+        "dataApresentacao": "2025-05-22T20:02"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Sessão."
+    },
+    {
+      "ordem": 8,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 2427/2026",
+      "proposicao_": {
+        "id": 2625306,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2625306",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 2427,
+        "ano": 2026,
+        "ementa": "Dispõe sobre a possibilidade dos fundos constitucionais de que trata o art. 159, inciso I, alínea c da Constituição Federal, e do Fundo de Desenvolvimento do Nordeste (FDNE), instituído pela Medida Provisória 2.156-5, de 24 de agosto de 2001, oferecerem garantias a operações de crédito voltadas à execução de projetos estruturantes.",
+        "dataApresentacao": "2026-05-18T09:57"
+      },
+      "relator": {
+        "id": 62881,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/62881",
+        "nome": "Danilo Forte",
+        "siglaPartido": null,
+        "uriPartido": null,
+        "siglaUf": "CE",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/62881.jpg",
+        "email": "dep.daniloforte@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Sessão."
+    },
+    {
+      "ordem": 9,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 3716/2026",
+      "proposicao_": {
+        "id": 2639692,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2639692",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 3716,
+        "ano": 2026,
+        "ementa": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004.",
+        "dataApresentacao": "2026-07-15T12:40"
+      },
+      "relator": {
+        "id": 62881,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/62881",
+        "nome": "Danilo Forte",
+        "siglaPartido": null,
+        "uriPartido": null,
+        "siglaUf": "CE",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/62881.jpg",
+        "email": "dep.daniloforte@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Sessão."
+    },
+    {
+      "ordem": 10,
+      "topico": "Discussão",
+      "regime": "Especial (Art. 202 c/c 191, I, RICD)",
+      "codRegime": 106,
+      "titulo": "PEC 34/2024",
+      "proposicao_": {
+        "id": 2458742,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458742",
+        "siglaTipo": "PEC",
+        "codTipo": 136,
+        "numero": 34,
+        "ano": 2024,
+        "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+        "dataApresentacao": "2024-09-19T13:19"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-123/",
+      "situacaoItem": "Discussão em primeiro turno. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita votação nominal para o Requerimento de retirada de pauta desta Proposta de Emenda à Constituição. Rejeitado o Requerimento. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita a retirada de pauta desta Proposta de Emenda à Constituição. Rejeitado o Requerimento. Encerrada a discussão em primeiro turno.  Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da votação por cinco sessões. Rejeitado o Requerimento. Votação em primeiro turno. Aprovado, em primeiro turno, o Substitutivo à Proposta de Emenda à Constituição nº 34, de 2024, da Comissão Especial. Sim: 448; Não: 3; Total: 451. A matéria vai ao segundo turno. Discussão em segundo turno. Encerrada a discussão em segundo turno. Votação em segundo turno. Aprovado o Requerimento nº 4.611/2026, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC 34, de 2024.  Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 34, de 2024. Sim: 465; Total: 465. Votação da Redação Final. Aprovada a Redação Final assinada pela relatora, Dep. Amanda Gentil (PP-MA). A matéria vai ao Senado Federal (PEC 34-C/2024)."
+    },
+    {
+      "ordem": 10,
+      "topico": "Discussão",
+      "regime": "Especial (Art. 202 c/c 191, I, RICD)",
+      "codRegime": 106,
+      "titulo": "PEC 34/2024",
+      "proposicao_": {
+        "id": 2458742,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458742",
+        "siglaTipo": "PEC",
+        "codTipo": 136,
+        "numero": 34,
+        "ano": 2024,
+        "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+        "dataApresentacao": "2024-09-19T13:19"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-125/",
+      "situacaoItem": "Discussão em primeiro turno. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita votação nominal para o Requerimento de retirada de pauta desta Proposta de Emenda à Constituição. Rejeitado o Requerimento. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita a retirada de pauta desta Proposta de Emenda à Constituição. Rejeitado o Requerimento. Encerrada a discussão em primeiro turno.  Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da votação por cinco sessões. Rejeitado o Requerimento. Votação em primeiro turno. Aprovado, em primeiro turno, o Substitutivo à Proposta de Emenda à Constituição nº 34, de 2024, da Comissão Especial. Sim: 448; Não: 3; Total: 451. A matéria vai ao segundo turno. Discussão em segundo turno. Encerrada a discussão em segundo turno. Votação em segundo turno. Aprovado o Requerimento nº 4.611/2026, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC 34, de 2024.  Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 34, de 2024. Sim: 465; Total: 465. Votação da Redação Final. Aprovada a Redação Final assinada pela relatora, Dep. Amanda Gentil (PP-MA). A matéria vai ao Senado Federal (PEC 34-C/2024)."
+    },
+    {
+      "ordem": 10,
+      "topico": "Discussão",
+      "regime": "Especial (Art. 202 c/c 191, I, RICD)",
+      "codRegime": 106,
+      "titulo": "PEC 34/2024",
+      "proposicao_": {
+        "id": 2458742,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458742",
+        "siglaTipo": "PEC",
+        "codTipo": 136,
+        "numero": 34,
+        "ano": 2024,
+        "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+        "dataApresentacao": "2024-09-19T13:19"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-128/",
+      "situacaoItem": "Discussão em primeiro turno. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita votação nominal para o Requerimento de retirada de pauta desta Proposta de Emenda à Constituição. Rejeitado o Requerimento. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita a retirada de pauta desta Proposta de Emenda à Constituição. Rejeitado o Requerimento. Encerrada a discussão em primeiro turno.  Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da votação por cinco sessões. Rejeitado o Requerimento. Votação em primeiro turno. Aprovado, em primeiro turno, o Substitutivo à Proposta de Emenda à Constituição nº 34, de 2024, da Comissão Especial. Sim: 448; Não: 3; Total: 451. A matéria vai ao segundo turno. Discussão em segundo turno. Encerrada a discussão em segundo turno. Votação em segundo turno. Aprovado o Requerimento nº 4.611/2026, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC 34, de 2024.  Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 34, de 2024. Sim: 465; Total: 465. Votação da Redação Final. Aprovada a Redação Final assinada pela relatora, Dep. Amanda Gentil (PP-MA). A matéria vai ao Senado Federal (PEC 34-C/2024)."
+    },
+    {
+      "ordem": 10,
+      "topico": "Discussão",
+      "regime": "Especial (Art. 202 c/c 191, I, RICD)",
+      "codRegime": 106,
+      "titulo": "PEC 34/2024",
+      "proposicao_": {
+        "id": 2458742,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458742",
+        "siglaTipo": "PEC",
+        "codTipo": 136,
+        "numero": 34,
+        "ano": 2024,
+        "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+        "dataApresentacao": "2024-09-19T13:19"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-130/",
+      "situacaoItem": "Discussão em primeiro turno. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita votação nominal para o Requerimento de retirada de pauta desta Proposta de Emenda à Constituição. Rejeitado o Requerimento. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita a retirada de pauta desta Proposta de Emenda à Constituição. Rejeitado o Requerimento. Encerrada a discussão em primeiro turno.  Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da votação por cinco sessões. Rejeitado o Requerimento. Votação em primeiro turno. Aprovado, em primeiro turno, o Substitutivo à Proposta de Emenda à Constituição nº 34, de 2024, da Comissão Especial. Sim: 448; Não: 3; Total: 451. A matéria vai ao segundo turno. Discussão em segundo turno. Encerrada a discussão em segundo turno. Votação em segundo turno. Aprovado o Requerimento nº 4.611/2026, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC 34, de 2024.  Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 34, de 2024. Sim: 465; Total: 465. Votação da Redação Final. Aprovada a Redação Final assinada pela relatora, Dep. Amanda Gentil (PP-MA). A matéria vai ao Senado Federal (PEC 34-C/2024)."
+    },
+    {
+      "ordem": 10,
+      "topico": "Discussão",
+      "regime": "Especial (Art. 202 c/c 191, I, RICD)",
+      "codRegime": 106,
+      "titulo": "PEC 34/2024",
+      "proposicao_": {
+        "id": 2458742,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458742",
+        "siglaTipo": "PEC",
+        "codTipo": 136,
+        "numero": 34,
+        "ano": 2024,
+        "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+        "dataApresentacao": "2024-09-19T13:19"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-136/",
+      "situacaoItem": "Discussão em primeiro turno. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita votação nominal para o Requerimento de retirada de pauta desta Proposta de Emenda à Constituição. Rejeitado o Requerimento. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita a retirada de pauta desta Proposta de Emenda à Constituição. Rejeitado o Requerimento. Encerrada a discussão em primeiro turno.  Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da votação por cinco sessões. Rejeitado o Requerimento. Votação em primeiro turno. Aprovado, em primeiro turno, o Substitutivo à Proposta de Emenda à Constituição nº 34, de 2024, da Comissão Especial. Sim: 448; Não: 3; Total: 451. A matéria vai ao segundo turno. Discussão em segundo turno. Encerrada a discussão em segundo turno. Votação em segundo turno. Aprovado o Requerimento nº 4.611/2026, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC 34, de 2024.  Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 34, de 2024. Sim: 465; Total: 465. Votação da Redação Final. Aprovada a Redação Final assinada pela relatora, Dep. Amanda Gentil (PP-MA). A matéria vai ao Senado Federal (PEC 34-C/2024)."
+    },
+    {
+      "ordem": 10,
+      "topico": "Discussão",
+      "regime": "Especial (Art. 202 c/c 191, I, RICD)",
+      "codRegime": 106,
+      "titulo": "PEC 34/2024",
+      "proposicao_": {
+        "id": 2458742,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458742",
+        "siglaTipo": "PEC",
+        "codTipo": 136,
+        "numero": 34,
+        "ano": 2024,
+        "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+        "dataApresentacao": "2024-09-19T13:19"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-137/",
+      "situacaoItem": "Discussão em primeiro turno. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita votação nominal para o Requerimento de retirada de pauta desta Proposta de Emenda à Constituição. Rejeitado o Requerimento. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita a retirada de pauta desta Proposta de Emenda à Constituição. Rejeitado o Requerimento. Encerrada a discussão em primeiro turno.  Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da votação por cinco sessões. Rejeitado o Requerimento. Votação em primeiro turno. Aprovado, em primeiro turno, o Substitutivo à Proposta de Emenda à Constituição nº 34, de 2024, da Comissão Especial. Sim: 448; Não: 3; Total: 451. A matéria vai ao segundo turno. Discussão em segundo turno. Encerrada a discussão em segundo turno. Votação em segundo turno. Aprovado o Requerimento nº 4.611/2026, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC 34, de 2024.  Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 34, de 2024. Sim: 465; Total: 465. Votação da Redação Final. Aprovada a Redação Final assinada pela relatora, Dep. Amanda Gentil (PP-MA). A matéria vai ao Senado Federal (PEC 34-C/2024)."
+    },
+    {
+      "ordem": 10,
+      "topico": "Discussão",
+      "regime": "Especial (Art. 202 c/c 191, I, RICD)",
+      "codRegime": 106,
+      "titulo": "PEC 34/2024",
+      "proposicao_": {
+        "id": 2458742,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2458742",
+        "siglaTipo": "PEC",
+        "codTipo": 136,
+        "numero": 34,
+        "ano": 2024,
+        "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+        "dataApresentacao": "2024-09-19T13:19"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-139/",
+      "situacaoItem": "Discussão em primeiro turno. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita votação nominal para o Requerimento de retirada de pauta desta Proposta de Emenda à Constituição. Rejeitado o Requerimento. Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita a retirada de pauta desta Proposta de Emenda à Constituição. Rejeitado o Requerimento. Encerrada a discussão em primeiro turno.  Votação do Requerimento do Dep. Sóstenes Cavalcante, que solicita o adiamento da votação por cinco sessões. Rejeitado o Requerimento. Votação em primeiro turno. Aprovado, em primeiro turno, o Substitutivo à Proposta de Emenda à Constituição nº 34, de 2024, da Comissão Especial. Sim: 448; Não: 3; Total: 451. A matéria vai ao segundo turno. Discussão em segundo turno. Encerrada a discussão em segundo turno. Votação em segundo turno. Aprovado o Requerimento nº 4.611/2026, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC 34, de 2024.  Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 34, de 2024. Sim: 465; Total: 465. Votação da Redação Final. Aprovada a Redação Final assinada pela relatora, Dep. Amanda Gentil (PP-MA). A matéria vai ao Senado Federal (PEC 34-C/2024)."
+    }
+  ],
+  "links": [
+    {
+      "rel": "self",
+      "href": "https://dadosabertos.camara.leg.br/api/v2/eventos/85651/pauta"
+    }
+  ]
+}

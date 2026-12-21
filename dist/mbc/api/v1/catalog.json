@@ -1,0 +1,60 @@
+{
+  "nome": "Movimento Brasil Conhece (MBC)",
+  "sigla": "MBC",
+  "versao_api": "1.0.0",
+  "gerado_em_utc": "2026-12-21T15:57:12.167Z",
+  "missao": "Facilitar o acesso do povo brasileiro a dados oficiais sobre Economia, Emendas Parlamentares e o Dia Legislativo Federal — com linguagem clara, rigor científico, apartidarismo e proveniência auditável.",
+  "protocolos": {
+    "metodologico": "PROTOCOLO_METODOLOGICO.md",
+    "transparencia": "transparencia/PROTOCOLO_TRANSPARENCIA.md",
+    "legislativo": "legislativo/PROTOCOLO_LEGISLATIVO.md",
+    "principios": [
+      "Separação estrita entre Fato Empírico, Premissa e Interpretação",
+      "Simetria entre escolas econômicas (Ortodoxia vs. Heterodoxia)",
+      "Caráter estritamente consultivo e Protocolo de Não-Acusação",
+      "Proveniência obrigatória (fonte_sistema, fonte_url, coletado_em, raw_sha256)",
+      "Conformidade com a LGPD (Lei nº 13.709/2018)"
+    ]
+  },
+  "entidades_canonicas": {
+    "parlamentar_id": "Identificador canônico alinhado com Câmara dos Deputados / Senado Federal",
+    "municipio_ibge": "Código oficial IBGE de 7 dígitos",
+    "proposicao_id": "Identificador oficial de PL/PEC/MP na Câmara ou Senado (Fase 2)"
+  },
+  "pilares": [
+    {
+      "id": "economia",
+      "nome": "Economia Brasileira (1989–2036)",
+      "status": "ativo",
+      "rota_web": "economia/index.html",
+      "endpoint_api": "api/v1/economia.json",
+      "resumo": "Séries oficiais desde 1989, 6 estudos auditados, Simulador Interativo (2027–2036) comparando escolas rivais e Glossário com 38 termos."
+    },
+    {
+      "id": "emendas",
+      "nome": "Radar de Emendas & Transparência",
+      "status": "ativo",
+      "rota_web": "emendas/index.html",
+      "endpoint_api": "api/v1/emendas.json",
+      "resumo": "Rastreamento consultivo de emendas parlamentares, bancadas, execução municipal, contratos PNCP, lacunas de transparência e minutas LAI."
+    },
+    {
+      "id": "congresso",
+      "nome": "Dia Legislativo Federal (Congresso Nacional)",
+      "status": "ativo",
+      "rota_web": "congresso/index.html",
+      "endpoint_api": "api/v1/congresso.json",
+      "resumo": "Pautas do plenário, votações nominais e simbólicas da Câmara e do Senado, lacunas legislativas, minutas LAI e cruzamento direto com Emendas e Economia."
+    }
+  ],
+  "endpoints": [
+    "api/v1/catalog.json",
+    "api/v1/resumo.json",
+    "api/v1/economia.json",
+    "api/v1/emendas.json",
+    "api/v1/congresso.json",
+    "api/v1/boletins.json",
+    "api/v1/search_index.json",
+    "api/v1/openapi.json"
+  ]
+}

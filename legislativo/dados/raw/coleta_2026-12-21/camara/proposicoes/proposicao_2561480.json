@@ -1,0 +1,43 @@
+{
+  "proposicao": {
+    "id": 2561480,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561480",
+    "siglaTipo": "PRC",
+    "codTipo": 444,
+    "numero": 71,
+    "ano": 2025,
+    "ementa": "Cria a Bancada Cristã da Câmara dos Deputados e dá outras providências",
+    "dataApresentacao": "2025-09-16T21:11",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+    "statusProposicao": {
+      "dataHora": "2026-12-18T00:00",
+      "sequencia": 49,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/178929",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Expedição de Documento",
+      "codTipoTramitacao": "190",
+      "descricaoSituacao": "Aguardando Publicação",
+      "codSituacao": 1302,
+      "despacho": "Apresentação do Autógrafo.",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561480/autores",
+    "descricaoTipo": "Projeto de Resolução de Alteração do Regimento e outros",
+    "ementaDetalhada": "",
+    "keywords": "Alteração, Regimento Interno da Câmara dos Deputados, criação, Bancada Cristã, diretrizes.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3001346",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Processo Legislativo e Atuação Parlamentar"
+  ]
+}

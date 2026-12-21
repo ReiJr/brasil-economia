@@ -1,0 +1,41 @@
+{
+  "proposicao": {
+    "id": 2652475,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2652475",
+    "siglaTipo": "PSS",
+    "codTipo": 443,
+    "numero": 1,
+    "ano": 0,
+    "ementa": "Parecer ao Substitutivo do Senado Federal proferido pelo Relator Dep. Eduardo Bismarck (PV/CE) pela:\n• Comissão de Saúde, que conclui pela aprovação do Substitutivo do Senado Federal ao Projeto de Lei n° 3.099, de 2019.\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Substitutivo do Senado Federal ao Projeto de Lei n° 3.099, de 2019.",
+    "dataApresentacao": "2026-11-10T13:55",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "statusProposicao": {
+      "dataHora": null,
+      "sequencia": null,
+      "siglaOrgao": null,
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/null",
+      "uriUltimoRelator": null,
+      "regime": ".",
+      "descricaoTramitacao": null,
+      "codTipoTramitacao": null,
+      "descricaoSituacao": null,
+      "codSituacao": null,
+      "despacho": "",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Indefinida"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2652475/autores",
+    "descricaoTipo": "Parecer às Emendas ou ao Substitutivo do Senado",
+    "ementaDetalhada": null,
+    "keywords": null,
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3192865",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": []
+}

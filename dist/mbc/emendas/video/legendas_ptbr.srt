@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:18,000
+Olá! Bem-vinda e bem-vindo ao Radar Consultivo de Emendas.
+Aqui você acompanha o caminho do dinheiro público com fontes oficiais, sem acusações e sem mistério.
+
+2
+00:00:18,500 --> 00:00:38,000
+Primeiro, entenda os anos que aparecem no painel:
+Ano Corrente é 2026 — o ano em que os dados foram coletados e auditados.
+Já Exercícios Coletados mostra as emendas criadas nos orçamentos de 2024, 2025 e 2026.
+
+3
+00:00:38,500 --> 00:01:00,000
+Por que uma emenda de 2025 aparece sendo executada em 2026?
+No orçamento brasileiro, uma emenda pode ser indicada e empenhada no segundo semestre de 2025 e só ter obras, licitações e relatórios de gestão concluídos em 2026, por meio dos chamados Restos a Pagar.
+
+4
+00:01:00,500 --> 00:01:22,000
+Para fiscalizar de verdade, olhe sempre quatro etapas:
+Alocação no orçamento, Nota de Empenho no SIAFI, Execução declarada no relatório de gestão e o CNPJ da empresa privada contratada na ponta.
+Quando falta uma dessas peças, o Radar marca uma lacuna de transparência.
+
+5
+00:01:22,500 --> 00:01:42,000
+Viu uma lacuna crítica ou de atenção?
+Abra a aba Lacunas de Empenho e LAI, confira o autor da emenda, copie a minuta pronta e envie pelos canais oficiais da Prefeitura ou pelo Fala ponto BR.
+Transparência ativa se constrói com participação cidadã.

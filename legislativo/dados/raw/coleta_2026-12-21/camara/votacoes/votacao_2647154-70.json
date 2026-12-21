@@ -1,0 +1,602 @@
+{
+  "resumo": {
+    "id": "2647154-70",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2647154-70",
+    "data": "2026-12-16",
+    "dataHoraRegistro": "2026-12-17T01:00:02",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Rejeitada a Emenda do Senado Federal ao Projeto de Lei de Conversão nº 17, de 2026.",
+    "aprovacao": 0
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2647154,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2647154",
+        "siglaTipo": "MPV",
+        "codTipo": 291,
+        "numero": 1393,
+        "ano": 2026,
+        "ementa": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências.",
+        "dataApresentacao": "2026-09-25T00:00"
+      }
+    ],
+    "id": "2647154-70",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2647154-70",
+    "data": "2026-12-16",
+    "dataHoraRegistro": "2026-12-17T01:00:02",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+    "idEvento": 85774,
+    "descricao": "Rejeitada a Emenda do Senado Federal ao Projeto de Lei de Conversão nº 17, de 2026.",
+    "aprovacao": 0,
+    "descUltimaAberturaVotacao": "Votação da Emenda do Senado Federal ao Projeto de Lei de Conversão nº 17, de 2026.",
+    "dataHoraUltimaAberturaVotacao": "2026-12-17T00:59:45",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": null,
+      "descricao": null,
+      "uriProposicaoCitada": null
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2665648,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665648",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 11,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - MPV 1393/2026-Destaque para Votação em Separado - MPV 1393/2026",
+        "dataApresentacao": "2026-12-15T16:37"
+      },
+      {
+        "id": 2665646,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665646",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - MPV 1393/2026",
+        "dataApresentacao": "2026-12-15T16:37"
+      },
+      {
+        "id": 2665634,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665634",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 10,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - MPV 1393/2026-Requerimento de Retirada de Matéria da Pauta - MPV 1393/2026",
+        "dataApresentacao": "2026-12-15T16:13"
+      },
+      {
+        "id": 2665632,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665632",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 9,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - MPV 1393/2026",
+        "dataApresentacao": "2026-12-15T16:13"
+      },
+      {
+        "id": 2665623,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665623",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - MPV 1393/2026-Destaque de Emenda - MPV 1393/2026",
+        "dataApresentacao": "2026-12-15T15:49"
+      },
+      {
+        "id": 2665622,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665622",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - MPV 1393/2026-Destaque de Emenda - MPV 1393/2026",
+        "dataApresentacao": "2026-12-15T15:49"
+      },
+      {
+        "id": 2665621,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665621",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - MPV 1393/2026-Destaque de Emenda - MPV 1393/2026",
+        "dataApresentacao": "2026-12-15T15:49"
+      },
+      {
+        "id": 2665620,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665620",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - MPV 1393/2026-Destaque de Emenda - MPV 1393/2026",
+        "dataApresentacao": "2026-12-15T15:49"
+      },
+      {
+        "id": 2665619,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665619",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - MPV 1393/2026",
+        "dataApresentacao": "2026-12-15T15:49"
+      },
+      {
+        "id": 2665618,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665618",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - MPV 1393/2026",
+        "dataApresentacao": "2026-12-15T15:49"
+      },
+      {
+        "id": 2665617,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665617",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - MPV 1393/2026",
+        "dataApresentacao": "2026-12-15T15:49"
+      },
+      {
+        "id": 2665616,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665616",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - MPV 1393/2026",
+        "dataApresentacao": "2026-12-15T15:49"
+      },
+      {
+        "id": 2665608,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665608",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - MPV 1393/2026-Requerimento de Retirada de Matéria da Pauta - MPV 1393/2026",
+        "dataApresentacao": "2026-12-15T15:31"
+      },
+      {
+        "id": 2665607,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665607",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - MPV 1393/2026",
+        "dataApresentacao": "2026-12-15T15:31"
+      },
+      {
+        "id": 2665502,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665502",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - MPV 1393/2026-Requerimento de Retirada de Matéria da Pauta - MPV 1393/2026",
+        "dataApresentacao": "2026-12-15T13:55"
+      },
+      {
+        "id": 2665501,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665501",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - MPV 1393/2026",
+        "dataApresentacao": "2026-12-15T13:55"
+      },
+      {
+        "id": 2666828,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666828",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao MPV 1393/2026",
+        "dataApresentacao": "2026-12-15T00:00"
+      },
+      {
+        "id": 2651527,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651527",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 38,
+        "ano": 2026,
+        "ementa": "Emenda  à MPV 1393/2026",
+        "dataApresentacao": "2026-10-13T00:00"
+      },
+      {
+        "id": 2651526,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651526",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 37,
+        "ano": 2026,
+        "ementa": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências.",
+        "dataApresentacao": "2026-10-13T00:00"
+      },
+      {
+        "id": 2651525,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651525",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 36,
+        "ano": 2026,
+        "ementa": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências",
+        "dataApresentacao": "2026-10-13T00:00"
+      },
+      {
+        "id": 2651524,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651524",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 35,
+        "ano": 2026,
+        "ementa": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências",
+        "dataApresentacao": "2026-10-13T00:00"
+      },
+      {
+        "id": 2651523,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651523",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 34,
+        "ano": 2026,
+        "ementa": "Emenda  à MPV 1393/2026 - Suprimir o art. 28-A.",
+        "dataApresentacao": "2026-10-06T00:00"
+      },
+      {
+        "id": 2651522,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651522",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 33,
+        "ano": 2026,
+        "ementa": "Acrescentem-se §§ 1º a 3º ao art. 28-A, todos da Lei nº 14.690, de 3 de outubro de 2023, na forma proposta pelo art. 2º da Medida Provisória, nos termos a seguir: “Art. 28-A. ..................................................................................................... .......................................................................................................................... § 1º O Conselho Monetário Nacional estabelecerá, em até 180 (cento e oitenta) dias, regulamentação específica para as modalidades de crédito rotativo do cartão de crédito e cheque especial, observadas as especificidades operacionais dessas modalidades, contendo, no mínimo: I – limite máximo de comprometimento de renda (Debt-Service to-Income – DSTI) específico para as modalidades de crédito rotativo do cartão de crédito e cheque especial, com parâmetro inicial de 40% (quarenta por cento) da renda mensal do tomador; II – limite ao número de vezes que o crédito rotativo do cartão de crédito e o cheque especial podem ser acionados ou renovados sem quitação integral do saldo devedor, como instrumento de contenção do superendividamento; III – limite proporcional ao montante total exigível a título de juros e encargos financeiros incidentes sobre o saldo devedor nas modalidades de crédito rotativo do cartão de crédito e de cheque especial, considerando o valor original da dívida e o tempo decorrido desde a data de constituição do saldo devedor. § 2º O Banco Central do Brasil avaliará, em até 24 (vinte e quatro) meses da entrada em vigor deste artigo, o impacto das medidas previstas no § 1º sobre: I – a redução do endividamento e da inadimplência das famílias; II – o acesso ao crédito por consumidores de baixa renda; III – a migração da oferta de crédito para instituições financeiras não bancárias ou não supervisionadas pelo Banco Central do Brasil; e IV – a estabilidade do sistema financeiro nacional. § 3º O Banco Central do Brasil encaminhará ao Congresso Nacional relatório com os resultados da avaliação de que trata o § 2º, acompanhado de proposta de revisão dos parâmetros fixados no § 1º, se necessário.” (NR)",
+        "dataApresentacao": "2026-10-02T00:00"
+      },
+      {
+        "id": 2651521,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651521",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 32,
+        "ano": 2026,
+        "ementa": "Dê-se nova redação ao § 1º do art. 28-A; e acrescentem-se §§ 2º a 4º ao art. 28-A, todos da Lei nº 14.690, de 3 de outubro de 2023, na forma proposta pelo art. 2º da Medida Provisória, nos termos a seguir: “Art. 28-A. ..................................................................................................... .......................................................................................................................... § 1º Para assegurar a concessão responsável de crédito e a decisão informada do consumidor, as instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil deverão adotar, nas modalidades de crédito rotativo do cartão de crédito, cheque especial e demais modalidades emergenciais ou de curto prazo, no mínimo, as seguintes medidas de transparência e informação: I – informar, de forma destacada, clara e acessível, na fatura, no extrato e nos canais digitais ou presenciais, o custo total do crédito emergencial, incluindo juros, encargos, tributos e demais acréscimos, com projeção do valor total a ser pago em 12 (doze) meses caso o saldo devedor não seja quitado; II – informar, de forma destacada, clara e acessível, na fatura, no extrato e nos canais digitais ou presenciais, o custo total do crédito emergencial, incluindo juros, encargos, tributos e demais acréscimos, com projeção do valor total a ser pago em 12 (doze) meses caso o saldo devedor não seja quitado; III – informar, de forma destacada, que o pagamento inferior ao valor total da fatura ou do saldo devedor implica a migração para modalidades de crédito de custo mais elevado, com apresentação comparativa entre a taxa de juros da modalidade emergencial e a taxa de juros de modalidades de crédito planejado disponíveis ao consumidor; IV – apresentar, antes da contratação e em cada renovação ou uso, quadro comparativo simplificado com as principais linhas de crédito disponíveis ao consumidor, indicando taxa de juros efetiva total, custo total, prazo e risco de comprometimento de renda; V – padronizar a fatura e o extrato, na forma regulamentada pelo Conselho Monetário Nacional, com informações essenciais na primeira página, incluindo valor total, valor mínimo, juros do rotativo e do cheque especial em percentual e em reais, custo total projetado e canais de renegociação e orientação financeira; VI – vedar práticas de marketing, publicidade ou comunicação que induzam ao uso do rotativo, do cheque especial ou de crédito emergencial, especialmente as que sugiram que o pagamento mínimo é suficiente ou benéfico, ou que minimizem o custo total da dívida. § 2º O Conselho Monetário Nacional regulamentará os parâmetros do custo total de que trata o § 1º, o leiaute padronizado e as hipóteses de informação comparativa, no prazo de 90 (noventa) dias. § 3º O Banco Central do Brasil incluirá, no Relatório de Política Monetária de que trata o Decreto nº 12.079, de 26 de junho de 2024, capítulo específico sobre a evolução do endividamento das famílias, do comprometimento de renda e da inadimplência, com análise de sua relação com as modalidades de crédito emergencial e com a política monetária. § 4º O descumprimento do disposto neste artigo sujeita os infratores às sanções previstas na Lei nº 4.595, de 31 de dezembro de 1964, na Lei nº 8.078, de 11 de setembro de 1990, na Lei nº 13.506, de 13 de novembro de 2017, e demais normas aplicáveis.” (NR)",
+        "dataApresentacao": "2026-10-01T00:00"
+      },
+      {
+        "id": 2651520,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651520",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 29,
+        "ano": 2026,
+        "ementa": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências.",
+        "dataApresentacao": "2026-10-01T00:00"
+      },
+      {
+        "id": 2651519,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651519",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 31,
+        "ano": 2026,
+        "ementa": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências.",
+        "dataApresentacao": "2026-10-01T00:00"
+      },
+      {
+        "id": 2651518,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651518",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 30,
+        "ano": 2026,
+        "ementa": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências.",
+        "dataApresentacao": "2026-10-01T00:00"
+      },
+      {
+        "id": 2651517,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651517",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 28,
+        "ano": 2026,
+        "ementa": "Altera a Lei nº 9.847, de 26 de outubro de 1999, para tipificar infrações relativas à comercialização de gás liquefeito de petróleo – GLP em recipientes transportáveis e estabelecer as respectivas sanções.",
+        "dataApresentacao": "2026-10-01T00:00"
+      },
+      {
+        "id": 2651516,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651516",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 27,
+        "ano": 2026,
+        "ementa": "Altera a Lei nº 14.237, de 19 de novembro de 2021, para suprimir a limitação temporal de sua vigência e assegurar a continuidade do Programa Gás do Povo.",
+        "dataApresentacao": "2026-10-01T00:00"
+      },
+      {
+        "id": 2651515,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651515",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 26,
+        "ano": 2026,
+        "ementa": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências.",
+        "dataApresentacao": "2026-10-01T00:00"
+      },
+      {
+        "id": 2651514,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651514",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 25,
+        "ano": 2026,
+        "ementa": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências.",
+        "dataApresentacao": "2026-10-01T00:00"
+      },
+      {
+        "id": 2651513,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651513",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 24,
+        "ano": 2026,
+        "ementa": "A Lei nº 12.688, de 18 de julho de 2012, passa a vigorar comas seguintes alterações.”",
+        "dataApresentacao": "2026-10-01T00:00"
+      },
+      {
+        "id": 2651512,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651512",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 22,
+        "ano": 2026,
+        "ementa": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências.",
+        "dataApresentacao": "2026-10-01T00:00"
+      },
+      {
+        "id": 2651511,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651511",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 21,
+        "ano": 2026,
+        "ementa": "Emenda  à MPV 1393/2026",
+        "dataApresentacao": "2026-10-01T00:00"
+      },
+      {
+        "id": 2651510,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651510",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 23,
+        "ano": 2026,
+        "ementa": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências.",
+        "dataApresentacao": "2026-10-01T00:00"
+      },
+      {
+        "id": 2651509,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651509",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 20,
+        "ano": 2026,
+        "ementa": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências.",
+        "dataApresentacao": "2026-10-01T00:00"
+      },
+      {
+        "id": 2651508,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651508",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 19,
+        "ano": 2026,
+        "ementa": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências.",
+        "dataApresentacao": "2026-10-01T00:00"
+      },
+      {
+        "id": 2651507,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651507",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 18,
+        "ano": 2026,
+        "ementa": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências.",
+        "dataApresentacao": "2026-10-01T00:00"
+      },
+      {
+        "id": 2651506,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651506",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 17,
+        "ano": 2026,
+        "ementa": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências.",
+        "dataApresentacao": "2026-10-01T00:00"
+      },
+      {
+        "id": 2651505,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651505",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 15,
+        "ano": 2026,
+        "ementa": "Suprima-se o art. 28-A da Lei nº 14.690, de 3 de outubro de 2023, como proposto pelo art. 2º da Medida Provisória.",
+        "dataApresentacao": "2026-10-01T00:00"
+      },
+      {
+        "id": 2651504,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651504",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 14,
+        "ano": 2026,
+        "ementa": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências.",
+        "dataApresentacao": "2026-10-01T00:00"
+      },
+      {
+        "id": 2651503,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651503",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 13,
+        "ano": 2026,
+        "ementa": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências.",
+        "dataApresentacao": "2026-10-01T00:00"
+      },
+      {
+        "id": 2651502,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651502",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 16,
+        "ano": 2026,
+        "ementa": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências",
+        "dataApresentacao": "2026-10-01T00:00"
+      },
+      {
+        "id": 2651501,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651501",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 12,
+        "ano": 2026,
+        "ementa": "Suprima-se o art. 28-A da Lei nº 14.690, de 3 de outubro de 2023, como proposto pelo art. 2º da Medida Provisória.",
+        "dataApresentacao": "2026-10-01T00:00"
+      },
+      {
+        "id": 2651500,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651500",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 11,
+        "ano": 2026,
+        "ementa": "Suprima-se o art. 28-A da Lei nº 14.690, de 3 de outubro de 2023, comoproposto pelo art. 2º da Medida Provisória.",
+        "dataApresentacao": "2026-10-01T00:00"
+      },
+      {
+        "id": 2651499,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651499",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 9,
+        "ano": 2026,
+        "ementa": "MEDIDA PROVISÓRIA Nº 1.393, DE 25 DE SETEMBRO DE 2026 Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes – Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes – Desenrola Adimplentes, e dá outras providências.",
+        "dataApresentacao": "2026-09-30T00:00"
+      },
+      {
+        "id": 2651498,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651498",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 8,
+        "ano": 2026,
+        "ementa": "MEDIDA PROVISÓRIA Nº 1.393, DE 25 DE SETEMBRO DE 2026 Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes – Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes – Desenrola Adimplentes, e dá outras providências.",
+        "dataApresentacao": "2026-09-30T00:00"
+      },
+      {
+        "id": 2651497,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651497",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 7,
+        "ano": 2026,
+        "ementa": "MEDIDA PROVISÓRIA Nº 1.393, DE 25 DE SETEMBRO DE 2026 Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes – Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes – Desenrola Adimplentes, e dá outras providências.",
+        "dataApresentacao": "2026-09-30T00:00"
+      },
+      {
+        "id": 2651496,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651496",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 6,
+        "ano": 2026,
+        "ementa": "MEDIDA PROVISÓRIA Nº 1.393, DE 25 DE SETEMBRO DE 2026 Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes – Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes – Desenrola Adimplentes, e dá outras providências.",
+        "dataApresentacao": "2026-09-30T00:00"
+      },
+      {
+        "id": 2651495,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651495",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 10,
+        "ano": 2026,
+        "ementa": "Emenda 1  à MPV 1393/2026",
+        "dataApresentacao": "2026-09-30T00:00"
+      },
+      {
+        "id": 2651494,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651494",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 5,
+        "ano": 2026,
+        "ementa": "Altera o § 2º do art. 57 da Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), conforme proposto pelo art. 4º da Medida Provisória nº 1.393/2026, para condicionar a aplicação da multa majorada (de R$ 20.000,00 a R$ 500.000.000,00) na cadeia de combustíveis à ocorrência de formação artificial de preços, exclusivamente reconhecida pelo Conselho Administrativo de Defesa Econômica (CADE) em processo administrativo próprio.",
+        "dataApresentacao": "2026-09-30T00:00"
+      },
+      {
+        "id": 2651493,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651493",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 4,
+        "ano": 2026,
+        "ementa": "Suprime o art. 4º da Medida Provisória nº 1.393/2026, afastando a criação de regime sancionatório excepcional e a elevação de multa no Código de Defesa do Consumidor para a cadeia de combustíveis, em razão de vício de reedição de matéria de MPV anterior rejeitada na mesma sessão legislativa, ofensa à proporcionalidade, desvirtuamento das relações de consumo e ausência de pertinência temática com o programa Desenrola Brasil 3.0.",
+        "dataApresentacao": "2026-09-30T00:00"
+      },
+      {
+        "id": 2651492,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651492",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 3,
+        "ano": 2026,
+        "ementa": "Suprima-se o art. 4º da Medida Provisória nº 1.393, de 25 de setembro de 2026, que acrescenta o § 2º ao art. 57 da Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor):",
+        "dataApresentacao": "2026-09-30T00:00"
+      },
+      {
+        "id": 2651491,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651491",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 2,
+        "ano": 2026,
+        "ementa": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências.",
+        "dataApresentacao": "2026-09-30T00:00"
+      },
+      {
+        "id": 2651490,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651490",
+        "siglaTipo": "EMC",
+        "codTipo": 130,
+        "numero": 1,
+        "ano": 2026,
+        "ementa": "Suprima-se o art. 4° da Medida Provisória.",
+        "dataApresentacao": "2026-09-30T00:00"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

@@ -1,0 +1,76 @@
+{
+  "gerado_em_utc": "2026-12-21T15:57:12.167Z",
+  "aviso_metodologico": "Portal cívico estritamente consultivo, aberto e apartidário. Exibe apenas dados de fontes oficiais com proveniência rastreável, sem emitir acusações ou juízos partidários.",
+  "economia": {
+    "periodo_historico": "1989–2026*",
+    "horizonte_simulador": "2027–2036",
+    "total_estudos": 6,
+    "total_termos_glossario": 38,
+    "kpis": {
+      "dbgg_2026_out_pct": 83.7,
+      "juro_real_2026_out_pct": 9.18,
+      "juros_nominais_2026_pct_pib": 8.99,
+      "primario_rtn_2026_pct_pib": -0.27,
+      "fbkf_2025_pct": 16.68,
+      "desocupacao_2026_out_pct": 5.1,
+      "cagr_pib_pc_1990_2024": 1.31
+    },
+    "proveniencia": {
+      "fonte_sistema": "BRASIL_ECONOMIA_AUDIT",
+      "fonte_url": "saidas/simulador_web/dados_simulador_audit.json",
+      "coletado_em": "2026-12-14T11:20:26Z",
+      "raw_sha256": "69c48425b41a33c4430b6f0c67d5fc37194bc109f1d5d88129a46054453d1106"
+    }
+  },
+  "emendas": {
+    "exercicios_coletados": [
+      2026,
+      2025,
+      2024
+    ],
+    "total_emendas": 741,
+    "total_parlamentares": 257,
+    "total_municipios": 260,
+    "total_ufs_com_dados": 5,
+    "total_alocado": 3507786779.09,
+    "total_empenhado": 3431083985.49,
+    "total_executado": 1920152286.29,
+    "total_pagamentos_ponta": 604,
+    "total_contratos_pncp": 123,
+    "total_lacunas": 1268,
+    "total_minutas_lai": 823,
+    "total_termos_glossario": 12,
+    "proveniencia": {
+      "fonte_sistema": "RADAR_EMENDAS_SQLITE",
+      "fonte_url": "saidas/radar_emendas/dados_radar.js",
+      "coletado_em": "2026-12-21T02:07:07.490Z",
+      "raw_sha256": "de67e3cd36688a3a0ecffd8db1c3a0ed22a74fe7f83f814feb6bebfd70ae42cb"
+    }
+  },
+  "congresso": {
+    "status": "ativo",
+    "casas": [
+      "Câmara dos Deputados",
+      "Senado Federal"
+    ],
+    "periodo_inicio": "2026-11-10",
+    "periodo_fim": "2026-12-17",
+    "total_parlamentares": 596,
+    "total_sessoes": 30,
+    "total_pauta_itens": 237,
+    "total_proposicoes": 62,
+    "total_votacoes": 67,
+    "total_votacoes_nominais": 23,
+    "total_votos_individuais": 2136,
+    "total_lacunas": 22,
+    "total_minutas_lai": 22,
+    "total_vinculados_emendas": 200,
+    "total_termos_glossario": 17,
+    "proveniencia": {
+      "fonte_sistema": "CONGRESSO_MBC_SQLITE",
+      "fonte_url": "saidas/congresso_web/dados_congresso.js",
+      "coletado_em": "2026-12-21T04:52:41.838Z",
+      "raw_sha256": "a646c0ed5dea7841876365cc57302ef65355b27695d31244450d3219403d4471"
+    }
+  }
+}

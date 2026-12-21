@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2270540,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2270540",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 504,
+    "ano": 2021,
+    "ementa": "Cria a Política Nacional de Residência em Área Profissional da Saúde.",
+    "dataApresentacao": "2021-02-19T17:13",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2009",
+    "statusProposicao": {
+      "dataHora": "2026-12-10T18:30",
+      "sequencia": 100,
+      "siglaOrgao": "CFT",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2010",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/220632",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Devolução à CCP",
+      "codTipoTramitacao": "1010",
+      "descricaoSituacao": "Aguardando Encaminhamento",
+      "codSituacao": 910,
+      "despacho": "Devolução à CCP",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2270540/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Criação, Política Nacional de Residência em Área Profissional da Saúde, diretrizes, pós-graduação, profissional de saúde, Residência em Área Profissional da Saúde, Sistema Único de Saúde (SUS), competência, Ministério da Saúde, Ministério da Educação. \r\n_ Alteração, Lei do Programa Nacional de Inclusão de Jovens (2005), alteração, nome, Comissão Nacional de Residência Multiprofissional em Saúde (CNRMS), Comissão Nacional de Residência em Área Profissional da Saúde (CNRAPS).",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1964794",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Educação",
+    "Saúde",
+    "Trabalho e Emprego"
+  ]
+}

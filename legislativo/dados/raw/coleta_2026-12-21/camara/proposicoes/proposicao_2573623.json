@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2573623,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2573623",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 5294,
+    "ano": 2025,
+    "ementa": "Institui a Política Nacional de Tecnologia e Inovação Social, define suas diretrizes e objetivos, estabelece atribuições para instituições de ciência e tecnologia, cria o Comitê Técnico de Avaliação de Conformidade, disciplina mecanismos de compras públicas e o regime de propriedade intelectual, e dá outras providências.",
+    "dataApresentacao": "2025-10-21T12:14",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2002",
+    "statusProposicao": {
+      "dataHora": "2026-12-16T12:00",
+      "sequencia": 58,
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/74295",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Encaminhamento (Plenário)",
+      "codTipoTramitacao": "1243",
+      "descricaoSituacao": "Aguardando Envio ao Senado Federal",
+      "codSituacao": 1293,
+      "despacho": "A matéria vai ao Senado Federal (PL 5.294-B/2025).",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2573623/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Criação, Política Nacional de Tecnologia e Inovação Social, Comitê Técnico de Avaliação de Conformidade de Tecnologia e Inovação Social, finalidade, fomento, incentivo, inovação tecnológica, pesquisa e desenvolvimento, propriedade intelectual, tecnologia social, sustentabilidade social, inclusão digital, diretrizes.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3025402",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Agricultura, Pecuária, Pesca e Extrativismo",
+    "Ciência, Tecnologia e Inovação",
+    "Previdência e Assistência Social"
+  ]
+}

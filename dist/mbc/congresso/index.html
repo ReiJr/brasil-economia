@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b4f3a" />
+  <title>Dia Legislativo Federal (Congresso) — Movimento Brasil Conhece (MBC)</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="../mbc-shell.css" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+</head>
+<body class="mode-cidadao">
+  <header class="hero">
+    <div class="container">
+      <div class="hero-top">
+        <div>
+          <div class="hero-eyebrow">
+            <span class="hero-dot" aria-hidden="true"></span>
+            <span>Pilar 3 · Dia Legislativo Federal · Dados Abertos Oficiais</span>
+          </div>
+          <h1>Congresso Nacional em português claro</h1>
+          <p class="hero-lead">
+            Acompanhe pautas do plenário, placares e votos nominais da <strong>Câmara dos Deputados</strong> e do <strong>Senado Federal</strong>, conectados pelo mesmo cadastro canônico ao <strong>Radar de Emendas</strong> e aos estudos de <strong>Economia</strong>.
+          </p>
+        </div>
+
+        <div class="mode-switch" role="group" aria-label="Modo de leitura">
+          <button type="button" class="mode-btn active" data-mode="cidadao">Modo Cidadão</button>
+          <button type="button" class="mode-btn" data-mode="auditoria">Modo Auditoria</button>
+        </div>
+      </div>
+
+      <div class="kpi-strip">
+        <div class="kpi-box">
+          <strong id="kpi-votacoes">—</strong>
+          <span>Votações auditadas (<span id="kpi-nominais">—</span> nominais)</span>
+        </div>
+        <div class="kpi-box">
+          <strong id="kpi-votos-ind">—</strong>
+          <span>Votos individuais registrados</span>
+        </div>
+        <div class="kpi-box">
+          <strong id="kpi-pauta">—</strong>
+          <span>Itens de pauta do plenário</span>
+        </div>
+        <div class="kpi-box">
+          <strong id="kpi-parlamentares">—</strong>
+          <span>Parlamentares ativos (Câmara + Senado)</span>
+        </div>
+        <div class="kpi-box">
+          <strong id="kpi-cruzados">—</strong>
+          <span>Vinculados ao Radar de Emendas</span>
+        </div>
+        <div class="kpi-box">
+          <strong id="kpi-lacunas">—</strong>
+          <span>Sinais de transparência / LAI</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="protocol-banner">
+    <div class="container">
+      <strong>Protocolo Legislativo MBC:</strong> ferramenta estritamente consultiva e apartidária. Todos os placares, votos e ementas vêm diretamente das APIs oficiais da Câmara e do Senado com hash <code>SHA-256</code>. <span id="meta-janela-info">Carregando janela...</span>
+    </div>
+  </div>
+
+  <nav class="tabs-bar" aria-label="Seções do Dia Legislativo Federal">
+    <div class="container tabs-inner">
+      <button type="button" class="tab-btn active" data-tab="tab-votacoes">Placar &amp; Votações</button>
+      <button type="button" class="tab-btn" data-tab="tab-pauta">Pauta do Plenário</button>
+      <button type="button" class="tab-btn" data-tab="tab-parlamentares">Parlamentares (Votos × Emendas)</button>
+      <button type="button" class="tab-btn" data-tab="tab-lai">Transparência &amp; Minutas LAI</button>
+      <button type="button" class="tab-btn" data-tab="tab-glossario">Glossário Legislativo</button>
+    </div>
+  </nav>
+
+  <main class="main-content">
+    <div class="container">
+      <!-- ABA 1: PLACAR & VOTAÇÕES -->
+      <section id="tab-votacoes" class="tab-panel active">
+        <details class="guide-details" id="guia-tipos-placar">
+          <summary>
+            <span>Entenda em 30 segundos: o que são PL, PLP, PEC, MPV, PDL, Moções e como ler o placar</span>
+            <span class="pill">Clique para abrir / fechar</span>
+          </summary>
+          <div id="grid-guia-tipos" class="guide-grid"></div>
+          <div class="placar-legend-bar">
+            <span><span class="voto-tag voto-SIM">SIM</span> A favor do texto/pedido votado</span>
+            <span><span class="voto-tag voto-NAO">NÃO</span> Contra o texto/pedido votado</span>
+            <span><span class="voto-tag voto-OBSTRUCAO">OBSTRUÇÃO</span> Manobra regimental para adiar ou bloquear a pauta</span>
+            <span><span class="voto-tag voto-ABSTENCAO">ABSTENÇÃO</span> Presente, mas optou por não votar Sim nem Não</span>
+            <span><span class="pill">Simbólica</span> Aprovação/rejeição visual por acordo de lideranças (sem lista individual)</span>
+          </div>
+        </details>
+
+        <div class="tema-bar" id="barra-temas" aria-label="Filtrar votações por tema"></div>
+
+        <div class="filter-bar">
+          <select id="filtro-casa" aria-label="Filtrar por Casa">
+            <option value="">Todas as Casas (Câmara + Senado)</option>
+            <option value="camara">Câmara dos Deputados</option>
+            <option value="senado">Senado Federal</option>
+          </select>
+          <select id="filtro-tipo-prop" aria-label="Filtrar por tipo de matéria">
+            <option value="">Todos os Tipos (PL, PLP, PEC, MPV...)</option>
+          </select>
+          <select id="filtro-tipo-vot" aria-label="Filtrar por tipo de votação">
+            <option value="">Nominal e Simbólica</option>
+            <option value="nominal">Apenas Votações Nominais</option>
+            <option value="simbolica">Apenas Votações Simbólicas</option>
+          </select>
+          <select id="filtro-uf-voto" aria-label="Destacar bancada por UF">
+            <option value="">Todos os Estados (UF)</option>
+          </select>
+          <select id="filtro-partido-voto" aria-label="Destacar partido">
+            <option value="">Todos os Partidos</option>
+          </select>
+          <input type="search" id="filtro-busca-vot" placeholder="Buscar PL, PLP, PEC, tema ou parlamentar..." />
+          <label class="check-label">
+            <input type="checkbox" id="filtro-so-merito" checked />
+            Ocultar requerimentos/destaques
+          </label>
+        </div>
+        <p class="card-sub" id="resumo-filtro-vot" style="margin-bottom:12px"></p>
+        <div id="lista-votacoes" class="cards-stack"></div>
+      </section>
+
+      <!-- ABA 2: PAUTA DO PLENÁRIO -->
+      <section id="tab-pauta" class="tab-panel">
+        <div class="filter-bar">
+          <select id="filtro-pauta-casa" aria-label="Filtrar pauta por Casa">
+            <option value="">Câmara e Senado</option>
+            <option value="camara">Câmara dos Deputados</option>
+            <option value="senado">Senado Federal</option>
+          </select>
+          <input type="search" id="filtro-pauta-busca" placeholder="Buscar na pauta por número da proposição, relator ou tema..." />
+        </div>
+        <div id="lista-pauta" class="cards-stack"></div>
+      </section>
+
+      <!-- ABA 3: PARLAMENTARES (VOTOS x EMENDAS) -->
+      <section id="tab-parlamentares" class="tab-panel">
+        <div class="filter-bar">
+          <select id="filtro-parl-casa" aria-label="Casa do parlamentar">
+            <option value="">Câmara e Senado</option>
+            <option value="camara">Deputados Federais</option>
+            <option value="senado">Senadores</option>
+          </select>
+          <select id="filtro-parl-uf" aria-label="UF do parlamentar">
+            <option value="">Todos os Estados</option>
+          </select>
+          <select id="filtro-parl-partido" aria-label="Partido do parlamentar">
+            <option value="">Todos os Partidos</option>
+          </select>
+          <input type="search" id="filtro-parl-busca" placeholder="Buscar deputado ou senador por nome..." />
+        </div>
+        <p class="card-sub" id="resumo-filtro-parl" style="margin-bottom:10px"></p>
+        <div class="card">
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Parlamentar</th>
+                  <th>Casa</th>
+                  <th>Partido / UF</th>
+                  <th>Votos Nominais (Janela)</th>
+                  <th>Alinhamento Bancada</th>
+                  <th>Emendas Rastreadas</th>
+                  <th>Ações Oficiais</th>
+                </tr>
+              </thead>
+              <tbody id="tbody-parlamentares"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABA 4: TRANSPARÊNCIA & MINUTAS LAI -->
+      <section id="tab-lai" class="tab-panel">
+        <div class="card" style="margin-bottom:16px">
+          <h3 class="card-title">Sinais Objetivos de Transparência Legislativa (Agente 4)</h3>
+          <p class="card-sub">
+            Uma lacuna indica ausência de dado estruturado na API (ex.: votação simbólica sem lista nominal ou proposição fiscal sem estimativa de impacto indexada na ementa) — <strong>não constitui acusação</strong>. Todas as minutas LAI nascem em status <code>rascunho_pendente_revisao</code>.
+          </p>
+        </div>
+        <div id="lista-lacunas" class="cards-stack" style="margin-bottom:24px"></div>
+
+        <h3 class="card-title" style="margin-bottom:10px">Minutas Prontas para Revisão Humana (e-SIC Câmara / Senado)</h3>
+        <div id="lista-minutas" class="cards-stack" style="margin-bottom:24px"></div>
+
+        <h3 class="card-title" style="margin-bottom:10px">Auditoria de Coleta e Fontes Consultadas</h3>
+        <div class="card">
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Casa</th>
+                  <th>Escopo</th>
+                  <th>Status</th>
+                  <th>Registros</th>
+                  <th>Detalhe &amp; Fonte</th>
+                </tr>
+              </thead>
+              <tbody id="tbody-auditoria"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABA 5: GLOSSÁRIO LEGISLATIVO -->
+      <section id="tab-glossario" class="tab-panel">
+        <div class="filter-bar">
+          <input type="search" id="filtro-glossario" placeholder="Buscar termo legislativo (ex.: PEC, Urgência, Destaque, Obstrução, Art. 113)..." />
+        </div>
+        <div id="lista-glossario" class="cards-grid-2"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span id="footer-info">Movimento Brasil Conhece (MBC) · Pilar 3: Dia Legislativo Federal</span>
+      <span>Fontes: <a href="https://dadosabertos.camara.leg.br/" target="_blank" rel="noopener">Câmara dos Deputados (API v2)</a> · <a href="https://legis.senado.leg.br/dadosabertos/" target="_blank" rel="noopener">Senado Federal</a></span>
+    </div>
+  </footer>
+
+  <script src="dados_congresso.js"></script>
+  <script src="app.js"></script>
+  <script src="../mbc-shell.js" data-mbc-module="congresso" data-mbc-root="../"></script>
+</body>
+</html>

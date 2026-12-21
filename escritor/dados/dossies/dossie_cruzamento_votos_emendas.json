@@ -1,0 +1,122 @@
+{
+  "dossie_id": "dossie_cruzamento_votos_emendas",
+  "tema": "Transparência Parlamentar & Rastreabilidade",
+  "gerado_em_utc": "2026-12-21T15:19:41.431Z",
+  "pilares_conectados": [
+    "congresso",
+    "emendas",
+    "economia"
+  ],
+  "fatos_cruzamento": {
+    "total_parlamentares_congresso": 596,
+    "total_vinculados_radar_emendas": 200,
+    "total_com_emendas_ativas": 142,
+    "total_com_votos_e_emendas": 103,
+    "amostra_cobertura_ufs": [
+      {
+        "uf": "SP",
+        "municipios": 120,
+        "emendas": 329,
+        "valor_repassado": 1688229377.33
+      },
+      {
+        "uf": "MG",
+        "municipios": 53,
+        "emendas": 128,
+        "valor_repassado": 705191186.73
+      },
+      {
+        "uf": "DF",
+        "municipios": 1,
+        "emendas": 45,
+        "valor_repassado": 489532971.26
+      },
+      {
+        "uf": "RJ",
+        "municipios": 32,
+        "emendas": 136,
+        "valor_repassado": 324004257.66
+      },
+      {
+        "uf": "MT",
+        "municipios": 54,
+        "emendas": 103,
+        "valor_repassado": 300828986.11
+      }
+    ]
+  },
+  "fatos_lacunas": {
+    "legislativo_total": 22,
+    "legislativo_por_tipo": [
+      {
+        "tipo_lacuna": "SEM_ESTIMATIVA_IMPACTO_FISCAL",
+        "severidade": "atencao",
+        "total": 13
+      },
+      {
+        "tipo_lacuna": "VOTACAO_SIMBOLICA_SEM_REGISTRO_NOMINAL",
+        "severidade": "atencao",
+        "total": 9
+      }
+    ],
+    "emendas_total": 1268,
+    "emendas_por_tipo": [
+      {
+        "tipo_lacuna": "SEM_FORNECEDOR_FINAL_PUBLICADO",
+        "severidade": "atencao",
+        "total": 431
+      },
+      {
+        "tipo_lacuna": "EMPENHO_SEM_EXECUCAO_DECLARADA",
+        "severidade": "info",
+        "total": 407
+      },
+      {
+        "tipo_lacuna": "SEM_PAGAMENTOS_PONTA",
+        "severidade": "atencao",
+        "total": 242
+      },
+      {
+        "tipo_lacuna": "SEM_CONTRATO_PNCP",
+        "severidade": "atencao",
+        "total": 85
+      },
+      {
+        "tipo_lacuna": "SEM_CONTA_EXCLUSIVA",
+        "severidade": "lacuna_critica",
+        "total": 65
+      },
+      {
+        "tipo_lacuna": "CNPJ_SEM_ENRIQUECIMENTO_RFB",
+        "severidade": "info",
+        "total": 38
+      }
+    ],
+    "minutas_lai_totais": 845
+  },
+  "fatos_economia": {
+    "gnd4_2026_pct": 0.55,
+    "fbkf_2025_pct": 16.68,
+    "dbgg_2026_out_pct": 83.7
+  },
+  "fontes_oficiais": [
+    {
+      "sistema": "BRASIL_ECONOMIA_AUDIT",
+      "descricao": "Séries oficiais IBGE, BCB SGS, Tesouro RTN, BIS, FMI, WDI e PWT 11.0 (1989–2026*)",
+      "url": "saidas/simulador_web/dados_simulador_audit.json",
+      "raw_sha256": "69c48425b41a33c4430b6f0c67d5fc37194bc109f1d5d88129a46054453d1106"
+    },
+    {
+      "sistema": "RADAR_EMENDAS_SQLITE",
+      "descricao": "Base SQLite auditada de Emendas Parlamentares (CGU, Transferegov, PNCP, TCE-SP, Receita/BrasilAPI)",
+      "url": "transparencia/dados/processed/radar_emendas.sqlite",
+      "raw_sha256": "6fbc44e3c6774aafbdba426c5db216d4601cc621165612b09b030b35e2f9b578"
+    },
+    {
+      "sistema": "CONGRESSO_MBC_SQLITE",
+      "descricao": "Base SQLite auditada do Dia Legislativo Federal (Câmara API v2 e Senado Dados Abertos)",
+      "url": "legislativo/dados/processed/congresso.sqlite",
+      "raw_sha256": "ad4c4d4d699fd9b44609dfe436063039a4ccb4cf12dbcbdcb78c83a3db409937"
+    }
+  ]
+}

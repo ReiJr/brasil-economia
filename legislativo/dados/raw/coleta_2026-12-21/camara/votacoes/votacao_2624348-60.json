@@ -1,0 +1,232 @@
+{
+  "resumo": {
+    "id": "2624348-60",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2624348-60",
+    "data": "2026-12-16",
+    "dataHoraRegistro": "2026-12-16T22:21:25",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Renata Abreu (PODE/SP).",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2624348,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2624348",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 2366,
+        "ano": 2026,
+        "ementa": "Esta Lei dispõe sobre procedimentos de investigação digital e interação entre órgãos públicos e empresas privadas na repressão a crimes",
+        "dataApresentacao": "2026-05-13T11:34"
+      }
+    ],
+    "id": "2624348-60",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2624348-60",
+    "data": "2026-12-16",
+    "dataHoraRegistro": "2026-12-16T22:21:25",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+    "idEvento": 85774,
+    "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Renata Abreu (PODE/SP).",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação da Redação Final.",
+    "dataHoraUltimaAberturaVotacao": "2026-12-16T22:21:16",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-12-16T22:17:22",
+      "descricao": "Leitura realizada em Plenário pelo Dep. Rodrigo Gambale (PODE-SP) do parecer da Relatora pela:\r\n• Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, que conclui pela rejeição da Emenda de Plenário nº 1.\r\n• Comissão de Comunicação, que conclui pela rejeição da Emenda de Plenário nº 1.\r\n• Comissão de Segurança Pública e Combate ao Crime Organizado, que conclui pela rejeição da Emenda de Plenário nº 1.\r\n• Comissão de Finanças e Tributação, que conclui pela não implicação da Emenda de Plenário nº 1 em aumento ou diminuição da receita ou da despesa públicas, não cabendo pronunciamento quanto à adequação financeira e orçamentária.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa; e, no mérito, pela rejeição da Emenda de Plenário nº 1.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667041"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2667040,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667040",
+        "siglaTipo": "SBT",
+        "codTipo": 255,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer Preliminar de Plenário nº 3 pelas Comissões de Previdência, Assistência Social, Infância, Adolescência e Família; Comunicação; Segurança Pública e Combate ao Crime Organizado; Finanças e Tributação; e Constituição e Justiça e de Cidadania ao Projeto de Lei Nº 2.366, de 2026 .",
+        "dataApresentacao": "2026-12-16T22:13"
+      },
+      {
+        "id": 2667038,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667038",
+        "siglaTipo": "PRLE",
+        "codTipo": 1001,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer Preliminar às Emendas de Plenário ao PL nº 2.366/2026.",
+        "dataApresentacao": "2026-12-16T22:09"
+      },
+      {
+        "id": 2667035,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667035",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Parecer Preliminar de Plenário nº 3 pelas Comissões de Previdência, Assistência Social, Infância, Adolescência e Família; Comunicação; Segurança Pública e Combate ao Crime Organizado; Finanças e Tributação; e Constituição e Justiça e de Cidadania ao Projeto de Lei Nº 2.366, de 2026 .",
+        "dataApresentacao": "2026-12-16T22:05"
+      },
+      {
+        "id": 2667033,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667033",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 9,
+        "ano": 0,
+        "ementa": "Requerimento para Retirada de Tramitação de RPD/DTQ - PL 2366/2026",
+        "dataApresentacao": "2026-12-16T21:59"
+      },
+      {
+        "id": 2667031,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667031",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Requerimento para Retirada de Tramitação de RPD/DTQ - PL 2366/2026",
+        "dataApresentacao": "2026-12-16T21:46"
+      },
+      {
+        "id": 2667012,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667012",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Parecer Preliminar de Plenário nº 2 pelas Comissões de Previdência, Assistência Social, Infância, Adolescência e Família; Comunicação; Segurança Pública e Combate ao Crime Organizado; Finanças e Tributação; e Constituição e Justiça e de Cidadania ao Projeto de Lei Nº 2.366, de 2026 .",
+        "dataApresentacao": "2026-12-16T20:38"
+      },
+      {
+        "id": 2666773,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666773",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Acrescente-se ao art. 5º do Substitutivo ao Projeto de Lei nº 2.366, de 2026, o seguinte § 7º, renumerando-se o atual § 7º como § 8º:",
+        "dataApresentacao": "2026-12-16T16:53"
+      },
+      {
+        "id": 2666682,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666682",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 2366/2026",
+        "dataApresentacao": "2026-12-16T15:00"
+      },
+      {
+        "id": 2666683,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666683",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 2366/2026-Requerimento de Retirada de Matéria da Pauta - PL 2366/2026",
+        "dataApresentacao": "2026-12-16T15:00"
+      },
+      {
+        "id": 2666684,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666684",
+        "siglaTipo": "RPD",
+        "codTipo": 892,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - PL 2366/2026",
+        "dataApresentacao": "2026-12-16T15:00"
+      },
+      {
+        "id": 2666685,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666685",
+        "siglaTipo": "RPD",
+        "codTipo": 1041,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão Matéria Urgente - PL 2366/2026-Requerimento de Adiamento da Discussão Matéria Urgente - PL 2366/2026",
+        "dataApresentacao": "2026-12-16T15:00"
+      },
+      {
+        "id": 2666687,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666687",
+        "siglaTipo": "RPD",
+        "codTipo": 467,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação Matéria Urgente - PL 2366/2026",
+        "dataApresentacao": "2026-12-16T15:00"
+      },
+      {
+        "id": 2666688,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666688",
+        "siglaTipo": "RPD",
+        "codTipo": 1043,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Votação Matéria Urgente - PL 2366/2026-Requerimento de Adiamento da Votação Matéria Urgente - PL 2366/2026",
+        "dataApresentacao": "2026-12-16T15:00"
+      },
+      {
+        "id": 2666689,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666689",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal - PL 2366/2026",
+        "dataApresentacao": "2026-12-16T15:00"
+      },
+      {
+        "id": 2667039,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667039",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Leitura realizada em Plenário pelo Dep. Rodrigo Gambale (PODE/SP) do parecer da Relatora pela: • Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, que conclui pela aprovação do Projeto de Lei nº 2.366, de 2026, na forma do Substitutivo adotado. • Comissão de Comunicação, que conclui pela aprovação do Projeto de Lei nº 2.366, de 2026, na forma do Substitutivo adotado pela relatora da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família. • Comissão de Segurança Pública e Combate ao Crime Organizado, que conclui pela aprovação do Projeto de Lei nº 2.366, de 2026, na forma do Substitutivo adotado pela relatora da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família. • Comissão de Finanças e Tributação, que conclui pela não implicação em receitas ou despesas públicas do Projeto de Lei nº 2.366, de 2026, e do Substitutivo adotado pela relatora da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, não cabendo pronunciamento quanto à adequação financeira e orçamentária. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 2.366, de 2026, e do Substitutivo adotado pela relatora da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família; e, no mérito, pela aprovação do projeto na forma do referido Substitutivo.",
+        "dataApresentacao": "2026-12-16T12:00"
+      },
+      {
+        "id": 2667041,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667041",
+        "siglaTipo": "PEP",
+        "codTipo": 442,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Leitura realizada em Plenário pelo Dep. Rodrigo Gambale (PODE-SP) do parecer da Relatora pela: • Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, que conclui pela rejeição da Emenda de Plenário nº 1. • Comissão de Comunicação, que conclui pela rejeição da Emenda de Plenário nº 1. • Comissão de Segurança Pública e Combate ao Crime Organizado, que conclui pela rejeição da Emenda de Plenário nº 1. • Comissão de Finanças e Tributação, que conclui pela não implicação da Emenda de Plenário nº 1 em aumento ou diminuição da receita ou da despesa públicas, não cabendo pronunciamento quanto à adequação financeira e orçamentária. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa; e, no mérito, pela rejeição da Emenda de Plenário nº 1.",
+        "dataApresentacao": "2026-12-16T12:00"
+      },
+      {
+        "id": 2664569,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664569",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Esta Lei dispõe sobre procedimentos de investigação digital e interação entre órgãos públicos e empresas privadas na repressão a crimes.",
+        "dataApresentacao": "2026-12-10T21:26"
+      },
+      {
+        "id": 2652526,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2652526",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 4427,
+        "ano": 2026,
+        "ementa": "Requer urgência para o Projeto de Lei nº 2.366/2026, que “Dispõe sobre procedimentos de investigação digital e interação entre órgãos públicos e empresas privadas na repressão a crimes.”",
+        "dataApresentacao": "2026-11-10T19:28"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

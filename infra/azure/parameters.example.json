@@ -1,0 +1,14 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "projectPrefix": { "value": "mbcbr" },
+    "environment": { "value": "prod" },
+    "location": { "value": "brazilsouth" },
+    "swaLocation": { "value": "eastus2" },
+    "swaSku": { "value": "Free" },
+    "monthlyBudgetUsd": { "value": 50 },
+    "budgetAlertEmail": { "value": "seu-email@dominio.com" },
+    "budgetStartDate": { "value": "2027-01-01" }
+  }
+}

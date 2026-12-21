@@ -1,0 +1,659 @@
+/* ============================================================================
+   Dia Legislativo Federal (Congresso) — Aplicação Estática Auditável (Agente 5)
+   ============================================================================ */
+(function () {
+  'use strict';
+
+  const DATA = window.CONGRESSO_MBC_DATA;
+  if (!DATA) {
+    console.error('CONGRESSO_MBC_DATA não encontrado. Execute: node saidas/congresso_web/gerar_dados_congresso.mjs');
+    return;
+  }
+
+  let temaAtivo = '';
+
+  function norm(s) {
+    return String(s || '')
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase()
+      .trim();
+  }
+
+  function esc(s) {
+    return String(s ?? '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function fmtNum(n) {
+    if (n === null || n === undefined || Number.isNaN(Number(n))) return '—';
+    return Number(n).toLocaleString('pt-BR');
+  }
+
+  function fmtMoeda(v) {
+    const n = Number(v || 0);
+    if (n >= 1e6) return `R$ ${(n / 1e6).toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} mi`;
+    if (n >= 1e3) return `R$ ${(n / 1e3).toLocaleString('pt-BR', { maximumFractionDigits: 0 })} mil`;
+    return n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
+  }
+
+  function setText(id, val) {
+    const el = document.getElementById(id);
+    if (el) el.textContent = val;
+  }
+
+  function fmtCasa(casa) {
+    if (casa === 'camara') return 'Câmara dos Deputados';
+    if (casa === 'senado') return 'Senado Federal';
+    return 'Congresso Nacional';
+  }
+
+  function renderTemasBadges(temas) {
+    return (temas || [])
+      .map(
+        (t) =>
+          `<span class="tema-chip-badge" style="color:${esc(t.cor || '#102029')};background:${esc(t.bg || '#eef3f0')}">${esc(t.label)}</span>`
+      )
+      .join('');
+  }
+
+  function hidratarCabecalho() {
+    const r = DATA.resumo || {};
+    setText('kpi-votacoes', fmtNum(r.total_votacoes));
+    setText('kpi-nominais', fmtNum(r.total_votacoes_nominais));
+    setText('kpi-votos-ind', fmtNum(r.total_votos_individuais));
+    setText('kpi-pauta', fmtNum(r.total_pauta_itens));
+    setText('kpi-parlamentares', fmtNum(r.total_parlamentares));
+    setText('kpi-cruzados', fmtNum(r.total_vinculados_emendas));
+    setText('kpi-lacunas', fmtNum(r.total_lacunas));
+
+    const dt = DATA.meta?.gerado_em ? new Date(DATA.meta.gerado_em).toLocaleString('pt-BR') : '—';
+    const janela = r.periodo_inicio && r.periodo_fim ? `Janela auditada: ${r.periodo_inicio} a ${r.periodo_fim}` : 'Base oficial carregada';
+    setText('meta-janela-info', `${janela} · Compilado em ${dt}.`);
+    setText('footer-info', `Movimento Brasil Conhece (MBC) · Dia Legislativo Federal · Atualizado em ${dt}`);
+  }
+
+  function renderGuiaTiposETemas() {
+    const grid = document.getElementById('grid-guia-tipos');
+    if (grid) {
+      grid.innerHTML = (DATA.catalogo_tipos || [])
+        .map(
+          (t) => `
+            <div class="guide-mini">
+              <strong>${esc(t.sigla)} — ${esc(t.nome)}</strong>
+              <span>${esc(t.resumo_curto)}</span>
+              <small><strong>Regra:</strong> ${esc(t.regra_aprovacao)}</small>
+            </div>
+          `
+        )
+        .join('');
+    }
+
+    const barra = document.getElementById('barra-temas');
+    if (barra) {
+      const temas = DATA.resumo_temas || [];
+      const chips = [
+        `<button type="button" class="tema-chip ${temaAtivo === '' ? 'active' : ''}" data-tema="">Todos os temas (${fmtNum((DATA.votacoes || []).length)})</button>`,
+        ...temas.map(
+          (t) =>
+            `<button type="button" class="tema-chip ${temaAtivo === t.id ? 'active' : ''}" data-tema="${esc(t.id)}">${esc(t.label)} (${fmtNum(t.total_votacoes)})</button>`
+        ),
+      ];
+      barra.innerHTML = chips.join('');
+      barra.querySelectorAll('.tema-chip').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          temaAtivo = btn.getAttribute('data-tema') || '';
+          renderGuiaTiposETemas();
+          renderVotacoes();
+        });
+      });
+    }
+  }
+
+  function popularFiltros() {
+    const ufs = [...new Set((DATA.parlamentares || []).map((p) => p.uf).filter(Boolean))].sort();
+    const partidos = [...new Set((DATA.parlamentares || []).map((p) => p.partido).filter(Boolean))].sort();
+    const tiposPresentes = [
+      ...new Set(
+        (DATA.votacoes || [])
+          .map((v) => v.explicacao_cidada?.tipo_info?.sigla || v.proposicao?.sigla_tipo)
+          .filter(Boolean)
+      ),
+    ].sort();
+
+    const selTipo = document.getElementById('filtro-tipo-prop');
+    if (selTipo) {
+      const mapaNome = new Map((DATA.catalogo_tipos || []).map((t) => [t.sigla, t.nome]));
+      for (const sig of tiposPresentes) {
+        const opt = document.createElement('option');
+        opt.value = sig;
+        opt.textContent = mapaNome.has(sig) ? `${sig} — ${mapaNome.get(sig)}` : sig;
+        selTipo.appendChild(opt);
+      }
+    }
+
+    for (const selId of ['filtro-uf-voto', 'filtro-parl-uf']) {
+      const sel = document.getElementById(selId);
+      if (!sel) continue;
+      for (const uf of ufs) {
+        const opt = document.createElement('option');
+        opt.value = uf;
+        opt.textContent = uf;
+        sel.appendChild(opt);
+      }
+    }
+
+    for (const selId of ['filtro-partido-voto', 'filtro-parl-partido']) {
+      const sel = document.getElementById(selId);
+      if (!sel) continue;
+      for (const pt of partidos) {
+        const opt = document.createElement('option');
+        opt.value = pt;
+        opt.textContent = pt;
+        sel.appendChild(opt);
+      }
+    }
+  }
+
+  function renderVotacoes() {
+    const casa = document.getElementById('filtro-casa')?.value || '';
+    const tipoProp = document.getElementById('filtro-tipo-prop')?.value || '';
+    const tipo = document.getElementById('filtro-tipo-vot')?.value || '';
+    const uf = document.getElementById('filtro-uf-voto')?.value || '';
+    const partido = document.getElementById('filtro-partido-voto')?.value || '';
+    const q = norm(document.getElementById('filtro-busca-vot')?.value || '');
+    const soMerito = document.getElementById('filtro-so-merito')?.checked;
+
+    const filtradas = (DATA.votacoes || []).filter((v) => {
+      if (casa && v.casa !== casa) return false;
+      if (tipo && v.tipo_votacao !== tipo) return false;
+      if (soMerito && v.eh_votacao_principal === 0) return false;
+      if (tipoProp) {
+        const sigV = v.explicacao_cidada?.tipo_info?.sigla || v.proposicao?.sigla_tipo || '';
+        if (sigV !== tipoProp) return false;
+      }
+      if (temaAtivo) {
+        const temTema = (v.temas_cidadaos || []).some((t) => t.id === temaAtivo);
+        if (!temTema) return false;
+      }
+      if (q) {
+        const hay = norm(
+          `${v.proposicao?.identificacao || ''} ${v.proposicao?.ementa || ''} ${v.descricao_oficial || ''} ${(v.temas_cidadaos || []).map((t) => t.label).join(' ')} ${(v.proposicao?.temas || []).join(' ')}`
+        );
+        const temParl = (v.votos || []).some((vt) => norm(vt.nome).includes(q));
+        if (!hay.includes(q) && !temParl) return false;
+      }
+      return true;
+    });
+
+    setText(
+      'resumo-filtro-vot',
+      `Exibindo ${fmtNum(filtradas.length)} de ${fmtNum((DATA.votacoes || []).length)} votações oficiais.`
+    );
+
+    const cont = document.getElementById('lista-votacoes');
+    if (!cont) return;
+
+    if (filtradas.length === 0) {
+      cont.innerHTML =
+        '<div class="empty-state">Nenhuma votação encontrada com os filtros selecionados. Tente selecionar "Todos os temas", desmarcar "Ocultar requerimentos/destaques" ou limpar a busca.</div>';
+      return;
+    }
+
+    cont.innerHTML = filtradas
+      .map((v) => {
+        const prop = v.proposicao;
+        const exp = v.explicacao_cidada || {};
+        const tipoInfo = exp.tipo_info || prop?.tipo_info || null;
+        const titulo = prop
+          ? `${prop.identificacao} — ${exp.etapa || v.resultado_texto || 'Votação'}`
+          : `${exp.etapa ? `${exp.etapa}: ` : ''}${v.descricao_oficial.slice(0, 120)}`;
+
+        const totalBarra = Math.max(1, v.placar_sim + v.placar_nao + v.placar_abstencao + v.placar_obstrucao);
+        const pctSim = ((v.placar_sim / totalBarra) * 100).toFixed(1);
+        const pctNao = ((v.placar_nao / totalBarra) * 100).toFixed(1);
+        const pctObstr = ((v.placar_obstrucao / totalBarra) * 100).toFixed(1);
+        const pctAbs = ((v.placar_abstencao / totalBarra) * 100).toFixed(1);
+
+        const votosFiltrados = (v.votos || []).filter((vt) => {
+          if (uf && vt.uf !== uf) return false;
+          if (partido && vt.partido !== partido) return false;
+          if (q && !norm(`${prop?.identificacao || ''} ${prop?.ementa || ''} ${v.descricao_oficial}`).includes(q)) {
+            return norm(vt.nome).includes(q);
+          }
+          return true;
+        });
+
+        const linksEcoHtml = (prop?.links_economia || [])
+          .map((lk) => `<a class="pill pill-fiscal" href="${esc(lk.url)}">Conexão Economia: ${esc(lk.titulo)}</a>`)
+          .join('');
+
+        const orientHtml =
+          (v.orientacoes || []).length > 0
+            ? `<div class="orient-grid">${v.orientacoes
+                .map((o) => `<span class="pill">${esc(o.bancada)}: <strong>${esc(o.orientacao)}</strong></span>`)
+                .join('')}</div>`
+            : '';
+
+        const placarHtml =
+          v.tipo_votacao === 'nominal' || v.placar_sim + v.placar_nao > 0
+            ? `
+              <div class="vote-bar" aria-label="Placar da votação">
+                <div class="vote-sim" style="width:${pctSim}%"></div>
+                <div class="vote-nao" style="width:${pctNao}%"></div>
+                <div class="vote-obstr" style="width:${pctObstr}%"></div>
+                <div class="vote-abs" style="width:${pctAbs}%"></div>
+              </div>
+              <div class="vote-legend">
+                <span>Sim (a favor): <strong>${fmtNum(v.placar_sim)}</strong></span>
+                <span>Não (contra): <strong>${fmtNum(v.placar_nao)}</strong></span>
+                <span>Obstrução: <strong>${fmtNum(v.placar_obstrucao)}</strong></span>
+                <span>Abstenção: <strong>${fmtNum(v.placar_abstencao)}</strong></span>
+                <span>Total painel: <strong>${fmtNum(v.total_votos_nominais || v.placar_sim + v.placar_nao + v.placar_abstencao)}</strong></span>
+              </div>
+            `
+            : '';
+
+        const drawerHtml =
+          (v.votos || []).length > 0
+            ? `
+              <details class="votos-drawer" ${uf || partido ? 'open' : ''}>
+                <summary>Ver votos nominais individuais (${fmtNum(votosFiltrados.length)} exibido(s) de ${fmtNum(v.votos.length)})</summary>
+                ${orientHtml}
+                <div class="table-wrap">
+                  <table class="data-table">
+                    <thead>
+                      <tr><th>Parlamentar</th><th>Partido</th><th>UF</th><th>Voto</th><th>Emendas</th></tr>
+                    </thead>
+                    <tbody>
+                      ${votosFiltrados
+                        .slice(0, 120)
+                        .map(
+                          (vt) => `
+                            <tr>
+                              <td>${esc(vt.nome)}</td>
+                              <td>${esc(vt.partido)}</td>
+                              <td>${esc(vt.uf)}</td>
+                              <td><span class="voto-tag voto-${esc(vt.voto)}">${esc(vt.bruto || vt.voto)}</span></td>
+                              <td>${
+                                vt.em_id
+                                  ? `<a href="../emendas/index.html?uf=${encodeURIComponent(vt.uf)}&parlamentar=${encodeURIComponent(vt.em_id)}">Ver emendas →</a>`
+                                  : '—'
+                              }</td>
+                            </tr>
+                          `
+                        )
+                        .join('')}
+                    </tbody>
+                  </table>
+                </div>
+                ${votosFiltrados.length > 120 ? `<p class="card-sub">Mostrando os primeiros 120 votos. Use os filtros de UF ou Partido acima para refinar.</p>` : ''}
+              </details>
+            `
+            : orientHtml
+              ? `<details class="votos-drawer"><summary>Ver orientações de bancada (${v.orientacoes.length})</summary>${orientHtml}</details>`
+              : '';
+
+        return `
+          <article class="card">
+            <div class="card-head">
+              <div>
+                <h3 class="card-title">${esc(titulo)}</h3>
+                <p class="card-sub">${esc(v.data_dia)} · ${esc(v.descricao_oficial)}</p>
+              </div>
+              <div class="badge-row">
+                <span class="pill ${v.casa === 'camara' ? 'pill-camara' : 'pill-senado'}">${esc(fmtCasa(v.casa))}</span>
+                ${tipoInfo ? `<span class="pill" title="${esc(tipoInfo.resumo_curto)}">${esc(tipoInfo.sigla)} · ${esc(tipoInfo.nome)}</span>` : ''}
+                <span class="pill">${esc(v.tipo_votacao === 'nominal' ? 'Nominal' : v.tipo_votacao === 'secreta' ? 'Secreta' : 'Simbólica')}</span>
+                <span class="pill ${exp.resultado_tom === 'aprovada' ? 'pill-aprovada' : exp.resultado_tom === 'rejeitada' ? 'pill-rejeitada' : 'pill-atencao'}">${esc(exp.resultado_badge || v.resultado_texto || 'Registrada')}</span>
+                ${exp.situacao_atual ? `<span class="pill pill-situacao">Situação atual: ${esc(exp.situacao_atual)}</span>` : ''}
+              </div>
+            </div>
+
+            <div class="badge-row" style="margin-bottom:8px">
+              ${renderTemasBadges(v.temas_cidadaos)}
+              ${prop?.tem_tema_fiscal ? '<span class="pill pill-fiscal">Impacto Fiscal / Economia</span>' : ''}
+            </div>
+
+            ${
+              prop?.ementa
+                ? `<div class="ementa-box"><strong>O que trata a proposta (${esc(prop.identificacao)}):</strong> ${esc(prop.ementa)}</div>`
+                : ''
+            }
+            ${
+              exp.efeito_pratico
+                ? `<div class="efeito-box"><strong>Efeito prático desta votação:</strong> ${esc(exp.efeito_pratico)}</div>`
+                : ''
+            }
+            ${
+              exp.o_que_votaram
+                ? `<p class="etapa-box"><strong>Etapa votada (${esc(exp.etapa)}):</strong> ${esc(exp.o_que_votaram)}</p>`
+                : ''
+            }
+            ${
+              v.parecer_plenario
+                ? `<div class="parecer-box"><strong>Parecer lido em plenário (registro oficial):</strong>\n${esc(v.parecer_plenario)}</div>`
+                : ''
+            }
+            ${placarHtml}
+            ${
+              exp.significado_placar
+                ? `<div class="placar-explain"><strong>O que significa este placar:</strong> ${esc(exp.significado_placar)}</div>`
+                : ''
+            }
+            <div class="badge-row" style="margin-top:8px">
+              ${prop?.url_oficial ? `<a class="btn" href="${esc(prop.url_oficial)}" target="_blank" rel="noopener">Ficha oficial da proposição ↗</a>` : ''}
+              ${v.url_parecer_plenario ? `<a class="btn" href="${esc(v.url_parecer_plenario)}" target="_blank" rel="noopener">Ver parecer / emenda ↗</a>` : ''}
+              ${v.url_oficial ? `<a class="btn" href="${esc(v.url_oficial)}" target="_blank" rel="noopener">Registro oficial da votação ↗</a>` : ''}
+              ${linksEcoHtml}
+            </div>
+            ${drawerHtml}
+            <div class="audit-meta audit-only">
+              ID: ${esc(v.votacao_id)} | Proposição: ${esc(v.proposicao_id || 'N/A')} | Categoria: ${esc(v.categoria_votacao)} | Fonte: ${esc(v.fonte_sistema)} | Coletado UTC: ${esc(v.coletado_em)} | SHA-256: ${esc(v.raw_sha256)}
+            </div>
+          </article>
+        `;
+      })
+      .join('');
+  }
+
+  function renderPauta() {
+    const casa = document.getElementById('filtro-pauta-casa')?.value || '';
+    const q = norm(document.getElementById('filtro-pauta-busca')?.value || '');
+    const cont = document.getElementById('lista-pauta');
+    if (!cont) return;
+
+    const sessoes = (DATA.sessoes_pauta || []).filter((s) => {
+      if (casa && s.casa !== casa) return false;
+      if (q) {
+        const hayS = norm(`${s.descricao} ${s.tipo_evento}`);
+        const hayItens = (s.itens || []).some((it) =>
+          norm(`${it.titulo_item} ${it.relator_nome || ''} ${it.proposicao?.ementa || ''} ${(it.proposicao?.temas_cidadaos || []).map((t) => t.label).join(' ')}`).includes(q)
+        );
+        return hayS.includes(q) || hayItens;
+      }
+      return true;
+    });
+
+    if (sessoes.length === 0) {
+      cont.innerHTML = '<div class="empty-state">Nenhuma sessão/pauta encontrada para os filtros aplicados.</div>';
+      return;
+    }
+
+    cont.innerHTML = sessoes
+      .map((s) => {
+        const itens = (s.itens || []).filter((it) => {
+          if (!q) return true;
+          return norm(`${it.titulo_item} ${it.relator_nome || ''} ${it.proposicao?.ementa || ''} ${(it.proposicao?.temas_cidadaos || []).map((t) => t.label).join(' ')}`).includes(q);
+        });
+        const itensHtml =
+          itens.length > 0
+            ? itens
+                .map(
+                  (it) => `
+                    <div style="border-top:1px solid var(--border);padding:10px 0">
+                      <div class="badge-row" style="justify-content:space-between">
+                        <strong>${it.ordem ? `#${it.ordem} · ` : ''}${esc(it.proposicao?.identificacao || it.titulo_item)}</strong>
+                        <div class="badge-row">
+                          ${it.proposicao?.tipo_info ? `<span class="pill">${esc(it.proposicao.tipo_info.sigla)} · ${esc(it.proposicao.tipo_info.nome)}</span>` : ''}
+                          ${it.regime ? `<span class="pill pill-atencao">${esc(it.regime)}</span>` : ''}
+                          ${it.relator_nome ? `<span class="pill">Relator(a): ${esc(it.relator_nome)}</span>` : ''}
+                        </div>
+                      </div>
+                      ${it.proposicao?.temas_cidadaos ? `<div class="badge-row" style="margin-top:6px">${renderTemasBadges(it.proposicao.temas_cidadaos)}</div>` : ''}
+                      ${it.proposicao?.ementa ? `<p class="card-sub" style="margin-top:6px">${esc(it.proposicao.ementa)}</p>` : ''}
+                      ${
+                        it.proposicao?.url_oficial
+                          ? `<div style="margin-top:6px"><a class="btn" href="${esc(it.proposicao.url_oficial)}" target="_blank" rel="noopener">Abrir ficha oficial ↗</a></div>`
+                          : ''
+                      }
+                    </div>
+                  `
+                )
+                .join('')
+            : '<p class="card-sub">Sessão registrada sem itens de pauta detalhados no endpoint de pauta.</p>';
+
+        return `
+          <article class="card">
+            <div class="card-head">
+              <div>
+                <h3 class="card-title">${esc(s.tipo_evento)} — ${esc(String(s.data_inicio).slice(0, 10))}</h3>
+                <p class="card-sub">${esc(s.descricao || s.orgao || '')} ${s.situacao ? `· ${esc(s.situacao)}` : ''}</p>
+              </div>
+              <div class="badge-row">
+                <span class="pill ${s.casa === 'camara' ? 'pill-camara' : 'pill-senado'}">${esc(fmtCasa(s.casa))}</span>
+                <span class="pill">${fmtNum(itens.length)} item(ns)</span>
+                ${s.url_oficial ? `<a class="btn" href="${esc(s.url_oficial)}" target="_blank" rel="noopener">Pauta oficial ↗</a>` : ''}
+              </div>
+            </div>
+            ${itensHtml}
+            <div class="audit-meta audit-only">
+              Sessão: ${esc(s.id)} | Fonte: ${esc(s.fonte_sistema)} | Coletado UTC: ${esc(s.coletado_em)} | SHA-256: ${esc(s.raw_sha256)}
+            </div>
+          </article>
+        `;
+      })
+      .join('');
+  }
+
+  function renderParlamentares() {
+    const casa = document.getElementById('filtro-parl-casa')?.value || '';
+    const uf = document.getElementById('filtro-parl-uf')?.value || '';
+    const partido = document.getElementById('filtro-parl-partido')?.value || '';
+    const q = norm(document.getElementById('filtro-parl-busca')?.value || '');
+
+    const filtrados = (DATA.parlamentares || []).filter((p) => {
+      if (casa && p.casa !== casa) return false;
+      if (uf && p.uf !== uf) return false;
+      if (partido && p.partido !== partido) return false;
+      if (q && !norm(`${p.nome} ${p.partido} ${p.uf} ${p.parlamentar_id}`).includes(q)) return false;
+      return true;
+    });
+
+    setText(
+      'resumo-filtro-parl',
+      `Exibindo ${fmtNum(Math.min(filtrados.length, 150))} de ${fmtNum(filtrados.length)} parlamentares filtrados.`
+    );
+
+    const tbody = document.getElementById('tbody-parlamentares');
+    if (!tbody) return;
+
+    tbody.innerHTML = filtrados
+      .slice(0, 150)
+      .map((p) => {
+        const emTxt =
+          Number(p.qtd_emendas || 0) > 0
+            ? `<strong>${fmtNum(p.qtd_emendas)}</strong> (${fmtMoeda(p.valor_alocado)})`
+            : p.emendas_parlamentar_id
+              ? 'Cadastro vinculado (0 no recorte)'
+              : '—';
+        const alinhTxt =
+          p.taxa_alinhamento_partido_pct !== null && p.taxa_alinhamento_partido_pct !== undefined
+            ? `${Number(p.taxa_alinhamento_partido_pct).toLocaleString('pt-BR', { maximumFractionDigits: 1 })}%`
+            : '—';
+        return `
+          <tr>
+            <td>
+              <strong>${esc(p.nome)}</strong>
+              <div class="audit-only" style="font-size:0.74rem;color:var(--muted)"><code>${esc(p.parlamentar_id)}</code></div>
+            </td>
+            <td><span class="pill ${p.casa === 'camara' ? 'pill-camara' : 'pill-senado'}">${p.casa === 'camara' ? 'Câmara' : 'Senado'}</span></td>
+            <td>${esc(p.partido || 'S/P')}-${esc(p.uf || 'BR')}</td>
+            <td>${fmtNum(p.qtd_votacoes_nominais)}</td>
+            <td>${alinhTxt}</td>
+            <td>${emTxt}</td>
+            <td>
+              <div class="badge-row">
+                ${p.url_perfil ? `<a class="btn" href="${esc(p.url_perfil)}" target="_blank" rel="noopener">Perfil ↗</a>` : ''}
+                ${
+                  p.emendas_parlamentar_id
+                    ? `<a class="btn btn-primary" href="../emendas/index.html?uf=${encodeURIComponent(p.uf || '')}&parlamentar=${encodeURIComponent(p.emendas_parlamentar_id)}">Emendas →</a>`
+                    : ''
+                }
+              </div>
+            </td>
+          </tr>
+        `;
+      })
+      .join('');
+  }
+
+  function renderLacunasEAuditoria() {
+    const contLac = document.getElementById('lista-lacunas');
+    if (contLac) {
+      const lacs = DATA.lacunas || [];
+      contLac.innerHTML =
+        lacs.length === 0
+          ? '<div class="empty-state">Nenhuma lacuna objetiva detectada na janela atual.</div>'
+          : lacs
+              .slice(0, 40)
+              .map(
+                (l) => `
+                  <article class="card">
+                    <div class="card-head">
+                      <div>
+                        <h4 class="card-title">${esc(l.tipo_lacuna)} ${l.prop_ident ? `· ${esc(l.prop_ident)}` : ''}</h4>
+                        <p class="card-sub">${esc(l.descricao_objetiva)}</p>
+                      </div>
+                      <div class="badge-row">
+                        <span class="pill ${l.casa === 'camara' ? 'pill-camara' : 'pill-senado'}">${esc(fmtCasa(l.casa))}</span>
+                        <span class="pill pill-atencao">${esc(l.severidade)}</span>
+                      </div>
+                    </div>
+                    <div class="ementa-box"><strong>Hipóteses legítimas:</strong> ${esc(String(l.hipoteses_legitimas || '').replace(/^Hipóteses legítimas:\s*/i, ''))}</div>
+                    <p class="card-sub">Órgão: ${esc(l.orgao_responsavel)} · Canal: ${esc(l.canal_lai)}</p>
+                  </article>
+                `
+              )
+              .join('');
+    }
+
+    const contMin = document.getElementById('lista-minutas');
+    if (contMin) {
+      const mins = DATA.minutas_lai || [];
+      contMin.innerHTML =
+        mins.length === 0
+          ? '<div class="empty-state">Nenhuma minuta LAI gerada na janela atual.</div>'
+          : mins
+              .slice(0, 20)
+              .map(
+                (m, idx) => `
+                  <article class="card">
+                    <div class="card-head">
+                      <div>
+                        <h4 class="card-title">${esc(m.assunto)}</h4>
+                        <p class="card-sub">${esc(m.orgao_destino)} · Status: <code>${esc(m.status)}</code></p>
+                      </div>
+                      <div class="badge-row">
+                        <button type="button" class="btn btn-primary btn-copy-minuta" data-idx="${idx}">Copiar Minuta</button>
+                        <a class="btn" href="${esc(m.url_canal)}" target="_blank" rel="noopener">Abrir ${esc(m.canal)} ↗</a>
+                      </div>
+                    </div>
+                    <pre class="minuta-pre">${esc(m.minuta_texto)}</pre>
+                  </article>
+                `
+              )
+              .join('');
+
+      contMin.querySelectorAll('.btn-copy-minuta').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const item = mins[Number(btn.getAttribute('data-idx'))];
+          if (item && navigator.clipboard) {
+            navigator.clipboard.writeText(item.minuta_texto);
+            btn.textContent = 'Copiado!';
+            setTimeout(() => {
+              btn.textContent = 'Copiar Minuta';
+            }, 1800);
+          }
+        });
+      });
+    }
+
+    const tbodyAud = document.getElementById('tbody-auditoria');
+    if (tbodyAud) {
+      tbodyAud.innerHTML = (DATA.auditoria_buscas || [])
+        .map(
+          (a) => `
+            <tr>
+              <td>${esc(a.casa)}</td>
+              <td><code>${esc(a.escopo)}</code></td>
+              <td><span class="pill">${esc(a.status_busca)}</span></td>
+              <td>${fmtNum(a.qtd_registros)}</td>
+              <td>${esc(a.detalhe)} ${a.fonte_url ? `<a href="${esc(a.fonte_url)}" target="_blank" rel="noopener">Fonte ↗</a>` : ''}</td>
+            </tr>
+          `
+        )
+        .join('');
+    }
+  }
+
+  function renderGlossario() {
+    const q = norm(document.getElementById('filtro-glossario')?.value || '');
+    const cont = document.getElementById('lista-glossario');
+    if (!cont) return;
+
+    const itens = (DATA.glossario || []).filter((g) => {
+      if (!q) return true;
+      return norm(`${g.termo} ${g.categoria} ${g.o_que_e} ${g.importancia}`).includes(q);
+    });
+
+    cont.innerHTML = itens
+      .map(
+        (g) => `
+          <article class="card">
+            <span class="pill" style="margin-bottom:8px">${esc(g.categoria)}</span>
+            <h3 class="card-title">${esc(g.termo)}</h3>
+            <p class="card-sub" style="color:var(--ink-soft);margin-top:8px">${esc(g.o_que_e)}</p>
+            <p class="card-sub" style="margin-top:8px"><strong>Por que importa:</strong> ${esc(g.importancia)}</p>
+          </article>
+        `
+      )
+      .join('');
+  }
+
+  function bindEventos() {
+    document.querySelectorAll('.mode-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const mode = btn.getAttribute('data-mode');
+        document.querySelectorAll('.mode-btn').forEach((b) => b.classList.toggle('active', b === btn));
+        document.body.classList.toggle('mode-auditoria', mode === 'auditoria');
+        document.body.classList.toggle('mode-cidadao', mode !== 'auditoria');
+      });
+    });
+
+    document.querySelectorAll('.tab-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const target = btn.getAttribute('data-tab');
+        document.querySelectorAll('.tab-btn').forEach((b) => b.classList.toggle('active', b === btn));
+        document.querySelectorAll('.tab-panel').forEach((p) => p.classList.toggle('active', p.id === target));
+      });
+    });
+
+    for (const id of ['filtro-casa', 'filtro-tipo-prop', 'filtro-tipo-vot', 'filtro-uf-voto', 'filtro-partido-voto', 'filtro-so-merito']) {
+      document.getElementById(id)?.addEventListener('change', renderVotacoes);
+    }
+    document.getElementById('filtro-busca-vot')?.addEventListener('input', renderVotacoes);
+
+    document.getElementById('filtro-pauta-casa')?.addEventListener('change', renderPauta);
+    document.getElementById('filtro-pauta-busca')?.addEventListener('input', renderPauta);
+
+    for (const id of ['filtro-parl-casa', 'filtro-parl-uf', 'filtro-parl-partido']) {
+      document.getElementById(id)?.addEventListener('change', renderParlamentares);
+    }
+    document.getElementById('filtro-parl-busca')?.addEventListener('input', renderParlamentares);
+    document.getElementById('filtro-glossario')?.addEventListener('input', renderGlossario);
+  }
+
+  hidratarCabecalho();
+  popularFiltros();
+  renderGuiaTiposETemas();
+  bindEventos();
+  renderVotacoes();
+  renderPauta();
+  renderParlamentares();
+  renderLacunasEAuditoria();
+  renderGlossario();
+})();

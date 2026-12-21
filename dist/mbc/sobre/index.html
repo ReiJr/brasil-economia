@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b4f3a" />
+  <title>Protocolos, API Aberta &amp; MCP — Movimento Brasil Conhece (MBC)</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icon.svg" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <link rel="stylesheet" href="../mbc-shell.css" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header class="hero" style="padding:36px 0 40px">
+    <div class="container">
+      <div class="hero-eyebrow">
+        <span class="hero-dot" aria-hidden="true"></span>
+        <span>Arquitetura Aberta · Contrato api/v1 · MCP Server Read-Only</span>
+      </div>
+      <h1>Metodologia, API Pública &amp; Integração com IA</h1>
+      <p class="hero-lead" style="margin-bottom:0">
+        O <strong>MBC</strong> separa rigorosamente o núcleo determinístico de dados oficiais da camada de apresentação — permitindo que Web, PWA, futuro App Mobile, ChatGPT e assistentes Gemini consumam exatamente os mesmos números auditados.
+      </p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="grid-2">
+          <div class="card">
+            <span class="section-kicker">Contrato de Dados Cívicos</span>
+            <h3>Endpoints Estáticos &amp; REST (<code>api/v1</code>)</h3>
+            <p class="card-sub">Gerados automaticamente a cada build a partir dos 3 módulos auditados: Economia, Emendas (SQLite) e Congresso Nacional (SQLite).</p>
+            <ul class="pulse-list">
+              <li>
+                <a class="pulse-item" href="../api/v1/catalog.json">
+                  <div><strong>/api/v1/catalog.json</strong><small>Manifesto de pilares, protocolos e entidades canônicas</small></div>
+                  <span class="pulse-val">JSON →</span>
+                </a>
+              </li>
+              <li>
+                <a class="pulse-item" href="../api/v1/resumo.json">
+                  <div><strong>/api/v1/resumo.json</strong><small>KPIs consolidados ao vivo de Economia, Emendas e Congresso</small></div>
+                  <span class="pulse-val">JSON →</span>
+                </a>
+              </li>
+              <li>
+                <a class="pulse-item" href="../api/v1/economia.json">
+                  <div><strong>/api/v1/economia.json</strong><small>Séries macro 1989–2026*, 6 estudos e 38 termos do glossário</small></div>
+                  <span class="pulse-val">JSON →</span>
+                </a>
+              </li>
+              <li>
+                <a class="pulse-item" href="../api/v1/emendas.json">
+                  <div><strong>/api/v1/emendas.json</strong><small>Resumo, UFs, top municípios, parlamentares e lacunas</small></div>
+                  <span class="pulse-val">JSON →</span>
+                </a>
+              </li>
+              <li>
+                <a class="pulse-item" href="../api/v1/congresso.json">
+                  <div><strong>/api/v1/congresso.json</strong><small>Votações nominais, pauta do plenário, temas cidadãos e glossário legislativo</small></div>
+                  <span class="pulse-val">JSON →</span>
+                </a>
+              </li>
+              <li>
+                <a class="pulse-item" href="../api/v1/boletins.json">
+                  <div><strong>/api/v1/boletins.json</strong><small>Boletins cross-pilar (Agente Escritor) ligando Economia, Emendas e Congresso</small></div>
+                  <span class="pulse-val">JSON →</span>
+                </a>
+              </li>
+              <li>
+                <a class="pulse-item" href="../api/v1/search_index.json">
+                  <div><strong>/api/v1/search_index.json</strong><small>Índice global unificado com deep-links para todos os módulos</small></div>
+                  <span class="pulse-val">JSON →</span>
+                </a>
+              </li>
+              <li>
+                <a class="pulse-item" href="../api/v1/openapi.json">
+                  <div><strong>/api/v1/openapi.json</strong><small>Especificação OpenAPI 3.1 (ChatGPT Actions / SDKs Mobile)</small></div>
+                  <span class="pulse-val">OpenAPI →</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <span class="section-kicker">Model Context Protocol (MCP)</span>
+            <h3>Protótipo do MCP Server Somente-Leitura</h3>
+            <p class="card-sub">
+              Implementado em Node.js puro (zero dependências externas) em <code>portal_mbc/mcp/server.mjs</code>, com suporte a <strong>stdio</strong> (uso local) e <strong>Streamable HTTP</strong> (<code>POST /mcp</code>).
+            </p>
+            <div class="code-block">11 Tools disponíveis (100% determinísticas):
+• Geral, Busca &amp; Boletins:
+  1. mbc_resumo_portal()
+  2. mbc_buscar_geral(termo, pilar?, limite?)
+  3. mbc_consultar_glossario(termo, pilar?)
+  4. mbc_consultar_boletins(tema?, limite?)
+• Economia &amp; Emendas:
+  5. mbc_consultar_economia(ano_inicio?, ano_fim?)
+  6. mbc_consultar_emendas(uf?, municipio?, parlamentar?, partido?, ano?)
+  7. mbc_consultar_lacunas_transparencia(uf?, municipio?, tipo_lacuna?)
+• Congresso &amp; Cruzamento (Votos × Emendas):
+  8. mbc_pauta_congresso_hoje(casa?, limite?)
+  9. mbc_votacoes_recentes(casa?, tema?, apenas_merito?, limite?)
+ 10. mbc_como_votou_parlamentar(parlamentar, tema?, limite?)
+ 11. mbc_perfil_parlamentar_completo(parlamentar, uf?)</div>
+            <p style="font-size:0.84rem;color:var(--ink-soft);margin:14px 0 6px">
+              <strong>Como chegar no ChatGPT e no Gemini (Android):</strong>
+            </p>
+            <ul style="font-size:0.83rem;color:var(--muted);padding-left:18px;margin:0;line-height:1.6">
+              <li><strong>ChatGPT &amp; Claude:</strong> conectam diretamente via MCP remoto (<code>POST /mcp</code>) ou OpenAPI Actions (<code>openapi.json</code>).</li>
+              <li><strong>Gemini no Android:</strong> integração via assistente embarcado no Web/App Android usando Gemini API com <em>function calling</em> nas mesmas 10 tools determinísticas + Android App Actions na fase Mobile.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="grid-3">
+          <div class="card">
+            <h3>Protocolo Metodológico Anti-Viés</h3>
+            <p class="card-sub">Pilar 1 — Economia (<code>PROTOCOLO_METODOLOGICO.md</code>)</p>
+            <ul style="font-size:0.86rem;color:var(--ink-soft);padding-left:18px;margin:0;line-height:1.65">
+              <li>Separação explícita entre <strong>Dado Empírico</strong>, <strong>Premissa Teórica</strong> e <strong>Interpretação</strong>.</li>
+              <li>Simetria entre escolas (Ortodoxia/NK vs. Heterodoxia/SFC) com princípio da caridade (<em>steelmanning</em>).</li>
+              <li>Código reproduzível e análise de sensibilidade aberta no simulador.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Protocolo de Transparência &amp; Não-Acusação</h3>
+            <p class="card-sub">Pilar 2 — Emendas (<code>transparencia/PROTOCOLO_TRANSPARENCIA.md</code>)</p>
+            <ul style="font-size:0.86rem;color:var(--ink-soft);padding-left:18px;margin:0;line-height:1.65">
+              <li>Caráter estritamente consultivo: nunca acusa ou classifica pessoas/entidades como irregulares.</li>
+              <li>Proveniência obrigatória (<code>fonte_sistema</code>, <code>fonte_url</code>, <code>coletado_em</code>, <code>raw_sha256</code>).</li>
+              <li>Privacidade LGPD: zero CPFs completos expostos e revisão humana obrigatória antes de protocolar pedidos LAI.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Protocolo Legislativo &amp; Simetria</h3>
+            <p class="card-sub">Pilar 3 — Congresso (<code>legislativo/PROTOCOLO_LEGISLATIVO.md</code>)</p>
+            <ul style="font-size:0.86rem;color:var(--ink-soft);padding-left:18px;margin:0;line-height:1.65">
+              <li>Proibido atribuir notas morais ou ranquear parlamentares como "bons" ou "ruins".</li>
+              <li>Consistência determinística de placares vs. votos nominais com hash <code>SHA-256</code>.</li>
+              <li>Resumos cidadãos exigem citação literal e simetria entre argumentos favoráveis e contrários.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-meta" style="margin-top:0;padding-top:0;border-top:0">
+        <span>Movimento Brasil Conhece (MBC) · Arquitetura Aberta &amp; Auditável</span>
+        <a href="../index.html">← Voltar à Home do Portal MBC</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../mbc-shell.js" data-mbc-module="sobre" data-mbc-root="../"></script>
+</body>
+</html>

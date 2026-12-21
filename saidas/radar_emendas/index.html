@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brasil Economia — Radar Consultivo de Emendas &amp; Transparência (2024–2026)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-mode="cidadao">
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Navegação principal">
+      <div class="brand">
+        <div class="brand-badge" aria-hidden="true">RE</div>
+        <div>
+          <h1>Radar de Emendas</h1>
+          <p>Brasil Economia · Módulo Consultivo</p>
+        </div>
+      </div>
+
+      <div class="year-pill" id="sidebar-ano-corrente">Ano corrente: 2026 · Base 2024–2026</div>
+
+      <div class="mode-box">
+        <span class="section-lbl">Nível de Leitura</span>
+        <div class="mode-switch" id="mode-toggle" role="group" aria-label="Modo de leitura">
+          <button type="button" class="mode-btn active" data-mode="cidadao">
+            Cidadão<small>Linguagem clara</small>
+          </button>
+          <button type="button" class="mode-btn" data-mode="auditoria">
+            Auditoria<small>Empenhos &amp; Hashes</small>
+          </button>
+        </div>
+      </div>
+
+      <nav class="nav" role="tablist" aria-label="Seções do Radar">
+        <span class="section-lbl">Explorar</span>
+        <button type="button" class="tab-btn active" role="tab" data-tab="tab-visao" aria-selected="true">
+          <span class="tab-num">1</span>
+          <span>Visão Geral &amp; Emendas</span>
+        </button>
+        <button type="button" class="tab-btn" role="tab" data-tab="tab-bancada" aria-selected="false">
+          <span class="tab-num">2</span>
+          <span>Bancada &amp; Partidos</span>
+        </button>
+        <button type="button" class="tab-btn" role="tab" data-tab="tab-detalhe" aria-selected="false">
+          <span class="tab-num">3</span>
+          <span>Rastro &amp; Fornecedores</span>
+        </button>
+        <button type="button" class="tab-btn" role="tab" data-tab="tab-lai" aria-selected="false">
+          <span class="tab-num">4</span>
+          <span>Lacunas de Empenho &amp; LAI</span>
+        </button>
+        <button type="button" class="tab-btn" role="tab" data-tab="tab-secretarias" aria-selected="false">
+          <span class="tab-num">5</span>
+          <span>Secretarias (TCE-SP)</span>
+        </button>
+        <button type="button" class="tab-btn" role="tab" data-tab="tab-glossario" aria-selected="false">
+          <span class="tab-num">6</span>
+          <span>Glossário &amp; Protocolo</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <p id="meta-atualizacao">Carregando metadados...</p>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="top-context-bar">
+        <div class="context-chips" id="context-chips"></div>
+        <div class="context-actions">
+          <button type="button" class="btn-secondary" id="btn-abrir-guia-anos">Como funcionam os anos &amp; Vídeo</button>
+          <button type="button" class="btn-secondary audit-only" id="btn-exportar-csv">Baixar CSV filtrado</button>
+          <button type="button" class="btn-secondary audit-only" id="btn-exportar-json">Baixar JSON auditado</button>
+        </div>
+      </div>
+
+      <header class="notice-banner" role="note">
+        <strong>Aviso Consultivo (Protocolo de Não-Acusação):</strong>
+        <span id="aviso-metodologico"></span>
+      </header>
+
+      <div class="audit-banner audit-only" id="audit-mode-banner" role="status">
+        <div class="audit-banner-title">
+          <span class="badge badge-audit">MODO AUDITORIA ATIVO</span>
+          <strong>O que muda nesta visão técnica:</strong>
+        </div>
+        <ul class="audit-changes-list">
+          <li>Exibe <strong>colunas técnicas extras</strong>: estágio do empenho (Alocado vs. Empenhado vs. Executado), nº do plano, conta bancária Caixa, código IBGE e hash <code>SHA-256</code>;</li>
+          <li>Destrava a <strong>matriz técnica de fontes consultadas vs. não consultadas</strong> (Transferegov, CGU Docs, TCE-SP, PNCP) e links diretos de APIs oficiais nos cards de lacuna;</li>
+          <li>Habilita os botões de <strong>exportação em CSV filtrado e JSON completo</strong> no topo da página para auditoria independente.</li>
+        </ul>
+      </div>
+
+      <!-- ABA 1: VISÃO GERAL -->
+      <section class="panel active" id="tab-visao" role="tabpanel">
+        <div class="panel-head">
+          <h2>Visão Geral de Emendas &amp; Execução Orçamentária</h2>
+          <p>Filtre por estado, ano, partido, município ou parlamentar para acompanhar o caminho do dinheiro público e onde faltam informações.</p>
+        </div>
+
+        <div class="card" id="barra-estados-uf" style="padding:12px 14px;margin-bottom:14px;"></div>
+
+        <div class="kpi-grid" id="kpi-grid"></div>
+
+        <div class="filters-bar">
+          <label>
+            Estado (UF)
+            <select id="filtro-uf">
+              <option value="">Todos os estados</option>
+            </select>
+          </label>
+          <label>
+            Ano da Emenda
+            <select id="filtro-ano">
+              <option value="">Todos os anos</option>
+            </select>
+          </label>
+          <label>
+            Partido
+            <select id="filtro-partido">
+              <option value="">Todos os partidos</option>
+            </select>
+          </label>
+          <label>
+            Município
+            <select id="filtro-municipio">
+              <option value="">Todos os municípios</option>
+            </select>
+          </label>
+          <label>
+            Parlamentar
+            <select id="filtro-parlamentar">
+              <option value="">Todos os autores</option>
+            </select>
+          </label>
+          <label>
+            Ordenar por
+            <select id="filtro-ordem">
+              <option value="valor_desc">Maior valor previsto</option>
+              <option value="valor_asc">Menor valor previsto</option>
+              <option value="ano_desc">Ano mais recente</option>
+              <option value="mun_asc">Município (A–Z)</option>
+            </select>
+          </label>
+          <label class="grow">
+            Busca rápida (CNPJ, empresa, emenda, área ou cidade)
+            <input type="search" id="filtro-busca" placeholder="Ex.: Osasco, Praia Grande, Itaquera, Urbanismo, Laborclin..." />
+          </label>
+        </div>
+
+        <div class="card">
+          <div class="card-header-row">
+            <h3 id="titulo-tabela-emendas">Emendas e Repasses Rastreados</h3>
+            <div class="pager" id="paginacao-emendas"></div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Emenda / Ano / Área</th>
+                  <th>Autor &amp; Partido</th>
+                  <th>Município / Conta</th>
+                  <th>Previsto vs. Empenho</th>
+                  <th>Status do Rastro</th>
+                  <th class="audit-only">Proveniência</th>
+                  <th>Ação</th>
+                </tr>
+              </thead>
+              <tbody id="tabela-emendas"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABA 2: BANCADA & PARTIDOS -->
+      <section class="panel" id="tab-bancada" role="tabpanel">
+        <div class="panel-head">
+          <h2>Bancada Federal &amp; Partidos (Deputados e Senadores)</h2>
+          <p>Cadastro oficial da Câmara dos Deputados (todos os deputados de SP da 57ª Legislatura) e do Senado Federal, cruzado com as Transferências Especiais coletadas (2024–2026).</p>
+        </div>
+
+        <div class="kpi-grid" id="kpi-bancada"></div>
+
+        <div class="card notice-soft" id="card-cobertura-partidos"></div>
+
+        <div class="filters-bar">
+          <label>
+            Partido
+            <select id="bancada-partido">
+              <option value="">Todos os partidos</option>
+            </select>
+          </label>
+          <label>
+            Cargo
+            <select id="bancada-cargo">
+              <option value="">Todos (Deputados, Senadores e Bancada)</option>
+              <option value="Deputado">Somente Deputados(as) Federais</option>
+              <option value="Senador">Somente Senadores(as)</option>
+              <option value="Bancada">Emendas Conjuntas (Bancada RP7)</option>
+            </select>
+          </label>
+          <label>
+            Recorte de Emendas
+            <select id="bancada-emendas">
+              <option value="todos">Todos os parlamentares (57ª Legislatura)</option>
+              <option value="com_emendas">Com emendas no recorte</option>
+              <option value="em_exercicio">Apenas em exercício hoje (oculta licenciados c/ emendas)</option>
+            </select>
+          </label>
+          <label class="grow">
+            Buscar parlamentar
+            <input type="search" id="bancada-busca" placeholder="Nome do deputado(a) ou senador(a)..." />
+          </label>
+        </div>
+
+        <div class="card">
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Parlamentar</th>
+                  <th>Partido / UF</th>
+                  <th>Cargo &amp; Exercício</th>
+                  <th>Emendas no Recorte</th>
+                  <th>Previsto / Empenhado</th>
+                  <th class="audit-only">Contato &amp; Perfil Oficial</th>
+                  <th>Ação</th>
+                </tr>
+              </thead>
+              <tbody id="tabela-bancada"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABA 3: RASTRO E FORNECEDORES -->
+      <section class="panel" id="tab-detalhe" role="tabpanel">
+        <div class="panel-head">
+          <h2>Rastro da Emenda, Documentos &amp; Fornecedores (CNPJ)</h2>
+          <p>Inspecione etapa por etapa de cada repasse: origem parlamentar, estágio do empenho, conta bancária, documentos oficiais e CNPJs envolvidos.</p>
+        </div>
+
+        <div class="filters-bar">
+          <label class="grow">
+            Selecionar Emenda / Repasse
+            <select id="seletor-repasse"></select>
+          </label>
+        </div>
+
+        <div class="card" id="card-trilha"></div>
+        <div class="card" id="card-lacunas-repasse"></div>
+        <div class="card" id="card-documentos"></div>
+
+        <div class="card">
+          <h3>Executores Públicos e Fornecedores Privados Identificados (CNPJ)</h3>
+          <p class="muted">Os pagamentos na ponta são executados pelo município/órgão executor com o recurso recebido — não são transferências diretas do parlamentar ao fornecedor.</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Beneficiário / Executor</th>
+                  <th>Identificação CNPJ / Ramo (RFB)</th>
+                  <th>Valor</th>
+                  <th>Contrato PNCP</th>
+                  <th class="audit-only">Proveniência</th>
+                </tr>
+              </thead>
+              <tbody id="tabela-pagamentos"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABA 4: LACUNAS DE EMPENHO & LAI -->
+      <section class="panel" id="tab-lai" role="tabpanel">
+        <div class="panel-head">
+          <h2>Lacunas de Empenho, Rastreabilidade &amp; Minutas LAI</h2>
+          <p>Veja exatamente em qual etapa do ciclo orçamentário a informação pública se interrompe, entenda <strong>por que isso importa</strong> e copie minutas prontas de pedido via Lei nº 12.527/2011.</p>
+        </div>
+
+        <div class="card" id="funil-empenho"></div>
+
+        <div class="card notice-soft" style="padding:12px 16px;">
+          <strong>Escala de Criticidade (Visão Cidadã vs. Auditoria Profunda):</strong>
+          <span class="badge badge-crit" style="margin-left:6px;">CRÍTICA</span> Falta empenho SIAFI ou conta bancária exclusiva ·
+          <span class="badge badge-warn" style="margin-left:4px;">ATENÇÃO</span> Falta fornecedor privado ou vínculo de contrato ·
+          <span class="badge badge-info" style="margin-left:4px;">BAIXA / TÉCNICA</span> Execução inicial em andamento ou enriquecimento cadastral interno (visível no <strong>Modo Auditoria</strong> ou ao filtrar por <em>Informativa</em>).
+        </div>
+
+        <div class="filters-bar">
+          <label>
+            Criticidade
+            <select id="filtro-criticidade-lacuna">
+              <option value="">Todas as criticidades</option>
+              <option value="lacuna_critica">Crítica (sem empenho ou sem conta exclusiva)</option>
+              <option value="atencao">Atenção (sem fornecedor final / PNCP)</option>
+              <option value="info">Informativa (empenho sem execução / RFB)</option>
+            </select>
+          </label>
+          <label>
+            Tipo de Lacuna
+            <select id="filtro-tipo-lacuna">
+              <option value="">Todos os tipos</option>
+              <option value="SEM_EMPENHO_SIAFI">Sem Empenho SIAFI gerado</option>
+              <option value="EMPENHO_SEM_EXECUCAO_DECLARADA">Empenhado sem execução declarada</option>
+              <option value="SEM_FORNECEDOR_FINAL_PUBLICADO">Sem fornecedor privado listado</option>
+              <option value="SEM_CONTRATO_PNCP">Sem contrato localizado no PNCP</option>
+              <option value="SEM_CONTA_EXCLUSIVA">Sem conta bancária exclusiva</option>
+              <option value="CNPJ_SEM_ENRIQUECIMENTO_RFB">CNPJ pendente de consulta RFB</option>
+            </select>
+          </label>
+          <label class="grow">
+            Filtrar lacunas por parlamentar, partido, município ou emenda
+            <input type="search" id="filtro-busca-lacuna" placeholder="Ex.: Jilmar Tatto, PL, PT, Osasco, Barretos, 2025..." />
+          </label>
+        </div>
+
+        <div id="lista-lacunas" class="stack"></div>
+      </section>
+
+      <!-- ABA 5: SECRETARIAS MUNICIPAIS (TCE-SP), PNCP & CRUZAMENTOS -->
+      <section class="panel" id="tab-secretarias" role="tabpanel">
+        <div class="panel-head">
+          <h2>Secretarias (TCE-SP), Contratos PNCP &amp; Cruzamentos do Agente 2</h2>
+          <p>Acompanhe os <strong>cruzamentos automáticos</strong> executados pelo Agente 2 em toda atualização (CGU × PNCP × TCE-SP × Receita Federal/QSA), os contratos coletados do <strong>PNCP</strong> e as despesas por órgão/secretaria do <strong>TCE-SP</strong>.</p>
+        </div>
+
+        <div class="card" id="card-cruzamentos-agente2"></div>
+
+        <div class="card notice-soft">
+          <strong>Sobre cobertura e limitações técnicas das APIs locais:</strong> A API aberta do <strong>TCE-SP</strong> cobre 644 municípios paulistas (a Capital usa a <em>API-SOF / APILIB</em> com OAuth2). Já a API pública do <strong>PNCP</strong> pagina contratos por município/data sem filtro direto por CNPJ do fornecedor (e aplica limite de taxa <code>HTTP 429</code> em consultas seguidas) — por isso o sistema sempre diferencia <strong>não consta na fonte</strong> de <strong>limitação/erro técnico de API</strong>.
+        </div>
+
+        <div class="filters-bar">
+          <label>
+            Município SP (TCE-SP / PNCP)
+            <select id="filtro-sec-mun">
+              <option value="">Todos os municípios coletados</option>
+            </select>
+          </label>
+        </div>
+
+        <div id="lista-secretarias" class="stack"></div>
+      </section>
+
+      <!-- ABA 6: GLOSSÁRIO, ANOS & VÍDEO EXPLICATIVO -->
+      <section class="panel" id="tab-glossario" role="tabpanel">
+        <div class="panel-head">
+          <h2>Como Funcionam os Anos, Vídeo Explicativo &amp; Glossário</h2>
+          <p>Entenda a diferença entre <strong>Ano da Emenda</strong>, <strong>Data do Empenho</strong>, <strong>Execução (Restos a Pagar)</strong> e <strong>Ano Corrente</strong> — assista ao vídeo narrado com voz feminina e legendas ou consulte o glossário abaixo.</p>
+        </div>
+
+        <!-- PLAYER DE VÍDEO ANIMADO COM VOZ FEMININA PT-BR E LEGENDAS -->
+        <div class="card video-card" id="card-video-explicativo">
+          <div class="card-header-row">
+            <div>
+              <h3>Vídeo Explicativo Narrado (Voz Feminina PT-BR + Legendas)</h3>
+              <p class="muted" style="margin:2px 0 0;">Apresentação animada de ~1 min 40 s sobre Ano Corrente, Empenhos entre anos, Lacunas e pedidos LAI.</p>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+              <button type="button" class="btn-secondary" id="btn-baixar-srt">Baixar legendas (.srt)</button>
+            </div>
+          </div>
+
+          <div class="video-stage" id="video-stage" role="region" aria-label="Player de vídeo explicativo">
+            <div class="video-scene-badge" id="video-scene-badge">Cena 1 de 5 · Abertura</div>
+            <div class="video-visual" id="video-visual"></div>
+            <div class="video-caption" id="video-caption">Clique em "Assistir com Voz Feminina" para iniciar a apresentação narrada e legendada.</div>
+            <div class="video-progress-wrap">
+              <div class="video-progress-bar" id="video-progress-bar"></div>
+            </div>
+          </div>
+
+          <div class="video-controls">
+            <button type="button" class="btn-primary" id="btn-video-play">▶ Assistir com Voz Feminina</button>
+            <button type="button" class="btn-secondary" id="btn-video-pause">⏸ Pausar</button>
+            <button type="button" class="btn-secondary" id="btn-video-restart">↺ Reiniciar</button>
+            <label class="video-ctrl-lbl">
+              Cena
+              <select id="video-cena-select">
+                <option value="0">1. Abertura</option>
+                <option value="1">2. Ano Corrente vs. Exercícios</option>
+                <option value="2">3. Emenda 2025 executada em 2026</option>
+                <option value="3">4. As 4 etapas e Lacunas</option>
+                <option value="4">5. Como cobrar via LAI</option>
+              </select>
+            </label>
+            <label class="video-ctrl-lbl">
+              Voz feminina (PT-BR)
+              <select id="video-voz-select">
+                <option value="">Padrão feminina PT-BR do navegador</option>
+              </select>
+            </label>
+            <label class="video-ctrl-lbl">
+              Velocidade
+              <select id="video-velocidade">
+                <option value="0.9">0.9x</option>
+                <option value="1.0" selected>1.0x</option>
+                <option value="1.15">1.15x</option>
+              </select>
+            </label>
+            <label class="video-chk">
+              <input type="checkbox" id="video-toggle-legenda" checked /> Legendas (PT-BR)
+            </label>
+          </div>
+          <p class="muted" id="video-voice-status" style="margin:8px 0 0;"></p>
+        </div>
+
+        <!-- GUIA VISUAL: COMO FUNCIONAM OS ANOS NO ORÇAMENTO -->
+        <div class="card" id="card-guia-anos">
+          <h3>Como funcionam os Anos no Orçamento? (Por que uma emenda de 2025 roda em 2026?)</h3>
+          <p class="muted">É muito comum ver uma <strong>emenda de 2025</strong> com <strong>relatório de gestão ou execução em 2026</strong>. Isso não significa erro nos dados — faz parte do ciclo plurianual do orçamento público:</p>
+          <div class="trilha-grid">
+            <div class="trilha-step">
+              <strong>1. Ano da Emenda (LOA)</strong>
+              <span class="badge badge-info">Ex.: 2024 ou 2025</span>
+              <p class="muted">É o orçamento anual em que o deputado/senador indicou a verba para o município.</p>
+            </div>
+            <div class="trilha-step">
+              <strong>2. Data do Empenho (SIAFI)</strong>
+              <span class="badge badge-ok">Ex.: Set/2025 ou 2026</span>
+              <p class="muted">Momento em que a União reserva formalmente o valor. Se houver impedimento técnico, pode demorar meses ou só destravar depois.</p>
+            </div>
+            <div class="trilha-step">
+              <strong>3. Execução / Restos a Pagar</strong>
+              <span class="badge badge-warn">Ex.: 2026</span>
+              <p class="muted">Obras, licitações e relatórios de gestão frequentemente avançam para o ano seguinte via <em>Restos a Pagar</em> (ex.: emenda de 2025 de Itaquera com relatório parcial em jun/2026).</p>
+            </div>
+            <div class="trilha-step">
+              <strong>4. Ano Corrente (2026)</strong>
+              <span class="badge badge-audit">Hoje: 2026</span>
+              <p class="muted">É a data da fotografia atual dos dados coletados nas APIs oficiais. Por isso a base mostra exercícios 2024–2026 lado a lado.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="filters-bar">
+          <label class="grow">
+            Buscar no glossário
+            <input type="search" id="filtro-glossario" placeholder="Ex.: Empenho, Liquidação, Restos a Pagar, Emenda Pix, PNCP, TCE-SP, LAI..." />
+          </label>
+        </div>
+
+        <div id="lista-glossario" class="glossary-grid"></div>
+
+        <div class="card" style="margin-top:18px;">
+          <h3>Arquitetura dos 5 Agentes &amp; Regras de Segurança</h3>
+          <div class="agents-grid">
+            <div class="agent-box"><strong>1. Busca:</strong> Coleta APIs oficiais (Câmara, Senado, Transferegov, TCE-SP, IBGE, BrasilAPI) gravando arquivos imutáveis com SHA-256.</div>
+            <div class="agent-box"><strong>2. Indexação:</strong> Extrai documentos não-estruturados exigindo citação literal conferida por código determinístico.</div>
+            <div class="agent-box"><strong>3. Código:</strong> Mantém conectores sem dependências externas e roda testes de CNPJ, LGPD e regressão.</div>
+            <div class="agent-box"><strong>4. Lacunas &amp; LAI:</strong> Mapeia lacunas de empenho e fornecedores e prepara minutas LAI pendentes de revisão humana.</div>
+            <div class="agent-box"><strong>5. Publicação:</strong> Compila este portal estático offline-first exigindo fonte oficial em 100% dos registros.</div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="dados_radar.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

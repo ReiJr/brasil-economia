@@ -11,6 +11,8 @@ venv/
 # Dados brutos baixados das APIs (100% recriáveis pelos scripts dados/coletar_*.py)
 # Os painéis auditados e prontos para uso permanecem versionados em dados/processed/
 dados/raw/
+transparencia/dados/raw/
+.env
 
 # Pacotes zip redundantes já descompactados no repositório
 estudos/02_analise_avancada_gpu/resultados_colab/resultados_colab_gpu.zip

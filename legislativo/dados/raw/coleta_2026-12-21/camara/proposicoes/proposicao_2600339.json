@@ -1,0 +1,41 @@
+{
+  "proposicao": {
+    "id": 2600339,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2600339",
+    "siglaTipo": "REC",
+    "codTipo": 373,
+    "numero": 1,
+    "ano": 2026,
+    "ementa": "Recurso contra parecer terminativo ao Projeto de Lei nº 2812, de 2022, que revoga a Lei nº 12.318, de 26 de agosto de 2010 (Lei de Alienação Parental).",
+    "dataApresentacao": "2026-02-03T09:49",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+    "statusProposicao": {
+      "dataHora": "2026-11-11T13:55",
+      "sequencia": 18,
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriUltimoRelator": null,
+      "regime": ".",
+      "descricaoTramitacao": "Acessórios",
+      "codTipoTramitacao": "1245",
+      "descricaoSituacao": null,
+      "codSituacao": null,
+      "despacho": "A matéria segue a tramitação inicialmente prevista.",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2600339/autores",
+    "descricaoTipo": "Recurso contra apreciação conclusiva de comissão (Art. 58, § 1º c/c art. 132, § 2º, RICD)",
+    "ementaDetalhada": null,
+    "keywords": null,
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3077620",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": []
+}

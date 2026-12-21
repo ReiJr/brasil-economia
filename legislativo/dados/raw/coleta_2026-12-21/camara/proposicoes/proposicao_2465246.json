@@ -1,0 +1,43 @@
+{
+  "proposicao": {
+    "id": 2465246,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2465246",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 2829,
+    "ano": 2024,
+    "ementa": "Denomina “Viaduto Severo Eulálio Filho” o viaduto localizado na BR-343, na Ladeira do Uruguai, Zona Leste do Município de Teresina, Estado do Piauí.",
+    "dataApresentacao": "2024-10-29T20:47",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2016",
+    "statusProposicao": {
+      "dataHora": "2026-12-08T17:34",
+      "sequencia": 77,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/74856",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Apresentação de Proposição",
+      "codTipoTramitacao": "100",
+      "descricaoSituacao": "Transformado em Norma Jurídica",
+      "codSituacao": 1140,
+      "despacho": "Remessa do Ofício nº 902/2026/PS-GSE ao Senado Federal, informando restituição de autógrafo sancionado.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3212057",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2465246/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Denominação, viaduto, rodovia, Teresina (PI), Piauí, engenheiro, Auditor fiscal, homenagem póstuma, logradouro público.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2533154",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Homenagens e Datas Comemorativas"
+  ]
+}

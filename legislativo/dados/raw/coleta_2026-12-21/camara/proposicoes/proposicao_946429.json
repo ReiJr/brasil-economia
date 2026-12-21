@@ -1,0 +1,43 @@
+{
+  "proposicao": {
+    "id": 946429,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/946429",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 294,
+    "ano": 2015,
+    "ementa": "Altera as Leis nos 8.212 e 8.213, ambas de 24 de julho de 1991, que dispõem sobre os Planos de Custeio e de Benefícios da Previdência Social, para incluir o ministro de confissão religiosa de matriz africana como segurado individual.",
+    "dataApresentacao": "2015-02-10T18:05",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2014",
+    "statusProposicao": {
+      "dataHora": "2026-12-16T12:00",
+      "sequencia": 116,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/73701",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Desapensação",
+      "codTipoTramitacao": "104",
+      "descricaoSituacao": "Aguardando Envio ao Senado Federal",
+      "codSituacao": 1293,
+      "despacho": "Desapensação dos Projetos de Lei nºs 333, de 2015, e 4.046, de 2025, apensados, em face da aprovação, em Plenário, da Subemenda Substitutiva ao Projeto de Lei nº 294, de 2015, adotada pela relatora da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família. (Sessão Deliberativa Extraordinária Semipresencial de 16/12/2026 - 12:00 - 212ª Sessão)",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/946429/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Alteração, Lei Orgânica da Seguridade Social, Lei de Benefícios da Previdência Social, inclusão, contribuinte individual, ministro de confissão religiosa, religião afro-brasileira.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1299646",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Previdência e Assistência Social"
+  ]
+}

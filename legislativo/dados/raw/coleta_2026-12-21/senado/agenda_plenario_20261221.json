@@ -1,0 +1,123 @@
+{
+  "AgendaPlenario": {
+    "noNamespaceSchemaLocation": "https://legis.senado.leg.br/dadosabertos/dados/AgendaPlenariov2.xsd",
+    "Metadados": {
+      "Versao": "21/12/2026 01:07:04",
+      "VersaoServico": "2",
+      "DataVersaoServico": "2019-10-15",
+      "DescricaoDataSet": "Retorna a Agenda do mês nos Plenários do Senado Federal e Congresso Nacional (a partir da data informada até o fim do mês."
+    },
+    "Sessoes": {
+      "Sessao": [
+        {
+          "DiaUtil": "21",
+          "Data": "2026-12-21",
+          "DiaSemana": "segunda-feira",
+          "Mes": "Dezembro",
+          "Horario": "14 horas ",
+          "Hora": "14:00",
+          "TipoSessao": "SESSÃO NÃO DELIBERATIVA ",
+          "LocalSessao": "Plenário do Senado Federal",
+          "CodigoSessao": "594198",
+          "Casa": "SF",
+          "SessaoLegislativa": "4",
+          "Legislatura": "57",
+          "CodigoSituacaoSessao": "30",
+          "SituacaoSessao": "Agendada",
+          "Realizada": {
+            "Status": "Não"
+          },
+          "PautaConfirmada": "Não",
+          "TipoPresenca": "S",
+          "DescricaoTipoPresenca": "Semipresencial",
+          "Oradores": {
+            "TipoOrador": [
+              {
+                "DescricaoTipoOrador": "Oradores Inscritos",
+                "CodigoTipoOrador": "13",
+                "OradorSessao": {
+                  "Orador": [
+                    {
+                      "Ordem": "1",
+                      "Parlamentar": "Senador Paulo Paim",
+                      "IndicadorCancelado": "N"
+                    },
+                    {
+                      "Ordem": "2",
+                      "Parlamentar": "Senador Eduardo Girão",
+                      "IndicadorCancelado": "N"
+                    },
+                    {
+                      "Ordem": "3",
+                      "Parlamentar": "Senador Humberto Costa",
+                      "IndicadorCancelado": "N"
+                    },
+                    {
+                      "Ordem": "4",
+                      "Parlamentar": "Senadora Leany Lemos",
+                      "IndicadorCancelado": "N"
+                    },
+                    {
+                      "Ordem": "5",
+                      "Parlamentar": "Senador Jorge Seif",
+                      "IndicadorCancelado": "N"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "DiaUtil": "22",
+          "Data": "2026-12-22",
+          "DiaSemana": "terça-feira",
+          "Mes": "Dezembro",
+          "Horario": "14 horas ",
+          "Hora": "14:00",
+          "TipoSessao": "SESSÃO DELIBERATIVA ORDINÁRIA ",
+          "LocalSessao": "Plenário do Senado Federal",
+          "CodigoSessao": "594199",
+          "Casa": "SF",
+          "SessaoLegislativa": "4",
+          "Legislatura": "57",
+          "CodigoSituacaoSessao": "30",
+          "SituacaoSessao": "Agendada",
+          "Realizada": {
+            "Status": "Não"
+          },
+          "PautaConfirmada": "Não",
+          "TipoPresenca": "S",
+          "DescricaoTipoPresenca": "Semipresencial",
+          "Oradores": {
+            "TipoOrador": [
+              {
+                "DescricaoTipoOrador": "Oradores Inscritos",
+                "CodigoTipoOrador": "13",
+                "OradorSessao": {
+                  "Orador": [
+                    {
+                      "Ordem": "1",
+                      "Parlamentar": "Senador Eduardo Girão",
+                      "IndicadorCancelado": "N"
+                    },
+                    {
+                      "Ordem": "2",
+                      "Parlamentar": "Senadora Leany Lemos",
+                      "IndicadorCancelado": "N"
+                    },
+                    {
+                      "Ordem": "3",
+                      "Parlamentar": "Senador Humberto Costa",
+                      "IndicadorCancelado": "N"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

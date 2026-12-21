@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b4f3a" />
+  <title>Boletins &amp; Explicadores — Movimento Brasil Conhece (MBC)</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icon.svg" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <link rel="stylesheet" href="../mbc-shell.css" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header class="hero" style="padding:36px 0 42px">
+    <div class="container">
+      <div class="hero-eyebrow">
+        <span class="hero-dot" aria-hidden="true"></span>
+        <span>Agente Escritor Auditável · 3 Pilares Conectados · Zero Acusação</span>
+      </div>
+      <h1>Boletins MBC: Economia, Emendas e Congresso juntos</h1>
+      <p class="hero-lead" style="margin-bottom:0">
+        Sínteses cidadãs construídas exclusivamente a partir de <strong>dossiês determinísticos</strong> com hashes <code>SHA-256</code>, apresentando sempre os dois lados do debate econômico e separando estritamente fatos oficiais de opiniões.
+      </p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="notice-box" style="margin-bottom:22px" id="boletins-meta-aviso">
+          <strong>Protocolo Editorial MBC:</strong> cada boletim passa por gate automático contra acusações, falsa causalidade entre votos e emendas, viés unilateral e vazamento LGPD. Rascunhos gerados por IA exigem aprovação humana antes da publicação.
+        </div>
+
+        <div id="lista-boletins-completos" style="display:flex;flex-direction:column;gap:22px"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-meta" style="margin-top:0;padding-top:0;border-top:0">
+        <span id="boletins-footer-meta">Movimento Brasil Conhece (MBC) · Boletins Cross-Pilar</span>
+        <a href="../index.html">← Voltar à Home do Portal MBC</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../dados_portal.js"></script>
+  <script src="../mbc-shell.js" data-mbc-module="boletins" data-mbc-root="../"></script>
+  <script src="boletins.js"></script>
+</body>
+</html>

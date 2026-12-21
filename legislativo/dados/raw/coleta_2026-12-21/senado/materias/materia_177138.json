@@ -1,0 +1,158 @@
+{
+  "DetalheMateria": {
+    "noNamespaceSchemaLocation": "https://legis.senado.leg.br/dadosabertos/dados/DetalheMateriav7.xsd",
+    "Metadados": {
+      "Versao": "21/12/2026 00:33:38",
+      "VersaoServico": "7",
+      "DataVersaoServico": "2021-09-14",
+      "DescricaoDataSet": "Detalhes da matéria.",
+      "Descontinuacao": {
+        "DataDepreciacao": "2025-03-18",
+        "DataDesativacaoCompleta": "2026-02-01",
+        "UrlServicoSubstituto": "https://legis.senado.leg.br/dadosabertos/processo/{idProcesso}"
+      }
+    },
+    "Materia": {
+      "IdentificacaoMateria": {
+        "CodigoMateria": "177138",
+        "SiglaCasaIdentificacaoMateria": "SF",
+        "SiglaSubtipoMateria": "PLP",
+        "DescricaoSubtipoMateria": "Projeto de Lei Complementar",
+        "NumeroMateria": "00321",
+        "AnoMateria": "2026",
+        "DescricaoObjetivoProcesso": "Revisora",
+        "DescricaoIdentificacaoMateria": "PLP 321/2026",
+        "IndicadorTramitando": "Não",
+        "IdentificacaoProcesso": "9162804"
+      },
+      "DadosBasicosMateria": {
+        "EmentaMateria": "Dispõe sobre o tratamento tributário das receitas de empresas decorrentes de Parcerias para o Desenvolvimento Produtivo (PDP) no âmbito do Sistema Único de Saúde e dos recursos de fomento cultural; altera a Lei Complementar n° 214, de 16 de janeiro de 2025, para modificar o regime aplicável ao transporte aéreo brasileiro e ao crédito presumido de Imposto sobre Bens e Serviços (IBS) e Contribuição Social sobre Bens e Serviços (CBS) nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento dos tributos no fornecimento de resíduos sólidos e de serviços por eles realizados; dispõe sobre a CBS nas operações das entidades beneficiárias da Copa do Mundo Feminina FIFA 2027; exclui incentivos à cultura e ao esporte da redução prevista no art. 4º da Lei Complementar nº 224, de 26 de dezembro de 2025; e dá outras providências.",
+        "IndexacaoMateria": " CRIAÇÃO ,  LEI COMPLEMENTAR ,  TRIBUTAÇÃO ,  BENEFICIO FISCAL ,  RECEITA ,  EMPRESA ,  PARCERIA ,  SISTEMA UNICO DE SAUDE (SUS) ,  PRODUÇÃO ,  TECNOLOGIA ,  INOVAÇÃO ,  PRODUTO ,  ESTRATEGIA ,  SAUDE ,  RECURSOS ,  FOMENTO ,  CULTURA ,  NORMAS ,  Contribuição Social sobre Bens e Serviços (CBS) ,  CORRELAÇÃO ,  CAMPEONATO MUNDIAL ,  FUTEBOL ,  MULHER ,  ESPORTE FEMININO ,  FEDERAÇÃO INTERNACIONAL DE FUTEBOL ASSOCIATION (FIFA) ,  ENTIDADE ,  BENEFICIARIO . ALTERAÇÃO ,  LEI COMPLEMENTAR ,  REFORMA TRIBUTARIA ,  NORMAS ,  REGIME ESPECIAL ,  TRANSPORTE AEREO ,  CREDITO PRESUMIDO ,  Imposto sobre Bens e Serviços (IBS) ,  Contribuição Social sobre Bens e Serviços (CBS) ,  CRIAÇÃO ,  REQUISITOS ,  TRIBUTAÇÃO ,  INCENTIVO FISCAL ,  SERVIÇO ,  COLETA ,  TRANSPORTE ,  RESIDUOS SOLIDOS ,  RECICLAGEM . ALTERAÇÃO ,  LEI FEDERAL ,  AUTORIZAÇÃO ,  EXECUTIVO ,  ANTECIPAÇÃO ,  EXERCICIO FINANCEIRO ,  RECURSOS FINANCEIROS ,  Fundo Social (FS) ,  DESTINAÇÃO ,  EDUCAÇÃO ,  SAUDE ,  VALOR ,  EXCEÇÃO ,  DESPESA PUBLICA .",
+        "Autor": "Câmara dos Deputados",
+        "CasaIniciadoraNoLegislativo": "CD",
+        "IndicadorComplementar": "Sim",
+        "DataApresentacao": "2026-12-16",
+        "NaturezaMateria": {
+          "CodigoNatureza": "11",
+          "NomeNatureza": "NORMA_GERAL",
+          "DescricaoNatureza": "Norma Geral"
+        }
+      },
+      "Classificacoes": {
+        "Classificacao": [
+          {
+            "CodigoClasse": "33804955",
+            "DescricaoClasse": "Desoneração Fiscal",
+            "DescricaoClasseHierarquica": "Economia e Desenvolvimento / Tributos / Desoneração Fiscal"
+          },
+          {
+            "CodigoClasse": "33808987",
+            "DescricaoClasse": "Cultura",
+            "DescricaoClasseHierarquica": "Política Social / Cultura"
+          },
+          {
+            "CodigoClasse": "33809017",
+            "DescricaoClasse": "Desporto e Lazer",
+            "DescricaoClasseHierarquica": "Política Social / Desporto e Lazer"
+          },
+          {
+            "CodigoClasse": "33809168",
+            "DescricaoClasse": "Saúde Pública",
+            "DescricaoClasseHierarquica": "Política Social / Saúde / Saúde Pública"
+          }
+        ]
+      },
+      "OrigemMateria": {
+        "SiglaCasaOrigem": "CD"
+      },
+      "OutrosNumerosDaMateria": {
+        "OutroNumeroDaMateria": [
+          {
+            "IdentificacaoMateria": {
+              "SiglaCasaIdentificacaoMateria": "CD",
+              "SiglaSubtipoMateria": "PLP",
+              "NumeroMateria": "00321",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Sim"
+            },
+            "DescricaoTipoNumeracao": "OutroNúmero"
+          }
+        ]
+      },
+      "MateriasRelacionadas": {
+        "MateriaRelacionada": [
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "177141",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "952",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          }
+        ]
+      },
+      "DecisaoEDestino": {
+        "Decisao": {
+          "Data": "2026-12-16",
+          "Sigla": "APROVADA_NO_PLENARIO",
+          "Descricao": "Aprovada pelo Plenário"
+        },
+        "Destino": {
+          "Sigla": "SANCAO",
+          "Descricao": "À sanção"
+        }
+      },
+      "OutrasInformacoes": {
+        "Servico": [
+          {
+            "NomeServico": "AtualizacaoMateria",
+            "DescricaoServico": "Mostra as atualizações mais recentes da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/atualizacoes/177138"
+          },
+          {
+            "NomeServico": "AutoriaMateria",
+            "DescricaoServico": "Lista o(s) autor(es) da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/autoria/177138"
+          },
+          {
+            "NomeServico": "EmendaMateria",
+            "DescricaoServico": "Emendas da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/emendas/177138"
+          },
+          {
+            "NomeServico": "MovimentacaoMateria",
+            "DescricaoServico": "Informes legislativos, movimentações, despachos, prazos, ordens do dia em que constou, etc.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/movimentacoes/177138"
+          },
+          {
+            "NomeServico": "RelatoriaMateria",
+            "DescricaoServico": "Relatoria atual e relatorias encerradas (histórico) da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/relatorias/177138"
+          },
+          {
+            "NomeServico": "SituacaoAtualMateria",
+            "DescricaoServico": "Traz a situação e a localização atuais de uma ou mais matérias",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/situacaoatual/177138"
+          },
+          {
+            "NomeServico": "TextoMateria",
+            "DescricaoServico": "Textos da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/textos/177138"
+          },
+          {
+            "NomeServico": "VotacaoMateria",
+            "DescricaoServico": "Votações da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/votacoes/177138"
+          },
+          {
+            "NomeServico": "VotacoesComissao",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/votacaoComissao/materia/PLP/321/2026"
+          }
+        ]
+      }
+    }
+  }
+}

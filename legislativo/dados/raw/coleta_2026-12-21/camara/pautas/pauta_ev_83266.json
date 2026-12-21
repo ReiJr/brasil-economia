@@ -1,0 +1,565 @@
+{
+  "dados": [
+    {
+      "ordem": 1,
+      "topico": "Requerimentos de Urgência Art. 155",
+      "regime": "Matéria Sobre a Mesa",
+      "codRegime": 99,
+      "titulo": "REQ 2965/2026",
+      "proposicao_": {
+        "id": 2625853,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2625853",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 2965,
+        "ano": 2026,
+        "ementa": "Requer regime de urgência para apreciação do PL nº 479/2025, que “Define a Pessoa com Transtorno do Déficit de Atenção com Hiperatividade (TDAH).como Pessoa com Deficiência para todos os efeitos legais e dá outras providências”.",
+        "dataApresentacao": "2026-05-19T16:04"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2484087,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2484087",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "479",
+        "ano": "2025",
+        "ementa": "Define a Pessoa com Transtorno do Déficit de Atenção com Hiperatividade (TDAH).como Pessoa com Deficiência para todos os efeitos legais e dá outras providências.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Sessão."
+    },
+    {
+      "ordem": 2,
+      "topico": "Recursos",
+      "regime": "Matéria Sobre a Mesa",
+      "codRegime": 99,
+      "titulo": "REC 1/2026",
+      "proposicao_": {
+        "id": 2600339,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2600339",
+        "siglaTipo": "REC",
+        "codTipo": 373,
+        "numero": 1,
+        "ano": 2026,
+        "ementa": "Recurso contra parecer terminativo ao Projeto de Lei nº 2812, de 2022, que revoga a Lei nº 12.318, de 26 de agosto de 2010 (Lei de Alienação Parental).",
+        "dataApresentacao": "2026-02-03T09:49"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2338753,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2338753",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "2812",
+        "ano": "2022",
+        "ementa": "Revoga a Lei no 12.318, de 26 de agosto de 2010 - Lei de Alienação Parental.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2600339-15/",
+      "situacaoItem": "Matéria sobre a Mesa. Rejeitado o Recurso nº 1/2026 (art. 58, § 1º c/c art. 132, § 2º, RICD). A matéria segue a tramitação inicialmente prevista.  Votação do Requerimento da Dep. Julia Zanatta, que solicita a retirada de pauta deste Projeto de Lei. Rejeitado o Requerimento."
+    },
+    {
+      "ordem": 2,
+      "topico": "Recursos",
+      "regime": "Matéria Sobre a Mesa",
+      "codRegime": 99,
+      "titulo": "REC 1/2026",
+      "proposicao_": {
+        "id": 2600339,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2600339",
+        "siglaTipo": "REC",
+        "codTipo": 373,
+        "numero": 1,
+        "ano": 2026,
+        "ementa": "Recurso contra parecer terminativo ao Projeto de Lei nº 2812, de 2022, que revoga a Lei nº 12.318, de 26 de agosto de 2010 (Lei de Alienação Parental).",
+        "dataApresentacao": "2026-02-03T09:49"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2338753,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2338753",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "2812",
+        "ano": "2022",
+        "ementa": "Revoga a Lei no 12.318, de 26 de agosto de 2010 - Lei de Alienação Parental.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2600339-18/",
+      "situacaoItem": "Matéria sobre a Mesa. Rejeitado o Recurso nº 1/2026 (art. 58, § 1º c/c art. 132, § 2º, RICD). A matéria segue a tramitação inicialmente prevista.  Votação do Requerimento da Dep. Julia Zanatta, que solicita a retirada de pauta deste Projeto de Lei. Rejeitado o Requerimento."
+    },
+    {
+      "ordem": 3,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 215/2015",
+      "proposicao_": {
+        "id": 946034,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/946034",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 215,
+        "ano": 2015,
+        "ementa": "Acrescenta inciso V ao art. 141 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940.",
+        "dataApresentacao": "2015-02-05T14:44"
+      },
+      "relator": {
+        "id": 204379,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204379",
+        "nome": "Acácio Favacho",
+        "siglaPartido": null,
+        "uriPartido": null,
+        "siglaUf": null,
+        "idLegislatura": null,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204379.jpg",
+        "email": "dep.acaciofavacho@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Sessão."
+    },
+    {
+      "ordem": 4,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 79/2020",
+      "proposicao_": {
+        "id": 2596596,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2596596",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 79,
+        "ano": 2020,
+        "ementa": "Altera o Decreto-Lei nº 1.305, de 8 de janeiro de 1974, e as Leis nºs 5.461, de 25 de junho de 1968, 5.989, de 17 de dezembro de 1973, 7.573, de 23 de dezembro de 1986, 8.706, de 14 de setembro de 1993, e 12.462, de 4 de agosto de 2011, além de dar outras providências, para dispor sobre a destinação das contribuições sociais compulsórias das empresas do setor de transporte aéreo e portuário, incluindo aquelas relativas à contratação do trabalhador portuário avulso (TPA).",
+        "dataApresentacao": "2025-12-12T20:42"
+      },
+      "relator": {
+        "id": 160600,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+        "nome": "Arthur Oliveira Maia",
+        "siglaPartido": "UNIÃO",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/38009",
+        "siglaUf": "BA",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/160600.jpg",
+        "email": "dep.arthuroliveiramaia@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Sessão."
+    },
+    {
+      "ordem": 5,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 504/2021",
+      "proposicao_": {
+        "id": 2653032,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2653032",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pela Relatora Dep. Ana Pimentel (PT/MG) pela: • Comissão de Saúde, que conclui pela aprovação do Projeto de Lei nº 504, de 2021, na forma do Substitutivo adotado. • Comissão de Finanças e Tributação, que conclui pela inadequação do Projeto de Lei nº 504/2021, em sua forma originalmente proposta, e pela não implicação orçamentária e financeira da matéria na forma do Substitutivo adotado pela relatora da Comissão de Saúde. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 504, de 2021, na forma do Substitutivo adotado pela relatora da Comissão de Saúde.",
+        "dataApresentacao": "2021-02-19T17:13"
+      },
+      "relator": {
+        "id": 220632,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220632",
+        "nome": "Ana Pimentel",
+        "siglaPartido": "PT",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
+        "siglaUf": "MG",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220632.jpg",
+        "email": "dep.anapimentel@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2270540,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2270540",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "504",
+        "ano": "2021",
+        "ementa": "Cria a Política Nacional de Residência em Área Profissional da Saúde.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2270540-87/",
+      "situacaoItem": "Discussão em turno único. Parecer proferido em Plenário pela Relatora Dep. Ana Pimentel (PT/MG) pela:• Comissão de Saúde, que conclui pela aprovação do Projeto de Lei nº 504, de 2021, na forma do Substitutivo adotado.• Comissão de Finanças e Tributação, que conclui pela inadequação do Projeto de Lei nº 504/2021, em sua forma originalmente proposta, e pela não implicação orçamentária e financeira da matéria na forma do Substitutivo adotado pela relatora da Comissão de Saúde.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 504, de 2021, na forma do Substitutivo adotado pela relatora da Comissão de Saúde. Discutiram a Matéria: os Deputados Kim Kataguiri (MISSÃO/SP) e Hildo Rocha (MDB/MA). Encerrada a discussão.  Votação em turno único. Aprovado o Substitutivo ao Projeto de Lei nº 504, de 2021, adotado pela relatora da Comissão de Saúde. Aprovada a Redação Final assinada pela relatora, Dep. Ana Pimentel (PT-MG). Em consequência, fica prejudicada a proposição inicial. Votação da Redação Final. A matéria vai ao Senado Federal (PL 504-B/2021)."
+    },
+    {
+      "ordem": 5,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 504/2021",
+      "proposicao_": {
+        "id": 2653032,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2653032",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pela Relatora Dep. Ana Pimentel (PT/MG) pela: • Comissão de Saúde, que conclui pela aprovação do Projeto de Lei nº 504, de 2021, na forma do Substitutivo adotado. • Comissão de Finanças e Tributação, que conclui pela inadequação do Projeto de Lei nº 504/2021, em sua forma originalmente proposta, e pela não implicação orçamentária e financeira da matéria na forma do Substitutivo adotado pela relatora da Comissão de Saúde. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 504, de 2021, na forma do Substitutivo adotado pela relatora da Comissão de Saúde.",
+        "dataApresentacao": "2021-02-19T17:13"
+      },
+      "relator": {
+        "id": 220632,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220632",
+        "nome": "Ana Pimentel",
+        "siglaPartido": "PT",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
+        "siglaUf": "MG",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220632.jpg",
+        "email": "dep.anapimentel@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2270540,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2270540",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "504",
+        "ano": "2021",
+        "ementa": "Cria a Política Nacional de Residência em Área Profissional da Saúde.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2270540-88/",
+      "situacaoItem": "Discussão em turno único. Parecer proferido em Plenário pela Relatora Dep. Ana Pimentel (PT/MG) pela:• Comissão de Saúde, que conclui pela aprovação do Projeto de Lei nº 504, de 2021, na forma do Substitutivo adotado.• Comissão de Finanças e Tributação, que conclui pela inadequação do Projeto de Lei nº 504/2021, em sua forma originalmente proposta, e pela não implicação orçamentária e financeira da matéria na forma do Substitutivo adotado pela relatora da Comissão de Saúde.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 504, de 2021, na forma do Substitutivo adotado pela relatora da Comissão de Saúde. Discutiram a Matéria: os Deputados Kim Kataguiri (MISSÃO/SP) e Hildo Rocha (MDB/MA). Encerrada a discussão.  Votação em turno único. Aprovado o Substitutivo ao Projeto de Lei nº 504, de 2021, adotado pela relatora da Comissão de Saúde. Aprovada a Redação Final assinada pela relatora, Dep. Ana Pimentel (PT-MG). Em consequência, fica prejudicada a proposição inicial. Votação da Redação Final. A matéria vai ao Senado Federal (PL 504-B/2021)."
+    },
+    {
+      "ordem": 6,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 636/2023",
+      "proposicao_": {
+        "id": 2349176,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2349176",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 636,
+        "ano": 2023,
+        "ementa": "Altera a Lei n. 12.340, de 1° de Dezembro de 2010, para dar maior efetividade ao Plano de Contingência de Proteção e Defesa Civil.   NOVA EMENTA: Altera a Lei nº 12.340, de 1º de dezembro de 2010, para dar mais efetividade ao Plano de Contingência de Proteção e Defesa Civil.",
+        "dataApresentacao": "2023-02-23T16:52"
+      },
+      "relator": {
+        "id": 220578,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220578",
+        "nome": "Josenildo",
+        "siglaPartido": "PDT",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36786",
+        "siglaUf": "AP",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220578.jpg",
+        "email": "dep.josenildo@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Sessão."
+    },
+    {
+      "ordem": 7,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 2475/2025",
+      "proposicao_": {
+        "id": 2653035,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2653035",
+        "siglaTipo": "PEP",
+        "codTipo": 442,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer às Emendas de Plenário proferido pelo Relator Dep. Delegado Matheus Laiola (UNIÃO/PR) pela: • Comissão de Meio Ambiente e Desenvolvimento Sustentável, que conclui pela aprovação parcial da Emenda de Plenário nº 2, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Constituição e Justiça e de Cidadania, e pela rejeição da Emenda de Plenário nº 1. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa; e, no mérito, pela aprovação parcial da Emenda de Plenário nº 2, na forma da Subemenda Substitutiva adotada, e pela rejeição da Emenda de Plenário nº 1.",
+        "dataApresentacao": "2025-05-22T15:13"
+      },
+      "relator": {
+        "id": 220701,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220701",
+        "nome": "Delegado Matheus Laiola",
+        "siglaPartido": "UNIÃO",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/38009",
+        "siglaUf": "PR",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220701.jpg",
+        "email": "dep.delegadomatheuslaiola@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2515534,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2515534",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "2475",
+        "ano": "2025",
+        "ementa": "Altera a Lei nº 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos), para tornar hediondo o crime de maus-tratos aos animais, quando do evento criminoso resultar a morte do animal.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2515534-66/",
+      "situacaoItem": "Discussão em turno único. Parecer proferido em Plenário pelo Relator Dep. Delegado Matheus Laiola (UNIÃO/PR) pela:• Comissão de Meio Ambiente e Desenvolvimento Sustentável, que conclui pela aprovação do Projeto de Lei nº 2.475, de 2025, e de seus apensados, na forma do Substitutivo adotado pelo relator da Comissão de Constituição e Justiça e de Cidadania.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa da matéria; e, no mérito, pela aprovação do Projeto de Lei nº 2.475, de 2025, e de seus apensados, na forma do Substitutivo adotado. Discutiu a Matéria o Deputado Célio Studart (PSD/CE). Encerrada a discussão.  O Projeto foi emendado. Foram apresentadas as Emendas de Plenário n°s 1 e 2. Parecer às Emendas de Plenário proferido pelo Relator Dep. Delegado Matheus Laiola (UNIÃO/PR) pela:• Comissão de Meio Ambiente e Desenvolvimento Sustentável, que conclui pela aprovação parcial da Emenda de Plenário nº 2, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Constituição e Justiça e de Cidadania, e pela rejeição da Emenda de Plenário nº 1.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa; e, no mérito, pela aprovação parcial da Emenda de Plenário nº 2, na forma da Subemenda Substitutiva adotada, e pela rejeição da Emenda de Plenário nº 1. Votação em turno único. Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 2.475, de 2025, adotada pelo relator da Comissão de Constituição e Justiça e de Cidadania. Em consequência, ficam prejudicados o Substitutivo, a proposição inicial, as apensadas e as emendas apresentadas. Votação da Redação Final. Aprovada a Redação Final assinada pelo relator,  Delegado Matheus Laiola (UNIÃO/PR).  A Matéria vai ao Senado Federal (PL 2.475-A/2025)."
+    },
+    {
+      "ordem": 7,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 2475/2025",
+      "proposicao_": {
+        "id": 2653035,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2653035",
+        "siglaTipo": "PEP",
+        "codTipo": 442,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer às Emendas de Plenário proferido pelo Relator Dep. Delegado Matheus Laiola (UNIÃO/PR) pela: • Comissão de Meio Ambiente e Desenvolvimento Sustentável, que conclui pela aprovação parcial da Emenda de Plenário nº 2, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Constituição e Justiça e de Cidadania, e pela rejeição da Emenda de Plenário nº 1. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa; e, no mérito, pela aprovação parcial da Emenda de Plenário nº 2, na forma da Subemenda Substitutiva adotada, e pela rejeição da Emenda de Plenário nº 1.",
+        "dataApresentacao": "2025-05-22T15:13"
+      },
+      "relator": {
+        "id": 220701,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220701",
+        "nome": "Delegado Matheus Laiola",
+        "siglaPartido": "UNIÃO",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/38009",
+        "siglaUf": "PR",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220701.jpg",
+        "email": "dep.delegadomatheuslaiola@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2515534,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2515534",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "2475",
+        "ano": "2025",
+        "ementa": "Altera a Lei nº 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos), para tornar hediondo o crime de maus-tratos aos animais, quando do evento criminoso resultar a morte do animal.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2515534-69/",
+      "situacaoItem": "Discussão em turno único. Parecer proferido em Plenário pelo Relator Dep. Delegado Matheus Laiola (UNIÃO/PR) pela:• Comissão de Meio Ambiente e Desenvolvimento Sustentável, que conclui pela aprovação do Projeto de Lei nº 2.475, de 2025, e de seus apensados, na forma do Substitutivo adotado pelo relator da Comissão de Constituição e Justiça e de Cidadania.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa da matéria; e, no mérito, pela aprovação do Projeto de Lei nº 2.475, de 2025, e de seus apensados, na forma do Substitutivo adotado. Discutiu a Matéria o Deputado Célio Studart (PSD/CE). Encerrada a discussão.  O Projeto foi emendado. Foram apresentadas as Emendas de Plenário n°s 1 e 2. Parecer às Emendas de Plenário proferido pelo Relator Dep. Delegado Matheus Laiola (UNIÃO/PR) pela:• Comissão de Meio Ambiente e Desenvolvimento Sustentável, que conclui pela aprovação parcial da Emenda de Plenário nº 2, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Constituição e Justiça e de Cidadania, e pela rejeição da Emenda de Plenário nº 1.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa; e, no mérito, pela aprovação parcial da Emenda de Plenário nº 2, na forma da Subemenda Substitutiva adotada, e pela rejeição da Emenda de Plenário nº 1. Votação em turno único. Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 2.475, de 2025, adotada pelo relator da Comissão de Constituição e Justiça e de Cidadania. Em consequência, ficam prejudicados o Substitutivo, a proposição inicial, as apensadas e as emendas apresentadas. Votação da Redação Final. Aprovada a Redação Final assinada pelo relator,  Delegado Matheus Laiola (UNIÃO/PR).  A Matéria vai ao Senado Federal (PL 2.475-A/2025)."
+    },
+    {
+      "ordem": 8,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 724/2003",
+      "proposicao_": {
+        "id": 110593,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/110593",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 724,
+        "ano": 2003,
+        "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que \"Institui o Código de Trânsito Brasileiro\", para dispor sobre circulação de veículos de tração e crimes de trânsito.",
+        "dataApresentacao": "2003-04-09T19:46"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Sessão."
+    },
+    {
+      "ordem": 9,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 151, I \"j\", RICD)",
+      "codRegime": 101,
+      "titulo": "PDL 557/2026",
+      "proposicao_": {
+        "id": 2653006,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2653006",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pelo Relator Dep. Afonso Florence (PT/BA) pela: • Comissão de Meio Ambiente e Desenvolvimento Sustentável, que conclui pela aprovação do PDL nº 557, de 2026. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do PDL nº 557, de 2026.",
+        "dataApresentacao": "2026-05-29T16:11"
+      },
+      "relator": {
+        "id": 160508,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/160508",
+        "nome": "Afonso Florence",
+        "siglaPartido": "PT",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
+        "siglaUf": "BA",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/160508.jpg",
+        "email": "dep.afonsoflorence@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2629310,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629310",
+        "siglaTipo": "PDL",
+        "codTipo": "554",
+        "numero": "557",
+        "ano": "2026",
+        "ementa": "Aprova o texto da Convenção Internacional de Hong Kong para a Reciclagem Segura e Ambientalmente Adequada de Navios de 2009 (HKC), para fins de adesão brasileira ao referido instrumento.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2629310-42/",
+      "situacaoItem": "Discussão em turno único. Parecer proferido em Plenário pelo Relator Dep. Afonso Florence (PT/BA) pela:• Comissão de Meio Ambiente e Desenvolvimento Sustentável, que conclui pela aprovação do PDL nº 557, de 2026.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do PDL nº 557, de 2026. Discutiu a Matéria o Deputado Hildo Rocha (MDB/MA). Encerrada a discussão.  Votação em turno único. Aprovado o Projeto de Decreto Legislativo nº 557, de 2026. Votação da Redação Final. Aprovada a Redação Final assinada pelo relator, Dep. Afonso Florence (PT-BA). A matéria vai ao Senado Federal (PDL 557-B/2026)."
+    },
+    {
+      "ordem": 9,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 151, I \"j\", RICD)",
+      "codRegime": 101,
+      "titulo": "PDL 557/2026",
+      "proposicao_": {
+        "id": 2653006,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2653006",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pelo Relator Dep. Afonso Florence (PT/BA) pela: • Comissão de Meio Ambiente e Desenvolvimento Sustentável, que conclui pela aprovação do PDL nº 557, de 2026. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do PDL nº 557, de 2026.",
+        "dataApresentacao": "2026-05-29T16:11"
+      },
+      "relator": {
+        "id": 160508,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/160508",
+        "nome": "Afonso Florence",
+        "siglaPartido": "PT",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
+        "siglaUf": "BA",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/160508.jpg",
+        "email": "dep.afonsoflorence@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2629310,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629310",
+        "siglaTipo": "PDL",
+        "codTipo": "554",
+        "numero": "557",
+        "ano": "2026",
+        "ementa": "Aprova o texto da Convenção Internacional de Hong Kong para a Reciclagem Segura e Ambientalmente Adequada de Navios de 2009 (HKC), para fins de adesão brasileira ao referido instrumento.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2629310-44/",
+      "situacaoItem": "Discussão em turno único. Parecer proferido em Plenário pelo Relator Dep. Afonso Florence (PT/BA) pela:• Comissão de Meio Ambiente e Desenvolvimento Sustentável, que conclui pela aprovação do PDL nº 557, de 2026.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do PDL nº 557, de 2026. Discutiu a Matéria o Deputado Hildo Rocha (MDB/MA). Encerrada a discussão.  Votação em turno único. Aprovado o Projeto de Decreto Legislativo nº 557, de 2026. Votação da Redação Final. Aprovada a Redação Final assinada pelo relator, Dep. Afonso Florence (PT-BA). A matéria vai ao Senado Federal (PDL 557-B/2026)."
+    },
+    {
+      "ordem": 10,
+      "topico": "Discussão",
+      "regime": "Prioridade (Art. 151, II, RICD)",
+      "codRegime": 20,
+      "titulo": "PL 423/2022",
+      "proposicao_": {
+        "id": 2321628,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2321628",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 423,
+        "ano": 2022,
+        "ementa": "Reconhece o extermínio de ucranianos por meio da fome (Holodomor) como genocídio e institui o quarto sábado de novembro como Dia de Memória às Vítimas do Holodomor.",
+        "dataApresentacao": "2022-05-04T20:20"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Sessão."
+    },
+    {
+      "ordem": 11,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 4754/2024",
+      "proposicao_": {
+        "id": 2476909,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2476909",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 4754,
+        "ano": 2024,
+        "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para prever a perda automática de cargo, função pública ou mandato eletivo em caso de condenação por estupro de vulnerável.",
+        "dataApresentacao": "2024-12-09T14:04"
+      },
+      "relator": {
+        "id": 73441,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/73441",
+        "nome": "Celso Russomanno",
+        "siglaPartido": "REPUBLICANOS",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37908",
+        "siglaUf": "SP",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/73441.jpg",
+        "email": "dep.celsorussomanno@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Sessão."
+    },
+    {
+      "ordem": 12,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 2500/2025",
+      "proposicao_": {
+        "id": 2515664,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2515664",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 2500,
+        "ano": 2025,
+        "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, e a Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para endurecer os requisitos de progressão de regime e livramento condicional de reincidentes em crimes patrimoniais praticados com violência ou grave ameaça à pessoa.",
+        "dataApresentacao": "2025-05-22T20:02"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Sessão."
+    },
+    {
+      "ordem": 13,
+      "topico": "Discussão",
+      "regime": "Ordinário (Art. 151, III, RICD)",
+      "codRegime": 14,
+      "titulo": "PL 464/2026",
+      "proposicao_": {
+        "id": 2602370,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2602370",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 464,
+        "ano": 2026,
+        "ementa": "Altera a Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil) e a Lei  nº 10.741, de 1º de outubro de 2003 (Estatuto da Pessoa Idosa) para dispor sobre a responsabilização por interdição abusiva",
+        "dataApresentacao": "2026-02-11T10:15"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2602370-38/",
+      "situacaoItem": "Discussão em turno único. Encerrada a discussão.  Votação em turno único. Aprovado o Substitutivo ao Projeto de Lei nº 464, de 2026, da Comissão de Defesa dos Direitos da Pessoa Idosa. A matéria vai à Comissão de Constituição e Justiça e de Cidadania, para elaboração da Redação Final. Em consequência, fica prejudicada a proposição inicial."
+    }
+  ],
+  "links": [
+    {
+      "rel": "self",
+      "href": "https://dadosabertos.camara.leg.br/api/v2/eventos/83266/pauta"
+    }
+  ]
+}

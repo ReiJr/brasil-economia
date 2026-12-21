@@ -1,0 +1,112 @@
+{
+  "resumo": {
+    "id": "2485273-69",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2485273-69",
+    "data": "2026-12-16",
+    "dataHoraRegistro": "2026-12-16T22:48:24",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 657, de 2025, adotado pela relatora da Comissão de Educação.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2485273,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2485273",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 657,
+        "ano": 2025,
+        "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial.",
+        "dataApresentacao": "2025-02-25T13:17"
+      }
+    ],
+    "id": "2485273-69",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2485273-69",
+    "data": "2026-12-16",
+    "dataHoraRegistro": "2026-12-16T22:48:24",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+    "idEvento": 85774,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 657, de 2025, adotado pela relatora da Comissão de Educação.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-12-16T22:45:18",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-12-16T22:36:57",
+      "descricao": "Parecer proferido em Plenário pela Relatora Dep. Soraya Santos (PL/RJ) pela:\r\n• Comissão de Educação, que conclui pela aprovação do Projeto de Lei nº 657, de 2025, e do Substitutivo da Comissão de Defesa dos Direitos das Pessoas com Deficiência, na forma do Substitutivo adotado.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 657, de 2025, do Substitutivo da Comissão de Defesa dos Direitos das Pessoas com Deficiência e do Substitutivo adotado pela relatora da Comissão de Educação.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667052"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2667053,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667053",
+        "siglaTipo": "SBT",
+        "codTipo": 255,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Institui a Política Nacional de Educação Especial Inclusiva.",
+        "dataApresentacao": "2026-12-16T22:37"
+      },
+      {
+        "id": 2667014,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667014",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Institui a Política Nacional de Educação Especial Inclusiva.",
+        "dataApresentacao": "2026-12-16T20:41"
+      },
+      {
+        "id": 2666653,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666653",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Institui a Política Nacional de Educação Especial Inclusiva.",
+        "dataApresentacao": "2026-12-16T14:17"
+      },
+      {
+        "id": 2667052,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667052",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pela Relatora Dep. Soraya Santos (PL/RJ) pela: • Comissão de Educação, que conclui pela aprovação do Projeto de Lei nº 657, de 2025, e do Substitutivo da Comissão de Defesa dos Direitos das Pessoas com Deficiência, na forma do Substitutivo adotado. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 657, de 2025, do Substitutivo da Comissão de Defesa dos Direitos das Pessoas com Deficiência e do Substitutivo adotado pela relatora da Comissão de Educação.",
+        "dataApresentacao": "2026-12-16T12:00"
+      },
+      {
+        "id": 2665691,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665691",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Institui a Política Nacional de Educação Especial Inclusiva.",
+        "dataApresentacao": "2026-12-15T17:44"
+      },
+      {
+        "id": 2661366,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661366",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 4604,
+        "ano": 2026,
+        "ementa": "Nos termos do art. 155 do Regimento Interno da Câmara dos Deputados, solicitamos urgência no trâmite do Projeto de Lei nº 657 de 2025, que “Altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial”.",
+        "dataApresentacao": "2026-12-02T16:55"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

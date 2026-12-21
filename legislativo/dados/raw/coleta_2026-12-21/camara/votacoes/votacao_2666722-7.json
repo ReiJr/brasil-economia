@@ -1,0 +1,111 @@
+{
+  "resumo": {
+    "id": "2666722-7",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2666722-7",
+    "data": "2026-12-16",
+    "dataHoraRegistro": "2026-12-17T00:13:16",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+    "proposicaoObjeto": "REQ 4698/2026",
+    "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666722",
+    "descricao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD).",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [
+      {
+        "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2652176",
+        "tituloProposicao": "PL 5808/2026",
+        "descResultado": "Aprovado o requerimento nº 4698/2026, Do Sr. Rodrigo Gambale, que solicita urgência (art. 155) para o PL 5808/2026.",
+        "dataHoraResultado": "2026-12-16T12:00",
+        "descUltimaAberturaVotacao": null,
+        "dataHoraUltimaAberturaVotacao": null,
+        "descUltimaApresentacaoProposicao": null,
+        "dataHoraUltimaApresentacaoProposicao": null,
+        "uriProposicaoCitada": null,
+        "tituloProposicaoCitada": null
+      },
+      {
+        "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2652176",
+        "tituloProposicao": "PL 5808/2026",
+        "descResultado": "Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 4698/2026.",
+        "dataHoraResultado": "2026-12-16T12:00",
+        "descUltimaAberturaVotacao": null,
+        "dataHoraUltimaAberturaVotacao": null,
+        "descUltimaApresentacaoProposicao": null,
+        "dataHoraUltimaApresentacaoProposicao": null,
+        "uriProposicaoCitada": null,
+        "tituloProposicaoCitada": null
+      },
+      {
+        "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2652176",
+        "tituloProposicao": "PL 5808/2026",
+        "descResultado": "Realizar o encaminhamento do PL-5808/2026 à CCJC (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+        "dataHoraResultado": "2026-12-16T12:00",
+        "descUltimaAberturaVotacao": null,
+        "dataHoraUltimaAberturaVotacao": null,
+        "descUltimaApresentacaoProposicao": null,
+        "dataHoraUltimaApresentacaoProposicao": null,
+        "uriProposicaoCitada": null,
+        "tituloProposicaoCitada": null
+      },
+      {
+        "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2652176",
+        "tituloProposicao": "PL 5808/2026",
+        "descResultado": "Realizar o encaminhamento do PL-5808/2026 à CFT (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+        "dataHoraResultado": "2026-12-16T12:00",
+        "descUltimaAberturaVotacao": null,
+        "dataHoraUltimaAberturaVotacao": null,
+        "descUltimaApresentacaoProposicao": null,
+        "dataHoraUltimaApresentacaoProposicao": null,
+        "uriProposicaoCitada": null,
+        "tituloProposicaoCitada": null
+      }
+    ],
+    "proposicoesAfetadas": [
+      {
+        "id": 2652176,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2652176",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 5808,
+        "ano": 2026,
+        "ementa": "Altera o Anexo III da Lei nº 10.356, de 27 de dezembro de 2001, que dispõe sobre o Quadro de Pessoal e o Plano de Carreira do Tribunal de Contas da União e dá outras providências.",
+        "dataApresentacao": "2026-11-10T15:56"
+      }
+    ],
+    "id": "2666722-7",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2666722-7",
+    "data": "2026-12-16",
+    "dataHoraRegistro": "2026-12-17T00:13:16",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+    "idEvento": 85774,
+    "descricao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD).",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": null,
+    "dataHoraUltimaAberturaVotacao": null,
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": null,
+      "descricao": null,
+      "uriProposicaoCitada": null
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2666722,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666722",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 4698,
+        "ano": 2026,
+        "ementa": "Requer regime de urgência na apreciação do PL 5808/2026.",
+        "dataApresentacao": "2026-12-16T15:56"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

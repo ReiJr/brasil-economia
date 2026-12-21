@@ -1,0 +1,43 @@
+{
+  "proposicao": {
+    "id": 110593,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/110593",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 724,
+    "ano": 2003,
+    "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que \"Institui o Código de Trânsito Brasileiro\", para dispor sobre circulação de veículos de tração e crimes de trânsito.",
+    "dataApresentacao": "2003-04-09T19:46",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2016",
+    "statusProposicao": {
+      "dataHora": "2026-12-03T11:00",
+      "sequencia": 124,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/220684",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Desapensação",
+      "codTipoTramitacao": "104",
+      "descricaoSituacao": "Arquivada",
+      "codSituacao": 923,
+      "despacho": "Desapensação do PL nº 8.841, de 2017, apensado, em face da aprovação, em Plenário, da Subemenda Substitutiva ao Projeto de Lei nº 8.841, de 2017,  adotada pelo relator da Comissão de Constituição e Justiça e de Cidadania. (Sessão Deliberativa Extraordinária Semipresencial de 03/12/2026 - 11:00 - 195ª Sessão)",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3209809",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/110593/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "Proibe a circulação de trator nas rodovias federais após as 18 horas; alterando para pena de reclusão a penalidade para o condutor que dirigir sob influência de álcool e aumentando a pena caso ocorra homicídio ou lesão corporal.",
+    "keywords": "Alteração, Código de Trânsito Brasileiro, proibição, circulação, veículo automotor, utilização, trator, rodovia federal, limitação, horário noturno, agravação penal, pena de reclusão, motorista, consumo, bebida alcoólica, agravação penal, homicídio, lesão corporal, vítima, acidente de trânsito, pagamento, multa, suspensão, Carteira Nacional de Habilitação (CNH).",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=124587",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Viação, Transporte e Mobilidade"
+  ]
+}

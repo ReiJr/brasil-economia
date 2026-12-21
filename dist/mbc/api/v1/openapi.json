@@ -1,0 +1,290 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Movimento Brasil Conhece (MBC) — Civic Data API",
+    "version": "1.0.0",
+    "description": "API pública somente-leitura com dados oficiais auditados sobre Economia Brasileira, Emendas Parlamentares e Dia Legislativo Federal. Compatível com Web, Mobile, ChatGPT Actions e clientes MCP."
+  },
+  "servers": [
+    {
+      "url": "https://mbcbr-prod-mcp-api.blueforest-a1d54deb.brazilsouth.azurecontainerapps.io",
+      "description": "Produção — Azure Container Apps (Brazil South)"
+    },
+    {
+      "url": "http://localhost:3333",
+      "description": "Servidor local de desenvolvimento (portal_mbc/mcp/server.mjs --http)"
+    }
+  ],
+  "paths": {
+    "/api/v1/catalog.json": {
+      "get": {
+        "operationId": "getMbcCatalog",
+        "summary": "Catálogo de pilares, protocolos e endpoints do MBC",
+        "responses": {
+          "200": {
+            "description": "Catálogo JSON do MBC"
+          }
+        }
+      }
+    },
+    "/api/v1/resumo.json": {
+      "get": {
+        "operationId": "getMbcResumo",
+        "summary": "KPIs consolidados ao vivo de Economia, Emendas e Congresso",
+        "responses": {
+          "200": {
+            "description": "Resumo consolidado com proveniência"
+          }
+        }
+      }
+    },
+    "/api/v1/buscar": {
+      "get": {
+        "operationId": "buscarMbc",
+        "summary": "Busca cidadã unificada (municípios, parlamentares, partidos, glossário e estudos)",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Termo de busca (ex.: Osasco, Selic, Emenda Pix)"
+          },
+          {
+            "name": "pilar",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "economia",
+                "emendas",
+                "congresso"
+              ]
+            }
+          },
+          {
+            "name": "limite",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "default": 10,
+              "maximum": 50
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Lista de resultados com links diretos"
+          }
+        }
+      }
+    },
+    "/api/v1/emendas/consulta": {
+      "get": {
+        "operationId": "consultarEmendas",
+        "summary": "Consulta determinística de emendas parlamentares com proveniência oficial",
+        "parameters": [
+          {
+            "name": "uf",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Sigla do estado (ex.: SP, MG, DF)"
+          },
+          {
+            "name": "municipio",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Nome ou código IBGE do município"
+          },
+          {
+            "name": "parlamentar",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Nome ou ID do deputado/senador"
+          },
+          {
+            "name": "partido",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Sigla do partido"
+          },
+          {
+            "name": "ano",
+            "in": "query",
+            "schema": {
+              "type": "integer"
+            },
+            "description": "Ano da emenda (ex.: 2024, 2025, 2026)"
+          },
+          {
+            "name": "limite",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 15,
+              "maximum": 50
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Emendas filtradas, totais e links oficiais"
+          }
+        }
+      }
+    },
+    "/api/v1/economia/indicadores": {
+      "get": {
+        "operationId": "consultarIndicadoresEconomia",
+        "summary": "Consulta séries macroeconômicas oficiais do Brasil (1989–2026*)",
+        "parameters": [
+          {
+            "name": "ano_inicio",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 2015
+            }
+          },
+          {
+            "name": "ano_fim",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 2026
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Indicadores macroeconômicos oficiais e fontes"
+          }
+        }
+      }
+    },
+    "/api/v1/congresso/pauta": {
+      "get": {
+        "operationId": "consultarPautaCongresso",
+        "summary": "Consulta sessões e itens de pauta do Plenário da Câmara e do Senado",
+        "parameters": [
+          {
+            "name": "casa",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "camara",
+                "senado"
+              ]
+            }
+          },
+          {
+            "name": "limite",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 10,
+              "maximum": 30
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Sessões e itens de pauta com proveniência oficial"
+          }
+        }
+      }
+    },
+    "/api/v1/congresso/votacoes": {
+      "get": {
+        "operationId": "consultarVotacoesCongresso",
+        "summary": "Consulta votações recentes na Câmara e no Senado com placar e ementa oficial",
+        "parameters": [
+          {
+            "name": "casa",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "camara",
+                "senado"
+              ]
+            }
+          },
+          {
+            "name": "tema",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limite",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "default": 15,
+              "maximum": 50
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Votações com placar, orientações e proveniência oficial"
+          }
+        }
+      }
+    },
+    "/api/v1/congresso/parlamentar": {
+      "get": {
+        "operationId": "consultarPerfilParlamentar",
+        "summary": "Perfil cruzado do parlamentar: votos nominais no Congresso + Emendas no Radar",
+        "parameters": [
+          {
+            "name": "parlamentar",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "uf",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Perfil consolidado com votos nominais e emendas"
+          }
+        }
+      }
+    },
+    "/api/v1/boletins.json": {
+      "get": {
+        "operationId": "listarBoletinsMbc",
+        "summary": "Lista boletins editoriais cross-pilar ligando Economia, Emendas e Congresso",
+        "responses": {
+          "200": {
+            "description": "Boletins auditados com proveniência SHA-256"
+          }
+        }
+      }
+    }
+  }
+}

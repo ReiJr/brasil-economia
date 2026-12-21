@@ -1,0 +1,3 @@
+Beneficiário;CPF/CNPJ;Total Pago
+Saframed Hospitalar Ltda;36629597000185;121.688,15
+Douglas Da Cunha Barros;17194877000163;47.057,04

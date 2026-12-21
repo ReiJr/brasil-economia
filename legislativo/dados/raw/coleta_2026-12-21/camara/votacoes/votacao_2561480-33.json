@@ -1,0 +1,292 @@
+{
+  "resumo": {
+    "id": "2561480-33",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2561480-33",
+    "data": "2026-12-16",
+    "dataHoraRegistro": "2026-12-16T22:57:17",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Rejeitado o Requerimento.",
+    "aprovacao": 0
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2561480,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561480",
+        "siglaTipo": "PRC",
+        "codTipo": 444,
+        "numero": 71,
+        "ano": 2025,
+        "ementa": "Cria a Bancada Cristã da Câmara dos Deputados e dá outras providências",
+        "dataApresentacao": "2025-09-16T21:11"
+      }
+    ],
+    "id": "2561480-33",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2561480-33",
+    "data": "2026-12-16",
+    "dataHoraRegistro": "2026-12-16T22:57:17",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+    "idEvento": 85774,
+    "descricao": "Rejeitado o Requerimento.",
+    "aprovacao": 0,
+    "descUltimaAberturaVotacao": null,
+    "dataHoraUltimaAberturaVotacao": null,
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": null,
+      "descricao": "Apresentação do PRC n. 71/2025 (Projeto de Resolução), pelos Deputados Gilberto Nascimento (PSD/SP) e Luiz Gastão PSD       , que \"Cria a Bancada Cristã da Câmara dos Deputados e dá outras providências\".",
+      "uriProposicaoCitada": null
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2667055,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667055",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pelo Relator Dep. Diego Garcia (UNIÃO/PR) pela: • Mesa Diretora da Câmara dos Deputados, que conclui pela aprovação na forma do Substitutivo adotado. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Resolução nº 71/2025 e do Substitutivo adotado pelo relator da Mesa.",
+        "dataApresentacao": "2026-12-16T12:00"
+      },
+      {
+        "id": 2666515,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666515",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 15,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PRC 71/2025",
+        "dataApresentacao": "2026-12-16T10:14"
+      },
+      {
+        "id": 2666518,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666518",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 16,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PRC 71/2025-Requerimento de Retirada de Matéria da Pauta - PRC 71/2025",
+        "dataApresentacao": "2026-12-16T10:14"
+      },
+      {
+        "id": 2665272,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665272",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 13,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PRC 71/2025",
+        "dataApresentacao": "2026-12-15T09:30"
+      },
+      {
+        "id": 2665274,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665274",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 14,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PRC 71/2025-Requerimento de Retirada de Matéria da Pauta - PRC 71/2025",
+        "dataApresentacao": "2026-12-15T09:30"
+      },
+      {
+        "id": 2665081,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665081",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 12,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PRC 71/2025",
+        "dataApresentacao": "2026-12-14T18:10"
+      },
+      {
+        "id": 2664713,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664713",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 10,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PRC 71/2025",
+        "dataApresentacao": "2026-12-11T10:56"
+      },
+      {
+        "id": 2664714,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664714",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 11,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PRC 71/2025-Requerimento de Retirada de Matéria da Pauta - PRC 71/2025",
+        "dataApresentacao": "2026-12-11T10:56"
+      },
+      {
+        "id": 2664202,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664202",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PRC 71/2025",
+        "dataApresentacao": "2026-12-10T11:35"
+      },
+      {
+        "id": 2664203,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664203",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 9,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PRC 71/2025-Requerimento de Retirada de Matéria da Pauta - PRC 71/2025",
+        "dataApresentacao": "2026-12-10T11:35"
+      },
+      {
+        "id": 2663918,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663918",
+        "siglaTipo": "RPD",
+        "codTipo": 892,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - PRC 71/2025",
+        "dataApresentacao": "2026-12-09T16:23"
+      },
+      {
+        "id": 2663919,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663919",
+        "siglaTipo": "RPD",
+        "codTipo": 467,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação Matéria Urgente - PRC 71/2025",
+        "dataApresentacao": "2026-12-09T16:23"
+      },
+      {
+        "id": 2663920,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663920",
+        "siglaTipo": "RPD",
+        "codTipo": 1041,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão Matéria Urgente - PRC 71/2025-Requerimento de Adiamento da Discussão Matéria Urgente - PRC 71/2025",
+        "dataApresentacao": "2026-12-09T16:23"
+      },
+      {
+        "id": 2663921,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663921",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal - PRC 71/2025",
+        "dataApresentacao": "2026-12-09T16:23"
+      },
+      {
+        "id": 2663922,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663922",
+        "siglaTipo": "RPD",
+        "codTipo": 1043,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Votação Matéria Urgente - PRC 71/2025-Requerimento de Adiamento da Votação Matéria Urgente - PRC 71/2025",
+        "dataApresentacao": "2026-12-09T16:23"
+      },
+      {
+        "id": 2663757,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663757",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PRC 71/2025",
+        "dataApresentacao": "2026-12-09T14:30"
+      },
+      {
+        "id": 2663758,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663758",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PRC 71/2025-Requerimento de Retirada de Matéria da Pauta - PRC 71/2025",
+        "dataApresentacao": "2026-12-09T14:30"
+      },
+      {
+        "id": 2663637,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663637",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Cria a Bancada Cristã da Câmara dos Deputados e dá outras providências.",
+        "dataApresentacao": "2026-12-09T11:46"
+      },
+      {
+        "id": 2663622,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663622",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Cria a Bancada Cristã da Câmara dos Deputados e dá outras providências.",
+        "dataApresentacao": "2026-12-09T10:50"
+      },
+      {
+        "id": 2663181,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663181",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Cria a Bancada Cristã da Câmara dos Deputados e dá outras providências.",
+        "dataApresentacao": "2026-12-08T19:49"
+      },
+      {
+        "id": 2663145,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663145",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Cria a Bancada Cristã da Câmara dos Deputados e dá outras providências.",
+        "dataApresentacao": "2026-12-08T18:42"
+      },
+      {
+        "id": 2663054,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663054",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Cria a Bancada Cristã da Câmara dos Deputados e dá outras providências.",
+        "dataApresentacao": "2026-12-08T17:29"
+      },
+      {
+        "id": 2574129,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2574129",
+        "siglaTipo": "REQ",
+        "codTipo": 391,
+        "numero": 4362,
+        "ano": 2025,
+        "ementa": "Requer regime de urgência para a apreciação do Projeto de Resolução nº 71, de 2025, que “Cria a Bancada Cristã da Câmara dos Deputados e dá outras providências”.",
+        "dataApresentacao": "2025-10-21T19:01"
+      },
+      {
+        "id": 2573921,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2573921",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 4344,
+        "ano": 2025,
+        "ementa": "Requer regime de urgência para a apreciação do Projeto de Resolução nº 71, de 2025, que “Cria a Bancada Cristã da Câmara dos Deputados e dá outras providências.",
+        "dataApresentacao": "2025-10-21T16:09"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}
