@@ -747,7 +747,8 @@ function construirContratoApi({ sim, radar, cong, boletins, artigos, geradoEm })
         'API pública somente-leitura com dados oficiais auditados sobre Economia Brasileira, Emendas Parlamentares e Dia Legislativo Federal. Compatível com Web, Mobile, ChatGPT Actions e clientes MCP.',
     },
     servers: [
-      { url: 'https://mbcbr-prod-mcp-api.blueforest-a1d54deb.brazilsouth.azurecontainerapps.io', description: 'Produção — Azure Container Apps (Brazil South)' },
+      { url: 'https://api.brasilconhece.com.br', description: 'Produção — Movimento Brasil Conhece (Azure Container Apps — Brazil South)' },
+      { url: 'https://mbcbr-prod-mcp-api.blueforest-a1d54deb.brazilsouth.azurecontainerapps.io', description: 'Endpoint técnico Azure Container Apps (Brazil South)' },
       { url: 'http://localhost:3333', description: 'Servidor local de desenvolvimento (portal_mbc/mcp/server.mjs --http)' },
     ],
     paths: {

@@ -7,8 +7,12 @@
   },
   "servers": [
     {
+      "url": "https://api.brasilconhece.com.br",
+      "description": "Produção — Movimento Brasil Conhece (Azure Container Apps — Brazil South)"
+    },
+    {
       "url": "https://mbcbr-prod-mcp-api.blueforest-a1d54deb.brazilsouth.azurecontainerapps.io",
-      "description": "Produção — Azure Container Apps (Brazil South)"
+      "description": "Endpoint técnico Azure Container Apps (Brazil South)"
     },
     {
       "url": "http://localhost:3333",
