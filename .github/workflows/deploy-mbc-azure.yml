@@ -19,7 +19,7 @@ on:
 
 permissions:
   id-token: write
-  contents: read
+  contents: write
 
 concurrency:
   group: "mbc-azure-deploy"
@@ -44,10 +44,30 @@ jobs:
           node legislativo/conectores/coletar_dia_legislativo.mjs --dias=45
           node legislativo/rodar_pipeline.mjs
 
-      - name: Gerar Boletins Cross-Pilar (Agente Escritor Determinístico)
+      - name: Gerar Boletins Cross-Pilar e Artigo Diário (Agente Editor + Azure AI Foundry)
+        env:
+          AZURE_AI_ENDPOINT: ${{ secrets.AZURE_AI_ENDPOINT }}
+          AZURE_AI_API_KEY: ${{ secrets.AZURE_AI_API_KEY }}
+          AZURE_AI_DEPLOYMENT: ${{ vars.AZURE_AI_DEPLOYMENT }}
         run: |
           node escritor/gerar_boletins.mjs
+          if [ -n "$AZURE_AI_ENDPOINT" ] && [ -n "$AZURE_AI_API_KEY" ]; then
+            node escritor/gerar_artigo_diario.mjs --com-ia
+          else
+            node escritor/gerar_artigo_diario.mjs
+          fi
           node escritor/testes/rodar_testes.mjs
+
+      - name: Salvar novo artigo diário no acervo do repositório (apenas no agendamento diário)
+        if: github.event_name == 'schedule'
+        run: |
+          git config user.name "mbc-editor-bot"
+          git config user.email "mbc-editor-bot@users.noreply.github.com"
+          git add escritor/dados/artigos_diarios.json escritor/dados/boletins.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(editor): artigo diário MBC $(date -u +%Y-%m-%d) [skip ci]"
+            git push
+          fi
 
       - name: Montar Portal Unificado (dist/mbc + api/v1)
         run: node portal_mbc/scripts/build_portal.mjs

@@ -285,6 +285,17 @@
           }
         }
       }
+    },
+    "/api/v1/artigos.json": {
+      "get": {
+        "operationId": "listarArtigosDiariosMbc",
+        "summary": "Lista artigos cidadãos diários (economia, proteção financeira, cidadania ativa e datas históricas)",
+        "responses": {
+          "200": {
+            "description": "Acervo de artigos diários auditados"
+          }
+        }
+      }
     }
   }
 }

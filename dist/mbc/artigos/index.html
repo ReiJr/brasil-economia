@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b4f3a" />
+  <meta name="description" content="Artigos diários do Movimento Brasil Conhece (MBC): economia no dia a dia, proteção financeira cidadã, como cobrar seus eleitos e história dos feriados nacionais." />
+  <title>Artigos Cidadãos Diários — Movimento Brasil Conhece (MBC)</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icon.svg" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <link rel="stylesheet" href="../mbc-shell.css" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header class="hero" style="padding:36px 0 42px">
+    <div class="container">
+      <div class="hero-eyebrow">
+        <span class="hero-dot" aria-hidden="true"></span>
+        <span>Agente Editor Diário · Economia, Cidadania, Congresso &amp; Datas Históricas</span>
+      </div>
+      <h1>Artigos Cidadãos: pelo menos uma leitura prática por dia</h1>
+      <p class="hero-lead" style="margin-bottom:0">
+        Textos curtos, apartidários e baseados em dados oficiais para ajudar você a <strong>entender a economia</strong>, <strong>proteger seu bolso</strong>, <strong>cobrar seus eleitos com fatos</strong> e refletir sobre os <strong>feriados e marcos históricos do Brasil</strong>.
+      </p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="card" style="margin-bottom:18px;padding:16px">
+          <div style="display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap">
+            <div class="tag-row" id="filtros-trilha-artigos" style="margin:0"></div>
+            <input
+              type="search"
+              id="busca-artigos"
+              placeholder="Buscar nos artigos (ex.: juros, Banco Central, LAI, Natal)..."
+              style="padding:8px 12px;border:1px solid var(--border-strong);border-radius:9px;min-width:260px;font-family:inherit;font-size:0.88rem"
+            />
+          </div>
+          <p id="resumo-filtro-artigos" class="card-sub" style="margin:10px 0 0"></p>
+        </div>
+
+        <div id="lista-artigos-completos" style="display:flex;flex-direction:column;gap:22px"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-meta" style="margin-top:0;padding-top:0;border-top:0">
+        <span id="artigos-footer-meta">Movimento Brasil Conhece (MBC) · Artigos Cidadãos Diários</span>
+        <a href="../index.html">← Voltar à Home do Portal MBC</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../dados_portal.js"></script>
+  <script src="../mbc-shell.js" data-mbc-module="artigos" data-mbc-root="../"></script>
+  <script src="artigos.js"></script>
+</body>
+</html>

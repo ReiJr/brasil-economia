@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em_utc": "2026-12-21T15:19:40.419Z",
+    "gerado_em_utc": "2026-12-21T17:46:21.015Z",
     "versao_schema": "1.0.0",
     "protocolo": "escritor/PROTOCOLO_ESCRITOR.md",
     "modo_geracao": "sintese_deterministica",
@@ -12,7 +12,7 @@
       "id": "boletim_fiscal_congresso_economia",
       "dossie_id": "dossie_fiscal_congresso_economia",
       "tema": "Economia, Impostos & Orçamento",
-      "publicado_em": "2026-12-21T15:19:40.419Z",
+      "publicado_em": "2026-12-21T17:46:21.015Z",
       "status": "sintese_deterministica",
       "origem_redacao": "sintese_deterministica",
       "titulo": "Pauta fiscal no Congresso, juros reais e orçamento: ligando os 3 pilares",
@@ -66,7 +66,7 @@
           "sistema": "BRASIL_ECONOMIA_AUDIT",
           "descricao": "Séries oficiais IBGE, BCB SGS, Tesouro RTN, BIS, FMI, WDI e PWT 11.0 (1989–2026*)",
           "url": "saidas/simulador_web/dados_simulador_audit.json",
-          "raw_sha256": "69c48425b41a33c4430b6f0c67d5fc37194bc109f1d5d88129a46054453d1106"
+          "raw_sha256": "af78645880ce6ac1b3cdd06bc5b31787421fafccf5e570a36fe49d466634f9d7"
         },
         {
           "sistema": "RADAR_EMENDAS_SQLITE",
@@ -86,7 +86,7 @@
       "id": "boletim_cruzamento_votos_emendas",
       "dossie_id": "dossie_cruzamento_votos_emendas",
       "tema": "Transparência Parlamentar & Rastreabilidade",
-      "publicado_em": "2026-12-21T15:19:40.419Z",
+      "publicado_em": "2026-12-21T17:46:21.015Z",
       "status": "sintese_deterministica",
       "origem_redacao": "sintese_deterministica",
       "titulo": "Votos nominais e emendas no mesmo cadastro: o que os dados abertos mostram",
@@ -139,7 +139,7 @@
           "sistema": "BRASIL_ECONOMIA_AUDIT",
           "descricao": "Séries oficiais IBGE, BCB SGS, Tesouro RTN, BIS, FMI, WDI e PWT 11.0 (1989–2026*)",
           "url": "saidas/simulador_web/dados_simulador_audit.json",
-          "raw_sha256": "69c48425b41a33c4430b6f0c67d5fc37194bc109f1d5d88129a46054453d1106"
+          "raw_sha256": "af78645880ce6ac1b3cdd06bc5b31787421fafccf5e570a36fe49d466634f9d7"
         },
         {
           "sistema": "RADAR_EMENDAS_SQLITE",
@@ -159,7 +159,7 @@
       "id": "boletim_panorama_mbc",
       "dossie_id": "dossie_panorama_mbc",
       "tema": "Panorama Geral do Brasil (3 Pilares)",
-      "publicado_em": "2026-12-21T15:19:40.419Z",
+      "publicado_em": "2026-12-21T17:46:21.015Z",
       "status": "sintese_deterministica",
       "origem_redacao": "sintese_deterministica",
       "titulo": "Panorama Brasil Conhece: o retrato auditado dos 3 pilares em 2 minutos",
@@ -212,7 +212,7 @@
           "sistema": "BRASIL_ECONOMIA_AUDIT",
           "descricao": "Séries oficiais IBGE, BCB SGS, Tesouro RTN, BIS, FMI, WDI e PWT 11.0 (1989–2026*)",
           "url": "saidas/simulador_web/dados_simulador_audit.json",
-          "raw_sha256": "69c48425b41a33c4430b6f0c67d5fc37194bc109f1d5d88129a46054453d1106"
+          "raw_sha256": "af78645880ce6ac1b3cdd06bc5b31787421fafccf5e570a36fe49d466634f9d7"
         },
         {
           "sistema": "RADAR_EMENDAS_SQLITE",

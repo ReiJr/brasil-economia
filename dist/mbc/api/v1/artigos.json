@@ -1,0 +1,389 @@
+{
+  "meta": {
+    "atualizado_em_utc": "2026-12-21T17:49:19.435Z",
+    "versao_schema": "1.0.0",
+    "protocolo": "escritor/PROTOCOLO_ESCRITOR.md",
+    "agente": "escritor/agentes/03_agente_editor_artigos_diarios.md",
+    "total_artigos": 5,
+    "trilhas": [
+      {
+        "id": "economia",
+        "label": "Economia & Seu Bolso"
+      },
+      {
+        "id": "protecao",
+        "label": "Proteção & Educação Financeira"
+      },
+      {
+        "id": "cidadania",
+        "label": "Cidadania Ativa & Cobrança"
+      },
+      {
+        "id": "congresso",
+        "label": "Congresso & Orçamento"
+      },
+      {
+        "id": "data_civica",
+        "label": "Datas Históricas & Reflexão"
+      }
+    ],
+    "aviso_editorial": "Artigo educativo, consultivo e apartidário do Movimento Brasil Conhece (MBC). Baseado exclusivamente em séries oficiais auditadas (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara e Senado). Não constitui recomendação de investimento nem acusação contra pessoas ou partidos.",
+    "raw_sha256": "6e635afc69f4551f53fb3327afba9887390091f2b0b4172127b707a3fe78eb06"
+  },
+  "artigos": [
+    {
+      "id": "artigo_2026-12-21_economia_bc_juros",
+      "data": "2026-12-21",
+      "trilha": "economia",
+      "trilha_label": "Economia & Seu Bolso",
+      "titulo": "Banco Central, Selic e Dívida: por que os juros pesam tanto no Brasil?",
+      "subtitulo": "Com juro real de 9,18% e Dívida Bruta em 83,7% do PIB, o novo Estudo 07 do MBC mostra o que os dados de 1989 a 2026 revelam.",
+      "tempo_leitura_min": 4,
+      "status": "editorial_ia_validado",
+      "origem_redacao": "azure_ai_foundry",
+      "secoes": [
+        {
+          "subtitulo": "O fato em números oficiais (1989–2026*)",
+          "paragrafos": [
+            "A taxa básica de juros definida pelo Banco Central (Selic) influencia diretamente desde o parcelamento no comércio até o custo da dívida do governo. Nas séries oficiais auditadas do MBC, o juro real ex-post está em 9,18%, os juros nominais da dívida pública somam 8,99% do PIB e a Dívida Bruta do Governo Geral (DBGG) alcançou 83,7% do PIB — mesmo com resultado primário do Tesouro em -0,27% do PIB.",
+            "No novo Estudo 07 do Simulador MBC (Banco Central 1989–2026), você pode acompanhar as 8 fases da autoridade monetária desde o fim da hiperinflação até hoje, comparando a Selic observada com a Regra de Taylor e testando 4 modelos de condução monetária até 2036."
+          ]
+        },
+        {
+          "subtitulo": "Como isso bate na vida prática do cidadão",
+          "paragrafos": [
+            "Quando o juro básico permanece alto por muito tempo e o spread bancário (diferença entre quanto o banco paga para captar dinheiro e quanto cobra no empréstimo) ronda 21,0 pontos percentuais, o crédito fica caro para famílias e pequenas empresas — e a taxa de investimento do país (Formação Bruta de Capital Fixo, FBKF) fica travada em 16,68% do PIB.",
+            "Por outro lado, perder o controle da inflação corrói imediatamente o salário de quem ganha menos, como o Brasil aprendeu duramente antes do Plano Real em 1994."
+          ]
+        }
+      ],
+      "debate_economico": {
+        "visao_ortodoxa": "Economistas ortodoxos e novo-keynesianos argumentam que, com expectativas de inflação pressionadas e dívida pública elevada, um Banco Central autônomo precisa manter juros firmes para ancorar a inflação; a queda sustentável da Selic depende de ajuste fiscal crível que derrube o prêmio de risco.",
+        "visao_heterodoxa": "Economistas heterodoxos e pós-keynesianos apontam que o \"Resíduo Brasil\" nos juros vai muito além do déficit primário e que juros excessivamente altos aumentam a própria despesa financeira da dívida, travando obras públicas (Gastos Não Discricionários, GND 4) e o crescimento da indústria."
+      },
+      "dica_cidada": {
+        "titulo": "O que você pode fazer hoje para entender melhor",
+        "passos": [
+          "Abra a nova aba \"5. Banco Central (1989–2026)\" no módulo Economia para ver o histórico de 8 gestões sem viés partidário.",
+          "Teste no Simulador 2027–2036 o que acontece com a dívida e o PIB quando os juros e o investimento público mudam.",
+          "Consulte termos como Selic, Regra de Taylor, Spread e DBGG no Glossário Econômico (46 termos)."
+        ]
+      },
+      "pergunta_reflexao": "Na sua visão, qual combinação de responsabilidade fiscal e estímulo à produtividade seria mais justa para derrubar os juros sem deixar a inflação voltar?",
+      "resumo_whatsapp": "📈 *Artigo MBC — Banco Central, Selic e seu Bolso*\n\nCom juro real em 9,18% e DBGG em 83,7% do PIB, o novo Estudo 07 do MBC mostra os dados de 1989 a 2026 e os argumentos das duas escolas econômicas.\n\nConfira o estudo interativo no Movimento Brasil Conhece.",
+      "links_mbc": [
+        {
+          "label": "Abrir Estudo 07 — Banco Central",
+          "href": "../economia/index.html?tab=tab-bc"
+        },
+        {
+          "label": "Testar Simulador até 2036",
+          "href": "../economia/index.html?tab=tab-simulador"
+        }
+      ],
+      "nota_editorial": "Artigo educativo, consultivo e apartidário do Movimento Brasil Conhece (MBC). Baseado exclusivamente em séries oficiais auditadas (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara e Senado). Não constitui recomendação de investimento nem acusação contra pessoas ou partidos.",
+      "fontes_oficiais": [
+        {
+          "sistema": "BRASIL_ECONOMIA_AUDIT",
+          "descricao": "Séries oficiais IBGE, BCB SGS, Tesouro RTN, BIS, FMI, WDI e PWT 11.0 (1989–2026*)",
+          "url": "saidas/simulador_web/dados_simulador_audit.json",
+          "raw_sha256": "af78645880ce6ac1b3cdd06bc5b31787421fafccf5e570a36fe49d466634f9d7"
+        },
+        {
+          "sistema": "RADAR_EMENDAS_SQLITE",
+          "descricao": "Base SQLite auditada de Emendas Parlamentares (CGU, Transferegov, PNCP, TCE-SP, Receita/BrasilAPI)",
+          "url": "transparencia/dados/processed/radar_emendas.sqlite",
+          "raw_sha256": "6fbc44e3c6774aafbdba426c5db216d4601cc621165612b09b030b35e2f9b578"
+        },
+        {
+          "sistema": "CONGRESSO_MBC_SQLITE",
+          "descricao": "Base SQLite auditada do Dia Legislativo Federal (Câmara API v2 e Senado Dados Abertos)",
+          "url": "legislativo/dados/processed/congresso.sqlite",
+          "raw_sha256": "ad4c4d4d699fd9b44609dfe436063039a4ccb4cf12dbcbdcb78c83a3db409937"
+        }
+      ]
+    },
+    {
+      "id": "artigo_2026-12-20_protecao_bolso_juros",
+      "data": "2026-12-20",
+      "trilha": "protecao",
+      "trilha_label": "Proteção & Educação Financeira",
+      "titulo": "Como proteger o orçamento da família em um país de juros e spread altos",
+      "subtitulo": "Educação financeira cidadã sem fórmulas mágicas: entendendo inflação, crédito caro e reserva de emergência a partir dos dados oficiais do BCB e IBGE.",
+      "tempo_leitura_min": 4,
+      "status": "editorial_ia_validado",
+      "origem_redacao": "azure_ai_foundry",
+      "secoes": [
+        {
+          "subtitulo": "Por que dívida no cartão e cheque especial viram bola de neve no Brasil",
+          "paragrafos": [
+            "Nos dados oficiais do Banco Central acompanhados pelo MBC, o Brasil convive com juro real elevado (9,18%) e um dos maiores spreads bancários do mundo (cerca de 21 pontos percentuais na média do crédito livre). Na prática, isso significa que emprestar dinheiro sai muito caro para a família brasileira.",
+            "Por isso, antes de pensar em qualquer aplicação complexa, a proteção número 1 do orçamento doméstico é evitar pagar juros compostos contra si mesmo — principalmente no rotativo do cartão, no cheque especial e em parcelamentos longos com juros embutidos."
+          ]
+        },
+        {
+          "subtitulo": "Três escudos práticos para o dia a dia (educação financeira, não conselho de ativo)",
+          "paragrafos": [
+            "1) Regra da inflação pessoal: o IPCA mede a média nacional, mas cada casa sente a inflação de um jeito (alimentos, aluguel, energia, transporte). Anotar os 5 maiores gastos fixos do mês mostra onde o poder de compra está vazando.",
+            "2) Reserva de emergência líquida: ter um colchão separado para imprevistos (começando com o que couber no mês, mesmo pequeno) impede que uma emergência médica ou de trabalho force a família a entrar em dívida cara.",
+            "3) Comparação pelo Custo Efetivo Total (CET): sempre que precisar financiar ou parcelar algo, peça o CET anual — ele inclui taxas, seguros e impostos, revelando o preço real além da parcela mensal."
+          ]
+        }
+      ],
+      "debate_economico": null,
+      "dica_cidada": {
+        "titulo": "Checklist de proteção financeira para esta semana",
+        "passos": [
+          "Liste todas as dívidas atuais da casa ordenadas pela maior taxa de juros (CET), priorizando renegociar ou quitar a mais cara primeiro.",
+          "Compare sempre o preço à vista contra o parcelado: um \"desconto\" à vista de 5% a 10% frequentemente supera o rendimento líquido do dinheiro parado.",
+          "Desconfie de qualquer promessa de lucro fácil ou ganhos fora da realidade do mercado oficial — educação financeira começa pela cautela."
+        ]
+      },
+      "pergunta_reflexao": "Qual gasto mensal da sua casa mais subiu nos últimos 12 meses — e que ajuste prático ajudaria a proteger melhor sua renda?",
+      "resumo_whatsapp": "🛡️ *Artigo MBC — Proteja seu Bolso nos Juros Altos*\n\nNo Brasil (juro real de 9,18% e spread médio de ~21 p.p.), a primeira defesa da família é fugir de juros compostos caros, conferir o CET e montar uma reserva de emergência.\n\nVeja o guia completo no Movimento Brasil Conhece.",
+      "links_mbc": [
+        {
+          "label": "Entender Juros e Spread (Economia)",
+          "href": "../economia/index.html?tab=tab-juros"
+        },
+        {
+          "label": "Glossário sem Economês",
+          "href": "../economia/index.html?tab=tab-glossario"
+        }
+      ],
+      "nota_editorial": "Artigo educativo, consultivo e apartidário do Movimento Brasil Conhece (MBC). Baseado exclusivamente em séries oficiais auditadas (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara e Senado). Não constitui recomendação de investimento nem acusação contra pessoas ou partidos.",
+      "fontes_oficiais": [
+        {
+          "sistema": "BRASIL_ECONOMIA_AUDIT",
+          "descricao": "Séries oficiais IBGE, BCB SGS, Tesouro RTN, BIS, FMI, WDI e PWT 11.0 (1989–2026*)",
+          "url": "saidas/simulador_web/dados_simulador_audit.json",
+          "raw_sha256": "af78645880ce6ac1b3cdd06bc5b31787421fafccf5e570a36fe49d466634f9d7"
+        },
+        {
+          "sistema": "RADAR_EMENDAS_SQLITE",
+          "descricao": "Base SQLite auditada de Emendas Parlamentares (CGU, Transferegov, PNCP, TCE-SP, Receita/BrasilAPI)",
+          "url": "transparencia/dados/processed/radar_emendas.sqlite",
+          "raw_sha256": "6fbc44e3c6774aafbdba426c5db216d4601cc621165612b09b030b35e2f9b578"
+        },
+        {
+          "sistema": "CONGRESSO_MBC_SQLITE",
+          "descricao": "Base SQLite auditada do Dia Legislativo Federal (Câmara API v2 e Senado Dados Abertos)",
+          "url": "legislativo/dados/processed/congresso.sqlite",
+          "raw_sha256": "ad4c4d4d699fd9b44609dfe436063039a4ccb4cf12dbcbdcb78c83a3db409937"
+        }
+      ]
+    },
+    {
+      "id": "artigo_2026-12-19_cidadania_cobrar_eleitos",
+      "data": "2026-12-19",
+      "trilha": "cidadania",
+      "trilha_label": "Cidadania Ativa & Cobrança",
+      "titulo": "Guia prático de cidadania: como acompanhar e cobrar seus eleitos com fatos",
+      "subtitulo": "Aprenda em 3 passos a consultar como seu deputado ou senador votou, verificar emendas da sua cidade e usar a Lei de Acesso à Informação (LAI).",
+      "tempo_leitura_min": 4,
+      "status": "editorial_ia_validado",
+      "origem_redacao": "azure_ai_foundry",
+      "secoes": [
+        {
+          "subtitulo": "Cidadania não termina no dia da eleição",
+          "paragrafos": [
+            "A democracia funciona melhor quando o eleitor acompanha seus representantes com serenidade e dados oficiais. Hoje o MBC já reúne 596 parlamentares ativos (Câmara e Senado), 2.136 votos nominais auditados e 741 emendas em 260 municípios — com 200 parlamentares já conectados entre os dois pilares.",
+            "Cobrar com educação e com número de proposição ou código de emenda na mão tem muito mais impacto do que discussões genéricas em redes sociais."
+          ]
+        },
+        {
+          "subtitulo": "Os 3 canais oficiais que todo brasileiro tem direito de usar",
+          "paragrafos": [
+            "1) Gabinete e e-mail institucional: todo deputado federal e senador possui e-mail oficial público (disponível no perfil oficial da Câmara/Senado e nos módulos do MBC). Você pode escrever perguntando o motivo de um voto em plenário ou o andamento de uma emenda para sua cidade.",
+            "2) e-SIC e Fala.BR (Lei nº 12.527/2011 — LAI): quando falta transparência ativa (por exemplo, um contrato não localizado no PNCP ou uma votação simbólica sem ata detalhada), qualquer cidadão pode protocolar um pedido gratuito de informação — o órgão público tem 20 dias para responder.",
+            "3) Audiências públicas e orçamento municipal: acompanhar a prefeitura e a câmara de vereadores ajuda a verificar se o recurso federal empenhado virou obra ou serviço entregue na ponta."
+          ]
+        }
+      ],
+      "debate_economico": null,
+      "dica_cidada": {
+        "titulo": "Exercite sua cidadania em 5 minutos hoje",
+        "passos": [
+          "Busque o nome da sua cidade ou do deputado em quem você votou na barra de Busca Global da Home do MBC.",
+          "Confira na aba \"Parlamentares (Votos × Emendas)\" os votos nominais recentes e o link do perfil oficial.",
+          "Se encontrar uma lacuna de transparência na sua cidade, revise uma minuta LAI pronta antes de protocolar no Fala.BR ou no e-SIC local."
+        ]
+      },
+      "pergunta_reflexao": "Se você pudesse fazer hoje uma única pergunta objetiva ao representante do seu estado no Congresso, qual tema escolheria?",
+      "resumo_whatsapp": "🗳️ *Artigo MBC — Como Cobrar seus Eleitos com Fatos*\n\n1️⃣ Confira votos nominais no Congresso\n2️⃣ Veja as emendas da sua cidade\n3️⃣ Use a LAI (e-SIC / Fala.BR) quando faltar dado público\n\nConsulte gratuitamente no Movimento Brasil Conhece.",
+      "links_mbc": [
+        {
+          "label": "Parlamentares (Votos × Emendas)",
+          "href": "../congresso/index.html?tab=tab-parlamentares"
+        },
+        {
+          "label": "Lacunas & Minutas LAI (Emendas)",
+          "href": "../emendas/index.html?tab=tab-lai"
+        }
+      ],
+      "nota_editorial": "Artigo educativo, consultivo e apartidário do Movimento Brasil Conhece (MBC). Baseado exclusivamente em séries oficiais auditadas (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara e Senado). Não constitui recomendação de investimento nem acusação contra pessoas ou partidos.",
+      "fontes_oficiais": [
+        {
+          "sistema": "BRASIL_ECONOMIA_AUDIT",
+          "descricao": "Séries oficiais IBGE, BCB SGS, Tesouro RTN, BIS, FMI, WDI e PWT 11.0 (1989–2026*)",
+          "url": "saidas/simulador_web/dados_simulador_audit.json",
+          "raw_sha256": "af78645880ce6ac1b3cdd06bc5b31787421fafccf5e570a36fe49d466634f9d7"
+        },
+        {
+          "sistema": "RADAR_EMENDAS_SQLITE",
+          "descricao": "Base SQLite auditada de Emendas Parlamentares (CGU, Transferegov, PNCP, TCE-SP, Receita/BrasilAPI)",
+          "url": "transparencia/dados/processed/radar_emendas.sqlite",
+          "raw_sha256": "6fbc44e3c6774aafbdba426c5db216d4601cc621165612b09b030b35e2f9b578"
+        },
+        {
+          "sistema": "CONGRESSO_MBC_SQLITE",
+          "descricao": "Base SQLite auditada do Dia Legislativo Federal (Câmara API v2 e Senado Dados Abertos)",
+          "url": "legislativo/dados/processed/congresso.sqlite",
+          "raw_sha256": "ad4c4d4d699fd9b44609dfe436063039a4ccb4cf12dbcbdcb78c83a3db409937"
+        }
+      ]
+    },
+    {
+      "id": "artigo_2026-12-18_congresso_pl_plp_pec",
+      "data": "2026-12-18",
+      "trilha": "congresso",
+      "trilha_label": "Congresso & Orçamento",
+      "titulo": "Entenda como o Congresso votou projetos e emendas entre novembro e dezembro de 2026",
+      "subtitulo": "Veja o que foi votado, como o orçamento federal é impactado e o que isso significa para o Brasil",
+      "tempo_leitura_min": 4,
+      "status": "editorial_ia_validado",
+      "origem_redacao": "azure_ai_foundry",
+      "secoes": [
+        {
+          "subtitulo": "O que aconteceu no Congresso entre 10 de novembro e 17 de dezembro de 2026",
+          "paragrafos": [
+            "Neste período, o Congresso Nacional realizou 67 votações, das quais 23 foram nominais, ou seja, com registro individual dos votos dos parlamentares. Foram analisados 237 itens na pauta legislativa, que incluem projetos de lei, propostas de emenda à Constituição e outras matérias.",
+            "Entender o tipo de projeto votado ajuda a compreender o impacto das decisões: Projetos de Lei Ordinária (PL) alteram leis comuns e precisam de maioria simples; Projetos de Lei Complementar (PLP) tratam de temas estruturais e exigem maioria absoluta; e Propostas de Emenda à Constituição (PEC) modificam a Constituição e demandam maioria qualificada de 3/5 em dois turnos."
+          ]
+        },
+        {
+          "subtitulo": "O papel das emendas parlamentares no orçamento federal",
+          "paragrafos": [
+            "Além das votações, o Congresso direciona recursos via emendas parlamentares para estados e municípios. No último levantamento, foram 741 emendas distribuídas para 260 municípios, totalizando R$ 3,51 bilhões alocados.",
+            "Deste montante, cerca de 54,7% já foram executados, ou seja, efetivamente gastos. As unidades federativas que mais receberam recursos foram São Paulo, Minas Gerais, Distrito Federal, Rio de Janeiro e Mato Grosso, com destaque para São Paulo, que teve 329 emendas e R$ 1,69 bilhão repassado.",
+            "A execução dessas emendas é fundamental para que os investimentos cheguem às cidades e possam impactar áreas como infraestrutura, saúde e educação."
+          ]
+        }
+      ],
+      "debate_economico": {
+        "visao_ortodoxa": "A visão ortodoxa destaca a importância do cumprimento do artigo 113 do Ato das Disposições Constitucionais Transitórias (ADCT), que exige estimativa prévia do impacto financeiro antes da aprovação de renúncias ou gastos públicos. Isso ajuda a evitar surpresas fiscais que possam aumentar a dívida pública e pressionar as taxas de juros, mantendo a responsabilidade fiscal.",
+        "visao_heterodoxa": "Por outro lado, a visão heterodoxa ressalta que o orçamento público deve ser avaliado não apenas pelos cortes contábeis de curto prazo, mas também pelo retorno social e produtivo dos gastos, como investimentos em saúde, educação e infraestrutura, que podem fomentar o crescimento econômico e melhorar a qualidade de vida da população."
+      },
+      "dica_cidada": {
+        "titulo": "Como acompanhar a pauta da semana sem se perder",
+        "passos": [
+          "No pilar Congresso do MBC, mantenha marcado \"Ocultar requerimentos/destaques\" para focar primeiro nas votações de mérito.",
+          "Clique no tema de seu interesse (ex.: Economia, Saúde, Educação ou Infraestrutura) para filtrar em 1 clique.",
+          "Sempre diferencie votação nominal (lista individual de votos) de votação simbólica (acordo de lideranças)."
+        ]
+      },
+      "pergunta_reflexao": "Você acha que votações de projetos com impacto no orçamento público deveriam ter sempre registro nominal individual e estimativa fiscal pública?",
+      "resumo_whatsapp": "🏛️ *Artigo MBC — Entenda PL, PLP e PEC sem Juridiquês*\n\nNa janela 2026-11-10 a 2026-12-17, auditamos 67 votações no Congresso.\nAprenda a diferenciar PL, PLP, PEC e votação nominal vs. simbólica no Movimento Brasil Conhece.",
+      "links_mbc": [
+        {
+          "label": "Ver Placar & Votações",
+          "href": "../congresso/index.html"
+        },
+        {
+          "label": "Glossário Legislativo (17 termos)",
+          "href": "../congresso/index.html?tab=tab-glossario"
+        }
+      ],
+      "nota_editorial": "Artigo educativo, consultivo e apartidário do Movimento Brasil Conhece (MBC). Baseado exclusivamente em séries oficiais auditadas (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara e Senado). Não constitui recomendação de investimento nem acusação contra pessoas ou partidos.",
+      "fontes_oficiais": [
+        {
+          "sistema": "BRASIL_ECONOMIA_AUDIT",
+          "descricao": "Séries oficiais IBGE, BCB SGS, Tesouro RTN, BIS, FMI, WDI e PWT 11.0 (1989–2026*)",
+          "url": "saidas/simulador_web/dados_simulador_audit.json",
+          "raw_sha256": "af78645880ce6ac1b3cdd06bc5b31787421fafccf5e570a36fe49d466634f9d7"
+        },
+        {
+          "sistema": "RADAR_EMENDAS_SQLITE",
+          "descricao": "Base SQLite auditada de Emendas Parlamentares (CGU, Transferegov, PNCP, TCE-SP, Receita/BrasilAPI)",
+          "url": "transparencia/dados/processed/radar_emendas.sqlite",
+          "raw_sha256": "6fbc44e3c6774aafbdba426c5db216d4601cc621165612b09b030b35e2f9b578"
+        },
+        {
+          "sistema": "CONGRESSO_MBC_SQLITE",
+          "descricao": "Base SQLite auditada do Dia Legislativo Federal (Câmara API v2 e Senado Dados Abertos)",
+          "url": "legislativo/dados/processed/congresso.sqlite",
+          "raw_sha256": "ad4c4d4d699fd9b44609dfe436063039a4ccb4cf12dbcbdcb78c83a3db409937"
+        }
+      ]
+    },
+    {
+      "id": "artigo_data_civica_2026-12-17",
+      "data": "2026-12-17",
+      "trilha": "data_civica",
+      "trilha_label": "Datas Históricas & Reflexão",
+      "titulo": "Natal — Solidariedade, Paz Social e Reflexão sobre o Ano",
+      "subtitulo": "Contexto histórico, importância institucional e reflexão cidadã sobre Natal.",
+      "tempo_leitura_min": 3,
+      "status": "editorial_ia_validado",
+      "origem_redacao": "azure_ai_foundry",
+      "secoes": [
+        {
+          "subtitulo": "Contexto histórico: por que esta data existe",
+          "paragrafos": [
+            "Feriado nacional que celebra o Natal cristão e se consolidou universalmente como data de união familiar, empatia, solidariedade comunitária e balanço do ano que se encerra.",
+            "Conhecer a história por trás dos feriados nacionais e marcos institucionais ajuda a enxergar que direitos, estabilidade da moeda, democracia e transparência não surgiram por acaso — são construções coletivas que exigem cuidado constante."
+          ]
+        },
+        {
+          "subtitulo": "O que esta data significa para a cidadania hoje",
+          "paragrafos": [
+            "Em tempos de polarização, o Natal lembra que divergências econômicas e políticas jamais devem apagar o respeito humano nem o objetivo comum de construir um país mais justo e próspero.",
+            "No retrato oficial mais recente acompanhado pelo MBC, o Brasil convive com desocupação de 5,1%, juro real de 9,18% e 67 votações auditadas recentemente no Congresso — lembrando que história e presente caminham juntos."
+          ]
+        }
+      ],
+      "debate_economico": null,
+      "dica_cidada": {
+        "titulo": "Como viver esta data com cidadania ativa",
+        "passos": [
+          "Compartilhe o contexto histórico real desta data com familiares, amigos ou estudantes de forma respeitosa.",
+          "Dedique 5 minutos no Portal MBC para explorar o Glossário com 75 termos ou consultar os dados da sua cidade.",
+          "Transforme a reflexão em acompanhamento contínuo das decisões públicas ao longo do ano."
+        ]
+      },
+      "pergunta_reflexao": "Neste fim de ano, como podemos exercitar o diálogo respeitoso — baseado em fatos verificáveis e empatia — dentro da nossa família e comunidade?",
+      "resumo_whatsapp": "🇧🇷 *Artigo MBC — Natal — Solidariedade, Paz Social e Reflexão sobre o Ano*\n\n📜 Feriado nacional que celebra o Natal cristão e se consolidou universalmente como data de união familiar, empatia, solidariedade comunitária e balanço do ano que se encerra.\n\n💡 *Reflexão:* Neste fim de ano, como podemos exercitar o diálogo respeitoso — baseado em fatos verificáveis e empatia — dentro da nossa família e comunidade?\n\nLeia completo no Movimento Brasil Conhece.",
+      "links_mbc": [
+        {
+          "label": "Explorar Economia (1989–2026)",
+          "href": "../economia/index.html"
+        },
+        {
+          "label": "Acompanhar o Congresso",
+          "href": "../congresso/index.html"
+        }
+      ],
+      "nota_editorial": "Artigo educativo, consultivo e apartidário do Movimento Brasil Conhece (MBC). Baseado exclusivamente em séries oficiais auditadas (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara e Senado). Não constitui recomendação de investimento nem acusação contra pessoas ou partidos.",
+      "fontes_oficiais": [
+        {
+          "sistema": "BRASIL_ECONOMIA_AUDIT",
+          "descricao": "Séries oficiais IBGE, BCB SGS, Tesouro RTN, BIS, FMI, WDI e PWT 11.0 (1989–2026*)",
+          "url": "saidas/simulador_web/dados_simulador_audit.json",
+          "raw_sha256": "af78645880ce6ac1b3cdd06bc5b31787421fafccf5e570a36fe49d466634f9d7"
+        },
+        {
+          "sistema": "RADAR_EMENDAS_SQLITE",
+          "descricao": "Base SQLite auditada de Emendas Parlamentares (CGU, Transferegov, PNCP, TCE-SP, Receita/BrasilAPI)",
+          "url": "transparencia/dados/processed/radar_emendas.sqlite",
+          "raw_sha256": "6fbc44e3c6774aafbdba426c5db216d4601cc621165612b09b030b35e2f9b578"
+        },
+        {
+          "sistema": "CONGRESSO_MBC_SQLITE",
+          "descricao": "Base SQLite auditada do Dia Legislativo Federal (Câmara API v2 e Senado Dados Abertos)",
+          "url": "legislativo/dados/processed/congresso.sqlite",
+          "raw_sha256": "ad4c4d4d699fd9b44609dfe436063039a4ccb4cf12dbcbdcb78c83a3db409937"
+        }
+      ]
+    }
+  ]
+}

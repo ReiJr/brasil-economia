@@ -27,6 +27,7 @@ import {
   consultarComoVotouParlamentar,
   consultarPerfilParlamentarCompleto,
   consultarBoletins,
+  consultarArtigos,
   lerProtocoloTexto,
 } from './domain_queries.mjs';
 
@@ -200,6 +201,20 @@ const TOOLS = [
       additionalProperties: false,
     },
   },
+  {
+    name: 'mbc_consultar_artigos',
+    description:
+      'Consulta o acervo diário de artigos cidadãos do MBC (economia no dia a dia, proteção financeira cidadã, como cobrar seus eleitos, congresso e reflexão sobre feriados nacionais).',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        trilha: { type: 'string', enum: ['economia', 'protecao', 'cidadania', 'congresso', 'data_civica'], description: 'Filtro opcional por trilha editorial' },
+        termo: { type: 'string', description: 'Palavra-chave opcional (ex.: Banco Central, juros, LAI, Natal)' },
+        limite: { type: 'integer', minimum: 1, maximum: 20, default: 5 },
+      },
+      additionalProperties: false,
+    },
+  },
 ];
 
 const RESOURCES = [
@@ -259,6 +274,8 @@ function executarTool(name, args = {}) {
       return consultarPerfilParlamentarCompleto(args);
     case 'mbc_consultar_boletins':
       return consultarBoletins(args);
+    case 'mbc_consultar_artigos':
+      return consultarArtigos(args);
     default:
       throw Object.assign(new Error(`Ferramenta desconhecida: ${name}`), { code: -32601 });
   }
@@ -496,6 +513,14 @@ function iniciarHttp(port, host = '127.0.0.1') {
       if (url.pathname === '/api/v1/boletins') {
         enviarJson(res, 200, consultarBoletins({
           tema: url.searchParams.get('tema'),
+          limite: url.searchParams.get('limite') || 10,
+        }));
+        return;
+      }
+      if (url.pathname === '/api/v1/artigos') {
+        enviarJson(res, 200, consultarArtigos({
+          trilha: url.searchParams.get('trilha'),
+          termo: url.searchParams.get('termo'),
           limite: url.searchParams.get('limite') || 10,
         }));
         return;

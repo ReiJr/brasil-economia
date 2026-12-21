@@ -1,7 +1,7 @@
 {
   "dossie_id": "dossie_cruzamento_votos_emendas",
   "tema": "Transparência Parlamentar & Rastreabilidade",
-  "gerado_em_utc": "2026-12-21T16:16:15.384Z",
+  "gerado_em_utc": "2026-12-21T17:49:19.936Z",
   "pilares_conectados": [
     "congresso",
     "emendas",
@@ -104,7 +104,7 @@
       "sistema": "BRASIL_ECONOMIA_AUDIT",
       "descricao": "Séries oficiais IBGE, BCB SGS, Tesouro RTN, BIS, FMI, WDI e PWT 11.0 (1989–2026*)",
       "url": "saidas/simulador_web/dados_simulador_audit.json",
-      "raw_sha256": "69c48425b41a33c4430b6f0c67d5fc37194bc109f1d5d88129a46054453d1106"
+      "raw_sha256": "af78645880ce6ac1b3cdd06bc5b31787421fafccf5e570a36fe49d466634f9d7"
     },
     {
       "sistema": "RADAR_EMENDAS_SQLITE",

@@ -3,8 +3,10 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { montarDossies } from '../dossie/montar_dossie.mjs';
-import { validarBoletim } from '../validador_editorial.mjs';
+import { validarBoletim, validarArtigo } from '../validador_editorial.mjs';
 import { gerarBoletins } from '../gerar_boletins.mjs';
+import { gerarArtigoDiario } from '../gerar_artigo_diario.mjs';
+import { buscarMarcoCivico } from '../calendario_civico_br.mjs';
 
 async function run() {
   const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'mbc-escritor-test-'));
@@ -62,7 +64,30 @@ async function run() {
     assert.equal(checkIa.valido, false, 'Boletim gerado por IA não pode usar status sintese_deterministica');
     console.log('PASS : Gate editorial exige revisão humana para rascunhos gerados por Azure AI Foundry');
 
-    console.log('\nTotal de testes do módulo escritor/ aprovados: 6/6');
+    // Teste 7: Calendário Cívico reconhece feriados nacionais (ex.: Natal e Tiradentes)
+    const natal = buscarMarcoCivico('2026-12-25');
+    const tiradentes = buscarMarcoCivico('2026-04-21');
+    assert.ok(natal && natal.tipo === 'feriado_nacional', 'Calendário deve identificar Natal');
+    assert.ok(tiradentes && tiradentes.tipo === 'feriado_nacional', 'Calendário deve identificar Tiradentes');
+    console.log('PASS : Calendário Cívico Brasileiro identifica feriados nacionais e datas históricas');
+
+    // Teste 8: Agente Editor Diário gera acervo inaugural (5 trilhas) + feriado nacional
+    const artigosFile = path.join(tmpDir, 'artigos_diarios.json');
+    const seedRes = await gerarArtigoDiario({ dataIso: '2026-12-21', seedInicial: true, comIa: false, outFile: artigosFile });
+    assert.equal(seedRes.total_acervo, 5, 'Seed inicial deve gerar 5 artigos (1 por trilha)');
+    const natalRes = await gerarArtigoDiario({ dataIso: '2026-12-25', comIa: false, outFile: artigosFile });
+    assert.equal(natalRes.gerados[0].trilha, 'data_civica', 'Em 25/12 deve gerar automaticamente trilha data_civica');
+    console.log('PASS : Agente Editor Diário gera 5 trilhas e prioriza feriado nacional automaticamente');
+
+    // Teste 9: Gate editorial de artigos bloqueia recomendação financeira irregular e acusação
+    const artIrregular = structuredClone(seedRes.gerados[1]);
+    artIrregular.dica_cidada.passos.push('Compre ações agora com garantia de lucro!');
+    const checkFin = validarArtigo(artIrregular);
+    assert.equal(checkFin.valido, false, 'Gate deve bloquear recomendação financeira irregular');
+    assert.ok(checkFin.erros.some((e) => e.includes('recomendacao_ativo_irregular')));
+    console.log('PASS : Gate editorial de artigos bloqueia recomendação financeira irregular');
+
+    console.log('\nTotal de testes do módulo escritor/ aprovados: 9/9');
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true });
   }

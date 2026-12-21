@@ -668,6 +668,28 @@ export function consultarBoletins({ tema = null, limite = 10 } = {}) {
   };
 }
 
+export function consultarArtigos({ trilha = null, termo = null, limite = 10 } = {}) {
+  const data = lerJsonApi('artigos.json');
+  const lim = Math.max(1, Math.min(Number(limite) || 10, 30));
+  const trilhaNorm = trilha ? String(trilha).trim().toLowerCase() : null;
+  const termoNorm = termo ? norm(termo) : null;
+  const filtrados = (data.artigos || []).filter((a) => {
+    if (trilhaNorm && a.trilha !== trilhaNorm) return false;
+    if (termoNorm && !norm(`${a.titulo} ${a.subtitulo} ${a.trilha_label || ''} ${a.pergunta_reflexao || ''}`).includes(termoNorm)) {
+      return false;
+    }
+    return true;
+  });
+
+  return {
+    meta: data.meta,
+    total_encontrados: filtrados.length,
+    exibidos: Math.min(filtrados.length, lim),
+    artigos: filtrados.slice(0, lim),
+    aviso_metodologico: AVISO_NAO_ACUSACAO,
+  };
+}
+
 export function lerProtocoloTexto(tipo) {
   if (tipo === 'transparencia') {
     return fs.readFileSync(path.join(ROOT, 'transparencia', 'PROTOCOLO_TRANSPARENCIA.md'), 'utf8');

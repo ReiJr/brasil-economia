@@ -34,6 +34,8 @@ const obrigatorios = [
   'sw.js',
   'assets/icon.svg',
   'congresso/index.html',
+  'artigos/index.html',
+  'artigos/artigos.js',
   'boletins/index.html',
   'boletins/boletins.js',
   'sobre/index.html',
@@ -46,6 +48,7 @@ const obrigatorios = [
   'api/v1/emendas.json',
   'api/v1/congresso.json',
   'api/v1/boletins.json',
+  'api/v1/artigos.json',
   'api/v1/search_index.json',
   'api/v1/openapi.json',
 ];
@@ -58,7 +61,7 @@ for (const rel of obrigatorios) {
 if (falhas === 0) ok(`Todos os ${obrigatorios.length} arquivos essenciais presentes em dist/mbc`);
 
 // 2. Zero CDNs externos no Portal MBC
-const arquivosSemCdn = ['index.html', 'styles.css', 'mbc-shell.css', 'congresso/index.html', 'boletins/index.html', 'sobre/index.html'];
+const arquivosSemCdn = ['index.html', 'styles.css', 'mbc-shell.css', 'congresso/index.html', 'artigos/index.html', 'boletins/index.html', 'sobre/index.html'];
 for (const rel of arquivosSemCdn) {
   const txt = fs.readFileSync(path.join(DIST, rel), 'utf8');
   if (/https?:\/\/.*(cdn|googleapis|unpkg|jsdelivr|cloudflare)/i.test(txt)) {
@@ -68,7 +71,7 @@ for (const rel of arquivosSemCdn) {
 ok('Zero CDNs externos nos arquivos do Portal MBC');
 
 // 3. JSONs de api/v1 válidos, sem NaN/Infinity e sem CPF completo (LGPD)
-const apiFiles = ['catalog.json', 'resumo.json', 'economia.json', 'emendas.json', 'congresso.json', 'boletins.json', 'search_index.json', 'openapi.json'];
+const apiFiles = ['catalog.json', 'resumo.json', 'economia.json', 'emendas.json', 'congresso.json', 'boletins.json', 'artigos.json', 'search_index.json', 'openapi.json'];
 for (const nome of apiFiles) {
   const txt = fs.readFileSync(path.join(DIST, 'api', 'v1', nome), 'utf8');
   if (/\b(NaN|Infinity)\b/.test(txt)) fail(`NaN/Infinity detectado em api/v1/${nome}`);
@@ -79,7 +82,7 @@ for (const nome of apiFiles) {
     fail(`JSON inválido em api/v1/${nome}: ${err.message}`);
   }
 }
-ok('Todos os 8 arquivos de api/v1 são JSON válidos, sem NaN/Infinity e em conformidade LGPD');
+ok('Todos os 9 arquivos de api/v1 são JSON válidos, sem NaN/Infinity e em conformidade LGPD');
 
 // 4. Validar manifest.webmanifest
 try {

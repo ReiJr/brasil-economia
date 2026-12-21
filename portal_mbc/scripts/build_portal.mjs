@@ -13,6 +13,7 @@ const PATHS = {
   radarDir: path.join(ROOT, 'saidas', 'radar_emendas'),
   congressoDir: path.join(ROOT, 'saidas', 'congresso_web'),
   boletinsFile: path.join(ROOT, 'escritor', 'dados', 'boletins.json'),
+  artigosFile: path.join(ROOT, 'escritor', 'dados', 'artigos_diarios.json'),
   portalWebDir: path.join(ROOT, 'portal_mbc', 'web'),
   distDir: path.join(ROOT, 'dist', 'mbc'),
 };
@@ -170,7 +171,28 @@ function carregarBoletins() {
   };
 }
 
-function construirContratoApi({ sim, radar, cong, boletins, geradoEm }) {
+function carregarArtigosDiarios() {
+  if (!fs.existsSync(PATHS.artigosFile)) {
+    return {
+      meta: { total_artigos: 0, trilhas: [] },
+      artigos: [],
+    };
+  }
+  const parsed = JSON.parse(fs.readFileSync(PATHS.artigosFile, 'utf8'));
+  const publicaveis = (parsed.artigos || []).filter(
+    (a) => a.status === 'editorial_deterministico' || a.status === 'editorial_ia_validado' || a.status === 'aprovado_publicacao'
+  );
+  return {
+    meta: {
+      ...(parsed.meta || {}),
+      total_artigos: publicaveis.length,
+      raw_sha256: sha256File(PATHS.artigosFile),
+    },
+    artigos: publicaveis,
+  };
+}
+
+function construirContratoApi({ sim, radar, cong, boletins, artigos, geradoEm }) {
   const simKpis = sim.data.aba1?.kpis || {};
   const serieAnual = (sim.data.aba1?.serie_anual || []).map((p) => ({
     periodo: p.periodo,
@@ -377,7 +399,7 @@ function construirContratoApi({ sim, radar, cong, boletins, geradoEm }) {
         status: 'ativo',
         rota_web: 'economia/index.html',
         endpoint_api: 'api/v1/economia.json',
-        resumo: 'Séries oficiais desde 1989, 6 estudos auditados, Simulador Interativo (2027–2036) comparando escolas rivais e Glossário com 38 termos.',
+        resumo: `Séries oficiais desde 1989, 7 estudos auditados (incluindo Banco Central 1989–2026), Simulador Interativo (2027–2036) comparando escolas rivais e Glossário com ${sim.glossario.length} termos.`,
       },
       {
         id: 'emendas',
@@ -405,6 +427,7 @@ function construirContratoApi({ sim, radar, cong, boletins, geradoEm }) {
       'api/v1/emendas.json',
       'api/v1/congresso.json',
       'api/v1/boletins.json',
+      'api/v1/artigos.json',
       'api/v1/search_index.json',
       'api/v1/openapi.json',
     ],
@@ -589,6 +612,19 @@ function construirContratoApi({ sim, radar, cong, boletins, geradoEm }) {
       subtitulo: `Boletim MBC (${bol.tema}) · ${bol.subtitulo}`,
       url: `boletins/index.html#${encodeURIComponent(bol.id)}`,
       keywords: normalizarTexto(`boletim explicador escritor ${bol.tema} ${bol.titulo} ${bol.subtitulo} congresso economia emendas`),
+    });
+  }
+
+  for (const art of artigos.artigos || []) {
+    const pilarArt = art.trilha === 'congresso' ? 'congresso' : art.trilha === 'cidadania' ? 'emendas' : 'economia';
+    searchItems.push({
+      id: `art:${art.id}`,
+      tipo: 'artigo',
+      pilar: pilarArt,
+      titulo: art.titulo,
+      subtitulo: `Artigo Diário (${art.data} · ${art.trilha_label || art.trilha}) · ${art.subtitulo}`,
+      url: `artigos/index.html#${encodeURIComponent(art.id)}`,
+      keywords: normalizarTexto(`artigo diario editor ${art.data} ${art.trilha} ${art.trilha_label || ''} ${art.titulo} ${art.subtitulo} ${art.pergunta_reflexao || ''}`),
     });
   }
 
@@ -808,10 +844,17 @@ function construirContratoApi({ sim, radar, cong, boletins, geradoEm }) {
           responses: { '200': { description: 'Boletins auditados com proveniência SHA-256' } },
         },
       },
+      '/api/v1/artigos.json': {
+        get: {
+          operationId: 'listarArtigosDiariosMbc',
+          summary: 'Lista artigos cidadãos diários (economia, proteção financeira, cidadania ativa e datas históricas)',
+          responses: { '200': { description: 'Acervo de artigos diários auditados' } },
+        },
+      },
     },
   };
 
-  return { catalog, resumo, economia, emendas, congresso, boletins, searchIndex, openapi };
+  return { catalog, resumo, economia, emendas, congresso, boletins, artigos, searchIndex, openapi };
 }
 
 function copiarDiretorio(origem, destino, filtro = () => true) {
@@ -851,7 +894,8 @@ export function buildPortalMbc() {
   const radar = carregarDadosRadar();
   const cong = carregarDadosCongresso();
   const boletins = carregarBoletins();
-  const contrato = construirContratoApi({ sim, radar, cong, boletins, geradoEm });
+  const artigos = carregarArtigosDiarios();
+  const contrato = construirContratoApi({ sim, radar, cong, boletins, artigos, geradoEm });
 
   // Limpar e recriar dist/mbc
   fs.rmSync(PATHS.distDir, { recursive: true, force: true });
@@ -870,6 +914,7 @@ export function buildPortalMbc() {
     'emendas.json': contrato.emendas,
     'congresso.json': contrato.congresso,
     'boletins.json': contrato.boletins,
+    'artigos.json': contrato.artigos,
     'search_index.json': contrato.searchIndex,
     'openapi.json': contrato.openapi,
   };
@@ -901,6 +946,7 @@ export function buildPortalMbc() {
     },
     congresso: contrato.congresso,
     boletins: contrato.boletins,
+    artigos: contrato.artigos,
     search_index: contrato.searchIndex,
   };
   const bundleJs = `// Arquivo gerado automaticamente por portal_mbc/scripts/build_portal.mjs\n// Nao editar manualmente.\nwindow.MBC_PORTAL_DATA = ${JSON.stringify(portalBundle)};\n`;
@@ -946,6 +992,7 @@ export function buildPortalMbc() {
     totalGlossarioCongresso: cong?.glossario?.length || 0,
     totalVotacoesCongresso: cong?.data?.resumo?.total_votacoes || 0,
     totalBoletins: contrato.boletins.boletins.length,
+    totalArtigosDiarios: contrato.artigos.artigos.length,
   };
 }
 

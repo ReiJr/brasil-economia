@@ -58,8 +58,8 @@ function runMcpTests() {
         console.log(`OK   : initialize -> ${init.serverInfo.name} v${init.serverInfo.version}`);
 
         const toolsRes = await call('tools/list');
-        if (!Array.isArray(toolsRes.tools) || toolsRes.tools.length !== 11) {
-          throw new Error(`Esperava 11 tools MCP, recebeu ${toolsRes.tools?.length}`);
+        if (!Array.isArray(toolsRes.tools) || toolsRes.tools.length !== 12) {
+          throw new Error(`Esperava 12 tools MCP, recebeu ${toolsRes.tools?.length}`);
         }
         console.log(`OK   : tools/list -> ${toolsRes.tools.map((t) => t.name).join(', ')}`);
 
@@ -131,6 +131,12 @@ function runMcpTests() {
           throw new Error('mbc_consultar_boletins retornou 0 boletins');
         }
         console.log(`OK   : mbc_consultar_boletins -> ${boletins.total_encontrados} boletim(ns) auditado(s)`);
+
+        const artigos = JSON.parse((await call('tools/call', { name: 'mbc_consultar_artigos', arguments: { limite: 5 } })).content[0].text);
+        if (!Array.isArray(artigos.artigos) || artigos.total_encontrados < 1) {
+          throw new Error('mbc_consultar_artigos retornou 0 artigos');
+        }
+        console.log(`OK   : mbc_consultar_artigos -> ${artigos.total_encontrados} artigo(s) diário(s)`);
 
         const cat = await call('resources/read', { uri: 'mbc://catalog' });
         if (!cat.contents?.[0]?.text?.includes('Movimento Brasil Conhece')) {

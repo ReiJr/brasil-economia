@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mbc-portal-v3';
+const CACHE_NAME = 'mbc-portal-v4';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -10,6 +10,8 @@ const CORE_ASSETS = [
   './manifest.webmanifest',
   './assets/icon.svg',
   './congresso/index.html',
+  './artigos/index.html',
+  './artigos/artigos.js',
   './boletins/index.html',
   './boletins/boletins.js',
   './sobre/index.html',
@@ -17,6 +19,7 @@ const CORE_ASSETS = [
   './api/v1/resumo.json',
   './api/v1/congresso.json',
   './api/v1/boletins.json',
+  './api/v1/artigos.json',
 ];
 
 self.addEventListener('install', (event) => {

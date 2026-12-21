@@ -172,6 +172,24 @@
         .join('');
     }
 
+    const listaArt = document.getElementById('lista-artigos-home');
+    if (listaArt) {
+      const artigos = (DATA.artigos?.artigos || []).slice(0, 4);
+      listaArt.innerHTML = artigos
+        .map((a) => `
+          <li>
+            <a class="pulse-item" href="artigos/index.html#${encodeURIComponent(a.id)}">
+              <div>
+                <strong>${escapeHtml(a.titulo)}</strong>
+                <small>${escapeHtml(a.data)} · ${escapeHtml(a.trilha_label || a.trilha)}</small>
+              </div>
+              <span class="pulse-val">Ler →</span>
+            </a>
+          </li>
+        `)
+        .join('');
+    }
+
     const listaBol = document.getElementById('lista-boletins-home');
     if (listaBol) {
       const boletins = DATA.boletins?.boletins || [];
@@ -211,6 +229,7 @@
       glossario_congresso: 'Glossário Congresso',
       proposicao: 'Proposição',
       estudo: 'Estudo & Simulador',
+      artigo: 'Artigo Diário',
       boletim: 'Boletim MBC',
       congresso: 'Congresso',
     };

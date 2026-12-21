@@ -1,6 +1,6 @@
 {
-  "gerado_em_utc": "2026-12-21T17:11:44.767Z",
-  "total_itens": 694,
+  "gerado_em_utc": "2026-12-21T17:49:20.267Z",
+  "total_itens": 699,
   "itens": [
     {
       "id": "eco:estudo_01",
@@ -91,6 +91,51 @@
       "subtitulo": "Boletim MBC (Panorama Geral do Brasil (3 Pilares)) · Resumo cidadão conectando 67 votações no Congresso, 38 anos de séries econômicas e 260 municípios no Radar de Emendas.",
       "url": "boletins/index.html#boletim_panorama_mbc",
       "keywords": "boletim explicador escritor panorama geral do brasil (3 pilares) panorama brasil conhece: o retrato auditado dos 3 pilares em 2 minutos resumo cidadao conectando 67 votacoes no congresso, 38 anos de series economicas e 260 municipios no radar de emendas. congresso economia emendas"
+    },
+    {
+      "id": "art:artigo_2026-12-21_economia_bc_juros",
+      "tipo": "artigo",
+      "pilar": "economia",
+      "titulo": "Banco Central, Selic e Dívida: por que os juros pesam tanto no Brasil?",
+      "subtitulo": "Artigo Diário (2026-12-21 · Economia & Seu Bolso) · Com juro real de 9,18% e Dívida Bruta em 83,7% do PIB, o novo Estudo 07 do MBC mostra o que os dados de 1989 a 2026 revelam.",
+      "url": "artigos/index.html#artigo_2026-12-21_economia_bc_juros",
+      "keywords": "artigo diario editor 2026-12-21 economia economia & seu bolso banco central, selic e divida: por que os juros pesam tanto no brasil? com juro real de 9,18% e divida bruta em 83,7% do pib, o novo estudo 07 do mbc mostra o que os dados de 1989 a 2026 revelam. na sua visao, qual combinacao de responsabilidade fiscal e estimulo a produtividade seria mais justa para derrubar os juros sem deixar a inflacao voltar?"
+    },
+    {
+      "id": "art:artigo_2026-12-20_protecao_bolso_juros",
+      "tipo": "artigo",
+      "pilar": "economia",
+      "titulo": "Como proteger o orçamento da família em um país de juros e spread altos",
+      "subtitulo": "Artigo Diário (2026-12-20 · Proteção & Educação Financeira) · Educação financeira cidadã sem fórmulas mágicas: entendendo inflação, crédito caro e reserva de emergência a partir dos dados oficiais do BCB e IBGE.",
+      "url": "artigos/index.html#artigo_2026-12-20_protecao_bolso_juros",
+      "keywords": "artigo diario editor 2026-12-20 protecao protecao & educacao financeira como proteger o orcamento da familia em um pais de juros e spread altos educacao financeira cidada sem formulas magicas: entendendo inflacao, credito caro e reserva de emergencia a partir dos dados oficiais do bcb e ibge. qual gasto mensal da sua casa mais subiu nos ultimos 12 meses — e que ajuste pratico ajudaria a proteger melhor sua renda?"
+    },
+    {
+      "id": "art:artigo_2026-12-19_cidadania_cobrar_eleitos",
+      "tipo": "artigo",
+      "pilar": "emendas",
+      "titulo": "Guia prático de cidadania: como acompanhar e cobrar seus eleitos com fatos",
+      "subtitulo": "Artigo Diário (2026-12-19 · Cidadania Ativa & Cobrança) · Aprenda em 3 passos a consultar como seu deputado ou senador votou, verificar emendas da sua cidade e usar a Lei de Acesso à Informação (LAI).",
+      "url": "artigos/index.html#artigo_2026-12-19_cidadania_cobrar_eleitos",
+      "keywords": "artigo diario editor 2026-12-19 cidadania cidadania ativa & cobranca guia pratico de cidadania: como acompanhar e cobrar seus eleitos com fatos aprenda em 3 passos a consultar como seu deputado ou senador votou, verificar emendas da sua cidade e usar a lei de acesso a informacao (lai). se voce pudesse fazer hoje uma unica pergunta objetiva ao representante do seu estado no congresso, qual tema escolheria?"
+    },
+    {
+      "id": "art:artigo_2026-12-18_congresso_pl_plp_pec",
+      "tipo": "artigo",
+      "pilar": "congresso",
+      "titulo": "Entenda como o Congresso votou projetos e emendas entre novembro e dezembro de 2026",
+      "subtitulo": "Artigo Diário (2026-12-18 · Congresso & Orçamento) · Veja o que foi votado, como o orçamento federal é impactado e o que isso significa para o Brasil",
+      "url": "artigos/index.html#artigo_2026-12-18_congresso_pl_plp_pec",
+      "keywords": "artigo diario editor 2026-12-18 congresso congresso & orcamento entenda como o congresso votou projetos e emendas entre novembro e dezembro de 2026 veja o que foi votado, como o orcamento federal e impactado e o que isso significa para o brasil voce acha que votacoes de projetos com impacto no orcamento publico deveriam ter sempre registro nominal individual e estimativa fiscal publica?"
+    },
+    {
+      "id": "art:artigo_data_civica_2026-12-17",
+      "tipo": "artigo",
+      "pilar": "economia",
+      "titulo": "Natal — Solidariedade, Paz Social e Reflexão sobre o Ano",
+      "subtitulo": "Artigo Diário (2026-12-17 · Datas Históricas & Reflexão) · Contexto histórico, importância institucional e reflexão cidadã sobre Natal.",
+      "url": "artigos/index.html#artigo_data_civica_2026-12-17",
+      "keywords": "artigo diario editor 2026-12-17 data_civica datas historicas & reflexao natal — solidariedade, paz social e reflexao sobre o ano contexto historico, importancia institucional e reflexao cidada sobre natal. neste fim de ano, como podemos exercitar o dialogo respeitoso — baseado em fatos verificaveis e empatia — dentro da nossa familia e comunidade?"
     },
     {
       "id": "g_eco:pib (produto interno bruto)",

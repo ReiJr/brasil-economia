@@ -43,10 +43,10 @@
 
         <div class="quick-questions">
           <span class="quick-label">Comece por uma pergunta:</span>
+          <a class="q-chip" href="artigos/index.html">Artigo Cidadão do Dia</a>
+          <a class="q-chip" href="economia/index.html?tab=tab-bc">Banco Central (1989–2026) · Novo</a>
           <a class="q-chip" href="congresso/index.html">O que o Congresso votou recentemente?</a>
-          <a class="q-chip" href="congresso/index.html?tab=tab-parlamentares">Como meu deputado votou × emendas?</a>
           <a class="q-chip" href="emendas/index.html">Quanto minha cidade recebeu em emendas?</a>
-          <a class="q-chip" href="economia/index.html?tab=tab-juros">Por que os juros no Brasil são tão altos?</a>
           <a class="q-chip" href="economia/index.html?tab=tab-simulador">Simular a economia até 2036</a>
         </div>
       </div>
@@ -110,7 +110,7 @@
             </div>
             <h3>Economia Brasileira &amp; Simulador (1989–2036)</h3>
             <p>
-              Entenda PIB, juros, dívida pública, produtividade, poupança e salário mínimo com 6 estudos auditados e um simulador que coloca <strong>escolas econômicas rivais lado a lado</strong>.
+              Entenda PIB, Banco Central, juros, dívida pública, produtividade, poupança e salário mínimo com <strong>7 estudos auditados</strong> e um simulador que coloca <strong>escolas econômicas rivais lado a lado</strong>.
             </p>
             <div class="pillar-metrics">
               <div class="p-metric">
@@ -132,8 +132,8 @@
             </div>
             <div class="pillar-actions">
               <a class="btn btn-primary" href="economia/index.html">Abrir Economia</a>
+              <a class="btn btn-sm" href="economia/index.html?tab=tab-bc">Banco Central (Novo)</a>
               <a class="btn btn-sm" href="economia/index.html?tab=tab-simulador">Simulador 2036</a>
-              <a class="btn btn-sm" href="economia/index.html?tab=tab-glossario">Glossário</a>
             </div>
           </article>
 
@@ -247,15 +247,28 @@
           </div>
         </div>
 
-        <div class="card" style="margin-top:18px">
-          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:10px">
-            <div>
-              <h3>Boletins MBC — Os 3 Pilares Conectados em Linguagem Cidadã</h3>
-              <p class="card-sub" style="margin-bottom:0">Sínteses determinísticas ligando Congresso, Economia e Emendas com hashes SHA-256 e texto pronto para compartilhar.</p>
+        <div class="grid-2" style="margin-top:18px">
+          <div class="card">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:10px">
+              <div>
+                <h3>Artigos Cidadãos Diários (Editor MBC)</h3>
+                <p class="card-sub" style="margin-bottom:0">Leitura diária sobre economia, proteção financeira, cidadania ativa e feriados nacionais.</p>
+              </div>
+              <a class="btn btn-primary btn-sm" href="artigos/index.html">Ver Artigos →</a>
             </div>
-            <a class="btn btn-primary btn-sm" href="boletins/index.html">Ler Boletins Completos →</a>
+            <ul class="pulse-list" id="lista-artigos-home"></ul>
           </div>
-          <ul class="pulse-list" id="lista-boletins-home"></ul>
+
+          <div class="card">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:10px">
+              <div>
+                <h3>Boletins MBC — Os 3 Pilares Conectados</h3>
+                <p class="card-sub" style="margin-bottom:0">Sínteses determinísticas ligando Congresso, Economia e Emendas com hashes SHA-256.</p>
+              </div>
+              <a class="btn btn-sm" href="boletins/index.html">Ver Boletins →</a>
+            </div>
+            <ul class="pulse-list" id="lista-boletins-home"></ul>
+          </div>
         </div>
       </div>
     </section>
@@ -313,6 +326,7 @@
             <li><a href="economia/index.html">Economia Brasileira (1989–2036)</a></li>
             <li><a href="emendas/index.html">Radar de Emendas &amp; Transparência</a></li>
             <li><a href="congresso/index.html">Dia Legislativo Federal (Congresso)</a></li>
+            <li><a href="artigos/index.html">Artigos Cidadãos Diários</a></li>
             <li><a href="boletins/index.html">Boletins &amp; Explicadores MBC</a></li>
           </ul>
         </div>

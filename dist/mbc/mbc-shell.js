@@ -21,6 +21,7 @@
       { id: 'economia', label: 'Economia', href: urlPara('economia/index.html') },
       { id: 'emendas', label: 'Emendas', href: urlPara('emendas/index.html') },
       { id: 'congresso', label: 'Congresso', href: urlPara('congresso/index.html') },
+      { id: 'artigos', label: 'Artigos', href: urlPara('artigos/index.html') },
       { id: 'boletins', label: 'Boletins', href: urlPara('boletins/index.html') },
       { id: 'sobre', label: 'Protocolo & API', href: urlPara('sobre/index.html') },
     ];
