@@ -30,36 +30,66 @@
       id: "inercia",
       nome: "1. Inércia (LC 200 sem ajuste)",
       desc: "Mantém as regras atuais sem entregar a EC 143; juros altos e obrigatórias empurram a dívida para cima.",
+      corrente: "Sem Reforma / Inércia",
+      correnteBadge: "badge-muted",
+      naPratica: "Mantém o orçamento rodando no piloto automático sob o Arcabouço atual, sem cortar renúncias fiscais, sem ampliar obras públicas (0,55% PIB) e sem reformas de produtividade ou crédito.",
+      aposta: "Evita o desgaste político imediato de aprovar cortes de privilégios ou reformas impopulares no Congresso.",
+      risco: "Os juros reais altos e o avanço automático de benefícios obrigatórios fazem a dívida pública crescer todos os anos, travando investimento e renda.",
       inputs: { aperto: 0, gnd4: 0.55, ptf: 0.0, spread: 0.0, cambio: 0 },
     },
     {
       id: "ec143_plena",
       nome: "2. EC 143/2026 — Execução Plena",
       desc: "Entrega integral de corte de renúncias, CIDE, travas e Fundo de Obras (GND 4 sobe a 0,85% PIB).",
+      corrente: "Linha Fiscalista / Ortodoxa",
+      correnteBadge: "badge-amber",
+      naPratica: "Cumpre 100% da EC 143/2026: corta -20% de renúncias fiscais e -10% de emendas, aplica travas de gastos e usa o Fundo Estruturante para elevar obras públicas para 0,85% do PIB.",
+      aposta: "Sinaliza responsabilidade fiscal forte para derrubar o prêmio de risco, reduzir os juros reais e abrir espaço gradual para o setor privado investir.",
+      risco: "Sem uma agenda mais ambiciosa de produtividade e queda do spread bancário, a economia cresce devagar e o gatilho pode levar anos para desligar.",
       inputs: { aperto: 100, gnd4: 0.85, ptf: 0.15, spread: -1.5, cambio: 0 },
     },
     {
       id: "ec143_asfixia",
       nome: "3. EC 143/2026 — Risco de Asfixia (40%)",
       desc: "Congresso barra corte de renúncias; sobra o corte linear de -30% no custeio administrativo e obras caem a 0,42%.",
+      corrente: "Ajuste Incompleto / Alerta",
+      correnteBadge: "badge-coral",
+      naPratica: "Simula o risco político real: lobbies barram o corte de renúncias tributárias e só sobram cortes lineares no funcionamento da máquina pública e no dinheiro de obras (0,42% PIB).",
+      aposta: "Nenhuma escola recomenda este caminho — ele serve como teste de estresse do que acontece quando o ajuste recai só sobre serviços e obras.",
+      risco: "O custeio cai abaixo do piso histórico (0,51% PIB), sufocando universidades, fiscalização e manutenção, sem conseguir estabilizar a dívida pública.",
       inputs: { aperto: 40, gnd4: 0.42, ptf: 0.0, spread: 0.0, cambio: 0 },
     },
     {
       id: "suecia_canada",
       nome: "4. Austeridade Estilo Suécia/Canadá",
       desc: "Corte crível em gasto corrente preservando obras, com câmbio competitivo (+10%) e queda forte de juros e spread.",
+      corrente: "Linha Fiscalista / Ortodoxa",
+      correnteBadge: "badge-amber",
+      naPratica: "Aplica ajuste crível focado em gastos correntes e renúncias (preservando obras em 0,65% PIB), combinado com câmbio mais competitivo (+10%) para exportações e redução de -5 p.p. no spread bancário.",
+      aposta: "Reproduz o dividendo de credibilidade de Suécia (1993) e Canadá (1994): derruba juros reais rapidamente e faz exportações e investimento privado puxarem o PIB.",
+      risco: "A depreciação cambial pressiona a inflação no curto prazo e exige forte coordenação monetária e apoio político contínuo para não repetir o erro de 2015–19.",
       inputs: { aperto: 95, gnd4: 0.65, ptf: 0.45, spread: -5.0, cambio: 10 },
     },
     {
       id: "desenvolvimentista",
       nome: "5. Impulso Desenvolvimentista",
       desc: "Forte salto em obras públicas (1,65% PIB), crédito barato e câmbio competitivo — grande divergência SFC vs. NK.",
+      corrente: "Linha Desenvolvimentista / Heterodoxa",
+      correnteBadge: "badge-teal",
+      naPratica: "Triplica o investimento público físico para 1,65% do PIB, barateia o crédito produtivo (-4,5 p.p. no spread) e adota câmbio competitivo (+10%) para reindustrializar sem aperto fiscal rígido.",
+      aposta: "Aposta que grandes obras e crédito barato puxam o investimento privado complementar (efeito multiplicador), geram empregos e fazem o PIB crescer mais rápido do que a dívida.",
+      risco: "Na visão Novo-Keynesiana (NK), expandir gastos sem âncora fiscal eleva o risco-país, mantém os juros perto de 9%–10% e pode fazer a dívida disparar.",
       inputs: { aperto: 15, gnd4: 1.65, ptf: 0.25, spread: -4.5, cambio: 10 },
     },
     {
       id: "pacto_hibrido",
       nome: "6. Pacto Híbrido + Produtividade",
       desc: "Âncora fiscal plena + Fundo Estruturante (1,25% PIB) + reforma de produtividade e queda de spread. Saída estrutural.",
+      corrente: "Estratégia Híbrida (Convergência)",
+      correnteBadge: "badge-emerald",
+      naPratica: "Combina os melhores instrumentos das duas escolas: corta privilégios/renúncias (100% EC 143), dobra obras para 1,25% PIB via Fundo Estruturante, acelera produtividade (+0,85 p.p./ano) e reduz o spread em -6 p.p.",
+      aposta: "Entrega credibilidade fiscal (derrubando juros) ao mesmo tempo em que destrava infraestrutura, indústria e renda na base — funciona sob ambas as teorias.",
+      risco: "É o plano mais exigente em governança política: precisa de aprovação no Congresso, boa gestão de obras públicas e persistência por 10 anos seguidos.",
       inputs: { aperto: 100, gnd4: 1.25, ptf: 0.85, spread: -6.0, cambio: 5 },
     },
   ];
@@ -1136,11 +1166,27 @@
   // ========================================================================
   const simState = {
     presetId: "ec143_plena",
+    basePresetId: "ec143_plena",
     inputs: Object.assign({}, PRESETS[1].inputs),
     schoolLens: "ambas",
     customParams: { enabled: false, phi_d: null, lambda_infra: null, k_mult: null },
     lastResult: null,
   };
+
+  function applySimPreset(presetId, scrollToGuide) {
+    const pr = PRESETS.find((x) => x.id === presetId);
+    if (!pr) return;
+    simState.presetId = pr.id;
+    simState.basePresetId = pr.id;
+    simState.inputs = Object.assign({}, pr.inputs);
+    syncSlidersFromState();
+    updatePresetHighlight();
+    runAndRenderSim();
+    if (scrollToGuide) {
+      const target = document.getElementById("sim-action-guide");
+      if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }
 
   function initAba2() {
     const presetWrap = document.getElementById("sim-presets");
@@ -1149,15 +1195,7 @@
     ).join("");
 
     presetWrap.querySelectorAll(".preset-btn").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const pr = PRESETS.find((x) => x.id === btn.dataset.preset);
-        if (!pr) return;
-        simState.presetId = pr.id;
-        simState.inputs = Object.assign({}, pr.inputs);
-        syncSlidersFromState();
-        updatePresetHighlight();
-        runAndRenderSim();
-      });
+      btn.addEventListener("click", () => applySimPreset(btn.dataset.preset, false));
     });
 
     const bindSlider = (id, key) => {
@@ -1177,12 +1215,8 @@
     bindSlider("sl-cambio", "cambio");
 
     document.getElementById("btn-sim-reset").addEventListener("click", () => {
-      simState.presetId = "ec143_plena";
-      simState.inputs = Object.assign({}, PRESETS[1].inputs);
       resetDeepParams();
-      syncSlidersFromState();
-      updatePresetHighlight();
-      runAndRenderSim();
+      applySimPreset("ec143_plena", false);
     });
 
     document.getElementById("sel-escola").addEventListener("change", (e) => {
@@ -1221,6 +1255,7 @@
       downloadText(`simulacao_brasil_2027_2036_${simState.presetId}.csv`, toCSV(rows, Object.keys(rows[0])), "text/csv;charset=utf-8");
     });
 
+    initSimQuiz();
     syncSlidersFromState();
     updateDeepParamLabels();
     runAndRenderSim();
@@ -1275,10 +1310,56 @@
   function runAndRenderSim() {
     const res = simulateScenario(simState.inputs, simState.customParams, DATA.baseline_simulador);
     simState.lastResult = res;
+    renderSimActionGuide();
     renderSimKPIs(res);
     renderSimCharts(res);
-    renderSimNarrative(res);
+    renderSimConclusion(res);
+    renderSimTwoSides(res);
     renderSimTable(res);
+  }
+
+  function renderSimActionGuide() {
+    const basePr = PRESETS.find((p) => p.id === simState.basePresetId) || PRESETS[1];
+    const isCustom = simState.presetId === "custom";
+    const inp = simState.inputs;
+    const changes = [];
+    if (isCustom) {
+      if (Math.abs(inp.aperto - basePr.inputs.aperto) > 0.01) changes.push(`Fiscal: ${fmt(basePr.inputs.aperto, 0)}% → ${fmt(inp.aperto, 0)}%`);
+      if (Math.abs(inp.gnd4 - basePr.inputs.gnd4) > 0.005) changes.push(`Obras GND 4: ${fmt(basePr.inputs.gnd4, 2)}% → ${fmt(inp.gnd4, 2)}%`);
+      if (Math.abs(inp.ptf - basePr.inputs.ptf) > 0.005) changes.push(`Produtividade: +${fmt(basePr.inputs.ptf, 2)} → +${fmt(inp.ptf, 2)} p.p.`);
+      if (Math.abs(inp.spread - basePr.inputs.spread) > 0.01) changes.push(`Spread: ${fmt(basePr.inputs.spread, 1)} → ${fmt(inp.spread, 1)} p.p.`);
+      if (Math.abs(inp.cambio - basePr.inputs.cambio) > 0.01) changes.push(`Câmbio: ${fmtSigned(basePr.inputs.cambio, 0, "%")} → ${fmtSigned(inp.cambio, 0, "%")}`);
+    }
+
+    const titleTxt = isCustom ? `Plano Personalizado (a partir de: ${basePr.nome})` : basePr.nome;
+    const statusBadge = isCustom
+      ? `<span class="badge badge-indigo">Personalizado pelo Cidadão</span>`
+      : `<span class="badge ${basePr.correnteBadge}">${basePr.corrente}</span>`;
+    const customBar = isCustom && changes.length
+      ? `<div class="action-custom-chips"><strong>Controles alterados:</strong> ${changes.map((c) => `<span class="badge badge-muted">${c}</span>`).join("")}</div>`
+      : "";
+
+    document.getElementById("sim-action-guide").innerHTML = `
+      <div class="action-guide-head">
+        <h4 class="action-guide-title">${titleTxt}</h4>
+        <div style="display:flex;gap:.4rem;flex-wrap:wrap">${statusBadge}${isCustom ? `<span class="badge ${basePr.correnteBadge}">Base: ${basePr.corrente}</span>` : ""}</div>
+      </div>
+      <div class="action-guide-cols">
+        <div class="action-guide-col">
+          <h5 style="color:${COLORS.teal}">O que esse plano faz na prática</h5>
+          <p>${basePr.naPratica}</p>
+        </div>
+        <div class="action-guide-col">
+          <h5 style="color:${COLORS.emerald}">Aposta principal</h5>
+          <p>${basePr.aposta}</p>
+        </div>
+        <div class="action-guide-col">
+          <h5 style="color:${COLORS.coral}">Maior risco</h5>
+          <p>${basePr.risco}</p>
+        </div>
+      </div>
+      ${customBar}
+    `;
   }
 
   function renderSimKPIs(res) {
@@ -1374,63 +1455,273 @@
     renderLineChart("chart-sim-pib-renda", { labels, yDec: 0, refLines: [{ value: 100, color: COLORS.slate, label: "2026 = 100", dash: "2,3" }], series: prSeries });
   }
 
-  function renderSimNarrative(res) {
+  function renderSimConclusion(res) {
     const sfc = res.SFC;
     const nk = res.NK;
     const inp = res.inputs;
-    const ganhos = [];
-    const riscos = [];
+    const avgPib = (sfc.dPIB_vs_base_pct + nk.dPIB_vs_base_pct) / 2;
+    const avgR40 = (sfc.dRenda40_vs_base_pct + nk.dRenda40_vs_base_pct) / 2;
+    const minCust = Math.min(sfc.final.custeio, nk.final.custeio);
+    const diffDbgg = Math.abs(sfc.final.dbgg - nk.final.dbgg);
+    const diffPib = Math.abs(sfc.dPIB_vs_base_pct - nk.dPIB_vs_base_pct);
+    const desligouAlgum = Boolean(sfc.anoDesligouGatilho || nk.anoDesligouGatilho);
+    const asfixia = minCust < 0.51;
 
-    if (sfc.dPIB_vs_base_pct > 1.0 && nk.dPIB_vs_base_pct > 1.0) {
-      ganhos.push(`O PIB cresce <strong>${fmtSigned(sfc.dPIB_vs_base_pct, 1, "%")} (SFC)</strong> a <strong>${fmtSigned(nk.dPIB_vs_base_pct, 1, "%")} (NK)</strong> acima da inércia até 2036.`);
-    } else if (sfc.dPIB_vs_base_pct > 1.5 || nk.dPIB_vs_base_pct > 1.5) {
-      ganhos.push(`Há ganho expressivo de PIB em uma das lentes (${fmtSigned(Math.max(sfc.dPIB_vs_base_pct, nk.dPIB_vs_base_pct), 1, "%")}).`);
+    // 1. Veredito + Badge de status
+    let badgeTxt = "Resultado Dividido Entre Escolas";
+    let badgeCls = "badge-amber";
+    let verdict = "";
+    if (asfixia) {
+      badgeTxt = "Risco de Asfixia de Serviços";
+      badgeCls = "badge-coral";
+      verdict = `A máquina pública cai abaixo do piso histórico (${fmt(minCust, 2)}% PIB) — universidades, fiscalização e manutenção ficam sufocadas.`;
+    } else if (avgPib >= 4.0 && avgR40 >= 3.0 && nk.final.dbgg <= 112 && sfc.final.dbgg <= 112) {
+      badgeTxt = "Caminho Sustentável";
+      badgeCls = "badge-emerald";
+      verdict = `Combinação equilibrada: a economia cresce mais (+${fmt(avgPib, 1)}% vs. Inércia), a base ganha renda e a dívida perde força nas duas escolas.`;
+    } else if (diffDbgg >= 24 || diffPib >= 2.8) {
+      badgeTxt = "Resultado Dividido Entre Escolas";
+      badgeCls = "badge-indigo";
+      verdict = `Forte disputa de premissas: a visão Desenvolvimentista (SFC) vê ganho de PIB (+${fmt(sfc.dPIB_vs_base_pct, 1)}%), enquanto a Ortodoxa (NK) alerta para dívida em ${fmt(nk.final.dbgg, 1)}% e juro de ${fmt(nk.final.r, 1)}%.`;
+    } else if (nk.final.dbgg > 115 || sfc.final.dbgg > 115) {
+      badgeTxt = "Risco de Juros e Dívida Alta";
+      badgeCls = "badge-coral";
+      verdict = `Sem reformas adicionais, a dívida segue subindo até ${fmt(Math.max(sfc.final.dbgg, nk.final.dbgg), 1)}% do PIB em 2036 e mantém os juros pressionados.`;
     } else {
-      ganhos.push(`Cenário sem aceleração estrutural relevante do PIB (SFC ${fmtSigned(sfc.dPIB_vs_base_pct, 1, "%")} | NK ${fmtSigned(nk.dPIB_vs_base_pct, 1, "%")}).`);
-    }
-    if (nk.dDBGG_vs_base_pp < -15) {
-      ganhos.push(`A DBGG termina <strong>${fmt(Math.abs(sfc.dDBGG_vs_base_pp), 1)} a ${fmt(Math.abs(nk.dDBGG_vs_base_pp), 1)} p.p. abaixo</strong> da inércia.`);
-    }
-    if (nk.anoDesligouGatilho || sfc.anoDesligouGatilho) {
-      ganhos.push(`Estabiliza a dívida e <strong>desliga o gatilho da EC 143</strong> (${nk.anoDesligouGatilho ? "NK em " + nk.anoDesligouGatilho : ""}${nk.anoDesligouGatilho && sfc.anoDesligouGatilho ? " / " : ""}${sfc.anoDesligouGatilho ? "SFC em " + sfc.anoDesligouGatilho : ""}).`);
+      badgeTxt = "Avanço Moderado";
+      badgeCls = "badge-teal";
+      verdict = `Melhora frente à Inércia (PIB ${fmtSigned(avgPib, 1, "%")} e alívio na dívida), mas ainda há espaço para ganhar produtividade e baratear o crédito.`;
     }
 
-    if (sfc.final.custeio < 0.51 || nk.final.custeio < 0.51) {
-      riscos.push(`<strong>Alerta de asfixia administrativa:</strong> custeio cai a <strong>${fmt(Math.min(sfc.final.custeio, nk.final.custeio), 2)}% PIB</strong> (abaixo do piso de 0,51%).`);
+    // 2. No bolso do cidadão comum
+    const maxIpca = Math.max(sfc.final.pi, nk.final.pi);
+    const bolso = [
+      `<strong>Renda dos 40% mais pobres:</strong> varia <strong>${fmtSigned(sfc.dRenda40_vs_base_pct, 1, "%")} (SFC)</strong> a <strong>${fmtSigned(nk.dRenda40_vs_base_pct, 1, "%")} (NK)</strong> frente à Inércia em 2036.`,
+      `<strong>Juros no banco e parcelamento:</strong> o juro real em 2036 fica em <strong>${fmt(sfc.final.r, 1)}% (SFC)</strong> a <strong>${fmt(nk.final.r, 1)}% (NK)</strong>${inp.spread < -1 ? `, com alívio extra de <strong>${fmt(inp.spread, 1)} p.p.</strong> no spread bancário` : " (spread bancário ainda alto perto de 21 p.p.)"}.`,
+      `<strong>Custo de vida (inflação):</strong> IPCA projetado em <strong>${fmt(sfc.final.pi, 1)}% a ${fmt(nk.final.pi, 1)}%</strong> ao ano${maxIpca > 5.0 ? " (pressão visível nos preços)" : " (relativamente controlado)"}.`,
+      `<strong>Serviços públicos e obras:</strong> obras físicas (GND 4) em <strong>${fmt(inp.gnd4, 2)}% PIB</strong> e custeio da máquina em <strong>${fmt(minCust, 2)}% PIB</strong> (${asfixia ? "abaixo do piso de 0,51%" : "acima do piso operacional de 0,51%"}).`,
+    ];
+
+    // 3. Alertas ativos
+    const alertas = [];
+    if (sfc.ec143_ativo && !desligouAlgum) {
+      alertas.push(`<strong>Gatilho da EC 143 travado LIGADO:</strong> a dívida continua subindo nos 10 anos, mantendo travas de despesa ativas até 2036.`);
+    } else if (desligouAlgum) {
+      alertas.push(`<strong>Gatilho da EC 143 DESLIGADO:</strong> a dívida estabiliza e encerra as travas (${nk.anoDesligouGatilho ? "NK em " + nk.anoDesligouGatilho : ""}${nk.anoDesligouGatilho && sfc.anoDesligouGatilho ? " · " : ""}${sfc.anoDesligouGatilho ? "SFC em " + sfc.anoDesligouGatilho : ""}).`);
+    } else {
+      alertas.push(`<strong>Sem EC 143 ativa:</strong> com aperto fiscal abaixo de 25%, o orçamento segue sem o gatilho constitucional de contenção.`);
     }
-    if (sfc.dRenda40_vs_base_pct < -0.5 || nk.dRenda40_vs_base_pct < -0.5) {
-      riscos.push(`Renda dos 40% mais pobres recua (${fmtSigned(sfc.dRenda40_vs_base_pct, 1, "%")} SFC | ${fmtSigned(nk.dRenda40_vs_base_pct, 1, "%")} NK).`);
+    if (asfixia) {
+      alertas.push(`<strong>Alerta Vermelho — Máquina Pública:</strong> custeio cai a <strong>${fmt(minCust, 2)}% PIB</strong> (abaixo do piso histórico de 0,51% de 2021).`);
     }
-    if (nk.final.dbgg > 125) {
-      riscos.push(`Dívida segue em alta forte na visão NK (<strong>${fmt(nk.final.dbgg, 1)}% PIB</strong> com juro real de <strong>${fmt(nk.final.r, 1)}%</strong>).`);
+    if (nk.final.dbgg > 115 || sfc.final.dbgg > 115) {
+      alertas.push(`<strong>Dívida acima de 115% do PIB:</strong> chega a <strong>${fmt(nk.final.dbgg, 1)}% (NK)</strong> / <strong>${fmt(sfc.final.dbgg, 1)}% (SFC)</strong> em 2036.`);
     }
     if (inp.cambio >= 8) {
-      riscos.push(`Câmbio +${inp.cambio}% pressiona a inflação no curto prazo (IPCA NK até ${fmt(Math.max(...nk.series.map((x) => x.pi)), 1)}%).`);
+      alertas.push(`<strong>Pressão cambial na inflação:</strong> câmbio +${fmt(inp.cambio, 0)}% ajuda a indústria, mas puxa o IPCA (pico NK de ${fmt(Math.max(...nk.series.map((x) => x.pi)), 1)}%).`);
     }
-    if (!riscos.length) {
-      riscos.push(`Requer alta coordenação política e governança: aprovar cortes de renúncias, executar obras de qualidade e destravar reformas de produtividade e crédito.`);
+    if (alertas.length === 1 && !asfixia && nk.final.dbgg <= 115) {
+      alertas.push(`<strong>Sem alertas críticos ativos:</strong> o desafio principal passa a ser aprovação política e execução consistente ao longo da década.`);
     }
 
-    const diffPib = Math.abs(sfc.dPIB_vs_base_pct - nk.dPIB_vs_base_pct);
-    const diffDbgg = Math.abs(sfc.final.dbgg - nk.final.dbgg);
-    let escolasTxt = "";
-    if (diffPib < 2.0 && sfc.dPIB_vs_base_pct > 2 && nk.dPIB_vs_base_pct > 2) {
-      escolasTxt = `<strong>Forte convergência positiva:</strong> tanto ortodoxos (NK) quanto heterodoxos (SFC) projetam mais PIB, renda maior na base e dívida bem menor.`;
-    } else if (sfc.dPIB_vs_base_pct < -0.8 && nk.dPIB_vs_base_pct < -0.8) {
-      escolasTxt = `<strong>Convergência no alerta:</strong> ambas as escolas rejeitam este desenho — o país perde PIB e renda sem conter a dívida.`;
-    } else if (diffPib >= 2.2 || diffDbgg >= 22) {
-      escolasTxt = `<strong>Divergência estrutural forte (${fmt(diffDbgg, 1)} p.p. de diferença na DBGG):</strong> a SFC aposta em multiplicador alto e baixo prêmio de risco, enquanto a NK penaliza o déficit com juros de ${fmt(nk.final.r, 1)}%.`;
+    // 4. Próximo ajuste sugerido para testar
+    let nextTip = "";
+    if (asfixia && inp.aperto < 90) {
+      nextTip = `Experimente subir o controle <strong>1. Aperto fiscal / Entrega da EC 143</strong> para <strong>90%–100%</strong> (cortando renúncias em vez de custeio) e elevar <strong>3. Produtividade</strong> para ver o alerta vermelho apagar.`;
+    } else if (asfixia) {
+      nextTip = `Mesmo com <strong>1. Aperto fiscal</strong> em ${fmt(inp.aperto, 0)}%, o gatilho do custeio segue travado porque a dívida continua subindo. Experimente elevar <strong>3. Produtividade</strong> (+0,75 a +0,85 p.p./ano) e <strong>4. Queda do Spread Bancário</strong> (-5 a -6 p.p.) para estabilizar a dívida e desligar o gatilho.`;
+    } else if (inp.ptf < 0.45) {
+      nextTip = `Repare o que acontece se você aumentar <strong>3. Agenda de Produtividade</strong> para <strong>+0,75 p.p./ano</strong> e <strong>4. Queda do Spread Bancário</strong> para <strong>-5,0 p.p.</strong>: o PIB acelera e a dívida cai nas duas escolas ao mesmo tempo.`;
+    } else if (inp.aperto < 50 && nk.final.dbgg > 115) {
+      nextTip = `Teste manter suas obras públicas altas, mas subindo <strong>1. Aperto fiscal (corte de renúncias)</strong> para <strong>85%–100%</strong>: veja como a visão Ortodoxa (NK) deixa de explodir os juros e passa a convergir com a SFC!`;
+    } else if (inp.gnd4 < 0.9) {
+      nextTip = `Agora teste elevar <strong>2. Obras e Infraestrutura (GND 4)</strong> para <strong>1,15%–1,25% PIB</strong> mantendo a âncora fiscal: observe o efeito sobre investimento privado e renda dos 40% mais pobres.`;
     } else {
-      escolasTxt = `<strong>Convergência moderada:</strong> as duas escolas concordam no rumo do PIB, mas divergem na velocidade de queda dos juros (NK ${fmt(nk.final.r, 1)}% vs. SFC ${fmt(sfc.final.r, 1)}%).`;
+      nextTip = `Você montou um plano forte! Para testar limites, ative o <strong>Modo Técnico</strong> na barra lateral e mova o slider de prêmio de risco fiscal (&phi;<sub>d</sub>) para ver se sua escolha continua de pé sob cenários mais duros.`;
     }
 
-    document.getElementById("sim-narrativa").innerHTML = `
-      <h3>O que isso significa na prática?</h3>
-      <div class="narrative-cols">
-        <div class="nar-block"><h4 style="color:${COLORS.emerald}">Principais Ganhos</h4><p>${ganhos.join(" ")}</p></div>
-        <div class="nar-block"><h4 style="color:${COLORS.coral}">Custos e Riscos</h4><p>${riscos.join(" ")}</p></div>
-        <div class="nar-block"><h4 style="color:${COLORS.teal}">Ortodoxos vs. Heterodoxos</h4><p>${escolasTxt}</p></div>
-      </div>`;
+    document.getElementById("sim-conclusion-panel").innerHTML = `
+      <div class="conclusion-head">
+        <div>
+          <span style="font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)">Conclusão da Sua Escolha + Parâmetros</span>
+          <h3 class="conclusion-verdict">${verdict}</h3>
+        </div>
+        <span class="badge ${badgeCls}">${badgeTxt}</span>
+      </div>
+      <div class="conclusion-grid">
+        <div class="conclusion-block">
+          <h4 style="color:${COLORS.teal}">No Bolso do Cidadão Comum (2036)</h4>
+          <ul>${bolso.map((x) => `<li>${x}</li>`).join("")}</ul>
+        </div>
+        <div class="conclusion-block">
+          <h4 style="color:${asfixia || nk.final.dbgg > 115 ? COLORS.coral : COLORS.emerald}">Alertas Ativos &amp; Termômetro</h4>
+          <ul>${alertas.map((x) => `<li>${x}</li>`).join("")}</ul>
+        </div>
+      </div>
+      <div class="conclusion-next"><strong>Próximo ajuste sugerido para testar:</strong> ${nextTip}</div>
+    `;
+  }
+
+  function renderSimTwoSides(res) {
+    const sfc = res.SFC;
+    const nk = res.NK;
+    const diffDbgg = Math.abs(sfc.final.dbgg - nk.final.dbgg);
+    const diffPib = Math.abs(sfc.dPIB_vs_base_pct - nk.dPIB_vs_base_pct);
+    const concordam = diffDbgg < 18 && diffPib < 2.2;
+
+    let synthCls = "callout-info";
+    let synthTxt = "";
+    if (concordam && sfc.dPIB_vs_base_pct > 2 && nk.dPIB_vs_base_pct > 2) {
+      synthCls = "callout-ok";
+      synthTxt = `<strong>OS DOIS LADOS CONCORDAM (Convergência Positiva):</strong> tanto a visão Desenvolvimentista quanto a Ortodoxa projetam crescimento forte do PIB (+${fmt(sfc.dPIB_vs_base_pct, 1)}% vs. +${fmt(nk.dPIB_vs_base_pct, 1)}%), melhora na renda dos mais pobres e controle da dívida.`;
+    } else if (concordam && sfc.dPIB_vs_base_pct <= 0.5 && nk.dPIB_vs_base_pct <= 0.5) {
+      synthCls = "callout-warn";
+      synthTxt = `<strong>OS DOIS LADOS CONCORDAM NO ALERTA:</strong> ambas as escolas veem estagnação ou piora nesta combinação (diferença pequena de ${fmt(diffPib, 1)} p.p. no PIB). Vale buscar reformas de produtividade, crédito e melhor qualidade do gasto.`;
+    } else {
+      synthCls = "callout-warn";
+      synthTxt = `<strong>HÁ FORTE DISPUTA DE PREMISSAS (${fmt(diffDbgg, 1)} p.p. de diferença na Dívida):</strong> o placar depende de qual mecanismo você considera mais forte no Brasil — o efeito indutor de obras e demanda (visão Desenvolvimentista/SFC) ou a reação dos juros à alta da dívida pública (visão Ortodoxa/NK).`;
+    }
+
+    document.getElementById("sim-two-sides").innerHTML = `
+      <div class="arena-grid">
+        <div class="arena-card side-sfc">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:.4rem;flex-wrap:wrap">
+            <span class="badge badge-teal">Visão Desenvolvimentista / Heterodoxa (SFC)</span>
+            <small style="color:var(--muted)">Se esta escola estiver certa...</small>
+          </div>
+          <div class="arena-metrics">
+            <div class="arena-metric"><span>PIB 2036 vs. Inércia</span><strong style="color:${sfc.dPIB_vs_base_pct >= 0 ? COLORS.emerald : COLORS.coral}">${fmtSigned(sfc.dPIB_vs_base_pct, 1, "%")}</strong></div>
+            <div class="arena-metric"><span>Renda 40% Mais Pobres</span><strong style="color:${sfc.dRenda40_vs_base_pct >= 0 ? COLORS.emerald : COLORS.coral}">${fmtSigned(sfc.dRenda40_vs_base_pct, 1, "%")}</strong></div>
+            <div class="arena-metric"><span>Dívida Pública (DBGG)</span><strong>${fmt(sfc.final.dbgg, 1)}% PIB</strong></div>
+            <div class="arena-metric"><span>Juro Real 2036</span><strong>${fmt(sfc.final.r, 2)}% a.a.</strong></div>
+          </div>
+          <p style="margin:0;font-size:.81rem;color:var(--ink-soft);line-height:1.45">
+            <strong>Por que pensa assim:</strong> aposta que obras públicas e crédito barato puxam empresas privadas e empregos, fazendo a economia crescer mais rápido que a dívida — e alerta que cortes bruscos em serviços deixam cicatrizes duradouras.
+          </p>
+        </div>
+
+        <div class="arena-card side-nk">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:.4rem;flex-wrap:wrap">
+            <span class="badge badge-amber">Visão Ortodoxa / Liberal (NK · BCB)</span>
+            <small style="color:var(--muted)">Se esta escola estiver certa...</small>
+          </div>
+          <div class="arena-metrics">
+            <div class="arena-metric"><span>PIB 2036 vs. Inércia</span><strong style="color:${nk.dPIB_vs_base_pct >= 0 ? COLORS.emerald : COLORS.coral}">${fmtSigned(nk.dPIB_vs_base_pct, 1, "%")}</strong></div>
+            <div class="arena-metric"><span>Renda 40% Mais Pobres</span><strong style="color:${nk.dRenda40_vs_base_pct >= 0 ? COLORS.emerald : COLORS.coral}">${fmtSigned(nk.dRenda40_vs_base_pct, 1, "%")}</strong></div>
+            <div class="arena-metric"><span>Dívida Pública (DBGG)</span><strong>${fmt(nk.final.dbgg, 1)}% PIB</strong></div>
+            <div class="arena-metric"><span>Juro Real 2036</span><strong>${fmt(nk.final.r, 2)}% a.a.</strong></div>
+          </div>
+          <p style="margin:0;font-size:.81rem;color:var(--ink-soft);line-height:1.45">
+            <strong>Por que pensa assim:</strong> aposta que sem credibilidade fiscal o mercado cobra juros maiores para financiar o governo, freando o investimento privado — mas quando a âncora fiscal é crível, os juros caem forte e destravam o crescimento.
+          </p>
+        </div>
+      </div>
+      <div class="callout ${synthCls} arena-synth">${synthTxt}</div>
+    `;
+  }
+
+  function initSimQuiz() {
+    const quizBox = document.getElementById("sim-quiz-box");
+    const resultEl = document.getElementById("sim-quiz-result");
+    if (!quizBox || !resultEl) return;
+
+    quizBox.querySelectorAll(".quiz-opt input[type='radio']").forEach((inp) => {
+      inp.addEventListener("change", () => {
+        const group = inp.closest(".quiz-opts");
+        group.querySelectorAll(".quiz-opt").forEach((lbl) => lbl.classList.remove("selected"));
+        inp.closest(".quiz-opt").classList.add("selected");
+      });
+    });
+
+    document.getElementById("btn-quiz-clear").addEventListener("click", () => {
+      quizBox.querySelectorAll("input[type='radio']").forEach((r) => (r.checked = false));
+      quizBox.querySelectorAll(".quiz-opt").forEach((lbl) => lbl.classList.remove("selected"));
+      resultEl.style.display = "none";
+      resultEl.innerHTML = "";
+    });
+
+    document.getElementById("btn-quiz-eval").addEventListener("click", () => {
+      const a1 = quizBox.querySelector("input[name='quiz-q1']:checked")?.value;
+      const a2 = quizBox.querySelector("input[name='quiz-q2']:checked")?.value;
+      const a3 = quizBox.querySelector("input[name='quiz-q3']:checked")?.value;
+      if (!a1 || !a2 || !a3) {
+        resultEl.style.display = "block";
+        resultEl.innerHTML = `<div class="callout callout-warn" style="margin:.75rem 0 0">Responda às <strong>3 perguntas</strong> acima para ver seu perfil econômico e testar no simulador.</div>`;
+        return;
+      }
+
+      const counts = { orto: 0, hib: 0, hetero: 0 };
+      [a1, a2, a3].forEach((v) => (counts[v] += 1));
+
+      let perfilKey = "hib";
+      if (counts.orto >= 2) perfilKey = "orto";
+      else if (counts.hetero >= 2) perfilKey = "hetero";
+
+      const perfis = {
+        orto: {
+          titulo: "Perfil mais próximo da visão Ortodoxa / Fiscalista",
+          badge: "badge-amber",
+          resumo: "Você prioriza credibilidade das contas públicas, controle da dívida e queda sustentável dos juros como base para o setor privado investir e gerar empregos.",
+          forte: "Protege o país contra crises de juros altos e desancoragem da inflação; no Estudo 03, os 3 ajustes fiscais mais bem-sucedidos (Suécia, Canadá e Irlanda 87) cortaram gasto corrente e derrubaram juros pela metade.",
+          estresse: "Crítica mais forte do outro lado: cortar gastos sem preservar obras (GND 4) e sem reformas de produtividade pode gerar recessão, sufocar serviços públicos (como na EC 143 parcial) e reduzir a renda dos mais pobres.",
+          meuPlano: "suecia_canada",
+          meuLabel: "Aplicar plano Ortodoxo (Suécia/Canadá)",
+          opostoPlano: "desenvolvimentista",
+          opostoLabel: "Testar o outro lado (Impulso Desenvolvimentista)",
+        },
+        hib: {
+          titulo: "Perfil Pragmático / Híbrido",
+          badge: "badge-emerald",
+          resumo: "Você vê valor em organizar o Estado e cortar privilégios, mas sem abrir mão de investir em infraestrutura, produtividade e redução dos juros bancários.",
+          forte: "Na simulação, combina instrumentos que entregam ganhos de PIB (+12% a +13%) e renda nos 40% mais pobres sob AMBAS as escolas econômicas, desligando o gatilho da dívida até 2032–33.",
+          estresse: "Crítica mais forte dos dois lados: exige alto capital político por 10 anos; ortodoxos temem que o Fundo de Obras vire exceção fora do teto, e heterodoxos temem que as travas fiscais comprimam serviços caso o Congresso barre o corte de renúncias.",
+          meuPlano: "pacto_hibrido",
+          meuLabel: "Aplicar plano Híbrido (Pacto + Produtividade)",
+          opostoPlano: "ec143_asfixia",
+          opostoLabel: "Testar o risco oposto (EC 143 Parcial / Asfixia)",
+        },
+        hetero: {
+          titulo: "Perfil mais próximo da visão Desenvolvimentista / Heterodoxa",
+          badge: "badge-teal",
+          resumo: "Você enxerga juros excessivos, queda das obras públicas e desindustrialização como os maiores freios do Brasil — e aposta no papel indutor do Estado e do crédito produtivo.",
+          forte: "Reconhece que o investimento público físico (0,55% PIB) está historicamente deprimido e que juros de quase 9% do PIB alimentam a própria dívida; obras bem selecionadas podem puxar o investimento privado complementar.",
+          estresse: "Crítica mais forte do outro lado: expandir gastos sem âncora fiscal nem ganho de produtividade pode elevar o prêmio de risco, manter os juros altos (NK) e fazer a dívida disparar, corroendo a renda pela inflação.",
+          meuPlano: "desenvolvimentista",
+          meuLabel: "Aplicar plano Desenvolvimentista",
+          opostoPlano: "suecia_canada",
+          opostoLabel: "Testar o outro lado (Austeridade Suécia/Canadá)",
+        },
+      };
+
+      const pf = perfis[perfilKey];
+      resultEl.style.display = "block";
+      resultEl.innerHTML = `
+        <div class="quiz-result-box">
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.45rem">
+            <h4 style="margin:0;font-family:var(--font-serif);font-size:1.02rem">${pf.titulo}</h4>
+            <span class="badge ${pf.badge}">Resultado Apartidário</span>
+          </div>
+          <p style="font-size:.83rem;color:var(--ink-soft);margin:.45rem 0 0">${pf.resumo}</p>
+          <div class="quiz-result-cols">
+            <div style="background:#fff;border:1px solid #cce3d8;border-left:4px solid var(--emerald);border-radius:8px;padding:.68rem .78rem">
+              <strong style="color:var(--emerald);font-size:.78rem">Ponto forte da sua visão</strong>
+              <p style="margin:.3rem 0 0;font-size:.8rem;color:var(--ink-soft)">${pf.forte}</p>
+            </div>
+            <div style="background:#fff;border:1px solid #f0d2b6;border-left:4px solid var(--amber);border-radius:8px;padding:.68rem .78rem">
+              <strong style="color:var(--amber);font-size:.78rem">Teste de estresse (crítica mais forte do outro lado)</strong>
+              <p style="margin:.3rem 0 0;font-size:.8rem;color:var(--ink-soft)">${pf.estresse}</p>
+            </div>
+          </div>
+          <div class="quiz-actions">
+            <button type="button" class="btn btn-primary btn-sm" data-quiz-apply="mine">${pf.meuLabel}</button>
+            <button type="button" class="btn btn-sm" data-quiz-apply="opp">${pf.opostoLabel}</button>
+          </div>
+        </div>
+      `;
+
+      resultEl.querySelector("[data-quiz-apply='mine']").addEventListener("click", () => applySimPreset(pf.meuPlano, true));
+      resultEl.querySelector("[data-quiz-apply='opp']").addEventListener("click", () => applySimPreset(pf.opostoPlano, true));
+    });
   }
 
   function renderSimTable(res) {
@@ -2702,12 +2993,20 @@
       closeDrawer();
     });
 
-    // Toggle Modo Cidadão <-> Modo Aprofundado
+    // Toggle Visão Cidadã <-> Modo Técnico
+    function setReadingMode(mode) {
+      document.querySelectorAll("#mode-toggle .mode-btn").forEach((b) => b.classList.toggle("active", b.dataset.mode === mode));
+      document.body.dataset.mode = mode;
+    }
+
     document.querySelectorAll("#mode-toggle .mode-btn").forEach((btn) => {
+      btn.addEventListener("click", () => setReadingMode(btn.dataset.mode));
+    });
+
+    // Botões CTA "Ativar Modo Técnico ->" distribuídos nas abas
+    document.querySelectorAll(".btn-open-tech").forEach((btn) => {
       btn.addEventListener("click", () => {
-        document.querySelectorAll("#mode-toggle .mode-btn").forEach((b) => b.classList.remove("active"));
-        btn.classList.add("active");
-        document.body.dataset.mode = btn.dataset.mode;
+        setReadingMode("aprofundado");
       });
     });
 

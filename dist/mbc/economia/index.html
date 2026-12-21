@@ -29,10 +29,10 @@
         <span class="sidebar-section-lbl">Nível de Leitura</span>
         <div class="mode-switch" id="mode-toggle" role="group" aria-label="Modo de leitura">
           <button type="button" class="mode-btn active" data-mode="cidadao">
-            Cidadão<small>Simples</small>
+            Visão Cidadã<small>Direto ao Ponto</small>
           </button>
           <button type="button" class="mode-btn" data-mode="aprofundado">
-            Aprofundado<small>Dados &amp; Escolas</small>
+            Modo Técnico<small>Dados &amp; Modelos</small>
           </button>
         </div>
       </div>
@@ -132,8 +132,20 @@
             </div>
           </div>
 
-          <div class="context-box">
-            <span class="context-kicker">Contexto · O que você está vendo aqui</span>
+          <div class="summary-3pts citizen-only">
+            <div class="summary-3pts-head">
+              <span class="summary-3pts-kicker">Resumo em 3 Pontos · O que isso muda na sua vida</span>
+              <span class="badge badge-teal">Visão Cidadã</span>
+            </div>
+            <div class="summary-3pts-grid">
+              <div class="summary-pt"><span class="summary-pt-num">1</span><p><strong>Por que o salário médio sobe devagar?</strong> Em 35 anos, a eficiência da economia recuou 24% e o país investe pouco em máquinas, estradas e fábricas (16,7% do PIB).</p></div>
+              <div class="summary-pt"><span class="summary-pt-num">2</span><p><strong>Por que o governo paga tanto juro?</strong> Mesmo quase zerando o déficit antes dos juros (-0,27% em 2026*), a conta de juros consumiu <strong>8,99% do PIB</strong> e puxou a dívida para 83,7%.</p></div>
+              <div class="summary-pt"><span class="summary-pt-num">3</span><p><strong>Por que o desemprego caiu, mas muita gente está sem carteira?</strong> O desemprego bateu o menor nível histórico (5,1%), mas boa parte das vagas migrou para trabalho por conta própria e MEI.</p></div>
+            </div>
+          </div>
+
+          <div class="context-box deep-only">
+            <span class="context-kicker">Contexto Técnico · Os 5 Nós Estruturais</span>
             <p>
               Os dados oficiais de quase quatro décadas mostram que o baixo crescimento brasileiro não tem um "vilão único", mas sim um <strong>entrelaçamento de cinco travas</strong>: produtividade estagnada (<button type="button" class="gloss-link" data-gloss="PTF">PTF (?)</button>), baixo investimento público e privado (<button type="button" class="gloss-link" data-gloss="FBKF">FBKF (?)</button> e <button type="button" class="gloss-link" data-gloss="GND 4">GND 4 (?)</button>), perda de peso da indústria, taxa de juros real persistentemente elevada puxando a dívida pública (<button type="button" class="gloss-link" data-gloss="DBGG">DBGG (?)</button>) e um mercado de trabalho que reduziu o desemprego mas ampliou a informalidade via conta própria.
             </p>
@@ -159,6 +171,7 @@
                   <button type="button" class="pill-btn" data-val="crescimento">PIB % a.a. (1989–2025)</button>
                 </div>
               </div>
+              <div class="chart-takeaway"><strong>Em uma frase:</strong> O Brasil investe quase metade do que Coreia e China investem, e a indústria encolheu de 17,8% para 13,8% da economia.</div>
               <div class="chart-legend" id="legend-a1-pib"></div>
               <div class="chart-box" id="chart-a1-pib-ind"></div>
               <div class="chart-source">Fonte: IBGE Contas Nacionais Trimestrais (SIDRA 1846/1621) e Ipeadata.</div>
@@ -171,6 +184,7 @@
                   <p class="chart-sub">Em 2026*, primário quase zerado (-0,27% PIB), mas juros de 8,99% PIB puxaram a DBGG a 83,7%</p>
                 </div>
               </div>
+              <div class="chart-takeaway"><strong>Em uma frase:</strong> Hoje o que faz a dívida pública crescer mais depressa não é o déficit das despesas, mas a conta de juros de quase 9% do PIB.</div>
               <div class="chart-legend" id="legend-a1-juros"></div>
               <div class="chart-box" id="chart-a1-juros-dbgg"></div>
               <div class="chart-source">Fonte: BCB SGS (433, 4390, 5760, 13762) e Tesouro Nacional (RTN). *2026 = 12m até out/2026.</div>
@@ -183,6 +197,7 @@
                   <p class="chart-sub">Obras físicas caíram de 1,15% (2010) ao piso de 0,40% (2021–22) e hoje estão em 0,55% do PIB</p>
                 </div>
               </div>
+              <div class="chart-takeaway"><strong>Em uma frase:</strong> Os investimentos em estradas, hospitais e obras públicas encolheram pela metade desde 2010 — hoje são só 0,55% do PIB.</div>
               <div class="chart-legend" id="legend-a1-gnd4"></div>
               <div class="chart-box" id="chart-a1-gnd4"></div>
               <div class="chart-source">Fonte: Tesouro Nacional (RTN). Nota: o pico de 2020 no total (1,38%) foi injeção financeira (GND 5), não obras (GND 4 = 0,55%).</div>
@@ -195,6 +210,7 @@
                   <p class="chart-sub">Desocupação no piso histórico (5,1%), mas fatia de assalariados formais caiu e conta própria avançou</p>
                 </div>
               </div>
+              <div class="chart-takeaway"><strong>Em uma frase:</strong> Nunca houve tão poucos desempregados desde 2012, mas o trabalho por conta própria cresceu no lugar do emprego com carteira.</div>
               <div class="chart-legend" id="legend-a1-trab"></div>
               <div class="chart-box" id="chart-a1-trabalho"></div>
               <div class="chart-source">Fonte: IBGE PNAD Contínua (SIDRA 6381, 4097 e 8529, 2012Q1–2026Q3).</div>
@@ -228,6 +244,12 @@
                 </ul>
               </div>
             </div>
+          </div>
+
+          <!-- Banner CTA Modo Técnico Aba 1 -->
+          <div class="deep-cta-banner citizen-only">
+            <p>Quer conferir a tabela histórica completa ano a ano (1989–2026*) e baixar os dados oficiais em CSV?</p>
+            <button type="button" class="btn btn-primary btn-sm btn-open-tech">Ativar Modo Técnico →</button>
           </div>
 
           <!-- Tabela Aprofundada Aba 1 -->
@@ -278,17 +300,42 @@
             </div>
           </div>
 
-          <div class="context-box">
-            <span class="context-kicker">Contexto · Como usar este simulador</span>
+          <!-- Guia Visual em 3 Passos -->
+          <div class="sim-steps-grid">
+            <div class="sim-step-card">
+              <span class="sim-step-badge">1</span>
+              <div>
+                <h4>Escolha um plano pronto</h4>
+                <p>Clique em uma das 6 estratégias político-econômicas abaixo e leia o que ela faz na prática.</p>
+              </div>
+            </div>
+            <div class="sim-step-card">
+              <span class="sim-step-badge">2</span>
+              <div>
+                <h4>Ajuste do seu jeito</h4>
+                <p>Mova os controles (fiscal, obras, produtividade, juros bancários e câmbio) para testar suas próprias ideias.</p>
+              </div>
+            </div>
+            <div class="sim-step-card">
+              <span class="sim-step-badge">3</span>
+              <div>
+                <h4>Compare os dois lados</h4>
+                <p>Veja o impacto real no bolso do cidadão, compare Ortodoxos vs. Heterodoxos e descubra seu perfil no mini-quiz.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="context-box deep-only">
+            <span class="context-kicker">Contexto Técnico · Condições Iniciais de 2027</span>
             <p>
-              Como a dívida bruta (<button type="button" class="gloss-link" data-gloss="DBGG">DBGG (?)</button>) subiu de <code>78,64%</code> (dez/2025) para <code>83,70%</code> (out/2026), o <button type="button" class="gloss-link" data-gloss="Gatilho Fiscal">Gatilho da EC 143/2026 (?)</button> já começa <strong>LIGADO em 2027</strong>. Cada escolha abaixo envolve trocas reais (<em>trade-offs</em>): cortar gastos sem reformas destrói serviços e crescimento; gastar muito sem âncora ou produtividade pressiona juros e inflação na visão Novo-Keynesiana.
-            </p>
-            <p class="citizen-only">
-              Repare especialmente no <strong>Termômetro da Máquina Pública</strong>: se o custeio administrativo cair abaixo do piso histórico de <code>0,51%</code> do PIB (registrado em 2021), o indicador acende alerta vermelho de asfixia de universidades, fiscalização e serviços públicos.
+              Como a dívida bruta (<button type="button" class="gloss-link" data-gloss="DBGG">DBGG (?)</button>) subiu de <code>78,64%</code> (dez/2025) para <code>83,70%</code> (out/2026), o <button type="button" class="gloss-link" data-gloss="Gatilho Fiscal">Gatilho da EC 143/2026 (?)</button> já começa <strong>LIGADO em 2027</strong>. O <strong>Termômetro da Máquina Pública</strong> monitora se o custeio administrativo cai abaixo do piso histórico de <code>0,51%</code> do PIB (registrado em 2021).
             </p>
           </div>
 
           <div class="preset-grid" id="sim-presets"></div>
+
+          <!-- Card Explicativo Dinâmico da Ação Político-Econômica Selecionada -->
+          <div class="action-guide-card" id="sim-action-guide"></div>
 
           <div class="sim-layout">
             <aside class="controls-panel">
@@ -343,7 +390,7 @@
               </div>
 
               <div class="deep-controls-box deep-only">
-                <h4>Laboratório de Premissas (Aprofundado)</h4>
+                <h4>Laboratório de Premissas (Modo Técnico)</h4>
                 <label class="slider-label" for="sel-escola" style="display:block;margin-bottom:.3rem">Lente Econômica</label>
                 <select id="sel-escola" class="school-select">
                   <option value="ambas">Comparar as 2 Escolas Lado a Lado</option>
@@ -400,6 +447,7 @@
                       <p class="chart-sub">% do PIB · SFC vs. NK frente à linha tracejada da Inércia LC 200</p>
                     </div>
                   </div>
+                  <div class="chart-takeaway"><strong>Em uma frase:</strong> Quanto mais abaixo da linha tracejada (Inércia), maior o alívio na dívida pública até 2036.</div>
                   <div class="chart-legend" id="legend-sim-dbgg"></div>
                   <div class="chart-box" id="chart-sim-dbgg"></div>
                 </div>
@@ -411,12 +459,14 @@
                       <p class="chart-sub">Evolução acumulada em 10 anos sob ambas as escolas</p>
                     </div>
                   </div>
+                  <div class="chart-takeaway"><strong>Em uma frase:</strong> Mostra se o plano escolhido faz a economia crescer e coloca mais renda real na base da população.</div>
                   <div class="chart-legend" id="legend-sim-pib"></div>
                   <div class="chart-box" id="chart-sim-pib-renda"></div>
                 </div>
               </div>
 
-              <div class="narrative-box" id="sim-narrativa"></div>
+              <!-- Painel de Conclusão Inteligente (Escolha + Parâmetros -> Impacto Real) -->
+              <div class="conclusion-panel" id="sim-conclusion-panel"></div>
 
               <div class="deep-only">
                 <div class="table-toolbar">
@@ -443,6 +493,66 @@
             </div>
           </div>
 
+          <!-- NOVA SEÇÃO: QUAL LADO FAZ MAIS SENTIDO PARA VOCÊ? (ARENA + MINI-QUIZ) -->
+          <div class="arena-section">
+            <h3 class="section-title">Qual Lado Faz Mais Sentido para Você?</h3>
+            <p class="section-lead">
+              O mesmo plano pode parecer excelente ou arriscado dependendo de como você acredita que a economia funciona. Veja a sua combinação atual julgada pelas duas grandes escolas econômicas — e faça o teste rápido abaixo para conhecer seu perfil.
+            </p>
+
+            <!-- Parte A: Arena Lado a Lado -->
+            <div id="sim-two-sides"></div>
+
+            <!-- Parte B: Mini-Quiz Interativo Apartidário -->
+            <div class="quiz-card" id="sim-quiz-box">
+              <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem;margin-bottom:.65rem">
+                <div>
+                  <span class="badge badge-indigo">Teste Rápido · 100% Apartidário</span>
+                  <h4 style="margin:.35rem 0 0;font-family:var(--font-serif);font-size:1.05rem">Descubra seu Perfil Econômico e Teste a Visão Oposta</h4>
+                </div>
+                <span style="font-size:.76rem;color:var(--muted)">3 perguntas rápidas · sem certo ou errado</span>
+              </div>
+
+              <div class="quiz-q" data-q="q1">
+                <p class="quiz-q-title">1. Hoje, o que mais trava o Brasil na sua opinião?</p>
+                <div class="quiz-opts">
+                  <label class="quiz-opt"><input type="radio" name="quiz-q1" value="orto" /><span>Dívida pública crescente, rigidez do orçamento e baixa produtividade do setor privado</span></label>
+                  <label class="quiz-opt"><input type="radio" name="quiz-q1" value="hib" /><span>Gargalos nos dois lados: contas públicas rígidas somadas a pouco investimento e crédito caro</span></label>
+                  <label class="quiz-opt"><input type="radio" name="quiz-q1" value="hetero" /><span>Juros reais excessivos, décadas de corte em obras públicas e perda de peso da indústria</span></label>
+                </div>
+              </div>
+
+              <div class="quiz-q" data-q="q2">
+                <p class="quiz-q-title">2. Quando o governo investe mais em obras e infraestrutura, o que você acha que acontece?</p>
+                <div class="quiz-opts">
+                  <label class="quiz-opt"><input type="radio" name="quiz-q2" value="orto" /><span>Se elevar a dívida sem compensação, aumenta o risco fiscal, encarece os juros e freia o setor privado</span></label>
+                  <label class="quiz-opt"><input type="radio" name="quiz-q2" value="hib" /><span>Pode gerar alto retorno econômico, mas só se tiver boa seleção de projetos e âncora fiscal junto</span></label>
+                  <label class="quiz-opt"><input type="radio" name="quiz-q2" value="hetero" /><span>Estimula o investimento privado complementar, amplia emprego e o crescimento ajuda a pagar a conta</span></label>
+                </div>
+              </div>
+
+              <div class="quiz-q" data-q="q3">
+                <p class="quiz-q-title">3. Qual deve ser a prioridade nº 1 para os próximos 10 anos?</p>
+                <div class="quiz-opts">
+                  <label class="quiz-opt"><input type="radio" name="quiz-q3" value="orto" /><span>Estabilizar a dívida e derrubar o juro neutro primeiro, abrindo espaço ao investimento privado</span></label>
+                  <label class="quiz-opt"><input type="radio" name="quiz-q3" value="hib" /><span>Combinar âncora fiscal com obras seletivas, reforma de produtividade e redução do spread bancário</span></label>
+                  <label class="quiz-opt"><input type="radio" name="quiz-q3" value="hetero" /><span>Reduzir juros e spread, reindustrializar o país e fortalecer a renda da base primeiro</span></label>
+                </div>
+              </div>
+
+              <div style="display:flex;flex-wrap:wrap;gap:.55rem;align-items:center">
+                <button type="button" class="btn btn-primary" id="btn-quiz-eval">Ver meu perfil e testar no simulador</button>
+                <button type="button" class="btn btn-sm" id="btn-quiz-clear">Limpar respostas</button>
+              </div>
+              <div id="sim-quiz-result" style="display:none"></div>
+            </div>
+          </div>
+
+          <div class="deep-cta-banner citizen-only">
+            <p>Quer abrir o <strong>Laboratório de Premissas</strong> (&phi;<sub>d</sub>, &lambda;<sub>infra</sub>, multiplicador k), ver a tabela ano a ano e exportar sua simulação em CSV?</p>
+            <button type="button" class="btn btn-primary btn-sm btn-open-tech">Ativar Modo Técnico →</button>
+          </div>
+
           <div class="conclusions-box">
             <h3>Principais Conclusões do Simulador (2027–2036)</h3>
             <div class="conclusions-grid">
@@ -462,7 +572,7 @@
               <div class="conc-col">
                 <h4 style="color:var(--amber)">Onde as Escolas Divergem</h4>
                 <ul>
-                  <li>No <strong>Impulso Desenvolvimentista</strong> (obras altas sem âncora fiscal), a SFC projeta reindustrialização com DBGG controlável, enquanto a NK projeta juros perto de <code>10%</code> e dívida acima de <code>170%</code> PIB. Use os sliders de &phi;<sub>d</sub> no Modo Aprofundado para testar esse limite!</li>
+                  <li>No <strong>Impulso Desenvolvimentista</strong> (obras altas sem âncora fiscal), a SFC projeta reindustrialização com DBGG controlável, enquanto a NK projeta juros perto de <code>10%</code> e dívida acima de <code>170%</code> PIB. Use os sliders de &phi;<sub>d</sub> no Modo Técnico para testar esse limite!</li>
                 </ul>
               </div>
             </div>
@@ -488,8 +598,20 @@
             </div>
           </div>
 
-          <div class="context-box">
-            <span class="context-kicker">Contexto · O debate que divide o Brasil</span>
+          <div class="summary-3pts citizen-only">
+            <div class="summary-3pts-head">
+              <span class="summary-3pts-kicker">Resumo em 3 Pontos · O que isso muda na sua vida</span>
+              <span class="badge badge-teal">Visão Cidadã</span>
+            </div>
+            <div class="summary-3pts-grid">
+              <div class="summary-pt"><span class="summary-pt-num">1</span><p><strong>Fazer superávit sozinho não derruba os juros da noite para o dia:</strong> o Brasil teve 15 anos seguidos de superávit (1999–2013) e mesmo assim pagou os juros reais mais altos entre 16 países.</p></div>
+              <div class="summary-pt"><span class="summary-pt-num">2</span><p><strong>Mas deixar a dívida crescer cobra caro nos empréstimos longos:</strong> em emergentes, cada +10 pontos na dívida pública encarece muito mais o juro de 10 anos do que em países ricos.</p></div>
+              <div class="summary-pt"><span class="summary-pt-num">3</span><p><strong>Mais de 80% do juro extra do Brasil é estrutural ("Resíduo Brasil"):</strong> envolve incerteza jurídica, poupança baixa e dívida de prazo curto — exige reformas fiscais e financeiras juntas.</p></div>
+            </div>
+          </div>
+
+          <div class="context-box deep-only">
+            <span class="context-kicker">Contexto Técnico · O debate que divide o Brasil</span>
             <p>
               A <strong>tese ortodoxa</strong> afirma que déficits públicos reduzem a poupança, elevam o risco e empurram para cima o <button type="button" class="gloss-link" data-gloss="Juro Neutro">Juro Neutro (r*) (?)</button> — logo, fazer superávit seria o caminho para derrubar a <button type="button" class="gloss-link" data-gloss="Selic">Selic (?)</button>. Já a <strong>crítica heterodoxa</strong> aponta dois fatos incômodos: o Brasil fez <strong>15 anos seguidos de superávit primário (1999–2013) com os maiores juros reais do mundo</strong>, enquanto Japão, EUA, França, Reino Unido e Índia convivem com déficits crônicos e juros reais próximos de zero ou negativos.
             </p>
@@ -519,6 +641,7 @@
                 </div>
               </div>
             </div>
+            <div class="chart-takeaway"><strong>Em uma frase:</strong> O Brasil aparece isolado no topo (+5,66% de juro real), muito acima de países que tiveram déficits fiscais e dívidas bem maiores.</div>
             <div class="chart-legend" id="legend-e05-scatter"></div>
             <div class="chart-box" id="chart-e05-scatter"></div>
             <div class="chart-source">
@@ -540,6 +663,7 @@
                   <button type="button" class="pill-btn" data-val="2023–2024 (Ciclo Recente)">2023–2024</button>
                 </div>
               </div>
+              <div class="chart-takeaway"><strong>Em uma frase:</strong> Mesmo somando fiscal, inflação, poupança e juros dos EUA, mais de 80% da sobra de juro brasileiro vem de um fator doméstico estrutural.</div>
               <div class="chart-legend" id="legend-e05-decomp"></div>
               <div class="chart-box" id="chart-e05-decomp"></div>
               <div class="chart-source">Fonte: Estudo 05 Bloco 3 (regressão fora da amostra nos outros 15 países, N=374, R²=0,53, sem TUR 2021–24).</div>
@@ -552,6 +676,7 @@
                   <p class="chart-sub">Choque de +1 p.p. no Juro Real Ex-Ante sobe a Conta de Juros em +0,48 a +0,60 p.p. PIB (p&lt;0,001), enquanto +1 p.p. no Primário tem efeito nulo no Juro Ex-Ante</p>
                 </div>
               </div>
+              <div class="chart-takeaway"><strong>Em uma frase:</strong> Subir o juro real em +1 ponto aumenta a conta de juros do governo em mais de meio ponto do PIB em menos de dois anos.</div>
               <div class="chart-legend" id="legend-e05-lp"></div>
               <div class="chart-box" id="chart-e05-lp"></div>
               <div class="chart-source">Fonte: Estudo 05 Bloco 1 (Projeções Locais de Jordà com erros HAC Newey-West, controlando por FEDFUNDS, DGS10, IPCA, PIB e IC-Br US$).</div>
@@ -590,7 +715,12 @@
             </div>
           </div>
 
-          <!-- Tabela Completa 16 Países (Modo Aprofundado) -->
+          <div class="deep-cta-banner citizen-only">
+            <p>Quer ver a tabela comparada dos 16 países (2000–2024), as regressões de painel e baixar os dados em CSV?</p>
+            <button type="button" class="btn btn-primary btn-sm btn-open-tech">Ativar Modo Técnico →</button>
+          </div>
+
+          <!-- Tabela Completa 16 Países (Modo Técnico) -->
           <div class="deep-only">
             <div class="table-toolbar">
               <div>
@@ -634,8 +764,20 @@
             </div>
           </div>
 
-          <div class="context-box">
-            <span class="context-kicker">Contexto · Desmistificando os 3 pilares estruturais</span>
+          <div class="summary-3pts citizen-only">
+            <div class="summary-3pts-head">
+              <span class="summary-3pts-kicker">Resumo em 3 Pontos · O que isso muda na sua vida</span>
+              <span class="badge badge-teal">Visão Cidadã</span>
+            </div>
+            <div class="summary-3pts-grid">
+              <div class="summary-pt"><span class="summary-pt-num">1</span><p><strong>O brasileiro estudou mais, mas o país não ficou mais eficiente:</strong> o Brasil foi 1º/11 em escolaridade, mas último em produtividade geral — faltou logística, reforma tributária e crédito barato.</p></div>
+              <div class="summary-pt"><span class="summary-pt-num">2</span><p><strong>Poupança baixa não é culpa de consumo popular excessivo:</strong> famílias e empresas poupam 23,6% do PIB, mas o governo despoupa -8,96% por causa da conta de juros.</p></div>
+              <div class="summary-pt"><span class="summary-pt-num">3</span><p><strong>Salário Mínimo reduziu desigualdade sem elevar desemprego, mas pesa no INSS/BPC:</strong> 9,87% do PIB estão ligados ao piso — por isso a regra de reajuste é uma escolha política e social.</p></div>
+            </div>
+          </div>
+
+          <div class="context-box deep-only">
+            <span class="context-kicker">Contexto Técnico · Desmistificando os 3 pilares estruturais</span>
             <p>
               <strong>1. Produtividade não é "trabalhar mais horas":</strong> é gerar mais valor por trabalhador usando tecnologia, máquinas, boa logística e empresas eficientes — o que medimos via <button type="button" class="gloss-link" data-gloss="Growth Accounting">Growth Accounting (?)</button> e <button type="button" class="gloss-link" data-gloss="Shift-Share">Shift-Share (?)</button>. O Brasil educou mais trabalhadores que qualquer par, mas desperdiçou esse ganho com PTF negativa e baixa conversão de P&amp;D em patentes.
             </p>
@@ -663,6 +805,7 @@
                 <button type="button" class="pill-btn" data-val="motores">4 Motores (2027–2036)</button>
               </div>
             </div>
+            <div class="chart-takeaway"><strong>Em uma frase:</strong> O Brasil passou 30 anos estudando mais, mas a eficiência geral caiu — só um pacote combinado de reformas, obras e crédito destrava o PIB (+15%).</div>
             <div class="chart-legend" id="legend-e06-prod"></div>
             <div class="chart-box" id="chart-e06-prod"></div>
             <div class="chart-source" id="e06-prod-src">Fonte: Penn World Table 11.0 (FRED) e World Bank WDI / OIT (Estudo 06 Bloco 1).</div>
@@ -681,6 +824,7 @@
                   <button type="button" class="pill-btn" data-val="sim">P1 (Arrocho) vs. P2 (Virtuosa)</button>
                 </div>
               </div>
+              <div class="chart-takeaway"><strong>Em uma frase:</strong> A poupança do país cai porque o governo despoupa quase 9% do PIB em juros — arrochar o consumo popular piora tudo (Paradoxo da Parcimônia).</div>
               <div class="chart-legend" id="legend-e06-poup"></div>
               <div class="chart-box" id="chart-e06-poup"></div>
               <div class="chart-source">Fonte: IBGE Tabela 2072, BCB SGS e Tesouro RTN (Estudo 06 Bloco 2).</div>
@@ -701,6 +845,7 @@
                   <p class="chart-sub">Razão SM/Produtividade dobrou (205,8 em 2025) enquanto o Gini recuou de 59,5 para 50,3</p>
                 </div>
               </div>
+              <div class="chart-takeaway"><strong>Em uma frase:</strong> Desde 1995, o Salário Mínimo subiu 167% acima da inflação enquanto a desigualdade (Gini) caiu quase 10 pontos — mas descolou da produtividade.</div>
               <div class="chart-legend" id="legend-e06-sm-hist"></div>
               <div class="chart-box" id="chart-e06-sm-hist"></div>
               <div class="chart-source">Fonte: Ipeadata (GAC12_SALMINRE12), World Bank WDI (Produtividade e Gini) e PNAD-C.</div>
@@ -758,6 +903,11 @@
             </div>
           </div>
 
+          <div class="deep-cta-banner citizen-only">
+            <p>Quer ver a tabela numérica completa das 5 regras de Salário Mínimo (SFC vs. NK) e baixar os CSVs de produtividade?</p>
+            <button type="button" class="btn btn-primary btn-sm btn-open-tech">Ativar Modo Técnico →</button>
+          </div>
+
           <!-- Tabelas Aprofundadas Aba 4 -->
           <div class="deep-only">
             <div class="table-toolbar">
@@ -800,8 +950,20 @@
             </div>
           </div>
 
-          <div class="context-box">
-            <span class="context-kicker">Contexto · O que faz o Banco Central e por que ele mexe no seu bolso</span>
+          <div class="summary-3pts citizen-only">
+            <div class="summary-3pts-head">
+              <span class="summary-3pts-kicker">Resumo em 3 Pontos · O que isso muda na sua vida</span>
+              <span class="badge badge-teal">Visão Cidadã</span>
+            </div>
+            <div class="summary-3pts-grid">
+              <div class="summary-pt"><span class="summary-pt-num">1</span><p><strong>O Banco Central venceu a hiperinflação e criou o Pix, mas a conta dos juros pesa hoje:</strong> em out/2026, com Selic alta e spread de 20,9 p.p., a inadimplência bateu o recorde de 5,10%.</p></div>
+              <div class="summary-pt"><span class="summary-pt-num">2</span><p><strong>A política de juros mudou pós-2016:</strong> o BC passou a focar quase só na expectativa de inflação e na dívida pública — inclusive em 2025–26, quando operou acima da sua própria regra histórica.</p></div>
+              <div class="summary-pt"><span class="summary-pt-num">3</span><p><strong>Nem "juro na marra" nem "só Selic alta" resolve:</strong> em ambas as escolas, o melhor caminho é o <strong>BC de Nova Geração</strong> (derrubar spread bancário + regras prudenciais + coordenação fiscal).</p></div>
+            </div>
+          </div>
+
+          <div class="context-box deep-only">
+            <span class="context-kicker">Contexto Técnico · O que faz o Banco Central e como estimamos a Regra de Taylor</span>
             <p>
               A cada 45 dias, o <button type="button" class="gloss-link" data-gloss="Copom">Copom (?)</button> define a taxa Selic para manter a inflação dentro da <button type="button" class="gloss-link" data-gloss="Meta Contínua">Meta Contínua (?)</button> (centro de <code>3,0%</code>, banda de <code>1,5%</code> a <code>4,5%</code>). Quando a Selic sobe, o crédito fica mais caro e os preços desaceleram — mas o financiamento da casa, o cartão de crédito, as empresas e a conta de juros do governo também sentem o golpe. Além dos juros, o BCB guarda as <button type="button" class="gloss-link" data-gloss="Reservas Internacionais">Reservas Internacionais (?)</button>, supervisiona bancos via <button type="button" class="gloss-link" data-gloss="Política Macroprudencial">Política Macroprudencial (?)</button> e opera a <button type="button" class="gloss-link" data-gloss="Infraestrutura Pública Digital">Infraestrutura Pública Digital (?)</button> (Pix, Open Finance e Drex).
             </p>
@@ -827,6 +989,7 @@
                   <button type="button" class="pill-btn" data-val="reservas">Reservas (US$ bi)</button>
                 </div>
               </div>
+              <div class="chart-takeaway"><strong>Em uma frase:</strong> Em 26 anos, a inflação ficou dentro da meta em 18 anos e as reservas em dólar subiram quase 10 vezes — mas a Selic segue muito alta.</div>
               <div class="chart-legend" id="legend-e07-timeline"></div>
               <div class="chart-box" id="chart-e07-timeline"></div>
               <div class="chart-source" id="e07-timeline-src">Fonte: BCB SGS (433, 432, 13521, 3546) &amp; Olinda Focus. Nota: em 2011, IPCA 6,50% (2 casas) cumpriu a meta oficial.</div>
@@ -853,7 +1016,7 @@
             <div id="e07-ep-detail"></div>
           </div>
 
-          <div class="table-wrap" style="margin-bottom:1.25rem">
+          <div class="table-wrap deep-only" style="margin-bottom:1.25rem">
             <table>
               <thead>
                 <tr>
@@ -911,6 +1074,7 @@
                   <button type="button" class="pill-btn" data-val="selic_real_exante_pct">Juro Real (%)</button>
                 </div>
               </div>
+              <div class="chart-takeaway"><strong>Em uma frase:</strong> Só o modelo BC-4 (juros estáveis + queda de spread + coordenação fiscal) controla inflação e dívida ao mesmo tempo nas duas escolas.</div>
               <div class="chart-legend" id="legend-e07-bc-traj"></div>
               <div class="chart-box" id="chart-e07-bc-traj"></div>
               <div class="chart-source">Fonte: Simulação estrutural trimestral de 40 trimestres (Estudo 07 Bloco 4, SFC vs. NK).</div>
@@ -953,6 +1117,11 @@
             </div>
           </div>
 
+          <div class="deep-cta-banner citizen-only">
+            <p>Quer ver o Scorecard detalhado das 8 gestões do BCB (1989–2026*), a tabela completa dos 4 modelos e baixar os CSVs?</p>
+            <button type="button" class="btn btn-primary btn-sm btn-open-tech">Ativar Modo Técnico →</button>
+          </div>
+
           <!-- Tabela Aprofundada Aba 5 -->
           <div class="deep-only">
             <div class="callout callout-warn" style="margin-bottom:.85rem;font-size:.82rem">
@@ -993,8 +1162,20 @@
             </div>
           </div>
 
-          <div class="context-box">
-            <span class="context-kicker">Contexto · O que a comparação internacional ensina</span>
+          <div class="summary-3pts citizen-only">
+            <div class="summary-3pts-head">
+              <span class="summary-3pts-kicker">Resumo em 3 Pontos · O que isso muda na sua vida</span>
+              <span class="badge badge-teal">Visão Cidadã</span>
+            </div>
+            <div class="summary-3pts-grid">
+              <div class="summary-pt"><span class="summary-pt-num">1</span><p><strong>O Brasil ficou para trás na corrida de renda:</strong> em 1990 tinha renda parecida com Coreia e Polônia; hoje elas têm mais que o dobro da nossa renda por habitante (2,3× a 2,8×) porque investiram mais e exportaram indústria.</p></div>
+              <div class="summary-pt"><span class="summary-pt-num">2</span><p><strong>Cortar gastos só deu certo quando havia moeda própria e queda de juros:</strong> apenas 3 de 13 ajustes fiscais no mundo (Suécia, Canadá e Irlanda 87) reduziram a dívida em 10 anos.</p></div>
+              <div class="summary-pt"><span class="summary-pt-num">3</span><p><strong>O que você corta importa:</strong> em 2015–19 o Brasil cortou obras públicas pela metade e levou 9 anos para recuperar a renda por habitante — lição direta para os próximos 10 anos.</p></div>
+            </div>
+          </div>
+
+          <div class="context-box deep-only">
+            <span class="context-kicker">Contexto Técnico · Convergência Internacional e 14 Episódios de Austeridade</span>
             <p>
               Em 1990, o Brasil tinha quase a mesma renda por habitante (<button type="button" class="gloss-link" data-gloss="PIB per capita PPC">PIB per capita PPC (?)</button>) que a Coreia do Sul e a Polônia (~28%–32% do nível dos EUA). Hoje, a Coreia chegou a <code>72,8%</code> dos EUA e a Polônia a <code>59,6%</code> — enquanto o Brasil recuou para <code>26,0%</code>. O diferencial não foi mágica: foi <strong>produtividade (PTF), investimento sustentado acima de 20%–32% do PIB e exportações industriais</strong>.
             </p>
@@ -1016,6 +1197,7 @@
                 <button type="button" class="pill-btn" data-metric="exp_manuf">Manufaturados (% Exp.)</button>
               </div>
             </div>
+            <div class="chart-takeaway"><strong>Em uma frase:</strong> Coreia do Sul e Polônia saltaram em renda por habitante investindo em produtividade e indústria; o Brasil ficou quase parado desde 1990.</div>
             <div class="chart-legend" id="legend-a3-intl"></div>
             <div class="chart-box" id="chart-a3-intl"></div>
             <div class="chart-source">Fontes: World Bank WDI e Penn World Table 11.0 (FRED, até 2023 para PTF).</div>
@@ -1050,6 +1232,7 @@
                   <p class="chart-sub">Crescimento médio anual do PIB real (%) em cada episódio selecionado</p>
                 </div>
               </div>
+              <div class="chart-takeaway"><strong>Em uma frase:</strong> Países presos ao Euro ou câmbio fixo sofreram recessões muito mais fundas durante ajustes fiscais do que países com moeda própria.</div>
               <div class="chart-legend" id="legend-a3-aust"></div>
               <div class="chart-box" id="chart-a3-austeridade"></div>
               <div class="chart-source">Fonte: World Bank WDI / FMI WEO. Para episódios 2010–2011, o "Pós" usa recorte até 2019 (pré-COVID).</div>
@@ -1098,6 +1281,11 @@
             </div>
           </div>
 
+          <div class="deep-cta-banner citizen-only">
+            <p>Quer ver a tabela completa dos 14 episódios internacionais de austeridade (1985–2025) e exportar em CSV?</p>
+            <button type="button" class="btn btn-primary btn-sm btn-open-tech">Ativar Modo Técnico →</button>
+          </div>
+
           <div class="deep-only">
             <div class="table-wrap">
               <table>
@@ -1135,8 +1323,20 @@
             </div>
           </div>
 
-          <div class="context-box">
-            <span class="context-kicker">Contexto · Por que o Teto da EC 95 rachou e a LC 200 disparou a EC 143?</span>
+          <div class="summary-3pts citizen-only">
+            <div class="summary-3pts-head">
+              <span class="summary-3pts-kicker">Resumo em 3 Pontos · O que isso muda na sua vida</span>
+              <span class="badge badge-teal">Visão Cidadã</span>
+            </div>
+            <div class="summary-3pts-grid">
+              <div class="summary-pt"><span class="summary-pt-num">1</span><p><strong>Sem o Orçamento de Guerra em 2020, o tombo social teria sido brutal:</strong> ambas as escolas concordam que a renda dos 40% mais pobres teria despencado <strong>-24% a -27%</strong> na pandemia.</p></div>
+              <div class="summary-pt"><span class="summary-pt-num">2</span><p><strong>O Teto da EC 95 rachou por matemática simples:</strong> 91% do orçamento são gastos obrigatórios que crescem sozinhos — congelar o total em 0% zeraria obras e funcionamento do Estado em 2023–25.</p></div>
+              <div class="summary-pt"><span class="summary-pt-num">3</span><p><strong>O Arcabouço (LC 200) segurou o déficit, mas não os juros:</strong> evitou que a dívida explodisse ainda mais, porém os juros de 8,99% do PIB levaram a DBGG a 83,7% e acionaram a EC 143/2026.</p></div>
+            </div>
+          </div>
+
+          <div class="context-box deep-only">
+            <span class="context-kicker">Contexto Técnico · Por que o Teto da EC 95 rachou e a LC 200 disparou a EC 143?</span>
             <p>
               Mais de <strong>91% do orçamento federal</strong> são <button type="button" class="gloss-link" data-gloss="Despesas Obrigatórias vs. Discricionárias">Despesas Obrigatórias (?)</button> (Previdência, BPC/LOAS, pessoal, benefícios) que crescem acima da inflação por demografia e vinculações. Quando a EC 95 congelou o gasto total em 0% real, o crescimento automático das obrigatórias esmagou as discricionárias (obras e custeio) rumo ao <button type="button" class="gloss-link" data-gloss="Shutdown Orçamentário">Shutdown Orçamentário (?)</button> — levando sucessivos governos e Congressos a abrir exceções (waivers).
             </p>
@@ -1168,6 +1368,7 @@
                   <p class="chart-sub">Shutdown operacional em 2023 (-R$ 67,7 bi) — e em 2024–2025 mesmo sem o Bolsa Família ampliado</p>
                 </div>
               </div>
+              <div class="chart-takeaway"><strong>Em uma frase:</strong> Sem mudar gastos obrigatórios, o Teto rígido da EC 95 faria o dinheiro de custeio e obras ficar negativo (paralisação do Estado) a partir de 2023.</div>
               <div class="chart-legend" id="legend-a4-shut"></div>
               <div class="chart-box" id="chart-a4-shutdown"></div>
               <div class="chart-source">Fonte: Estudo 04 sobre Tesouro Nacional (RTN out/2026). Teto 2016 = R$ 2.054,5 bi + exceção Fundeb.</div>
@@ -1205,6 +1406,7 @@
                   <p class="chart-sub">Sem o freio da LC 200, a DBGG em 2026 saltaria para 85,3%–87,2% (+6%) ou 88,1%–93,3% (+10%)</p>
                 </div>
               </div>
+              <div class="chart-takeaway"><strong>Em uma frase:</strong> Sem o freio do Arcabouço Fiscal (LC 200), manter o ritmo de gastos de 2023 teria levado a dívida pública até 93% do PIB já em 2026.</div>
               <div class="chart-legend" id="legend-a4-tr"></div>
               <div class="chart-box" id="chart-a4-transicao"></div>
               <div class="chart-source">Fonte: Estudo 04 (<code>bloco3_contrafactual_transicao_vs_lc200.csv</code>).</div>
@@ -1238,6 +1440,11 @@
                 </ul>
               </div>
             </div>
+          </div>
+
+          <div class="deep-cta-banner citizen-only">
+            <p>Quer conferir a auditoria numérica completa dos contrafactuais de 2016–2026 (SFC vs. NK) e baixar o CSV?</p>
+            <button type="button" class="btn btn-primary btn-sm btn-open-tech">Ativar Modo Técnico →</button>
           </div>
 
           <div class="deep-only">

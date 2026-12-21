@@ -58,6 +58,13 @@ assert(tabButtons.length === 9 && missingTabs.length === 0, `Todas as ${tabButto
 const glossCount = (appCode.match(/termo:\s*"/g) || []).length;
 assert(glossCount === 46, `Glossário atualizado com exatamente ${glossCount} termos (esperado: 46)`);
 
+// 7. Checar componentes v5 (Visão Cidadã vs. Modo Técnico, Guia Dinâmico, Conclusão, Arena e Mini-Quiz)
+assert(html.includes("Visão Cidadã") && html.includes("Modo Técnico"), "Toggle renomeado para Visão Cidadã <-> Modo Técnico (preservando data-mode)");
+assert(
+  htmlIds.has("sim-action-guide") && htmlIds.has("sim-conclusion-panel") && htmlIds.has("sim-two-sides") && htmlIds.has("sim-quiz-box"),
+  "Componentes v5 da Aba 2 presentes (Guia da Ação, Conclusão Inteligente, Arena 2 Lados e Mini-Quiz)"
+);
+
 if (failures > 0) {
   console.error(`\nTotal de falhas: ${failures}`);
   process.exit(1);
