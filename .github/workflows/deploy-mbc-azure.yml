@@ -7,7 +7,7 @@ on:
     branches: ["main"]
   schedule:
     # Todo dia às 08:00 BRT (11:00 UTC) — atualiza Congresso, gera Artigo Diário, publica Portal e posta no Facebook + Instagram
-    - cron: "0 11 * * *"
+    - cron: "41 11 * * *"
   workflow_dispatch:
     inputs:
       coletar_congresso_ao_vivo:
