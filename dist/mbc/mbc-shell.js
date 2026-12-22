@@ -16,11 +16,21 @@
   function montarBarraGlobal() {
     if (document.getElementById('mbc-global-bar')) return;
 
+    const extras = Array.isArray(window.MBC_NAV_EXTRAS)
+      ? window.MBC_NAV_EXTRAS.map((x) => ({
+          id: x.id,
+          label: x.label,
+          desc: x.desc || 'Pilar integrado MBC',
+          href: urlPara(x.href),
+        }))
+      : [];
+
     const links = [
       { id: 'inicio', label: 'Início', desc: 'Busca global e resumo', href: urlPara('index.html') },
       { id: 'economia', label: 'Economia', desc: 'Dados 1989–2026 & Simulador', href: urlPara('economia/index.html') },
       { id: 'emendas', label: 'Emendas', desc: 'Radar por cidade e LAI', href: urlPara('emendas/index.html') },
       { id: 'congresso', label: 'Congresso', desc: 'Pauta e votos nominais', href: urlPara('congresso/index.html') },
+      ...extras,
       { id: 'artigos', label: 'Artigos', desc: 'Leitura cidadã diária', href: urlPara('artigos/index.html') },
       { id: 'boletins', label: 'Boletins', desc: 'Os 3 pilares conectados', href: urlPara('boletins/index.html') },
       { id: 'sobre', label: 'Protocolo & API', desc: 'Fontes, LGPD e MCP', href: urlPara('sobre/index.html') },

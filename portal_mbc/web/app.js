@@ -213,6 +213,47 @@
         `)
         .join('');
     }
+
+    // Renderizar automaticamente pilares plug-and-play descobertos (ex.: STF)
+    const pillarsGrid = document.querySelector('.pillars-grid');
+    const extras = DATA.pilares_extras || [];
+    if (pillarsGrid && extras.length > 0) {
+      for (const px of extras) {
+        if (document.getElementById(`pilar-extra-${px.id}`)) continue;
+        const cor = ['purple', 'blue', 'gold', 'emerald'].includes(px.cor) ? px.cor : 'purple';
+        const btnCls = cor === 'blue' ? 'btn-blue' : cor === 'gold' ? 'btn-gold' : cor === 'purple' ? 'btn-purple' : 'btn-primary';
+        const kpisHtml = (px.kpis || [])
+          .map((k) => `<div class="p-metric"><strong>${escapeHtml(k.valor)}</strong><span>${escapeHtml(k.rotulo)}</span></div>`)
+          .join('');
+        const acoesHtml = (px.acoes || [])
+          .map((a, i) => `<a class="btn ${i === 0 || a.primary ? btnCls : 'btn-sm'}" href="${escapeHtml(a.href)}">${escapeHtml(a.label)}</a>`)
+          .join('');
+        const card = document.createElement('article');
+        card.id = `pilar-extra-${px.id}`;
+        card.className = `pillar-card pillar-${cor}`;
+        card.innerHTML = `
+          <div class="pillar-top">
+            <span class="pillar-head-meta">
+              <span class="pillar-icon pillar-icon-${cor}" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3v18"></path>
+                  <path d="m5 7 7-4 7 4"></path>
+                  <path d="M3 14h6l-3-7-3 7z"></path>
+                  <path d="M15 14h6l-3-7-3 7z"></path>
+                </svg>
+              </span>
+              <span class="pillar-num">${escapeHtml(px.kicker)}</span>
+            </span>
+            <span class="status-badge status-ativo">Novo</span>
+          </div>
+          <h3>${escapeHtml(px.titulo)}</h3>
+          <p>${escapeHtml(px.descricao)}</p>
+          ${kpisHtml ? `<div class="pillar-metrics">${kpisHtml}</div>` : ''}
+          <div class="pillar-actions">${acoesHtml}</div>
+        `;
+        pillarsGrid.appendChild(card);
+      }
+    }
   }
 
   function iniciarBuscaGlobal() {
@@ -248,6 +289,7 @@
       artigo: 'Artigo Diário',
       boletim: 'Boletim MBC',
       congresso: 'Congresso',
+      pilar: 'Pilar MBC',
     };
 
     function pontuar(item, tokens) {

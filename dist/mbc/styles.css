@@ -702,6 +702,27 @@ a {
   background: var(--gold-bright);
 }
 
+.pillar-purple::before {
+  background: #6d28d9;
+}
+
+.pillar-icon-purple {
+  background: #f3e8ff;
+  color: #6d28d9;
+}
+
+.btn-purple {
+  background: #6d28d9;
+  border-color: #6d28d9;
+  color: #ffffff;
+}
+
+.btn-purple:hover {
+  background: #5b21b6;
+  border-color: #5b21b6;
+  color: #ffffff;
+}
+
 .pillar-top {
   display: flex;
   align-items: center;

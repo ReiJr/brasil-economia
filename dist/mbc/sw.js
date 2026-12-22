@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mbc-portal-v9';
+const CACHE_NAME = 'mbc-portal-v10';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -7,6 +7,7 @@ const CORE_ASSETS = [
   './dados_portal.js',
   './mbc-shell.css',
   './mbc-shell.js',
+  './mbc-nav-manifest.js',
   './manifest.webmanifest',
   './assets/icon.svg',
   './congresso/index.html',

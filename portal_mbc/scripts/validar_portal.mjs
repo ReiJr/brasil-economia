@@ -30,6 +30,7 @@ const obrigatorios = [
   'dados_portal.js',
   'mbc-shell.css',
   'mbc-shell.js',
+  'mbc-nav-manifest.js',
   'manifest.webmanifest',
   'sw.js',
   'assets/icon.svg',

@@ -1,7 +1,7 @@
 {
   "meta": {
     "projeto": "Brasil Economia — Simulador Web Interativo Aberto",
-    "gerado_em_utc": "2026-12-22T05:57:06.702Z",
+    "gerado_em_utc": "2026-12-22T06:36:35.591Z",
     "fontes": [
       "BCB SGS (Séries 433, 4390, 432, 13521, 10844, 4449, 11427, 11752, 13762, 5793, 5760, 20786, 21082, 3546, 27574) & Olinda Focus IPCA 12m",
       "IBGE SIDRA (Contas Nacionais 1846/1621, Contas Econômicas 2072 e PNAD Contínua 6381/4097/8529)",
@@ -44,49 +44,63 @@
       "titulo": "O Brasil em Números (1989–2026): Os 5 Nós da Economia",
       "aba": "tab-brasil",
       "resumo": "Diagnóstico macroeconômico oficial sobre PIB, produtividade, indústria, investimento, juros reais e dívida pública.",
-      "url": "economia/index.html?tab=tab-brasil"
+      "url": "economia/index.html?tab=tab-brasil",
+      "novo": false,
+      "autodescoberto": false
     },
     {
       "id": "simulador_2027_2036",
       "titulo": "Simulador Macroeconômico Interativo v5 (2027–2036) & Mini-Quiz",
       "aba": "tab-simulador",
       "resumo": "Guia em 3 passos, 6 planos explicados, impacto no bolso do cidadão, Arena 2 Lados (SFC vs. NK) e Mini-Quiz interativo apartidário.",
-      "url": "economia/index.html?tab=tab-simulador"
+      "url": "economia/index.html?tab=tab-simulador",
+      "novo": false,
+      "autodescoberto": false
     },
     {
       "id": "estudo_05",
       "titulo": "Superávit/Déficit vs. Juros: Brasil e 16 Países",
       "aba": "tab-juros",
       "resumo": "O que explica o excesso de juros no Brasil? Análise de causalidade, projeções locais e comparação internacional.",
-      "url": "economia/index.html?tab=tab-juros"
+      "url": "economia/index.html?tab=tab-juros",
+      "novo": false,
+      "autodescoberto": false
     },
     {
       "id": "estudo_06",
       "titulo": "Produtividade, Poupança e Salário Mínimo",
       "aba": "tab-estudo06",
       "resumo": "Growth Accounting em 11 países, decomposição da poupança brasileira e simulações de 5 regras de salário mínimo até 2036.",
-      "url": "economia/index.html?tab=tab-estudo06"
+      "url": "economia/index.html?tab=tab-estudo06",
+      "novo": false,
+      "autodescoberto": false
     },
     {
       "id": "estudo_07",
       "titulo": "Banco Central do Brasil (1989–2026): Metas, Regra de Taylor e Futuro",
       "aba": "tab-bc",
       "resumo": "Scorecard das 8 gestões, Regra de Taylor estimada (2002–2026), anatomia de 5 episódios e simulação de 4 modelos de BC até 2036.",
-      "url": "economia/index.html?tab=tab-bc"
+      "url": "economia/index.html?tab=tab-bc",
+      "novo": true,
+      "autodescoberto": false
     },
     {
       "id": "estudo_03",
       "titulo": "Brasil vs. Mundo & O Pós da Austeridade (14 Episódios)",
       "aba": "tab-mundo",
       "resumo": "Estudo de eventos em 14 ajustes fiscais internacionais (1985–2025): quando o ajuste funcionou e quando derrubou o crescimento.",
-      "url": "economia/index.html?tab=tab-mundo"
+      "url": "economia/index.html?tab=tab-mundo",
+      "novo": false,
+      "autodescoberto": false
     },
     {
       "id": "estudo_04",
       "titulo": "A Década dos Tetos (2016–2026): EC 95, LC 200 e EC 143",
       "aba": "tab-tetos",
       "resumo": "Comparação empírica entre Teto de Gastos, PEC da Transição, Arcabouço Fiscal e riscos da EC 143/2026.",
-      "url": "economia/index.html?tab=tab-tetos"
+      "url": "economia/index.html?tab=tab-tetos",
+      "novo": false,
+      "autodescoberto": false
     }
   ],
   "serie_anual": [

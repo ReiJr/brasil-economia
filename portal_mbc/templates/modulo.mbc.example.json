@@ -1,0 +1,22 @@
+{
+  "id": "stf",
+  "nav_label": "STF",
+  "nav_desc": "Decisões, pautas e ADIs/ADPFs",
+  "kicker": "Pilar 4 · Judiciário Federal",
+  "titulo": "STF Aberto: Pautas, Julgamentos e Repercussão Geral",
+  "descricao": "Acompanhe julgamentos do Supremo Tribunal Federal em português claro, com ementa oficial, placar de votos dos ministros e links diretos para o acórdão oficial.",
+  "cor": "purple",
+  "status": "ativo",
+  "kpis": [
+    { "valor": "11", "rotulo": "Ministros" },
+    { "valor": "ADIs & ADPFs", "rotulo": "Controle constitucional" },
+    { "valor": "100%", "rotulo": "Fontes oficiais STF" },
+    { "valor": "LGPD", "rotulo": "Sem acusações" }
+  ],
+  "acoes": [
+    { "label": "Abrir STF", "href": "stf/index.html", "primary": true },
+    { "label": "Pauta do Plenário", "href": "stf/index.html?tab=tab-pauta" },
+    { "label": "Votos & Temas", "href": "stf/index.html?tab=tab-votos" }
+  ],
+  "palavras_chave": ["stf", "supremo", "judiciario", "adi", "adpf", "repercussao geral", "ministros", "constituicao"]
+}

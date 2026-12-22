@@ -4,12 +4,15 @@ import vm from 'node:vm';
 import crypto from 'node:crypto';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { gerarPacoteSeoGeo } from './gerar_seo_geo.mjs';
+import { descobrirEstudosEconomia, descobrirPilaresExternos } from './descobrir_modulos.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const ROOT = path.resolve(__dirname, '..', '..');
 
 const PATHS = {
+  saidasDir: path.join(ROOT, 'saidas'),
+  estudosDir: path.join(ROOT, 'estudos'),
   simuladorDir: path.join(ROOT, 'saidas', 'simulador_web'),
   radarDir: path.join(ROOT, 'saidas', 'radar_emendas'),
   congressoDir: path.join(ROOT, 'saidas', 'congresso_web'),
@@ -194,7 +197,7 @@ function carregarArtigosDiarios() {
   };
 }
 
-function construirContratoApi({ sim, radar, cong, boletins, artigos, geradoEm }) {
+function construirContratoApi({ sim, radar, cong, boletins, artigos, geradoEm, descobertaEco, pilaresExtras }) {
   const simKpis = sim.data.aba1?.kpis || {};
   const serieAnual = (sim.data.aba1?.serie_anual || []).map((p) => ({
     periodo: p.periodo,
@@ -213,57 +216,7 @@ function construirContratoApi({ sim, radar, cong, boletins, artigos, geradoEm })
     desocupacao_pct: p.desocupacao_pct ?? null,
   }));
 
-  const estudosEconomia = [
-    {
-      id: 'estudo_01',
-      titulo: 'O Brasil em Números (1989–2026): Os 5 Nós da Economia',
-      aba: 'tab-brasil',
-      resumo: 'Diagnóstico macroeconômico oficial sobre PIB, produtividade, indústria, investimento, juros reais e dívida pública.',
-      url: 'economia/index.html?tab=tab-brasil',
-    },
-    {
-      id: 'simulador_2027_2036',
-      titulo: 'Simulador Macroeconômico Interativo v5 (2027–2036) & Mini-Quiz',
-      aba: 'tab-simulador',
-      resumo: 'Guia em 3 passos, 6 planos explicados, impacto no bolso do cidadão, Arena 2 Lados (SFC vs. NK) e Mini-Quiz interativo apartidário.',
-      url: 'economia/index.html?tab=tab-simulador',
-    },
-    {
-      id: 'estudo_05',
-      titulo: 'Superávit/Déficit vs. Juros: Brasil e 16 Países',
-      aba: 'tab-juros',
-      resumo: 'O que explica o excesso de juros no Brasil? Análise de causalidade, projeções locais e comparação internacional.',
-      url: 'economia/index.html?tab=tab-juros',
-    },
-    {
-      id: 'estudo_06',
-      titulo: 'Produtividade, Poupança e Salário Mínimo',
-      aba: 'tab-estudo06',
-      resumo: 'Growth Accounting em 11 países, decomposição da poupança brasileira e simulações de 5 regras de salário mínimo até 2036.',
-      url: 'economia/index.html?tab=tab-estudo06',
-    },
-    {
-      id: 'estudo_07',
-      titulo: 'Banco Central do Brasil (1989–2026): Metas, Regra de Taylor e Futuro',
-      aba: 'tab-bc',
-      resumo: 'Scorecard das 8 gestões, Regra de Taylor estimada (2002–2026), anatomia de 5 episódios e simulação de 4 modelos de BC até 2036.',
-      url: 'economia/index.html?tab=tab-bc',
-    },
-    {
-      id: 'estudo_03',
-      titulo: 'Brasil vs. Mundo & O Pós da Austeridade (14 Episódios)',
-      aba: 'tab-mundo',
-      resumo: 'Estudo de eventos em 14 ajustes fiscais internacionais (1985–2025): quando o ajuste funcionou e quando derrubou o crescimento.',
-      url: 'economia/index.html?tab=tab-mundo',
-    },
-    {
-      id: 'estudo_04',
-      titulo: 'A Década dos Tetos (2016–2026): EC 95, LC 200 e EC 143',
-      aba: 'tab-tetos',
-      resumo: 'Comparação empírica entre Teto de Gastos, PEC da Transição, Arcabouço Fiscal e riscos da EC 143/2026.',
-      url: 'economia/index.html?tab=tab-tetos',
-    },
-  ];
+  const estudosEconomia = descobertaEco?.estudos || [];
 
   // Agregar dados de Emendas por UF, Município e Parlamentar de forma determinística
   const emendaByCod = new Map((radar.data.emendas || []).map((e) => [e.codigo_emenda, e]));
@@ -442,7 +395,7 @@ function construirContratoApi({ sim, radar, cong, boletins, artigos, geradoEm })
     economia: {
       periodo_historico: '1989–2026*',
       horizonte_simulador: '2027–2036',
-      total_estudos: 7,
+      total_estudos: Math.max(estudosEconomia.length, descobertaEco?.pastas_estudos?.length || 0),
       total_termos_glossario: sim.glossario.length,
       kpis: {
         dbgg_2026_out_pct: simKpis.dbgg_2026_out_pct ?? null,
@@ -709,6 +662,18 @@ function construirContratoApi({ sim, radar, cong, boletins, artigos, geradoEm })
     keywords: 'congresso nacional camara deputados senado federal votacoes leis plenario dia legislativo',
   });
 
+  for (const px of pilaresExtras || []) {
+    searchItems.push({
+      id: `pilar:${px.id}`,
+      tipo: 'pilar',
+      pilar: px.id,
+      titulo: px.titulo,
+      subtitulo: `${px.kicker} · ${px.descricao}`,
+      url: px.url,
+      keywords: normalizarTexto(`${px.id} ${px.nav_label} ${px.titulo} ${px.descricao} ${(px.palavras_chave || []).join(' ')}`),
+    });
+  }
+
   if (cong) {
     for (const pr of cong.data.proposicoes || []) {
       searchItems.push({
@@ -857,7 +822,29 @@ function construirContratoApi({ sim, radar, cong, boletins, artigos, geradoEm })
     },
   };
 
-  return { catalog, resumo, economia, emendas, congresso, boletins, artigos, searchIndex, openapi };
+  for (const px of pilaresExtras || []) {
+    catalog.pilares.push({
+      id: px.id,
+      nome: px.titulo,
+      status: px.status,
+      rota_web: px.url,
+      autodescoberto: true,
+    });
+  }
+  resumo.pilares_extras = (pilaresExtras || []).map(({ caminho_origem, ...pub }) => pub);
+
+  return {
+    catalog,
+    resumo,
+    economia,
+    emendas,
+    congresso,
+    boletins,
+    artigos,
+    searchIndex,
+    openapi,
+    pilares_extras: resumo.pilares_extras,
+  };
 }
 
 function copiarDiretorio(origem, destino, filtro = () => true) {
@@ -885,7 +872,7 @@ function injetarShellMbc(htmlPath, moduloId) {
   if (!html.includes('mbc-shell.js')) {
     html = html.replace(
       '</body>',
-      `  <script src="../mbc-shell.js" data-mbc-module="${moduloId}" data-mbc-root="../"></script>\n</body>`
+      `  <script src="../mbc-nav-manifest.js"></script>\n  <script src="../mbc-shell.js" data-mbc-module="${moduloId}" data-mbc-root="../"></script>\n</body>`
     );
   }
   fs.writeFileSync(htmlPath, html, 'utf8');
@@ -898,7 +885,18 @@ export function buildPortalMbc() {
   const cong = carregarDadosCongresso();
   const boletins = carregarBoletins();
   const artigos = carregarArtigosDiarios();
-  const contrato = construirContratoApi({ sim, radar, cong, boletins, artigos, geradoEm });
+  const descobertaEco = descobrirEstudosEconomia(PATHS.simuladorDir, PATHS.estudosDir);
+  const pilaresExtras = descobrirPilaresExternos(PATHS.saidasDir);
+  const contrato = construirContratoApi({
+    sim,
+    radar,
+    cong,
+    boletins,
+    artigos,
+    geradoEm,
+    descobertaEco,
+    pilaresExtras,
+  });
 
   // Limpar e recriar dist/mbc
   fs.rmSync(PATHS.distDir, { recursive: true, force: true });
@@ -950,10 +948,21 @@ export function buildPortalMbc() {
     congresso: contrato.congresso,
     boletins: contrato.boletins,
     artigos: contrato.artigos,
+    pilares_extras: contrato.pilares_extras,
     search_index: contrato.searchIndex,
   };
   const bundleJs = `// Arquivo gerado automaticamente por portal_mbc/scripts/build_portal.mjs\n// Nao editar manualmente.\nwindow.MBC_PORTAL_DATA = ${JSON.stringify(portalBundle)};\n`;
   fs.writeFileSync(path.join(PATHS.distDir, 'dados_portal.js'), bundleJs, 'utf8');
+
+  // 3b. Gravar manifesto de navegação dinâmica (pilares plug-and-play para mbc-shell.js)
+  const navExtras = pilaresExtras.map((p) => ({
+    id: p.id,
+    label: p.nav_label,
+    desc: p.nav_desc,
+    href: p.url,
+  }));
+  const navManifestJs = `// Gerado automaticamente por portal_mbc/scripts/build_portal.mjs\nwindow.MBC_NAV_EXTRAS = ${JSON.stringify(navExtras)};\n`;
+  fs.writeFileSync(path.join(PATHS.distDir, 'mbc-nav-manifest.js'), navManifestJs, 'utf8');
 
   // 4. Copiar módulos intactos para dist/mbc/economia e dist/mbc/emendas
   const extensoesWeb = new Set(['.html', '.css', '.js', '.json', '.svg', '.png', '.jpg', '.webp', '.srt', '.mp4', '.nojekyll']);
@@ -978,6 +987,14 @@ export function buildPortalMbc() {
     fs.rmSync(congDist, { recursive: true, force: true });
     copiarDiretorio(PATHS.congressoDir, congDist, filtroModulo);
     injetarShellMbc(path.join(congDist, 'index.html'), 'congresso');
+  }
+
+  // 5a. Copiar e integrar automaticamente quaisquer pilares plug-and-play descobertos (ex.: saidas/stf_web)
+  for (const px of pilaresExtras) {
+    const pxDist = path.join(PATHS.distDir, px.id);
+    fs.rmSync(pxDist, { recursive: true, force: true });
+    copiarDiretorio(px.caminho_origem, pxDist, filtroModulo);
+    injetarShellMbc(path.join(pxDist, 'index.html'), px.id);
   }
 
   // 5b. Copiar cards editoriais (carrosséis 1080x1350 JPEG) para dist/mbc/artigos/cards/
@@ -1012,6 +1029,8 @@ export function buildPortalMbc() {
     totalCardsArtigos,
     totalUrlsSitemap: seoGeo.totalUrlsSitemap,
     totalPaginasArtigosEstaticas: seoGeo.totalPaginasArtigosEstaticas,
+    totalEstudosEconomiaDescobertos: descobertaEco.estudos.length,
+    pilaresExtrasDescobertos: pilaresExtras.map((p) => p.id),
   };
 }
 

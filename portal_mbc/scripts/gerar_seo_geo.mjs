@@ -232,6 +232,7 @@ function renderArtigoEstaticoHtml(artigo, todosArtigos) {
     </div>
   </footer>
 
+  <script src="../mbc-nav-manifest.js"></script>
   <script src="../mbc-shell.js" data-mbc-module="artigos" data-mbc-root="../"></script>
 </body>
 </html>
@@ -297,6 +298,12 @@ export function gerarPacoteSeoGeo({ distDir, contrato, geradoEm }) {
     { url: `${SITE_BASE}/economia/index.html`, lastmod: dataHoje, changefreq: 'weekly', priority: '0.9' },
     { url: `${SITE_BASE}/emendas/index.html`, lastmod: dataHoje, changefreq: 'daily', priority: '0.9' },
     { url: `${SITE_BASE}/congresso/index.html`, lastmod: dataHoje, changefreq: 'daily', priority: '0.9' },
+    ...(contrato.pilares_extras || []).map((px) => ({
+      url: `${SITE_BASE}/${px.url}`,
+      lastmod: dataHoje,
+      changefreq: 'daily',
+      priority: '0.9',
+    })),
     { url: `${SITE_BASE}/artigos/index.html`, lastmod: dataHoje, changefreq: 'daily', priority: '0.9' },
     { url: `${SITE_BASE}/boletins/index.html`, lastmod: dataHoje, changefreq: 'daily', priority: '0.8' },
     { url: `${SITE_BASE}/sobre/index.html`, lastmod: dataHoje, changefreq: 'weekly', priority: '0.7' },
@@ -383,6 +390,9 @@ export function gerarPacoteSeoGeo({ distDir, contrato, geradoEm }) {
     `- [Economia Brasileira & Simulador v5 (1989–2036)](${SITE_BASE}/economia/index.html): 7 estudos (incl. Banco Central), Visão Cidadã vs. Modo Técnico, Arena 2 Lados e Mini-Quiz`,
     `- [Radar Consultivo de Emendas & Transparência](${SITE_BASE}/emendas/index.html): Consulta por cidade, UF, parlamentar, partido e minutas LAI`,
     `- [Dia Legislativo Federal — Congresso Hoje](${SITE_BASE}/congresso/index.html): Pauta do plenário, votações nominais e cruzamento Votos × Emendas`,
+    ...(contrato.pilares_extras || []).map(
+      (px) => `- [${px.titulo}](${SITE_BASE}/${px.url}): ${px.descricao}`
+    ),
     `- [Artigos Cidadãos Diários](${SITE_BASE}/artigos/index.html): Leitura prática diária sobre economia, proteção financeira, cidadania e feriados nacionais`,
     `- [Boletins Cross-Pilar](${SITE_BASE}/boletins/index.html): Sínteses determinísticas ligando os 3 pilares com SHA-256`,
     `- [Metodologia, Protocolos & API Aberta](${SITE_BASE}/sobre/index.html): Regras anti-viés, não-acusação, LGPD e documentação técnica`,

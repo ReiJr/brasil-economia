@@ -38,6 +38,8 @@ jobs:
     steps:
       - name: Checkout do repositório
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
 
       - name: Configurar Node.js 24
         uses: actions/setup-node@v4
@@ -88,14 +90,20 @@ jobs:
       - name: Montar Portal Unificado (dist/mbc + api/v1 + artigos/cards)
         run: node portal_mbc/scripts/build_portal.mjs
 
-      - name: Rodar suíte completa de validações e testes E2E
+      - name: Rodar suíte completa de validações, auto-descoberta, UX/UI e testes E2E
+        env:
+          AZURE_AI_ENDPOINT: ${{ secrets.AZURE_AI_ENDPOINT }}
+          AZURE_AI_API_KEY: ${{ secrets.AZURE_AI_API_KEY }}
+          AZURE_AI_DEPLOYMENT: ${{ vars.AZURE_AI_DEPLOYMENT }}
         run: |
           node saidas/simulador_web/validar_simulador.js
           node saidas/radar_emendas/validar_radar.js
           node saidas/congresso_web/validar_congresso.js
           node legislativo/testes/rodar_testes.mjs
+          node portal_mbc/scripts/testar_autodescoberta.mjs
           node portal_mbc/scripts/validar_portal.mjs
           node portal_mbc/ux_ui/auditar_ux_ui.mjs
+          node portal_mbc/ux_ui/mapear_mudancas_ux.mjs --com-ia
           node portal_mbc/scripts/testar_mcp.mjs
 
       - name: Publicar artefato dist/mbc para os jobs de deploy
@@ -136,6 +144,8 @@ jobs:
     steps:
       - name: Checkout do repositório
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
 
       - name: Baixar artefato dist/mbc
         uses: actions/download-artifact@v4
