@@ -58,12 +58,40 @@ assert(tabButtons.length === 9 && missingTabs.length === 0, `Todas as ${tabButto
 const glossCount = (appCode.match(/termo:\s*"/g) || []).length;
 assert(glossCount === 46, `Glossário atualizado com exatamente ${glossCount} termos (esperado: 46)`);
 
-// 7. Checar componentes v5 (Visão Cidadã vs. Modo Técnico, Guia Dinâmico, Conclusão, Arena e Mini-Quiz)
+// 7. Checar componentes v5/v6 (Visão Cidadã vs. Modo Técnico, Jornada v6 e Gráfico Largo)
 assert(html.includes("Visão Cidadã") && html.includes("Modo Técnico"), "Toggle renomeado para Visão Cidadã <-> Modo Técnico (preservando data-mode)");
 assert(
   htmlIds.has("sim-action-guide") && htmlIds.has("sim-conclusion-panel") && htmlIds.has("sim-two-sides") && htmlIds.has("sim-quiz-box"),
-  "Componentes v5 da Aba 2 presentes (Guia da Ação, Conclusão Inteligente, Arena 2 Lados e Mini-Quiz)"
+  "Componentes essenciais da Aba 2 presentes (Guia da Ação, Conclusão, Arena 2 Lados e Mini-Quiz)"
 );
+assert(
+  htmlIds.has("sim-lens-bar") && htmlIds.has("sim-profile-banner") && htmlIds.has("sim-verdict-strip") && htmlIds.has("chart-sim-main") && htmlIds.has("sim-chart-tabs"),
+  "Componentes v6 da Aba 2 presentes (Lente Visível, Banner de Perfil, Veredito Acima da Dobra e Gráfico Largo com 4 Abas)"
+);
+
+// 8. Testes unitários do motor matemático (6 presets — correções v6 de custeio e inflação)
+const engine = require(appPath);
+const baseData = D.baseline_simulador;
+const presetsMap = {};
+console.log("\n--- Verificação dos 6 Presets (v6 · 2036) ---");
+for (const pr of engine.PRESETS) {
+  const res = engine.simulateScenario(pr.inputs, null, baseData);
+  presetsMap[pr.id] = res;
+  console.log(
+    `  ${pr.id.padEnd(18)} | PIB(SFC/NK): ${res.SFC.dPIB_vs_base_pct.toFixed(1)}% / ${res.NK.dPIB_vs_base_pct.toFixed(1)}% | DBGG: ${res.SFC.final.dbgg.toFixed(1)}% / ${res.NK.final.dbgg.toFixed(1)}% | Juro: ${res.SFC.final.r.toFixed(1)}% / ${res.NK.final.r.toFixed(1)}% | IPCA: ${res.SFC.final.pi.toFixed(1)}% / ${res.NK.final.pi.toFixed(1)}% | Cust: ${res.SFC.final.custeio.toFixed(2)}% (asfixia=${res.SFC.asfixiaReal}/${res.NK.asfixiaReal})`
+  );
+}
+
+const rInercia = presetsMap.inercia;
+const rDesenv = presetsMap.desenvolvimentista;
+const rAsfixia = presetsMap.ec143_asfixia;
+const rPacto = presetsMap.pacto_hibrido;
+
+assert(rInercia.SFC.final.custeio >= 0.53 && !rInercia.SFC.asfixiaReal && !rInercia.NK.asfixiaReal, "Preset 1 (Inércia): custeio >= 0,53% PIB e asfixiaReal === false");
+assert(rDesenv.SFC.final.custeio >= 0.55 && !rDesenv.SFC.asfixiaReal && !rDesenv.NK.asfixiaReal, "Preset 5 (Desenvolvimentista): custeio >= 0,55% PIB (protegido) e asfixiaReal === false");
+assert(rDesenv.NK.final.pi > rDesenv.SFC.final.pi + 0.8, `Preset 5 (Desenvolvimentista): inflação NK (${rDesenv.NK.final.pi}%) > SFC (${rDesenv.SFC.final.pi}%) refletindo divergência real`);
+assert(rAsfixia.SFC.final.custeio <= 0.36 && rAsfixia.SFC.asfixiaReal && rAsfixia.NK.asfixiaReal, "Preset 3 (EC 143 Asfixia 40%): custeio <= 0,36% PIB e asfixiaReal === true");
+assert(!rPacto.SFC.asfixiaReal && !rPacto.NK.asfixiaReal && rPacto.SFC.dPIB_vs_base_pct > 8 && rPacto.NK.dPIB_vs_base_pct > 8, "Preset 6 (Pacto Híbrido): convergência positiva robusta sem asfixia final");
 
 if (failures > 0) {
   console.error(`\nTotal de falhas: ${failures}`);

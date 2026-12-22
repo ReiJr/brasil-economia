@@ -12,9 +12,9 @@ const METADADOS_CURADOS_ECONOMIA = {
   },
   'tab-simulador': {
     id: 'simulador_2027_2036',
-    titulo: 'Simulador Macroeconômico Interativo v5 (2027–2036) & Mini-Quiz',
+    titulo: 'Simulador Macroeconômico Interativo v6 (2027–2036) & Teste de Perfil',
     resumo:
-      'Guia em 3 passos, 6 planos explicados, impacto no bolso do cidadão, Arena 2 Lados (SFC vs. NK) e Mini-Quiz interativo apartidário.',
+      'Teste de Perfil (30s) no topo, Lente Econômica visível (Heterodoxa vs. Ortodoxa), 6 KPIs limpos e Gráfico Largo com 4 abas e rótulos diretos.',
   },
   'tab-juros': {
     id: 'estudo_05',

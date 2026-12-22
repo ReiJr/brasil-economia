@@ -1,6 +1,6 @@
 # Mapa Automático de Mudanças & Indexação UX/UI — Portal MBC
 
-- **Gerado em (UTC):** `2026-12-22T06:36:36.401Z`
+- **Gerado em (UTC):** `2026-12-22T19:01:41.439Z`
 - **Score UX/UI & WCAG 2.2 AA:** **100/100** (46/46)
 - **Estudos/Abas de Economia auto-indexados:** **7** (7 pastas em `estudos/`)
 - **Pilares Plug-and-Play auto-descobertos:** **0** (pronto para receber ex.: `saidas/stf_web/`)
@@ -14,12 +14,12 @@
 | Emendas Parlamentares | 0 | Radar + Busca + `api/v1/emendas.json` |
 | Congresso Nacional | 0 | Pulso Cívico + Busca + `api/v1/congresso.json` |
 | Artigos Diários & Social | 0 | Páginas `/artigos/*.html` + RSS + Cards 1080×1350 |
-| Portal UX/UI & Shell | 7 | Auditoria WCAG 2.2 AA + Mobile |
+| Portal UX/UI & Shell | 19 | Auditoria WCAG 2.2 AA + Mobile |
 
 ## 2. Estudos de Economia Auto-Indexados Agora
 
 1. **O Brasil em Números (1989–2026): Os 5 Nós da Economia** (`tab-brasil`)
-2. **Simulador Macroeconômico Interativo v5 (2027–2036) & Mini-Quiz** (`tab-simulador`)
+2. **Simulador Macroeconômico Interativo v6 (2027–2036) & Teste de Perfil** (`tab-simulador`)
 3. **Superávit/Déficit vs. Juros: Brasil e 16 Países** (`tab-juros`)
 4. **Produtividade, Poupança e Salário Mínimo** (`tab-estudo06`)
 5. **Banco Central do Brasil (1989–2026): Metas, Regra de Taylor e Futuro** (`tab-bc`)

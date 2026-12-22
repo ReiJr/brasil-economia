@@ -4,13 +4,13 @@
 
 ## Dados Oficiais Carregados Agora
 - **Atualizado em:** 2026-12-22
-- **Economia (1989–2026*):** DBGG 83.7% do PIB | Juro real ex-post 9.18% | Primário RTN -0.27% PIB | Desocupação 5.1% | 7 estudos auditados + Simulador v5 (2027–2036)
+- **Economia (1989–2026*):** DBGG 83.7% do PIB | Juro real ex-post 9.18% | Primário RTN -0.27% PIB | Desocupação 5.1% | 7 estudos auditados + Simulador v6 (2027–2036)
 - **Emendas Parlamentares:** 741 emendas | R$ 3,51 bi alocados | 260 municípios | 257 parlamentares | 1.268 lacunas objetivas | 823 minutas LAI
 - **Congresso Nacional:** 67 votações auditadas | 2.136 votos nominais | 596 parlamentares | 200 cruzados com Emendas
 
 ## Páginas Principais
 - [Portal Inicial MBC](https://brasilconhece.com.br/): Busca global unificada e visão dos 3 pilares
-- [Economia Brasileira & Simulador v5 (1989–2036)](https://brasilconhece.com.br/economia/index.html): 7 estudos (incl. Banco Central), Visão Cidadã vs. Modo Técnico, Arena 2 Lados e Mini-Quiz
+- [Economia Brasileira & Simulador v6 (1989–2036)](https://brasilconhece.com.br/economia/index.html): 7 estudos (incl. Banco Central), Teste de Perfil, Lente Econômica, KPIs limpos e gráficos editoriais
 - [Radar Consultivo de Emendas & Transparência](https://brasilconhece.com.br/emendas/index.html): Consulta por cidade, UF, parlamentar, partido e minutas LAI
 - [Dia Legislativo Federal — Congresso Hoje](https://brasilconhece.com.br/congresso/index.html): Pauta do plenário, votações nominais e cruzamento Votos × Emendas
 - [Artigos Cidadãos Diários](https://brasilconhece.com.br/artigos/index.html): Leitura prática diária sobre economia, proteção financeira, cidadania e feriados nacionais
@@ -42,7 +42,7 @@
 
 ## Estudos Econômicos Auditados (1989–2036)
 - **O Brasil em Números (1989–2026): Os 5 Nós da Economia** (https://brasilconhece.com.br/economia/index.html?tab=tab-brasil): Diagnóstico macroeconômico oficial sobre PIB, produtividade, indústria, investimento, juros reais e dívida pública.
-- **Simulador Macroeconômico Interativo v5 (2027–2036) & Mini-Quiz** (https://brasilconhece.com.br/economia/index.html?tab=tab-simulador): Guia em 3 passos, 6 planos explicados, impacto no bolso do cidadão, Arena 2 Lados (SFC vs. NK) e Mini-Quiz interativo apartidário.
+- **Simulador Macroeconômico Interativo v6 (2027–2036) & Teste de Perfil** (https://brasilconhece.com.br/economia/index.html?tab=tab-simulador): Teste de Perfil (30s) no topo, Lente Econômica visível (Heterodoxa vs. Ortodoxa), 6 KPIs limpos e Gráfico Largo com 4 abas e rótulos diretos.
 - **Superávit/Déficit vs. Juros: Brasil e 16 Países** (https://brasilconhece.com.br/economia/index.html?tab=tab-juros): O que explica o excesso de juros no Brasil? Análise de causalidade, projeções locais e comparação internacional.
 - **Produtividade, Poupança e Salário Mínimo** (https://brasilconhece.com.br/economia/index.html?tab=tab-estudo06): Growth Accounting em 11 países, decomposição da poupança brasileira e simulações de 5 regras de salário mínimo até 2036.
 - **Banco Central do Brasil (1989–2026): Metas, Regra de Taylor e Futuro** (https://brasilconhece.com.br/economia/index.html?tab=tab-bc): Scorecard das 8 gestões, Regra de Taylor estimada (2002–2026), anatomia de 5 episódios e simulação de 4 modelos de BC até 2036.

@@ -1,7 +1,7 @@
 {
   "meta": {
     "projeto": "Brasil Economia — Simulador Web Interativo Aberto",
-    "gerado_em_utc": "2026-12-22T06:36:35.591Z",
+    "gerado_em_utc": "2026-12-22T19:04:16.995Z",
     "fontes": [
       "BCB SGS (Séries 433, 4390, 432, 13521, 10844, 4449, 11427, 11752, 13762, 5793, 5760, 20786, 21082, 3546, 27574) & Olinda Focus IPCA 12m",
       "IBGE SIDRA (Contas Nacionais 1846/1621, Contas Econômicas 2072 e PNAD Contínua 6381/4097/8529)",
@@ -50,9 +50,9 @@
     },
     {
       "id": "simulador_2027_2036",
-      "titulo": "Simulador Macroeconômico Interativo v5 (2027–2036) & Mini-Quiz",
+      "titulo": "Simulador Macroeconômico Interativo v6 (2027–2036) & Teste de Perfil",
       "aba": "tab-simulador",
-      "resumo": "Guia em 3 passos, 6 planos explicados, impacto no bolso do cidadão, Arena 2 Lados (SFC vs. NK) e Mini-Quiz interativo apartidário.",
+      "resumo": "Teste de Perfil (30s) no topo, Lente Econômica visível (Heterodoxa vs. Ortodoxa), 6 KPIs limpos e Gráfico Largo com 4 abas e rótulos diretos.",
       "url": "economia/index.html?tab=tab-simulador",
       "novo": false,
       "autodescoberto": false

@@ -281,54 +281,107 @@
         </section>
 
         <!-- ================================================================
-             ABA 2 — SIMULADOR INTERATIVO (2027–2036)
+             ABA 2 — SIMULADOR INTERATIVO (2027–2036 · V6)
              ================================================================ -->
         <section id="tab-simulador" class="tab-panel" role="tabpanel">
           <div class="hero-banner">
             <div>
               <h2>2. Simulador Interativo (2027–2036): Teste Suas Escolhas</h2>
               <p class="citizen-only">
-                Escolha um dos 6 caminhos prontos ou combine suas próprias alavancas. Veja em tempo real o impacto sobre <strong>PIB, Dívida Pública, Juros, Renda dos 40% Mais Pobres e funcionamento do Estado</strong> — comparando sempre as duas grandes escolas econômicas lado a lado.
+                Descubra seu perfil econômico em 30 segundos ou teste diretamente os 6 planos prontos. Veja na hora o efeito sobre <strong>PIB, Dívida Pública, Juros, Renda dos 40% Mais Pobres e Serviços Públicos</strong>.
               </p>
               <p class="deep-only">
-                Motor estrutural dual (<code>Modelo A — SFC</code> vs. <code>Modelo B — NK</code>) calibrado ao baseline real de fim de 2026 (<code>DBGG = 83,70%</code>, <code>FBKF = 16,68%</code>, <code>Ind./VA = 13,81%</code>, <code>Juro Real = 9,18%</code>, <code>Custeio Adm. = 0,55%</code>, <code>GND 4 = 0,55%</code>). Desvios sempre calculados contra a Inércia LC 200 sob os mesmos parâmetros.
+                Motor estrutural dual (<code>Modelo A — SFC</code> vs. <code>Modelo B — NK</code>) calibrado ao baseline real de fim de 2026 (<code>DBGG = 83,70%</code>, <code>FBKF = 16,68%</code>, <code>Ind./VA = 13,81%</code>, <code>Juro Real = 9,18%</code>, <code>Custeio Adm. = 0,55%</code>, <code>GND 4 = 0,55%</code>). Desvios calculados contra a Inércia LC 200 sob os mesmos parâmetros.
               </p>
+              <div class="sim-entry-actions" id="sim-entry-bar">
+                <button type="button" class="btn btn-primary" id="btn-open-quiz" aria-expanded="false">Fazer Teste de Perfil (30s)</button>
+                <button type="button" class="btn" id="btn-jump-presets">Escolher um Plano Pronto ↓</button>
+              </div>
             </div>
-            <div class="hero-actions">
+            <div class="hero-actions deep-only">
               <span class="badge badge-teal">SFC (Pós-Keynesiano)</span>
               <span class="badge badge-amber">NK (Novo-Keynesiano / BCB)</span>
             </div>
           </div>
 
-          <!-- Guia Visual em 3 Passos -->
-          <div class="sim-steps-grid">
-            <div class="sim-step-card">
-              <span class="sim-step-badge">1</span>
-              <div>
-                <h4>Escolha um plano pronto</h4>
-                <p>Clique em uma das 6 estratégias político-econômicas abaixo e leia o que ela faz na prática.</p>
+          <!-- Gaveta Expansível do Mini-Quiz no Topo da Aba 2 -->
+          <div class="quiz-drawer" id="sim-quiz-drawer">
+            <div class="quiz-card" id="sim-quiz-box">
+              <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem;margin-bottom:.65rem">
+                <div>
+                  <span class="badge badge-indigo">Teste Rápido · 100% Apartidário</span>
+                  <h4 style="margin:.35rem 0 0;font-family:var(--font-serif);font-size:1.05rem">Descubra seu Perfil Econômico e Teste a Visão Oposta</h4>
+                </div>
+                <div style="display:flex;align-items:center;gap:.6rem">
+                  <span style="font-size:.76rem;color:var(--muted)">3 perguntas · sem certo ou errado</span>
+                  <button type="button" class="btn btn-sm" id="btn-quiz-close">Fechar teste &times;</button>
+                </div>
               </div>
-            </div>
-            <div class="sim-step-card">
-              <span class="sim-step-badge">2</span>
-              <div>
-                <h4>Ajuste do seu jeito</h4>
-                <p>Mova os controles (fiscal, obras, produtividade, juros bancários e câmbio) para testar suas próprias ideias.</p>
+
+              <div class="quiz-q" data-q="q1">
+                <p class="quiz-q-title">1. Hoje, o que mais trava o Brasil na sua opinião?</p>
+                <div class="quiz-opts">
+                  <label class="quiz-opt"><input type="radio" name="quiz-q1" value="orto" /><span>Dívida pública crescente, rigidez do orçamento e baixa produtividade do setor privado</span></label>
+                  <label class="quiz-opt"><input type="radio" name="quiz-q1" value="hib" /><span>Gargalos nos dois lados: contas públicas rígidas somadas a pouco investimento e crédito caro</span></label>
+                  <label class="quiz-opt"><input type="radio" name="quiz-q1" value="hetero" /><span>Juros reais excessivos, décadas de corte em obras públicas e perda de peso da indústria</span></label>
+                </div>
               </div>
-            </div>
-            <div class="sim-step-card">
-              <span class="sim-step-badge">3</span>
-              <div>
-                <h4>Compare os dois lados</h4>
-                <p>Veja o impacto real no bolso do cidadão, compare Ortodoxos vs. Heterodoxos e descubra seu perfil no mini-quiz.</p>
+
+              <div class="quiz-q" data-q="q2">
+                <p class="quiz-q-title">2. Quando o governo investe mais em obras e infraestrutura, o que você acha que acontece?</p>
+                <div class="quiz-opts">
+                  <label class="quiz-opt"><input type="radio" name="quiz-q2" value="orto" /><span>Se elevar a dívida sem compensação, aumenta o risco fiscal, encarece os juros e freia o setor privado</span></label>
+                  <label class="quiz-opt"><input type="radio" name="quiz-q2" value="hib" /><span>Pode gerar alto retorno econômico, mas só se tiver boa seleção de projetos e âncora fiscal junto</span></label>
+                  <label class="quiz-opt"><input type="radio" name="quiz-q2" value="hetero" /><span>Estimula o investimento privado complementar, amplia emprego e o crescimento ajuda a pagar a conta</span></label>
+                </div>
               </div>
+
+              <div class="quiz-q" data-q="q3">
+                <p class="quiz-q-title">3. Qual deve ser a prioridade nº 1 para os próximos 10 anos?</p>
+                <div class="quiz-opts">
+                  <label class="quiz-opt"><input type="radio" name="quiz-q3" value="orto" /><span>Estabilizar a dívida e derrubar o juro neutro primeiro, abrindo espaço ao investimento privado</span></label>
+                  <label class="quiz-opt"><input type="radio" name="quiz-q3" value="hib" /><span>Combinar âncora fiscal com obras seletivas, reforma de produtividade e redução do spread bancário</span></label>
+                  <label class="quiz-opt"><input type="radio" name="quiz-q3" value="hetero" /><span>Reduzir juros e spread, reindustrializar o país e fortalecer a renda da base primeiro</span></label>
+                </div>
+              </div>
+
+              <div style="display:flex;flex-wrap:wrap;gap:.55rem;align-items:center">
+                <button type="button" class="btn btn-primary" id="btn-quiz-eval">Ver meu perfil e testar no simulador</button>
+                <button type="button" class="btn btn-sm" id="btn-quiz-clear">Limpar respostas</button>
+              </div>
+              <div id="sim-quiz-result" style="display:none"></div>
             </div>
           </div>
+
+          <!-- Barra de Lente Econômica (Visível na Visão Cidadã e no Modo Técnico) -->
+          <div class="lens-bar" id="sim-lens-bar">
+            <div class="lens-bar-info">
+              <strong>Lente Econômica Ativa</strong>
+              <span>Escolha se quer ver os resultados por uma escola ou comparar os dois lados ao mesmo tempo.</span>
+            </div>
+            <div class="lens-switch" id="sim-lens-switch" role="tablist" aria-label="Lente econômica do simulador">
+              <button type="button" class="lens-btn" data-lens="SFC" role="tab" aria-selected="false">
+                <span class="lens-main-lbl">Visão Heterodoxa</span>
+                <small class="lens-sub-lbl">Obras, demanda e indústria</small>
+              </button>
+              <button type="button" class="lens-btn" data-lens="NK" role="tab" aria-selected="false">
+                <span class="lens-main-lbl">Visão Ortodoxa</span>
+                <small class="lens-sub-lbl">Dívida, risco e credibilidade</small>
+              </button>
+              <button type="button" class="lens-btn active" data-lens="ambas" role="tab" aria-selected="true">
+                <span class="lens-main-lbl">Comparar os 2 Lados</span>
+                <small class="lens-sub-lbl">Heterodoxa vs. Ortodoxa</small>
+              </button>
+            </div>
+          </div>
+
+          <!-- Banner Contextual de Perfil (exibido ao aplicar perfil do Quiz) -->
+          <div class="profile-banner" id="sim-profile-banner" style="display:none"></div>
 
           <div class="context-box deep-only">
             <span class="context-kicker">Contexto Técnico · Condições Iniciais de 2027</span>
             <p>
-              Como a dívida bruta (<button type="button" class="gloss-link" data-gloss="DBGG">DBGG (?)</button>) subiu de <code>78,64%</code> (dez/2025) para <code>83,70%</code> (out/2026), o <button type="button" class="gloss-link" data-gloss="Gatilho Fiscal">Gatilho da EC 143/2026 (?)</button> já começa <strong>LIGADO em 2027</strong>. O <strong>Termômetro da Máquina Pública</strong> monitora se o custeio administrativo cai abaixo do piso histórico de <code>0,51%</code> do PIB (registrado em 2021).
+              Como a dívida bruta (<button type="button" class="gloss-link" data-gloss="DBGG">DBGG (?)</button>) subiu de <code>78,64%</code> (dez/2025) para <code>83,70%</code> (out/2026), o <button type="button" class="gloss-link" data-gloss="Gatilho Fiscal">Gatilho da EC 143/2026 (?)</button> já começa <strong>LIGADO em 2027</strong> nos cenários com EC 143 ativa (<code>aperto &ge; 25%</code>). O <strong>Termômetro da Máquina Pública</strong> monitora se o custeio administrativo cai abaixo do piso histórico de <code>0,51%</code> do PIB (2021).
             </p>
           </div>
 
@@ -350,7 +403,7 @@
                   <span class="slider-val" id="val-aperto">100%</span>
                 </div>
                 <input type="range" id="sl-aperto" min="0" max="100" step="5" value="100" />
-                <p class="slider-hint">0% = Inércia LC 200; 40% = execução parcial (Congresso barra renúncias); 100% = entrega plena.</p>
+                <p class="slider-hint">0% = Inércia LC 200 (sem gatilho EC 143); 40% = execução parcial; 100% = entrega plena de renúncias.</p>
               </div>
 
               <div class="slider-item">
@@ -391,7 +444,7 @@
 
               <div class="deep-controls-box deep-only">
                 <h4>Laboratório de Premissas (Modo Técnico)</h4>
-                <label class="slider-label" for="sel-escola" style="display:block;margin-bottom:.3rem">Lente Econômica</label>
+                <label class="slider-label" for="sel-escola" style="display:block;margin-bottom:.3rem">Lente Econômica (sincronizada)</label>
                 <select id="sel-escola" class="school-select">
                   <option value="ambas">Comparar as 2 Escolas Lado a Lado</option>
                   <option value="SFC">Apenas Modelo A — Pós-Keynesiano / SFC</option>
@@ -430,6 +483,10 @@
             </aside>
 
             <div>
+              <!-- Faixa de Veredito Acima da Dobra -->
+              <div class="verdict-strip" id="sim-verdict-strip"></div>
+
+              <!-- 6 KPI Cards Limpos (Lente Única ou 2 Mini-Colunas Rotuladas) -->
               <div class="kpi-grid">
                 <div class="kpi-card" id="kpi-pib"></div>
                 <div class="kpi-card" id="kpi-dbgg"></div>
@@ -439,30 +496,23 @@
                 <div class="kpi-card" id="kpi-maquina"></div>
               </div>
 
-              <div class="grid-2">
-                <div class="chart-card">
-                  <div class="chart-head">
-                    <div>
-                      <h4 class="chart-title">Trajetória da Dívida Pública — DBGG (2026–2036)</h4>
-                      <p class="chart-sub">% do PIB · SFC vs. NK frente à linha tracejada da Inércia LC 200</p>
-                    </div>
+              <!-- 1 Gráfico Principal Largo com 4 Abas de Métrica (Fim do Espaguete) -->
+              <div class="chart-card sim-main-chart">
+                <div class="chart-head">
+                  <div>
+                    <h4 class="chart-title" id="sim-chart-title">Trajetória da Dívida Pública (2026–2036)</h4>
+                    <p class="chart-sub" id="sim-chart-sub">% do PIB · Sua escolha frente à referência tracejada "Se nada mudar (Inércia)"</p>
                   </div>
-                  <div class="chart-takeaway"><strong>Em uma frase:</strong> Quanto mais abaixo da linha tracejada (Inércia), maior o alívio na dívida pública até 2036.</div>
-                  <div class="chart-legend" id="legend-sim-dbgg"></div>
-                  <div class="chart-box" id="chart-sim-dbgg"></div>
-                </div>
-
-                <div class="chart-card">
-                  <div class="chart-head">
-                    <div>
-                      <h4 class="chart-title">PIB Real e Renda dos 40% Mais Pobres (2026 = 100)</h4>
-                      <p class="chart-sub">Evolução acumulada em 10 anos sob ambas as escolas</p>
-                    </div>
+                  <div class="pill-group" id="sim-chart-tabs">
+                    <button type="button" class="pill-btn active" data-metric="dbgg">Dívida Pública</button>
+                    <button type="button" class="pill-btn" data-metric="pib">Crescimento do PIB</button>
+                    <button type="button" class="pill-btn" data-metric="renda40">Renda dos 40%</button>
+                    <button type="button" class="pill-btn" data-metric="juros_ipca">Juros &amp; Inflação</button>
                   </div>
-                  <div class="chart-takeaway"><strong>Em uma frase:</strong> Mostra se o plano escolhido faz a economia crescer e coloca mais renda real na base da população.</div>
-                  <div class="chart-legend" id="legend-sim-pib"></div>
-                  <div class="chart-box" id="chart-sim-pib-renda"></div>
                 </div>
+                <div class="chart-takeaway" id="sim-chart-takeaway"></div>
+                <div class="chart-legend" id="legend-sim-main"></div>
+                <div class="chart-box" id="chart-sim-main"></div>
               </div>
 
               <!-- Painel de Conclusão Inteligente (Escolha + Parâmetros -> Impacto Real) -->
@@ -493,59 +543,18 @@
             </div>
           </div>
 
-          <!-- NOVA SEÇÃO: QUAL LADO FAZ MAIS SENTIDO PARA VOCÊ? (ARENA + MINI-QUIZ) -->
+          <!-- ARENA LADO A LADO ("QUAL LADO FAZ MAIS SENTIDO PARA VOCÊ?") -->
           <div class="arena-section">
-            <h3 class="section-title">Qual Lado Faz Mais Sentido para Você?</h3>
-            <p class="section-lead">
-              O mesmo plano pode parecer excelente ou arriscado dependendo de como você acredita que a economia funciona. Veja a sua combinação atual julgada pelas duas grandes escolas econômicas — e faça o teste rápido abaixo para conhecer seu perfil.
-            </p>
-
-            <!-- Parte A: Arena Lado a Lado -->
-            <div id="sim-two-sides"></div>
-
-            <!-- Parte B: Mini-Quiz Interativo Apartidário -->
-            <div class="quiz-card" id="sim-quiz-box">
-              <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem;margin-bottom:.65rem">
-                <div>
-                  <span class="badge badge-indigo">Teste Rápido · 100% Apartidário</span>
-                  <h4 style="margin:.35rem 0 0;font-family:var(--font-serif);font-size:1.05rem">Descubra seu Perfil Econômico e Teste a Visão Oposta</h4>
-                </div>
-                <span style="font-size:.76rem;color:var(--muted)">3 perguntas rápidas · sem certo ou errado</span>
+            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:.6rem;margin-bottom:.35rem">
+              <div>
+                <h3 class="section-title" style="margin:0">Qual Lado Faz Mais Sentido para Você?</h3>
+                <p class="section-lead" style="margin:.2rem 0 0">
+                  Veja exatamente a sua combinação atual julgada pelas duas grandes escolas econômicas — e alterne a lente dos gráficos em 1 clique.
+                </p>
               </div>
-
-              <div class="quiz-q" data-q="q1">
-                <p class="quiz-q-title">1. Hoje, o que mais trava o Brasil na sua opinião?</p>
-                <div class="quiz-opts">
-                  <label class="quiz-opt"><input type="radio" name="quiz-q1" value="orto" /><span>Dívida pública crescente, rigidez do orçamento e baixa produtividade do setor privado</span></label>
-                  <label class="quiz-opt"><input type="radio" name="quiz-q1" value="hib" /><span>Gargalos nos dois lados: contas públicas rígidas somadas a pouco investimento e crédito caro</span></label>
-                  <label class="quiz-opt"><input type="radio" name="quiz-q1" value="hetero" /><span>Juros reais excessivos, décadas de corte em obras públicas e perda de peso da indústria</span></label>
-                </div>
-              </div>
-
-              <div class="quiz-q" data-q="q2">
-                <p class="quiz-q-title">2. Quando o governo investe mais em obras e infraestrutura, o que você acha que acontece?</p>
-                <div class="quiz-opts">
-                  <label class="quiz-opt"><input type="radio" name="quiz-q2" value="orto" /><span>Se elevar a dívida sem compensação, aumenta o risco fiscal, encarece os juros e freia o setor privado</span></label>
-                  <label class="quiz-opt"><input type="radio" name="quiz-q2" value="hib" /><span>Pode gerar alto retorno econômico, mas só se tiver boa seleção de projetos e âncora fiscal junto</span></label>
-                  <label class="quiz-opt"><input type="radio" name="quiz-q2" value="hetero" /><span>Estimula o investimento privado complementar, amplia emprego e o crescimento ajuda a pagar a conta</span></label>
-                </div>
-              </div>
-
-              <div class="quiz-q" data-q="q3">
-                <p class="quiz-q-title">3. Qual deve ser a prioridade nº 1 para os próximos 10 anos?</p>
-                <div class="quiz-opts">
-                  <label class="quiz-opt"><input type="radio" name="quiz-q3" value="orto" /><span>Estabilizar a dívida e derrubar o juro neutro primeiro, abrindo espaço ao investimento privado</span></label>
-                  <label class="quiz-opt"><input type="radio" name="quiz-q3" value="hib" /><span>Combinar âncora fiscal com obras seletivas, reforma de produtividade e redução do spread bancário</span></label>
-                  <label class="quiz-opt"><input type="radio" name="quiz-q3" value="hetero" /><span>Reduzir juros e spread, reindustrializar o país e fortalecer a renda da base primeiro</span></label>
-                </div>
-              </div>
-
-              <div style="display:flex;flex-wrap:wrap;gap:.55rem;align-items:center">
-                <button type="button" class="btn btn-primary" id="btn-quiz-eval">Ver meu perfil e testar no simulador</button>
-                <button type="button" class="btn btn-sm" id="btn-quiz-clear">Limpar respostas</button>
-              </div>
-              <div id="sim-quiz-result" style="display:none"></div>
+              <button type="button" class="btn btn-sm" id="btn-reopen-quiz">Refazer ou abrir Teste de Perfil ↑</button>
             </div>
+            <div id="sim-two-sides"></div>
           </div>
 
           <div class="deep-cta-banner citizen-only">
@@ -572,7 +581,7 @@
               <div class="conc-col">
                 <h4 style="color:var(--amber)">Onde as Escolas Divergem</h4>
                 <ul>
-                  <li>No <strong>Impulso Desenvolvimentista</strong> (obras altas sem âncora fiscal), a SFC projeta reindustrialização com DBGG controlável, enquanto a NK projeta juros perto de <code>10%</code> e dívida acima de <code>170%</code> PIB. Use os sliders de &phi;<sub>d</sub> no Modo Técnico para testar esse limite!</li>
+                  <li>No <strong>Impulso Desenvolvimentista</strong> (obras altas sem teto EC 143), os serviços ficam protegidos (<code>~0,59%</code> PIB); a visão Heterodoxa projeta forte alta de PIB e indústria, enquanto a Ortodoxa alerta para juros próximos de <code>10%</code>, inflação maior e dívida acima de <code>170%</code> PIB.</li>
                 </ul>
               </div>
             </div>

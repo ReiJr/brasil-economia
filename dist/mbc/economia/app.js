@@ -522,8 +522,12 @@
         } else {
           custeio = Math.min(0.54, custeio + 0.055);
         }
+      } else if (gnd4_target >= 0.80) {
+        // Postura expansionista/desenvolvimentista sem gatilho EC 143: custeio administrativo protegido e levemente recomposto
+        custeio = b.custeio_adm0_pct + 0.04 * ramp3 * Math.min(1.0, gnd4_target - 0.55);
       } else {
-        custeio = Math.max(0.50, b.custeio_adm0_pct - 0.005 * step);
+        // Inércia pura LC 200 (sem EC 143): oscilação suave mantendo-se acima do piso histórico (0,51%)
+        custeio = Math.max(0.53, b.custeio_adm0_pct - 0.002 * step);
       }
       if (custeio < minCusteio) minCusteio = custeio;
 
@@ -573,8 +577,12 @@
       const g = clamp(g_pot + 0.55 * (hiato_novo - hiato) + 0.15 * hiato_novo, -3.5, 5.8);
       hiato = hiato_novo;
 
+      const fiscal_pi = schoolKey === "NK"
+        ? 0.028 * Math.max(0, d - 95.0) + 0.22 * Math.max(0, -s_t)
+        : 0.006 * Math.max(0, d - 110.0) + 0.06 * Math.max(0, -s_t);
+      const fx_level_pi = (schoolKey === "NK" ? 0.035 : 0.015) * Math.max(0, cambio_t);
       const pi_target = clamp(
-        3.1 + p.kappa_pi * hiato + p.el_fx_pi * d_cambio - 0.32 * ptf_target * ramp4 + (schoolKey === "NK" ? 0.10 * Math.max(0, -s_t) : 0.0),
+        3.1 + p.kappa_pi * hiato + p.el_fx_pi * d_cambio + fx_level_pi - 0.32 * ptf_target * ramp4 + fiscal_pi,
         2.0,
         9.5
       );
@@ -630,6 +638,15 @@
       });
     }
 
+    const finalPoint = series[series.length - 1];
+    let custeioStatus = "normal";
+    if (ec143_ativo && finalPoint.custeio < 0.51) {
+      custeioStatus = "asfixia";
+    } else if (ec143_ativo && minCusteio < 0.51 && finalPoint.custeio >= 0.51) {
+      custeioStatus = "aperto";
+    }
+    const asfixiaReal = custeioStatus === "asfixia";
+
     return {
       school: schoolKey,
       params: p,
@@ -637,7 +654,9 @@
       anosGatilhoAtivo,
       anoDesligouGatilho,
       minCusteio: Number(minCusteio.toFixed(2)),
-      final: series[series.length - 1],
+      custeioStatus,
+      asfixiaReal,
+      final: finalPoint,
       series,
     };
   }
@@ -721,8 +740,10 @@
     const box = document.getElementById(containerId);
     if (!box) return;
     const W = cfg.width || 560;
-    const H = cfg.height || 260;
-    const m = { top: 18, right: 20, bottom: 32, left: 46 };
+    const H = cfg.height || 272;
+    const useDirect = Boolean(cfg.directLabels);
+    const rightMargin = useDirect ? (W >= 680 ? 132 : 102) : 20;
+    const m = { top: 20, right: rightMargin, bottom: 32, left: 48 };
     const pw = W - m.left - m.right;
     const ph = H - m.top - m.bottom;
 
@@ -748,7 +769,7 @@
     }
     if (!Number.isFinite(yMin) || !Number.isFinite(yMax)) { yMin = 0; yMax = 100; }
     if (Math.abs(yMax - yMin) < 1e-6) { yMin -= 1; yMax += 1; }
-    const padY = (yMax - yMin) * 0.08;
+    const padY = (yMax - yMin) * 0.09;
     if (cfg.yMin === undefined) yMin -= padY;
     if (cfg.yMax === undefined) yMax += padY;
 
@@ -756,21 +777,42 @@
     const yPos = (v) => m.top + ph - ((v - yMin) / (yMax - yMin)) * ph;
 
     let svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${cfg.ariaLabel || "Gráfico"}">`;
-    for (let t = 0; t <= 5; t++) {
-      const val = yMin + (t / 5) * (yMax - yMin);
+    for (let t = 0; t <= 4; t++) {
+      const val = yMin + (t / 4) * (yMax - yMin);
       const y = yPos(val);
-      svg += `<line x1="${m.left}" y1="${y.toFixed(1)}" x2="${W - m.right}" y2="${y.toFixed(1)}" stroke="#ece9e2" stroke-width="1"/>`;
+      svg += `<line x1="${m.left}" y1="${y.toFixed(1)}" x2="${W - m.right}" y2="${y.toFixed(1)}" stroke="#efede8" stroke-width="1"/>`;
       svg += `<text x="${m.left - 7}" y="${(y + 3.5).toFixed(1)}" text-anchor="end" font-size="10.2" fill="#616d78">${fmt(val, cfg.yDec !== undefined ? cfg.yDec : 1)}${cfg.ySuffix || ""}</text>`;
     }
 
     if (cfg.refLines) {
       cfg.refLines.forEach((rl) => {
         const y = yPos(rl.value);
-        svg += `<line x1="${m.left}" y1="${y.toFixed(1)}" x2="${W - m.right}" y2="${y.toFixed(1)}" stroke="${rl.color || "#c83e3b"}" stroke-width="1.3" stroke-dasharray="${rl.dash || "4,3"}"/>`;
+        svg += `<line x1="${m.left}" y1="${y.toFixed(1)}" x2="${W - m.right}" y2="${y.toFixed(1)}" stroke="${rl.color || "#c83e3b"}" stroke-width="1.25" stroke-dasharray="${rl.dash || "4,3"}" stroke-opacity="0.82"/>`;
         if (rl.label) {
-          svg += `<text x="${W - m.right - 3}" y="${(y - 4).toFixed(1)}" text-anchor="end" font-size="9.6" font-weight="700" fill="${rl.color || "#c83e3b"}">${rl.label}</text>`;
+          svg += `<text x="${m.left + 4}" y="${(y - 4).toFixed(1)}" text-anchor="start" font-size="9.5" font-weight="700" fill="${rl.color || "#c83e3b"}">${rl.label}</text>`;
         }
       });
+    }
+
+    // Faixa sombreada sutil de divergência entre 2 curvas (ex.: Heterodoxa vs. Ortodoxa)
+    if (Array.isArray(cfg.bandBetween) && cfg.bandBetween.length === 2) {
+      const sA = cfg.series[cfg.bandBetween[0]];
+      const sB = cfg.series[cfg.bandBetween[1]];
+      if (sA && sB) {
+        const topPts = [];
+        const botPts = [];
+        for (let i = 0; i < n; i++) {
+          const vA = sA.values[i];
+          const vB = sB.values[i];
+          if (vA !== null && vA !== undefined && !Number.isNaN(vA) && vB !== null && vB !== undefined && !Number.isNaN(vB)) {
+            topPts.push(`${xPos(i).toFixed(1)},${yPos(vA).toFixed(1)}`);
+            botPts.unshift(`${xPos(i).toFixed(1)},${yPos(vB).toFixed(1)}`);
+          }
+        }
+        if (topPts.length >= 2) {
+          svg += `<polygon points="${topPts.concat(botPts).join(" ")}" fill="#616d78" fill-opacity="0.075"/>`;
+        }
+      }
     }
 
     const maxTicksX = cfg.maxTicksX || 8;
@@ -781,6 +823,7 @@
       }
     }
 
+    const endLabels = [];
     cfg.series.forEach((s) => {
       let dPath = "";
       let open = false;
@@ -791,19 +834,66 @@
         const y = yPos(v);
         dPath += (open ? "L" : "M") + x.toFixed(1) + "," + y.toFixed(1);
         open = true;
-        pts.push({ x, y });
+        pts.push({ x, y, v, i });
       });
       if (dPath) {
-        svg += `<path d="${dPath}" fill="none" stroke="${s.color}" stroke-width="${s.width || 2.3}" ${s.dashed ? 'stroke-dasharray="5,4"' : ""} stroke-linejoin="round" stroke-linecap="round"/>`;
+        svg += `<path d="${dPath}" fill="none" stroke="${s.color}" stroke-width="${s.width || 2.4}" ${s.dashed ? 'stroke-dasharray="5,4"' : ""} ${s.opacity ? `stroke-opacity="${s.opacity}"` : ""} stroke-linejoin="round" stroke-linecap="round"/>`;
       }
-      if (pts.length && (cfg.showDots || n <= 16)) {
+      if (pts.length && (cfg.showDots || n <= 6)) {
         pts.forEach((pt) => {
           svg += `<circle cx="${pt.x.toFixed(1)}" cy="${pt.y.toFixed(1)}" r="${s.dashed ? 2.1 : 2.7}" fill="${s.color}"/>`;
         });
       }
+      if (pts.length) {
+        const lastPt = pts[pts.length - 1];
+        if (useDirect || n > 6) {
+          svg += `<circle cx="${lastPt.x.toFixed(1)}" cy="${lastPt.y.toFixed(1)}" r="${s.dashed ? 3.2 : 4.2}" fill="${s.color}" stroke="#ffffff" stroke-width="1.8"/>`;
+        }
+        if (useDirect) {
+          const dec = s.dec !== undefined ? s.dec : cfg.yDec !== undefined ? cfg.yDec : 1;
+          const suf = s.suffix !== undefined ? s.suffix : cfg.ySuffix || "";
+          const shortLbl = s.shortLabel || s.label.split(" ")[0];
+          endLabels.push({
+            x: lastPt.x,
+            y: lastPt.y,
+            adjY: lastPt.y,
+            color: s.color,
+            text: `${fmt(lastPt.v, dec)}${suf} ${shortLbl}`,
+          });
+        }
+      }
     });
 
+    // Rótulos diretos no ponto final com anti-colisão vertical (mín. 15px)
+    if (useDirect && endLabels.length) {
+      endLabels.sort((a, b) => a.y - b.y);
+      const minGap = 15;
+      for (let i = 1; i < endLabels.length; i++) {
+        if (endLabels[i].adjY - endLabels[i - 1].adjY < minGap) {
+          endLabels[i].adjY = endLabels[i - 1].adjY + minGap;
+        }
+      }
+      const maxY = m.top + ph + 4;
+      if (endLabels[endLabels.length - 1].adjY > maxY) {
+        endLabels[endLabels.length - 1].adjY = maxY;
+        for (let i = endLabels.length - 2; i >= 0; i--) {
+          if (endLabels[i + 1].adjY - endLabels[i].adjY < 14) {
+            endLabels[i].adjY = endLabels[i + 1].adjY - 14;
+          }
+        }
+      }
+      endLabels.forEach((lb) => {
+        if (Math.abs(lb.adjY - lb.y) > 3) {
+          svg += `<line x1="${(lb.x + 4).toFixed(1)}" y1="${lb.y.toFixed(1)}" x2="${(lb.x + 10).toFixed(1)}" y2="${lb.adjY.toFixed(1)}" stroke="${lb.color}" stroke-width="1" stroke-opacity="0.45"/>`;
+        }
+        svg += `<text x="${(lb.x + 12).toFixed(1)}" y="${(lb.adjY + 3.5).toFixed(1)}" text-anchor="start" font-size="10.6" font-weight="700" fill="${lb.color}">${lb.text}</text>`;
+      });
+    }
+
     svg += `<line class="hover-line" x1="0" y1="${m.top}" x2="0" y2="${m.top + ph}" stroke="#182026" stroke-width="1" stroke-dasharray="3,3" opacity="0"/>`;
+    cfg.series.forEach((s, si) => {
+      svg += `<circle class="hover-dot" data-s="${si}" cx="0" cy="0" r="4.2" fill="${s.color}" stroke="#ffffff" stroke-width="1.6" opacity="0"/>`;
+    });
     const colW = n > 1 ? pw / (n - 1) : pw;
     for (let i = 0; i < n; i++) {
       const cx = xPos(i);
@@ -816,6 +906,7 @@
 
     const svgEl = box.querySelector("svg");
     const hoverLine = svgEl.querySelector(".hover-line");
+    const hoverDots = svgEl.querySelectorAll(".hover-dot");
     svgEl.querySelectorAll(".hover-zone").forEach((rect) => {
       const idx = Number(rect.getAttribute("data-idx"));
       rect.addEventListener("mousemove", (evt) => {
@@ -824,18 +915,31 @@
         hoverLine.setAttribute("x2", x.toFixed(1));
         hoverLine.setAttribute("opacity", "0.55");
         let rows = `<div class="tt-head">${labels[idx]}</div>`;
-        cfg.series.forEach((s) => {
+        cfg.series.forEach((s, si) => {
           const v = s.values[idx];
+          const dot = hoverDots[si];
           if (v !== null && v !== undefined && !Number.isNaN(v)) {
+            if (dot) {
+              dot.setAttribute("cx", x.toFixed(1));
+              dot.setAttribute("cy", yPos(v).toFixed(1));
+              dot.setAttribute("opacity", "1");
+            }
             const suf = s.suffix !== undefined ? s.suffix : cfg.ySuffix || "";
             const dec = s.dec !== undefined ? s.dec : cfg.yDec !== undefined ? cfg.yDec : 2;
             rows += `<div class="tt-row"><span><span class="tt-dot" style="background:${s.color}"></span>${s.label}</span><strong>${fmt(v, dec)}${suf}</strong></div>`;
+          } else if (dot) {
+            dot.setAttribute("opacity", "0");
           }
         });
+        if (cfg.tooltipExtra) {
+          const extra = cfg.tooltipExtra(idx);
+          if (extra) rows += extra;
+        }
         showTooltip(evt, rows);
       });
       rect.addEventListener("mouseleave", () => {
         hoverLine.setAttribute("opacity", "0");
+        hoverDots.forEach((d) => d.setAttribute("opacity", "0"));
         hideTooltip();
       });
     });
@@ -1134,12 +1238,12 @@
       { label: "Desocupação (%)", color: COLORS.coral },
     ]);
     renderLineChart("chart-a1-trabalho", {
-      labels: st.map((r) => r.trimestre), yMin: 0, yMax: 56, ySuffix: "%", maxTicksX: 7,
+      labels: st.map((r) => r.trimestre), yMin: 0, yMax: 56, ySuffix: "%", maxTicksX: 7, directLabels: true,
       series: [
-        { label: "Assalariados Formais", color: COLORS.teal, values: st.map((r) => r.assalariados_formais_pct) },
-        { label: "Informalidade Oficial", color: COLORS.amber, dashed: true, values: st.map((r) => r.informalidade_oficial_pct) },
-        { label: "Conta Própria", color: COLORS.indigo, values: st.map((r) => r.conta_propria_pct) },
-        { label: "Desocupação", color: COLORS.coral, values: st.map((r) => r.desocupacao_pct) },
+        { label: "Assalariados Formais", shortLabel: "Formais", color: COLORS.teal, values: st.map((r) => r.assalariados_formais_pct) },
+        { label: "Informalidade Oficial", shortLabel: "Informais", color: COLORS.amber, dashed: true, values: st.map((r) => r.informalidade_oficial_pct) },
+        { label: "Conta Própria", shortLabel: "Conta Pr.", color: COLORS.indigo, values: st.map((r) => r.conta_propria_pct) },
+        { label: "Desocupação", shortLabel: "Desempr.", color: COLORS.coral, values: st.map((r) => r.desocupacao_pct) },
       ],
     });
   }
@@ -1162,29 +1266,105 @@
   }
 
   // ========================================================================
-  // 6. ABA 2 — SIMULADOR INTERATIVO (2027–2036)
+  // 6. ABA 2 — SIMULADOR INTERATIVO (2027–2036 · V6)
   // ========================================================================
+  function isCitizenMode() {
+    return document.body.dataset.mode !== "aprofundado";
+  }
+
+  function schoolShort(key) {
+    if (isCitizenMode()) return key === "SFC" ? "Heterodoxa" : "Ortodoxa";
+    return key;
+  }
+
+  function schoolFull(key) {
+    if (isCitizenMode()) return key === "SFC" ? "Visão Heterodoxa (Desenvolvimentista)" : "Visão Ortodoxa (Fiscalista)";
+    return key === "SFC" ? "Modelo A — SFC (Pós-Keynesiano)" : "Modelo B — NK (Novo-Keynesiano / BCB)";
+  }
+
+  function renderCompareCols(sfcObj, nkObj) {
+    return `<div class="kpi-compare-cols">
+      <div class="kpi-cmp-col">
+        <div class="kpi-cmp-head"><span class="kpi-cmp-dot" style="background:${COLORS.teal}"></span>${schoolShort("SFC")}</div>
+        <div class="kpi-cmp-val" style="${sfcObj.color ? `color:${sfcObj.color}` : ""}">${sfcObj.val}</div>
+        <div class="kpi-cmp-sub">${sfcObj.sub}</div>
+      </div>
+      <div class="kpi-cmp-col">
+        <div class="kpi-cmp-head"><span class="kpi-cmp-dot" style="background:${COLORS.amber}"></span>${schoolShort("NK")}</div>
+        <div class="kpi-cmp-val" style="${nkObj.color ? `color:${nkObj.color}` : ""}">${nkObj.val}</div>
+        <div class="kpi-cmp-sub">${nkObj.sub}</div>
+      </div>
+    </div>`;
+  }
+
   const simState = {
     presetId: "ec143_plena",
     basePresetId: "ec143_plena",
     inputs: Object.assign({}, PRESETS[1].inputs),
     schoolLens: "ambas",
+    chartMetric: "dbgg",       // "dbgg" | "pib" | "renda40" | "juros_ipca"
+    activeProfile: null,       // null | "hetero" | "orto" | "hib"
     customParams: { enabled: false, phi_d: null, lambda_infra: null, k_mult: null },
     lastResult: null,
   };
 
-  function applySimPreset(presetId, scrollToGuide) {
+  function openQuizDrawer(open) {
+    const drawer = document.getElementById("sim-quiz-drawer");
+    const btnOpen = document.getElementById("btn-open-quiz");
+    if (!drawer || !btnOpen) return;
+    drawer.classList.toggle("open", open);
+    btnOpen.setAttribute("aria-expanded", open ? "true" : "false");
+    btnOpen.textContent = open ? "Recolher Teste de Perfil ↑" : "Fazer Teste de Perfil (30s)";
+  }
+
+  function updateLensLabelsForMode() {
+    const cit = isCitizenMode();
+    const map = cit
+      ? {
+          SFC: ["Visão Heterodoxa", "Obras, demanda e indústria"],
+          NK: ["Visão Ortodoxa", "Dívida, risco e credibilidade"],
+          ambas: ["Comparar os 2 Lados", "Heterodoxa vs. Ortodoxa"],
+        }
+      : {
+          SFC: ["Modelo A (SFC)", "Pós-Keynesiano"],
+          NK: ["Modelo B (NK)", "Novo-Keynesiano / BCB"],
+          ambas: ["Comparar SFC vs. NK", "Ambas as escolas"],
+        };
+    document.querySelectorAll("#sim-lens-switch .lens-btn").forEach((btn) => {
+      const cfg = map[btn.dataset.lens];
+      if (!cfg) return;
+      const m = btn.querySelector(".lens-main-lbl");
+      const s = btn.querySelector(".lens-sub-lbl");
+      if (m) m.textContent = cfg[0];
+      if (s) s.textContent = cfg[1];
+    });
+  }
+
+  function setSchoolLens(lens, skipRender) {
+    simState.schoolLens = lens;
+    document.querySelectorAll("#sim-lens-switch .lens-btn").forEach((btn) => {
+      const on = btn.dataset.lens === lens;
+      btn.classList.toggle("active", on);
+      btn.setAttribute("aria-selected", on ? "true" : "false");
+    });
+    const sel = document.getElementById("sel-escola");
+    if (sel && sel.value !== lens) sel.value = lens;
+    if (!skipRender) runAndRenderSim();
+  }
+
+  function applySimPreset(presetId, scrollTargetId, newLens) {
     const pr = PRESETS.find((x) => x.id === presetId);
     if (!pr) return;
     simState.presetId = pr.id;
     simState.basePresetId = pr.id;
     simState.inputs = Object.assign({}, pr.inputs);
+    if (newLens) setSchoolLens(newLens, true);
     syncSlidersFromState();
     updatePresetHighlight();
     runAndRenderSim();
-    if (scrollToGuide) {
-      const target = document.getElementById("sim-action-guide");
-      if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (scrollTargetId) {
+      const el = document.getElementById(typeof scrollTargetId === "string" ? scrollTargetId : "sim-lens-bar");
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
     }
   }
 
@@ -1196,6 +1376,36 @@
 
     presetWrap.querySelectorAll(".preset-btn").forEach((btn) => {
       btn.addEventListener("click", () => applySimPreset(btn.dataset.preset, false));
+    });
+
+    document.getElementById("btn-open-quiz").addEventListener("click", () => {
+      const drawer = document.getElementById("sim-quiz-drawer");
+      const willOpen = !drawer.classList.contains("open");
+      openQuizDrawer(willOpen);
+      if (willOpen) drawer.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+    document.getElementById("btn-quiz-close").addEventListener("click", () => openQuizDrawer(false));
+    document.getElementById("btn-jump-presets").addEventListener("click", () => {
+      presetWrap.scrollIntoView({ behavior: "smooth", block: "center" });
+      presetWrap.classList.add("preset-pulse");
+      setTimeout(() => presetWrap.classList.remove("preset-pulse"), 900);
+    });
+    document.getElementById("btn-reopen-quiz").addEventListener("click", () => {
+      openQuizDrawer(true);
+      document.getElementById("sim-quiz-drawer").scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+
+    document.querySelectorAll("#sim-lens-switch .lens-btn").forEach((btn) => {
+      btn.addEventListener("click", () => setSchoolLens(btn.dataset.lens));
+    });
+
+    document.querySelectorAll("#sim-chart-tabs .pill-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#sim-chart-tabs .pill-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        simState.chartMetric = btn.dataset.metric;
+        if (simState.lastResult) renderSimMainChart(simState.lastResult);
+      });
     });
 
     const bindSlider = (id, key) => {
@@ -1215,13 +1425,14 @@
     bindSlider("sl-cambio", "cambio");
 
     document.getElementById("btn-sim-reset").addEventListener("click", () => {
+      simState.activeProfile = null;
       resetDeepParams();
+      setSchoolLens("ambas", true);
       applySimPreset("ec143_plena", false);
     });
 
     document.getElementById("sel-escola").addEventListener("change", (e) => {
-      simState.schoolLens = e.target.value;
-      runAndRenderSim();
+      setSchoolLens(e.target.value);
     });
 
     const bindDeepSlider = (id, key) => {
@@ -1256,6 +1467,7 @@
     });
 
     initSimQuiz();
+    updateLensLabelsForMode();
     syncSlidersFromState();
     updateDeepParamLabels();
     runAndRenderSim();
@@ -1310,12 +1522,70 @@
   function runAndRenderSim() {
     const res = simulateScenario(simState.inputs, simState.customParams, DATA.baseline_simulador);
     simState.lastResult = res;
+    renderSimProfileBanner();
     renderSimActionGuide();
+    const diag = computeSimVerdict(res);
+    renderSimVerdictStrip(diag);
     renderSimKPIs(res);
-    renderSimCharts(res);
-    renderSimConclusion(res);
+    renderSimMainChart(res);
+    renderSimConclusion(res, diag);
     renderSimTwoSides(res);
     renderSimTable(res);
+  }
+
+  function renderSimProfileBanner() {
+    const el = document.getElementById("sim-profile-banner");
+    if (!el) return;
+    if (!simState.activeProfile) {
+      el.style.display = "none";
+      el.innerHTML = "";
+      return;
+    }
+
+    const pr = PRESETS.find((p) => p.id === simState.basePresetId) || PRESETS[1];
+    const planLabel = simState.presetId === "custom" ? `Plano Personalizado (${pr.nome})` : pr.nome;
+    const lens = simState.schoolLens;
+    const profMeta = {
+      hetero: { nome: "Desenvolvimentista / Heterodoxo", ownLens: "SFC", oppLens: "NK", oppLensName: "Ortodoxa", oppPreset: "suecia_canada", oppPresetName: "Suécia/Canadá" },
+      orto: { nome: "Ortodoxo / Fiscalista", ownLens: "NK", oppLens: "SFC", oppLensName: "Heterodoxa", oppPreset: "desenvolvimentista", oppPresetName: "Impulso Desenvolvimentista" },
+      hib: { nome: "Pragmático / Híbrido", ownLens: "ambas", oppLens: "NK", oppLensName: "Ortodoxa", oppPreset: "ec143_asfixia", oppPresetName: "EC 143 Parcial (40%)" },
+    };
+    const pm = profMeta[simState.activeProfile] || profMeta.hib;
+    const isContradictory = pm.ownLens !== "ambas" && lens === pm.oppLens;
+
+    let msg = "";
+    let btns = "";
+    if (isContradictory) {
+      el.className = "profile-banner contradictory";
+      msg = `<strong>Contraditório ativo:</strong> você está testando <strong>${planLabel}</strong> agora julgado pela <strong>Visão ${pm.oppLensName}</strong> (oposta ao seu perfil ${pm.nome}) — repare como juros, inflação e dívida reagem!`;
+      btns = `
+        <button type="button" class="btn btn-sm" data-pb-lens="${pm.ownLens}">Voltar à minha lente (${schoolShort(pm.ownLens)})</button>
+        <button type="button" class="btn btn-sm" data-pb-lens="ambas">Comparar os 2 lados</button>
+      `;
+    } else {
+      el.className = "profile-banner";
+      const lensTxt = lens === "ambas" ? "comparando as 2 visões lado a lado" : `sob a <strong>${schoolFull(lens)}</strong>`;
+      msg = `<strong>Seu perfil: ${pm.nome}</strong> · Você está vendo <strong>${planLabel}</strong> ${lensTxt}.`;
+      btns = `
+        ${pm.ownLens !== "ambas" ? `<button type="button" class="btn btn-sm" data-pb-lens="${pm.oppLens}">Ver pela visão oposta (${pm.oppLensName})</button>` : ""}
+        ${lens !== "ambas" ? `<button type="button" class="btn btn-sm" data-pb-lens="ambas">Comparar os 2 lados</button>` : ""}
+        <button type="button" class="btn btn-sm" data-pb-preset="${pm.oppPreset}">Testar plano oposto (${pm.oppPresetName})</button>
+      `;
+    }
+
+    el.style.display = "flex";
+    el.innerHTML = `
+      <div class="profile-banner-txt">${msg}</div>
+      <div class="profile-banner-actions">
+        ${btns}
+        <button type="button" class="btn btn-sm" data-pb-dismiss="1" aria-label="Fechar faixa de perfil">&times;</button>
+      </div>
+    `;
+
+    el.querySelectorAll("[data-pb-lens]").forEach((b) => b.addEventListener("click", () => setSchoolLens(b.dataset.pbLens)));
+    el.querySelectorAll("[data-pb-preset]").forEach((b) => b.addEventListener("click", () => applySimPreset(b.dataset.pbPreset, false)));
+    const dis = el.querySelector("[data-pb-dismiss]");
+    if (dis) dis.addEventListener("click", () => { simState.activeProfile = null; renderSimProfileBanner(); });
   }
 
   function renderSimActionGuide() {
@@ -1325,7 +1595,7 @@
     const changes = [];
     if (isCustom) {
       if (Math.abs(inp.aperto - basePr.inputs.aperto) > 0.01) changes.push(`Fiscal: ${fmt(basePr.inputs.aperto, 0)}% → ${fmt(inp.aperto, 0)}%`);
-      if (Math.abs(inp.gnd4 - basePr.inputs.gnd4) > 0.005) changes.push(`Obras GND 4: ${fmt(basePr.inputs.gnd4, 2)}% → ${fmt(inp.gnd4, 2)}%`);
+      if (Math.abs(inp.gnd4 - basePr.inputs.gnd4) > 0.005) changes.push(`Obras: ${fmt(basePr.inputs.gnd4, 2)}% → ${fmt(inp.gnd4, 2)}%`);
       if (Math.abs(inp.ptf - basePr.inputs.ptf) > 0.005) changes.push(`Produtividade: +${fmt(basePr.inputs.ptf, 2)} → +${fmt(inp.ptf, 2)} p.p.`);
       if (Math.abs(inp.spread - basePr.inputs.spread) > 0.01) changes.push(`Spread: ${fmt(basePr.inputs.spread, 1)} → ${fmt(inp.spread, 1)} p.p.`);
       if (Math.abs(inp.cambio - basePr.inputs.cambio) > 0.01) changes.push(`Câmbio: ${fmtSigned(basePr.inputs.cambio, 0, "%")} → ${fmtSigned(inp.cambio, 0, "%")}`);
@@ -1362,191 +1632,424 @@
     `;
   }
 
+  function computeSimVerdict(res) {
+    const sfc = res.SFC;
+    const nk = res.NK;
+    const inp = res.inputs;
+    const lens = simState.schoolLens;
+    const activeObj = lens === "NK" ? nk : sfc;
+    const avgPib = (sfc.dPIB_vs_base_pct + nk.dPIB_vs_base_pct) / 2;
+    const avgR40 = (sfc.dRenda40_vs_base_pct + nk.dRenda40_vs_base_pct) / 2;
+    const diffDbgg = Math.abs(sfc.final.dbgg - nk.final.dbgg);
+    const diffPib = Math.abs(sfc.dPIB_vs_base_pct - nk.dPIB_vs_base_pct);
+    const asfixiaReal = lens === "ambas" ? (sfc.asfixiaReal || nk.asfixiaReal) : activeObj.asfixiaReal;
+    const custShow = lens === "ambas" ? Math.min(sfc.final.custeio, nk.final.custeio) : activeObj.final.custeio;
+
+    let badgeTxt = "";
+    let badgeCls = "badge-teal";
+    let toneCls = "";
+    let verdict = "";
+    let nextTip = "";
+
+    if (asfixiaReal && inp.aperto < 75) {
+      badgeTxt = "Risco de Asfixia de Serviços";
+      badgeCls = "badge-coral";
+      toneCls = "tone-danger";
+      verdict = `Com o Congresso barrando o corte de renúncias, o gatilho da EC 143 comprime o custeio a ${fmt(custShow, 2)}% PIB sem estabilizar a dívida.`;
+      nextTip = `Suba <strong>1. Aperto fiscal (entrega de renúncias)</strong> para <strong>90%–100%</strong> e adicione <strong>3. Produtividade</strong> para substituir o corte linear de serviços por corte de privilégios e crescimento.`;
+    } else if (asfixiaReal && inp.aperto >= 75) {
+      badgeTxt = "Gatilho EC 143 Travado";
+      badgeCls = "badge-amber";
+      toneCls = "tone-warn";
+      verdict = lens === "SFC"
+        ? `Na visão ${schoolShort("SFC")}, o corte fiscal sem ganho forte de produtividade freia a atividade e mantém o custeio comprimido em ${fmt(sfc.final.custeio, 2)}% PIB.`
+        : lens === "NK"
+        ? `Na visão ${schoolShort("NK")}, o ajuste fiscal derruba juros (${fmt(nk.final.r, 1)}%), mas sem produtividade o gatilho segue ligado até 2036.`
+        : `O corte fiscal sozinho alivia a dívida, mas sem produtividade e queda de spread o gatilho da EC 143 segue ligado até 2036 (custeio em ${fmt(custShow, 2)}% PIB).`;
+      nextTip = `Mantenha a entrega fiscal, mas eleve <strong>3. Produtividade (+0,75 p.p./ano)</strong> e <strong>4. Queda do Spread (-5 p.p.)</strong>: veja a dívida estabilizar e o gatilho desligar antes de 2036.`;
+    } else if (!asfixiaReal && (diffDbgg >= 24 || diffPib >= 2.8)) {
+      if (lens === "SFC") {
+        badgeTxt = "Expansão Forte na Visão Heterodoxa";
+        badgeCls = "badge-teal";
+        toneCls = "tone-ok";
+        verdict = `Obras e crédito puxam o PIB (${fmtSigned(sfc.dPIB_vs_base_pct, 1, "%")}) e a renda dos 40% (${fmtSigned(sfc.dRenda40_vs_base_pct, 1, "%")}) com serviços preservados (${fmt(sfc.final.custeio, 2)}% PIB). Clique em "Comparar os 2 Lados" para ver o alerta ortodoxo.`;
+      } else if (lens === "NK") {
+        badgeTxt = "Risco de Juros e Dívida na Visão Ortodoxa";
+        badgeCls = "badge-coral";
+        toneCls = "tone-danger";
+        verdict = `Sem âncora fiscal, o prêmio de risco mantém o juro real em ${fmt(nk.final.r, 1)}%, eleva a inflação (${fmt(nk.final.pi, 1)}%) e empurra a dívida para ${fmt(nk.final.dbgg, 1)}% do PIB.`;
+      } else {
+        badgeTxt = "Resultado Dividido Entre Escolas";
+        badgeCls = "badge-indigo";
+        toneCls = "tone-indigo";
+        verdict = `Forte disputa de premissas: a ${schoolShort("SFC")} projeta ${fmtSigned(sfc.dPIB_vs_base_pct, 1, "%")} de PIB com serviços protegidos (${fmt(sfc.final.custeio, 2)}%), enquanto a ${schoolShort("NK")} alerta para dívida em ${fmt(nk.final.dbgg, 1)}%, juro de ${fmt(nk.final.r, 1)}% e IPCA de ${fmt(nk.final.pi, 1)}%.`;
+      }
+      nextTip = `Teste elevar <strong>3. Produtividade (+0,75 p.p./ano)</strong> ou financiar parte das obras cortando <strong>renúncias fiscais (controle 1)</strong> — veja como isso reduz o risco de juros/dívida até sob a visão Ortodoxa sem abrir mão das obras!`;
+    } else if (!asfixiaReal && avgPib >= 4.0 && avgR40 >= 3.0 && nk.final.dbgg <= 112 && sfc.final.dbgg <= 112) {
+      badgeTxt = "Convergência Sustentável";
+      badgeCls = "badge-emerald";
+      toneCls = "tone-ok";
+      verdict = lens === "ambas"
+        ? `Funciona sob as duas teorias: o PIB cresce forte (+${fmt(avgPib, 1)}%), a renda dos 40% sobe, a dívida estabiliza e a máquina pública se mantém operacional.`
+        : `Na visão ${schoolShort(lens)}, PIB sobe ${fmtSigned(activeObj.dPIB_vs_base_pct, 1, "%")} e a dívida recua para ${fmt(activeObj.final.dbgg, 1)}% PIB — e a outra escola também concorda com a trajetória sustentável.`;
+      nextTip = `Plano robusto! Para testar os limites de risco, ative o <strong>Modo Técnico</strong> na barra lateral e ajuste o prêmio de risco fiscal (&phi;<sub>d</sub>) ou o multiplicador (k).`;
+    } else if (!asfixiaReal && (nk.final.dbgg > 115 || sfc.final.dbgg > 115) && avgPib < 2.0) {
+      badgeTxt = "Estagnação com Dívida Crescente";
+      badgeCls = "badge-amber";
+      toneCls = "tone-warn";
+      verdict = lens === "ambas"
+        ? `No piloto automático, os serviços seguem em ${fmt(custShow, 2)}% PIB (sem gatilho EC 143), mas juros altos fazem a dívida escalar para ${fmt(sfc.final.dbgg, 1)}%–${fmt(nk.final.dbgg, 1)}% até 2036.`
+        : `Na visão ${schoolShort(lens)}, manter o piloto automático leva a dívida para ${fmt(activeObj.final.dbgg, 1)}% PIB sem acelerar a renda da população.`;
+      nextTip = `Escolha um dos planos prontos acima — ou combine <strong>3. Produtividade (+0,60 p.p.)</strong>, <strong>4. Queda do Spread (-4 p.p.)</strong> e uma estratégia fiscal para sair da inércia.`;
+    } else {
+      badgeTxt = "Avanço Moderado";
+      badgeCls = "badge-teal";
+      toneCls = "";
+      verdict = lens === "ambas"
+        ? `Melhora frente à Inércia (PIB ${fmtSigned(sfc.dPIB_vs_base_pct, 1, "%")} | ${fmtSigned(nk.dPIB_vs_base_pct, 1, "%")}) sem sufocar serviços públicos, mas ainda há margem para ganhar produtividade e crédito.`
+        : `Na visão ${schoolShort(lens)}, entrega PIB ${fmtSigned(activeObj.dPIB_vs_base_pct, 1, "%")} e dívida em ${fmt(activeObj.final.dbgg, 1)}% PIB, com espaço para avançar mais em produtividade.`;
+      if (inp.ptf < 0.45) {
+        nextTip = `Experimente elevar <strong>3. Agenda de Produtividade</strong> para <strong>+0,75 p.p./ano</strong>: observe como o crescimento acelera sem pressionar inflação ou dívida.`;
+      } else if (inp.spread > -3.0) {
+        nextTip = `Experimente reduzir <strong>4. Spread Bancário</strong> para <strong>-5,0 p.p.</strong>: veja o investimento privado e a indústria reagirem nas duas escolas.`;
+      } else {
+        nextTip = `Teste elevar <strong>2. Obras Públicas (GND 4)</strong> para <strong>1,15%–1,25% PIB</strong> e compare o resultado entre as duas lentes econômicas.`;
+      }
+    }
+
+    return { badgeTxt, badgeCls, toneCls, verdict, nextTip, asfixiaReal, custShow };
+  }
+
+  function renderSimVerdictStrip(diag) {
+    const el = document.getElementById("sim-verdict-strip");
+    if (!el) return;
+    el.className = `verdict-strip ${diag.toneCls}`;
+    el.innerHTML = `
+      <div class="verdict-strip-main">
+        <span class="badge ${diag.badgeCls}">${diag.badgeTxt}</span>
+        <p class="verdict-strip-text">${diag.verdict}</p>
+      </div>
+      <button type="button" class="verdict-strip-link" data-scroll-conclusion="1">Ver detalhes no bolso ↓</button>
+    `;
+    const btn = el.querySelector("[data-scroll-conclusion]");
+    if (btn) {
+      btn.addEventListener("click", () => {
+        const panel = document.getElementById("sim-conclusion-panel");
+        if (panel) panel.scrollIntoView({ behavior: "smooth", block: "center" });
+      });
+    }
+  }
+
   function renderSimKPIs(res) {
     const sfc = res.SFC;
     const nk = res.NK;
     const lens = simState.schoolLens;
+    const cit = isCitizenMode();
+    const decJ = cit ? 1 : 2;
     const primary = lens === "NK" ? nk : sfc;
-    const dualRow = (sfcText, nkText) =>
-      lens === "ambas"
-        ? `<div class="kpi-dual"><span class="kpi-tag-sfc">SFC: ${sfcText}</span><span>·</span><span class="kpi-tag-nk">NK: ${nkText}</span></div>`
-        : `<div class="kpi-dual"><span>Lente ativa: <strong>${lens}</strong></span></div>`;
+    const lensCardCls = lens === "SFC" ? "lens-sfc" : lens === "NK" ? "lens-nk" : "";
 
-    document.getElementById("kpi-pib").innerHTML = `
-      <div class="kpi-label"><span>PIB 2036 vs. Inércia</span><span class="badge badge-teal">2026=100</span></div>
-      <div class="kpi-main">${lens === "ambas" ? fmtSigned((sfc.dPIB_vs_base_pct + nk.dPIB_vs_base_pct) / 2, 1, "%") : fmtSigned(primary.dPIB_vs_base_pct, 1, "%")}</div>
-      ${dualRow(`${fmt(sfc.final.Y, 1)} (${fmtSigned(sfc.dPIB_vs_base_pct, 1, "%")})`, `${fmt(nk.final.Y, 1)} (${fmtSigned(nk.dPIB_vs_base_pct, 1, "%")})`)}`;
+    const kpiPib = document.getElementById("kpi-pib");
+    kpiPib.className = `kpi-card ${lensCardCls}`;
+    kpiPib.innerHTML = `
+      <div class="kpi-label"><span>${cit ? "Crescimento do PIB (2036)" : "PIB 2036 vs. Inércia"}</span><span class="badge badge-teal">2026=100</span></div>
+      ${
+        lens === "ambas"
+          ? renderCompareCols(
+              { val: fmtSigned(sfc.dPIB_vs_base_pct, 1, "%"), sub: `Índ. ${fmt(sfc.final.Y, 1)}`, color: sfc.dPIB_vs_base_pct >= 0 ? COLORS.emerald : COLORS.coral },
+              { val: fmtSigned(nk.dPIB_vs_base_pct, 1, "%"), sub: `Índ. ${fmt(nk.final.Y, 1)}`, color: nk.dPIB_vs_base_pct >= 0 ? COLORS.emerald : COLORS.coral }
+            )
+          : `<div class="kpi-main" style="color:${primary.dPIB_vs_base_pct >= 0 ? COLORS.emerald : COLORS.coral}">${fmtSigned(primary.dPIB_vs_base_pct, 1, "%")}</div>
+             <div class="kpi-delta">Índice ${fmt(primary.final.Y, 1)} (${schoolShort(lens)} · vs. Inércia)</div>`
+      }`;
 
-    let gatBadge = !sfc.ec143_ativo
-      ? `<span class="badge badge-amber">Sem EC 143</span>`
-      : !nk.final.gatilho || !sfc.final.gatilho
-        ? `<span class="badge badge-emerald">Gatilho OFF (${nk.anoDesligouGatilho || sfc.anoDesligouGatilho})</span>`
-        : `<span class="badge badge-coral">Gatilho LIGADO</span>`;
-    const kpiDbggEl = document.getElementById("kpi-dbgg");
-    kpiDbggEl.className = "kpi-card " + (sfc.ec143_ativo && (!nk.final.gatilho || !sfc.final.gatilho) ? "alert-ok" : "");
-    kpiDbggEl.innerHTML = `
-      <div class="kpi-label"><span>Dívida (DBGG)</span>${gatBadge}</div>
-      <div class="kpi-main">${lens === "ambas" ? `${fmt(sfc.final.dbgg, 1)}% – ${fmt(nk.final.dbgg, 1)}%` : `${fmt(primary.final.dbgg, 1)}%`}</div>
-      ${dualRow(`${fmt(sfc.final.dbgg, 1)}% (${fmtSigned(sfc.dDBGG_vs_base_pp, 1)})`, `${fmt(nk.final.dbgg, 1)}% (${fmtSigned(nk.dDBGG_vs_base_pp, 1)})`)}`;
+    const gatObj = lens === "ambas" ? (!nk.final.gatilho || !sfc.final.gatilho) : !primary.final.gatilho;
+    const anoDesl = lens === "NK" ? nk.anoDesligouGatilho : lens === "SFC" ? sfc.anoDesligouGatilho : (nk.anoDesligouGatilho || sfc.anoDesligouGatilho);
+    const gatBadge = !sfc.ec143_ativo
+      ? `<span class="badge badge-muted">${cit ? "Sem trava EC 143" : "Sem EC 143"}</span>`
+      : gatObj
+        ? `<span class="badge badge-emerald">${cit ? "Trava OFF" : "Gatilho OFF"} (${anoDesl})</span>`
+        : `<span class="badge badge-coral">${cit ? "Trava ATIVA" : "Gatilho LIGADO"}</span>`;
+    const kpiDbgg = document.getElementById("kpi-dbgg");
+    kpiDbgg.className = `kpi-card ${lensCardCls} ${sfc.ec143_ativo && gatObj ? "alert-ok" : ""}`;
+    kpiDbgg.innerHTML = `
+      <div class="kpi-label"><span>${cit ? "Dívida Pública (2036)" : "DBGG 2036 (% PIB)"}</span>${gatBadge}</div>
+      ${
+        lens === "ambas"
+          ? renderCompareCols(
+              { val: `${fmt(sfc.final.dbgg, 1)}%`, sub: `${fmtSigned(sfc.dDBGG_vs_base_pp, 1)} p.p. vs Inércia`, color: sfc.dDBGG_vs_base_pp <= 0 ? COLORS.emerald : COLORS.coral },
+              { val: `${fmt(nk.final.dbgg, 1)}%`, sub: `${fmtSigned(nk.dDBGG_vs_base_pp, 1)} p.p. vs Inércia`, color: nk.dDBGG_vs_base_pp <= 0 ? COLORS.emerald : COLORS.coral }
+            )
+          : `<div class="kpi-main">${fmt(primary.final.dbgg, 1)}% <span style="font-size:.76rem;font-weight:600;color:var(--muted)">PIB</span></div>
+             <div class="kpi-delta" style="color:${primary.dDBGG_vs_base_pp <= 0 ? COLORS.emerald : COLORS.coral}">${fmtSigned(primary.dDBGG_vs_base_pp, 1, " p.p.")} vs. Inércia</div>`
+      }`;
 
-    document.getElementById("kpi-juro").innerHTML = `
-      <div class="kpi-label"><span>Juro Real 2036</span><span class="badge badge-muted">2026: 9,18%</span></div>
-      <div class="kpi-main">${lens === "ambas" ? `${fmt(sfc.final.r, 2)}% | ${fmt(nk.final.r, 2)}%` : `${fmt(primary.final.r, 2)}%`}</div>
-      ${dualRow(`IPCA ${fmt(sfc.final.pi, 1)}%`, `IPCA ${fmt(nk.final.pi, 1)}%`)}`;
+    const kpiJuro = document.getElementById("kpi-juro");
+    kpiJuro.className = `kpi-card ${lensCardCls}`;
+    kpiJuro.innerHTML = `
+      <div class="kpi-label"><span>${cit ? "Juro Real (2036)" : "Juro Real & IPCA (2036)"}</span><span class="badge badge-muted">2026: 9,2%</span></div>
+      ${
+        lens === "ambas"
+          ? renderCompareCols(
+              { val: `${fmt(sfc.final.r, decJ)}%`, sub: `${cit ? "Inflação" : "IPCA"} ${fmt(sfc.final.pi, 1)}%` },
+              { val: `${fmt(nk.final.r, decJ)}%`, sub: `${cit ? "Inflação" : "IPCA"} ${fmt(nk.final.pi, 1)}%`, color: nk.final.r >= 9.0 ? COLORS.coral : COLORS.ink }
+            )
+          : `<div class="kpi-main">${fmt(primary.final.r, decJ)}% <span style="font-size:.76rem;font-weight:600;color:var(--muted)">a.a.</span></div>
+             <div class="kpi-delta">${cit ? "Inflação anual (IPCA)" : "IPCA 2036"}: <strong>${fmt(primary.final.pi, 1)}%</strong></div>`
+      }`;
 
-    document.getElementById("kpi-renda40").innerHTML = `
-      <div class="kpi-label"><span>Renda 40% Pobres</span><span class="badge badge-indigo">vs. Inércia</span></div>
-      <div class="kpi-main">${lens === "ambas" ? fmtSigned((sfc.dRenda40_vs_base_pct + nk.dRenda40_vs_base_pct) / 2, 1, "%") : fmtSigned(primary.dRenda40_vs_base_pct, 1, "%")}</div>
-      ${dualRow(`Índ. ${fmt(sfc.final.renda40, 1)} (${fmtSigned(sfc.dRenda40_vs_base_pct, 1, "%")})`, `Índ. ${fmt(nk.final.renda40, 1)} (${fmtSigned(nk.dRenda40_vs_base_pct, 1, "%")})`)}`;
+    const kpiR40 = document.getElementById("kpi-renda40");
+    kpiR40.className = `kpi-card ${lensCardCls}`;
+    kpiR40.innerHTML = `
+      <div class="kpi-label"><span>${cit ? "Renda dos 40% Mais Pobres" : "Renda 40% vs. Inércia"}</span><span class="badge badge-indigo">vs. Inércia</span></div>
+      ${
+        lens === "ambas"
+          ? renderCompareCols(
+              { val: fmtSigned(sfc.dRenda40_vs_base_pct, 1, "%"), sub: `Índ. ${fmt(sfc.final.renda40, 1)}`, color: sfc.dRenda40_vs_base_pct >= 0 ? COLORS.emerald : COLORS.coral },
+              { val: fmtSigned(nk.dRenda40_vs_base_pct, 1, "%"), sub: `Índ. ${fmt(nk.final.renda40, 1)}`, color: nk.dRenda40_vs_base_pct >= 0 ? COLORS.emerald : COLORS.coral }
+            )
+          : `<div class="kpi-main" style="color:${primary.dRenda40_vs_base_pct >= 0 ? COLORS.emerald : COLORS.coral}">${fmtSigned(primary.dRenda40_vs_base_pct, 1, "%")}</div>
+             <div class="kpi-delta">Índice ${fmt(primary.final.renda40, 1)} (base 2026 = 100)</div>`
+      }`;
 
-    const fbkfShow = lens === "NK" ? nk.final.fbkf : sfc.final.fbkf;
-    const indShow = lens === "NK" ? nk.final.ind : sfc.final.ind;
-    document.getElementById("kpi-ind-fbkf").innerHTML = `
-      <div class="kpi-label"><span>FBKF / Indústria</span><span class="badge badge-muted">2036</span></div>
-      <div class="kpi-main">${fmt(fbkfShow, 1)}% / ${fmt(indShow, 1)}%</div>
-      ${dualRow(`FBKF ${fmt(sfc.final.fbkf, 1)}% · Ind ${fmt(sfc.final.ind, 1)}%`, `FBKF ${fmt(nk.final.fbkf, 1)}% · Ind ${fmt(nk.final.ind, 1)}%`)}`;
+    const kpiInd = document.getElementById("kpi-ind-fbkf");
+    kpiInd.className = `kpi-card ${lensCardCls}`;
+    kpiInd.innerHTML = `
+      <div class="kpi-label"><span>${cit ? "Investimento & Indústria" : "FBKF & Indústria (% VA)"}</span><span class="badge badge-muted">2036</span></div>
+      ${
+        lens === "ambas"
+          ? renderCompareCols(
+              { val: `${fmt(sfc.final.fbkf, 1)}%`, sub: `Indústria ${fmt(sfc.final.ind, 1)}%` },
+              { val: `${fmt(nk.final.fbkf, 1)}%`, sub: `Indústria ${fmt(nk.final.ind, 1)}%` }
+            )
+          : `<div class="kpi-main">${fmt(primary.final.fbkf, 1)}% <span style="font-size:.74rem;font-weight:600;color:var(--muted)">${cit ? "Invest." : "FBKF"}</span></div>
+             <div class="kpi-delta">Indústria: <strong>${fmt(primary.final.ind, 1)}%</strong> do Valor Adicionado</div>`
+      }`;
 
-    const custMin = Math.min(sfc.minCusteio, nk.minCusteio);
-    const custFin = lens === "NK" ? nk.final.custeio : sfc.final.custeio;
-    const abaixoPiso = custFin < 0.51;
+    const stSfc = sfc.custeioStatus;
+    const stNk = nk.custeioStatus;
+    const worstStatus = lens === "SFC" ? stSfc : lens === "NK" ? stNk : (stSfc === "asfixia" || stNk === "asfixia" ? "asfixia" : stSfc === "aperto" || stNk === "aperto" ? "aperto" : "normal");
+    const custFin = lens === "ambas" ? Math.min(sfc.final.custeio, nk.final.custeio) : primary.final.custeio;
+    const custMin = lens === "ambas" ? Math.min(sfc.minCusteio, nk.minCusteio) : primary.minCusteio;
     const fillPct = clamp((custFin / 0.70) * 100, 8, 100);
     const floorMarkPct = (0.51 / 0.70) * 100;
+
+    let maqCls = "alert-ok";
+    let maqColor = COLORS.emerald;
+    let maqBadge = `<span class="badge badge-emerald">PROTEGIDA</span>`;
+    let maqSub = !sfc.ec143_ativo
+      ? `Sem gatilho EC 143 · Piso 0,51% preservado`
+      : `Acima do piso histórico (0,51%)`;
+    if (worstStatus === "asfixia") {
+      maqCls = "alert-danger";
+      maqColor = COLORS.coral;
+      maqBadge = `<span class="badge badge-coral">RISCO DE ASFIXIA</span>`;
+      maqSub = `Gatilho EC 143 corta custeio abaixo do piso 0,51%`;
+    } else if (worstStatus === "aperto") {
+      maqCls = "alert-warn";
+      maqColor = COLORS.amber;
+      maqBadge = `<span class="badge badge-amber">APERTO MODERADO</span>`;
+      maqSub = `Mín. ${fmt(custMin, 2)}% sob gatilho; recompôs a ${fmt(custFin, 2)}%`;
+    }
+
     const kpiMaq = document.getElementById("kpi-maquina");
-    kpiMaq.className = "kpi-card " + (abaixoPiso ? "alert-danger" : "alert-ok");
+    kpiMaq.className = `kpi-card ${maqCls}`;
     kpiMaq.innerHTML = `
-      <div class="kpi-label"><span>Máquina Pública</span><span class="badge ${abaixoPiso ? "badge-coral" : "badge-emerald"}">${abaixoPiso ? "ABAIXO PISO" : "OPERACIONAL"}</span></div>
-      <div class="kpi-main" style="color:${abaixoPiso ? COLORS.coral : COLORS.emerald}">${fmt(custFin, 2)}% PIB</div>
-      <div class="thermo-bar"><div class="thermo-fill" style="width:${fillPct.toFixed(0)}%;background:${abaixoPiso ? COLORS.coral : COLORS.emerald}"></div><div class="thermo-floor-mark" style="left:${floorMarkPct.toFixed(0)}%"></div></div>
-      <div class="kpi-dual"><span>Piso 2021: <strong>0,51%</strong> · Mín.: <strong>${fmt(custMin, 2)}%</strong></span></div>`;
+      <div class="kpi-label"><span>${cit ? "Máquina Pública (Serviços)" : "Custeio Adm. (Piso 0,51%)"}</span>${maqBadge}</div>
+      <div class="kpi-main" style="color:${maqColor}">${fmt(custFin, 2)}% <span style="font-size:.76rem;font-weight:600;color:var(--muted)">PIB</span></div>
+      <div class="thermo-bar"><div class="thermo-fill" style="width:${fillPct.toFixed(0)}%;background:${maqColor}"></div><div class="thermo-floor-mark" style="left:${floorMarkPct.toFixed(0)}%"></div></div>
+      <div class="kpi-delta" style="font-size:.72rem;font-weight:500">${maqSub}</div>`;
   }
 
-  function renderSimCharts(res) {
-    const labels = res.SFC.series.map((r) => String(r.ano));
+  function renderSimMainChart(res) {
+    const sfc = res.SFC;
+    const nk = res.NK;
     const lens = simState.schoolLens;
-    const dbggSeries = [];
-    const dbggLegend = [];
-    if (lens === "ambas" || lens === "SFC") {
-      dbggSeries.push({ label: "DBGG — SFC", color: COLORS.teal, values: res.SFC.series.map((r) => r.dbgg) });
-      dbggSeries.push({ label: "Inércia LC 200 (SFC)", color: COLORS.teal, dashed: true, width: 1.5, values: res.SFC.baseSeries.map((r) => r.dbgg) });
-      dbggLegend.push({ label: "SFC (Sua escolha)", color: COLORS.teal });
-    }
-    if (lens === "ambas" || lens === "NK") {
-      dbggSeries.push({ label: "DBGG — NK", color: COLORS.amber, values: res.NK.series.map((r) => r.dbgg) });
-      dbggSeries.push({ label: "Inércia LC 200 (NK)", color: COLORS.amber, dashed: true, width: 1.5, values: res.NK.baseSeries.map((r) => r.dbgg) });
-      dbggLegend.push({ label: "NK (Sua escolha)", color: COLORS.amber });
-    }
-    dbggLegend.push({ label: "Tracejado = Inércia LC 200", color: COLORS.slate, dashed: true });
-    renderLegend("legend-sim-dbgg", dbggLegend);
-    renderLineChart("chart-sim-dbgg", { labels, ySuffix: "%", yDec: 0, refLines: [{ value: 83.7, color: COLORS.slate, label: "2026* (83,7%)", dash: "2,3" }], series: dbggSeries });
+    const metric = simState.chartMetric;
+    const cit = isCitizenMode();
+    const labels = sfc.series.map((r) => String(r.ano));
+    const inerciaLbl = cit ? "Se nada mudar (Inércia)" : "Inércia LC 200";
+    const sfcShort = schoolShort("SFC");
+    const nkShort = schoolShort("NK");
 
-    const prSeries = [];
-    const prLegend = [];
-    if (lens === "ambas" || lens === "SFC") {
-      prSeries.push({ label: "PIB Real (SFC)", color: COLORS.teal, values: res.SFC.series.map((r) => r.Y) });
-      prSeries.push({ label: "Renda 40% (SFC)", color: COLORS.emerald, dashed: true, values: res.SFC.series.map((r) => r.renda40) });
-      prLegend.push({ label: "PIB (SFC)", color: COLORS.teal }, { label: "Renda 40% (SFC)", color: COLORS.emerald, dashed: true });
+    const avgBase = (field) => sfc.baseSeries.map((r, i) => Number(((r[field] + nk.baseSeries[i][field]) / 2).toFixed(2)));
+    const series = [];
+    const leg = [];
+    let refLines = [];
+    let ySuffix = "%";
+    let yDec = 1;
+    let title = "";
+    let sub = "";
+    let takeaway = "";
+    let bandBetween = null;
+    let tooltipExtra = null;
+
+    if (metric === "dbgg") {
+      title = cit ? "Trajetória da Dívida Pública (2026–2036)" : "Trajetória da DBGG (% PIB · 2026–2036)";
+      sub = `% do PIB · Quanto mais baixa a curva frente à linha tracejada (${inerciaLbl}), maior o alívio na dívida.`;
+      ySuffix = "%";
+      yDec = 0;
+      refLines = [{ value: 83.7, color: COLORS.slate, label: "2026*: 83,7% PIB", dash: "2,3" }];
+      if (lens === "ambas") {
+        series.push({ label: `${sfcShort} (sua escolha)`, shortLabel: sfcShort, color: COLORS.teal, width: 2.8, dec: 1, values: sfc.series.map((r) => r.dbgg) });
+        series.push({ label: `${nkShort} (sua escolha)`, shortLabel: nkShort, color: COLORS.amber, width: 2.8, dec: 1, values: nk.series.map((r) => r.dbgg) });
+        series.push({ label: inerciaLbl, shortLabel: "Inércia", color: COLORS.slate, dashed: true, width: 1.6, opacity: 0.75, dec: 1, values: avgBase("dbgg") });
+        leg.push({ label: sfcShort, color: COLORS.teal }, { label: nkShort, color: COLORS.amber }, { label: `${inerciaLbl} (referência)`, color: COLORS.slate, dashed: true });
+        bandBetween = [0, 1];
+        tooltipExtra = (idx) => `<div style="margin-top:4px;font-size:.7rem;color:#c9d3dc">Inércia exata: ${sfcShort} ${fmt(sfc.baseSeries[idx].dbgg, 1)}% · ${nkShort} ${fmt(nk.baseSeries[idx].dbgg, 1)}%</div>`;
+        takeaway = `<strong>Em uma frase:</strong> Em 2036, sua escolha leva a dívida para <strong>${fmt(sfc.final.dbgg, 1)}% (${sfcShort})</strong> ou <strong>${fmt(nk.final.dbgg, 1)}% (${nkShort})</strong> do PIB — a faixa cinza mostra o tamanho da disputa entre escolas.`;
+      } else {
+        const obj = lens === "NK" ? nk : sfc;
+        const col = lens === "NK" ? COLORS.amber : COLORS.teal;
+        series.push({ label: `Sua escolha (${schoolShort(lens)})`, shortLabel: schoolShort(lens), color: col, width: 3.0, dec: 1, values: obj.series.map((r) => r.dbgg) });
+        series.push({ label: inerciaLbl, shortLabel: "Inércia", color: COLORS.slate, dashed: true, width: 1.7, opacity: 0.78, dec: 1, values: obj.baseSeries.map((r) => r.dbgg) });
+        leg.push({ label: `Sua escolha (${schoolShort(lens)})`, color: col }, { label: `${inerciaLbl} (${schoolShort(lens)})`, color: COLORS.slate, dashed: true });
+        takeaway = `<strong>Em uma frase:</strong> Pela visão ${schoolShort(lens)}, a dívida fecha 2036 em <strong>${fmt(obj.final.dbgg, 1)}%</strong> do PIB (${fmtSigned(obj.dDBGG_vs_base_pp, 1, " p.p.")} frente à Inércia).`;
+      }
+    } else if (metric === "pib") {
+      title = cit ? "Crescimento Acumulado do PIB (2026 = 100)" : "Trajetória do PIB Real (Índice 2026 = 100)";
+      sub = "Quanto mais alta a curva acima de 100 e da Inércia, maior o crescimento econômico em 10 anos.";
+      ySuffix = "";
+      yDec = 0;
+      refLines = [{ value: 100, color: COLORS.slate, label: "2026 = 100", dash: "2,3" }];
+      if (lens === "ambas") {
+        series.push({ label: `PIB — ${sfcShort}`, shortLabel: sfcShort, color: COLORS.teal, width: 2.8, dec: 1, values: sfc.series.map((r) => r.Y) });
+        series.push({ label: `PIB — ${nkShort}`, shortLabel: nkShort, color: COLORS.amber, width: 2.8, dec: 1, values: nk.series.map((r) => r.Y) });
+        series.push({ label: inerciaLbl, shortLabel: "Inércia", color: COLORS.slate, dashed: true, width: 1.6, opacity: 0.75, dec: 1, values: avgBase("Y") });
+        leg.push({ label: sfcShort, color: COLORS.teal }, { label: nkShort, color: COLORS.amber }, { label: inerciaLbl, color: COLORS.slate, dashed: true });
+        bandBetween = [0, 1];
+        takeaway = `<strong>Em uma frase:</strong> Até 2036, sua escolha varia o PIB em <strong>${fmtSigned(sfc.dPIB_vs_base_pct, 1, "%")} (${sfcShort})</strong> a <strong>${fmtSigned(nk.dPIB_vs_base_pct, 1, "%")} (${nkShort})</strong> frente a não fazer reformas.`;
+      } else {
+        const obj = lens === "NK" ? nk : sfc;
+        const col = lens === "NK" ? COLORS.amber : COLORS.teal;
+        series.push({ label: `PIB (${schoolShort(lens)})`, shortLabel: schoolShort(lens), color: col, width: 3.0, dec: 1, values: obj.series.map((r) => r.Y) });
+        series.push({ label: inerciaLbl, shortLabel: "Inércia", color: COLORS.slate, dashed: true, width: 1.7, opacity: 0.78, dec: 1, values: obj.baseSeries.map((r) => r.Y) });
+        leg.push({ label: `PIB (${schoolShort(lens)})`, color: col }, { label: inerciaLbl, color: COLORS.slate, dashed: true });
+        takeaway = `<strong>Em uma frase:</strong> Pela visão ${schoolShort(lens)}, o PIB atinge índice <strong>${fmt(obj.final.Y, 1)}</strong> em 2036 (${fmtSigned(obj.dPIB_vs_base_pct, 1, "%")} vs. Inércia).`;
+      }
+    } else if (metric === "renda40") {
+      title = "Renda Real dos 40% Mais Pobres (2026 = 100)";
+      sub = "Mede o poder de compra real na base da pirâmide após crescimento, obras sociais e inflação.";
+      ySuffix = "";
+      yDec = 0;
+      refLines = [{ value: 100, color: COLORS.slate, label: "2026 = 100", dash: "2,3" }];
+      if (lens === "ambas") {
+        series.push({ label: `Renda 40% — ${sfcShort}`, shortLabel: sfcShort, color: COLORS.teal, width: 2.8, dec: 1, values: sfc.series.map((r) => r.renda40) });
+        series.push({ label: `Renda 40% — ${nkShort}`, shortLabel: nkShort, color: COLORS.amber, width: 2.8, dec: 1, values: nk.series.map((r) => r.renda40) });
+        series.push({ label: inerciaLbl, shortLabel: "Inércia", color: COLORS.slate, dashed: true, width: 1.6, opacity: 0.75, dec: 1, values: avgBase("renda40") });
+        leg.push({ label: sfcShort, color: COLORS.teal }, { label: nkShort, color: COLORS.amber }, { label: inerciaLbl, color: COLORS.slate, dashed: true });
+        bandBetween = [0, 1];
+        takeaway = `<strong>Em uma frase:</strong> Na base da renda, sua escolha entrega <strong>${fmtSigned(sfc.dRenda40_vs_base_pct, 1, "%")} (${sfcShort})</strong> ou <strong>${fmtSigned(nk.dRenda40_vs_base_pct, 1, "%")} (${nkShort})</strong> frente à Inércia.`;
+      } else {
+        const obj = lens === "NK" ? nk : sfc;
+        const col = lens === "NK" ? COLORS.amber : COLORS.teal;
+        series.push({ label: `Renda 40% (${schoolShort(lens)})`, shortLabel: schoolShort(lens), color: col, width: 3.0, dec: 1, values: obj.series.map((r) => r.renda40) });
+        series.push({ label: inerciaLbl, shortLabel: "Inércia", color: COLORS.slate, dashed: true, width: 1.7, opacity: 0.78, dec: 1, values: obj.baseSeries.map((r) => r.renda40) });
+        leg.push({ label: `Renda 40% (${schoolShort(lens)})`, color: col }, { label: inerciaLbl, color: COLORS.slate, dashed: true });
+        takeaway = `<strong>Em uma frase:</strong> Pela visão ${schoolShort(lens)}, a renda real dos 40% mais pobres fecha 2036 em <strong>${fmt(obj.final.renda40, 1)}</strong> (${fmtSigned(obj.dRenda40_vs_base_pct, 1, "%")} vs. Inércia).`;
+      }
+    } else {
+      title = lens === "ambas" ? "Juro Real Projetado (2026–2036 · Inflação no Tooltip)" : "Juro Real e Inflação — IPCA (2026–2036)";
+      sub = lens === "ambas"
+        ? "% ao ano · Compare o Juro Real das duas escolas (passe o mouse para ver a inflação IPCA exata de cada ano)."
+        : "% ao ano · Trajetória conjunta do Juro Real e da Inflação (IPCA) na lente selecionada.";
+      ySuffix = "%";
+      yDec = 1;
+      refLines = [{ value: 3.0, color: COLORS.emerald, label: "Meta IPCA: 3,0%", dash: "3,3" }];
+      if (lens === "ambas") {
+        series.push({ label: `Juro Real — ${sfcShort}`, shortLabel: sfcShort, color: COLORS.teal, width: 2.8, dec: 1, values: sfc.series.map((r) => r.r) });
+        series.push({ label: `Juro Real — ${nkShort}`, shortLabel: nkShort, color: COLORS.amber, width: 2.8, dec: 1, values: nk.series.map((r) => r.r) });
+        leg.push({ label: `Juro Real (${sfcShort})`, color: COLORS.teal }, { label: `Juro Real (${nkShort})`, color: COLORS.amber });
+        bandBetween = [0, 1];
+        tooltipExtra = (idx) => `<div style="margin-top:4px;font-size:.72rem;color:#f3d299">Inflação IPCA: ${sfcShort} <strong>${fmt(sfc.series[idx].pi, 1)}%</strong> · ${nkShort} <strong>${fmt(nk.series[idx].pi, 1)}%</strong></div>`;
+        takeaway = `<strong>Em uma frase:</strong> Em 2036, o juro real cai de 9,2% para <strong>${fmt(sfc.final.r, 1)}% (${sfcShort}, IPCA ${fmt(sfc.final.pi, 1)}%)</strong> ou fica em <strong>${fmt(nk.final.r, 1)}% (${nkShort}, IPCA ${fmt(nk.final.pi, 1)}%)</strong>.`;
+      } else {
+        const obj = lens === "NK" ? nk : sfc;
+        const col = lens === "NK" ? COLORS.amber : COLORS.teal;
+        series.push({ label: `Juro Real (${schoolShort(lens)})`, shortLabel: "Juro Real", color: col, width: 3.0, dec: 1, values: obj.series.map((r) => r.r) });
+        series.push({ label: `Inflação IPCA (${schoolShort(lens)})`, shortLabel: "IPCA", color: COLORS.indigo, dashed: true, width: 2.3, dec: 1, values: obj.series.map((r) => r.pi) });
+        leg.push({ label: `Juro Real (${schoolShort(lens)})`, color: col }, { label: "Inflação (IPCA %)", color: COLORS.indigo, dashed: true });
+        takeaway = `<strong>Em uma frase:</strong> Na visão ${schoolShort(lens)}, o juro real fecha 2036 em <strong>${fmt(obj.final.r, 1)}%</strong> com inflação de <strong>${fmt(obj.final.pi, 1)}%</strong> ao ano.`;
+      }
     }
-    if (lens === "ambas" || lens === "NK") {
-      prSeries.push({ label: "PIB Real (NK)", color: COLORS.amber, values: res.NK.series.map((r) => r.Y) });
-      prSeries.push({ label: "Renda 40% (NK)", color: COLORS.indigo, dashed: true, values: res.NK.series.map((r) => r.renda40) });
-      prLegend.push({ label: "PIB (NK)", color: COLORS.amber }, { label: "Renda 40% (NK)", color: COLORS.indigo, dashed: true });
-    }
-    renderLegend("legend-sim-pib", prLegend);
-    renderLineChart("chart-sim-pib-renda", { labels, yDec: 0, refLines: [{ value: 100, color: COLORS.slate, label: "2026 = 100", dash: "2,3" }], series: prSeries });
+
+    document.getElementById("sim-chart-title").textContent = title;
+    document.getElementById("sim-chart-sub").textContent = sub;
+    document.getElementById("sim-chart-takeaway").innerHTML = takeaway;
+    renderLegend("legend-sim-main", leg);
+    renderLineChart("chart-sim-main", {
+      width: 760,
+      height: 318,
+      labels,
+      ySuffix,
+      yDec,
+      directLabels: true,
+      bandBetween,
+      refLines,
+      tooltipExtra,
+      series,
+    });
   }
 
-  function renderSimConclusion(res) {
+  function renderSimConclusion(res, diag) {
     const sfc = res.SFC;
     const nk = res.NK;
     const inp = res.inputs;
-    const avgPib = (sfc.dPIB_vs_base_pct + nk.dPIB_vs_base_pct) / 2;
-    const avgR40 = (sfc.dRenda40_vs_base_pct + nk.dRenda40_vs_base_pct) / 2;
-    const minCust = Math.min(sfc.final.custeio, nk.final.custeio);
-    const diffDbgg = Math.abs(sfc.final.dbgg - nk.final.dbgg);
-    const diffPib = Math.abs(sfc.dPIB_vs_base_pct - nk.dPIB_vs_base_pct);
-    const desligouAlgum = Boolean(sfc.anoDesligouGatilho || nk.anoDesligouGatilho);
-    const asfixia = minCust < 0.51;
+    const lens = simState.schoolLens;
+    const primary = lens === "NK" ? nk : sfc;
+    const sfcLbl = schoolShort("SFC");
+    const nkLbl = schoolShort("NK");
 
-    // 1. Veredito + Badge de status
-    let badgeTxt = "Resultado Dividido Entre Escolas";
-    let badgeCls = "badge-amber";
-    let verdict = "";
-    if (asfixia) {
-      badgeTxt = "Risco de Asfixia de Serviços";
-      badgeCls = "badge-coral";
-      verdict = `A máquina pública cai abaixo do piso histórico (${fmt(minCust, 2)}% PIB) — universidades, fiscalização e manutenção ficam sufocadas.`;
-    } else if (avgPib >= 4.0 && avgR40 >= 3.0 && nk.final.dbgg <= 112 && sfc.final.dbgg <= 112) {
-      badgeTxt = "Caminho Sustentável";
-      badgeCls = "badge-emerald";
-      verdict = `Combinação equilibrada: a economia cresce mais (+${fmt(avgPib, 1)}% vs. Inércia), a base ganha renda e a dívida perde força nas duas escolas.`;
-    } else if (diffDbgg >= 24 || diffPib >= 2.8) {
-      badgeTxt = "Resultado Dividido Entre Escolas";
-      badgeCls = "badge-indigo";
-      verdict = `Forte disputa de premissas: a visão Desenvolvimentista (SFC) vê ganho de PIB (+${fmt(sfc.dPIB_vs_base_pct, 1)}%), enquanto a Ortodoxa (NK) alerta para dívida em ${fmt(nk.final.dbgg, 1)}% e juro de ${fmt(nk.final.r, 1)}%.`;
-    } else if (nk.final.dbgg > 115 || sfc.final.dbgg > 115) {
-      badgeTxt = "Risco de Juros e Dívida Alta";
-      badgeCls = "badge-coral";
-      verdict = `Sem reformas adicionais, a dívida segue subindo até ${fmt(Math.max(sfc.final.dbgg, nk.final.dbgg), 1)}% do PIB em 2036 e mantém os juros pressionados.`;
-    } else {
-      badgeTxt = "Avanço Moderado";
-      badgeCls = "badge-teal";
-      verdict = `Melhora frente à Inércia (PIB ${fmtSigned(avgPib, 1, "%")} e alívio na dívida), mas ainda há espaço para ganhar produtividade e baratear o crédito.`;
-    }
+    const maxIpca = lens === "ambas" ? Math.max(sfc.final.pi, nk.final.pi) : primary.final.pi;
+    const desligouAlgum = lens === "ambas" ? Boolean(sfc.anoDesligouGatilho || nk.anoDesligouGatilho) : Boolean(primary.anoDesligouGatilho);
+    const dbggAlert = lens === "ambas" ? (nk.final.dbgg > 115 || sfc.final.dbgg > 115) : primary.final.dbgg > 115;
 
-    // 2. No bolso do cidadão comum
-    const maxIpca = Math.max(sfc.final.pi, nk.final.pi);
-    const bolso = [
-      `<strong>Renda dos 40% mais pobres:</strong> varia <strong>${fmtSigned(sfc.dRenda40_vs_base_pct, 1, "%")} (SFC)</strong> a <strong>${fmtSigned(nk.dRenda40_vs_base_pct, 1, "%")} (NK)</strong> frente à Inércia em 2036.`,
-      `<strong>Juros no banco e parcelamento:</strong> o juro real em 2036 fica em <strong>${fmt(sfc.final.r, 1)}% (SFC)</strong> a <strong>${fmt(nk.final.r, 1)}% (NK)</strong>${inp.spread < -1 ? `, com alívio extra de <strong>${fmt(inp.spread, 1)} p.p.</strong> no spread bancário` : " (spread bancário ainda alto perto de 21 p.p.)"}.`,
-      `<strong>Custo de vida (inflação):</strong> IPCA projetado em <strong>${fmt(sfc.final.pi, 1)}% a ${fmt(nk.final.pi, 1)}%</strong> ao ano${maxIpca > 5.0 ? " (pressão visível nos preços)" : " (relativamente controlado)"}.`,
-      `<strong>Serviços públicos e obras:</strong> obras físicas (GND 4) em <strong>${fmt(inp.gnd4, 2)}% PIB</strong> e custeio da máquina em <strong>${fmt(minCust, 2)}% PIB</strong> (${asfixia ? "abaixo do piso de 0,51%" : "acima do piso operacional de 0,51%"}).`,
-    ];
+    const bolso = lens === "ambas"
+      ? [
+          `<strong>Renda dos 40% mais pobres:</strong> varia <strong>${fmtSigned(sfc.dRenda40_vs_base_pct, 1, "%")} (${sfcLbl})</strong> a <strong>${fmtSigned(nk.dRenda40_vs_base_pct, 1, "%")} (${nkLbl})</strong> frente à Inércia em 2036.`,
+          `<strong>Juros no banco e parcelamento:</strong> o juro real em 2036 fica em <strong>${fmt(sfc.final.r, 1)}% (${sfcLbl})</strong> a <strong>${fmt(nk.final.r, 1)}% (${nkLbl})</strong>${inp.spread < -1 ? `, com alívio extra de <strong>${fmt(inp.spread, 1)} p.p.</strong> no spread bancário` : " (spread bancário ainda alto perto de 21 p.p.)"}.`,
+          `<strong>Custo de vida (inflação):</strong> IPCA em 2036 de <strong>${fmt(sfc.final.pi, 1)}% (${sfcLbl})</strong> vs. <strong>${fmt(nk.final.pi, 1)}% (${nkLbl})</strong>${maxIpca >= 4.8 ? " (pressão visível nos preços)" : " (relativamente controlado)"}.`,
+          `<strong>Serviços públicos e obras:</strong> obras físicas (GND 4) em <strong>${fmt(inp.gnd4, 2)}% PIB</strong> e custeio da máquina em <strong>${fmt(diag.custShow, 2)}% PIB</strong> (${diag.asfixiaReal ? "abaixo do piso de 0,51% sob gatilho EC 143" : "protegido acima do piso de 0,51%"}).`,
+        ]
+      : [
+          `<strong>Renda dos 40% mais pobres (${schoolShort(lens)}):</strong> varia <strong>${fmtSigned(primary.dRenda40_vs_base_pct, 1, "%")}</strong> frente à Inércia (índice ${fmt(primary.final.renda40, 1)} em 2036).`,
+          `<strong>Juros no banco e parcelamento:</strong> o juro real vai de 9,2% para <strong>${fmt(primary.final.r, 1)}%</strong>${inp.spread < -1 ? `, somado a <strong>${fmt(inp.spread, 1)} p.p.</strong> de redução no spread bancário` : " (sem agenda de redução do spread)"}.`,
+          `<strong>Custo de vida (inflação):</strong> IPCA estimado em <strong>${fmt(primary.final.pi, 1)}% ao ano</strong> em 2036${primary.final.pi >= 4.8 ? " (pressão inflacionária elevada)" : " (próximo à meta)"}.`,
+          `<strong>Serviços públicos e obras:</strong> obras em <strong>${fmt(inp.gnd4, 2)}% PIB</strong> e custeio administrativo em <strong>${fmt(primary.final.custeio, 2)}% PIB</strong> (${primary.asfixiaReal ? "asfixia sob gatilho EC 143" : "serviços preservados acima de 0,51%"}).`,
+        ];
 
-    // 3. Alertas ativos
     const alertas = [];
-    if (sfc.ec143_ativo && !desligouAlgum) {
-      alertas.push(`<strong>Gatilho da EC 143 travado LIGADO:</strong> a dívida continua subindo nos 10 anos, mantendo travas de despesa ativas até 2036.`);
+    if (!sfc.ec143_ativo) {
+      alertas.push(`<strong>Sem trava EC 143 ativa:</strong> com aperto abaixo de 25%, não há corte linear automático de -30% no custeio administrativo.`);
     } else if (desligouAlgum) {
-      alertas.push(`<strong>Gatilho da EC 143 DESLIGADO:</strong> a dívida estabiliza e encerra as travas (${nk.anoDesligouGatilho ? "NK em " + nk.anoDesligouGatilho : ""}${nk.anoDesligouGatilho && sfc.anoDesligouGatilho ? " · " : ""}${sfc.anoDesligouGatilho ? "SFC em " + sfc.anoDesligouGatilho : ""}).`);
+      alertas.push(`<strong>Trava da EC 143 DESLIGADA:</strong> a dívida estabiliza e encerra o gatilho (${nk.anoDesligouGatilho ? `${nkLbl} em ${nk.anoDesligouGatilho}` : ""}${nk.anoDesligouGatilho && sfc.anoDesligouGatilho ? " · " : ""}${sfc.anoDesligouGatilho ? `${sfcLbl} em ${sfc.anoDesligouGatilho}` : ""}).`);
     } else {
-      alertas.push(`<strong>Sem EC 143 ativa:</strong> com aperto fiscal abaixo de 25%, o orçamento segue sem o gatilho constitucional de contenção.`);
+      alertas.push(`<strong>Trava da EC 143 LIGADA até 2036:</strong> a dívida segue subindo nos 10 anos, mantendo restrições fiscais ativas.`);
     }
-    if (asfixia) {
-      alertas.push(`<strong>Alerta Vermelho — Máquina Pública:</strong> custeio cai a <strong>${fmt(minCust, 2)}% PIB</strong> (abaixo do piso histórico de 0,51% de 2021).`);
+    if (diag.asfixiaReal) {
+      alertas.push(`<strong>Alerta Vermelho — Máquina Pública:</strong> sob gatilho EC 143, o custeio cai a <strong>${fmt(diag.custShow, 2)}% PIB</strong> (abaixo do piso histórico de 0,51%).`);
     }
-    if (nk.final.dbgg > 115 || sfc.final.dbgg > 115) {
-      alertas.push(`<strong>Dívida acima de 115% do PIB:</strong> chega a <strong>${fmt(nk.final.dbgg, 1)}% (NK)</strong> / <strong>${fmt(sfc.final.dbgg, 1)}% (SFC)</strong> em 2036.`);
+    if (dbggAlert) {
+      alertas.push(
+        lens === "ambas"
+          ? `<strong>Dívida acima de 115% do PIB:</strong> chega a <strong>${fmt(nk.final.dbgg, 1)}% (${nkLbl})</strong> e <strong>${fmt(sfc.final.dbgg, 1)}% (${sfcLbl})</strong> em 2036.`
+          : `<strong>Dívida acima de 115% do PIB:</strong> chega a <strong>${fmt(primary.final.dbgg, 1)}%</strong> em 2036 na visão ${schoolShort(lens)}.`
+      );
     }
-    if (inp.cambio >= 8) {
-      alertas.push(`<strong>Pressão cambial na inflação:</strong> câmbio +${fmt(inp.cambio, 0)}% ajuda a indústria, mas puxa o IPCA (pico NK de ${fmt(Math.max(...nk.series.map((x) => x.pi)), 1)}%).`);
+    if (maxIpca >= 5.0) {
+      alertas.push(`<strong>Inflação acima do teto da meta (4,5%):</strong> IPCA sobe a <strong>${fmt(maxIpca, 1)}%</strong> em 2036, corroendo poder de compra.`);
     }
-    if (alertas.length === 1 && !asfixia && nk.final.dbgg <= 115) {
-      alertas.push(`<strong>Sem alertas críticos ativos:</strong> o desafio principal passa a ser aprovação política e execução consistente ao longo da década.`);
-    }
-
-    // 4. Próximo ajuste sugerido para testar
-    let nextTip = "";
-    if (asfixia && inp.aperto < 90) {
-      nextTip = `Experimente subir o controle <strong>1. Aperto fiscal / Entrega da EC 143</strong> para <strong>90%–100%</strong> (cortando renúncias em vez de custeio) e elevar <strong>3. Produtividade</strong> para ver o alerta vermelho apagar.`;
-    } else if (asfixia) {
-      nextTip = `Mesmo com <strong>1. Aperto fiscal</strong> em ${fmt(inp.aperto, 0)}%, o gatilho do custeio segue travado porque a dívida continua subindo. Experimente elevar <strong>3. Produtividade</strong> (+0,75 a +0,85 p.p./ano) e <strong>4. Queda do Spread Bancário</strong> (-5 a -6 p.p.) para estabilizar a dívida e desligar o gatilho.`;
-    } else if (inp.ptf < 0.45) {
-      nextTip = `Repare o que acontece se você aumentar <strong>3. Agenda de Produtividade</strong> para <strong>+0,75 p.p./ano</strong> e <strong>4. Queda do Spread Bancário</strong> para <strong>-5,0 p.p.</strong>: o PIB acelera e a dívida cai nas duas escolas ao mesmo tempo.`;
-    } else if (inp.aperto < 50 && nk.final.dbgg > 115) {
-      nextTip = `Teste manter suas obras públicas altas, mas subindo <strong>1. Aperto fiscal (corte de renúncias)</strong> para <strong>85%–100%</strong>: veja como a visão Ortodoxa (NK) deixa de explodir os juros e passa a convergir com a SFC!`;
-    } else if (inp.gnd4 < 0.9) {
-      nextTip = `Agora teste elevar <strong>2. Obras e Infraestrutura (GND 4)</strong> para <strong>1,15%–1,25% PIB</strong> mantendo a âncora fiscal: observe o efeito sobre investimento privado e renda dos 40% mais pobres.`;
-    } else {
-      nextTip = `Você montou um plano forte! Para testar limites, ative o <strong>Modo Técnico</strong> na barra lateral e mova o slider de prêmio de risco fiscal (&phi;<sub>d</sub>) para ver se sua escolha continua de pé sob cenários mais duros.`;
+    if (alertas.length === 1 && !diag.asfixiaReal && !dbggAlert) {
+      alertas.push(`<strong>Sem alertas críticos ativos:</strong> o desafio principal passa a ser aprovação política e execução consistente por 10 anos.`);
     }
 
     document.getElementById("sim-conclusion-panel").innerHTML = `
       <div class="conclusion-head">
         <div>
-          <span style="font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)">Conclusão da Sua Escolha + Parâmetros</span>
-          <h3 class="conclusion-verdict">${verdict}</h3>
+          <span style="font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)">Detalhes no Bolso · Sua Escolha + Parâmetros (${lens === "ambas" ? "Ambas as Escolas" : schoolFull(lens)})</span>
+          <h3 class="conclusion-verdict">${diag.verdict}</h3>
         </div>
-        <span class="badge ${badgeCls}">${badgeTxt}</span>
+        <span class="badge ${diag.badgeCls}">${diag.badgeTxt}</span>
       </div>
       <div class="conclusion-grid">
         <div class="conclusion-block">
@@ -1554,17 +2057,18 @@
           <ul>${bolso.map((x) => `<li>${x}</li>`).join("")}</ul>
         </div>
         <div class="conclusion-block">
-          <h4 style="color:${asfixia || nk.final.dbgg > 115 ? COLORS.coral : COLORS.emerald}">Alertas Ativos &amp; Termômetro</h4>
+          <h4 style="color:${diag.asfixiaReal || dbggAlert ? COLORS.coral : COLORS.emerald}">Alertas Ativos &amp; Termômetro</h4>
           <ul>${alertas.map((x) => `<li>${x}</li>`).join("")}</ul>
         </div>
       </div>
-      <div class="conclusion-next"><strong>Próximo ajuste sugerido para testar:</strong> ${nextTip}</div>
+      <div class="conclusion-next"><strong>Próximo ajuste sugerido para testar:</strong> ${diag.nextTip}</div>
     `;
   }
 
   function renderSimTwoSides(res) {
     const sfc = res.SFC;
     const nk = res.NK;
+    const lens = simState.schoolLens;
     const diffDbgg = Math.abs(sfc.final.dbgg - nk.final.dbgg);
     const diffPib = Math.abs(sfc.dPIB_vs_base_pct - nk.dPIB_vs_base_pct);
     const concordam = diffDbgg < 18 && diffPib < 2.2;
@@ -1573,51 +2077,68 @@
     let synthTxt = "";
     if (concordam && sfc.dPIB_vs_base_pct > 2 && nk.dPIB_vs_base_pct > 2) {
       synthCls = "callout-ok";
-      synthTxt = `<strong>OS DOIS LADOS CONCORDAM (Convergência Positiva):</strong> tanto a visão Desenvolvimentista quanto a Ortodoxa projetam crescimento forte do PIB (+${fmt(sfc.dPIB_vs_base_pct, 1)}% vs. +${fmt(nk.dPIB_vs_base_pct, 1)}%), melhora na renda dos mais pobres e controle da dívida.`;
+      synthTxt = `<strong>OS DOIS LADOS CONCORDAM (Convergência Positiva):</strong> tanto a visão Heterodoxa quanto a Ortodoxa projetam crescimento forte do PIB (+${fmt(sfc.dPIB_vs_base_pct, 1)}% vs. +${fmt(nk.dPIB_vs_base_pct, 1)}%), melhora na renda dos mais pobres e controle da dívida.`;
     } else if (concordam && sfc.dPIB_vs_base_pct <= 0.5 && nk.dPIB_vs_base_pct <= 0.5) {
       synthCls = "callout-warn";
       synthTxt = `<strong>OS DOIS LADOS CONCORDAM NO ALERTA:</strong> ambas as escolas veem estagnação ou piora nesta combinação (diferença pequena de ${fmt(diffPib, 1)} p.p. no PIB). Vale buscar reformas de produtividade, crédito e melhor qualidade do gasto.`;
     } else {
       synthCls = "callout-warn";
-      synthTxt = `<strong>HÁ FORTE DISPUTA DE PREMISSAS (${fmt(diffDbgg, 1)} p.p. de diferença na Dívida):</strong> o placar depende de qual mecanismo você considera mais forte no Brasil — o efeito indutor de obras e demanda (visão Desenvolvimentista/SFC) ou a reação dos juros à alta da dívida pública (visão Ortodoxa/NK).`;
+      synthTxt = `<strong>HÁ FORTE DISPUTA DE PREMISSAS (${fmt(diffDbgg, 1)} p.p. de diferença na Dívida):</strong> o placar depende de qual mecanismo você considera mais forte no Brasil — o efeito indutor de obras e demanda (visão Desenvolvimentista/SFC) ou a reação dos juros e da inflação à alta da dívida pública (visão Ortodoxa/NK).`;
     }
 
-    document.getElementById("sim-two-sides").innerHTML = `
+    const wrap = document.getElementById("sim-two-sides");
+    wrap.innerHTML = `
       <div class="arena-grid">
-        <div class="arena-card side-sfc">
+        <div class="arena-card side-sfc ${lens === "SFC" ? "is-active-lens" : ""}">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:.4rem;flex-wrap:wrap">
-            <span class="badge badge-teal">Visão Desenvolvimentista / Heterodoxa (SFC)</span>
-            <small style="color:var(--muted)">Se esta escola estiver certa...</small>
+            <span class="badge badge-teal">Visão Heterodoxa / Desenvolvimentista (SFC)</span>
+            <small style="color:var(--muted)">${lens === "SFC" ? "Lente ativa agora" : "Se esta escola estiver certa..."}</small>
           </div>
           <div class="arena-metrics">
             <div class="arena-metric"><span>PIB 2036 vs. Inércia</span><strong style="color:${sfc.dPIB_vs_base_pct >= 0 ? COLORS.emerald : COLORS.coral}">${fmtSigned(sfc.dPIB_vs_base_pct, 1, "%")}</strong></div>
             <div class="arena-metric"><span>Renda 40% Mais Pobres</span><strong style="color:${sfc.dRenda40_vs_base_pct >= 0 ? COLORS.emerald : COLORS.coral}">${fmtSigned(sfc.dRenda40_vs_base_pct, 1, "%")}</strong></div>
             <div class="arena-metric"><span>Dívida Pública (DBGG)</span><strong>${fmt(sfc.final.dbgg, 1)}% PIB</strong></div>
-            <div class="arena-metric"><span>Juro Real 2036</span><strong>${fmt(sfc.final.r, 2)}% a.a.</strong></div>
+            <div class="arena-metric"><span>Juro Real / IPCA 2036</span><strong>${fmt(sfc.final.r, 1)}% / ${fmt(sfc.final.pi, 1)}%</strong></div>
           </div>
           <p style="margin:0;font-size:.81rem;color:var(--ink-soft);line-height:1.45">
             <strong>Por que pensa assim:</strong> aposta que obras públicas e crédito barato puxam empresas privadas e empregos, fazendo a economia crescer mais rápido que a dívida — e alerta que cortes bruscos em serviços deixam cicatrizes duradouras.
           </p>
+          <div class="arena-card-foot">
+            <span style="font-size:.74rem;color:var(--muted)">Máquina Pública: <strong>${fmt(sfc.final.custeio, 2)}% PIB</strong></span>
+            <button type="button" class="btn btn-sm" data-arena-lens="SFC">${lens === "SFC" ? "Lente ativa ✓" : "Ver gráficos só por esta visão"}</button>
+          </div>
         </div>
 
-        <div class="arena-card side-nk">
+        <div class="arena-card side-nk ${lens === "NK" ? "is-active-lens" : ""}">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:.4rem;flex-wrap:wrap">
-            <span class="badge badge-amber">Visão Ortodoxa / Liberal (NK · BCB)</span>
-            <small style="color:var(--muted)">Se esta escola estiver certa...</small>
+            <span class="badge badge-amber">Visão Ortodoxa / Fiscalista (NK · BCB)</span>
+            <small style="color:var(--muted)">${lens === "NK" ? "Lente ativa agora" : "Se esta escola estiver certa..."}</small>
           </div>
           <div class="arena-metrics">
             <div class="arena-metric"><span>PIB 2036 vs. Inércia</span><strong style="color:${nk.dPIB_vs_base_pct >= 0 ? COLORS.emerald : COLORS.coral}">${fmtSigned(nk.dPIB_vs_base_pct, 1, "%")}</strong></div>
             <div class="arena-metric"><span>Renda 40% Mais Pobres</span><strong style="color:${nk.dRenda40_vs_base_pct >= 0 ? COLORS.emerald : COLORS.coral}">${fmtSigned(nk.dRenda40_vs_base_pct, 1, "%")}</strong></div>
             <div class="arena-metric"><span>Dívida Pública (DBGG)</span><strong>${fmt(nk.final.dbgg, 1)}% PIB</strong></div>
-            <div class="arena-metric"><span>Juro Real 2036</span><strong>${fmt(nk.final.r, 2)}% a.a.</strong></div>
+            <div class="arena-metric"><span>Juro Real / IPCA 2036</span><strong>${fmt(nk.final.r, 1)}% / ${fmt(nk.final.pi, 1)}%</strong></div>
           </div>
           <p style="margin:0;font-size:.81rem;color:var(--ink-soft);line-height:1.45">
-            <strong>Por que pensa assim:</strong> aposta que sem credibilidade fiscal o mercado cobra juros maiores para financiar o governo, freando o investimento privado — mas quando a âncora fiscal é crível, os juros caem forte e destravam o crescimento.
+            <strong>Por que pensa assim:</strong> aposta que sem credibilidade fiscal o mercado cobra juros maiores para financiar o governo, elevando inflação e freando o setor privado — mas quando a âncora fiscal é crível, os juros caem forte e destravam o crescimento.
           </p>
+          <div class="arena-card-foot">
+            <span style="font-size:.74rem;color:var(--muted)">Máquina Pública: <strong>${fmt(nk.final.custeio, 2)}% PIB</strong></span>
+            <button type="button" class="btn btn-sm" data-arena-lens="NK">${lens === "NK" ? "Lente ativa ✓" : "Ver gráficos só por esta visão"}</button>
+          </div>
         </div>
       </div>
       <div class="callout ${synthCls} arena-synth">${synthTxt}</div>
     `;
+
+    wrap.querySelectorAll("[data-arena-lens]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        setSchoolLens(btn.dataset.arenaLens);
+        const lb = document.getElementById("sim-lens-bar");
+        if (lb) lb.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
   }
 
   function initSimQuiz() {
@@ -1664,10 +2185,12 @@
           resumo: "Você prioriza credibilidade das contas públicas, controle da dívida e queda sustentável dos juros como base para o setor privado investir e gerar empregos.",
           forte: "Protege o país contra crises de juros altos e desancoragem da inflação; no Estudo 03, os 3 ajustes fiscais mais bem-sucedidos (Suécia, Canadá e Irlanda 87) cortaram gasto corrente e derrubaram juros pela metade.",
           estresse: "Crítica mais forte do outro lado: cortar gastos sem preservar obras (GND 4) e sem reformas de produtividade pode gerar recessão, sufocar serviços públicos (como na EC 143 parcial) e reduzir a renda dos mais pobres.",
-          meuPlano: "suecia_canada",
-          meuLabel: "Aplicar plano Ortodoxo (Suécia/Canadá)",
-          opostoPlano: "desenvolvimentista",
-          opostoLabel: "Testar o outro lado (Impulso Desenvolvimentista)",
+          btn1Preset: "suecia_canada",
+          btn1Lens: "NK",
+          btn1Label: "Aplicar plano Ortodoxo (ver pela minha lente)",
+          btn2Preset: "suecia_canada",
+          btn2Lens: "ambas",
+          btn2Label: "Comparar meu plano nas 2 visões",
         },
         hib: {
           titulo: "Perfil Pragmático / Híbrido",
@@ -1675,10 +2198,12 @@
           resumo: "Você vê valor em organizar o Estado e cortar privilégios, mas sem abrir mão de investir em infraestrutura, produtividade e redução dos juros bancários.",
           forte: "Na simulação, combina instrumentos que entregam ganhos de PIB (+12% a +13%) e renda nos 40% mais pobres sob AMBAS as escolas econômicas, desligando o gatilho da dívida até 2032–33.",
           estresse: "Crítica mais forte dos dois lados: exige alto capital político por 10 anos; ortodoxos temem que o Fundo de Obras vire exceção fora do teto, e heterodoxos temem que as travas fiscais comprimam serviços caso o Congresso barre o corte de renúncias.",
-          meuPlano: "pacto_hibrido",
-          meuLabel: "Aplicar plano Híbrido (Pacto + Produtividade)",
-          opostoPlano: "ec143_asfixia",
-          opostoLabel: "Testar o risco oposto (EC 143 Parcial / Asfixia)",
+          btn1Preset: "pacto_hibrido",
+          btn1Lens: "ambas",
+          btn1Label: "Aplicar plano Híbrido (comparar as 2 visões)",
+          btn2Preset: "ec143_asfixia",
+          btn2Lens: "ambas",
+          btn2Label: "Testar o risco oposto (Ajuste Incompleto 40%)",
         },
         hetero: {
           titulo: "Perfil mais próximo da visão Desenvolvimentista / Heterodoxa",
@@ -1686,10 +2211,12 @@
           resumo: "Você enxerga juros excessivos, queda das obras públicas e desindustrialização como os maiores freios do Brasil — e aposta no papel indutor do Estado e do crédito produtivo.",
           forte: "Reconhece que o investimento público físico (0,55% PIB) está historicamente deprimido e que juros de quase 9% do PIB alimentam a própria dívida; obras bem selecionadas podem puxar o investimento privado complementar.",
           estresse: "Crítica mais forte do outro lado: expandir gastos sem âncora fiscal nem ganho de produtividade pode elevar o prêmio de risco, manter os juros altos (NK) e fazer a dívida disparar, corroendo a renda pela inflação.",
-          meuPlano: "desenvolvimentista",
-          meuLabel: "Aplicar plano Desenvolvimentista",
-          opostoPlano: "suecia_canada",
-          opostoLabel: "Testar o outro lado (Austeridade Suécia/Canadá)",
+          btn1Preset: "desenvolvimentista",
+          btn1Lens: "SFC",
+          btn1Label: "Aplicar plano Desenvolvimentista (ver pela minha lente)",
+          btn2Preset: "desenvolvimentista",
+          btn2Lens: "ambas",
+          btn2Label: "Comparar meu plano nas 2 visões",
         },
       };
 
@@ -1713,14 +2240,22 @@
             </div>
           </div>
           <div class="quiz-actions">
-            <button type="button" class="btn btn-primary btn-sm" data-quiz-apply="mine">${pf.meuLabel}</button>
-            <button type="button" class="btn btn-sm" data-quiz-apply="opp">${pf.opostoLabel}</button>
+            <button type="button" class="btn btn-primary btn-sm" data-quiz-apply="mine">${pf.btn1Label}</button>
+            <button type="button" class="btn btn-sm" data-quiz-apply="opp">${pf.btn2Label}</button>
           </div>
         </div>
       `;
 
-      resultEl.querySelector("[data-quiz-apply='mine']").addEventListener("click", () => applySimPreset(pf.meuPlano, true));
-      resultEl.querySelector("[data-quiz-apply='opp']").addEventListener("click", () => applySimPreset(pf.opostoPlano, true));
+      resultEl.querySelector("[data-quiz-apply='mine']").addEventListener("click", () => {
+        simState.activeProfile = perfilKey;
+        openQuizDrawer(false);
+        applySimPreset(pf.btn1Preset, "sim-lens-bar", pf.btn1Lens);
+      });
+      resultEl.querySelector("[data-quiz-apply='opp']").addEventListener("click", () => {
+        simState.activeProfile = perfilKey;
+        openQuizDrawer(false);
+        applySimPreset(pf.btn2Preset, "sim-lens-bar", pf.btn2Lens);
+      });
     });
   }
 
@@ -1915,7 +2450,7 @@
     const sBum = lp.filter((r) => r.choque === "d_exante_swap" && r.resposta === "juros_nfsp");
     const sPrim = lp.filter((r) => r.choque === "d_primario" && r.resposta === "juro_exante_swap");
     const sDbgg = lp.filter((r) => r.choque === "d_dbgg" && r.resposta === "juro_exante_swap");
-    const labels = sBum.map((r) => `h=${r.horizonte}`);
+    const labels = sBum.map((r) => (isCitizenMode() ? `${r.horizonte}t` : `h=${r.horizonte}`));
 
     renderLegend("legend-e05-lp", [
       { label: "+1 p.p. Juro Ex-Ante → Conta de Juros (% PIB, sig. 1%–5%)", color: COLORS.coral },
@@ -2194,38 +2729,62 @@
 
     const sch = e06State.smSchool;
     const pick = sch === "Modelo_B_NK" ? nk : sfc;
-    const dual = (a, b) => (sch === "ambas" ? `<div class="kpi-dual"><span class="kpi-tag-sfc">SFC: ${a}</span>·<span class="kpi-tag-nk">NK: ${b}</span></div>` : `<div class="kpi-dual"><span>Lente: <strong>${sch === "Modelo_B_NK" ? "NK" : "SFC"}</strong></span></div>`);
+    const singleLbl = sch === "Modelo_B_NK" ? schoolShort("NK") : schoolShort("SFC");
 
     document.getElementById("e06-sm-kpis").innerHTML = `
       <div class="kpi-card">
         <div class="kpi-label"><span>&Delta; PIB 2036 (vs. Atual)</span></div>
-        <div class="kpi-main">${sch === "ambas" ? `${fmtSigned(sfc.dPIB_vs_regra2_pct, 2, "%")} | ${fmtSigned(nk.dPIB_vs_regra2_pct, 2, "%")}` : fmtSigned(pick.dPIB_vs_regra2_pct, 2, "%")}</div>
-        ${dual(`SM R$ ${fmt(sfc.sm_real_2036_brl, 0)}`, `SM R$ ${fmt(nk.sm_real_2036_brl, 0)}`)}
+        ${
+          sch === "ambas"
+            ? renderCompareCols(
+                { val: fmtSigned(sfc.dPIB_vs_regra2_pct, 2, "%"), sub: `SM R$ ${fmt(sfc.sm_real_2036_brl, 0)}`, color: sfc.dPIB_vs_regra2_pct >= 0 ? COLORS.emerald : COLORS.coral },
+                { val: fmtSigned(nk.dPIB_vs_regra2_pct, 2, "%"), sub: `SM R$ ${fmt(nk.sm_real_2036_brl, 0)}`, color: nk.dPIB_vs_regra2_pct >= 0 ? COLORS.emerald : COLORS.coral }
+              )
+            : `<div class="kpi-main">${fmtSigned(pick.dPIB_vs_regra2_pct, 2, "%")}</div><div class="kpi-delta">SM R$ ${fmt(pick.sm_real_2036_brl, 0)} (${singleLbl})</div>`
+        }
       </div>
       <div class="kpi-card">
         <div class="kpi-label"><span>&Delta; DBGG 2036 (p.p.)</span></div>
-        <div class="kpi-main" style="color:${pick.dDBGG_vs_regra2_pp <= 0 ? COLORS.emerald : COLORS.coral}">${sch === "ambas" ? `${fmtSigned(sfc.dDBGG_vs_regra2_pp, 1)} | ${fmtSigned(nk.dDBGG_vs_regra2_pp, 1)}` : fmtSigned(pick.dDBGG_vs_regra2_pp, 1, " p.p.")}</div>
-        ${dual(`DBGG ${fmt(sfc.dbgg_2036_pct, 1)}%`, `DBGG ${fmt(nk.dbgg_2036_pct, 1)}%`)}
+        ${
+          sch === "ambas"
+            ? renderCompareCols(
+                { val: fmtSigned(sfc.dDBGG_vs_regra2_pp, 1), sub: `DBGG ${fmt(sfc.dbgg_2036_pct, 1)}%`, color: sfc.dDBGG_vs_regra2_pp <= 0 ? COLORS.emerald : COLORS.coral },
+                { val: fmtSigned(nk.dDBGG_vs_regra2_pp, 1), sub: `DBGG ${fmt(nk.dbgg_2036_pct, 1)}%`, color: nk.dDBGG_vs_regra2_pp <= 0 ? COLORS.emerald : COLORS.coral }
+              )
+            : `<div class="kpi-main" style="color:${pick.dDBGG_vs_regra2_pp <= 0 ? COLORS.emerald : COLORS.coral}">${fmtSigned(pick.dDBGG_vs_regra2_pp, 1, " p.p.")}</div><div class="kpi-delta">DBGG ${fmt(pick.dbgg_2036_pct, 1)}% (${singleLbl})</div>`
+        }
       </div>
       <div class="kpi-card">
         <div class="kpi-label"><span>Renda 40% Pobres</span></div>
-        <div class="kpi-main">${sch === "ambas" ? `${fmtSigned(sfc.dRenda40_vs_regra2_pct, 1, "%")} | ${fmtSigned(nk.dRenda40_vs_regra2_pct, 1, "%")}` : fmtSigned(pick.dRenda40_vs_regra2_pct, 1, "%")}</div>
-        ${dual(`&Delta;Gini ${fmtSigned(sfc.dGini_vs_regra2_pp, 2)}`, `&Delta;Gini ${fmtSigned(nk.dGini_vs_regra2_pp, 2)}`)}
+        ${
+          sch === "ambas"
+            ? renderCompareCols(
+                { val: fmtSigned(sfc.dRenda40_vs_regra2_pct, 1, "%"), sub: `Gini ${fmtSigned(sfc.dGini_vs_regra2_pp, 2)}` },
+                { val: fmtSigned(nk.dRenda40_vs_regra2_pct, 1, "%"), sub: `Gini ${fmtSigned(nk.dGini_vs_regra2_pp, 2)}` }
+              )
+            : `<div class="kpi-main">${fmtSigned(pick.dRenda40_vs_regra2_pct, 1, "%")}</div><div class="kpi-delta">&Delta;Gini ${fmtSigned(pick.dGini_vs_regra2_pp, 2)} (${singleLbl})</div>`
+        }
       </div>
       <div class="kpi-card">
         <div class="kpi-label"><span>Índice de Kaitz 2036</span></div>
-        <div class="kpi-main">${fmt(pick.kaitz_2036_pct, 1)}%</div>
-        ${dual(`Informal ${fmtSigned(sfc.dInformal_2036_pp, 1, " p.p.")}`, `Informal ${fmtSigned(nk.dInformal_2036_pp, 1, " p.p.")}`)}
+        ${
+          sch === "ambas"
+            ? renderCompareCols(
+                { val: `${fmt(sfc.kaitz_2036_pct, 1)}%`, sub: `Inf. ${fmtSigned(sfc.dInformal_2036_pp, 1)} p.p.` },
+                { val: `${fmt(nk.kaitz_2036_pct, 1)}%`, sub: `Inf. ${fmtSigned(nk.dInformal_2036_pp, 1)} p.p.` }
+              )
+            : `<div class="kpi-main">${fmt(pick.kaitz_2036_pct, 1)}%</div><div class="kpi-delta">Informal ${fmtSigned(pick.dInformal_2036_pp, 1, " p.p.")}</div>`
+        }
       </div>
       <div class="kpi-card">
         <div class="kpi-label"><span>Bloco Fiscal SM</span></div>
         <div class="kpi-main">${fmt(pick.bloco_fiscal_sm_2036_pct, 2)}% PIB</div>
-        <div class="kpi-dual"><span>Hoje (2026*): <strong>9,87%</strong></span></div>
+        <div class="kpi-delta">Hoje (2026*): <strong>9,87%</strong></div>
       </div>
       <div class="kpi-card ${pick.gnd4_2036_pct > 0.65 ? "alert-ok" : ""}">
         <div class="kpi-label"><span>Espaço Obras GND 4</span></div>
         <div class="kpi-main" style="color:${pick.gnd4_2036_pct > 0.65 ? COLORS.emerald : COLORS.ink}">${fmt(pick.gnd4_2036_pct, 2)}% PIB</div>
-        <div class="kpi-dual"><span>Hoje (2026*): <strong>0,55%</strong></span></div>
+        <div class="kpi-delta">Hoje (2026*): <strong>0,55%</strong></div>
       </div>`;
 
     const texts = {
@@ -2512,38 +3071,73 @@
 
     const sch = e07State.bcSchool;
     const pick = sch === "NK" ? nk : sfc;
-    const dual = (a, b) => (sch === "ambas" ? `<div class="kpi-dual"><span class="kpi-tag-sfc">SFC: ${a}</span>·<span class="kpi-tag-nk">NK: ${b}</span></div>` : `<div class="kpi-dual"><span>Lente: <strong>${sch}</strong></span></div>`);
 
     document.getElementById("e07-bc-kpis").innerHTML = `
       <div class="kpi-card">
         <div class="kpi-label"><span>IPCA 2036 (% a.a.)</span></div>
-        <div class="kpi-main" style="color:${nk.ipca_pct > 7 ? COLORS.coral : COLORS.ink}">${sch === "ambas" ? `${fmt(sfc.ipca_pct, 2)}% | ${fmt(nk.ipca_pct, 2)}%` : `${fmt(pick.ipca_pct, 2)}%`}</div>
-        ${dual(`Focus ${fmtSigned(sfc.desvio_expectativa_pp, 2)}`, `Focus ${fmtSigned(nk.desvio_expectativa_pp, 2)}`)}
+        ${
+          sch === "ambas"
+            ? renderCompareCols(
+                { val: `${fmt(sfc.ipca_pct, 1)}%`, sub: `Focus ${fmtSigned(sfc.desvio_expectativa_pp, 2)}` },
+                { val: `${fmt(nk.ipca_pct, 1)}%`, sub: `Focus ${fmtSigned(nk.desvio_expectativa_pp, 2)}`, color: nk.ipca_pct > 7 ? COLORS.coral : COLORS.ink }
+              )
+            : `<div class="kpi-main" style="color:${pick.ipca_pct > 7 ? COLORS.coral : COLORS.ink}">${fmt(pick.ipca_pct, 2)}%</div><div class="kpi-delta">Focus ${fmtSigned(pick.desvio_expectativa_pp, 2)} (${schoolShort(sch)})</div>`
+        }
       </div>
       <div class="kpi-card">
         <div class="kpi-label"><span>Juro Real Ex-Ante 2036</span></div>
-        <div class="kpi-main">${sch === "ambas" ? `${fmt(sfc.selic_real_exante_pct, 2)}% | ${fmt(nk.selic_real_exante_pct, 2)}%` : `${fmt(pick.selic_real_exante_pct, 2)}%`}</div>
-        ${dual(`Selic ${fmt(sfc.selic_nominal_pct, 1)}%`, `Selic ${fmt(nk.selic_nominal_pct, 1)}%`)}
+        ${
+          sch === "ambas"
+            ? renderCompareCols(
+                { val: `${fmt(sfc.selic_real_exante_pct, 1)}%`, sub: `Selic ${fmt(sfc.selic_nominal_pct, 1)}%` },
+                { val: `${fmt(nk.selic_real_exante_pct, 1)}%`, sub: `Selic ${fmt(nk.selic_nominal_pct, 1)}%` }
+              )
+            : `<div class="kpi-main">${fmt(pick.selic_real_exante_pct, 2)}%</div><div class="kpi-delta">Selic ${fmt(pick.selic_nominal_pct, 1)}% (${schoolShort(sch)})</div>`
+        }
       </div>
       <div class="kpi-card ${pick.inadimplencia_pct < 2.6 ? "alert-ok" : pick.inadimplencia_pct > 4.2 ? "alert-danger" : ""}">
         <div class="kpi-label"><span>Inadimplência 2036</span></div>
-        <div class="kpi-main" style="color:${pick.inadimplencia_pct < 2.6 ? COLORS.emerald : pick.inadimplencia_pct > 4.2 ? COLORS.coral : COLORS.ink}">${sch === "ambas" ? `${fmt(sfc.inadimplencia_pct, 2)}% | ${fmt(nk.inadimplencia_pct, 2)}%` : `${fmt(pick.inadimplencia_pct, 2)}%`}</div>
-        ${dual(`Spread ${fmt(sfc.spread_pp, 1)}`, `Spread ${fmt(nk.spread_pp, 1)}`)}
+        ${
+          sch === "ambas"
+            ? renderCompareCols(
+                { val: `${fmt(sfc.inadimplencia_pct, 2)}%`, sub: `Spread ${fmt(sfc.spread_pp, 1)}`, color: sfc.inadimplencia_pct < 2.6 ? COLORS.emerald : COLORS.ink },
+                { val: `${fmt(nk.inadimplencia_pct, 2)}%`, sub: `Spread ${fmt(nk.spread_pp, 1)}`, color: nk.inadimplencia_pct < 2.6 ? COLORS.emerald : nk.inadimplencia_pct > 4.2 ? COLORS.coral : COLORS.ink }
+              )
+            : `<div class="kpi-main" style="color:${pick.inadimplencia_pct < 2.6 ? COLORS.emerald : pick.inadimplencia_pct > 4.2 ? COLORS.coral : COLORS.ink}">${fmt(pick.inadimplencia_pct, 2)}%</div><div class="kpi-delta">Spread ${fmt(pick.spread_pp, 1)} p.p.</div>`
+        }
       </div>
       <div class="kpi-card">
         <div class="kpi-label"><span>PIB Acumulado 10 anos</span></div>
-        <div class="kpi-main" style="color:${COLORS.teal}">${sch === "ambas" ? `+${fmt(sfc.pib_acumulado_pct, 1)}% | +${fmt(nk.pib_acumulado_pct, 1)}%` : `+${fmt(pick.pib_acumulado_pct, 1)}%`}</div>
-        ${dual(`FBKF ${fmt(sfc.fbkf_pct_pib, 1)}%`, `FBKF ${fmt(nk.fbkf_pct_pib, 1)}%`)}
+        ${
+          sch === "ambas"
+            ? renderCompareCols(
+                { val: `+${fmt(sfc.pib_acumulado_pct, 1)}%`, sub: `Invest. ${fmt(sfc.fbkf_pct_pib, 1)}%`, color: COLORS.teal },
+                { val: `+${fmt(nk.pib_acumulado_pct, 1)}%`, sub: `Invest. ${fmt(nk.fbkf_pct_pib, 1)}%`, color: COLORS.teal }
+              )
+            : `<div class="kpi-main" style="color:${COLORS.teal}">+${fmt(pick.pib_acumulado_pct, 1)}%</div><div class="kpi-delta">Investimento ${fmt(pick.fbkf_pct_pib, 1)}% PIB</div>`
+        }
       </div>
       <div class="kpi-card ${pick.dbgg_pct_pib < 92 ? "alert-ok" : "alert-danger"}">
         <div class="kpi-label"><span>DBGG 2036 (% PIB)</span></div>
-        <div class="kpi-main" style="color:${pick.dbgg_pct_pib < 92 ? COLORS.emerald : COLORS.coral}">${sch === "ambas" ? `${fmt(sfc.dbgg_pct_pib, 1)}% | ${fmt(nk.dbgg_pct_pib, 1)}%` : `${fmt(pick.dbgg_pct_pib, 1)}%`}</div>
-        ${dual(`vs BC1 ${fmtSigned(sfc.delta_dbgg_vs_bc1_pp, 1)}`, `vs BC1 ${fmtSigned(nk.delta_dbgg_vs_bc1_pp, 1)}`)}
+        ${
+          sch === "ambas"
+            ? renderCompareCols(
+                { val: `${fmt(sfc.dbgg_pct_pib, 1)}%`, sub: `vs BC1 ${fmtSigned(sfc.delta_dbgg_vs_bc1_pp, 1)}`, color: sfc.dbgg_pct_pib < 92 ? COLORS.emerald : COLORS.coral },
+                { val: `${fmt(nk.dbgg_pct_pib, 1)}%`, sub: `vs BC1 ${fmtSigned(nk.delta_dbgg_vs_bc1_pp, 1)}`, color: nk.dbgg_pct_pib < 92 ? COLORS.emerald : COLORS.coral }
+              )
+            : `<div class="kpi-main" style="color:${pick.dbgg_pct_pib < 92 ? COLORS.emerald : COLORS.coral}">${fmt(pick.dbgg_pct_pib, 1)}%</div><div class="kpi-delta">vs BC-1 ${fmtSigned(pick.delta_dbgg_vs_bc1_pp, 1, " p.p.")}</div>`
+        }
       </div>
       <div class="kpi-card ${pick.renda_40p_acumulada_pct > 30 ? "alert-ok" : nk.renda_40p_acumulada_pct < 0 ? "alert-danger" : ""}">
         <div class="kpi-label"><span>Renda 40% Pobres (10a)</span></div>
-        <div class="kpi-main" style="color:${nk.renda_40p_acumulada_pct < 0 ? COLORS.coral : pick.renda_40p_acumulada_pct > 30 ? COLORS.emerald : COLORS.ink}">${sch === "ambas" ? `${fmtSigned(sfc.renda_40p_acumulada_pct, 1, "%")} | ${fmtSigned(nk.renda_40p_acumulada_pct, 1, "%")}` : fmtSigned(pick.renda_40p_acumulada_pct, 1, "%")}</div>
-        <div class="kpi-dual"><span>Base 2026 = 100</span></div>
+        ${
+          sch === "ambas"
+            ? renderCompareCols(
+                { val: fmtSigned(sfc.renda_40p_acumulada_pct, 1, "%"), sub: "Base 2026=100", color: sfc.renda_40p_acumulada_pct > 30 ? COLORS.emerald : COLORS.ink },
+                { val: fmtSigned(nk.renda_40p_acumulada_pct, 1, "%"), sub: "Base 2026=100", color: nk.renda_40p_acumulada_pct < 0 ? COLORS.coral : nk.renda_40p_acumulada_pct > 30 ? COLORS.emerald : COLORS.ink }
+              )
+            : `<div class="kpi-main" style="color:${pick.renda_40p_acumulada_pct < 0 ? COLORS.coral : COLORS.emerald}">${fmtSigned(pick.renda_40p_acumulada_pct, 1, "%")}</div><div class="kpi-delta">Base 2026 = 100</div>`
+        }
       </div>`;
 
     const texts = {
@@ -2573,12 +3167,13 @@
     const series = [];
     const leg = [];
     if (e07State.bcSchool === "ambas" || e07State.bcSchool === "SFC") {
-      series.push({ label: "Fechamento SFC (Pós-Keynesiano)", color: COLORS.teal, width: 2.8, values: sfc.map((r) => r[metric]) });
-      leg.push({ label: "SFC (Pós-Keynesiano)", color: COLORS.teal });
+      series.push({ label: schoolFull("SFC"), shortLabel: schoolShort("SFC"), color: COLORS.teal, width: 2.8, values: sfc.map((r) => r[metric]) });
+      leg.push({ label: schoolShort("SFC"), color: COLORS.teal });
     }
     if (e07State.bcSchool === "ambas" || e07State.bcSchool === "NK") {
-      series.push({ label: "Fechamento NK (Novo-Keynesiano)", color: e07State.bcCode === "BC3_Desenvolvimentista" ? COLORS.coral : COLORS.amber, width: 2.8, dashed: true, values: nk.map((r) => r[metric]) });
-      leg.push({ label: "NK (Novo-Keynesiano)", color: e07State.bcCode === "BC3_Desenvolvimentista" ? COLORS.coral : COLORS.amber, dashed: true });
+      const nkCol = e07State.bcCode === "BC3_Desenvolvimentista" ? COLORS.coral : COLORS.amber;
+      series.push({ label: schoolFull("NK"), shortLabel: schoolShort("NK"), color: nkCol, width: 2.8, dashed: true, values: nk.map((r) => r[metric]) });
+      leg.push({ label: schoolShort("NK"), color: nkCol, dashed: true });
     }
     const refLines = metric === "dbgg_pct_pib"
       ? [{ value: 83.7, color: COLORS.slate, label: "2026 = 83,7%", dash: "3,3" }]
@@ -2587,7 +3182,11 @@
       : [];
 
     renderLegend("legend-e07-bc-traj", leg);
-    renderLineChart("chart-e07-bc-traj", { labels, ySuffix: "%", yDec: 1, refLines, series });
+    renderLineChart("chart-e07-bc-traj", {
+      labels, ySuffix: "%", yDec: 1, directLabels: true,
+      bandBetween: e07State.bcSchool === "ambas" ? [0, 1] : null,
+      refLines, series,
+    });
   }
 
   function renderE07Fronteiras() {
@@ -2997,6 +3596,12 @@
     function setReadingMode(mode) {
       document.querySelectorAll("#mode-toggle .mode-btn").forEach((b) => b.classList.toggle("active", b.dataset.mode === mode));
       document.body.dataset.mode = mode;
+      updateLensLabelsForMode();
+      runAndRenderSim();
+      renderE05LP();
+      renderE06SmComparator();
+      renderE07BcComparator();
+      renderE07BcTraj();
     }
 
     document.querySelectorAll("#mode-toggle .mode-btn").forEach((btn) => {

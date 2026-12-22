@@ -361,6 +361,10 @@ body.mbc-has-shell .mobile-topbar {
   top: var(--mbc-bar-h) !important;
 }
 
+body.mbc-has-shell .sim-controls {
+  top: calc(var(--mbc-bar-h) + 14px) !important;
+}
+
 @media (max-width: 860px) {
   .mbc-global-bar-inner {
     flex-direction: column;
