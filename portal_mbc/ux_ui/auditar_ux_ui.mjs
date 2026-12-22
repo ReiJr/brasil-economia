@@ -179,6 +179,21 @@ export function auditarPortalUxUi() {
     'P2'
   );
   addGlobal(
+    'icones_centralizados_svg',
+    /\.social-badge-icon[\s\S]*?align-items:\s*center[\s\S]*?justify-content:\s*center/.test(stylesCss) &&
+      /\.mbc-social-icon[\s\S]*?align-items:\s*center[\s\S]*?justify-content:\s*center/.test(shellCss),
+    'UI Craft & Alinhamento',
+    'Ícones SVG centralizados matematicamente via inline-flex (barra global + cards)',
+    'P1'
+  );
+  addGlobal(
+    'jornadas_rapidas_home',
+    homeHtml.includes('journey-band') && homeHtml.includes('trust-sources-row'),
+    'Lei de Hick & Onboarding',
+    'Faixa de 3 jornadas rápidas (30s) e barra de fontes primárias na Home',
+    'P1'
+  );
+  addGlobal(
     'contraste_wcag_aa',
     paresContraste.every((p) => p.aprovado),
     'WCAG 1.4.3',

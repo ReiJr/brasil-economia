@@ -108,16 +108,23 @@
 }
 
 .mbc-social-icon {
-  display: inline-grid;
-  place-items: center;
-  width: 30px;
-  height: 30px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
   border-radius: 999px;
   color: #e2f1ea;
   background: rgba(255, 255, 255, 0.1);
-  border: 1px solid rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.18);
   text-decoration: none;
+  line-height: 0;
   transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
+
+.mbc-social-icon svg {
+  display: block;
+  flex-shrink: 0;
 }
 
 .mbc-social-icon:hover {

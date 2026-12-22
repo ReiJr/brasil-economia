@@ -44,6 +44,12 @@
     if (el) el.textContent = val;
   }
 
+  function fmtDataBr(iso) {
+    if (!iso || !/^\d{4}-\d{2}-\d{2}$/.test(iso)) return iso || '—';
+    const [y, m, d] = iso.split('-');
+    return `${d}/${m}/${y}`;
+  }
+
   function escapeHtml(s) {
     return String(s || '')
       .replace(/&/g, '&amp;')
@@ -181,7 +187,7 @@
             <a class="pulse-item" href="artigos/index.html#${encodeURIComponent(a.id)}">
               <div>
                 <strong>${escapeHtml(a.titulo)}</strong>
-                <small>${escapeHtml(a.data)} · ${escapeHtml(a.trilha_label || a.trilha)}</small>
+                <small>${escapeHtml(fmtDataBr(a.data))} · ${escapeHtml(a.trilha_label || a.trilha)}</small>
               </div>
               <span class="pulse-val">Ler →</span>
             </a>
@@ -215,6 +221,16 @@
     const resultsBox = document.getElementById('mbc-search-results');
     const shell = document.getElementById('global-search-shell');
     if (!input || !resultsBox) return;
+
+    // Atalho moderno de teclado "/" para focar a busca global
+    document.addEventListener('keydown', (ev) => {
+      if (ev.key !== '/' || ev.ctrlKey || ev.metaKey || ev.altKey) return;
+      const tag = (ev.target?.tagName || '').toLowerCase();
+      if (tag === 'input' || tag === 'textarea' || tag === 'select' || ev.target?.isContentEditable) return;
+      ev.preventDefault();
+      input.focus();
+      input.select();
+    });
 
     const itens = DATA.search_index?.itens || [];
     let selectedIdx = -1;

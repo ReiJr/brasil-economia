@@ -1,8 +1,8 @@
 {
-  "gerado_em_utc": "2026-12-22T01:59:53.093Z",
+  "gerado_em_utc": "2026-12-22T02:08:12.928Z",
   "score_ux_ui": 100,
-  "total_checks": 44,
-  "checks_aprovados": 44,
+  "total_checks": 46,
+  "checks_aprovados": 46,
   "total_achados": 0,
   "canais_oficiais": {
     "instagram": "https://www.instagram.com/brasilconhece/",
@@ -335,6 +335,18 @@
       "ok": true,
       "categoria": "Transparência & Contato",
       "detalhe": "E-mail institucional contato@brasilconhece.com.br visível no portal"
+    },
+    {
+      "id": "icones_centralizados_svg",
+      "ok": true,
+      "categoria": "UI Craft & Alinhamento",
+      "detalhe": "Ícones SVG centralizados matematicamente via inline-flex (barra global + cards)"
+    },
+    {
+      "id": "jornadas_rapidas_home",
+      "ok": true,
+      "categoria": "Lei de Hick & Onboarding",
+      "detalhe": "Faixa de 3 jornadas rápidas (30s) e barra de fontes primárias na Home"
     },
     {
       "id": "contraste_wcag_aa",

@@ -27,15 +27,21 @@
 
         <div class="search-shell" id="global-search-shell">
           <div class="search-box" role="search">
-            <span class="search-icon" aria-hidden="true">&#128269;</span>
+            <span class="search-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="7"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </span>
             <input
               type="search"
               id="mbc-search-input"
               class="search-input"
               autocomplete="off"
               aria-label="Buscar município, deputado, senador, partido, PL, PEC ou termo econômico"
-              placeholder="Busque cidade, deputado, PL/PEC, partido ou termo (ex.: Osasco, Selic, PLP, Emenda Pix)..."
+              placeholder="Busque cidade, deputado, PL/PEC, partido ou termo (ex.: Osasco, Selic, Emenda Pix)..."
             />
+            <kbd class="search-kbd" title="Pressione / para buscar" aria-hidden="true">/</kbd>
             <button type="button" id="mbc-search-clear" class="search-clear hidden">Limpar</button>
           </div>
           <div id="mbc-search-results" class="search-results" role="listbox" aria-label="Resultados da busca global"></div>
@@ -45,9 +51,16 @@
           <span class="quick-label">Comece por uma pergunta:</span>
           <a class="q-chip" href="artigos/index.html">Artigo Cidadão do Dia</a>
           <a class="q-chip" href="economia/index.html?tab=tab-bc">Banco Central (1989–2026) · Novo</a>
-          <a class="q-chip" href="congresso/index.html">O que o Congresso votou recentemente?</a>
-          <a class="q-chip" href="emendas/index.html">Quanto minha cidade recebeu em emendas?</a>
-          <a class="q-chip" href="economia/index.html?tab=tab-simulador">Simulador 2036 &amp; Mini-Quiz · Novo</a>
+          <a class="q-chip" href="congresso/index.html">O que o Congresso votou?</a>
+          <a class="q-chip" href="emendas/index.html">Quanto minha cidade recebeu?</a>
+          <a class="q-chip" href="economia/index.html?tab=tab-simulador">Simulador 2036 &amp; Mini-Quiz</a>
+        </div>
+
+        <div class="trust-sources-row" aria-label="Fontes oficiais auditadas">
+          <span>Fontes primárias:</span>
+          <span class="trust-pill">IBGE · BCB · Tesouro</span>
+          <span class="trust-pill">CGU · Transferegov · PNCP</span>
+          <span class="trust-pill">Câmara · Senado</span>
         </div>
       </div>
 
@@ -88,6 +101,56 @@
   </header>
 
   <main id="conteudo-principal">
+    <!-- JORNADAS RÁPIDAS EM 30 SEGUNDOS (LEI DE HICK · ONBOARDING CIDADÃO) -->
+    <section class="journey-band" aria-label="Jornadas rápidas para começar em 30 segundos">
+      <div class="container">
+        <div class="journey-grid">
+          <a class="journey-card" href="emendas/index.html">
+            <span class="journey-icon journey-icon-eme" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </span>
+            <div class="journey-copy">
+              <strong>1. Descubra sua cidade</strong>
+              <span>Veja repasses de emendas e gere pedido LAI em 1 clique.</span>
+            </div>
+            <span class="journey-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a class="journey-card" href="economia/index.html?tab=tab-simulador">
+            <span class="journey-icon journey-icon-eco" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
+                <polyline points="16 7 22 7 22 13"></polyline>
+              </svg>
+            </span>
+            <div class="journey-copy">
+              <strong>2. Simule o Brasil até 2036</strong>
+              <span>Compare escolas econômicas rivais e faça o Mini-Quiz.</span>
+            </div>
+            <span class="journey-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a class="journey-card" href="congresso/index.html?tab=tab-parlamentares">
+            <span class="journey-icon journey-icon-cong" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 21h18"></path>
+                <path d="M5 21V7l7-4 7 4v14"></path>
+                <path d="M9 21v-6h6v6"></path>
+              </svg>
+            </span>
+            <div class="journey-copy">
+              <strong>3. Fiscalize quem você elegeu</strong>
+              <span>Cruze votos nominais na Câmara e Senado com emendas.</span>
+            </div>
+            <span class="journey-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <!-- OS 3 PILARES DO MBC -->
     <section class="section">
       <div class="container">
@@ -105,7 +168,16 @@
           <!-- PILAR 1: ECONOMIA -->
           <article class="pillar-card pillar-economia">
             <div class="pillar-top">
-              <span class="pillar-num">Pilar 1 · Macroeconomia</span>
+              <span class="pillar-head-meta">
+                <span class="pillar-icon pillar-icon-eco" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="18" y1="20" x2="18" y2="10"></line>
+                    <line x1="12" y1="20" x2="12" y2="4"></line>
+                    <line x1="6" y1="20" x2="6" y2="14"></line>
+                  </svg>
+                </span>
+                <span class="pillar-num">Pilar 1 · Macroeconomia</span>
+              </span>
               <span class="status-badge status-ativo">Ativo</span>
             </div>
             <h3>Economia Brasileira &amp; Simulador (1989–2036)</h3>
@@ -140,7 +212,15 @@
           <!-- PILAR 2: EMENDAS -->
           <article class="pillar-card pillar-emendas">
             <div class="pillar-top">
-              <span class="pillar-num">Pilar 2 · Orçamento Público</span>
+              <span class="pillar-head-meta">
+                <span class="pillar-icon pillar-icon-eme" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                  </svg>
+                </span>
+                <span class="pillar-num">Pilar 2 · Orçamento Público</span>
+              </span>
               <span class="status-badge status-ativo">Ativo</span>
             </div>
             <h3>Radar Consultivo de Emendas &amp; Transparência</h3>
@@ -175,7 +255,20 @@
           <!-- PILAR 3: CONGRESSO -->
           <article class="pillar-card pillar-congresso">
             <div class="pillar-top">
-              <span class="pillar-num">Pilar 3 · Dia Legislativo Federal</span>
+              <span class="pillar-head-meta">
+                <span class="pillar-icon pillar-icon-cong" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 21h18"></path>
+                    <path d="M4 10h16"></path>
+                    <path d="M6 10v11"></path>
+                    <path d="M10 10v11"></path>
+                    <path d="M14 10v11"></path>
+                    <path d="M18 10v11"></path>
+                    <path d="M12 3l9 4H3l9-4z"></path>
+                  </svg>
+                </span>
+                <span class="pillar-num">Pilar 3 · Dia Legislativo Federal</span>
+              </span>
               <span class="status-badge status-ativo">Ativo</span>
             </div>
             <h3>Congresso Hoje: Votações na Câmara &amp; Senado</h3>
@@ -285,19 +378,52 @@
 
         <div class="grid-3">
           <div class="card">
-            <h3>1. Apartidarismo &amp; Não-Acusação</h3>
+            <div class="trust-card-head">
+              <span class="trust-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <path d="m9 12 2 2 4-4"></path>
+                </svg>
+              </span>
+              <h3>Apartidarismo &amp; Não-Acusação</h3>
+            </div>
             <p class="card-sub" style="margin-bottom:0">
               Separamos rigorosamente <strong>fato público oficial</strong>, premissa teórica e interpretação. Nenhuma página ou ferramenta acusa pessoas ou partidos — mostramos a fonte oficial e, quando falta dado público, oferecemos o caminho legal da LAI.
             </p>
           </div>
           <div class="card">
-            <h3>2. Dados Determinísticos + API Aberta</h3>
+            <div class="trust-card-head">
+              <span class="trust-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </span>
+              <h3>Dados Determinísticos + API Aberta</h3>
+            </div>
             <p class="card-sub" style="margin-bottom:0">
               Todos os números vêm de scripts auditáveis e banco SQLite com hash <code>SHA-256</code>. O contrato <code>api/v1/*.json</code> e a especificação <code>openapi.json</code> permitem que o futuro App Mobile e integrações consumam a mesma verdade única.
             </p>
           </div>
           <div class="card">
-            <h3>3. MCP Server &amp; Assistentes de IA</h3>
+            <div class="trust-card-head">
+              <span class="trust-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                  <rect x="9" y="9" width="6" height="6"></rect>
+                  <path d="M15 2v2"></path>
+                  <path d="M15 20v2"></path>
+                  <path d="M2 15h2"></path>
+                  <path d="M2 9h2"></path>
+                  <path d="M20 15h2"></path>
+                  <path d="M20 9h2"></path>
+                  <path d="M9 2v2"></path>
+                  <path d="M9 20v2"></path>
+                </svg>
+              </span>
+              <h3>MCP Server &amp; Assistentes de IA</h3>
+            </div>
             <p class="card-sub" style="margin-bottom:0">
               Com o servidor <strong>MCP somente-leitura</strong> do MBC, assistentes como ChatGPT, Claude e futuras integrações Gemini/Android consultam nossos dados oficiais via ferramentas determinísticas — citando sempre o link oficial, sem inventar números.
             </p>
@@ -320,42 +446,42 @@
           <div class="social-cards">
             <a class="social-card" href="https://www.instagram.com/brasilconhece/" target="_blank" rel="noopener noreferrer" aria-label="Seguir @brasilconhece no Instagram">
               <span class="social-badge-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
                   <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
                   <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
                 </svg>
               </span>
-              <div>
+              <div class="social-card-body">
                 <strong>Instagram · @brasilconhece</strong>
-                <span>Carrosséis diários em 4 slides para ler em 1 minuto e compartilhar no Stories.</span>
+                <span class="social-card-desc">Carrosséis diários em 4 slides para ler em 1 minuto e compartilhar no Stories.</span>
                 <small>Seguir no Instagram →</small>
               </div>
             </a>
 
             <a class="social-card" href="https://web.facebook.com/profile.php?id=61597716248233" target="_blank" rel="noopener noreferrer" aria-label="Curtir Página Movimento Brasil Conhece no Facebook">
               <span class="social-badge-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
                   <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"></path>
                 </svg>
               </span>
-              <div>
+              <div class="social-card-body">
                 <strong>Facebook · Movimento Brasil Conhece</strong>
-                <span>Artigos completos com links diretos para os painéis, debates e fontes oficiais.</span>
+                <span class="social-card-desc">Artigos completos com links diretos para os painéis, debates e fontes oficiais.</span>
                 <small>Abrir Página no Facebook →</small>
               </div>
             </a>
 
             <a class="social-card" href="mailto:contato@brasilconhece.com.br" aria-label="Enviar e-mail para contato@brasilconhece.com.br">
               <span class="social-badge-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <rect x="2" y="4" width="20" height="16" rx="2"></rect>
                   <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
                 </svg>
               </span>
-              <div>
+              <div class="social-card-body">
                 <strong>Contato Institucional</strong>
-                <span>Sugestões de pautas, correções auditáveis e parcerias educacionais ou cívicas.</span>
+                <span class="social-card-desc">Sugestões de pautas, correções auditáveis e parcerias educacionais ou cívicas.</span>
                 <small>contato@brasilconhece.com.br →</small>
               </div>
             </a>
