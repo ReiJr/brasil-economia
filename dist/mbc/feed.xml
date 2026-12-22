@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Movimento Brasil Conhece (MBC) — Artigos Cidadãos e Boletins</title>
+    <link>https://brasilconhece.com.br/</link>
+    <atom:link href="https://brasilconhece.com.br/feed.xml" rel="self" type="application/rss+xml" />
+    <description>Portal cívico aberto, apartidário e auditável sobre Economia Brasileira, Emendas Parlamentares e Congresso Nacional.</description>
+    <language>pt-BR</language>
+    <lastBuildDate>Tue, 22 Dec 2026 05:29:57 GMT</lastBuildDate>
+    <item>
+      <title>Banco Central, Selic e Dívida: por que os juros pesam tanto no Brasil?</title>
+      <link>https://brasilconhece.com.br/artigos/artigo_2026-12-21_economia_bc_juros.html</link>
+      <guid isPermaLink="true">https://brasilconhece.com.br/artigos/artigo_2026-12-21_economia_bc_juros.html</guid>
+      <category>Economia &amp; Seu Bolso</category>
+      <pubDate>Mon, 21 Dec 2026 11:00:00 GMT</pubDate>
+      <description>Com juro real de 9,18% e Dívida Bruta em 83,7% do PIB, o novo Estudo 07 do MBC mostra o que os dados de 1989 a 2026 revelam. — Na sua visão, qual combinação de responsabilidade fiscal e estímulo à produtividade seria mais justa para derrubar os juros sem deixar a inflação voltar?</description>
+    </item>
+    <item>
+      <title>Como proteger o orçamento da família em um país de juros e spread altos</title>
+      <link>https://brasilconhece.com.br/artigos/artigo_2026-12-20_protecao_bolso_juros.html</link>
+      <guid isPermaLink="true">https://brasilconhece.com.br/artigos/artigo_2026-12-20_protecao_bolso_juros.html</guid>
+      <category>Proteção &amp; Educação Financeira</category>
+      <pubDate>Sun, 20 Dec 2026 11:00:00 GMT</pubDate>
+      <description>Educação financeira cidadã sem fórmulas mágicas: entendendo inflação, crédito caro e reserva de emergência a partir dos dados oficiais do BCB e IBGE. — Qual gasto mensal da sua casa mais subiu nos últimos 12 meses — e que ajuste prático ajudaria a proteger melhor sua renda?</description>
+    </item>
+    <item>
+      <title>Guia prático de cidadania: como acompanhar e cobrar seus eleitos com fatos</title>
+      <link>https://brasilconhece.com.br/artigos/artigo_2026-12-19_cidadania_cobrar_eleitos.html</link>
+      <guid isPermaLink="true">https://brasilconhece.com.br/artigos/artigo_2026-12-19_cidadania_cobrar_eleitos.html</guid>
+      <category>Cidadania Ativa &amp; Cobrança</category>
+      <pubDate>Sat, 19 Dec 2026 11:00:00 GMT</pubDate>
+      <description>Aprenda em 3 passos a consultar como seu deputado ou senador votou, verificar emendas da sua cidade e usar a Lei de Acesso à Informação (LAI). — Se você pudesse fazer hoje uma única pergunta objetiva ao representante do seu estado no Congresso, qual tema escolheria?</description>
+    </item>
+    <item>
+      <title>Entenda como o Congresso votou projetos e emendas entre novembro e dezembro de 2026</title>
+      <link>https://brasilconhece.com.br/artigos/artigo_2026-12-18_congresso_pl_plp_pec.html</link>
+      <guid isPermaLink="true">https://brasilconhece.com.br/artigos/artigo_2026-12-18_congresso_pl_plp_pec.html</guid>
+      <category>Congresso &amp; Orçamento</category>
+      <pubDate>Fri, 18 Dec 2026 11:00:00 GMT</pubDate>
+      <description>Veja o que foi votado, como o orçamento federal é impactado e o que isso significa para o Brasil — Você acha que votações de projetos com impacto no orçamento público deveriam ter sempre registro nominal individual e estimativa fiscal pública?</description>
+    </item>
+    <item>
+      <title>Natal — Solidariedade, Paz Social e Reflexão sobre o Ano</title>
+      <link>https://brasilconhece.com.br/artigos/artigo_data_civica_2026-12-17.html</link>
+      <guid isPermaLink="true">https://brasilconhece.com.br/artigos/artigo_data_civica_2026-12-17.html</guid>
+      <category>Datas Históricas &amp; Reflexão</category>
+      <pubDate>Thu, 17 Dec 2026 11:00:00 GMT</pubDate>
+      <description>Contexto histórico, importância institucional e reflexão cidadã sobre Natal. — Neste fim de ano, como podemos exercitar o diálogo respeitoso — baseado em fatos verificáveis e empatia — dentro da nossa família e comunidade?</description>
+    </item>
+    <item>
+      <title>Boletim MBC: Pauta fiscal no Congresso, juros reais e orçamento: ligando os 3 pilares</title>
+      <link>https://brasilconhece.com.br/boletins/index.html#boletim_fiscal_congresso_economia</link>
+      <guid isPermaLink="true">https://brasilconhece.com.br/boletins/index.html#boletim_fiscal_congresso_economia</guid>
+      <category>Boletim Cross-Pilar</category>
+      <pubDate>Tue, 22 Dec 2026 05:29:57 GMT</pubDate>
+      <description>Como 8 votações de tema fiscal no Congresso dialogam com a Dívida Bruta de 83,7% e R$ 3,51 bilhões em emendas rastreadas.</description>
+    </item>
+    <item>
+      <title>Boletim MBC: Votos nominais e emendas no mesmo cadastro: o que os dados abertos mostram</title>
+      <link>https://brasilconhece.com.br/boletins/index.html#boletim_cruzamento_votos_emendas</link>
+      <guid isPermaLink="true">https://brasilconhece.com.br/boletins/index.html#boletim_cruzamento_votos_emendas</guid>
+      <category>Boletim Cross-Pilar</category>
+      <pubDate>Tue, 22 Dec 2026 05:29:57 GMT</pubDate>
+      <description>O MBC já vincula 200 parlamentares entre Câmara/Senado e o Radar de Emendas usando chave oficial única — sem juízo moral nem acusações.</description>
+    </item>
+    <item>
+      <title>Boletim MBC: Panorama Brasil Conhece: o retrato auditado dos 3 pilares em 2 minutos</title>
+      <link>https://brasilconhece.com.br/boletins/index.html#boletim_panorama_mbc</link>
+      <guid isPermaLink="true">https://brasilconhece.com.br/boletins/index.html#boletim_panorama_mbc</guid>
+      <category>Boletim Cross-Pilar</category>
+      <pubDate>Tue, 22 Dec 2026 05:29:57 GMT</pubDate>
+      <description>Resumo cidadão conectando 67 votações no Congresso, 38 anos de séries econômicas e 260 municípios no Radar de Emendas.</description>
+    </item>
+  </channel>
+</rss>

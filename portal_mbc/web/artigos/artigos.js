@@ -139,6 +139,7 @@
                 <span style="font-size:0.8rem;color:var(--muted)">${esc(fmtDataBr(a.data))} · ${esc(a.tempo_leitura_min || 3)} min de leitura</span>
               </div>
               <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+                <a class="btn btn-sm" href="${encodeURIComponent(a.id)}.html">Página dedicada</a>
                 <button type="button" class="btn btn-sm btn-share-art" data-id="${esc(a.id)}">Compartilhar</button>
                 <button type="button" class="btn btn-sm btn-copy-art-wpp" data-id="${esc(a.id)}">Copiar p/ WhatsApp</button>
               </div>
@@ -175,7 +176,8 @@
       btn.addEventListener('click', () => {
         const art = todos.find((x) => x.id === btn.getAttribute('data-id'));
         if (!art) return;
-        const shareUrl = `${window.location.origin}${window.location.pathname}#${art.id}`;
+        const baseDir = window.location.pathname.replace(/[^/]*$/, '');
+        const shareUrl = `${window.location.origin}${baseDir}${encodeURIComponent(art.id)}.html`;
         if (navigator.share) {
           navigator.share({ title: art.titulo, text: art.subtitulo, url: shareUrl }).catch(() => {});
         } else if (navigator.clipboard) {

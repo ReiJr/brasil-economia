@@ -1,0 +1,171 @@
+# Movimento Brasil Conhece (MBC)
+
+> Portal cívico brasileiro aberto, apartidário e 100% auditável que reúne Economia Brasileira (1989–2026*), Radar de Emendas Parlamentares, Dia Legislativo Federal (Congresso Nacional) e Artigos Cidadãos diários baseados exclusivamente em fontes oficiais (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, TCE-SP, Câmara dos Deputados e Senado Federal).
+
+## Dados Oficiais Carregados Agora
+- **Atualizado em:** 2026-12-22
+- **Economia (1989–2026*):** DBGG 83.7% do PIB | Juro real ex-post 9.18% | Primário RTN -0.27% PIB | Desocupação 5.1% | 7 estudos auditados + Simulador v5 (2027–2036)
+- **Emendas Parlamentares:** 741 emendas | R$ 3,51 bi alocados | 260 municípios | 257 parlamentares | 1.268 lacunas objetivas | 823 minutas LAI
+- **Congresso Nacional:** 67 votações auditadas | 2.136 votos nominais | 596 parlamentares | 200 cruzados com Emendas
+
+## Páginas Principais
+- [Portal Inicial MBC](https://brasilconhece.com.br/): Busca global unificada e visão dos 3 pilares
+- [Economia Brasileira & Simulador v5 (1989–2036)](https://brasilconhece.com.br/economia/index.html): 7 estudos (incl. Banco Central), Visão Cidadã vs. Modo Técnico, Arena 2 Lados e Mini-Quiz
+- [Radar Consultivo de Emendas & Transparência](https://brasilconhece.com.br/emendas/index.html): Consulta por cidade, UF, parlamentar, partido e minutas LAI
+- [Dia Legislativo Federal — Congresso Hoje](https://brasilconhece.com.br/congresso/index.html): Pauta do plenário, votações nominais e cruzamento Votos × Emendas
+- [Artigos Cidadãos Diários](https://brasilconhece.com.br/artigos/index.html): Leitura prática diária sobre economia, proteção financeira, cidadania e feriados nacionais
+- [Boletins Cross-Pilar](https://brasilconhece.com.br/boletins/index.html): Sínteses determinísticas ligando os 3 pilares com SHA-256
+- [Metodologia, Protocolos & API Aberta](https://brasilconhece.com.br/sobre/index.html): Regras anti-viés, não-acusação, LGPD e documentação técnica
+
+## Artigos Cidadãos Recentes (HTML estático indexável)
+- [Banco Central, Selic e Dívida: por que os juros pesam tanto no Brasil? (21/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-21_economia_bc_juros.html): Com juro real de 9,18% e Dívida Bruta em 83,7% do PIB, o novo Estudo 07 do MBC mostra o que os dados de 1989 a 2026 revelam.
+- [Como proteger o orçamento da família em um país de juros e spread altos (20/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-20_protecao_bolso_juros.html): Educação financeira cidadã sem fórmulas mágicas: entendendo inflação, crédito caro e reserva de emergência a partir dos dados oficiais do BCB e IBGE.
+- [Guia prático de cidadania: como acompanhar e cobrar seus eleitos com fatos (19/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-19_cidadania_cobrar_eleitos.html): Aprenda em 3 passos a consultar como seu deputado ou senador votou, verificar emendas da sua cidade e usar a Lei de Acesso à Informação (LAI).
+- [Entenda como o Congresso votou projetos e emendas entre novembro e dezembro de 2026 (18/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-18_congresso_pl_plp_pec.html): Veja o que foi votado, como o orçamento federal é impactado e o que isso significa para o Brasil
+- [Natal — Solidariedade, Paz Social e Reflexão sobre o Ano (17/12/2026)](https://brasilconhece.com.br/artigos/artigo_data_civica_2026-12-17.html): Contexto histórico, importância institucional e reflexão cidadã sobre Natal.
+
+## API Aberta, MCP Server & Base Completa para IA
+- [Base Completa em Texto para LLMs (llms-full.txt)](https://brasilconhece.com.br/llms-full.txt)
+- [Feed RSS 2.0](https://brasilconhece.com.br/feed.xml)
+- [Catálogo API v1 (JSON)](https://brasilconhece.com.br/api/v1/catalog.json)
+- [Resumo KPIs (JSON)](https://brasilconhece.com.br/api/v1/resumo.json)
+- [OpenAPI 3.1 (ChatGPT Actions / SDKs)](https://brasilconhece.com.br/api/v1/openapi.json)
+- **MCP Server Somente-Leitura (Streamable HTTP, 12 tools determinísticas):** `https://api.brasilconhece.com.br/mcp`
+
+## Canais Oficiais & Licença
+- Instagram: https://www.instagram.com/brasilconhece/
+- Facebook: https://web.facebook.com/profile.php?id=61597716248233
+- Contato institucional: contato@brasilconhece.com.br
+- Código: MIT | Conteúdo e dados derivados: CC BY 4.0 (sempre citar a fonte primária oficial).
+
+---
+
+## Estudos Econômicos Auditados (1989–2036)
+- **O Brasil em Números (1989–2026): Os 5 Nós da Economia** (https://brasilconhece.com.br/economia/index.html?tab=tab-brasil): Diagnóstico macroeconômico oficial sobre PIB, produtividade, indústria, investimento, juros reais e dívida pública.
+- **Simulador Macroeconômico Interativo v5 (2027–2036) & Mini-Quiz** (https://brasilconhece.com.br/economia/index.html?tab=tab-simulador): Guia em 3 passos, 6 planos explicados, impacto no bolso do cidadão, Arena 2 Lados (SFC vs. NK) e Mini-Quiz interativo apartidário.
+- **Superávit/Déficit vs. Juros: Brasil e 16 Países** (https://brasilconhece.com.br/economia/index.html?tab=tab-juros): O que explica o excesso de juros no Brasil? Análise de causalidade, projeções locais e comparação internacional.
+- **Produtividade, Poupança e Salário Mínimo** (https://brasilconhece.com.br/economia/index.html?tab=tab-estudo06): Growth Accounting em 11 países, decomposição da poupança brasileira e simulações de 5 regras de salário mínimo até 2036.
+- **Banco Central do Brasil (1989–2026): Metas, Regra de Taylor e Futuro** (https://brasilconhece.com.br/economia/index.html?tab=tab-bc): Scorecard das 8 gestões, Regra de Taylor estimada (2002–2026), anatomia de 5 episódios e simulação de 4 modelos de BC até 2036.
+- **Brasil vs. Mundo & O Pós da Austeridade (14 Episódios)** (https://brasilconhece.com.br/economia/index.html?tab=tab-mundo): Estudo de eventos em 14 ajustes fiscais internacionais (1985–2025): quando o ajuste funcionou e quando derrubou o crescimento.
+- **A Década dos Tetos (2016–2026): EC 95, LC 200 e EC 143** (https://brasilconhece.com.br/economia/index.html?tab=tab-tetos): Comparação empírica entre Teto de Gastos, PEC da Transição, Arcabouço Fiscal e riscos da EC 143/2026.
+
+## Principais Municípios Rastreados no Radar de Emendas
+- **São Paulo (SP)** [IBGE 3550308]: 156 emenda(s), R$ 1,28 bi repassados
+- **Belo Horizonte (MG)** [IBGE 3106200]: 55 emenda(s), R$ 531,3 mi repassados
+- **Brasília (DF)** [IBGE 5300108]: 45 emenda(s), R$ 489,5 mi repassados
+- **Rio de Janeiro (RJ)** [IBGE 3304557]: 60 emenda(s), R$ 157,6 mi repassados
+- **Cuiabá (MT)** [IBGE 5103403]: 24 emenda(s), R$ 155,2 mi repassados
+- **Osasco (SP)** [IBGE 3534401]: 4 emenda(s), R$ 38,0 mi repassados
+- **Praia Grande (SP)** [IBGE 3541000]: 4 emenda(s), R$ 33,6 mi repassados
+- **Mairiporã (SP)** [IBGE 3528502]: 6 emenda(s), R$ 29,8 mi repassados
+- **Uberlândia (MG)** [IBGE 3170206]: 4 emenda(s), R$ 24,9 mi repassados
+- **Morungaba (SP)** [IBGE 3532009]: 3 emenda(s), R$ 20,5 mi repassados
+- **São João de Meriti (RJ)** [IBGE 3305109]: 5 emenda(s), R$ 20,3 mi repassados
+- **Campos dos Goytacazes (RJ)** [IBGE 3301009]: 6 emenda(s), R$ 19,6 mi repassados
+- **Piraí (RJ)** [IBGE 3304003]: 6 emenda(s), R$ 19,1 mi repassados
+- **Barretos (SP)** [IBGE 3505500]: 2 emenda(s), R$ 16,4 mi repassados
+- **Carapicuíba (SP)** [IBGE 3510609]: 5 emenda(s), R$ 15,7 mi repassados
+
+## Votações Recentes Auditadas no Congresso Nacional
+- **PL 3024/2026 (Câmara, 2026-12-17)**: Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências. | Placar: Simbólica
+- **PL 3024/2026 (Câmara, 2026-12-17)**: Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências. | Placar: Simbólica
+- **PL 3024/2026 (Câmara, 2026-12-17)**: Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências. | Placar: Simbólica
+- **PL 3024/2026 (Câmara, 2026-12-17)**: Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências. | Placar: Simbólica
+- **PL 3024/2026 (Câmara, 2026-12-17)**: Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências. | Placar: Simbólica
+- **PL 3024/2026 (Câmara, 2026-12-17)**: Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências. | Placar: Simbólica
+- **PL 3024/2026 (Câmara, 2026-12-17)**: Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências. | Placar: Simbólica
+- **PL 3024/2026 (Câmara, 2026-12-17)**: Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências. | Placar: Simbólica
+- **PL 5294/2025 (Câmara, 2026-12-17)**: Institui a Política Nacional de Tecnologia e Inovação Social, define suas diretrizes e objetivos, estabelece atribuições para instituições de ciência e tecnologia, cria o Comitê Técnico de Avaliação de Conformidade, disciplina mecanismos de compras públicas e o regime de propriedade intelectual, e dá outras providências. | Placar: Simbólica
+- **PL 5294/2025 (Câmara, 2026-12-17)**: Institui a Política Nacional de Tecnologia e Inovação Social, define suas diretrizes e objetivos, estabelece atribuições para instituições de ciência e tecnologia, cria o Comitê Técnico de Avaliação de Conformidade, disciplina mecanismos de compras públicas e o regime de propriedade intelectual, e dá outras providências. | Placar: Simbólica
+- **PL 6147/2026 (Câmara, 2026-12-17)**: Altera o Decreto-Lei n.º 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir o uso de capacete de motociclista que dificulte a identificação do agente como causa especial de aumento de pena no crime de roubo. | Placar: Simbólica
+- **PL 6147/2026 (Câmara, 2026-12-17)**: Altera o Decreto-Lei n.º 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir o uso de capacete de motociclista que dificulte a identificação do agente como causa especial de aumento de pena no crime de roubo. | Placar: Simbólica
+
+## Acervo Integral de Artigos Cidadãos Diários
+### Banco Central, Selic e Dívida: por que os juros pesam tanto no Brasil? (21/12/2026 · Economia & Seu Bolso)
+URL: https://brasilconhece.com.br/artigos/artigo_2026-12-21_economia_bc_juros.html
+
+Com juro real de 9,18% e Dívida Bruta em 83,7% do PIB, o novo Estudo 07 do MBC mostra o que os dados de 1989 a 2026 revelam.
+
+#### O fato em números oficiais (1989–2026*)
+A taxa básica de juros definida pelo Banco Central (Selic) influencia diretamente desde o parcelamento no comércio até o custo da dívida do governo. Nas séries oficiais auditadas do MBC, o juro real ex-post está em 9,18%, os juros nominais da dívida pública somam 8,99% do PIB e a Dívida Bruta do Governo Geral (DBGG) alcançou 83,7% do PIB — mesmo com resultado primário do Tesouro em -0,27% do PIB.
+No novo Estudo 07 do Simulador MBC (Banco Central 1989–2026), você pode acompanhar as 8 fases da autoridade monetária desde o fim da hiperinflação até hoje, comparando a Selic observada com a Regra de Taylor e testando 4 modelos de condução monetária até 2036.
+
+#### Como isso bate na vida prática do cidadão
+Quando o juro básico permanece alto por muito tempo e o spread bancário (diferença entre quanto o banco paga para captar dinheiro e quanto cobra no empréstimo) ronda 21,0 pontos percentuais, o crédito fica caro para famílias e pequenas empresas — e a taxa de investimento do país (Formação Bruta de Capital Fixo, FBKF) fica travada em 16,68% do PIB.
+Por outro lado, perder o controle da inflação corrói imediatamente o salário de quem ganha menos, como o Brasil aprendeu duramente antes do Plano Real em 1994.
+
+**Visão Ortodoxa / Novo-Keynesiana:** Economistas ortodoxos e novo-keynesianos argumentam que, com expectativas de inflação pressionadas e dívida pública elevada, um Banco Central autônomo precisa manter juros firmes para ancorar a inflação; a queda sustentável da Selic depende de ajuste fiscal crível que derrube o prêmio de risco.
+**Visão Heterodoxa / Pós-Keynesiana:** Economistas heterodoxos e pós-keynesianos apontam que o "Resíduo Brasil" nos juros vai muito além do déficit primário e que juros excessivamente altos aumentam a própria despesa financeira da dívida, travando obras públicas (Gastos Não Discricionários, GND 4) e o crescimento da indústria.
+
+**Para refletir:** Na sua visão, qual combinação de responsabilidade fiscal e estímulo à produtividade seria mais justa para derrubar os juros sem deixar a inflação voltar?
+**Nota editorial:** Artigo educativo, consultivo e apartidário do Movimento Brasil Conhece (MBC). Baseado exclusivamente em séries oficiais auditadas (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara e Senado). Não constitui recomendação de investimento nem acusação contra pessoas ou partidos.
+
+### Como proteger o orçamento da família em um país de juros e spread altos (20/12/2026 · Proteção & Educação Financeira)
+URL: https://brasilconhece.com.br/artigos/artigo_2026-12-20_protecao_bolso_juros.html
+
+Educação financeira cidadã sem fórmulas mágicas: entendendo inflação, crédito caro e reserva de emergência a partir dos dados oficiais do BCB e IBGE.
+
+#### Por que dívida no cartão e cheque especial viram bola de neve no Brasil
+Nos dados oficiais do Banco Central acompanhados pelo MBC, o Brasil convive com juro real elevado (9,18%) e um dos maiores spreads bancários do mundo (cerca de 21 pontos percentuais na média do crédito livre). Na prática, isso significa que emprestar dinheiro sai muito caro para a família brasileira.
+Por isso, antes de pensar em qualquer aplicação complexa, a proteção número 1 do orçamento doméstico é evitar pagar juros compostos contra si mesmo — principalmente no rotativo do cartão, no cheque especial e em parcelamentos longos com juros embutidos.
+
+#### Três escudos práticos para o dia a dia (educação financeira, não conselho de ativo)
+1) Regra da inflação pessoal: o IPCA mede a média nacional, mas cada casa sente a inflação de um jeito (alimentos, aluguel, energia, transporte). Anotar os 5 maiores gastos fixos do mês mostra onde o poder de compra está vazando.
+2) Reserva de emergência líquida: ter um colchão separado para imprevistos (começando com o que couber no mês, mesmo pequeno) impede que uma emergência médica ou de trabalho force a família a entrar em dívida cara.
+3) Comparação pelo Custo Efetivo Total (CET): sempre que precisar financiar ou parcelar algo, peça o CET anual — ele inclui taxas, seguros e impostos, revelando o preço real além da parcela mensal.
+
+**Para refletir:** Qual gasto mensal da sua casa mais subiu nos últimos 12 meses — e que ajuste prático ajudaria a proteger melhor sua renda?
+**Nota editorial:** Artigo educativo, consultivo e apartidário do Movimento Brasil Conhece (MBC). Baseado exclusivamente em séries oficiais auditadas (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara e Senado). Não constitui recomendação de investimento nem acusação contra pessoas ou partidos.
+
+### Guia prático de cidadania: como acompanhar e cobrar seus eleitos com fatos (19/12/2026 · Cidadania Ativa & Cobrança)
+URL: https://brasilconhece.com.br/artigos/artigo_2026-12-19_cidadania_cobrar_eleitos.html
+
+Aprenda em 3 passos a consultar como seu deputado ou senador votou, verificar emendas da sua cidade e usar a Lei de Acesso à Informação (LAI).
+
+#### Cidadania não termina no dia da eleição
+A democracia funciona melhor quando o eleitor acompanha seus representantes com serenidade e dados oficiais. Hoje o MBC já reúne 596 parlamentares ativos (Câmara e Senado), 2.136 votos nominais auditados e 741 emendas em 260 municípios — com 200 parlamentares já conectados entre os dois pilares.
+Cobrar com educação e com número de proposição ou código de emenda na mão tem muito mais impacto do que discussões genéricas em redes sociais.
+
+#### Os 3 canais oficiais que todo brasileiro tem direito de usar
+1) Gabinete e e-mail institucional: todo deputado federal e senador possui e-mail oficial público (disponível no perfil oficial da Câmara/Senado e nos módulos do MBC). Você pode escrever perguntando o motivo de um voto em plenário ou o andamento de uma emenda para sua cidade.
+2) e-SIC e Fala.BR (Lei nº 12.527/2011 — LAI): quando falta transparência ativa (por exemplo, um contrato não localizado no PNCP ou uma votação simbólica sem ata detalhada), qualquer cidadão pode protocolar um pedido gratuito de informação — o órgão público tem 20 dias para responder.
+3) Audiências públicas e orçamento municipal: acompanhar a prefeitura e a câmara de vereadores ajuda a verificar se o recurso federal empenhado virou obra ou serviço entregue na ponta.
+
+**Para refletir:** Se você pudesse fazer hoje uma única pergunta objetiva ao representante do seu estado no Congresso, qual tema escolheria?
+**Nota editorial:** Artigo educativo, consultivo e apartidário do Movimento Brasil Conhece (MBC). Baseado exclusivamente em séries oficiais auditadas (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara e Senado). Não constitui recomendação de investimento nem acusação contra pessoas ou partidos.
+
+### Entenda como o Congresso votou projetos e emendas entre novembro e dezembro de 2026 (18/12/2026 · Congresso & Orçamento)
+URL: https://brasilconhece.com.br/artigos/artigo_2026-12-18_congresso_pl_plp_pec.html
+
+Veja o que foi votado, como o orçamento federal é impactado e o que isso significa para o Brasil
+
+#### O que aconteceu no Congresso entre 10 de novembro e 17 de dezembro de 2026
+Neste período, o Congresso Nacional realizou 67 votações, das quais 23 foram nominais, ou seja, com registro individual dos votos dos parlamentares. Foram analisados 237 itens na pauta legislativa, que incluem projetos de lei, propostas de emenda à Constituição e outras matérias.
+Entender o tipo de projeto votado ajuda a compreender o impacto das decisões: Projetos de Lei Ordinária (PL) alteram leis comuns e precisam de maioria simples; Projetos de Lei Complementar (PLP) tratam de temas estruturais e exigem maioria absoluta; e Propostas de Emenda à Constituição (PEC) modificam a Constituição e demandam maioria qualificada de 3/5 em dois turnos.
+
+#### O papel das emendas parlamentares no orçamento federal
+Além das votações, o Congresso direciona recursos via emendas parlamentares para estados e municípios. No último levantamento, foram 741 emendas distribuídas para 260 municípios, totalizando R$ 3,51 bilhões alocados.
+Deste montante, cerca de 54,7% já foram executados, ou seja, efetivamente gastos. As unidades federativas que mais receberam recursos foram São Paulo, Minas Gerais, Distrito Federal, Rio de Janeiro e Mato Grosso, com destaque para São Paulo, que teve 329 emendas e R$ 1,69 bilhão repassado.
+A execução dessas emendas é fundamental para que os investimentos cheguem às cidades e possam impactar áreas como infraestrutura, saúde e educação.
+
+**Visão Ortodoxa / Novo-Keynesiana:** A visão ortodoxa destaca a importância do cumprimento do artigo 113 do Ato das Disposições Constitucionais Transitórias (ADCT), que exige estimativa prévia do impacto financeiro antes da aprovação de renúncias ou gastos públicos. Isso ajuda a evitar surpresas fiscais que possam aumentar a dívida pública e pressionar as taxas de juros, mantendo a responsabilidade fiscal.
+**Visão Heterodoxa / Pós-Keynesiana:** Por outro lado, a visão heterodoxa ressalta que o orçamento público deve ser avaliado não apenas pelos cortes contábeis de curto prazo, mas também pelo retorno social e produtivo dos gastos, como investimentos em saúde, educação e infraestrutura, que podem fomentar o crescimento econômico e melhorar a qualidade de vida da população.
+
+**Para refletir:** Você acha que votações de projetos com impacto no orçamento público deveriam ter sempre registro nominal individual e estimativa fiscal pública?
+**Nota editorial:** Artigo educativo, consultivo e apartidário do Movimento Brasil Conhece (MBC). Baseado exclusivamente em séries oficiais auditadas (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara e Senado). Não constitui recomendação de investimento nem acusação contra pessoas ou partidos.
+
+### Natal — Solidariedade, Paz Social e Reflexão sobre o Ano (17/12/2026 · Datas Históricas & Reflexão)
+URL: https://brasilconhece.com.br/artigos/artigo_data_civica_2026-12-17.html
+
+Contexto histórico, importância institucional e reflexão cidadã sobre Natal.
+
+#### Contexto histórico: por que esta data existe
+Feriado nacional que celebra o Natal cristão e se consolidou universalmente como data de união familiar, empatia, solidariedade comunitária e balanço do ano que se encerra.
+Conhecer a história por trás dos feriados nacionais e marcos institucionais ajuda a enxergar que direitos, estabilidade da moeda, democracia e transparência não surgiram por acaso — são construções coletivas que exigem cuidado constante.
+
+#### O que esta data significa para a cidadania hoje
+Em tempos de polarização, o Natal lembra que divergências econômicas e políticas jamais devem apagar o respeito humano nem o objetivo comum de construir um país mais justo e próspero.
+No retrato oficial mais recente acompanhado pelo MBC, o Brasil convive com desocupação de 5,1%, juro real de 9,18% e 67 votações auditadas recentemente no Congresso — lembrando que história e presente caminham juntos.
+
+**Para refletir:** Neste fim de ano, como podemos exercitar o diálogo respeitoso — baseado em fatos verificáveis e empatia — dentro da nossa família e comunidade?
+**Nota editorial:** Artigo educativo, consultivo e apartidário do Movimento Brasil Conhece (MBC). Baseado exclusivamente em séries oficiais auditadas (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara e Senado). Não constitui recomendação de investimento nem acusação contra pessoas ou partidos.

@@ -3,6 +3,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import crypto from 'node:crypto';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { gerarPacoteSeoGeo } from './gerar_seo_geo.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -989,7 +990,10 @@ export function buildPortalMbc() {
       .filter((d) => d.isDirectory()).length;
   }
 
-  // 6. Garantir .nojekyll na raiz do build
+  // 6. Gerar pacote SEO + GEO/IA (robots.txt, sitemap.xml, feed.xml, llms.txt, llms-full.txt e páginas estáticas por artigo)
+  const seoGeo = gerarPacoteSeoGeo({ distDir: PATHS.distDir, contrato, geradoEm });
+
+  // 7. Garantir .nojekyll na raiz do build
   fs.writeFileSync(path.join(PATHS.distDir, '.nojekyll'), '', 'utf8');
 
   return {
@@ -1006,6 +1010,8 @@ export function buildPortalMbc() {
     totalBoletins: contrato.boletins.boletins.length,
     totalArtigosDiarios: contrato.artigos.artigos.length,
     totalCardsArtigos,
+    totalUrlsSitemap: seoGeo.totalUrlsSitemap,
+    totalPaginasArtigosEstaticas: seoGeo.totalPaginasArtigosEstaticas,
   };
 }
 

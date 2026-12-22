@@ -64,7 +64,7 @@ function fmtDataBr(iso) {
 }
 
 export function montarLegendas(artigo) {
-  const urlArtigo = `${SITE_BASE}/artigos/index.html#${artigo.id}`;
+  const urlArtigo = `${SITE_BASE}/artigos/${encodeURIComponent(artigo.id)}.html`;
   const hashtags = HASHTAGS_POR_TRILHA[artigo.trilha] || '#BrasilConhece #CidadaniaAtiva #DadosOficiais';
   const trilhaLabel = artigo.trilha_label || 'Artigo Cidadão';
   const passos = (artigo.dica_cidada?.passos || []).slice(0, 3);

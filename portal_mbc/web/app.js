@@ -184,7 +184,7 @@
       listaArt.innerHTML = artigos
         .map((a) => `
           <li>
-            <a class="pulse-item" href="artigos/index.html#${encodeURIComponent(a.id)}">
+            <a class="pulse-item" href="artigos/${encodeURIComponent(a.id)}.html">
               <div>
                 <strong>${escapeHtml(a.titulo)}</strong>
                 <small>${escapeHtml(fmtDataBr(a.data))} · ${escapeHtml(a.trilha_label || a.trilha)}</small>

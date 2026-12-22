@@ -1,0 +1,26 @@
+# Movimento Brasil Conhece (MBC) — Dados públicos abertos e auditáveis
+# Indexação explicitamente permitida para buscadores e assistentes de IA (Google, Gemini, ChatGPT, Claude, Perplexity).
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://brasilconhece.com.br/sitemap.xml
+# Diretório para LLMs / IA: https://brasilconhece.com.br/llms.txt
+# Base completa para LLMs / IA: https://brasilconhece.com.br/llms-full.txt

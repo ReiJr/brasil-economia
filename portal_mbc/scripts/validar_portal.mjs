@@ -51,6 +51,11 @@ const obrigatorios = [
   'api/v1/artigos.json',
   'api/v1/search_index.json',
   'api/v1/openapi.json',
+  'robots.txt',
+  'sitemap.xml',
+  'feed.xml',
+  'llms.txt',
+  'llms-full.txt',
 ];
 
 for (const rel of obrigatorios) {

@@ -5,11 +5,104 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#0b4f3a" />
   <meta name="description" content="Movimento Brasil Conhece (MBC): portal cívico aberto para entender Economia, Emendas Parlamentares e o Dia Legislativo Federal com dados oficiais e sem viés." />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <link rel="canonical" href="https://brasilconhece.com.br/" />
+  <link rel="alternate" type="application/rss+xml" title="Movimento Brasil Conhece (MBC) — Artigos e Boletins" href="https://brasilconhece.com.br/feed.xml" />
+  <meta property="og:site_name" content="Movimento Brasil Conhece (MBC)" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Movimento Brasil Conhece (MBC) — Dados Oficiais para o Cidadão" />
+  <meta property="og:description" content="Economia Brasileira (1989–2026*), Radar de Emendas Parlamentares, Votações no Congresso Nacional e Artigos Cidadãos diários — 100% abertos, apartidários e auditáveis." />
+  <meta property="og:url" content="https://brasilconhece.com.br/" />
+  <meta property="og:image" content="https://brasilconhece.com.br/artigos/cards/artigo_2026-12-21_economia_bc_juros/slide_01.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Movimento Brasil Conhece (MBC) — Dados Oficiais para o Cidadão" />
+  <meta name="twitter:description" content="Economia, Emendas Parlamentares e Congresso Nacional em linguagem clara, apartidária e auditável." />
+  <meta name="twitter:image" content="https://brasilconhece.com.br/artigos/cards/artigo_2026-12-21_economia_bc_juros/slide_01.jpg" />
   <title>Movimento Brasil Conhece (MBC) — Dados Oficiais para o Cidadão</title>
   <link rel="icon" type="image/svg+xml" href="assets/icon.svg" />
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="stylesheet" href="mbc-shell.css" />
   <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://brasilconhece.com.br/#organization",
+          "name": "Movimento Brasil Conhece (MBC)",
+          "alternateName": "Brasil Conhece",
+          "url": "https://brasilconhece.com.br/",
+          "email": "contato@brasilconhece.com.br",
+          "logo": "https://brasilconhece.com.br/assets/icon.svg",
+          "sameAs": [
+            "https://www.instagram.com/brasilconhece/",
+            "https://web.facebook.com/profile.php?id=61597716248233",
+            "https://github.com/ReiJr/brasil-economia"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://brasilconhece.com.br/#website",
+          "url": "https://brasilconhece.com.br/",
+          "name": "Movimento Brasil Conhece (MBC)",
+          "inLanguage": "pt-BR",
+          "publisher": { "@id": "https://brasilconhece.com.br/#organization" },
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://brasilconhece.com.br/artigos/index.html?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "Dataset",
+          "name": "Base Cívica Auditada do Movimento Brasil Conhece (Economia, Emendas e Congresso)",
+          "description": "Séries macroeconômicas oficiais do Brasil (1989–2026* — IBGE, BCB, Tesouro Nacional), Radar de Emendas Parlamentares (CGU, Transferegov, PNCP, TCE-SP) e Votações Nominais da Câmara e Senado com hashes SHA-256.",
+          "url": "https://brasilconhece.com.br/sobre/index.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "isAccessibleForFree": true,
+          "inLanguage": "pt-BR",
+          "creator": { "@id": "https://brasilconhece.com.br/#organization" },
+          "distribution": [
+            { "@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://brasilconhece.com.br/api/v1/catalog.json" },
+            { "@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://brasilconhece.com.br/api/v1/economia.json" },
+            { "@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://brasilconhece.com.br/api/v1/emendas.json" },
+            { "@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://brasilconhece.com.br/api/v1/congresso.json" }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "O que é o Movimento Brasil Conhece (MBC)?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "O Movimento Brasil Conhece (MBC) é um portal cívico aberto, apartidário e auditável que reúne em um só lugar a economia brasileira (1989–2026*), o rastreamento de emendas parlamentares, as votações do Congresso Nacional e artigos cidadãos diários baseados em fontes oficiais."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Como consultar quanto minha cidade recebeu em emendas parlamentares?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Na busca global de brasilconhece.com.br ou no Radar de Emendas, digite o nome do seu município ou estado (UF) para ver valores alocados, empenhados e pagos, lacunas objetivas de transparência e minutas prontas de pedido via Lei de Acesso à Informação (LAI)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Os dados do portal Brasil Conhece são oficiais e podem ser consultados por assistentes de IA?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sim. Todos os dados vêm de fontes oficiais (IBGE, Banco Central, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara dos Deputados e Senado Federal) com hash SHA-256, API REST aberta em api/v1/*.json, arquivo llms.txt e servidor MCP somente-leitura em https://api.brasilconhece.com.br/mcp."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
 </head>
 <body>
   <!-- HERO + BUSCA CIDADÃ GLOBAL -->
