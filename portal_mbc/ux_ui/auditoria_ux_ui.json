@@ -1,0 +1,348 @@
+{
+  "gerado_em_utc": "2026-12-22T01:59:53.093Z",
+  "score_ux_ui": 100,
+  "total_checks": 44,
+  "checks_aprovados": 44,
+  "total_achados": 0,
+  "canais_oficiais": {
+    "instagram": "https://www.instagram.com/brasilconhece/",
+    "facebook": "https://web.facebook.com/profile.php?id=61597716248233",
+    "email": "contato@brasilconhece.com.br"
+  },
+  "contraste_wcag": [
+    {
+      "par": "Texto principal (--ink) sobre Fundo (--bg)",
+      "fg": "#102029",
+      "bg": "#f5f7f6",
+      "min": 4.5,
+      "ratio": 15.48,
+      "aprovado": true
+    },
+    {
+      "par": "Texto secundário (--ink-soft) sobre Cartão (--surface)",
+      "fg": "#334752",
+      "bg": "#ffffff",
+      "min": 4.5,
+      "ratio": 9.7,
+      "aprovado": true
+    },
+    {
+      "par": "Texto auxiliar (--muted) sobre Cartão (--surface)",
+      "fg": "#586c77",
+      "bg": "#ffffff",
+      "min": 4.5,
+      "ratio": 5.49,
+      "aprovado": true
+    },
+    {
+      "par": "Texto branco (#ffffff) sobre Primário (--emerald)",
+      "fg": "#ffffff",
+      "bg": "#0b4f3a",
+      "min": 4.5,
+      "ratio": 9.57,
+      "aprovado": true
+    },
+    {
+      "par": "Texto branco (#ffffff) sobre Azul (--blue)",
+      "fg": "#ffffff",
+      "bg": "#15538a",
+      "min": 4.5,
+      "ratio": 7.97,
+      "aprovado": true
+    }
+  ],
+  "paginas": [
+    {
+      "pagina": "index.html",
+      "checks": [
+        {
+          "id": "lang_pt_br",
+          "ok": true,
+          "categoria": "WCAG 3.1.1",
+          "detalhe": "Atributo lang=\"pt-BR\" declarado"
+        },
+        {
+          "id": "viewport_meta",
+          "ok": true,
+          "categoria": "Mobile-First",
+          "detalhe": "Meta viewport responsiva presente"
+        },
+        {
+          "id": "meta_description",
+          "ok": true,
+          "categoria": "SEO & Descoberta",
+          "detalhe": "Meta description informativa presente"
+        },
+        {
+          "id": "h1_unico",
+          "ok": true,
+          "categoria": "WCAG 1.3.1",
+          "detalhe": "Exatamente 1 <h1> na página (encontrado: 1)"
+        },
+        {
+          "id": "landmark_main_id",
+          "ok": true,
+          "categoria": "WCAG 2.4.1",
+          "detalhe": "Landmark <main id=\"conteudo-principal\"> presente para skip-link"
+        },
+        {
+          "id": "landmark_footer",
+          "ok": true,
+          "categoria": "WCAG 1.3.1",
+          "detalhe": "Landmark <footer> presente"
+        },
+        {
+          "id": "search_aria_label",
+          "ok": true,
+          "categoria": "WCAG 4.1.2",
+          "detalhe": "1/1 campo(s) de busca possuem aria-label"
+        },
+        {
+          "id": "links_externos_seguros",
+          "ok": true,
+          "categoria": "Segurança & Confiança",
+          "detalhe": "4/4 links externos usam rel=\"noopener noreferrer\""
+        },
+        {
+          "id": "zero_cdns_trackers",
+          "ok": true,
+          "categoria": "Privacidade & Performance",
+          "detalhe": "Zero CDNs externos e zero pixels/rastreadores"
+        }
+      ],
+      "achados": []
+    },
+    {
+      "pagina": "artigos/index.html",
+      "checks": [
+        {
+          "id": "lang_pt_br",
+          "ok": true,
+          "categoria": "WCAG 3.1.1",
+          "detalhe": "Atributo lang=\"pt-BR\" declarado"
+        },
+        {
+          "id": "viewport_meta",
+          "ok": true,
+          "categoria": "Mobile-First",
+          "detalhe": "Meta viewport responsiva presente"
+        },
+        {
+          "id": "meta_description",
+          "ok": true,
+          "categoria": "SEO & Descoberta",
+          "detalhe": "Meta description informativa presente"
+        },
+        {
+          "id": "h1_unico",
+          "ok": true,
+          "categoria": "WCAG 1.3.1",
+          "detalhe": "Exatamente 1 <h1> na página (encontrado: 1)"
+        },
+        {
+          "id": "landmark_main_id",
+          "ok": true,
+          "categoria": "WCAG 2.4.1",
+          "detalhe": "Landmark <main id=\"conteudo-principal\"> presente para skip-link"
+        },
+        {
+          "id": "landmark_footer",
+          "ok": true,
+          "categoria": "WCAG 1.3.1",
+          "detalhe": "Landmark <footer> presente"
+        },
+        {
+          "id": "search_aria_label",
+          "ok": true,
+          "categoria": "WCAG 4.1.2",
+          "detalhe": "1/1 campo(s) de busca possuem aria-label"
+        },
+        {
+          "id": "links_externos_seguros",
+          "ok": true,
+          "categoria": "Segurança & Confiança",
+          "detalhe": "2/2 links externos usam rel=\"noopener noreferrer\""
+        },
+        {
+          "id": "zero_cdns_trackers",
+          "ok": true,
+          "categoria": "Privacidade & Performance",
+          "detalhe": "Zero CDNs externos e zero pixels/rastreadores"
+        }
+      ],
+      "achados": []
+    },
+    {
+      "pagina": "boletins/index.html",
+      "checks": [
+        {
+          "id": "lang_pt_br",
+          "ok": true,
+          "categoria": "WCAG 3.1.1",
+          "detalhe": "Atributo lang=\"pt-BR\" declarado"
+        },
+        {
+          "id": "viewport_meta",
+          "ok": true,
+          "categoria": "Mobile-First",
+          "detalhe": "Meta viewport responsiva presente"
+        },
+        {
+          "id": "meta_description",
+          "ok": true,
+          "categoria": "SEO & Descoberta",
+          "detalhe": "Meta description informativa presente"
+        },
+        {
+          "id": "h1_unico",
+          "ok": true,
+          "categoria": "WCAG 1.3.1",
+          "detalhe": "Exatamente 1 <h1> na página (encontrado: 1)"
+        },
+        {
+          "id": "landmark_main_id",
+          "ok": true,
+          "categoria": "WCAG 2.4.1",
+          "detalhe": "Landmark <main id=\"conteudo-principal\"> presente para skip-link"
+        },
+        {
+          "id": "landmark_footer",
+          "ok": true,
+          "categoria": "WCAG 1.3.1",
+          "detalhe": "Landmark <footer> presente"
+        },
+        {
+          "id": "search_aria_label",
+          "ok": true,
+          "categoria": "WCAG 4.1.2",
+          "detalhe": "Nenhum campo de busca sem rótulo"
+        },
+        {
+          "id": "links_externos_seguros",
+          "ok": true,
+          "categoria": "Segurança & Confiança",
+          "detalhe": "2/2 links externos usam rel=\"noopener noreferrer\""
+        },
+        {
+          "id": "zero_cdns_trackers",
+          "ok": true,
+          "categoria": "Privacidade & Performance",
+          "detalhe": "Zero CDNs externos e zero pixels/rastreadores"
+        }
+      ],
+      "achados": []
+    },
+    {
+      "pagina": "sobre/index.html",
+      "checks": [
+        {
+          "id": "lang_pt_br",
+          "ok": true,
+          "categoria": "WCAG 3.1.1",
+          "detalhe": "Atributo lang=\"pt-BR\" declarado"
+        },
+        {
+          "id": "viewport_meta",
+          "ok": true,
+          "categoria": "Mobile-First",
+          "detalhe": "Meta viewport responsiva presente"
+        },
+        {
+          "id": "meta_description",
+          "ok": true,
+          "categoria": "SEO & Descoberta",
+          "detalhe": "Meta description informativa presente"
+        },
+        {
+          "id": "h1_unico",
+          "ok": true,
+          "categoria": "WCAG 1.3.1",
+          "detalhe": "Exatamente 1 <h1> na página (encontrado: 1)"
+        },
+        {
+          "id": "landmark_main_id",
+          "ok": true,
+          "categoria": "WCAG 2.4.1",
+          "detalhe": "Landmark <main id=\"conteudo-principal\"> presente para skip-link"
+        },
+        {
+          "id": "landmark_footer",
+          "ok": true,
+          "categoria": "WCAG 1.3.1",
+          "detalhe": "Landmark <footer> presente"
+        },
+        {
+          "id": "search_aria_label",
+          "ok": true,
+          "categoria": "WCAG 4.1.2",
+          "detalhe": "Nenhum campo de busca sem rótulo"
+        },
+        {
+          "id": "links_externos_seguros",
+          "ok": true,
+          "categoria": "Segurança & Confiança",
+          "detalhe": "2/2 links externos usam rel=\"noopener noreferrer\""
+        },
+        {
+          "id": "zero_cdns_trackers",
+          "ok": true,
+          "categoria": "Privacidade & Performance",
+          "detalhe": "Zero CDNs externos e zero pixels/rastreadores"
+        }
+      ],
+      "achados": []
+    }
+  ],
+  "checks_globais": [
+    {
+      "id": "focus_visible",
+      "ok": true,
+      "categoria": "WCAG 2.4.7",
+      "detalhe": "Estilos :focus-visible de alto contraste em styles.css e mbc-shell.css"
+    },
+    {
+      "id": "reduced_motion",
+      "ok": true,
+      "categoria": "WCAG 2.3.3",
+      "detalhe": "Suporte a prefers-reduced-motion em styles.css"
+    },
+    {
+      "id": "skip_link_shell",
+      "ok": true,
+      "categoria": "WCAG 2.4.1",
+      "detalhe": "Skip-link acessível injetado pela barra global (mbc-shell)"
+    },
+    {
+      "id": "mobile_nav_rail",
+      "ok": true,
+      "categoria": "Lei de Fitts / Mobile",
+      "detalhe": "Navegação global mobile em faixa deslizável compacta (sem empilhar 3 linhas)"
+    },
+    {
+      "id": "social_instagram_global",
+      "ok": true,
+      "categoria": "Comunidade & Distribuição",
+      "detalhe": "Link oficial do Instagram (@brasilconhece) presente na barra global e na Home"
+    },
+    {
+      "id": "social_facebook_global",
+      "ok": true,
+      "categoria": "Comunidade & Distribuição",
+      "detalhe": "Link oficial do Facebook (Movimento Brasil Conhece) presente na barra global e na Home"
+    },
+    {
+      "id": "email_institucional_home",
+      "ok": true,
+      "categoria": "Transparência & Contato",
+      "detalhe": "E-mail institucional contato@brasilconhece.com.br visível no portal"
+    },
+    {
+      "id": "contraste_wcag_aa",
+      "ok": true,
+      "categoria": "WCAG 1.4.3",
+      "detalhe": "5/5 pares de cor atingem contraste >= 4.5:1 (WCAG AA)"
+    }
+  ],
+  "achados": [],
+  "parecer_ia": null
+}

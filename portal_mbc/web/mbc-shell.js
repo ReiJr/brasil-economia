@@ -35,6 +35,47 @@
       })
       .join('');
 
+    const socialLinks = `
+      <div class="mbc-bar-social" aria-label="Redes sociais oficiais do MBC">
+        <a
+          class="mbc-social-icon"
+          href="https://www.instagram.com/brasilconhece/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram oficial @brasilconhece"
+          title="Instagram @brasilconhece"
+        >
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+        <a
+          class="mbc-social-icon"
+          href="https://web.facebook.com/profile.php?id=61597716248233"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Página oficial do Movimento Brasil Conhece no Facebook"
+          title="Facebook Movimento Brasil Conhece"
+        >
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+            <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"></path>
+          </svg>
+        </a>
+      </div>
+    `;
+
+    const skipTarget = document.getElementById('conteudo-principal') ? '#conteudo-principal' : 'main';
+    const skipLink = document.createElement('a');
+    skipLink.className = 'mbc-skip-link';
+    skipLink.href = skipTarget === 'main' ? '#conteudo-principal' : skipTarget;
+    skipLink.textContent = 'Pular para o conteúdo principal';
+    if (!document.getElementById('conteudo-principal')) {
+      const firstMain = document.querySelector('main');
+      if (firstMain) firstMain.id = 'conteudo-principal';
+    }
+
     const bar = document.createElement('div');
     bar.id = 'mbc-global-bar';
     bar.className = 'mbc-global-bar';
@@ -45,13 +86,17 @@
           <span class="mbc-bar-mark" aria-hidden="true">MBC</span>
           <span>Movimento Brasil Conhece <small>· Dados Públicos Abertos</small></span>
         </a>
-        <nav class="mbc-bar-nav" aria-label="Pilares do Movimento Brasil Conhece">
-          ${navHtml}
-        </nav>
+        <div class="mbc-bar-right">
+          <nav class="mbc-bar-nav" aria-label="Pilares do Movimento Brasil Conhece">
+            ${navHtml}
+          </nav>
+          ${socialLinks}
+        </div>
       </div>
     `;
 
     document.body.insertBefore(bar, document.body.firstChild);
+    document.body.insertBefore(skipLink, bar);
     document.body.classList.add('mbc-has-shell');
   }
 

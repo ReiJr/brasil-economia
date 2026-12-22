@@ -138,7 +138,10 @@
                 <span class="status-badge status-ativo">${esc(a.trilha_label || a.trilha)}</span>
                 <span style="font-size:0.8rem;color:var(--muted)">${esc(fmtDataBr(a.data))} · ${esc(a.tempo_leitura_min || 3)} min de leitura</span>
               </div>
-              <button type="button" class="btn btn-sm btn-copy-art-wpp" data-id="${esc(a.id)}">Copiar p/ WhatsApp</button>
+              <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+                <button type="button" class="btn btn-sm btn-share-art" data-id="${esc(a.id)}">Compartilhar</button>
+                <button type="button" class="btn btn-sm btn-copy-art-wpp" data-id="${esc(a.id)}">Copiar p/ WhatsApp</button>
+              </div>
             </div>
 
             <h2 style="font-family:var(--font-serif);margin:0 0 6px;font-size:1.45rem">${esc(a.titulo)}</h2>
@@ -167,6 +170,24 @@
         `;
       })
       .join('');
+
+    cont.querySelectorAll('.btn-share-art').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const art = todos.find((x) => x.id === btn.getAttribute('data-id'));
+        if (!art) return;
+        const shareUrl = `${window.location.origin}${window.location.pathname}#${art.id}`;
+        if (navigator.share) {
+          navigator.share({ title: art.titulo, text: art.subtitulo, url: shareUrl }).catch(() => {});
+        } else if (navigator.clipboard) {
+          navigator.clipboard.writeText(shareUrl).then(() => {
+            btn.textContent = 'Link copiado!';
+            setTimeout(() => {
+              btn.textContent = 'Compartilhar';
+            }, 1800);
+          });
+        }
+      });
+    });
 
     cont.querySelectorAll('.btn-copy-art-wpp').forEach((btn) => {
       btn.addEventListener('click', () => {

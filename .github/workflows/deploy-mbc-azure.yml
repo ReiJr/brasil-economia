@@ -95,6 +95,7 @@ jobs:
           node saidas/congresso_web/validar_congresso.js
           node legislativo/testes/rodar_testes.mjs
           node portal_mbc/scripts/validar_portal.mjs
+          node portal_mbc/ux_ui/auditar_ux_ui.mjs
           node portal_mbc/scripts/testar_mcp.mjs
 
       - name: Publicar artefato dist/mbc para os jobs de deploy

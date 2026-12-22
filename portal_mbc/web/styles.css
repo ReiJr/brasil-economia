@@ -752,15 +752,134 @@ a {
 .site-footer {
   background: #0d232d;
   color: #cbe0d8;
-  padding: 32px 0;
+  padding: 36px 0 32px;
   font-size: 0.84rem;
   border-top: 3px solid var(--gold-bright);
 }
 
 .footer-grid {
   display: grid;
-  grid-template-columns: 1.4fr 1fr 1fr;
+  grid-template-columns: 1.35fr 1fr 1fr 1fr;
   gap: 24px;
+}
+
+/* ==========================================================================
+   COMUNIDADE & REDES OFICIAIS (UX/UI · ZERO PIXELS / SVGs INLINE)
+   ========================================================================== */
+.community-banner {
+  margin-top: 22px;
+  background: linear-gradient(135deg, #073829 0%, #0b4f3a 60%, #103c4e 100%);
+  color: #ffffff;
+  border-radius: var(--radius);
+  padding: 24px 26px;
+  border: 1px solid rgba(229, 169, 40, 0.35);
+  box-shadow: var(--shadow-md);
+}
+
+.community-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.community-head h3 {
+  font-family: var(--font-serif);
+  font-size: 1.32rem;
+  margin: 4px 0 4px;
+  color: #ffffff;
+}
+
+.community-head p {
+  margin: 0;
+  color: #cde6db;
+  font-size: 0.9rem;
+  max-width: 64ch;
+}
+
+.social-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.social-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 15px 16px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  text-decoration: none;
+  transition: transform 0.16s ease, background 0.16s ease, border-color 0.16s ease;
+}
+
+.social-card:hover {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: var(--gold-bright);
+  transform: translateY(-2px);
+}
+
+.social-badge-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: rgba(229, 169, 40, 0.18);
+  border: 1px solid rgba(229, 169, 40, 0.45);
+  color: var(--gold-bright);
+  flex-shrink: 0;
+}
+
+.social-card strong {
+  display: block;
+  font-size: 0.94rem;
+  color: #ffffff;
+  margin-bottom: 2px;
+}
+
+.social-card span {
+  display: block;
+  font-size: 0.8rem;
+  color: #cfe4db;
+  line-height: 1.42;
+}
+
+.social-card small {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--gold-bright);
+}
+
+/* ==========================================================================
+   ACESSIBILIDADE WCAG 2.2 AA (FOCO VISÍVEL & REDUCED MOTION)
+   ========================================================================== */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--gold-bright);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 
 .site-footer h4 {
@@ -788,6 +907,13 @@ a {
   color: #ffffff;
 }
 
+.footer-social-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
 .footer-meta {
   margin-top: 22px;
   padding-top: 16px;
@@ -805,6 +931,7 @@ a {
   .pillars-grid,
   .grid-2,
   .grid-3,
+  .social-cards,
   .footer-grid {
     grid-template-columns: 1fr;
   }
