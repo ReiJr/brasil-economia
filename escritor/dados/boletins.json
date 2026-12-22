@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em_utc": "2026-12-22T19:55:30.909Z",
+    "gerado_em_utc": "2026-12-22T20:01:06.365Z",
     "versao_schema": "1.0.0",
     "protocolo": "escritor/PROTOCOLO_ESCRITOR.md",
     "modo_geracao": "sintese_deterministica",
@@ -12,7 +12,7 @@
       "id": "boletim_fiscal_congresso_economia",
       "dossie_id": "dossie_fiscal_congresso_economia",
       "tema": "Economia, Impostos & Orçamento",
-      "publicado_em": "2026-12-22T19:55:30.909Z",
+      "publicado_em": "2026-12-22T20:01:06.365Z",
       "status": "sintese_deterministica",
       "origem_redacao": "sintese_deterministica",
       "titulo": "Pauta fiscal no Congresso, juros reais e orçamento: ligando os 3 pilares",
@@ -78,7 +78,7 @@
           "sistema": "CONGRESSO_MBC_SQLITE",
           "descricao": "Base SQLite auditada do Dia Legislativo Federal (Câmara API v2 e Senado Dados Abertos)",
           "url": "legislativo/dados/processed/congresso.sqlite",
-          "raw_sha256": "8bf5d89e3a69738a852144a036ae53ba31963aeeb386816dfe72e5c238345fda"
+          "raw_sha256": "32a609288627ade0f420fdc3f1e1d01db525e6abd0a0c41c8edd9c5a41feb7f4"
         }
       ]
     },
@@ -86,7 +86,7 @@
       "id": "boletim_cruzamento_votos_emendas",
       "dossie_id": "dossie_cruzamento_votos_emendas",
       "tema": "Transparência Parlamentar & Rastreabilidade",
-      "publicado_em": "2026-12-22T19:55:30.909Z",
+      "publicado_em": "2026-12-22T20:01:06.365Z",
       "status": "sintese_deterministica",
       "origem_redacao": "sintese_deterministica",
       "titulo": "Votos nominais e emendas no mesmo cadastro: o que os dados abertos mostram",
@@ -151,7 +151,7 @@
           "sistema": "CONGRESSO_MBC_SQLITE",
           "descricao": "Base SQLite auditada do Dia Legislativo Federal (Câmara API v2 e Senado Dados Abertos)",
           "url": "legislativo/dados/processed/congresso.sqlite",
-          "raw_sha256": "8bf5d89e3a69738a852144a036ae53ba31963aeeb386816dfe72e5c238345fda"
+          "raw_sha256": "32a609288627ade0f420fdc3f1e1d01db525e6abd0a0c41c8edd9c5a41feb7f4"
         }
       ]
     },
@@ -159,7 +159,7 @@
       "id": "boletim_panorama_mbc",
       "dossie_id": "dossie_panorama_mbc",
       "tema": "Panorama Geral do Brasil (3 Pilares)",
-      "publicado_em": "2026-12-22T19:55:30.909Z",
+      "publicado_em": "2026-12-22T20:01:06.365Z",
       "status": "sintese_deterministica",
       "origem_redacao": "sintese_deterministica",
       "titulo": "Panorama Brasil Conhece: o retrato auditado dos 3 pilares em 2 minutos",
@@ -224,7 +224,7 @@
           "sistema": "CONGRESSO_MBC_SQLITE",
           "descricao": "Base SQLite auditada do Dia Legislativo Federal (Câmara API v2 e Senado Dados Abertos)",
           "url": "legislativo/dados/processed/congresso.sqlite",
-          "raw_sha256": "8bf5d89e3a69738a852144a036ae53ba31963aeeb386816dfe72e5c238345fda"
+          "raw_sha256": "32a609288627ade0f420fdc3f1e1d01db525e6abd0a0c41c8edd9c5a41feb7f4"
         }
       ]
     }
