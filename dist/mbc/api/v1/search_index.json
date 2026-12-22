@@ -1,5 +1,5 @@
 {
-  "gerado_em_utc": "2026-12-21T23:08:06.994Z",
+  "gerado_em_utc": "2026-12-22T01:20:10.680Z",
   "total_itens": 699,
   "itens": [
     {
@@ -15,10 +15,10 @@
       "id": "eco:simulador_2027_2036",
       "tipo": "estudo",
       "pilar": "economia",
-      "titulo": "Simulador Macroeconômico Interativo (2027–2036)",
-      "subtitulo": "Compare cenários fiscais, obras públicas (GND 4), produtividade e câmbio rodando duas escolas rivais (SFC vs. NK) lado a lado.",
+      "titulo": "Simulador Macroeconômico Interativo v5 (2027–2036) & Mini-Quiz",
+      "subtitulo": "Guia em 3 passos, 6 planos explicados, impacto no bolso do cidadão, Arena 2 Lados (SFC vs. NK) e Mini-Quiz interativo apartidário.",
       "url": "economia/index.html?tab=tab-simulador",
-      "keywords": "simulador macroeconomico interativo (2027–2036) compare cenarios fiscais, obras publicas (gnd 4), produtividade e cambio rodando duas escolas rivais (sfc vs. nk) lado a lado. economia simulador brasil"
+      "keywords": "simulador macroeconomico interativo v5 (2027–2036) & mini-quiz guia em 3 passos, 6 planos explicados, impacto no bolso do cidadao, arena 2 lados (sfc vs. nk) e mini-quiz interativo apartidario. economia simulador brasil"
     },
     {
       "id": "eco:estudo_05",

@@ -14,6 +14,7 @@ const PATHS = {
   congressoDir: path.join(ROOT, 'saidas', 'congresso_web'),
   boletinsFile: path.join(ROOT, 'escritor', 'dados', 'boletins.json'),
   artigosFile: path.join(ROOT, 'escritor', 'dados', 'artigos_diarios.json'),
+  cardsDir: path.join(ROOT, 'escritor', 'dados', 'cards'),
   portalWebDir: path.join(ROOT, 'portal_mbc', 'web'),
   distDir: path.join(ROOT, 'dist', 'mbc'),
 };
@@ -221,9 +222,9 @@ function construirContratoApi({ sim, radar, cong, boletins, artigos, geradoEm })
     },
     {
       id: 'simulador_2027_2036',
-      titulo: 'Simulador Macroeconômico Interativo (2027–2036)',
+      titulo: 'Simulador Macroeconômico Interativo v5 (2027–2036) & Mini-Quiz',
       aba: 'tab-simulador',
-      resumo: 'Compare cenários fiscais, obras públicas (GND 4), produtividade e câmbio rodando duas escolas rivais (SFC vs. NK) lado a lado.',
+      resumo: 'Guia em 3 passos, 6 planos explicados, impacto no bolso do cidadão, Arena 2 Lados (SFC vs. NK) e Mini-Quiz interativo apartidário.',
       url: 'economia/index.html?tab=tab-simulador',
     },
     {
@@ -978,6 +979,16 @@ export function buildPortalMbc() {
     injetarShellMbc(path.join(congDist, 'index.html'), 'congresso');
   }
 
+  // 5b. Copiar cards editoriais (carrosséis 1080x1350 JPEG) para dist/mbc/artigos/cards/
+  let totalCardsArtigos = 0;
+  if (fs.existsSync(PATHS.cardsDir)) {
+    const cardsDist = path.join(PATHS.distDir, 'artigos', 'cards');
+    copiarDiretorio(PATHS.cardsDir, cardsDist);
+    totalCardsArtigos = fs
+      .readdirSync(PATHS.cardsDir, { withFileTypes: true })
+      .filter((d) => d.isDirectory()).length;
+  }
+
   // 6. Garantir .nojekyll na raiz do build
   fs.writeFileSync(path.join(PATHS.distDir, '.nojekyll'), '', 'utf8');
 
@@ -994,6 +1005,7 @@ export function buildPortalMbc() {
     totalVotacoesCongresso: cong?.data?.resumo?.total_votacoes || 0,
     totalBoletins: contrato.boletins.boletins.length,
     totalArtigosDiarios: contrato.artigos.artigos.length,
+    totalCardsArtigos,
   };
 }
 

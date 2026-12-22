@@ -7,6 +7,7 @@ import { validarBoletim, validarArtigo } from '../validador_editorial.mjs';
 import { gerarBoletins } from '../gerar_boletins.mjs';
 import { gerarArtigoDiario } from '../gerar_artigo_diario.mjs';
 import { buscarMarcoCivico } from '../calendario_civico_br.mjs';
+import { montarLegendas, validarLegendaSocial } from '../social/publicar_redes_sociais.mjs';
 
 async function run() {
   const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'mbc-escritor-test-'));
@@ -87,7 +88,19 @@ async function run() {
     assert.ok(checkFin.erros.some((e) => e.includes('recomendacao_ativo_irregular')));
     console.log('PASS : Gate editorial de artigos bloqueia recomendação financeira irregular');
 
-    console.log('\nTotal de testes do módulo escritor/ aprovados: 9/9');
+    // Teste 10: Publicador social gera legendas válidas (FB + IG) e bloqueia conteúdo irregular
+    const pacoteSocial = montarLegendas(seedRes.gerados[0]);
+    assert.equal(pacoteSocial.slidesUrls.length, 4, 'Carrossel deve ter exatamente 4 slides');
+    assert.equal(validarLegendaSocial(pacoteSocial.legendaFacebook, 'facebook').aprovado, true);
+    assert.equal(validarLegendaSocial(pacoteSocial.legendaInstagram, 'instagram').aprovado, true);
+    assert.equal(
+      validarLegendaSocial(`${pacoteSocial.legendaInstagram} Compre ações de XYZ com retorno garantido!`, 'instagram').aprovado,
+      false,
+      'Gate social deve rejeitar recomendação financeira irregular'
+    );
+    console.log('PASS : Publicador social gera legendas FB/IG válidas e aplica Gate Editorial');
+
+    console.log('\nTotal de testes do módulo escritor/ aprovados: 10/10');
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true });
   }

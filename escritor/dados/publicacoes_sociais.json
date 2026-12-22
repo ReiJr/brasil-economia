@@ -1,0 +1,9 @@
+{
+  "meta": {
+    "atualizado_em_utc": "2026-12-22T01:20:00Z",
+    "versao_schema": "1.0.0",
+    "descricao": "Registro auditável e idempotente de publicações do MBC no Facebook e Instagram.",
+    "total_publicacoes": 0
+  },
+  "publicacoes": []
+}

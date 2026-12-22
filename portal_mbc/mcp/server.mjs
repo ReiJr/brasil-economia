@@ -104,7 +104,7 @@ const TOOLS = [
   {
     name: 'mbc_consultar_economia',
     description:
-      'Consulta séries macroeconômicas oficiais do Brasil (1989–2026*: PIB, IPCA, Selic, juro real, DBGG, primário RTN, FBKF, indústria e desocupação) e catálogo dos 6 estudos auditados.',
+      'Consulta séries macroeconômicas oficiais do Brasil (1989–2026*: PIB, IPCA, Selic, juro real, DBGG, primário RTN, FBKF, indústria e desocupação) e catálogo dos 7 estudos auditados.',
     inputSchema: {
       type: 'object',
       properties: {
