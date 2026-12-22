@@ -17,13 +17,13 @@
     if (document.getElementById('mbc-global-bar')) return;
 
     const links = [
-      { id: 'inicio', label: 'Início', href: urlPara('index.html') },
-      { id: 'economia', label: 'Economia', href: urlPara('economia/index.html') },
-      { id: 'emendas', label: 'Emendas', href: urlPara('emendas/index.html') },
-      { id: 'congresso', label: 'Congresso', href: urlPara('congresso/index.html') },
-      { id: 'artigos', label: 'Artigos', href: urlPara('artigos/index.html') },
-      { id: 'boletins', label: 'Boletins', href: urlPara('boletins/index.html') },
-      { id: 'sobre', label: 'Protocolo & API', href: urlPara('sobre/index.html') },
+      { id: 'inicio', label: 'Início', desc: 'Busca global e resumo', href: urlPara('index.html') },
+      { id: 'economia', label: 'Economia', desc: 'Dados 1989–2026 & Simulador', href: urlPara('economia/index.html') },
+      { id: 'emendas', label: 'Emendas', desc: 'Radar por cidade e LAI', href: urlPara('emendas/index.html') },
+      { id: 'congresso', label: 'Congresso', desc: 'Pauta e votos nominais', href: urlPara('congresso/index.html') },
+      { id: 'artigos', label: 'Artigos', desc: 'Leitura cidadã diária', href: urlPara('artigos/index.html') },
+      { id: 'boletins', label: 'Boletins', desc: 'Os 3 pilares conectados', href: urlPara('boletins/index.html') },
+      { id: 'sobre', label: 'Protocolo & API', desc: 'Fontes, LGPD e MCP', href: urlPara('sobre/index.html') },
     ];
 
     const navHtml = links
@@ -32,6 +32,14 @@
         const aria = l.id === activeModule ? ' aria-current="page"' : '';
         const badge = l.soon ? '<span class="mbc-bar-pill-soon">Em breve</span>' : '';
         return `<a class="${cls}" href="${l.href}"${aria}>${l.label}${badge}</a>`;
+      })
+      .join('');
+
+    const drawerLinksHtml = links
+      .map((l) => {
+        const cls = l.id === activeModule ? 'mbc-drawer-item active' : 'mbc-drawer-item';
+        const aria = l.id === activeModule ? ' aria-current="page"' : '';
+        return `<a class="${cls}" href="${l.href}"${aria}><strong>${l.label}</strong><span>${l.desc}</span></a>`;
       })
       .join('');
 
@@ -82,15 +90,53 @@
     bar.setAttribute('role', 'banner');
     bar.innerHTML = `
       <div class="mbc-global-bar-inner">
-        <a class="mbc-bar-brand" href="${urlPara('index.html')}" title="Voltar ao Portal Movimento Brasil Conhece">
-          <span class="mbc-bar-mark" aria-hidden="true">MBC</span>
-          <span>Movimento Brasil Conhece <small>· Dados Públicos Abertos</small></span>
-        </a>
+        <div class="mbc-bar-top-row">
+          <a class="mbc-bar-brand" href="${urlPara('index.html')}" title="Voltar ao Portal Movimento Brasil Conhece">
+            <span class="mbc-bar-mark" aria-hidden="true">MBC</span>
+            <span class="mbc-bar-brand-text"><span class="mbc-brand-full">Movimento </span>Brasil Conhece <small>· Dados Públicos Abertos</small></span>
+          </a>
+          <div class="mbc-bar-mobile-actions">
+            ${socialLinks}
+            <button
+              type="button"
+              id="mbc-mobile-menu-btn"
+              class="mbc-mobile-menu-btn"
+              aria-expanded="false"
+              aria-controls="mbc-mobile-drawer"
+              aria-label="Abrir menu completo do portal"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+              </svg>
+              <span>Menu</span>
+            </button>
+          </div>
+        </div>
         <div class="mbc-bar-right">
           <nav class="mbc-bar-nav" aria-label="Pilares do Movimento Brasil Conhece">
             ${navHtml}
           </nav>
-          ${socialLinks}
+          <div class="mbc-desktop-social">
+            ${socialLinks}
+          </div>
+        </div>
+      </div>
+      <div id="mbc-mobile-drawer" class="mbc-mobile-drawer" hidden>
+        <div class="mbc-mobile-drawer-inner">
+          <div class="mbc-drawer-head">
+            <span>Navegar pelo Portal MBC</span>
+            <button type="button" id="mbc-mobile-drawer-close" class="mbc-drawer-close" aria-label="Fechar menu">✕</button>
+          </div>
+          <div class="mbc-drawer-grid">
+            ${drawerLinksHtml}
+          </div>
+          <div class="mbc-drawer-footer">
+            <a href="https://www.instagram.com/brasilconhece/" target="_blank" rel="noopener noreferrer">Instagram @brasilconhece</a>
+            <a href="https://web.facebook.com/profile.php?id=61597716248233" target="_blank" rel="noopener noreferrer">Facebook MBC</a>
+            <a href="mailto:contato@brasilconhece.com.br">contato@brasilconhece.com.br</a>
+          </div>
         </div>
       </div>
     `;
@@ -98,6 +144,54 @@
     document.body.insertBefore(bar, document.body.firstChild);
     document.body.insertBefore(skipLink, bar);
     document.body.classList.add('mbc-has-shell');
+
+    // Sincronizar altura exata da barra global para sidebars/topbars dos módulos
+    const atualizarAlturaBarra = () => {
+      const inner = bar.querySelector('.mbc-global-bar-inner');
+      if (inner) {
+        const h = Math.ceil(inner.getBoundingClientRect().height);
+        if (h > 30) document.documentElement.style.setProperty('--mbc-bar-h', `${h}px`);
+      }
+    };
+    atualizarAlturaBarra();
+    window.addEventListener('resize', atualizarAlturaBarra, { passive: true });
+
+    // Garantir que o item ativo fique visível na faixa horizontal mobile
+    const activeLink = bar.querySelector('.mbc-bar-nav .mbc-bar-link.active');
+    if (activeLink && typeof activeLink.scrollIntoView === 'function') {
+      try {
+        activeLink.scrollIntoView({ inline: 'center', block: 'nearest' });
+      } catch (_) {}
+    }
+
+    // Controle acessível do menu gaveta mobile
+    const menuBtn = bar.querySelector('#mbc-mobile-menu-btn');
+    const drawer = bar.querySelector('#mbc-mobile-drawer');
+    const closeBtn = bar.querySelector('#mbc-mobile-drawer-close');
+
+    function setMenuAberto(aberto) {
+      if (!menuBtn || !drawer) return;
+      drawer.hidden = !aberto;
+      menuBtn.setAttribute('aria-expanded', aberto ? 'true' : 'false');
+      menuBtn.classList.toggle('is-open', aberto);
+    }
+
+    menuBtn?.addEventListener('click', (ev) => {
+      ev.stopPropagation();
+      setMenuAberto(drawer.hidden);
+    });
+    closeBtn?.addEventListener('click', () => setMenuAberto(false));
+    document.addEventListener('click', (ev) => {
+      if (drawer && !drawer.hidden && !bar.contains(ev.target)) {
+        setMenuAberto(false);
+      }
+    });
+    document.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Escape' && drawer && !drawer.hidden) {
+        setMenuAberto(false);
+        menuBtn?.focus();
+      }
+    });
   }
 
   function disparar(el, tipo) {

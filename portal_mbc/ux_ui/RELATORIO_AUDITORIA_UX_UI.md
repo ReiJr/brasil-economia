@@ -1,6 +1,6 @@
 # Relatório de Auditoria UX/UI & Acessibilidade — Portal MBC
 
-- **Gerado em (UTC):** `2026-12-22T05:29:58.184Z`
+- **Gerado em (UTC):** `2026-12-22T05:57:07.003Z`
 - **Score UX/UI Determinístico:** **100/100** (46/46 critérios aprovados)
 - **Achados abertos:** 0
 
@@ -19,7 +19,7 @@
 - ✅ **[WCAG 2.4.7]** Estilos :focus-visible de alto contraste em styles.css e mbc-shell.css
 - ✅ **[WCAG 2.3.3]** Suporte a prefers-reduced-motion em styles.css
 - ✅ **[WCAG 2.4.1]** Skip-link acessível injetado pela barra global (mbc-shell)
-- ✅ **[Lei de Fitts / Mobile]** Navegação global mobile em faixa deslizável compacta (sem empilhar 3 linhas)
+- ✅ **[Lei de Fitts / Mobile]** Navegação mobile em 2 faixas (100% largura) + menu gaveta completo sem cortar links
 - ✅ **[Comunidade & Distribuição]** Link oficial do Instagram (@brasilconhece) presente na barra global e na Home
 - ✅ **[Comunidade & Distribuição]** Link oficial do Facebook (Movimento Brasil Conhece) presente na barra global e na Home
 - ✅ **[Transparência & Contato]** E-mail institucional contato@brasilconhece.com.br visível no portal

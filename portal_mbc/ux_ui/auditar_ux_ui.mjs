@@ -156,7 +156,13 @@ export function auditarPortalUxUi() {
   addGlobal('focus_visible', /:focus-visible\b/.test(stylesCss) && /:focus-visible\b/.test(shellCss), 'WCAG 2.4.7', 'Estilos :focus-visible de alto contraste em styles.css e mbc-shell.css', 'P0');
   addGlobal('reduced_motion', /prefers-reduced-motion:\s*reduce/.test(stylesCss), 'WCAG 2.3.3', 'Suporte a prefers-reduced-motion em styles.css', 'P1');
   addGlobal('skip_link_shell', /mbc-skip-link/.test(shellJs) && /mbc-skip-link/.test(shellCss), 'WCAG 2.4.1', 'Skip-link acessível injetado pela barra global (mbc-shell)', 'P1');
-  addGlobal('mobile_nav_rail', /overflow-x:\s*auto/.test(shellCss), 'Lei de Fitts / Mobile', 'Navegação global mobile em faixa deslizável compacta (sem empilhar 3 linhas)', 'P1');
+  addGlobal(
+    'mobile_nav_rail',
+    /overflow-x:\s*auto/.test(shellCss) && /mbc-mobile-drawer/.test(shellJs) && /mbc-mobile-menu-btn/.test(shellJs),
+    'Lei de Fitts / Mobile',
+    'Navegação mobile em 2 faixas (100% largura) + menu gaveta completo sem cortar links',
+    'P0'
+  );
   addGlobal(
     'social_instagram_global',
     shellJs.includes(CANAIS_OFICIAIS.instagram) && homeHtml.includes(CANAIS_OFICIAIS.instagram),
