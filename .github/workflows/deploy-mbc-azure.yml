@@ -92,15 +92,19 @@ jobs:
           node escritor/testes/rodar_testes.mjs
 
       - name: Login no Azure via OIDC para publicar Reels MP4 no Blob Storage
-        if: github.event_name == 'workflow_dispatch' && inputs.gerar_reels != 'false' && secrets.AZURE_CLIENT_ID != ''
+        if: github.event_name == 'workflow_dispatch' && inputs.gerar_reels != 'false' && env.AZURE_CLIENT_ID != ''
         uses: azure/login@v2
         with:
           client-id: ${{ secrets.AZURE_CLIENT_ID }}
           tenant-id: ${{ secrets.AZURE_TENANT_ID }}
           subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+        env:
+          AZURE_CLIENT_ID: ${{ secrets.AZURE_CLIENT_ID }}
 
       - name: Publicar Reels MP4 no Azure Blob Storage público (container reels)
-        if: github.event_name == 'workflow_dispatch' && inputs.gerar_reels != 'false' && secrets.AZURE_CLIENT_ID != ''
+        if: github.event_name == 'workflow_dispatch' && inputs.gerar_reels != 'false' && env.AZURE_CLIENT_ID != ''
+        env:
+          AZURE_CLIENT_ID: ${{ secrets.AZURE_CLIENT_ID }}
         run: |
           if ls escritor/dados/reels/*.mp4 1> /dev/null 2>&1; then
             STORAGE_KEY=$(az storage account keys list -g "${{ vars.AZURE_RESOURCE_GROUP || 'rg-mbc-prod' }}" -n mbcbrprodvmuizfuh --query "[0].value" -o tsv)
