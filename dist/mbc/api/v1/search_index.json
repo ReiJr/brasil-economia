@@ -1,5 +1,5 @@
 {
-  "gerado_em_utc": "2026-12-23T12:23:11.912Z",
+  "gerado_em_utc": "2026-12-23T18:19:38.414Z",
   "total_itens": 1824,
   "itens": [
     {
@@ -15,10 +15,10 @@
       "id": "eco:simulador_2027_2036",
       "tipo": "estudo",
       "pilar": "economia",
-      "titulo": "Simulador Macroeconômico Interativo v6 (2027–2036) & Teste de Perfil",
-      "subtitulo": "Teste de Perfil (30s) no topo, Lente Econômica visível (Heterodoxa vs. Ortodoxa), 6 KPIs limpos e Gráfico Largo com 4 abas e rótulos diretos.",
+      "titulo": "Simulador Macroeconômico Interativo v6.1 (2027–2036) & Equipe Lula IV",
+      "subtitulo": "Teste de Perfil (30s), Lente Econômica visível (Heterodoxa vs. Ortodoxa), 9 planos (incluindo Agenda Samuel Pessôa e Equipe Plural Lula IV), decomposição de 3 pilares e Monte Carlo.",
       "url": "economia/index.html?tab=tab-simulador",
-      "keywords": "simulador macroeconomico interativo v6 (2027–2036) & teste de perfil teste de perfil (30s) no topo, lente economica visivel (heterodoxa vs. ortodoxa), 6 kpis limpos e grafico largo com 4 abas e rotulos diretos. economia simulador brasil"
+      "keywords": "simulador macroeconomico interativo v6.1 (2027–2036) & equipe lula iv teste de perfil (30s), lente economica visivel (heterodoxa vs. ortodoxa), 9 planos (incluindo agenda samuel pessoa e equipe plural lula iv), decomposicao de 3 pilares e monte carlo. economia simulador brasil"
     },
     {
       "id": "eco:estudo_05",

@@ -1,0 +1,9 @@
+cenario_id,cenario_nome,escola,n_sorteios,dPIB_2030_p50,dPIB_2030_p05,dPIB_2030_p95,dPIB_2036_p50,dPIB_2036_p05,dPIB_2036_p25,dPIB_2036_p75,dPIB_2036_p95,dbgg_2030_p50,dbgg_2036_p50,dbgg_2036_p05,dbgg_2036_p95,juro_2036_p50,juro_2036_p05,juro_2036_p95,dRenda40_2036_p50,dRenda40_2036_p05,dRenda40_2036_p95,prob_dbgg_2036_lt100_pct,prob_pib_2036_gt_L0_pct,prob_gatilho_off_pct,prob_asfixia_2036_pct
+L0_Inercia,L0: Inercia (LC 200 sem reformas),SFC,1000,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,103.52,142.41,135.21,149.69,7.28,6.19,8.29,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+L0_Inercia,L0: Inercia (LC 200 sem reformas),NK,1000,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,110.38,187.72,173.0,202.97,12.05,10.49,13.27,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+L1_Ortodoxa_Pessoa,L1: Agenda Liberal-Ortodoxa Pura (Estilo Samuel Pessoa),SFC,1000,1.15,0.68,1.62,6.9,5.04,5.89,8.02,8.82,94.35,95.23,91.28,99.7,4.46,4.09,4.96,4.64,2.83,7.02,96.3,100.0,44.7,67.8
+L1_Ortodoxa_Pessoa,L1: Agenda Liberal-Ortodoxa Pura (Estilo Samuel Pessoa),NK,1000,2.02,1.54,2.52,9.52,7.61,8.53,10.72,11.67,94.05,85.16,80.53,91.63,2.47,2.2,3.36,7.93,6.14,9.92,100.0,100.0,100.0,0.0
+L2_Ortodoxa_Travada,L2: Teste de Estresse — Ortodoxa Travada no Congresso,SFC,1000,-1.32,-1.44,-1.19,-2.3,-2.55,-2.43,-2.16,-2.02,101.46,130.74,124.75,137.14,6.81,5.76,7.82,-6.05,-6.27,-5.81,0.0,0.0,0.0,100.0
+L2_Ortodoxa_Travada,L2: Teste de Estresse — Ortodoxa Travada no Congresso,NK,1000,-0.9,-1.0,-0.8,-1.59,-1.86,-1.73,-1.44,-1.32,106.12,159.88,147.42,173.08,10.45,8.92,11.96,-5.37,-5.61,-5.13,0.0,0.0,0.0,100.0
+L3_Plural_Lula_IV,L3: Equipe Plural Lula IV em Convergencia,SFC,1000,2.11,1.68,2.52,8.66,6.92,7.7,9.6,10.4,95.09,98.94,95.27,103.67,4.71,4.28,5.28,7.21,5.66,8.85,65.5,100.0,5.5,98.5
+L3_Plural_Lula_IV,L3: Equipe Plural Lula IV em Convergencia,NK,1000,2.46,2.03,2.94,10.11,8.14,9.06,11.22,12.25,96.43,96.21,89.72,104.4,3.9,2.96,5.24,9.02,6.86,11.39,77.3,100.0,57.9,47.8

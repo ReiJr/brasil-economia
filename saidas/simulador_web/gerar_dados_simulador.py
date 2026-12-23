@@ -30,6 +30,7 @@ EST04_RES = ROOT / "estudos" / "04_regimes_fiscais_2016_2036" / "resultados"
 EST05_RES = ROOT / "estudos" / "05_fiscal_vs_juros_brasil_e_mundo" / "resultados"
 EST06_RES = ROOT / "estudos" / "06_produtividade_poupanca_salario_minimo" / "resultados"
 EST07_RES = ROOT / "estudos" / "07_banco_central_1989_2026" / "resultados"
+EST08_RES = ROOT / "estudos" / "08_equipe_economica_lula_iv_2027_2036" / "resultados"
 OUT_DIR = Path(__file__).resolve().parent
 OUT_JS = OUT_DIR / "dados_simulador.js"
 OUT_JSON = OUT_DIR / "dados_simulador_audit.json"
@@ -612,6 +613,24 @@ def build_estudo07_banco_central() -> dict[str, Any]:
     }
 
 
+def build_estudo08_equipe_lula_iv() -> dict[str, Any]:
+    """Carrega os resultados auditados do Estudo 08 (Agenda Samuel Pessôa e Equipe Plural Lula IV 2027–2036)."""
+    def load_rec(fname: str, nd: int = 2) -> list[dict[str, Any]]:
+        df = pd.read_csv(EST08_RES / fname)
+        return [{k: clean_val(v, nd) for k, v in r.items()} for _, r in df.iterrows()]
+
+    meta_json = json.loads((EST08_RES / "resultados_estudo08.json").read_text(encoding="utf-8"))
+    return {
+        "meta": meta_json.get("meta", {}),
+        "baseline_2026": meta_json.get("baseline_2026", {}),
+        "cenarios_def": meta_json.get("cenarios_def", []),
+        "resumo_cenarios": load_rec("estudo08_resumo_cenarios.csv", 2),
+        "trajetorias_2026_2036": load_rec("estudo08_trajetorias_2026_2036.csv", 2),
+        "decomposicao_pilares": load_rec("estudo08_decomposicao_pilares_pessoa.csv", 2),
+        "sensibilidade_mc": load_rec("estudo08_sensibilidade_mc.csv", 2),
+    }
+
+
 def main() -> None:
     payload = {
         "meta": {
@@ -630,6 +649,7 @@ def main() -> None:
         "estudo05": build_estudo05_fiscal_vs_juros(),
         "estudo06": build_estudo06_prod_poup_sm(),
         "estudo07": build_estudo07_banco_central(),
+        "estudo08": build_estudo08_equipe_lula_iv(),
         "aba3": build_aba3_internacional_e_austeridade(),
         "aba4": build_aba4_decada_tetos(),
     }
@@ -641,7 +661,7 @@ def main() -> None:
 
     js_content = (
         "// ARQUIVO GERADO AUTOMATICAMENTE POR gerar_dados_simulador.py\n"
-        "// Fonte exclusiva: dados/processed/ e resultados auditados dos Estudos 01–04.\n"
+        "// Fonte exclusiva: dados/processed/ e resultados auditados dos Estudos 01–08.\n"
         "// NÃO EDITE MANUALMENTE.\n"
         "(function (root) {\n"
         "  const DATA = " + json_str + ";\n"
@@ -665,6 +685,7 @@ def main() -> None:
     print(f"  - Estudo 05 (Fiscal vs Juros): {len(payload_clean['estudo05']['paises_2000_2024'])} países, {len(payload_clean['estudo05']['decomposicao_residuo'])} decomposições, {len(payload_clean['estudo05']['lp_bumerangue'])} pts LP")
     print(f"  - Estudo 06 (Prod/Poup/SM): {len(payload_clean['estudo06']['growth_accounting'])} GA, {len(payload_clean['estudo06']['shift_share'])} SS, {len(payload_clean['estudo06']['sim_5regras_sm'])} regras SM")
     print(f"  - Estudo 07 (Banco Central 1989–2026): {len(payload_clean['estudo07']['metas_anuais'])} anos metas, {len(payload_clean['estudo07']['taylor_trimestral'])} tri Taylor, {len(payload_clean['estudo07']['sim_4modelos_2036'])} cenários BC")
+    print(f"  - Estudo 08 (Equipe Lula IV 2027–2036): {len(payload_clean['estudo08']['cenarios_def'])} cenários, {len(payload_clean['estudo08']['trajetorias_2026_2036'])} pts trajetória, {len(payload_clean['estudo08']['decomposicao_pilares'])} decomposições, {len(payload_clean['estudo08']['sensibilidade_mc'])} linhas MC")
 
 
 if __name__ == "__main__":

@@ -359,7 +359,7 @@ function construirContratoApi({ sim, radar, cong, boletins, artigos, geradoEm, d
         status: 'ativo',
         rota_web: 'economia/index.html',
         endpoint_api: 'api/v1/economia.json',
-        resumo: `Séries oficiais desde 1989, 7 estudos auditados (incluindo Banco Central 1989–2026), Simulador Interativo (2027–2036) comparando escolas rivais e Glossário com ${sim.glossario.length} termos.`,
+        resumo: `Séries oficiais desde 1989, ${Math.max(estudosEconomia.length, descobertaEco?.pastas_estudos?.length || 0)} estudos auditados (incluindo Banco Central 1989–2026 e Equipe Econômica Lula IV), Simulador Interativo v6.1 (2027–2036) comparando escolas rivais e Glossário com ${sim.glossario.length} termos.`,
       },
       {
         id: 'emendas',

@@ -42,6 +42,7 @@ assert(D.aba1 && Array.isArray(D.aba1.serie_anual) && D.aba1.serie_anual.length 
 assert(D.estudo05 && Array.isArray(D.estudo05.regimes_brasil) && D.estudo05.regimes_brasil.length >= 4, "Estudo 05 embarcado (Fiscal vs. Juros)");
 assert(D.estudo06 && typeof D.estudo06 === "object", "Estudo 06 embarcado (Produtividade, Poupança e Salário Mínimo)");
 assert(D.estudo07 && Array.isArray(D.estudo07.metas_anuais) && D.estudo07.metas_anuais.length >= 26 && Array.isArray(D.estudo07.taylor_trimestral) && D.estudo07.taylor_trimestral.length >= 95 && Array.isArray(D.estudo07.sim_4modelos_2036) && D.estudo07.sim_4modelos_2036.length === 8, "Estudo 07 embarcado (Banco Central 1989–2026, Regra de Taylor e 4 Modelos BC)");
+assert(D.estudo08 && Array.isArray(D.estudo08.cenarios_def) && D.estudo08.cenarios_def.length === 4 && Array.isArray(D.estudo08.decomposicao_pilares) && D.estudo08.decomposicao_pilares.length >= 24 && Array.isArray(D.estudo08.sensibilidade_mc) && D.estudo08.sensibilidade_mc.length === 8, "Estudo 08 embarcado (Equipe Econômica Lula IV 2027–2036, Decomposição e Monte Carlo)");
 
 // 4. Checar integridade de IDs DOM referenciados em app.js
 const htmlIds = new Set([...html.matchAll(/\bid="([^"]+)"/g)].map((m) => m[1]));
@@ -68,12 +69,17 @@ assert(
   htmlIds.has("sim-lens-bar") && htmlIds.has("sim-profile-banner") && htmlIds.has("sim-verdict-strip") && htmlIds.has("chart-sim-main") && htmlIds.has("sim-chart-tabs"),
   "Componentes v6 da Aba 2 presentes (Lente Visível, Banner de Perfil, Veredito Acima da Dobra e Gráfico Largo com 4 Abas)"
 );
+assert(
+  htmlIds.has("sim-lula4-xray") && htmlIds.has("chart-e08-pilares") && htmlIds.has("e08-horizons-grid") && htmlIds.has("e08-mc-table-body"),
+  "Componentes v6.1 do Estudo 08 presentes (Raio-X Equipe Lula IV, Decomposição 3 Pilares, Horizontes e Monte Carlo)"
+);
 
-// 8. Testes unitários do motor matemático (6 presets — correções v6 de custeio e inflação)
+// 8. Testes unitários do motor matemático (9 presets — 6 clássicos + 3 Equipe Lula IV)
 const engine = require(appPath);
+assert(engine.PRESETS.length === 9, `PRESETS contém exatamente ${engine.PRESETS.length} cenários (6 clássicos + 3 Lula IV)`);
 const baseData = D.baseline_simulador;
 const presetsMap = {};
-console.log("\n--- Verificação dos 6 Presets (v6 · 2036) ---");
+console.log("\n--- Verificação dos 9 Presets (v6.1 · 2036) ---");
 for (const pr of engine.PRESETS) {
   const res = engine.simulateScenario(pr.inputs, null, baseData);
   presetsMap[pr.id] = res;
@@ -92,6 +98,13 @@ assert(rDesenv.SFC.final.custeio >= 0.55 && !rDesenv.SFC.asfixiaReal && !rDesenv
 assert(rDesenv.NK.final.pi > rDesenv.SFC.final.pi + 0.8, `Preset 5 (Desenvolvimentista): inflação NK (${rDesenv.NK.final.pi}%) > SFC (${rDesenv.SFC.final.pi}%) refletindo divergência real`);
 assert(rAsfixia.SFC.final.custeio <= 0.36 && rAsfixia.SFC.asfixiaReal && rAsfixia.NK.asfixiaReal, "Preset 3 (EC 143 Asfixia 40%): custeio <= 0,36% PIB e asfixiaReal === true");
 assert(!rPacto.SFC.asfixiaReal && !rPacto.NK.asfixiaReal && rPacto.SFC.dPIB_vs_base_pct > 8 && rPacto.NK.dPIB_vs_base_pct > 8, "Preset 6 (Pacto Híbrido): convergência positiva robusta sem asfixia final");
+
+const rL1 = presetsMap.lula4_ortodoxa;
+const rL2 = presetsMap.lula4_travada;
+const rL3 = presetsMap.lula4_plural;
+assert(rL1 && !rL1.SFC.asfixiaReal && !rL1.NK.asfixiaReal && rL1.SFC.anoDesligouGatilho === 2033 && rL1.NK.anoDesligouGatilho === 2031 && rL1.SFC.dPIB_vs_base_pct > 7 && rL1.NK.dPIB_vs_base_pct > 10, "Preset 7 (L1 Agenda Samuel Pessôa): desliga gatilho (2033/2031), PIB +7,6%/+10,3% e sem asfixia final");
+assert(rL2 && rL2.SFC.asfixiaReal && rL2.NK.asfixiaReal && rL2.SFC.dPIB_vs_base_pct < -2 && rL2.NK.dPIB_vs_base_pct < -1, "Preset 8 (L2 Ortodoxa Travada): perda de PIB e asfixiaReal === true em ambas as escolas");
+assert(rL3 && rL3.SFC.dPIB_vs_base_pct > 9 && rL3.NK.dPIB_vs_base_pct > 10.5 && rL3.SFC.dRenda40_vs_base_pct > 7.5 && rL3.NK.dRenda40_vs_base_pct > 9.5, "Preset 9 (L3 Equipe Plural Lula IV): maior ganho de PIB (+9,2%/+10,9%) e Renda 40% (+7,7%/+10,0%)");
 
 if (failures > 0) {
   console.error(`\nTotal de falhas: ${failures}`);

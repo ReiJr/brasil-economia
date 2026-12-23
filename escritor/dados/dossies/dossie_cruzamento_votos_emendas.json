@@ -1,17 +1,17 @@
 {
   "dossie_id": "dossie_cruzamento_votos_emendas",
   "tema": "Transparência Parlamentar & Rastreabilidade",
-  "gerado_em_utc": "2026-12-23T04:43:31.633Z",
+  "gerado_em_utc": "2026-12-23T18:19:38.259Z",
   "pilares_conectados": [
     "congresso",
     "emendas",
     "economia"
   ],
   "fatos_cruzamento": {
-    "total_parlamentares_congresso": 596,
-    "total_vinculados_radar_emendas": 200,
-    "total_com_emendas_ativas": 142,
-    "total_com_votos_e_emendas": 103,
+    "total_parlamentares_congresso": 656,
+    "total_vinculados_radar_emendas": 644,
+    "total_com_emendas_ativas": 473,
+    "total_com_votos_e_emendas": 472,
     "amostra_cobertura_ufs": [
       {
         "uf": "SP",
@@ -46,17 +46,17 @@
     ]
   },
   "fatos_lacunas": {
-    "legislativo_total": 22,
+    "legislativo_total": 143,
     "legislativo_por_tipo": [
-      {
-        "tipo_lacuna": "SEM_ESTIMATIVA_IMPACTO_FISCAL",
-        "severidade": "atencao",
-        "total": 13
-      },
       {
         "tipo_lacuna": "VOTACAO_SIMBOLICA_SEM_REGISTRO_NOMINAL",
         "severidade": "atencao",
-        "total": 9
+        "total": 96
+      },
+      {
+        "tipo_lacuna": "SEM_ESTIMATIVA_IMPACTO_FISCAL",
+        "severidade": "atencao",
+        "total": 47
       }
     ],
     "emendas_total": 3668,
@@ -92,7 +92,7 @@
         "total": 62
       }
     ],
-    "minutas_lai_totais": 2413
+    "minutas_lai_totais": 2416
   },
   "fatos_economia": {
     "gnd4_2026_pct": 0.55,
@@ -104,7 +104,7 @@
       "sistema": "BRASIL_ECONOMIA_AUDIT",
       "descricao": "Séries oficiais IBGE, BCB SGS, Tesouro RTN, BIS, FMI, WDI e PWT 11.0 (1989–2026*)",
       "url": "saidas/simulador_web/dados_simulador_audit.json",
-      "raw_sha256": "af78645880ce6ac1b3cdd06bc5b31787421fafccf5e570a36fe49d466634f9d7"
+      "raw_sha256": "3f7c452420586922710dde1dd62b855d10fe50b0e6342b4c21f7d490604afeda"
     },
     {
       "sistema": "RADAR_EMENDAS_SQLITE",
@@ -116,7 +116,7 @@
       "sistema": "CONGRESSO_MBC_SQLITE",
       "descricao": "Base SQLite auditada do Dia Legislativo Federal (Câmara API v2 e Senado Dados Abertos)",
       "url": "legislativo/dados/processed/congresso.sqlite",
-      "raw_sha256": "ad4c4d4d699fd9b44609dfe436063039a4ccb4cf12dbcbdcb78c83a3db409937"
+      "raw_sha256": "5dc3bbd51aa9b2ce7be2554035d11ac8e0e773f1087c5e5e234021b3a7637e79"
     }
   ]
 }

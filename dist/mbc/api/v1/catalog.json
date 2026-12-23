@@ -2,7 +2,7 @@
   "nome": "Movimento Brasil Conhece (MBC)",
   "sigla": "MBC",
   "versao_api": "1.0.0",
-  "gerado_em_utc": "2026-12-23T12:23:11.912Z",
+  "gerado_em_utc": "2026-12-23T18:19:38.414Z",
   "missao": "Facilitar o acesso do povo brasileiro a dados oficiais sobre Economia, Emendas Parlamentares e o Dia Legislativo Federal — com linguagem clara, rigor científico, apartidarismo e proveniência auditável.",
   "protocolos": {
     "metodologico": "PROTOCOLO_METODOLOGICO.md",
@@ -28,7 +28,7 @@
       "status": "ativo",
       "rota_web": "economia/index.html",
       "endpoint_api": "api/v1/economia.json",
-      "resumo": "Séries oficiais desde 1989, 7 estudos auditados (incluindo Banco Central 1989–2026), Simulador Interativo (2027–2036) comparando escolas rivais e Glossário com 46 termos."
+      "resumo": "Séries oficiais desde 1989, 8 estudos auditados (incluindo Banco Central 1989–2026 e Equipe Econômica Lula IV), Simulador Interativo v6.1 (2027–2036) comparando escolas rivais e Glossário com 46 termos."
     },
     {
       "id": "emendas",

@@ -36,6 +36,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const ROOT = path.resolve(__dirname, '..');
 const OUT_FILE = path.join(ROOT, 'escritor', 'dados', 'artigos_diarios.json');
+const PAUTAS_FILE = path.join(ROOT, 'escritor', 'dados', 'pautas_agendadas.json');
 const PROMPT_PATH = path.join(ROOT, 'escritor', 'agentes', '04_agente_produtor_multimidia.md');
 
 const NOTA_EDITORIAL_PADRAO =
@@ -1013,6 +1014,17 @@ function extrairContextoFactual() {
   };
 }
 
+function buscarPautaAgendada(dataIso) {
+  if (!fs.existsSync(PAUTAS_FILE)) return null;
+  try {
+    const parsed = JSON.parse(fs.readFileSync(PAUTAS_FILE, 'utf8'));
+    const pauta = (parsed.pautas || []).find((p) => p.data === dataIso);
+    return pauta || null;
+  } catch {
+    return null;
+  }
+}
+
 function carregarAcervo(outFile) {
   if (!fs.existsSync(outFile)) {
     return { meta: {}, artigos: [] };
@@ -1060,6 +1072,37 @@ export async function gerarArtigoDiario({
 
   const gerados = [];
   for (const item of fila) {
+    const pautaAgendada = !seedInicial && !trilhaForcada ? buscarPautaAgendada(item.data) : null;
+    if (pautaAgendada) {
+      const escolhido = {
+        ...pautaAgendada,
+        data: item.data,
+        versao_schema: pautaAgendada.versao_schema || '2.0.0',
+        midia: pautaAgendada.midia || montarMidiaUrls(pautaAgendada.id),
+        links_mbc:
+          Array.isArray(pautaAgendada.links_mbc) && pautaAgendada.links_mbc.length
+            ? pautaAgendada.links_mbc
+            : (pautaAgendada.acoes_no_portal || []).map((a) => ({ label: a.titulo, href: a.href })),
+        nota_editorial: pautaAgendada.nota_editorial || NOTA_EDITORIAL_PADRAO,
+        fontes_oficiais:
+          Array.isArray(pautaAgendada.fontes_oficiais) && pautaAgendada.fontes_oficiais.length
+            ? pautaAgendada.fontes_oficiais
+            : contexto.fontes,
+      };
+      const checkPauta = validarArtigo(escolhido);
+      if (!checkPauta.valido) {
+        throw new Error(`Pauta agendada ${escolhido.id} reprovada no Gate Editorial: ${checkPauta.erros.join('; ')}`);
+      }
+      if (forcar) {
+        for (const [oldId, oldArt] of porId.entries()) {
+          if (oldArt.data === item.data && oldId !== escolhido.id) porId.delete(oldId);
+        }
+      }
+      porId.set(escolhido.id, escolhido);
+      gerados.push(escolhido);
+      continue;
+    }
+
     const base = construirArtigoDeterministico({
       dataIso: item.data,
       trilha: item.trilha,

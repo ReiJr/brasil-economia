@@ -92,6 +92,42 @@
       risco: "É o plano mais exigente em governança política: precisa de aprovação no Congresso, boa gestão de obras públicas e persistência por 10 anos seguidos.",
       inputs: { aperto: 100, gnd4: 1.25, ptf: 0.85, spread: -6.0, cambio: 5 },
     },
+    {
+      id: "lula4_ortodoxa",
+      grupo: "lula4",
+      nome: "7. Agenda Liberal-Ortodoxa (Estilo Samuel Pessôa)",
+      desc: "Entrega fiscal plena + Reforma Tributária/PTF (+0,70 p.p.) + queda de spread (-4,5 p.p.), mantendo obras em 0,60% (PPPs).",
+      corrente: "Lula IV · Liberal-Ortodoxa (SPE)",
+      correnteBadge: "badge-amber",
+      naPratica: "Entrega 100% do ajuste de renúncias e revisão de obrigatórias, mantém GND 4 enxuto em 0,60% PIB (delegando infraestrutura a concessões/PPPs), acelera produtividade (+0,70 p.p./ano com CBS/abertura) e reduz spread em -4,5 p.p. com câmbio livre.",
+      aposta: "Derruba a dívida e o juro neutro r* rapidamente (desligando o gatilho da EC 143 em 2031–2033) para que produtividade e crédito barato puxem o PIB e a renda sem depender de expansão fiscal.",
+      risco: "Na visão Heterodoxa (SFC), gera leve freada inicial em 2027–2028 (-0,07% PIB em 2027) e depende integralmente de aprovar reformas microeconômicas e de crédito no Congresso.",
+      inputs: { aperto: 100, gnd4: 0.60, ptf: 0.70, spread: -4.5, cambio: 0 },
+    },
+    {
+      id: "lula4_travada",
+      grupo: "lula4",
+      nome: "8. Ortodoxa Travada no Congresso (Só Aperto)",
+      desc: "Teste de estresse: Congresso barra PTF e parte das renúncias; sobra aperto de 65%, obras em 0,48% e asfixia de serviços.",
+      corrente: "Lula IV · Teste de Estresse",
+      correnteBadge: "badge-coral",
+      naPratica: "Simula o risco político da agenda ortodoxa: lobbies barram o corte pleno de renúncias e travam reformas microeconômicas (PTF = +0,10 p.p.; spread = -1,0 p.p.), deixando aperto fiscal parcial (65%) e obras comprimidas em 0,48% PIB.",
+      aposta: "Nenhuma escola defende este cenário — serve como alerta quantitativo do que ocorre quando só a tesoura fiscal passa, sem produtividade nem barateamento do crédito.",
+      risco: "Em 100% dos 1.000 sorteios Monte Carlo, o país perde PIB (-1,5% a -2,2%) e renda dos 40% (-5,3% a -6,0%), asfixia o custeio em 0,33% PIB e não consegue estabilizar a dívida.",
+      inputs: { aperto: 65, gnd4: 0.48, ptf: 0.10, spread: -1.0, cambio: 0 },
+    },
+    {
+      id: "lula4_plural",
+      grupo: "lula4",
+      nome: "9. Equipe Plural Lula IV (Convergência)",
+      desc: "Trabuco + Salto + Santoro + Pessôa + Laura Carvalho: fiscal (95%) + PTF (+0,65) + Obras/Verde (1,05%) + Spread (-5,5 p.p.).",
+      corrente: "Lula IV · Equipe Plural (23/12/2026)",
+      correnteBadge: "badge-indigo",
+      naPratica: "Representa a síntese da equipe confirmada em 23/12/2026: disciplina fiscal (95%) e reforma tributária/PTF (+0,65 p.p.) somadas à agenda de obras estruturantes/transição verde (GND 4 = 1,05% PIB), queda forte de spread (-5,5 p.p.) e leve competitividade cambial (+2%).",
+      aposta: "Evita a freada inicial de 2027 (já positivo desde o Ano 1) e entrega o maior ganho de PIB (+9,2% a +10,9%) e renda dos 40% mais pobres (+7,7% a +10,0%) sob ambas as escolas.",
+      risco: "Deixa a DBGG 4 a 11 p.p. acima do cenário L1 puro (94,5%–97,1% em 2036): exige financiar o salto de obras 100% com corte de renúncias ou PPPs para evitar que o gatilho da EC 143 continue ligado no cenário SFC.",
+      inputs: { aperto: 95, gnd4: 1.05, ptf: 0.65, spread: -5.5, cambio: 2 },
+    },
   ];
 
   const SCHOOL_DEFAULTS = {
@@ -1370,9 +1406,22 @@
 
   function initAba2() {
     const presetWrap = document.getElementById("sim-presets");
-    presetWrap.innerHTML = PRESETS.map(
-      (pr) => `<button type="button" class="preset-btn ${pr.id === simState.presetId ? "active" : ""}" data-preset="${pr.id}"><span class="preset-name">${pr.nome}</span><span class="preset-desc">${pr.desc}</span></button>`
-    ).join("");
+    const classicos = PRESETS.filter((pr) => pr.grupo !== "lula4");
+    const lula4 = PRESETS.filter((pr) => pr.grupo === "lula4");
+    const renderPresetBtn = (pr) =>
+      `<button type="button" class="preset-btn ${pr.id === simState.presetId ? "active" : ""}" data-preset="${pr.id}"><span class="preset-name">${pr.nome}</span><span class="preset-desc">${pr.desc}</span></button>`;
+
+    presetWrap.innerHTML = `
+      <div class="preset-grid">${classicos.map(renderPresetBtn).join("")}</div>
+      <div class="preset-group-head">
+        <span class="preset-group-title">
+          Especial 2027 · Nova Equipe Econômica (Lula IV — 23/12/2026)
+          <span class="badge badge-indigo">Estudo 08 · Novo</span>
+        </span>
+        <span class="preset-group-sub">Trabuco · Santoro · Salto · Samuel Pessôa · Laura Carvalho · Barreirinhas</span>
+      </div>
+      <div class="preset-grid preset-grid-lula4">${lula4.map(renderPresetBtn).join("")}</div>
+    `;
 
     presetWrap.querySelectorAll(".preset-btn").forEach((btn) => {
       btn.addEventListener("click", () => applySimPreset(btn.dataset.preset, false));
@@ -1467,10 +1516,247 @@
     });
 
     initSimQuiz();
+    initEstudo08LulaIV();
     updateLensLabelsForMode();
     syncSlidersFromState();
     updateDeepParamLabels();
     runAndRenderSim();
+  }
+
+  // ========================================================================
+  // ESTUDO 08 — RAIO-X DA NOVA EQUIPE ECONÔMICA LULA IV (2027–2036)
+  // ========================================================================
+  let e08PilarMetric = "pib";
+
+  function initEstudo08LulaIV() {
+    const e08 = DATA.estudo08;
+    if (!e08) return;
+
+    const teamEl = document.getElementById("e08-team-strip");
+    if (teamEl && e08.meta && Array.isArray(e08.meta.equipe_fazenda_lula_iv)) {
+      teamEl.innerHTML = e08.meta.equipe_fazenda_lula_iv
+        .map(
+          (m) => `
+          <div class="lula4-member">
+            <span class="lula4-member-role">${m.cargo}</span>
+            <span class="lula4-member-name">${m.nome}</span>
+            <span class="lula4-member-focus">${m.foco}</span>
+          </div>`
+        )
+        .join("");
+    }
+
+    const btnL1 = document.getElementById("btn-e08-load-l1");
+    if (btnL1) btnL1.addEventListener("click", () => applySimPreset("lula4_ortodoxa", "sim-action-guide"));
+    const btnL3 = document.getElementById("btn-e08-load-l3");
+    if (btnL3) btnL3.addEventListener("click", () => applySimPreset("lula4_plural", "sim-action-guide"));
+
+    document.querySelectorAll("#e08-pilar-metric .pill-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#e08-pilar-metric .pill-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        e08PilarMetric = btn.dataset.metric;
+        renderE08PilaresChart();
+      });
+    });
+
+    const btnCsv = document.getElementById("btn-csv-e08");
+    if (btnCsv) {
+      btnCsv.addEventListener("click", () => {
+        const rows = e08.resumo_cenarios || [];
+        if (!rows.length) return;
+        downloadText("estudo08_equipe_lula_iv_2027_2036.csv", toCSV(rows, Object.keys(rows[0])), "text/csv;charset=utf-8");
+      });
+    }
+
+    renderE08PilaresChart();
+    renderE08Horizons();
+    renderE08MonteCarloTable();
+  }
+
+  function renderE08PilaresChart() {
+    const e08 = DATA.estudo08;
+    if (!e08 || !Array.isArray(e08.decomposicao_pilares)) return;
+
+    const rows2036 = e08.decomposicao_pilares.filter((r) => r.ano === 2036 && r.passo_ordem >= 1);
+    const byKey = (esc, pid) => rows2036.find((r) => r.escola === esc && r.pilar_id === pid);
+    const steps = [
+      { id: "P1_Fiscal_Credibilidade", label: "Pilar 1: Só Fiscal" },
+      { id: "P2_Mais_PTF_Tributaria", label: "+ Pilar 2: PTF/Trib." },
+      { id: "P3_Mais_Spread_L1_Completo", label: "+ Pilar 3: Spread" },
+      { id: "P4_Convergencia_Plural_L3", label: "Extra Plural (L3)" },
+    ];
+
+    const cfgMap = {
+      pib: {
+        field: "contrib_marg_PIB_pp",
+        ySuffix: " p.p.",
+        takeaway:
+          "<strong>Em uma frase:</strong> Só o ajuste fiscal derruba a dívida, mas deixa o PIB de lado (-0,9% SFC / +0,9% NK). Quem realmente faz a economia crescer na agenda Samuel Pessôa é a <strong>Produtividade/Reforma Tributária (+5,5 a +6,3 p.p.)</strong> e a <strong>queda do Spread (+3,0 p.p.)</strong>.",
+      },
+      renda40: {
+        field: "contrib_marg_Renda40_pp",
+        ySuffix: " p.p.",
+        takeaway:
+          "<strong>Em uma frase:</strong> Apenas o corte fiscal (Pilar 1) reduz a renda dos 40% mais pobres em ambas as escolas (-2,5% SFC / -0,8% NK). O ganho na base nasce da <strong>PTF (+4,9 a +6,5 p.p.)</strong>, do <strong>crédito barato (+2,9 a +3,4 p.p.)</strong> e do extra de obras da Equipe Plural (+1,4 a +1,8 p.p.).",
+      },
+      dbgg: {
+        field: "contrib_marg_DBGG_pp",
+        ySuffix: " p.p.",
+        takeaway:
+          "<strong>Em uma frase:</strong> O Pilar 1 (Fiscal) faz o trabalho pesado na dívida (<strong>-29,7 p.p. SFC / -76,2 p.p. NK</strong>). Os Pilares 2 e 3 dão o empurrão final que desliga o gatilho da EC 143, enquanto as obras extras de L3 adicionam +3,8 a +10,8 p.p. na DBGG se não 100% compensadas.",
+      },
+    };
+    const cfg = cfgMap[e08PilarMetric] || cfgMap.pib;
+    const takeEl = document.getElementById("e08-pilar-takeaway");
+    if (takeEl) takeEl.innerHTML = cfg.takeaway;
+
+    const sfcVals = steps.map((st) => {
+      const row = byKey("SFC", st.id);
+      return row ? row[cfg.field] : 0;
+    });
+    const nkVals = steps.map((st) => {
+      const row = byKey("NK", st.id);
+      return row ? row[cfg.field] : 0;
+    });
+
+    const series = [
+      { label: "Visão Heterodoxa (SFC)", color: COLORS.teal, values: sfcVals },
+      { label: "Visão Ortodoxa (NK)", color: COLORS.amber, values: nkVals },
+    ];
+    renderLegend("legend-e08-pilares", series);
+    renderGroupedBarChart("chart-e08-pilares", {
+      width: 680,
+      height: 256,
+      labels: steps.map((s) => s.label),
+      ySuffix: cfg.ySuffix,
+      ariaLabel: "Decomposição dos pilares da agenda Samuel Pessôa e diferencial da Equipe Plural em 2036",
+      series,
+    });
+  }
+
+  function renderE08Horizons() {
+    const wrap = document.getElementById("e08-horizons-grid");
+    const e08 = DATA.estudo08;
+    if (!wrap || !e08 || !Array.isArray(e08.resumo_cenarios)) return;
+
+    const cards = [
+      {
+        cid: "L1_Ortodoxa_Pessoa",
+        presetId: "lula4_ortodoxa",
+        cls: "scen-amber",
+        badge: "badge-amber",
+        badgeTxt: "L1 · Agenda Liberal-Ortodoxa",
+        title: "Agenda Pura Estilo Samuel Pessôa",
+        desc: "Fiscal pleno (100%) + PTF/Tributária (+0,70) + Spread (-4,5 p.p.) + Obras 0,60% (PPPs).",
+        foot: "Desliga gatilho em 2031 (NK) / 2033 (SFC)",
+      },
+      {
+        cid: "L2_Ortodoxa_Travada",
+        presetId: "lula4_travada",
+        cls: "scen-coral",
+        badge: "badge-coral",
+        badgeTxt: "L2 · Teste de Estresse",
+        title: "Ortodoxa Travada no Congresso",
+        desc: "Só passa aperto parcial (65%) sem reformas micro (PTF +0,10) e com obras em 0,48% PIB.",
+        foot: "Asfixia 0,33% PIB em 100% dos sorteios",
+      },
+      {
+        cid: "L3_Plural_Lula_IV",
+        presetId: "lula4_plural",
+        cls: "scen-emerald",
+        badge: "badge-emerald",
+        badgeTxt: "L3 · Equipe Anunciada 23/12",
+        title: "Equipe Plural Lula IV (Convergência)",
+        desc: "Fiscal (95%) + PTF (+0,65) + Obras/Verde (1,05%) + Spread (-5,5 p.p.) + Câmbio (+2%).",
+        foot: "Positivo já em 2027 · Maior PIB e Renda 40%",
+      },
+    ];
+
+    const findRow = (cid, esc, ano) =>
+      e08.resumo_cenarios.find((r) => r.cenario_id === cid && r.escola === esc && r.ano === ano);
+
+    const horizons = [
+      { ano: 2029, label: "Curto Prazo (2029 · Ano 3)" },
+      { ano: 2030, label: "Fim Lula IV (2030 · Ano 4)" },
+      { ano: 2036, label: "Longo Prazo (2036 · Ano 10)" },
+    ];
+
+    wrap.innerHTML = cards
+      .map((c) => {
+        const rowsHtml = horizons
+          .map((h) => {
+            const sfc = findRow(c.cid, "SFC", h.ano);
+            const nk = findRow(c.cid, "NK", h.ano);
+            if (!sfc || !nk) return "";
+            const pibColor = sfc.dPIB_vs_L0_pct >= 0 && nk.dPIB_vs_L0_pct >= 0 ? COLORS.emerald : sfc.dPIB_vs_L0_pct < 0 && nk.dPIB_vs_L0_pct < 0 ? COLORS.coral : COLORS.amber;
+            const r40Color = sfc.dRenda40_vs_L0_pct >= 0 && nk.dRenda40_vs_L0_pct >= 0 ? COLORS.emerald : sfc.dRenda40_vs_L0_pct < 0 && nk.dRenda40_vs_L0_pct < 0 ? COLORS.coral : COLORS.amber;
+            return `
+              <div class="lula4-h-row">
+                <div class="lula4-h-label">
+                  <span>${h.label}</span>
+                  <span>SFC | NK</span>
+                </div>
+                <div class="lula4-h-metrics">
+                  <div class="lula4-h-m"><span>&Delta;PIB</span><strong style="color:${pibColor}">${fmtSigned(sfc.dPIB_vs_L0_pct, 1, "%")} | ${fmtSigned(nk.dPIB_vs_L0_pct, 1, "%")}</strong></div>
+                  <div class="lula4-h-m"><span>DBGG</span><strong>${fmt(sfc.dbgg_pct_pib, 1)}% | ${fmt(nk.dbgg_pct_pib, 1)}%</strong></div>
+                  <div class="lula4-h-m"><span>Renda 40%</span><strong style="color:${r40Color}">${fmtSigned(sfc.dRenda40_vs_L0_pct, 1, "%")} | ${fmtSigned(nk.dRenda40_vs_L0_pct, 1, "%")}</strong></div>
+                  <div class="lula4-h-m"><span>Juro Real</span><strong>${fmt(sfc.juro_real_pct, 1)}% | ${fmt(nk.juro_real_pct, 1)}%</strong></div>
+                </div>
+              </div>`;
+          })
+          .join("");
+
+        return `
+          <div class="lula4-scen-card ${c.cls}">
+            <div class="lula4-scen-top">
+              <span class="badge ${c.badge}" style="align-self:flex-start">${c.badgeTxt}</span>
+              <h5 class="lula4-scen-title">${c.title}</h5>
+              <p class="lula4-scen-desc">${c.desc}</p>
+            </div>
+            <div class="lula4-timeline">${rowsHtml}</div>
+            <div class="lula4-scen-foot">
+              <span style="font-size:.71rem;color:var(--muted);font-weight:600">${c.foot}</span>
+              <button type="button" class="btn btn-sm btn-primary" data-e08-preset="${c.presetId}">Simular acima ↑</button>
+            </div>
+          </div>`;
+      })
+      .join("");
+
+    wrap.querySelectorAll("[data-e08-preset]").forEach((btn) => {
+      btn.addEventListener("click", () => applySimPreset(btn.dataset.e08Preset, "sim-action-guide"));
+    });
+  }
+
+  function renderE08MonteCarloTable() {
+    const tbody = document.getElementById("e08-mc-table-body");
+    const e08 = DATA.estudo08;
+    if (!tbody || !e08 || !Array.isArray(e08.sensibilidade_mc)) return;
+
+    const shortName = {
+      L0_Inercia: "L0 · Inércia (LC 200)",
+      L1_Ortodoxa_Pessoa: "L1 · Agenda Samuel Pessôa",
+      L2_Ortodoxa_Travada: "L2 · Ortodoxa Travada",
+      L3_Plural_Lula_IV: "L3 · Equipe Plural Lula IV",
+    };
+
+    tbody.innerHTML = e08.sensibilidade_mc
+      .map((r) => {
+        const escBadge = r.escola === "SFC" ? `<span class="badge badge-teal">SFC</span>` : `<span class="badge badge-amber">NK</span>`;
+        const asfixiaColor = r.prob_asfixia_2036_pct >= 80 ? COLORS.coral : r.prob_asfixia_2036_pct === 0 ? COLORS.emerald : COLORS.amber;
+        return `
+          <tr>
+            <td><strong>${shortName[r.cenario_id] || r.cenario_nome}</strong></td>
+            <td>${escBadge}</td>
+            <td class="num">${fmtSigned(r.dPIB_2036_p50, 1, "%")} <span style="color:var(--muted);font-size:.73rem">[${fmtSigned(r.dPIB_2036_p05, 1)} a ${fmtSigned(r.dPIB_2036_p95, 1)}]</span></td>
+            <td class="num">${fmt(r.dbgg_2036_p50, 1)}% <span style="color:var(--muted);font-size:.73rem">[${fmt(r.dbgg_2036_p05, 1)}–${fmt(r.dbgg_2036_p95, 1)}]</span></td>
+            <td class="num"><strong>${fmt(r.prob_dbgg_2036_lt100_pct, 1)}%</strong></td>
+            <td class="num">${fmt(r.prob_pib_2036_gt_L0_pct, 1)}%</td>
+            <td class="num">${fmt(r.prob_gatilho_off_pct, 1)}%</td>
+            <td class="num" style="color:${asfixiaColor};font-weight:700">${fmt(r.prob_asfixia_2036_pct, 1)}%</td>
+          </tr>`;
+      })
+      .join("");
   }
 
   function resetDeepParams() {
@@ -3567,7 +3853,7 @@
   // ========================================================================
   function initGlobalNavigation() {
     document.getElementById("meta-geracao").textContent =
-      `Base embarcada gerada em ${DATA.meta.gerado_em_utc} (100% offline a partir de dados/processed/ e resultados auditados dos Estudos 01–07).`;
+      `Base embarcada gerada em ${DATA.meta.gerado_em_utc} (100% offline a partir de dados/processed/ e resultados auditados dos Estudos 01–08).`;
 
     document.getElementById("btn-dl-json").addEventListener("click", () => {
       downloadText("brasil_economia_dados_completos.json", JSON.stringify(DATA, null, 2), "application/json;charset=utf-8");
@@ -3576,6 +3862,7 @@
     document.getElementById("btn-dl-e05").addEventListener("click", () => document.getElementById("btn-csv-e05").click());
     document.getElementById("btn-dl-e06").addEventListener("click", () => document.getElementById("btn-csv-e06-ga").click());
     document.getElementById("btn-dl-e07").addEventListener("click", () => document.getElementById("btn-csv-e07-sc").click());
+    document.getElementById("btn-dl-e08").addEventListener("click", () => document.getElementById("btn-csv-e08").click());
     document.getElementById("btn-dl-episodios").addEventListener("click", () => document.getElementById("btn-csv-a3").click());
     document.getElementById("btn-dl-tetos").addEventListener("click", () => document.getElementById("btn-csv-a4").click());
 

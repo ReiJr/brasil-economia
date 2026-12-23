@@ -1,18 +1,38 @@
 {
   "dossie_id": "dossie_fiscal_congresso_economia",
   "tema": "Economia, Impostos & Orçamento",
-  "gerado_em_utc": "2026-12-23T04:43:31.633Z",
+  "gerado_em_utc": "2026-12-23T18:19:38.259Z",
   "pilares_conectados": [
     "congresso",
     "economia",
     "emendas"
   ],
   "fatos_congresso": {
-    "periodo_inicio": "2026-11-10",
-    "periodo_fim": "2026-12-17",
-    "total_votacoes_janela": 67,
+    "periodo_inicio": "2026-02-09",
+    "periodo_fim": "2026-12-21",
+    "total_votacoes_janela": 196,
     "total_votacoes_fiscais_mapeadas": 8,
     "votacoes_fiscais": [
+      {
+        "votacao_id": "camara_vot:2643842-33",
+        "casa": "camara",
+        "data_dia": "2026-12-21",
+        "tipo_votacao": "simbolica",
+        "eh_votacao_principal": 1,
+        "resultado_texto": "Aprovada",
+        "placar_sim": 0,
+        "placar_nao": 0,
+        "placar_abstencao": 0,
+        "placar_obstrucao": 0,
+        "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2643842-33",
+        "raw_sha256": "7beaea979249bb251be5a1b89db1f3fa6e0f4824669d4b235fdc98bee7105f9d",
+        "identificacao": "PL 5086/2026",
+        "sigla_tipo": "PL",
+        "ementa": "Dispõe sobre o regime jurídico específico das associações civis sem fins lucrativos de utilidade pública que instituam sistemas de beneficência e assistência mútua de interesse social.",
+        "tem_tema_fiscal": 1,
+        "tem_estimativa_impacto": 0,
+        "prop_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643842"
+      },
       {
         "votacao_id": "camara_vot:2573623-54",
         "casa": "camara",
@@ -74,26 +94,6 @@
         "prop_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652176"
       },
       {
-        "votacao_id": "camara_vot:2639692-60",
-        "casa": "camara",
-        "data_dia": "2026-12-16",
-        "tipo_votacao": "simbolica",
-        "eh_votacao_principal": 1,
-        "resultado_texto": "Aprovada",
-        "placar_sim": 0,
-        "placar_nao": 0,
-        "placar_abstencao": 0,
-        "placar_obstrucao": 0,
-        "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2639692-60",
-        "raw_sha256": "4e20af56b198d644fa30cc4688d7463d8c1ac543a4a8450ce510129d0741a457",
-        "identificacao": "PL 3716/2026",
-        "sigla_tipo": "PL",
-        "ementa": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004.",
-        "tem_tema_fiscal": 1,
-        "tem_estimativa_impacto": 0,
-        "prop_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2639692"
-      },
-      {
         "votacao_id": "senado_vot:7133",
         "casa": "senado",
         "data_dia": "2026-12-16",
@@ -105,7 +105,7 @@
         "placar_abstencao": 0,
         "placar_obstrucao": 0,
         "url_oficial": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172921",
-        "raw_sha256": "6eb129cc69c6058fd01658c2da03e361f63a36877b02e133ab7e8e7045933ad0",
+        "raw_sha256": "266f64cb4f573300f551646830bab7557a93bfd4fba9821ddaa42c34156b52ec",
         "identificacao": "PLP 45/2026",
         "sigla_tipo": "PLP",
         "ementa": "Altera o art. 51 da Lei Complementar nº 214, de 16 de janeiro de 2025, acrescentando ao seu §2º o inciso III, a fim de resguardar o direito pleno de imunidade das instituições filantrópicas (com atuação na educação, saúde e assistência social, inclusive as organizações assistenciais e beneficentes das entidades religiosas) e evitar que haja substancial aumento de carga tributária para o segmento, na implementação da reforma da tributação.",
@@ -125,7 +125,7 @@
         "placar_abstencao": 0,
         "placar_obstrucao": 0,
         "url_oficial": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177138",
-        "raw_sha256": "6eb129cc69c6058fd01658c2da03e361f63a36877b02e133ab7e8e7045933ad0",
+        "raw_sha256": "266f64cb4f573300f551646830bab7557a93bfd4fba9821ddaa42c34156b52ec",
         "identificacao": "PLP 321/2026",
         "sigla_tipo": "PLP",
         "ementa": "Dispõe sobre o tratamento tributário das receitas de empresas decorrentes de Parcerias para o Desenvolvimento Produtivo (PDP) no âmbito do Sistema Único de Saúde e dos recursos de fomento cultural; altera a Lei Complementar n° 214, de 16 de janeiro de 2025, para modificar o regime aplicável ao transporte aéreo brasileiro e ao crédito presumido de Imposto sobre Bens e Serviços (IBS) e Contribuição Social sobre Bens e Serviços (CBS) nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento dos tributos no fornecimento de resíduos sólidos e de serviços por eles realizados; dispõe sobre a CBS nas operações das entidades beneficiárias da Copa do Mundo Feminina FIFA 2027; exclui incentivos à cultura e ao esporte da redução prevista no art. 4º da Lei Complementar nº 224, de 26 de dezembro de 2025; e dá outras providências.",
@@ -145,7 +145,7 @@
         "placar_abstencao": 0,
         "placar_obstrucao": 0,
         "url_oficial": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177004",
-        "raw_sha256": "6eb129cc69c6058fd01658c2da03e361f63a36877b02e133ab7e8e7045933ad0",
+        "raw_sha256": "266f64cb4f573300f551646830bab7557a93bfd4fba9821ddaa42c34156b52ec",
         "identificacao": "PLP 150/2022",
         "sigla_tipo": "PLP",
         "ementa": "Institui a Política Nacional de Bioeconomia; e altera as Leis nºs 10.177, de 12 de janeiro de 2001, 12.187, de 29 de dezembro de 2009; e 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos), e as Leis Complementares nºs 124, de 3 de janeiro de 2007, 125, de 3 de janeiro de 2007, e 129, de 8 de janeiro de 2009.",
@@ -165,7 +165,7 @@
         "placar_abstencao": 0,
         "placar_obstrucao": 0,
         "url_oficial": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176875",
-        "raw_sha256": "6eb129cc69c6058fd01658c2da03e361f63a36877b02e133ab7e8e7045933ad0",
+        "raw_sha256": "266f64cb4f573300f551646830bab7557a93bfd4fba9821ddaa42c34156b52ec",
         "identificacao": "PLP 342/2026",
         "sigla_tipo": "PLP",
         "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para estender o diferimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) às operações com produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura realizadas entre contribuintes sujeitos ao regime regular e para assegurar a manutenção dos créditos do fornecedor nas operações com diferimento.",
@@ -176,14 +176,14 @@
     ],
     "lacunas_legislativas": [
       {
-        "tipo_lacuna": "SEM_ESTIMATIVA_IMPACTO_FISCAL",
-        "severidade": "atencao",
-        "total": 13
-      },
-      {
         "tipo_lacuna": "VOTACAO_SIMBOLICA_SEM_REGISTRO_NOMINAL",
         "severidade": "atencao",
-        "total": 9
+        "total": 96
+      },
+      {
+        "tipo_lacuna": "SEM_ESTIMATIVA_IMPACTO_FISCAL",
+        "severidade": "atencao",
+        "total": 47
       }
     ]
   },
@@ -319,7 +319,7 @@
       "sistema": "BRASIL_ECONOMIA_AUDIT",
       "descricao": "Séries oficiais IBGE, BCB SGS, Tesouro RTN, BIS, FMI, WDI e PWT 11.0 (1989–2026*)",
       "url": "saidas/simulador_web/dados_simulador_audit.json",
-      "raw_sha256": "af78645880ce6ac1b3cdd06bc5b31787421fafccf5e570a36fe49d466634f9d7"
+      "raw_sha256": "3f7c452420586922710dde1dd62b855d10fe50b0e6342b4c21f7d490604afeda"
     },
     {
       "sistema": "RADAR_EMENDAS_SQLITE",
@@ -331,7 +331,7 @@
       "sistema": "CONGRESSO_MBC_SQLITE",
       "descricao": "Base SQLite auditada do Dia Legislativo Federal (Câmara API v2 e Senado Dados Abertos)",
       "url": "legislativo/dados/processed/congresso.sqlite",
-      "raw_sha256": "ad4c4d4d699fd9b44609dfe436063039a4ccb4cf12dbcbdcb78c83a3db409937"
+      "raw_sha256": "5dc3bbd51aa9b2ce7be2554035d11ac8e0e773f1087c5e5e234021b3a7637e79"
     }
   ]
 }

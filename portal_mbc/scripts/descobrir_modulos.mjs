@@ -12,9 +12,9 @@ const METADADOS_CURADOS_ECONOMIA = {
   },
   'tab-simulador': {
     id: 'simulador_2027_2036',
-    titulo: 'Simulador Macroeconômico Interativo v6 (2027–2036) & Teste de Perfil',
+    titulo: 'Simulador Macroeconômico Interativo v6.1 (2027–2036) & Equipe Lula IV',
     resumo:
-      'Teste de Perfil (30s) no topo, Lente Econômica visível (Heterodoxa vs. Ortodoxa), 6 KPIs limpos e Gráfico Largo com 4 abas e rótulos diretos.',
+      'Teste de Perfil (30s), Lente Econômica visível (Heterodoxa vs. Ortodoxa), 9 planos (incluindo Agenda Samuel Pessôa e Equipe Plural Lula IV), decomposição de 3 pilares e Monte Carlo.',
   },
   'tab-juros': {
     id: 'estudo_05',

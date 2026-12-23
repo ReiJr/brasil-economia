@@ -72,13 +72,15 @@ async function run() {
     assert.ok(tiradentes && tiradentes.tipo === 'feriado_nacional', 'Calendário deve identificar Tiradentes');
     console.log('PASS : Calendário Cívico Brasileiro identifica feriados nacionais e datas históricas');
 
-    // Teste 8: Agente Editor Diário gera acervo inaugural (5 trilhas) + feriado nacional
+    // Teste 8: Agente Editor Diário gera acervo inaugural (5 trilhas) + pauta agendada (25/12) + feriado nacional (21/04)
     const artigosFile = path.join(tmpDir, 'artigos_diarios.json');
     const seedRes = await gerarArtigoDiario({ dataIso: '2026-12-21', seedInicial: true, comIa: false, outFile: artigosFile });
     assert.equal(seedRes.total_acervo, 5, 'Seed inicial deve gerar 5 artigos (1 por trilha)');
-    const natalRes = await gerarArtigoDiario({ dataIso: '2026-12-25', comIa: false, outFile: artigosFile });
-    assert.equal(natalRes.gerados[0].trilha, 'data_civica', 'Em 25/12 deve gerar automaticamente trilha data_civica');
-    console.log('PASS : Agente Editor Diário gera 5 trilhas e prioriza feriado nacional automaticamente');
+    const pauta25Res = await gerarArtigoDiario({ dataIso: '2026-12-25', comIa: false, outFile: artigosFile });
+    assert.equal(pauta25Res.gerados[0].id, 'artigo_2026-12-25_economia_equipe_lula_iv', 'Em 25/12 deve priorizar pauta agendada do Estudo 08');
+    const tiradentesRes = await gerarArtigoDiario({ dataIso: '2026-04-21', comIa: false, outFile: artigosFile });
+    assert.equal(tiradentesRes.gerados[0].trilha, 'data_civica', 'Em 21/04 deve gerar automaticamente trilha data_civica');
+    console.log('PASS : Agente Editor Diário gera 5 trilhas, respeita pauta agendada (25/12) e prioriza feriado nacional');
 
     // Teste 9: Gate editorial de artigos bloqueia recomendação financeira irregular e acusação
     const artIrregular = structuredClone(seedRes.gerados[1]);

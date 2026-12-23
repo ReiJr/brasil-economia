@@ -54,9 +54,9 @@
           <span>Menor da série · Conta própria 25,2%</span>
         </div>
         <div class="kpi-box">
-          <strong>7 Estudos</strong>
+          <strong>8 Estudos</strong>
           <span class="kpi-box-lbl">Simulador 2036 &amp; Glossário</span>
-          <span>6 cenários + 46 termos sem economês</span>
+          <span>9 cenários (incl. Lula IV) + 46 termos</span>
         </div>
       </div>
     </div>
@@ -183,11 +183,11 @@
 
         <button type="button" class="eco-topic-card is-highlight" data-jump-tab="tab-simulador">
           <div class="eco-topic-top">
-            <span class="eco-topic-tag">Interativo · 2027–2036</span>
-            <span class="eco-topic-kpi">6 cenários</span>
+            <span class="eco-topic-tag">Interativo · 2027–2036 · Estudo 08</span>
+            <span class="eco-topic-kpi">9 cenários · Lula IV</span>
           </div>
-          <h4>2. Simulador Macroeconômico &amp; Perfil 30s</h4>
-          <p>Descubra sua visão econômica em 30 segundos, ajuste juros, meta fiscal e obras públicas e compare as duas escolas lado a lado até 2036.</p>
+          <h4>2. Simulador Macroeconômico &amp; Equipe Lula IV</h4>
+          <p>Descubra sua visão econômica em 30 segundos, simule a nova equipe econômica (Samuel Pessôa vs. Equipe Plural) e compare as duas escolas até 2036.</p>
           <span class="eco-topic-cta">Simular cenários até 2036 →</span>
         </button>
 
@@ -439,7 +439,7 @@
             <div>
               <h2>2. Simulador Interativo (2027–2036): Teste Suas Escolhas</h2>
               <p class="citizen-only">
-                Descubra seu perfil econômico em 30 segundos ou teste diretamente os 6 planos prontos. Veja na hora o efeito sobre <strong>PIB, Dívida Pública, Juros, Renda dos 40% Mais Pobres e Serviços Públicos</strong>.
+                Descubra seu perfil econômico em 30 segundos ou teste os <strong>9 planos prontos</strong> — incluindo os <strong>3 cenários da nova Equipe Econômica Lula IV</strong> (agenda liberal-ortodoxa estilo Samuel Pessôa, Congresso travado e Equipe Plural).
               </p>
               <p class="deep-only">
                 Motor estrutural dual (<code>Modelo A — SFC</code> vs. <code>Modelo B — NK</code>) calibrado ao baseline real de fim de 2026 (<code>DBGG = 83,70%</code>, <code>FBKF = 16,68%</code>, <code>Ind./VA = 13,81%</code>, <code>Juro Real = 9,18%</code>, <code>Custeio Adm. = 0,55%</code>, <code>GND 4 = 0,55%</code>). Desvios calculados contra a Inércia LC 200 sob os mesmos parâmetros.
@@ -536,7 +536,7 @@
             </p>
           </div>
 
-          <div class="preset-grid" id="sim-presets"></div>
+          <div class="preset-section" id="sim-presets"></div>
 
           <!-- Card Explicativo Dinâmico da Ação Político-Econômica Selecionada -->
           <div class="action-guide-card" id="sim-action-guide"></div>
@@ -708,8 +708,87 @@
             <div id="sim-two-sides"></div>
           </div>
 
+          <!-- RAIO-X ESTUDO 08 — NOVA EQUIPE ECONÔMICA LULA IV (23/12/2026) -->
+          <section class="lula4-xray" id="sim-lula4-xray" aria-labelledby="lula4-xray-title">
+            <div class="lula4-head">
+              <div>
+                <div style="display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;margin-bottom:.35rem">
+                  <span class="badge badge-indigo">Estudo 08 · Atualizado em 23/12/2026</span>
+                  <span class="badge badge-amber">Foco: Agenda Liberal-Ortodoxa &amp; Equipe Plural</span>
+                </div>
+                <h3 class="section-title" id="lula4-xray-title" style="margin:0">Raio-X da Nova Equipe Econômica (Lula IV · 2027–2036)</h3>
+                <p class="section-lead citizen-only" style="margin:.3rem 0 0">
+                  O que esperar de uma agenda mais liberal-ortodoxa (estilo <strong>Samuel Pessôa</strong> na SPE) frente ao teste de estresse de um <strong>Congresso travado</strong> e à convergência da <strong>equipe plural anunciada por Luiz Carlos Trabuco</strong>?
+                </p>
+                <p class="section-lead deep-only" style="margin:.3rem 0 0">
+                  Decomposição marginal dos 3 pilares da agenda ortodoxa (<code>L1</code>), horizontes de 3, 4 e 10 anos (<code>2029 · 2030 · 2036</code>) e análise probabilística Monte Carlo (<code>1.000 sorteios</code>, <code>SEED = 202508</code>) com paridade matemática exata ao motor v6.
+                </p>
+              </div>
+              <div class="lula4-head-actions">
+                <button type="button" class="btn btn-primary btn-sm" id="btn-e08-load-l1">Carregar Agenda Samuel Pessôa ↑</button>
+                <button type="button" class="btn btn-sm" id="btn-e08-load-l3">Carregar Equipe Plural ↑</button>
+              </div>
+            </div>
+
+            <div class="lula4-team-strip" id="e08-team-strip"></div>
+
+            <!-- Visual 1: Decomposição dos 3 Pilares -->
+            <div class="chart-card" style="margin-top:1rem">
+              <div class="chart-head">
+                <div>
+                  <h4 class="chart-title">Decomposição da Agenda Samuel Pessôa (2036): O Que Entrega Cada Pilar?</h4>
+                  <p class="chart-sub">Contribuição marginal de cada peça (Só Fiscal → + Produtividade/Tributária → + Spread Bancário → Diferencial Plural L3)</p>
+                </div>
+                <div class="pill-group" id="e08-pilar-metric">
+                  <button type="button" class="pill-btn active" data-metric="pib">Ganho no PIB</button>
+                  <button type="button" class="pill-btn" data-metric="renda40">Renda 40% Pobres</button>
+                  <button type="button" class="pill-btn" data-metric="dbgg">Alívio na Dívida</button>
+                </div>
+              </div>
+              <div class="chart-takeaway" id="e08-pilar-takeaway"></div>
+              <div class="chart-legend" id="legend-e08-pilares"></div>
+              <div class="chart-box" id="chart-e08-pilares"></div>
+              <div class="chart-source">Fonte: Estudo 08 (`estudo08_decomposicao_pilares_pessoa.csv`, motor v6 SFC vs. NK sobre baseline real de out/2026).</div>
+            </div>
+
+            <!-- Visual 2: Comparador de 3 Horizontes (2029, 2030, 2036) -->
+            <div class="lula4-subhead">
+              <h4>Linha do Tempo: Curto Prazo (2029) · Fim do Mandato (2030) · Ano 10 (2036)</h4>
+              <p>Clique em qualquer cenário abaixo para carregá-lo instantaneamente nos controles do simulador acima.</p>
+            </div>
+            <div class="lula4-horizons-grid" id="e08-horizons-grid"></div>
+
+            <!-- Modo Técnico: Monte Carlo (1.000 sorteios) -->
+            <div class="deep-only" style="margin-top:1.1rem">
+              <div class="table-toolbar">
+                <div>
+                  <h4 style="margin:0;font-size:.94rem">Robustez Probabilística — Monte Carlo (1.000 sorteios · <code>SEED = 202508</code>)</h4>
+                  <p class="section-lead" style="margin:.15rem 0 0;font-size:.78rem">Intervalo [P5–P95] variando simultaneamente &phi;<sub>d</sub>, &lambda;<sub>infra</sub>, multiplicador k, execução fiscal e juros globais.</p>
+                </div>
+                <button type="button" class="btn btn-primary btn-sm" id="btn-csv-e08">Baixar CSV Estudo 08</button>
+              </div>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Cenário (2036)</th>
+                      <th>Escola</th>
+                      <th class="num">&Delta;PIB Mediana [P5–P95]</th>
+                      <th class="num">DBGG Mediana [P5–P95]</th>
+                      <th class="num">P(DBGG &lt; 100%)</th>
+                      <th class="num">P(PIB &gt; Inércia)</th>
+                      <th class="num">P(Gatilho OFF)</th>
+                      <th class="num">P(Asfixia 2036)</th>
+                    </tr>
+                  </thead>
+                  <tbody id="e08-mc-table-body"></tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
           <div class="deep-cta-banner citizen-only">
-            <p>Quer abrir o <strong>Laboratório de Premissas</strong> (&phi;<sub>d</sub>, &lambda;<sub>infra</sub>, multiplicador k), ver a tabela ano a ano e exportar sua simulação em CSV?</p>
+            <p>Quer abrir o <strong>Laboratório de Premissas</strong> (&phi;<sub>d</sub>, &lambda;<sub>infra</sub>, multiplicador k), ver a tabela Monte Carlo (1.000 sorteios) do Estudo 08 e exportar sua simulação em CSV?</p>
             <button type="button" class="btn btn-primary btn-sm btn-open-tech">Ativar Modo Técnico →</button>
           </div>
 
@@ -717,22 +796,23 @@
             <h3>Principais Conclusões do Simulador (2027–2036)</h3>
             <div class="conclusions-grid">
               <div class="conc-col">
-                <h4 style="color:var(--teal)">Lição Central dos 6 Cenários</h4>
+                <h4 style="color:var(--teal)">Lição Central dos 9 Cenários</h4>
                 <ul>
-                  <li><strong>A pior armadilha é a Execução Parcial (40%):</strong> em ambas as escolas, o país perde PIB e renda dos 40% mais pobres, asfixia o custeio administrativo (<code>0,33%</code> PIB) e a dívida continua subindo.</li>
-                  <li><strong>Só ajuste fiscal sem produtividade (EC 143 Plena)</strong> alivia muito a inclinação da dívida, mas ainda não desliga o gatilho até 2036.</li>
+                  <li><strong>A pior armadilha é o Ajuste Travado (40%–65%):</strong> tanto na EC 143 parcial quanto na agenda ortodoxa barrada no Congresso (<code>L2</code>), o país perde PIB e renda dos 40% mais pobres, asfixia o custeio (<code>0,33%</code> PIB) e a dívida segue subindo.</li>
+                  <li><strong>Na agenda estilo Samuel Pessôa (<code>L1</code>):</strong> o fiscal derruba 64%–73% da dívida, mas <strong>Reforma Tributária/PTF (+5,5 a +6,3 p.p.) e queda de spread (+3,0 p.p.)</strong> são o motor real do PIB e da renda.</li>
                 </ul>
               </div>
               <div class="conc-col">
                 <h4 style="color:var(--emerald)">Onde Há Consenso (SFC = NK)</h4>
                 <ul>
-                  <li><strong>Pacto Híbrido + Produtividade + Crédito</strong> é a única estratégia que entrega simultaneamente forte ganho de PIB (<code>+12%–13%</code>), renda na base (<code>+11%–13%</code>), estabilização da DBGG (desligando o gatilho em 2032–33) e recomposição dos serviços públicos.</li>
+                  <li><strong>Pacto Híbrido (6)</strong> e <strong>Agenda Pessôa completa (7)</strong> estabilizam a dívida e desligam o gatilho sem asfixia final. A <strong>Equipe Plural Lula IV (9)</strong> entrega ainda mais PIB (<code>+9,2%</code> a <code>+10,9%</code>) e renda na base (<code>+7,7%</code> a <code>+10,0%</code>), desde que financie obras sem afrouxar o corte de renúncias.</li>
                 </ul>
               </div>
               <div class="conc-col">
                 <h4 style="color:var(--amber)">Onde as Escolas Divergem</h4>
                 <ul>
-                  <li>No <strong>Impulso Desenvolvimentista</strong> (obras altas sem teto EC 143), os serviços ficam protegidos (<code>~0,59%</code> PIB); a visão Heterodoxa projeta forte alta de PIB e indústria, enquanto a Ortodoxa alerta para juros próximos de <code>10%</code>, inflação maior e dívida acima de <code>170%</code> PIB.</li>
+                  <li>No curto prazo (<code>2027–2029</code>) de <code>L1</code>, a visão Heterodoxa projeta leve freada inicial (<code>-0,07%</code> PIB em 2027), enquanto a Ortodoxa já projeta ganho positivo pela queda rápida dos juros.</li>
+                  <li>No <strong>Impulso Desenvolvimentista (5)</strong>, a visão Heterodoxa vê forte expansão com serviços protegidos, enquanto a Ortodoxa alerta para juros próximos de <code>10%</code> e dívida acima de <code>170%</code> PIB.</li>
                 </ul>
               </div>
             </div>
@@ -1758,6 +1838,7 @@
                 <button type="button" class="btn btn-sm" id="btn-dl-e05">CSV 16 Países (Estudo 05)</button>
                 <button type="button" class="btn btn-sm" id="btn-dl-e06">CSV Produtividade &amp; SM (Estudo 06)</button>
                 <button type="button" class="btn btn-sm" id="btn-dl-e07">CSV Banco Central (Estudo 07)</button>
+                <button type="button" class="btn btn-sm" id="btn-dl-e08">CSV Equipe Lula IV (Estudo 08)</button>
                 <button type="button" class="btn btn-sm" id="btn-dl-episodios">CSV 14 Austeridades</button>
                 <button type="button" class="btn btn-sm" id="btn-dl-tetos">CSV Contrafactuais 2016–2026</button>
               </div>

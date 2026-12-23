@@ -4,7 +4,7 @@
 
 ## Dados Oficiais Carregados Agora
 - **Atualizado em:** 2026-12-23
-- **Economia (1989–2026*):** DBGG 83.7% do PIB | Juro real ex-post 9.18% | Primário RTN -0.27% PIB | Desocupação 5.1% | 7 estudos auditados + Simulador v6 (2027–2036)
+- **Economia (1989–2026*):** DBGG 83.7% do PIB | Juro real ex-post 9.18% | Primário RTN -0.27% PIB | Desocupação 5.1% | 8 estudos auditados (incl. Equipe Lula IV) + Simulador v6.1 (9 cenários, 2027–2036)
 - **Emendas Parlamentares:** 2.205 emendas | R$ 13,69 bi alocados | 729 municípios | 764 parlamentares | 3.668 lacunas objetivas | 2.391 minutas LAI
 - **Congresso Nacional:** 196 votações auditadas | 12.075 votos nominais | 656 parlamentares | 644 cruzados com Emendas
 
@@ -51,7 +51,7 @@
 
 ## Estudos Econômicos Auditados (1989–2036)
 - **O Brasil em Números (1989–2026): Os 5 Nós da Economia** (https://brasilconhece.com.br/economia/index.html?tab=tab-brasil): Diagnóstico macroeconômico oficial sobre PIB, produtividade, indústria, investimento, juros reais e dívida pública.
-- **Simulador Macroeconômico Interativo v6 (2027–2036) & Teste de Perfil** (https://brasilconhece.com.br/economia/index.html?tab=tab-simulador): Teste de Perfil (30s) no topo, Lente Econômica visível (Heterodoxa vs. Ortodoxa), 6 KPIs limpos e Gráfico Largo com 4 abas e rótulos diretos.
+- **Simulador Macroeconômico Interativo v6.1 (2027–2036) & Equipe Lula IV** (https://brasilconhece.com.br/economia/index.html?tab=tab-simulador): Teste de Perfil (30s), Lente Econômica visível (Heterodoxa vs. Ortodoxa), 9 planos (incluindo Agenda Samuel Pessôa e Equipe Plural Lula IV), decomposição de 3 pilares e Monte Carlo.
 - **Superávit/Déficit vs. Juros: Brasil e 16 Países** (https://brasilconhece.com.br/economia/index.html?tab=tab-juros): O que explica o excesso de juros no Brasil? Análise de causalidade, projeções locais e comparação internacional.
 - **Produtividade, Poupança e Salário Mínimo** (https://brasilconhece.com.br/economia/index.html?tab=tab-estudo06): Growth Accounting em 11 países, decomposição da poupança brasileira e simulações de 5 regras de salário mínimo até 2036.
 - **Banco Central do Brasil (1989–2026): Metas, Regra de Taylor e Futuro** (https://brasilconhece.com.br/economia/index.html?tab=tab-bc): Scorecard das 8 gestões, Regra de Taylor estimada (2002–2026), anatomia de 5 episódios e simulação de 4 modelos de BC até 2036.

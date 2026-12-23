@@ -1,0 +1,25 @@
+cenario_id,cenario_nome,escola,horizonte,ano,pib_idx,pib_cresc_medio_periodo_pct,dPIB_vs_L0_pct,dbgg_pct_pib,dDBGG_vs_L0_pp,juro_real_pct,ipca_pct,primario_pct_pib,fbkf_pct_pib,ind_va_pct,gnd4_pct_pib,custeio_adm_pct_pib,custeio_status_2036,asfixia_real_2036,renda40_idx,dRenda40_vs_L0_pct,gatilho_ativo_no_ano,ano_desligou_gatilho,anos_gatilho_ativo_10a
+L0_Inercia,L0: Inercia (LC 200 sem reformas),SFC,Curto_Prazo_2029_Ano3,2029,105.92,1.94,0.0,98.48,0.0,6.41,3.26,-0.36,16.69,13.81,0.55,0.54,normal,0,105.32,0.0,0,,0
+L0_Inercia,L0: Inercia (LC 200 sem reformas),SFC,Fim_Mandato_2030_Ano4,2030,107.99,1.94,0.0,103.28,0.0,6.27,3.18,-0.38,16.72,13.81,0.55,0.54,normal,0,107.17,0.0,0,,0
+L0_Inercia,L0: Inercia (LC 200 sem reformas),SFC,Longo_Prazo_2036_Ano10,2036,121.21,1.94,0.0,139.34,0.0,6.83,3.23,-0.5,16.69,13.81,0.55,0.53,normal,0,118.92,0.0,0,,0
+L0_Inercia,L0: Inercia (LC 200 sem reformas),NK,Curto_Prazo_2029_Ano3,2029,105.58,1.83,0.0,103.16,0.0,8.18,3.26,-0.38,16.4,13.72,0.55,0.54,normal,0,105.01,0.0,0,,0
+L0_Inercia,L0: Inercia (LC 200 sem reformas),NK,Fim_Mandato_2030_Ano4,2030,107.55,1.84,0.0,110.36,0.0,8.33,3.29,-0.41,16.38,13.72,0.55,0.54,normal,0,106.78,0.0,0,,0
+L0_Inercia,L0: Inercia (LC 200 sem reformas),NK,Longo_Prazo_2036_Ano10,2036,119.42,1.79,0.0,187.43,0.0,12.03,4.76,-0.59,15.7,13.35,0.55,0.53,normal,0,117.25,0.0,0,,0
+L1_Ortodoxa_Pessoa,L1: Agenda Liberal-Ortodoxa Pura (Estilo Samuel Pessoa),SFC,Curto_Prazo_2029_Ano3,2029,106.57,2.15,0.61,93.31,-5.17,5.29,3.08,1.0,17.39,14.29,0.6,0.37,aperto,0,105.37,0.05,1,2033.0,6
+L1_Ortodoxa_Pessoa,L1: Agenda Liberal-Ortodoxa Pura (Estilo Samuel Pessoa),SFC,Fim_Mandato_2030_Ano4,2030,109.39,2.27,1.3,94.01,-9.27,4.77,2.95,1.47,17.72,14.51,0.6,0.36,aperto,0,107.71,0.5,1,2033.0,6
+L1_Ortodoxa_Pessoa,L1: Agenda Liberal-Ortodoxa Pura (Estilo Samuel Pessoa),SFC,Longo_Prazo_2036_Ano10,2036,130.42,2.69,7.6,93.23,-46.11,4.26,2.96,1.77,18.1,14.77,0.6,0.54,aperto,0,125.86,5.84,0,2033.0,6
+L1_Ortodoxa_Pessoa,L1: Agenda Liberal-Ortodoxa Pura (Estilo Samuel Pessoa),NK,Curto_Prazo_2029_Ano3,2029,106.85,2.23,1.2,94.03,-9.13,5.03,3.09,1.0,17.44,14.28,0.6,0.37,aperto,0,105.62,0.58,1,2031.0,4
+L1_Ortodoxa_Pessoa,L1: Agenda Liberal-Ortodoxa Pura (Estilo Samuel Pessoa),NK,Fim_Mandato_2030_Ano4,2030,109.89,2.38,2.18,93.8,-16.56,3.95,3.01,1.49,17.91,14.5,0.6,0.36,aperto,0,108.15,1.28,1,2031.0,4
+L1_Ortodoxa_Pessoa,L1: Agenda Liberal-Ortodoxa Pura (Estilo Samuel Pessoa),NK,Longo_Prazo_2036_Ano10,2036,131.7,2.79,10.28,83.76,-103.67,2.34,3.15,1.83,18.68,14.77,0.6,0.54,aperto,0,127.42,8.67,0,2031.0,4
+L2_Ortodoxa_Travada,L2: Teste de Estresse — Ortodoxa Travada no Congresso,SFC,Curto_Prazo_2029_Ano3,2029,104.84,1.59,-1.02,97.48,-1.0,6.15,3.18,0.39,16.75,13.88,0.48,0.35,asfixia,1,103.06,-2.15,1,,10
+L2_Ortodoxa_Travada,L2: Teste de Estresse — Ortodoxa Travada no Congresso,SFC,Fim_Mandato_2030_Ano4,2030,106.6,1.61,-1.29,101.2,-2.08,5.91,3.1,0.59,16.83,13.92,0.48,0.34,asfixia,1,104.18,-2.79,1,,10
+L2_Ortodoxa_Travada,L2: Teste de Estresse — Ortodoxa Travada no Congresso,SFC,Longo_Prazo_2036_Ano10,2036,118.5,1.71,-2.24,128.03,-11.31,6.36,3.14,0.4,16.86,13.96,0.48,0.33,asfixia,1,111.79,-6.0,1,,10
+L2_Ortodoxa_Travada,L2: Teste de Estresse — Ortodoxa Travada no Congresso,NK,Curto_Prazo_2029_Ano3,2029,104.82,1.58,-0.72,100.96,-2.2,7.38,3.14,0.39,16.57,13.85,0.48,0.35,asfixia,1,103.04,-1.88,1,,10
+L2_Ortodoxa_Travada,L2: Teste de Estresse — Ortodoxa Travada no Congresso,NK,Fim_Mandato_2030_Ano4,2030,106.6,1.61,-0.88,106.05,-4.31,7.17,3.15,0.59,16.65,13.9,0.48,0.34,asfixia,1,104.19,-2.43,1,,10
+L2_Ortodoxa_Travada,L2: Teste de Estresse — Ortodoxa Travada no Congresso,NK,Longo_Prazo_2036_Ano10,2036,117.63,1.64,-1.5,159.14,-28.29,10.41,4.16,0.36,16.17,13.68,0.48,0.33,asfixia,1,111.05,-5.29,1,,10
+L3_Plural_Lula_IV,L3: Equipe Plural Lula IV em Convergencia,SFC,Curto_Prazo_2029_Ano3,2029,107.49,2.44,1.48,93.57,-4.91,5.43,3.2,0.6,17.99,14.61,1.05,0.37,asfixia,1,106.45,1.07,1,,10
+L3_Plural_Lula_IV,L3: Equipe Plural Lula IV em Convergencia,SFC,Fim_Mandato_2030_Ano4,2030,110.42,2.51,2.25,94.77,-8.51,4.93,3.06,1.06,18.45,14.91,1.05,0.36,asfixia,1,109.02,1.73,1,,10
+L3_Plural_Lula_IV,L3: Equipe Plural Lula IV em Convergencia,SFC,Longo_Prazo_2036_Ano10,2036,132.33,2.84,9.17,97.07,-42.27,4.49,3.02,1.4,18.96,15.26,1.05,0.35,asfixia,1,128.04,7.67,1,,10
+L3_Plural_Lula_IV,L3: Equipe Plural Lula IV em Convergencia,NK,Curto_Prazo_2029_Ano3,2029,107.3,2.38,1.63,95.35,-7.81,5.57,3.28,0.58,17.79,14.51,1.05,0.37,aperto,0,106.28,1.21,1,2033.0,6
+L3_Plural_Lula_IV,L3: Equipe Plural Lula IV em Convergencia,NK,Fim_Mandato_2030_Ano4,2030,110.36,2.5,2.61,96.2,-14.16,4.64,3.17,1.05,18.34,14.8,1.05,0.36,aperto,0,108.97,2.05,1,2033.0,6
+L3_Plural_Lula_IV,L3: Equipe Plural Lula IV em Convergencia,NK,Longo_Prazo_2036_Ano10,2036,132.4,2.85,10.87,94.54,-92.89,3.66,3.23,1.4,19.07,15.14,1.05,0.54,aperto,0,129.0,10.02,0,2033.0,6
