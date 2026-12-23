@@ -1,9 +1,44 @@
 {
   "meta": {
-    "atualizado_em_utc": "2026-12-22T01:20:00Z",
+    "atualizado_em_utc": "2026-12-22T20:03:41.407Z",
     "versao_schema": "1.0.0",
     "descricao": "Registro auditável e idempotente de publicações do MBC no Facebook e Instagram.",
-    "total_publicacoes": 0
+    "total_publicacoes": 2
   },
-  "publicacoes": []
+  "publicacoes": [
+    {
+      "artigo_id": "artigo_2026-12-21_economia_bc_juros",
+      "data_artigo": "2026-12-21",
+      "trilha": "economia",
+      "titulo": "Banco Central, Selic e Dívida: por que os juros pesam tanto no Brasil?",
+      "url_artigo": "https://brasilconhece.com.br/artigos/artigo_2026-12-21_economia_bc_juros.html",
+      "slides_urls": [
+        "https://brasilconhece.com.br/artigos/cards/artigo_2026-12-21_economia_bc_juros/slide_01.jpg",
+        "https://brasilconhece.com.br/artigos/cards/artigo_2026-12-21_economia_bc_juros/slide_02.jpg",
+        "https://brasilconhece.com.br/artigos/cards/artigo_2026-12-21_economia_bc_juros/slide_03.jpg",
+        "https://brasilconhece.com.br/artigos/cards/artigo_2026-12-21_economia_bc_juros/slide_04.jpg"
+      ],
+      "fb_post_id": "1471680422700189_122102267505590541",
+      "ig_media_id": "17935860540317020",
+      "ig_username": "brasilconhece",
+      "publicado_em_utc": "2026-12-22T20:03:41.407Z"
+    },
+    {
+      "artigo_id": "artigo_2026-12-22_protecao_bolso_juros",
+      "data_artigo": "2026-12-22",
+      "trilha": "protecao",
+      "titulo": "Como proteger o orçamento da família em um país de juros e spread altos",
+      "url_artigo": "https://brasilconhece.com.br/artigos/artigo_2026-12-22_protecao_bolso_juros.html",
+      "slides_urls": [
+        "https://brasilconhece.com.br/artigos/cards/artigo_2026-12-22_protecao_bolso_juros/slide_01.jpg",
+        "https://brasilconhece.com.br/artigos/cards/artigo_2026-12-22_protecao_bolso_juros/slide_02.jpg",
+        "https://brasilconhece.com.br/artigos/cards/artigo_2026-12-22_protecao_bolso_juros/slide_03.jpg",
+        "https://brasilconhece.com.br/artigos/cards/artigo_2026-12-22_protecao_bolso_juros/slide_04.jpg"
+      ],
+      "fb_post_id": "1471680422700189_122102263593590541",
+      "ig_media_id": "18023685590977596",
+      "ig_username": "brasilconhece",
+      "publicado_em_utc": "2026-12-22T19:57:55.351Z"
+    }
+  ]
 }
