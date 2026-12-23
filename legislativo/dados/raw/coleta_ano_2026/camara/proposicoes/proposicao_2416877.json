@@ -1,0 +1,44 @@
+{
+  "proposicao": {
+    "id": 2416877,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2416877",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 25,
+    "ano": 2024,
+    "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 - Código de Trânsito Brasileiro, para estabelecer a cassação do Documento de Habilitação do infrator que abandonar animal na rua, e dá outras providências.",
+    "dataApresentacao": "2024-02-05T09:02",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+    "statusProposicao": {
+      "dataHora": "2026-08-31T00:00",
+      "sequencia": 103,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/204494",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Expedição de Documento",
+      "codTipoTramitacao": "190",
+      "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
+      "codSituacao": 926,
+      "despacho": "Remessa ao Senado Federal por meio do Of. nº 193/2026/SGM-P.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3172340",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2416877/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Alteração, Código de Trânsito Brasileiro, cassação, Carteira Nacional de Habilitação (CNH), infrator, utilização, veículo automotor, abandono, animal, via pública.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2384128",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Meio Ambiente e Desenvolvimento Sustentável",
+    "Viação, Transporte e Mobilidade"
+  ]
+}

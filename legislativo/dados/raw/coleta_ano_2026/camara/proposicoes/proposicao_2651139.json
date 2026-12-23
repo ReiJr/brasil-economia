@@ -1,0 +1,41 @@
+{
+  "proposicao": {
+    "id": 2651139,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651139",
+    "siglaTipo": "PPP",
+    "codTipo": 192,
+    "numero": 1,
+    "ano": 0,
+    "ementa": "Parecer proferido em Plenário pelo Relator Dep. Hildo Rocha (MDB/MA) pela:\r\n• Comissão de Cultura, que conclui pela aprovação do Projeto de Lei nº 3.507, de 2026.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.507, de 2026.",
+    "dataApresentacao": "2026-11-05T10:00",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "statusProposicao": {
+      "dataHora": null,
+      "sequencia": null,
+      "siglaOrgao": null,
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/null",
+      "uriUltimoRelator": null,
+      "regime": ".",
+      "descricaoTramitacao": null,
+      "codTipoTramitacao": null,
+      "descricaoSituacao": null,
+      "codSituacao": null,
+      "despacho": "",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Indefinida"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651139/autores",
+    "descricaoTipo": "Parecer Proferido em Plenário",
+    "ementaDetalhada": null,
+    "keywords": null,
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3190426",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": []
+}

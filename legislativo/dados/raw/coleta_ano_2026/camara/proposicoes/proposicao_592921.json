@@ -1,0 +1,43 @@
+{
+  "proposicao": {
+    "id": 592921,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/592921",
+    "siglaTipo": "PDC",
+    "codTipo": 397,
+    "numero": 1290,
+    "ano": 2013,
+    "ementa": "Aprova o texto do Protocolo de Montevidéu sobre Compromisso com a Democracia no MERCOSUL (Ushuaia II), assinado em 19 de dezembro de 2011.",
+    "dataApresentacao": "2013-09-20T11:45",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2018",
+    "statusProposicao": {
+      "dataHora": "2026-11-11T12:13",
+      "sequencia": 81,
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/178977",
+      "regime": "Urgência (Art. 151, I \"j\", RICD)",
+      "descricaoTramitacao": "Apresentação de Proposição",
+      "codTipoTramitacao": "100",
+      "descricaoSituacao": "Transformado em Norma Jurídica",
+      "codSituacao": 1140,
+      "despacho": "Recebimento do Ofício nº 1426/2026 (SF) encaminhando autógrafo promulgado",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3193862",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/592921/autores",
+    "descricaoTipo": "Projeto de Decreto Legislativo de Acordos, tratados ou atos internacionais",
+    "ementaDetalhada": "",
+    "keywords": "Ato Internacional, Protocolo de Montevidéu, compromisso, democracia, Mercado Comum do Sul, Ushuaia II, alteração, aprovação, Congresso Nacional.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1139182",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Relações Internacionais e Comércio Exterior"
+  ]
+}

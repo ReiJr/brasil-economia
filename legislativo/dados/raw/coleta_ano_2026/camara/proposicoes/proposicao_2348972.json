@@ -1,0 +1,43 @@
+{
+  "proposicao": {
+    "id": 2348972,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2348972",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 580,
+    "ano": 2023,
+    "ementa": "Submete a desconstituição da coisa julgada tributária, contrária à decisão proferida em controle concentrado ou em sede de repercussão geral, à ação rescisória.",
+    "dataApresentacao": "2023-02-16T14:49",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2003",
+    "statusProposicao": {
+      "dataHora": "2026-06-12T00:00",
+      "sequencia": 69,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/220559",
+      "regime": "Ordinário (Art. 151, III, RICD)",
+      "descricaoTramitacao": "Apresentação de Proposição",
+      "codTipoTramitacao": "100",
+      "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
+      "codSituacao": 926,
+      "despacho": "Remessa ao Senado Federal por meio do Of. nº 447/2026/SGM-P.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3145262",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2348972/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Alteração, Código de Processo Civil (2015), coisa julgada, desconstituição, matéria tributária, contrário, proferimento, controle concentrado, sede, repercussão geral, ação decisória.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2235963",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Direito Civil e Processual Civil"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "proposicao": {
+    "id": 2625609,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2625609",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 5961,
+    "ano": 2025,
+    "ementa": "Autoriza a criação do Fundo de Crédito à Exportação (FCE), e altera a Lei nº 5.662, de 21 de junho de 1971, para autorizar a constituição de subsidiárias e controladas pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES), e a Lei nº 12.712, de 30 de agosto de 2012, para adequar normas operacionais de garantia para operações de Seguro de Crédito à Exportação",
+    "dataApresentacao": "2026-05-18T15:56",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+    "statusProposicao": {
+      "dataHora": "2026-09-09T00:00",
+      "sequencia": 38,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/204436",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Transformado em Norma Jurídica com Veto Parcial",
+      "codTipoTramitacao": "1012",
+      "descricaoSituacao": "Transformado em Norma Jurídica",
+      "codSituacao": 1140,
+      "despacho": "Transformado na Lei Ordinária 15501/2026. DOU 10/09/2026 PÁG 01 COL 01. Vetado parcialmente. Razões do veto:(MSC-PE 746/2026)  DOU 10/09/2026 PÁG 03 COL 01.",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2625609/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Alteração, lei federal, Banco Nacional de Desenvolvimento Econômico e Social (BNDES), autorização, Sociedade subsidiária integral, Empresa controlada, criação, Fundo de natureza contábil, caráter financeiro, financiamento, recursos, Exportador (profissão), Empresa exportadora, risco comercial, risco político, risco extraordinário, instituição financeira, operacionalização, Microempresa, Pequena empresa, Média empresa, Fundo de Garantia à Exportação (FGE), Seguro de crédito à exportação (SCE).",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3131944",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Economia",
+    "Finanças Públicas e Orçamento",
+    "Indústria, Comércio e Serviços",
+    "Relações Internacionais e Comércio Exterior"
+  ]
+}

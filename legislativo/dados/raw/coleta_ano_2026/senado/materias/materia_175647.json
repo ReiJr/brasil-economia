@@ -1,0 +1,184 @@
+{
+  "DetalheMateria": {
+    "noNamespaceSchemaLocation": "https://legis.senado.leg.br/dadosabertos/dados/DetalheMateriav7.xsd",
+    "Metadados": {
+      "Versao": "23/12/2026 08:03:37",
+      "VersaoServico": "7",
+      "DataVersaoServico": "2021-09-14",
+      "DescricaoDataSet": "Detalhes da matéria.",
+      "Descontinuacao": {
+        "DataDepreciacao": "2025-03-18",
+        "DataDesativacaoCompleta": "2026-02-01",
+        "UrlServicoSubstituto": "https://legis.senado.leg.br/dadosabertos/processo/{idProcesso}"
+      }
+    },
+    "Materia": {
+      "IdentificacaoMateria": {
+        "CodigoMateria": "175647",
+        "SiglaCasaIdentificacaoMateria": "SF",
+        "SiglaSubtipoMateria": "PLP",
+        "DescricaoSubtipoMateria": "Projeto de Lei Complementar",
+        "NumeroMateria": "00230",
+        "AnoMateria": "2025",
+        "DescricaoObjetivoProcesso": "Revisora",
+        "DescricaoIdentificacaoMateria": "PLP 230/2025",
+        "IndicadorTramitando": "Não",
+        "IdentificacaoProcesso": "9101131"
+      },
+      "DadosBasicosMateria": {
+        "EmentaMateria": "Altera a Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), para vedar a limitação de empenho e movimentação financeira das despesas relativas ao Fundo de Universalização dos Serviços de Telecomunicações (Fust), e a Lei nº 9.998, de 17 de agosto de 2000, para os fins que especifica.",
+        "IndexacaoMateria": " ALTERAÇÃO ,  LEI FEDERAL ,  FUNDO DE UNIVERSALIZAÇÃO DOS SERVIÇOS DE TELECOMUNICAÇÕES (FUST) ,  AMPLIAÇÃO ,  APLICAÇÃO ,  RECURSOS FINANCEIROS ,  GARANTIA ,  ACESSO ,  INTERNET ,  ESCOLA PUBLICA ,  EDUCAÇÃO BASICA ,  ZONA RURAL ,  AUMENTO ,  PERCENTAGEM ,  UTILIZAÇÃO ,  RECEITA ,  AUSENCIA ,  REEMBOLSO ,  PROIBIÇÃO ,  LIMITAÇÃO ,  EXECUÇÃO ORÇAMENTARIA ,  PROGRAMAÇÃO FINANCEIRA ,  FONTE ,  VINCULAÇÃO ,  IMPOSSIBILIDADE ,  DESVIO ,  RECURSOS ORÇAMENTARIOS ,  RESERVA DE CONTINGENCIA ,  PRORROGAÇÃO ,  BENEFICIO FISCAL ,  PRAZO DETERMINADO ,  PRESTAÇÃO DE CONTAS ,  CONSELHO GESTOR ,  COMPETENCIA ,  REGULAMENTAÇÃO ,  DESEMPENHO FUNCIONAL ,  MONITORAMENTO ,  AVALIAÇÃO ,  DESCUMPRIMENTO ,  OBRIGAÇÕES ,  SANÇÃO . ALTERAÇÃO ,  LEI COMPLEMENTAR ,  LEI DE RESPONSABILIDADE FISCAL ,  PROIBIÇÃO ,  LIMITAÇÃO ,  EMPENHO ,  DESPESA ,  DESTINAÇÃO ,  EXECUÇÃO ORÇAMENTARIA ,  PROGRAMA ,  PROJETO ,  PLANO ,  INICIATIVA ,  APROVAÇÃO ,  FUNDO DE UNIVERSALIZAÇÃO DOS SERVIÇOS DE TELECOMUNICAÇÕES (FUST) .",
+        "Autor": "Câmara dos Deputados",
+        "CasaIniciadoraNoLegislativo": "CD",
+        "IndicadorComplementar": "Sim",
+        "DataApresentacao": "2026-08-31",
+        "NaturezaMateria": {
+          "CodigoNatureza": "11",
+          "NomeNatureza": "NORMA_GERAL",
+          "DescricaoNatureza": "Norma Geral"
+        },
+        "CodMateriaSucessoraNoSenado": "176760"
+      },
+      "Classificacoes": {
+        "Classificacao": [
+          {
+            "CodigoClasse": "33804820",
+            "DescricaoClasse": "Fundos Públicos",
+            "DescricaoClasseHierarquica": "Economia e Desenvolvimento / Finanças Públicas / Fundos Públicos"
+          },
+          {
+            "CodigoClasse": "33804955",
+            "DescricaoClasse": "Desoneração Fiscal",
+            "DescricaoClasseHierarquica": "Economia e Desenvolvimento / Tributos / Desoneração Fiscal"
+          },
+          {
+            "CodigoClasse": "33805857",
+            "DescricaoClasse": "Execução Financeira e Orçamentária",
+            "DescricaoClasseHierarquica": "Orçamento Público / Orçamento Anual / Execução Financeira e Orçamentária"
+          },
+          {
+            "CodigoClasse": "33809288",
+            "DescricaoClasse": "Educação Básica",
+            "DescricaoClasseHierarquica": "Política Social / Educação / Educação Básica"
+          }
+        ]
+      },
+      "OrigemMateria": {
+        "SiglaCasaOrigem": "CD"
+      },
+      "OutrosNumerosDaMateria": {
+        "OutroNumeroDaMateria": [
+          {
+            "IdentificacaoMateria": {
+              "SiglaCasaIdentificacaoMateria": "CD",
+              "SiglaSubtipoMateria": "PLP",
+              "NumeroMateria": "00230",
+              "AnoMateria": "2025",
+              "IndicadorTramitando": "Sim"
+            },
+            "DescricaoTipoNumeracao": "OutroNúmero"
+          }
+        ]
+      },
+      "MateriasRelacionadas": {
+        "MateriaRelacionada": [
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "176180",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "744",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "176760",
+              "SiglaCasaIdentificacaoMateria": "CN",
+              "SiglaSubtipoMateria": "VET",
+              "NumeroMateria": "58",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "VETO"
+            }
+          }
+        ]
+      },
+      "DecisaoEDestino": {
+        "Decisao": {
+          "Data": "2026-11-11",
+          "Sigla": "APROVADA_NO_PLENARIO",
+          "Descricao": "Aprovada pelo Plenário"
+        },
+        "Destino": {
+          "Sigla": "SANCAO",
+          "Descricao": "À sanção"
+        }
+      },
+      "NormaGerada": {
+        "IdentificacaoNorma": {
+          "CodigoNorma": "44565132",
+          "SiglaTipoNorma": "LCP",
+          "DescricaoTipoNorma": "Lei Complementar",
+          "NumeroNorma": "240",
+          "AnoNorma": "2026",
+          "UrlNorma": "https://legis.senado.leg.br/legislacao/DetalhaSigen.action?id=44565132",
+          "DataNorma": "2026-12-04",
+          "DataPublicacao": "2026-12-07",
+          "SiglaVeiculoPublicacao": "DOU",
+          "DescricaoVeiculoPublicacao": "[Diário Oficial da União  de 07/12/2026] (p. 5, col. 1)"
+        }
+      },
+      "OutrasInformacoes": {
+        "Servico": [
+          {
+            "NomeServico": "AtualizacaoMateria",
+            "DescricaoServico": "Mostra as atualizações mais recentes da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/atualizacoes/175647"
+          },
+          {
+            "NomeServico": "AutoriaMateria",
+            "DescricaoServico": "Lista o(s) autor(es) da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/autoria/175647"
+          },
+          {
+            "NomeServico": "EmendaMateria",
+            "DescricaoServico": "Emendas da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/emendas/175647"
+          },
+          {
+            "NomeServico": "MovimentacaoMateria",
+            "DescricaoServico": "Informes legislativos, movimentações, despachos, prazos, ordens do dia em que constou, etc.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/movimentacoes/175647"
+          },
+          {
+            "NomeServico": "RelatoriaMateria",
+            "DescricaoServico": "Relatoria atual e relatorias encerradas (histórico) da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/relatorias/175647"
+          },
+          {
+            "NomeServico": "SituacaoAtualMateria",
+            "DescricaoServico": "Traz a situação e a localização atuais de uma ou mais matérias",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/situacaoatual/175647"
+          },
+          {
+            "NomeServico": "TextoMateria",
+            "DescricaoServico": "Textos da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/textos/175647"
+          },
+          {
+            "NomeServico": "VotacaoMateria",
+            "DescricaoServico": "Votações da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/votacoes/175647"
+          },
+          {
+            "NomeServico": "VotacoesComissao",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/votacaoComissao/materia/PLP/230/2025"
+          }
+        ]
+      }
+    }
+  }
+}

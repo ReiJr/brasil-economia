@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2254065,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2254065",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 2994,
+    "ano": 2020,
+    "ementa": "Altera a Lei nº 11.771, de 17 de setembro de 2008, para dispor sobre o Turismo Colaborativo.",
+    "dataApresentacao": "2020-05-29T13:40",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/6066",
+    "statusProposicao": {
+      "dataHora": "2026-12-17T14:02",
+      "sequencia": 152,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/179000",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Recebimento - Relator(a)",
+      "codTipoTramitacao": "501",
+      "descricaoSituacao": "Pronta para Pauta",
+      "codSituacao": 924,
+      "despacho": "Apresentação do PRLP n. 2 PLEN (Parecer Preliminar de Plenário), pelo Deputado Marcelo Álvaro Antônio (PL/MG).",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2254065/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Alteração, Lei Geral do Turismo, regulamentação, turismo colaborativo, Política Nacional de Turismo.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1899178",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Indústria, Comércio e Serviços",
+    "Trabalho e Emprego",
+    "Turismo"
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "resumo": {
+    "id": "2525254-18",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2525254-18",
+    "data": "2026-06-17",
+    "dataHoraRegistro": "2026-06-17T20:05:10",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": null,
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 3557/2026.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2525254,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2525254",
+        "siglaTipo": "PDL",
+        "codTipo": 557,
+        "numero": 717,
+        "ano": 2024,
+        "ementa": "Susta o art. 2º do Decreto nº 1.775, de 8 de janeiro de 1996, que “dispõe sobre o procedimento administrativo de demarcação das terras indígenas e dá outras providências”, o Decreto nº 12.289, de 4 de dezembro de 2024, que “homologa a demarcação administrativa da terra indígena Toldo Imbu, localizada no Município de Abelardo Luz, Estado de Santa Catarina”, e o Decreto  nº 12.290, de 4 de dezembro de 2024, que “homologa a demarcação administrativa da terra indígena Morro dos Cavalos, localizada no Município de Palhoça, Estado de Santa Catarina”.",
+        "dataApresentacao": "2025-06-12T10:25"
+      }
+    ],
+    "id": "2525254-18",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2525254-18",
+    "data": "2026-06-17",
+    "dataHoraRegistro": "2026-06-17T20:05:10",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": null,
+    "idEvento": null,
+    "descricao": "Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 3557/2026.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": null,
+    "dataHoraUltimaAberturaVotacao": null,
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": null,
+      "descricao": "Apresentação do PDL n. 717/2024 (Projeto de Decreto Legislativo), pelo Senado Federal, que \"Susta o art. 2º do Decreto nº 1.775, de 8 de janeiro de 1996, que “dispõe sobre o procedimento administrativo de demarcação das terras indígenas e dá outras providências”, o Decreto nº 12.289, de 4 de dezembro de 2024, que “homologa a demarcação administrativa da terra indígena Toldo Imbu, localizada no Município de Abelardo Luz, Estado de Santa Catarina”, e o Decreto  nº 12.290, de 4 de dezembro de 2024, que “homologa a demarcação administrativa da terra indígena Morro dos Cavalos, localizada no Município de Palhoça, Estado de Santa Catarina”\".",
+      "uriProposicaoCitada": null
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2633438,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2633438",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PDL 717/2024",
+        "dataApresentacao": "2026-06-17T17:09"
+      },
+      {
+        "id": 2633439,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2633439",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PDL 717/2024-Requerimento de Retirada de Matéria da Pauta - PDL 717/2024",
+        "dataApresentacao": "2026-06-17T17:09"
+      },
+      {
+        "id": 2633434,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2633434",
+        "siglaTipo": "RPD",
+        "codTipo": 892,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - PDL 717/2024",
+        "dataApresentacao": "2026-06-17T16:59"
+      },
+      {
+        "id": 2633435,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2633435",
+        "siglaTipo": "RPD",
+        "codTipo": 467,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação Matéria Urgente",
+        "dataApresentacao": "2026-06-17T16:59"
+      },
+      {
+        "id": 2633436,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2633436",
+        "siglaTipo": "RPD",
+        "codTipo": 1043,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Votação Matéria Urgente - PDL 717/2024-Requerimento de Adiamento da Votação Matéria Urgente",
+        "dataApresentacao": "2026-06-17T16:59"
+      },
+      {
+        "id": 2633410,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2633410",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 3557,
+        "ano": 2026,
+        "ementa": "Requer urgência (art. 155 do Regimento Interno da Câmara dos Deputados) para apreciação do Projeto de Decreto Legislativo nº 717, de 2024.",
+        "dataApresentacao": "2026-06-17T16:36"
+      },
+      {
+        "id": 2633406,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2633406",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PDL 717/2024",
+        "dataApresentacao": "2026-06-17T16:21"
+      },
+      {
+        "id": 2633407,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2633407",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PDL 717/2024-Requerimento de Retirada de Matéria da Pauta - PDL 717/2024",
+        "dataApresentacao": "2026-06-17T16:21"
+      },
+      {
+        "id": 2632856,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2632856",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PDL 717/2024",
+        "dataApresentacao": "2026-06-16T19:14"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

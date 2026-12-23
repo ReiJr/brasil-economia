@@ -1,0 +1,184 @@
+{
+  "DetalheMateria": {
+    "noNamespaceSchemaLocation": "https://legis.senado.leg.br/dadosabertos/dados/DetalheMateriav7.xsd",
+    "Metadados": {
+      "Versao": "23/12/2026 08:33:36",
+      "VersaoServico": "7",
+      "DataVersaoServico": "2021-09-14",
+      "DescricaoDataSet": "Detalhes da matéria.",
+      "Descontinuacao": {
+        "DataDepreciacao": "2025-03-18",
+        "DataDesativacaoCompleta": "2026-02-01",
+        "UrlServicoSubstituto": "https://legis.senado.leg.br/dadosabertos/processo/{idProcesso}"
+      }
+    },
+    "Materia": {
+      "IdentificacaoMateria": {
+        "CodigoMateria": "175446",
+        "SiglaCasaIdentificacaoMateria": "SF",
+        "SiglaSubtipoMateria": "PLP",
+        "DescricaoSubtipoMateria": "Projeto de Lei Complementar",
+        "NumeroMateria": "00114",
+        "AnoMateria": "2026",
+        "DescricaoObjetivoProcesso": "Revisora",
+        "DescricaoIdentificacaoMateria": "PLP 114/2026",
+        "IndicadorTramitando": "Não",
+        "IdentificacaoProcesso": "9095355"
+      },
+      "DadosBasicosMateria": {
+        "EmentaMateria": "Dispõe sobre regras para renúncias de receita com o objetivo de mitigar os impactos econômicos causados pelo choque no mercado internacional de energia decorrente do conflito no Oriente Médio e excepcionaliza os benefícios tributários destinados à Política Nacional de Minerais Críticos e Estratégicos, ao Programa de Desenvolvimento da Indústria de Fertilizantes e à realização da Copa do Mundo Feminina, e dá outras providências.",
+        "ApelidoMateria": "PLP dos Combustíveis",
+        "IndexacaoMateria": " CRIAÇÃO ,  LEI COMPLEMENTAR ,  INAPLICABILIDADE ,  CARATER EXCEPCIONAL ,  NORMAS ,  RESTRIÇÃO ,  BENEFICIO FISCAL ,  RENUNCIA ,  RECEITA ,  AMBITO ,  POLITICA NACIONAL ,  MINERAL ,  TERRAS RARAS ,  PROGRAMA DE DESENVOLVIMENTO ,  INDUSTRIA ,  FERTILIZANTE ,  BIOFERTILIZANTE ,  REALIZAÇÃO ,  COMPETIÇÃO ESPORTIVA ,  ESPORTE FEMININO ,  CAMPEONATO MUNDIAL ,  FUTEBOL ,  ATO ,  PODER PUBLICO ,  REDUÇÃO ,  EFEITO ,  NATUREZA ECONOMICA ,  MERCADO ,  ENERGIA ,  CONFLITO ,  GUERRA ,  ORIENTE MEDIO ,  ABRANGENCIA ,  ALIQUOTA ,  TRIBUTOS ,  IMPOSTO DE IMPORTAÇÃO ,  PRODUÇÃO ,  COMERCIALIZAÇÃO ,  OLEO DIESEL ,  Biodiesel ,  GASOLINA ,  ETANOL ,  QUEROSENE ,  POLITICA PUBLICA ,  SUBVENÇÃO ,  RESSARCIMENTO ,  SETOR ,  COMBUSTIVEL ,  PRODUTOR ,  PESSOA JURIDICA ,  COOPERATIVA ,  ALCOOL HIDRATADO ,  POSSIBILIDADE ,  CRITERIOS ,  PROCEDIMENTO ,  COMPENSAÇÃO ,  CREDITO TRIBUTARIO ,  PROGRAMA DE INTEGRAÇÃO SOCIAL E PROGRAMA DE FORMAÇÃO DO PATRIMONIO DO SERVIDOR PUBLICO (PIS-PASEP) ,  CONTRIBUIÇÃO PARA FINANCIAMENTO DA SEGURIDADE SOCIAL (COFINS) ,  COMPETENCIA ,  FORNECIMENTO ,  DADOS ,  AGENCIA NACIONAL DO PETROLEO GAS NATURAL E BIOCOMBUSTIVEIS (ANP) ,  REQUISITOS ,  ISENÇÃO FISCAL ,  PRAZO DETERMINADO ,  ADICIONAL AO FRETE PARA RENOVAÇÃO DA MARINHA MERCANTE (AFRMM) ,  FIXAÇÃO ,  PROIBIÇÃO ,  DESPESA ORÇAMENTARIA ,  HIPOTESE ,  OCORRENCIA ,  DEFICIT . ALTERAÇÃO ,  LEI COMPLEMENTAR ,  Imposto sobre Bens e Serviços (IBS) ,  Contribuição Social sobre Bens e Serviços (CBS) ,  SUSPENSÃO ,  INCIDENCIA ,  PRODUTO AGROPECUARIO ,  DESTINAÇÃO ,  EXTERIOR ,  FIXAÇÃO ,  REQUISITOS ,  PERCENTAGEM ,  RECEITA BRUTA ,  EXPORTAÇÃO ,  CRITERIOS ,  CALCULO ,  CARGA TRIBUTARIA ,  COMBUSTIVEL ,  OBJETIVO ,  DEFINIÇÃO ,  ALIQUOTA . ALTERAÇÃO ,  LEI COMPLEMENTAR ,  REDUÇÃO ,  INCENTIVO FISCAL ,  BENEFICIO FISCAL ,  EXCEÇÃO ,  PESSOA JURIDICA ,  SOCIEDADE CIVIL ,  INSTITUIÇÃO ASSISTENCIAL ,  AUSENCIA ,  OBJETIVO ,  LUCRO . ALTERAÇÃO ,  LEI COMPLEMENTAR ,  AUTORIZAÇÃO ,  DESPESA ,  EXECUTIVO ,  PROJETO ,  ESTRATEGIA ,  DEFESA NACIONAL ,  EXERCICIO FINANCEIRO ,  EXCLUSÃO ,  META FISCAL ,  LEI DE DIRETRIZES ORÇAMENTARIAS (LDO) ,  LIMITAÇÃO ,  VALORES . ALTERAÇÃO ,  LEI FEDERAL ,  LIMITAÇÃO ,  VALORES ,  AUTORIZAÇÃO ,  EXECUTIVO ,  ANTECIPAÇÃO ,  RECEITA ,  Fundo Social (FS) ,  DESTINAÇÃO ,  RECURSOS FINANCEIROS ,  EDUCAÇÃO ,  SAUDE ,  EXERCICIO FINANCEIRO .",
+        "Autor": "Câmara dos Deputados",
+        "CasaIniciadoraNoLegislativo": "CD",
+        "IndicadorComplementar": "Sim",
+        "DataApresentacao": "2026-08-12",
+        "NaturezaMateria": {
+          "CodigoNatureza": "11",
+          "NomeNatureza": "NORMA_GERAL",
+          "DescricaoNatureza": "Norma Geral"
+        }
+      },
+      "Classificacoes": {
+        "Classificacao": [
+          {
+            "CodigoClasse": "33685865",
+            "DescricaoClasse": "Administração Pública Indireta",
+            "DescricaoClasseHierarquica": "Administração Pública / Organização Administrativa / Administração Pública Indireta"
+          },
+          {
+            "CodigoClasse": "33769191",
+            "DescricaoClasse": "Sistema Financeiro Nacional",
+            "DescricaoClasseHierarquica": "Economia e Desenvolvimento / Sistema Financeiro Nacional"
+          },
+          {
+            "CodigoClasse": "33805617",
+            "DescricaoClasse": "Direito Penal e Penitenciário",
+            "DescricaoClasseHierarquica": "Jurídico / Direito Penal e Penitenciário"
+          },
+          {
+            "CodigoClasse": "33809333",
+            "DescricaoClasse": "Direitos Humanos e Minorias",
+            "DescricaoClasseHierarquica": "Política Social / Proteção Social / Direitos Humanos e Minorias"
+          }
+        ]
+      },
+      "OrigemMateria": {
+        "SiglaCasaOrigem": "CD"
+      },
+      "OutrosNumerosDaMateria": {
+        "OutroNumeroDaMateria": [
+          {
+            "IdentificacaoMateria": {
+              "SiglaCasaIdentificacaoMateria": "CD",
+              "SiglaSubtipoMateria": "PLP",
+              "NumeroMateria": "00114",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Sim"
+            },
+            "DescricaoTipoNumeracao": "OutroNúmero"
+          }
+        ]
+      },
+      "MateriasRelacionadas": {
+        "MateriaRelacionada": [
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "175447",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "587",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "175448",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "588",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          }
+        ]
+      },
+      "DecisaoEDestino": {
+        "Decisao": {
+          "Data": "2026-08-12",
+          "Sigla": "APROVADA_NO_PLENARIO",
+          "Descricao": "Aprovada pelo Plenário"
+        },
+        "Destino": {
+          "Sigla": "SANCAO",
+          "Descricao": "À sanção"
+        }
+      },
+      "NormaGerada": {
+        "IdentificacaoNorma": {
+          "CodigoNorma": "43717839",
+          "SiglaTipoNorma": "LCP",
+          "DescricaoTipoNorma": "Lei Complementar",
+          "NumeroNorma": "235",
+          "AnoNorma": "2026",
+          "UrlNorma": "https://legis.senado.leg.br/legislacao/DetalhaSigen.action?id=43717839",
+          "DataNorma": "2026-08-27",
+          "DataPublicacao": "2026-08-28",
+          "SiglaVeiculoPublicacao": "DOU",
+          "DescricaoVeiculoPublicacao": "[Diário Oficial da União  de 28/08/2026] (p. 1, col. 1)"
+        }
+      },
+      "OutrasInformacoes": {
+        "Servico": [
+          {
+            "NomeServico": "AtualizacaoMateria",
+            "DescricaoServico": "Mostra as atualizações mais recentes da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/atualizacoes/175446"
+          },
+          {
+            "NomeServico": "AutoriaMateria",
+            "DescricaoServico": "Lista o(s) autor(es) da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/autoria/175446"
+          },
+          {
+            "NomeServico": "EmendaMateria",
+            "DescricaoServico": "Emendas da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/emendas/175446"
+          },
+          {
+            "NomeServico": "MovimentacaoMateria",
+            "DescricaoServico": "Informes legislativos, movimentações, despachos, prazos, ordens do dia em que constou, etc.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/movimentacoes/175446"
+          },
+          {
+            "NomeServico": "RelatoriaMateria",
+            "DescricaoServico": "Relatoria atual e relatorias encerradas (histórico) da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/relatorias/175446"
+          },
+          {
+            "NomeServico": "SituacaoAtualMateria",
+            "DescricaoServico": "Traz a situação e a localização atuais de uma ou mais matérias",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/situacaoatual/175446"
+          },
+          {
+            "NomeServico": "TextoMateria",
+            "DescricaoServico": "Textos da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/textos/175446"
+          },
+          {
+            "NomeServico": "VotacaoMateria",
+            "DescricaoServico": "Votações da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/votacoes/175446"
+          },
+          {
+            "NomeServico": "VotacoesComissao",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/votacaoComissao/materia/PLP/114/2026"
+          }
+        ]
+      }
+    }
+  }
+}

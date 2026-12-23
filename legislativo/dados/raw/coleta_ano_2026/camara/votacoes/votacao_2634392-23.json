@@ -1,0 +1,62 @@
+{
+  "resumo": {
+    "id": "2634392-23",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2634392-23",
+    "data": "2026-09-03",
+    "dataHoraRegistro": "2026-09-03T16:48:53",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82965",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovada a Medida Provisória nº 1.369, de 2026.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2634392,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2634392",
+        "siglaTipo": "MPV",
+        "codTipo": 291,
+        "numero": 1369,
+        "ano": 2026,
+        "ementa": "Altera a Lei nº15.201, de 9 de setembro de 2025, que institui o Programa de Gerenciamento de Benefícios no âmbito do Instituto Nacional do Seguro Social e do Departamento de Perícia Médica Federal da Secretaria de Regime Geral de Previdência Social\ndo Ministério da Previdência Social.",
+        "dataApresentacao": "2026-06-19T00:00"
+      }
+    ],
+    "id": "2634392-23",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2634392-23",
+    "data": "2026-09-03",
+    "dataHoraRegistro": "2026-09-03T16:48:53",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82965",
+    "idEvento": 82965,
+    "descricao": "Aprovada a Medida Provisória nº 1.369, de 2026.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação, quanto ao mérito, em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-09-03T16:48:39",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": null,
+      "descricao": null,
+      "uriProposicaoCitada": null
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2646412,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2646412",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao MPV 1369/2026",
+        "dataApresentacao": "2026-09-03T00:00"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

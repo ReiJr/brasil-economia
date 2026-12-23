@@ -1,0 +1,186 @@
+{
+  "DetalheMateria": {
+    "noNamespaceSchemaLocation": "https://legis.senado.leg.br/dadosabertos/dados/DetalheMateriav7.xsd",
+    "Metadados": {
+      "Versao": "23/12/2026 08:33:36",
+      "VersaoServico": "7",
+      "DataVersaoServico": "2021-09-14",
+      "DescricaoDataSet": "Detalhes da matéria.",
+      "Descontinuacao": {
+        "DataDepreciacao": "2025-03-18",
+        "DataDesativacaoCompleta": "2026-02-01",
+        "UrlServicoSubstituto": "https://legis.senado.leg.br/dadosabertos/processo/{idProcesso}"
+      }
+    },
+    "Materia": {
+      "IdentificacaoMateria": {
+        "CodigoMateria": "171682",
+        "SiglaCasaIdentificacaoMateria": "SF",
+        "SiglaSubtipoMateria": "PLP",
+        "DescricaoSubtipoMateria": "Projeto de Lei Complementar",
+        "NumeroMateria": "00124",
+        "AnoMateria": "2022",
+        "DescricaoObjetivoProcesso": "Substitutivo",
+        "DescricaoIdentificacaoMateria": "PLP 124/2022 (Substitutivo-CD)",
+        "IndicadorTramitando": "Não",
+        "IdentificacaoProcesso": "8957659"
+      },
+      "DadosBasicosMateria": {
+        "EmentaMateria": "Altera a Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), a fim de estabelecer normas gerais sobre solução de controvérsias, consensualidade e processo administrativo em matéria tributária e aduaneira; e altera a Lei nº 9.430, de 27 de dezembro de 1996.",
+        "IndexacaoMateria": " ALTERAÇÃO ,  LEI FEDERAL ,  LEGISLAÇÃO TRIBUTARIA ,  LANÇAMENTO ,  EX OFFICIO ,  TRIBUTOS ,  FIXAÇÃO ,  MULTA ,  DESCUMPRIMENTO . SUBSTITUTIVO ,  CAMARA DOS DEPUTADOS ,  ALTERAÇÃO ,  LEI COMPLEMENTAR ,  CODIGO TRIBUTARIO NACIONAL ,  INTERPRETAÇÃO ,  INTEGRAÇÃO ,  LEGISLAÇÃO TRIBUTARIA ,  LEGISLAÇÃO ADUANEIRA ,  DECISÃO ,  DUVIDA ,  CONSULTA ,  PROCESSO ADMINISTRATIVO ,  FIXAÇÃO ,  PENALIDADE ,  PROPORCIONALIDADE ,  HIPOTESE ,  SOLIDARIEDADE ,  DOMICILIO TRIBUTARIO ,  MEIO ELETRONICO ,  EXCLUSÃO ,  RESPONSABILIDADE ,  DENUNCIA ,  LANÇAMENTO ,  SUSPENSÃO ,  APLICAÇÃO ,  MULTA ,  ARBITRAGEM ,  DECISÃO ADMINISTRATIVA ,  DECISÃO JUDICIAL ,  FATO GERADOR ,  DISPOSIÇÕES GERAIS ,  EXIGIBILIDADE ,  EXTINÇÃO ,  CREDITO TRIBUTARIO ,  INDICE DE ATUALIZAÇÃO MONETARIA ,  ADMISSÃO ,  TRANSAÇÃO ,  MEDIAÇÃO ,  INTERRUPÇÃO ,  PRESCRIÇÃO ,  EFEITO VINCULANTE ,  FISCALIZAÇÃO ,  REQUISITOS ,  INFORMAÇÕES ,  PROCEDIMENTO ,  FAZENDA PUBLICA ,  COMPARTILHAMENTO ,  DADOS ,  PROCESSO ADMINISTRATIVO FISCAL ,  NORMAS GERAIS ,  SOLUÇÃO ,  CONTROVERSIA ,  AUTO DE INFRAÇÃO ,  JULGAMENTO ,  DIREITOS ,  DEVERES ,  CONTRIBUINTE .",
+        "Autor": "Câmara dos Deputados",
+        "CasaIniciadoraNoLegislativo": "SF",
+        "IndicadorComplementar": "Não",
+        "DataApresentacao": "2025-11-17",
+        "NaturezaMateria": {
+          "CodigoNatureza": "10",
+          "NomeNatureza": "NORMA_JURIDICA",
+          "DescricaoNatureza": "Norma Jurídica"
+        },
+        "CodMateriaAntecessoraNoSenado": "154736",
+        "CodMateriaSucessoraNoSenado": "175753"
+      },
+      "Classificacoes": {
+        "Classificacao": [
+          {
+            "CodigoClasse": "33804940",
+            "DescricaoClasse": "Tributos",
+            "DescricaoClasseHierarquica": "Economia e Desenvolvimento / Tributos"
+          },
+          {
+            "CodigoClasse": "33805002",
+            "DescricaoClasse": "Administração Tributária",
+            "DescricaoClasseHierarquica": "Economia e Desenvolvimento / Tributos / Administração Tributária"
+          }
+        ]
+      },
+      "OrigemMateria": {
+        "SiglaCasaOrigem": "SF"
+      },
+      "OutrosNumerosDaMateria": {
+        "OutroNumeroDaMateria": [
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "154736",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "PLP",
+              "NumeroMateria": "00124",
+              "AnoMateria": "2022",
+              "IndicadorTramitando": "Não"
+            },
+            "DescricaoTipoNumeracao": "OutroNúmero"
+          },
+          {
+            "IdentificacaoMateria": {
+              "SiglaCasaIdentificacaoMateria": "CD",
+              "SiglaSubtipoMateria": "PLP",
+              "NumeroMateria": "00124",
+              "AnoMateria": "2022",
+              "IndicadorTramitando": "Sim"
+            },
+            "DescricaoTipoNumeracao": "OutroNúmero"
+          }
+        ]
+      },
+      "MateriasRelacionadas": {
+        "MateriaRelacionada": [
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "174746",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "467",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "175753",
+              "SiglaCasaIdentificacaoMateria": "CN",
+              "SiglaSubtipoMateria": "VET",
+              "NumeroMateria": "48",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Sim",
+              "SiglaTipoRelacao": "VETO"
+            }
+          }
+        ]
+      },
+      "DecisaoEDestino": {
+        "Decisao": {
+          "Data": "2026-08-12",
+          "Sigla": "APROVADA_PARCIALMENTE",
+          "Descricao": "Aprovada parcialmente pelo Plenário"
+        },
+        "Destino": {
+          "Sigla": "SANCAO",
+          "Descricao": "À sanção"
+        }
+      },
+      "NormaGerada": {
+        "IdentificacaoNorma": {
+          "CodigoNorma": "43756276",
+          "SiglaTipoNorma": "LCP",
+          "DescricaoTipoNorma": "Lei Complementar",
+          "NumeroNorma": "236",
+          "AnoNorma": "2026",
+          "UrlNorma": "https://legis.senado.leg.br/legislacao/DetalhaSigen.action?id=43756276",
+          "DataNorma": "2026-09-04",
+          "DataPublicacao": "2026-09-04",
+          "SiglaVeiculoPublicacao": "DOUE",
+          "DescricaoVeiculoPublicacao": "[Diário Oficial da União - Edição Extra  de 04/09/2026 - nº 168-B] (p. 3, col. 1)"
+        }
+      },
+      "OutrasInformacoes": {
+        "Servico": [
+          {
+            "NomeServico": "AtualizacaoMateria",
+            "DescricaoServico": "Mostra as atualizações mais recentes da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/atualizacoes/171682"
+          },
+          {
+            "NomeServico": "AutoriaMateria",
+            "DescricaoServico": "Lista o(s) autor(es) da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/autoria/171682"
+          },
+          {
+            "NomeServico": "EmendaMateria",
+            "DescricaoServico": "Emendas da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/emendas/171682"
+          },
+          {
+            "NomeServico": "MovimentacaoMateria",
+            "DescricaoServico": "Informes legislativos, movimentações, despachos, prazos, ordens do dia em que constou, etc.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/movimentacoes/171682"
+          },
+          {
+            "NomeServico": "RelatoriaMateria",
+            "DescricaoServico": "Relatoria atual e relatorias encerradas (histórico) da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/relatorias/171682"
+          },
+          {
+            "NomeServico": "SituacaoAtualMateria",
+            "DescricaoServico": "Traz a situação e a localização atuais de uma ou mais matérias",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/situacaoatual/171682"
+          },
+          {
+            "NomeServico": "TextoMateria",
+            "DescricaoServico": "Textos da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/textos/171682"
+          },
+          {
+            "NomeServico": "VotacaoMateria",
+            "DescricaoServico": "Votações da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/votacoes/171682"
+          },
+          {
+            "NomeServico": "VotacoesComissao",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/votacaoComissao/materia/PLP/124/2022"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "resumo": {
+    "id": "2456613-24",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2456613-24",
+    "data": "2026-04-28",
+    "dataHoraRegistro": "2026-04-28T21:42:10",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81785",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 3.453, de 2024, adotado pela relatora da Comissão de Constituição e Justiça e de Cidadania.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2456613,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2456613",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 3453,
+        "ano": 2024,
+        "ementa": "Altera a Lei nº 8.935, de 18 de novembro de 1994, que regulamenta os serviços notariais e de registro, para incluir a responsabilidade administrativa dos notários e registradores.",
+        "dataApresentacao": "2024-09-04T19:51"
+      }
+    ],
+    "id": "2456613-24",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2456613-24",
+    "data": "2026-04-28",
+    "dataHoraRegistro": "2026-04-28T21:42:10",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81785",
+    "idEvento": 81785,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 3.453, de 2024, adotado pela relatora da Comissão de Constituição e Justiça e de Cidadania.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-04-28T21:41:46",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-04-28T21:38:01",
+      "descricao": "Parecer proferido em Plenário pela Relatora, Dep. Luisa Canziani (PSD-PR) pela:\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa da matéria; e, no mérito, pela aprovação do Projeto de Lei nº 3.453, de 2024, nos termos do Substitutivo adotado.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2619315"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2619309,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2619309",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 10,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 3453/2024",
+        "dataApresentacao": "2026-04-28T21:19"
+      },
+      {
+        "id": 2619300,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2619300",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 9,
+        "ano": 0,
+        "ementa": "Requerimento para Retirada de Tramitação de RPD/DTQ - PL 3453/2024",
+        "dataApresentacao": "2026-04-28T20:42"
+      },
+      {
+        "id": 2619291,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2619291",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 8.935, de 18 de novembro de 1994, para dispor sobre o prazo prescricional das sanções administrativas aplicáveis aos notários e registradores.",
+        "dataApresentacao": "2026-04-28T20:25"
+      },
+      {
+        "id": 2619201,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2619201",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 3453/2024",
+        "dataApresentacao": "2026-04-28T18:40"
+      },
+      {
+        "id": 2619202,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2619202",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 3453/2024-Requerimento de Retirada de Matéria da Pauta - PL 3453/2024",
+        "dataApresentacao": "2026-04-28T18:40"
+      },
+      {
+        "id": 2619315,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2619315",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pela Relatora, Dep. Luisa Canziani (PSD-PR) pela: • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa da matéria; e, no mérito, pela aprovação do Projeto de Lei nº 3.453, de 2024, nos termos do Substitutivo adotado.",
+        "dataApresentacao": "2026-04-28T13:55"
+      },
+      {
+        "id": 2621528,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2621528",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PL 3453/2024",
+        "dataApresentacao": "2026-04-28T00:00"
+      },
+      {
+        "id": 2616785,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2616785",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 8.935, de 18 de novembro de 1994, para dispor sobre o prazo prescricional das sanções administrativas aplicáveis aos notários e registradores.",
+        "dataApresentacao": "2026-04-15T18:59"
+      },
+      {
+        "id": 2457937,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2457937",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta",
+        "dataApresentacao": "2024-09-11T17:59"
+      },
+      {
+        "id": 2457939,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2457939",
+        "siglaTipo": "RPD",
+        "codTipo": 892,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - PL 3453/2024",
+        "dataApresentacao": "2024-09-11T17:59"
+      },
+      {
+        "id": 2457940,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2457940",
+        "siglaTipo": "RPD",
+        "codTipo": 467,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação Matéria Urgente",
+        "dataApresentacao": "2024-09-11T17:59"
+      },
+      {
+        "id": 2457942,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2457942",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 3453/2024-Requerimento de Retirada de Matéria da Pauta",
+        "dataApresentacao": "2024-09-11T17:59"
+      },
+      {
+        "id": 2457943,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2457943",
+        "siglaTipo": "RPD",
+        "codTipo": 1041,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico",
+        "dataApresentacao": "2024-09-11T17:59"
+      },
+      {
+        "id": 2457944,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2457944",
+        "siglaTipo": "RPD",
+        "codTipo": 1043,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Votação (matéria urgente) - PL 3453/2024-Requerimento de Adiamento da Votação Matéria Urgente",
+        "dataApresentacao": "2024-09-11T17:59"
+      },
+      {
+        "id": 2457520,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2457520",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 3559,
+        "ano": 2024,
+        "ementa": "Requer urgência para o Projeto de Lei nº 3.453/2024, que Altera a Lei nº 8.935, de 18 de novembro de 1994, que regulamenta os serviços notariais e de registro, para incluir a responsabilidade administrativa dos notários e registradores.",
+        "dataApresentacao": "2024-09-10T19:00"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

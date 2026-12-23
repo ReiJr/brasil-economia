@@ -1,0 +1,92 @@
+{
+  "resumo": {
+    "id": "2254065-140",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2254065-140",
+    "data": "2026-06-16",
+    "dataHoraRegistro": "2026-06-16T20:23:14",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": null,
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 4849/2024.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2254065,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2254065",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 2994,
+        "ano": 2020,
+        "ementa": "Altera a Lei nº 11.771, de 17 de setembro de 2008, para dispor sobre o Turismo Colaborativo.",
+        "dataApresentacao": "2020-05-29T13:40"
+      }
+    ],
+    "id": "2254065-140",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2254065-140",
+    "data": "2026-06-16",
+    "dataHoraRegistro": "2026-06-16T20:23:14",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": null,
+    "idEvento": null,
+    "descricao": "Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 4849/2024.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": null,
+    "dataHoraUltimaAberturaVotacao": null,
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2024-06-21T12:09:45",
+      "descricao": "Apresentação do PL n. 2994/2020 (Projeto de Lei), pelo Senado Federal, que \"Emendas do Senado ao Projeto de Lei nº 2.994, de 2020, que “Altera a Lei nº 11.771, de 17 de setembro de 2008, para dispor sobre o turismo colaborativo”\".",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2442810"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2477680,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2477680",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 4849,
+        "ano": 2024,
+        "ementa": "Requer urgência para a apreciação do Projeto de Lei n° 2994/2020.",
+        "dataApresentacao": "2024-12-10T14:54"
+      },
+      {
+        "id": 2464790,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2464790",
+        "siglaTipo": "PSS",
+        "codTipo": 443,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer às Emendas do Senado Federal proferido pela Relatora, Dep. Daniela Reinehr (PL-SC), pela Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural, que conclui pela aprovação da EMS 2994/2020, apensada.",
+        "dataApresentacao": "2024-10-25T15:23"
+      },
+      {
+        "id": 2442810,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2442810",
+        "siglaTipo": "EMS",
+        "codTipo": 132,
+        "numero": 2994,
+        "ano": 2020,
+        "ementa": "Emendas do Senado ao Projeto de Lei nº 2.994, de 2020, que “Altera a Lei nº 11.771, de 17 de setembro de 2008, para dispor sobre o turismo colaborativo”.",
+        "dataApresentacao": "2024-06-13T18:16"
+      },
+      {
+        "id": 2280611,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2280611",
+        "siglaTipo": "REQ",
+        "codTipo": 308,
+        "numero": 967,
+        "ano": 2021,
+        "ementa": "Requer novo despacho de distribuição do Projeto de Lei nº 2.994 de 2020, que “altera a Lei nº 11.771, de 17 de setembro de 2008, para dispor sobre o Turismo Colaborativo”, para a Comissão de Desenvolvimento Econômico, Indústria, Comércio e Serviços.",
+        "dataApresentacao": "2021-05-05T18:57"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

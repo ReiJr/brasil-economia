@@ -874,16 +874,17 @@
         const ehMinutaPendente = String(rep.status_execucao || '').includes('Minuta pendente');
         const badgeEmp =
           empVal > 0 && !ehMinutaPendente
-            ? `<span class="badge badge-ok">Empenhado: ${esc(fmtCompacto(empVal))}</span>`
+            ? `<div class="status-dot status-dot-ok">Empenhado: ${esc(fmtCompacto(empVal))}</div>`
             : ehMinutaPendente
-              ? `<span class="badge badge-warn">Minuta pendente (${esc(fmtCompacto(empVal))})</span>`
-              : `<span class="badge badge-crit">Sem Empenho SIAFI</span>`;
+              ? `<div class="status-dot status-dot-warn">Minuta pendente (${esc(fmtCompacto(empVal))})</div>`
+              : `<div class="status-dot status-dot-crit">Sem Empenho SIAFI</div>`;
         const partidoHtml = em?.parlamentar_partido
           ? ` <span class="badge badge-party">${esc(em.parlamentar_partido)}</span>`
           : '';
         const tiposResumo = lacs.length > 0
           ? lacs.map((l) => [l.tipo_lacuna, l.severidade])
           : (stRep?.t || []);
+        const temCritica = tiposResumo.some(([, sevL]) => sevL === 'lacuna_critica');
         const badgesLacDetalhe = tiposResumo
           .map(([tipoL, sevL]) => {
             const cls = sevL === 'lacuna_critica' ? 'badge-crit' : sevL === 'atencao' ? 'badge-warn' : 'badge-info';
@@ -892,32 +893,36 @@
           .join(' ');
         const blocoStatusLac =
           qtdLacRep > 0
-            ? `<div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:5px;">${badgesLacDetalhe}</div><button type="button" class="btn-secondary btn-ver-lacunas-emenda" style="padding:4px 8px;font-size:0.75rem;" data-emenda="${esc(rep.codigo_emenda)}">Abrir ${qtdLacRep} lacuna(s) &amp; LAI →</button>`
-            : '<span class="badge badge-ok">Completo</span>';
+            ? `
+              <div class="audit-only" style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:6px;">${badgesLacDetalhe}</div>
+              <button type="button" class="lac-summary-link btn-ver-lacunas-emenda" data-emenda="${esc(rep.codigo_emenda)}">
+                <span class="status-dot ${temCritica ? 'status-dot-crit' : 'status-dot-warn'}" style="margin:0">${qtdLacRep} lacuna(s)</span> · LAI →
+              </button>
+            `
+            : '<div class="status-dot status-dot-ok">Rastro completo</div>';
 
         const cargoCurto = String(em?.parlamentar_cargo || '')
           .replace(/Senador\(a\) da República/i, 'Senador(a)')
           .replace(/Deputado\(a\) Federal/i, 'Deputado(a)')
-          .replace(/\s*\(Em exercício\)/i, ' · Em exercício')
+          .replace(/\s*\(Em exercício\)/i, '')
           .replace(/\s*\(Licenciado[^)]*\)/i, ' · Licenciado');
 
         return `
           <tr>
             <td>
-              <strong>${esc(rep.codigo_emenda)}</strong><br/>
-              <span class="badge badge-info">${esc(em?.ano_emenda)}</span>
-              <span class="muted"> ${esc(em?.funcao_governo || '')}</span>
+              <div class="cell-primary">${esc(rep.codigo_emenda)}</div>
+              <div class="cell-meta">${esc(em?.ano_emenda || '')}${em?.funcao_governo ? ` · ${esc(em.funcao_governo)}` : ''}</div>
             </td>
             <td>
-              <strong>${esc(em?.parlamentar_nome || '—')}</strong>${partidoHtml}<br/>
-              <span class="muted" style="font-size:0.78rem;">${esc(cargoCurto)}</span>
+              <div class="cell-primary">${esc(em?.parlamentar_nome || '—')}${partidoHtml}</div>
+              <div class="cell-meta">${esc(cargoCurto)}</div>
             </td>
             <td>
-              <strong>${esc(rep.municipio_nome)} (${esc(rep.municipio_uf)})</strong><br/>
-              <span class="muted" style="font-size:0.78rem;">${esc(rep.titular_conta)}</span>
+              <div class="cell-primary">${esc(rep.municipio_nome)} (${esc(rep.municipio_uf)})</div>
+              <div class="cell-meta">${esc(rep.titular_conta)}</div>
             </td>
             <td>
-              <strong>${esc(fmtMoeda(rep.valor_repassado))}</strong><br/>
+              <div class="cell-money">${esc(fmtMoeda(rep.valor_repassado))}</div>
               ${badgeEmp}
             </td>
             <td>${blocoStatusLac}</td>

@@ -1,0 +1,62 @@
+{
+  "resumo": {
+    "id": "2632835-14",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2632835-14",
+    "data": "2026-06-16",
+    "dataHoraRegistro": "2026-06-16T20:14:17",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82513",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Projeto de Resolução nº 33, de 2026.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2632835,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2632835",
+        "siglaTipo": "PRC",
+        "codTipo": 141,
+        "numero": 33,
+        "ano": 2026,
+        "ementa": "Altera a Resolução n. 14, de 10 de abril de 2012, que instituiu a Comissão Permanente de Disciplina.",
+        "dataApresentacao": "2026-06-16T18:11"
+      }
+    ],
+    "id": "2632835-14",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2632835-14",
+    "data": "2026-06-16",
+    "dataHoraRegistro": "2026-06-16T20:14:17",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82513",
+    "idEvento": 82513,
+    "descricao": "Aprovado o Projeto de Resolução nº 33, de 2026.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-06-16T20:12:46",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": null,
+      "descricao": "Apresentação do PRC n. 33/2026 (Projeto de Resolução), pelo Mesa Diretora, que \"Altera a Resolução n. 14, de 10 de abril de 2012, que instituiu a Comissão Permanente de Disciplina. \n\".",
+      "uriProposicaoCitada": null
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2640283,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2640283",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PRC 33/2026",
+        "dataApresentacao": "2026-06-16T00:00"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

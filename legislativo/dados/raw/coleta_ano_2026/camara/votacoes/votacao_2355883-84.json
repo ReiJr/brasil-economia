@@ -1,0 +1,372 @@
+{
+  "resumo": {
+    "id": "2355883-84",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2355883-84",
+    "data": "2026-08-12",
+    "dataHoraRegistro": "2026-08-12T20:22:35",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82876",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 1.828, de 2023, adotado pelo relator da Comissão de Viação e Transportes.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2355883,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2355883",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 1828,
+        "ano": 2023,
+        "ementa": "Autoriza a instalação, em todo o território nacional, de câmeras de reconhecimento facial nas estações ferroviárias e rodoviárias, no interior dos vagões das composições, em vias públicas e repartições públicas; e dá outras providências.",
+        "dataApresentacao": "2023-04-12T17:31"
+      }
+    ],
+    "id": "2355883-84",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2355883-84",
+    "data": "2026-08-12",
+    "dataHoraRegistro": "2026-08-12T20:22:35",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82876",
+    "idEvento": 82876,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 1.828, de 2023, adotado pelo relator da Comissão de Viação e Transportes.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-08-12T20:22:07",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-08-12T20:16:25",
+      "descricao": "Parecer às Emendas de Plenário proferido pelo Relator, Dep. Isnaldo Bulhões Jr. (MDB-AL) pela:\r\n• Comissão de Viação e Transportes, que conclui pela rejeição de todas as Emendas de Plenário.\r\n• Comissão de Administração e Serviço Público, que conclui pela rejeição de todas as Emendas de Plenário.\r\n• Comissão de Segurança Pública e Combate ao Crime Organizado, que conclui pela rejeição de todas as Emendas de Plenário.\r\n• Comissão de Finanças e Tributação, que conclui pela não implicação em aumento das despesas ou diminuição das receitas públicas, de modo que não cabe pronunciamento quanto à compatibilidade financeira e orçamentária de todas as Emendas de Plenário.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643406"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2643403,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643403",
+        "siglaTipo": "PRLE",
+        "codTipo": 1001,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Autoriza a instalação, em todo o território nacional, de câmeras de reconhecimento facial nas estações ferroviárias e rodoviárias, no interior dos vagões das composições, em vias públicas e repartições públicas; e dá outras providências.",
+        "dataApresentacao": "2026-08-12T20:10"
+      },
+      {
+        "id": 2643392,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643392",
+        "siglaTipo": "SBT",
+        "codTipo": 255,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "",
+        "dataApresentacao": "2026-08-12T20:04"
+      },
+      {
+        "id": 2643013,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643013",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Autoriza a instalação, em todo o território nacional, de câmeras de reconhecimento facial nas estações ferroviárias e rodoviárias, no interior dos vagões das composições, em vias públicas e repartições públicas; e dá outras providências.",
+        "dataApresentacao": "2026-08-12T13:33"
+      },
+      {
+        "id": 2643391,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643391",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pelo Relator, Dep. Isnaldo Bulhões Jr. (MDB-AL) pela: • Comissão de Viação e Transportes, que conclui pela aprovação do PL nº 1.828/2023, do PL nº 2.714/2023, do PL nº 582/2024 e do Substitutivo da Comissão de Segurança Pública e Combate ao Crime Organizado, nos termos do Substitutivo adotado. • Comissão de Administração e Serviço Público, que conclui pela aprovação do PL nº 1.828/2023, do PL nº 2.714/2023, do PL nº 582/2024 e do Substitutivo da Comissão de Segurança Pública e Combate ao Crime Organizado, nos termos do Substitutivo adotado pelo relator da Comissão de Viação e Transportes. • Comissão de Finanças e Tributação, que conclui pela compatibilidade e pela adequação financeira e orçamentária do PL nº 1.828/2023, do PL nº 2.714/2023, do PL nº 582/2024, do Substitutivo da Comissão de Segurança Pública e Combate ao Crime Organizado, e do Substitutivo adotado pelo relator da Comissão de Viação e Transportes. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, pela juridicidade e pela boa técnica legislativa do PL nº 1.828/2023, do PL nº 2.714/2023, do PL nº 582/2024, do Substitutivo da Comissão de Segurança Pública e Combate ao Crime Organizado, e do Substitutivo adotado pelo relator da Comissão de Viação e Transportes.",
+        "dataApresentacao": "2026-08-12T13:00"
+      },
+      {
+        "id": 2643406,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643406",
+        "siglaTipo": "PEP",
+        "codTipo": 442,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer às Emendas de Plenário proferido pelo Relator, Dep. Isnaldo Bulhões Jr. (MDB-AL) pela: • Comissão de Viação e Transportes, que conclui pela rejeição de todas as Emendas de Plenário. • Comissão de Administração e Serviço Público, que conclui pela rejeição de todas as Emendas de Plenário. • Comissão de Segurança Pública e Combate ao Crime Organizado, que conclui pela rejeição de todas as Emendas de Plenário. • Comissão de Finanças e Tributação, que conclui pela não implicação em aumento das despesas ou diminuição das receitas públicas, de modo que não cabe pronunciamento quanto à compatibilidade financeira e orçamentária de todas as Emendas de Plenário. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário.",
+        "dataApresentacao": "2026-08-12T13:00"
+      },
+      {
+        "id": 2646072,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2646072",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PL 1828/2023",
+        "dataApresentacao": "2026-08-12T00:00"
+      },
+      {
+        "id": 2639528,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2639528",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Autoriza a instalação, em todo o território nacional, de câmeras de reconhecimento facial nas estações ferroviárias e rodoviárias, no interior dos vagões das composições, em vias públicas e repartições públicas; e dá outras providências.",
+        "dataApresentacao": "2026-07-14T18:35"
+      },
+      {
+        "id": 2639361,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2639361",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 11,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 1828/2023",
+        "dataApresentacao": "2026-07-14T12:25"
+      },
+      {
+        "id": 2639362,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2639362",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 12,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 1828/2023-Requerimento de Retirada de Matéria da Pauta - PL 1828/2023",
+        "dataApresentacao": "2026-07-14T12:25"
+      },
+      {
+        "id": 2637853,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2637853",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 1828/2023",
+        "dataApresentacao": "2026-07-07T19:14"
+      },
+      {
+        "id": 2637854,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2637854",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 10,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 1828/2023-Destaque de Emenda - PL 1828/2023",
+        "dataApresentacao": "2026-07-07T19:14"
+      },
+      {
+        "id": 2636473,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2636473",
+        "siglaTipo": "ERD",
+        "codTipo": 872,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Emenda de redação.",
+        "dataApresentacao": "2026-07-01T17:26"
+      },
+      {
+        "id": 2636459,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2636459",
+        "siglaTipo": "RPD",
+        "codTipo": 1052,
+        "numero": 9,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 1828/2023",
+        "dataApresentacao": "2026-07-01T17:16"
+      },
+      {
+        "id": 2636406,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2636406",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Autoriza a instalação, em todo o território nacional, de câmeras de reconhecimento facial nas estações ferroviárias e rodoviárias, no interior dos vagões das composições, em vias públicas e repartições públicas; e dá outras providências.",
+        "dataApresentacao": "2026-07-01T16:31"
+      },
+      {
+        "id": 2636290,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2636290",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Autoriza a instalação, em todo o território nacional, de câmeras de reconhecimento facial nas estações ferroviárias e rodoviárias, no interior dos vagões das composições, em vias públicas e repartições públicas; e dá outras providências.",
+        "dataApresentacao": "2026-07-01T16:20"
+      },
+      {
+        "id": 2636237,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2636237",
+        "siglaTipo": "RPD",
+        "codTipo": 892,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - PL 1828/2023",
+        "dataApresentacao": "2026-07-01T15:23"
+      },
+      {
+        "id": 2636238,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2636238",
+        "siglaTipo": "RPD",
+        "codTipo": 467,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação Matéria Urgente - PL 1828/2023",
+        "dataApresentacao": "2026-07-01T15:23"
+      },
+      {
+        "id": 2636239,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2636239",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 1828/2023",
+        "dataApresentacao": "2026-07-01T15:23"
+      },
+      {
+        "id": 2636240,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2636240",
+        "siglaTipo": "RPD",
+        "codTipo": 1041,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão Matéria Urgente - PL 1828/2023-Requerimento de Adiamento da Discussão Matéria Urgente - PL 1828/2023",
+        "dataApresentacao": "2026-07-01T15:23"
+      },
+      {
+        "id": 2636241,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2636241",
+        "siglaTipo": "RPD",
+        "codTipo": 1043,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Votação Matéria Urgente - PL 1828/2023-Requerimento de Adiamento da Votação Matéria Urgente - PL 1828/2023",
+        "dataApresentacao": "2026-07-01T15:23"
+      },
+      {
+        "id": 2636242,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2636242",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 1828/2023-Requerimento de Retirada de Matéria da Pauta - PL 1828/2023",
+        "dataApresentacao": "2026-07-01T15:23"
+      },
+      {
+        "id": 2636243,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2636243",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal - PL 1828/2023",
+        "dataApresentacao": "2026-07-01T15:23"
+      },
+      {
+        "id": 2635755,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2635755",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Autoriza a instalação, em todo o território nacional, de câmeras de reconhecimento facial nas estações ferroviárias e rodoviárias, no interior dos vagões das composições, em vias públicas e repartições públicas; e dá outras providências.",
+        "dataApresentacao": "2026-06-30T19:21"
+      },
+      {
+        "id": 2635687,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2635687",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Autoriza a instalação, em todo o território nacional, de câmeras de reconhecimento facial nas estações ferroviárias e rodoviárias, no interior dos vagões das composições, em vias públicas e repartições públicas; e dá outras providências.",
+        "dataApresentacao": "2026-06-30T17:51"
+      },
+      {
+        "id": 2635688,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2635688",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Autoriza a instalação, em todo o território nacional, de câmeras de reconhecimento facial nas estações ferroviárias e rodoviárias, no interior dos vagões das composições, em vias públicas e repartições públicas; e dá outras providências.",
+        "dataApresentacao": "2026-06-30T17:51"
+      },
+      {
+        "id": 2635689,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2635689",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Autoriza a instalação, em todo o território nacional, de câmeras de reconhecimento facial nas estações ferroviárias e rodoviárias, no interior dos vagões das composições, em vias públicas e repartições públicas; e dá outras providências.",
+        "dataApresentacao": "2026-06-30T17:51"
+      },
+      {
+        "id": 2635690,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2635690",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Autoriza a instalação, em todo o território nacional, de câmeras de reconhecimento facial nas estações ferroviárias e rodoviárias, no interior dos vagões das composições, em vias públicas e repartições públicas; e dá outras providências.",
+        "dataApresentacao": "2026-06-30T17:51"
+      },
+      {
+        "id": 2635691,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2635691",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Autoriza a instalação, em todo o território nacional, de câmeras de reconhecimento facial nas estações ferroviárias e rodoviárias, no interior dos vagões das composições, em vias públicas e repartições públicas; e dá outras providências.",
+        "dataApresentacao": "2026-06-30T17:51"
+      },
+      {
+        "id": 2633409,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2633409",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 1828/2023",
+        "dataApresentacao": "2026-06-17T16:33"
+      },
+      {
+        "id": 2632848,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2632848",
+        "siglaTipo": "ERD",
+        "codTipo": 872,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Autoriza a instalação, em todo o território nacional, de câmeras de reconhecimento facial nas estações ferroviárias e rodoviárias, no interior dos vagões das composições, em vias públicas e repartições públicas; e dá outras providências.",
+        "dataApresentacao": "2026-06-16T19:07"
+      },
+      {
+        "id": 2623304,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2623304",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Autoriza a instalação, em todo o território nacional, de câmeras de reconhecimento facial nas estações ferroviárias e rodoviárias, no interior dos vagões das composições, em vias públicas e repartições públicas; e dá outras providências",
+        "dataApresentacao": "2026-05-08T15:54"
+      },
+      {
+        "id": 2552504,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2552504",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 3537,
+        "ano": 2025,
+        "ementa": "Requer urgência para o PL 1828/2023, que autoriza a instalação, em todo o território nacional, de câmeras de reconhecimento facial nas estações ferroviárias e rodoviárias, no interior dos vagões das composições, em vias públicas e repartições públicas",
+        "dataApresentacao": "2025-08-26T15:22"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

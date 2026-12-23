@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2562173,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2562173",
+    "siglaTipo": "MPV",
+    "codTipo": 291,
+    "numero": 1317,
+    "ano": 2025,
+    "ementa": "Altera a Lei nº 13.709, de 14 de agosto de 2018, para tratar da Agência Nacional de Proteção de Dados, a Lei nº 10.871, de 20 de maio de 2004, para criar a Carreira de Regulação e Fiscalização de Proteção de Dados, transforma cargos no âmbito do Poder Executivo federal, e dá outras providências.",
+    "dataApresentacao": "2025-09-18T00:00",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+    "statusProposicao": {
+      "dataHora": "2026-04-28T13:41",
+      "sequencia": 50,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": null,
+      "regime": "Urgência (Art. 62, CF)",
+      "descricaoTramitacao": "Apresentação de Proposição",
+      "codTipoTramitacao": "100",
+      "descricaoSituacao": "Transformado em Norma Jurídica",
+      "codSituacao": 1140,
+      "despacho": "Apresentação do DOC n. 440/2026 (Ofício do Congresso Nacional), pelo CN        , que \"OFCN 66/2026, que comunica o término de prazo para edição de decreto legislativo referente à MPV 1317/2025\".",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3119068",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2562173/autores",
+    "descricaoTipo": "Medida Provisória",
+    "ementaDetalhada": "",
+    "keywords": "Alteração, Lei Geral de Proteção de Dados Pessoais (LGPDP) (2018), criação, Agência Nacional de Proteção de Dados (ANPD), transformação, Autoridade Nacional de Proteção de Dados (ANPD) (2022-2025), Agência reguladora, diretrizes, aplicação, Estatuto Digital da Criança e do Adolescente (2025). _ Alteração, Lei Federal, criação, Carreira de Regulação e Fiscalização de Proteção de Dados, Cargo público, Especialista em Regulação de Proteção de Dados, Transformação, Cargo vago, cargo em comissão, Função comissionada, Poder Executivo.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3055040",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Administração Pública",
+    "Defesa e Segurança",
+    "Direitos Humanos e Minorias"
+  ]
+}

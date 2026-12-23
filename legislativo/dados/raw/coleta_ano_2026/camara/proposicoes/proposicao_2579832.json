@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2579832,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2579832",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 5582,
+    "ano": 2025,
+    "ementa": "Altera a Lei nº 12.850, de 2 de agosto de 2013, o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, o Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal, a Lei nº 8.072, de 25 de julho de 1990, a Lei nº 7.960, de 21 de dezembro de 1989, e a Lei nº 7.210, de 11 de julho de 1984, para dispor sobre o combate às organizações criminosas no País.",
+    "dataApresentacao": "2025-11-01T21:08",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "statusProposicao": {
+      "dataHora": "2026-03-24T00:00",
+      "sequencia": 167,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/204531",
+      "regime": "Urgência (Art. 64, CF)",
+      "descricaoTramitacao": "Transformado em Norma Jurídica com Veto Parcial",
+      "codTipoTramitacao": "1012",
+      "descricaoSituacao": "Transformado em Norma Jurídica",
+      "codSituacao": 1140,
+      "despacho": "Transformado na Lei Ordinária 15358/2026. DOU 25/03/2026 PÁG 01 COL 01. Vetado parcialmente.(MSC-PE 216/2026)  Razões do veto: DOU 25/03/2026 PÁG10 COL 01.",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2579832/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "Marco Legal de Combate ao Crime Organizado.",
+    "keywords": "Alteração, Lei de Combate ao Crime Organizado (2013), Código Penal (1940), Código de Processo Penal (1941), Lei dos Crimes Hediondos (1990), Lei da Prisão Temporária (1989), Lei de Execução Penal (1984), enfrentamento, Organização criminosa, Crime organizado, Crime organizado transnacional, aumento da pena, Medida assecuratória, apreensão, bens, monitoração eletrônica, presídio, equiparação, crime hediondo, autorização, prisão temporária, modernização, Inteligência policial, Órgão de segurança pública, Inteligência de segurança pública.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3036273",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Administração Pública",
+    "Defesa e Segurança",
+    "Direito Penal e Processual Penal"
+  ]
+}

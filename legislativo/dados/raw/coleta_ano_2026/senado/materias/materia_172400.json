@@ -1,0 +1,115 @@
+{
+  "DetalheMateria": {
+    "noNamespaceSchemaLocation": "https://legis.senado.leg.br/dadosabertos/dados/DetalheMateriav7.xsd",
+    "Metadados": {
+      "Versao": "23/12/2026 08:33:37",
+      "VersaoServico": "7",
+      "DataVersaoServico": "2021-09-14",
+      "DescricaoDataSet": "Detalhes da matéria.",
+      "Descontinuacao": {
+        "DataDepreciacao": "2025-03-18",
+        "DataDesativacaoCompleta": "2026-02-01",
+        "UrlServicoSubstituto": "https://legis.senado.leg.br/dadosabertos/processo/{idProcesso}"
+      }
+    },
+    "Materia": {
+      "IdentificacaoMateria": {
+        "CodigoMateria": "172400",
+        "SiglaCasaIdentificacaoMateria": "SF",
+        "SiglaSubtipoMateria": "MSF",
+        "DescricaoSubtipoMateria": "Mensagem (SF)",
+        "NumeroMateria": "00001",
+        "AnoMateria": "2026",
+        "DescricaoIdentificacaoMateria": "MSF 1/2026",
+        "IndicadorTramitando": "Não",
+        "IdentificacaoProcesso": "8984950"
+      },
+      "DadosBasicosMateria": {
+        "EmentaMateria": "Submete à apreciação do Senado Federal, nos termos do art. 52, inciso III, alínea \"f\", da Constituição Federal, combinado com o art. 6º da Lei nº 6.385, de 7 de dezembro de 1976, com a redação dada pelo art. 1º da Lei nº 10.411, de 26 de fevereiro de 2002, o nome do Senhor OTTO EDUARDO FONSECA DE ALBUQUERQUE LOBO, para exercer o cargo de Presidente da Comissão de Valores Mobiliários – CVM, na vaga decorrente da renúncia de João Pedro Barroso do Nascimento.",
+        "IndexacaoMateria": " INDICAÇÃO ,  SENADO ,  ESCOLHA ,  NOME ,  AUTORIDADE ,  CARGO PUBLICO ,  PRESIDENTE ,  COMISSÃO DE VALORES MOBILIARIOS (CVM) .",
+        "Autor": "Presidência da República",
+        "CasaIniciadoraNoLegislativo": "SF",
+        "IndicadorComplementar": "Não",
+        "DataApresentacao": "2026-01-08",
+        "NaturezaMateria": {
+          "CodigoNatureza": "32",
+          "NomeNatureza": "INDICACAO_AUTORIDADE",
+          "DescricaoNatureza": "Indicação de Autoridade"
+        }
+      },
+      "OrigemMateria": {
+        "SiglaCasaOrigem": "PR"
+      },
+      "OutrosNumerosDaMateria": {
+        "OutroNumeroDaMateria": [
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "172400",
+              "SiglaCasaIdentificacaoMateria": "PR",
+              "SiglaSubtipoMateria": "MSG",
+              "NumeroMateria": "00005",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não"
+            },
+            "DescricaoTipoNumeracao": "CasaIniciadora"
+          }
+        ]
+      },
+      "DecisaoEDestino": {
+        "Decisao": {
+          "Data": "2026-05-20",
+          "Sigla": "APROVADA_NO_PLENARIO",
+          "Descricao": "Aprovada pelo Plenário"
+        }
+      },
+      "OutrasInformacoes": {
+        "Servico": [
+          {
+            "NomeServico": "AtualizacaoMateria",
+            "DescricaoServico": "Mostra as atualizações mais recentes da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/atualizacoes/172400"
+          },
+          {
+            "NomeServico": "AutoriaMateria",
+            "DescricaoServico": "Lista o(s) autor(es) da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/autoria/172400"
+          },
+          {
+            "NomeServico": "EmendaMateria",
+            "DescricaoServico": "Emendas da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/emendas/172400"
+          },
+          {
+            "NomeServico": "MovimentacaoMateria",
+            "DescricaoServico": "Informes legislativos, movimentações, despachos, prazos, ordens do dia em que constou, etc.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/movimentacoes/172400"
+          },
+          {
+            "NomeServico": "RelatoriaMateria",
+            "DescricaoServico": "Relatoria atual e relatorias encerradas (histórico) da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/relatorias/172400"
+          },
+          {
+            "NomeServico": "SituacaoAtualMateria",
+            "DescricaoServico": "Traz a situação e a localização atuais de uma ou mais matérias",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/situacaoatual/172400"
+          },
+          {
+            "NomeServico": "TextoMateria",
+            "DescricaoServico": "Textos da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/textos/172400"
+          },
+          {
+            "NomeServico": "VotacaoMateria",
+            "DescricaoServico": "Votações da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/votacoes/172400"
+          },
+          {
+            "NomeServico": "VotacoesComissao",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/votacaoComissao/materia/MSF/1/2026"
+          }
+        ]
+      }
+    }
+  }
+}

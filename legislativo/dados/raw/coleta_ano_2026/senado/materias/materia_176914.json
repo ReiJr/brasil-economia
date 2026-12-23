@@ -1,0 +1,204 @@
+{
+  "DetalheMateria": {
+    "noNamespaceSchemaLocation": "https://legis.senado.leg.br/dadosabertos/dados/DetalheMateriav7.xsd",
+    "Metadados": {
+      "Versao": "23/12/2026 07:43:06",
+      "VersaoServico": "7",
+      "DataVersaoServico": "2021-09-14",
+      "DescricaoDataSet": "Detalhes da matéria.",
+      "Descontinuacao": {
+        "DataDepreciacao": "2025-03-18",
+        "DataDesativacaoCompleta": "2026-02-01",
+        "UrlServicoSubstituto": "https://legis.senado.leg.br/dadosabertos/processo/{idProcesso}"
+      }
+    },
+    "Materia": {
+      "IdentificacaoMateria": {
+        "CodigoMateria": "176914",
+        "SiglaCasaIdentificacaoMateria": "SF",
+        "SiglaSubtipoMateria": "PL",
+        "DescricaoSubtipoMateria": "Projeto de Lei",
+        "NumeroMateria": "06155",
+        "AnoMateria": "2026",
+        "DescricaoObjetivoProcesso": "Revisora",
+        "DescricaoIdentificacaoMateria": "PL 6155/2026",
+        "IndicadorTramitando": "Não",
+        "IdentificacaoProcesso": "9153277"
+      },
+      "DadosBasicosMateria": {
+        "EmentaMateria": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária.",
+        "IndexacaoMateria": " CRIAÇÃO ,  LEI FEDERAL ,  CONTRIBUIÇÃO DE INTERVENÇÃO NO DOMINIO ECONOMICO (CIDE) ,  INCIDENCIA ,  PRESTAÇÃO DE SERVIÇO ,  INTERNET ,  PUBLICIDADE ,  INTERMEDIARIO ,  COMERCIO ,  DEFINIÇÃO ,  HIPOTESE ,  FATO GERADOR ,  CONTRIBUINTE ,  BASE DE CALCULO ,  ALIQUOTA ,  COMPETENCIA ,  FISCALIZAÇÃO ,  SECRETARIA DA RECEITA FEDERAL DO BRASIL ,  OBRIGAÇÃO TRIBUTARIA ACESSORIA ,  INFRAÇÃO ,  MULTA ,  ARRECADAÇÃO ,  RECOLHIMENTO . ALTERAÇÃO ,  LEI FEDERAL ,  CONTRIBUIÇÃO SOCIAL SOBRE O LUCRO LIQUIDO (CSLL) ,  AUMENTO ,  ALIQUOTA ,  INSTITUIÇÃO FINANCEIRA . ALTERAÇÃO ,  LEI FEDERAL ,  FIXAÇÃO ,  PERCENTAGEM ,  RETRIBUIÇÃO ,  ARRECADAÇÃO ,  CONTRIBUIÇÃO ,  SISTEMA S . ALTERAÇÃO ,  LEI FEDERAL ,  EXTINÇÃO ,  ISENÇÃO FISCAL ,  IMPOSTO DE RENDA ,  PESSOA FISICA ,  RENDIMENTO ,  Letra de Crédito Imobiliário (LCI) ,  Letra de Crédito do Agronegócio (LCA) ,  Certificado de Recebíveis do Agronegócio (CRA) ,  EXCEÇÃO ,  FUNDOS DE INVESTIMENTO IMOBILIARIO ,  FUNDO DE INVESTIMENTO ,  AGRICULTURA . ALTERAÇÃO ,  LEI FEDERAL ,  ISENÇÃO FISCAL ,  RENDIMENTO ,  LETRA HIPOTECARIA ,  Certificado de Depósito Agropecuário (CDA) ,  WARRANT ,  Certificado de Direitos Creditórios do Agronegócio (CDCA) . FIXAÇÃO ,  NORMAS ,  ALIQUOTA ,  Imposto Seletivo (IS) ,  CRITERIOS ,  IMPLEMENTAÇÃO ,  VEICULO AUTOMOTOR ,  EMBARCAÇÃO ,  AERONAVE ,  FUMO ,  BEBIDA ALCOOLICA ,  AÇUCAR ,  RECURSOS MINERAIS ,  CONCURSO DE PROGNOSTICO ,  IMPORTAÇÃO ,  CANCELAMENTO ,  DOCUMENTO FISCAL ,  DIREITOS ,  ABATIMENTO ,  VALORES ,  REQUISITOS ,  APURAÇÃO ,  EXTINÇÃO . ALTERAÇÃO ,  LEI FEDERAL ,  INSTITUIÇÃO FINANCEIRA ,  OPÇÃO ,  CREDITO TRIBUTARIO ,  PERDA ,  RECEITA ,  MOTIVO ,  INADIMPLENCIA ,  DIFERENÇA ,  COMPENSAÇÃO ,  DEBITO FISCAL ,  IMPOSTO DE RENDA ,  CONTRIBUIÇÃO SOCIAL SOBRE O LUCRO LIQUIDO (CSLL) . ALTERAÇÃO ,  LEI FEDERAL ,  PROIBIÇÃO ,  CREDITO TRIBUTARIO ,  PROGRAMA DE INTEGRAÇÃO SOCIAL E PROGRAMA DE FORMAÇÃO DO PATRIMONIO DO SERVIDOR PUBLICO (PIS-PASEP) ,  CONTRIBUIÇÃO PARA FINANCIAMENTO DA SEGURIDADE SOCIAL (COFINS) ,  REVENDA ,  BEBIDA ,  ESTOQUE .",
+        "Autor": "Câmara dos Deputados",
+        "CasaIniciadoraNoLegislativo": "CD",
+        "IndicadorComplementar": "Não",
+        "DataApresentacao": "2026-12-10",
+        "NaturezaMateria": {
+          "CodigoNatureza": "11",
+          "NomeNatureza": "NORMA_GERAL",
+          "DescricaoNatureza": "Norma Geral"
+        }
+      },
+      "Classificacoes": {
+        "Classificacao": [
+          {
+            "CodigoClasse": "33804940",
+            "DescricaoClasse": "Tributos",
+            "DescricaoClasseHierarquica": "Economia e Desenvolvimento / Tributos"
+          },
+          {
+            "CodigoClasse": "33804955",
+            "DescricaoClasse": "Desoneração Fiscal",
+            "DescricaoClasseHierarquica": "Economia e Desenvolvimento / Tributos / Desoneração Fiscal"
+          },
+          {
+            "CodigoClasse": "33804970",
+            "DescricaoClasse": "Imposto de Renda (IR)",
+            "DescricaoClasseHierarquica": "Economia e Desenvolvimento / Tributos / Imposto de Renda (IR)"
+          },
+          {
+            "CodigoClasse": "34999627",
+            "DescricaoClasse": "Contribuição Social",
+            "DescricaoClasseHierarquica": "Economia e Desenvolvimento / Tributos / Contribuição Social"
+          }
+        ]
+      },
+      "OrigemMateria": {
+        "SiglaCasaOrigem": "CD"
+      },
+      "OutrosNumerosDaMateria": {
+        "OutroNumeroDaMateria": [
+          {
+            "IdentificacaoMateria": {
+              "SiglaCasaIdentificacaoMateria": "CD",
+              "SiglaSubtipoMateria": "PL",
+              "NumeroMateria": "06155",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Sim"
+            },
+            "DescricaoTipoNumeracao": "OutroNúmero"
+          },
+          {
+            "IdentificacaoMateria": {
+              "SiglaCasaIdentificacaoMateria": "CD",
+              "SiglaSubtipoMateria": "PL",
+              "NumeroMateria": "06155",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Sim"
+            },
+            "DescricaoTipoNumeracao": "OutroNúmero"
+          }
+        ]
+      },
+      "MateriasRelacionadas": {
+        "MateriaRelacionada": [
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "176916",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "876",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "176920",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "878",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Sim",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "176922",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "879",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Sim",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          }
+        ]
+      },
+      "DecisaoEDestino": {
+        "Decisao": {
+          "Data": "2026-12-10",
+          "Sigla": "APROVADA_NO_PLENARIO",
+          "Descricao": "Aprovada pelo Plenário"
+        },
+        "Destino": {
+          "Sigla": "CAMARA",
+          "Descricao": "À Câmara dos Deputados"
+        }
+      },
+      "NormaGerada": {
+        "IdentificacaoNorma": {
+          "CodigoNorma": "44661902",
+          "SiglaTipoNorma": "LEI-n",
+          "DescricaoTipoNorma": "Lei Numerada",
+          "NumeroNorma": "15588",
+          "AnoNorma": "2026",
+          "UrlNorma": "https://legis.senado.leg.br/legislacao/DetalhaSigen.action?id=44661902",
+          "DataNorma": "2026-12-15",
+          "DataPublicacao": "2026-12-16",
+          "SiglaVeiculoPublicacao": "DOU",
+          "DescricaoVeiculoPublicacao": "[Diário Oficial da União  de 16/12/2026 - nº 236] (p. 7, col. 1)"
+        }
+      },
+      "OutrasInformacoes": {
+        "Servico": [
+          {
+            "NomeServico": "AtualizacaoMateria",
+            "DescricaoServico": "Mostra as atualizações mais recentes da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/atualizacoes/176914"
+          },
+          {
+            "NomeServico": "AutoriaMateria",
+            "DescricaoServico": "Lista o(s) autor(es) da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/autoria/176914"
+          },
+          {
+            "NomeServico": "EmendaMateria",
+            "DescricaoServico": "Emendas da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/emendas/176914"
+          },
+          {
+            "NomeServico": "MovimentacaoMateria",
+            "DescricaoServico": "Informes legislativos, movimentações, despachos, prazos, ordens do dia em que constou, etc.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/movimentacoes/176914"
+          },
+          {
+            "NomeServico": "RelatoriaMateria",
+            "DescricaoServico": "Relatoria atual e relatorias encerradas (histórico) da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/relatorias/176914"
+          },
+          {
+            "NomeServico": "SituacaoAtualMateria",
+            "DescricaoServico": "Traz a situação e a localização atuais de uma ou mais matérias",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/situacaoatual/176914"
+          },
+          {
+            "NomeServico": "TextoMateria",
+            "DescricaoServico": "Textos da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/textos/176914"
+          },
+          {
+            "NomeServico": "VotacaoMateria",
+            "DescricaoServico": "Votações da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/votacoes/176914"
+          },
+          {
+            "NomeServico": "VotacoesComissao",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/votacaoComissao/materia/PL/6155/2026"
+          }
+        ]
+      }
+    }
+  }
+}

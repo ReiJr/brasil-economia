@@ -1,0 +1,637 @@
+{
+  "dados": [
+    {
+      "ordem": 1,
+      "topico": "Redações Finais (RICD, art. 83, I)",
+      "regime": "Ordinário (Art. 151, III, RICD)",
+      "codRegime": 14,
+      "titulo": "PL 5833/2026 (Nº Anterior: PL 2879/2011)",
+      "proposicao_": {
+        "id": 530513,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/530513",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 5833,
+        "ano": 2026,
+        "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para dispor sobre a sinalização vertical da travessia de pedestre.",
+        "dataApresentacao": "2011-12-07T18:14"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Ordem do Dia."
+    },
+    {
+      "ordem": 2,
+      "topico": "Redações Finais (RICD, art. 83, I)",
+      "regime": "Prioridade (Art. 151, II, RICD)",
+      "codRegime": 20,
+      "titulo": "PL 1932/2021",
+      "proposicao_": {
+        "id": 2305879,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2305879",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 1932,
+        "ano": 2021,
+        "ementa": "Altera a Lei nº 8.080, de 19 de setembro de 1990, para determinar que o abastecimento de medicamentos e de produtos para a saúde nos entes da federação será controlado por meio de sistema integrado de acompanhamento em tempo real do consumo e do estoque.",
+        "dataApresentacao": "2021-11-05T17:06"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Ordem do Dia."
+    },
+    {
+      "ordem": 3,
+      "topico": "Requerimentos de Urgência Art. 155",
+      "regime": "Matéria Sobre a Mesa",
+      "codRegime": 99,
+      "titulo": "REQ 3511/2026",
+      "proposicao_": {
+        "id": 2632454,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2632454",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 3511,
+        "ano": 2026,
+        "ementa": "Requer urgência, nos termos do art. 155 do Regimento Interno da Câmara dos Deputados, para apreciação do Projeto de Lei nº 504/2021, que “Cria a Política Nacional de Residência em Área Profissional da Saúde”.",
+        "dataApresentacao": "2026-06-15T15:48"
+      },
+      "relator": {
+        "id": 220632,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220632",
+        "nome": "Ana Pimentel",
+        "siglaPartido": "PT",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
+        "siglaUf": "MG",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220632.jpg",
+        "email": "dep.anapimentel@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2270540,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2270540",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "504",
+        "ano": "2021",
+        "ementa": "Cria a Política Nacional de Residência em Área Profissional da Saúde.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2632454-7/",
+      "situacaoItem": "Matéria sobre a Mesa. Aprovado o Requerimento de Urgência (Art. 155 do RICD)."
+    },
+    {
+      "ordem": 4,
+      "topico": "Requerimentos de Urgência Art. 155",
+      "regime": "Matéria Sobre a Mesa",
+      "codRegime": 99,
+      "titulo": "REQ 3721/2026",
+      "proposicao_": {
+        "id": 2637487,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2637487",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 3721,
+        "ano": 2026,
+        "ementa": "Nos termos do art. 155 do Regimento Interno da Câmara dos Deputados, requeremos regime de urgência na apreciação do Projeto de Lei Nº 3507/2026, que “Reconhece o artesanato tradicional do Estado do Maranhão como manifestação da cultura nacional.",
+        "dataApresentacao": "2026-07-07T10:11"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2637478,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2637478",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "3507",
+        "ano": "2026",
+        "ementa": "Reconhece o artesanato tradicional do Estado do Maranhão como manifestação da cultura nacional.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2637487-7/",
+      "situacaoItem": "Matéria sobre a Mesa. Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD)."
+    },
+    {
+      "ordem": 5,
+      "topico": "Requerimentos de Urgência Art. 155",
+      "regime": "Matéria Sobre a Mesa",
+      "codRegime": 99,
+      "titulo": "REQ 4057/2026",
+      "proposicao_": {
+        "id": 2643846,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643846",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 4057,
+        "ano": 2026,
+        "ementa": "Requer urgência para o Projeto de Lei nº 5.086/2026, que “Dispõe sobre o regime jurídico específico das associações civis sem fins lucrativos de utilidade pública que instituam sistemas de beneficência e assistência mútua de interesse social”.",
+        "dataApresentacao": "2026-08-14T14:56"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2643842,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643842",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "5086",
+        "ano": "2026",
+        "ementa": "Dispõe sobre o regime jurídico específico das associações civis sem fins lucrativos de utilidade pública que instituam sistemas de beneficência e assistência mútua de interesse social.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Ordem do Dia."
+    },
+    {
+      "ordem": 6,
+      "topico": "Recursos",
+      "regime": "Matéria Sobre a Mesa",
+      "codRegime": 99,
+      "titulo": "REC 68/2019",
+      "proposicao_": {
+        "id": 2233203,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2233203",
+        "siglaTipo": "REC",
+        "codTipo": 373,
+        "numero": 68,
+        "ano": 2019,
+        "ementa": "Recurso contra apreciação conclusiva das Comissões sobre o Projeto de Lei n° 2334 de 2019 que \"Permite a celebração de convênios ou parcerias pelo Instituto Nacional de Propriedade Intelectual\".",
+        "dataApresentacao": "2019-12-10T16:08"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2198408,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2198408",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "2334",
+        "ano": "2019",
+        "ementa": "Permite a celebração de convênios ou parcerias pelo Instituto Nacional de Propriedade Intelectual",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2233203-16/",
+      "situacaoItem": "Matéria sobre a Mesa. Rejeitado o Recurso nº 68/2019 (art. 58, § 1º c/c art. 132, § 2º, RICD). A matéria segue a tramitação inicialmente prevista. (Sessão Deliberativa Extraordinária de 03/11/2026 - 13h55min)."
+    },
+    {
+      "ordem": 7,
+      "topico": "Recursos",
+      "regime": "Matéria Sobre a Mesa",
+      "codRegime": 99,
+      "titulo": "REC 19/2022",
+      "proposicao_": {
+        "id": 2332871,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2332871",
+        "siglaTipo": "REC",
+        "codTipo": 373,
+        "numero": 19,
+        "ano": 2022,
+        "ementa": "Recurso contra poder conclusivo das comissões do Projeto de Lei nº 3.083, de 2019, de autoria do Deputado Marcos Pereira - REPUBLICANOS/SP, que “altera os arts. 642- A e 883 da Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-lei nº 5.452, de 1º de maio de 1943, para dispor sobre a penhora sobre o faturamento da empresa.”",
+        "dataApresentacao": "2022-07-15T17:40"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2204445,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2204445",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "3083",
+        "ano": "2019",
+        "ementa": "Altera os arts. 642-A e 883 da Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-lei nº 5.452, de 1º de maio de 1943, para dispor sobre a penhora sobre o faturamento da empresa.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2332871-17/",
+      "situacaoItem": "Matéria sobre a Mesa. Rejeitado o Recurso nº 19/2022 (art. 58, § 1º c/c art. 132, § 2º, RICD). A matéria segue a tramitação inicialmente prevista. (Sessão Deliberativa Extraordinária de 03/11/2026 - 13h55min)."
+    },
+    {
+      "ordem": 8,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 3099/2019",
+      "proposicao_": {
+        "id": 2204495,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2204495",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 3099,
+        "ano": 2019,
+        "ementa": "Institui no calendário nacional o \"Dia Nacional do Autocuidado\".",
+        "dataApresentacao": "2019-05-22T19:59"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Ordem do Dia."
+    },
+    {
+      "ordem": 9,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 79/2020",
+      "proposicao_": {
+        "id": 2596596,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2596596",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 79,
+        "ano": 2020,
+        "ementa": "Altera o Decreto-Lei nº 1.305, de 8 de janeiro de 1974, e as Leis nºs 5.461, de 25 de junho de 1968, 5.989, de 17 de dezembro de 1973, 7.573, de 23 de dezembro de 1986, 8.706, de 14 de setembro de 1993, e 12.462, de 4 de agosto de 2011, além de dar outras providências, para dispor sobre a destinação das contribuições sociais compulsórias das empresas do setor de transporte aéreo e portuário, incluindo aquelas relativas à contratação do trabalhador portuário avulso (TPA).",
+        "dataApresentacao": "2025-12-12T20:42"
+      },
+      "relator": {
+        "id": 160600,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+        "nome": "Arthur Oliveira Maia",
+        "siglaPartido": "UNIÃO",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/38009",
+        "siglaUf": "BA",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/160600.jpg",
+        "email": "dep.arthuroliveiramaia@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Ordem do Dia."
+    },
+    {
+      "ordem": 10,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 2994/2020",
+      "proposicao_": {
+        "id": 2254065,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2254065",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 2994,
+        "ano": 2020,
+        "ementa": "Altera a Lei nº 11.771, de 17 de setembro de 2008, para dispor sobre o Turismo Colaborativo.",
+        "dataApresentacao": "2020-05-29T13:40"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Ordem do Dia."
+    },
+    {
+      "ordem": 11,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 2726/2022",
+      "proposicao_": {
+        "id": 2336566,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2336566",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 2726,
+        "ano": 2022,
+        "ementa": "Institui a Política Nacional de Convivência Sociocultural e Economia Solidária (PNCS).",
+        "dataApresentacao": "2022-11-05T19:01"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Ordem do Dia."
+    },
+    {
+      "ordem": 12,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 2374/2023",
+      "proposicao_": {
+        "id": 2360367,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2360367",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 2374,
+        "ano": 2023,
+        "ementa": "Altera a Lei n.º 11.947, de 16 de junho de 2009 e a Lei n.º 14.113, de 25 de dezembro de 2020 de modo a assegurar que haja a inclusão das escolas comunitárias e o repasse direto dos recursos do Programa Nacional de Alimentação Escolar – PNAE e do Programa Dinheiro Direto na Escola – PDDE, e dá outras providências.",
+        "dataApresentacao": "2023-05-05T09:26"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Ordem do Dia."
+    },
+    {
+      "ordem": 13,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 5902/2023",
+      "proposicao_": {
+        "id": 2410357,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2410357",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 5902,
+        "ano": 2023,
+        "ementa": "Altera o Decreto-Lei nº 2848, de 07 de dezembro de 1940 – Código Penal, para dispor sobre o uso de drones no espaço aéreo dos presídios.",
+        "dataApresentacao": "2023-12-06T16:20"
+      },
+      "relator": {
+        "id": 209787,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/209787",
+        "nome": "Nikolas Ferreira",
+        "siglaPartido": "PL",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
+        "siglaUf": "MG",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/209787.jpg",
+        "email": "dep.nikolasferreira@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Ordem do Dia."
+    },
+    {
+      "ordem": 14,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 4674/2024",
+      "proposicao_": {
+        "id": 2650050,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2650050",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pela Relatora, Dep. Laura Carneiro (PSD-RJ) pela: • Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, que conclui pela aprovação do Projeto de Lei nº 4.674, de 2024, na forma do Substitutivo adotado pelo relator da Comissão de Saúde. • Comissão de Saúde, que conclui pela aprovação do Projeto de Lei nº 4.674, de 2024, na forma do Substitutivo adotado. • Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 4.674, de 2024, e do Substitutivo Adotado pela Comissão de Defesa dos Direitos da Mulher e do Substitutivo Adotado pelo relator da Comissão de Saúde. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 4.674, de 2024, do Substitutivo Adotado pela na Comissão de Defesa dos Direitos da Mulher e do Substitutivo Adotado pelo relator da Comissão de Saúde.",
+        "dataApresentacao": "2024-12-04T12:19"
+      },
+      "relator": {
+        "id": 74856,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74856",
+        "nome": "Laura Carneiro",
+        "siglaPartido": "PSD",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36834",
+        "siglaUf": "RJ",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/74856.jpg",
+        "email": "dep.lauracarneiro@camara.leg.br"
+      },
+      "textoParecer": "Parecer proferido em Plenário pela Relatora, Dep. Laura Carneiro (PSD-RJ) pela:\r\n• Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, que conclui pela aprovação do Projeto de Lei nº 4.674, de 2024, na forma do Substitutivo adotado pelo relator da Comissão de Saúde.\r\n• Comissão de Saúde, que conclui pela aprovação do Projeto de Lei nº 4.674, de 2024, na forma do Substitutivo adotado.\r\n• Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 4.674, de 2024, e do Substitutivo Adotado pela Comissão de Defesa dos Direitos da Mulher e do Substitutivo Adotado pelo relator da Comissão de Saúde.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 4.674, de 2024, do Substitutivo Adotado pela na Comissão de Defesa dos Direitos da Mulher e do Substitutivo Adotado pelo relator da Comissão de Saúde.",
+      "proposicaoRelacionada_": {
+        "id": 2475487,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2475487",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "4674",
+        "ano": "2024",
+        "ementa": "“Dispõe sobre a disponibilização de exames de ultrassonografia morfológica na rede pública de saúde e dá outras providências.”",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2475487-76/",
+      "situacaoItem": "Discussão em turno único. Encerrada a discussão.  Votação em turno único. Aprovado o Substitutivo ao Projeto de Lei nº 4.674, de 2024, adotado pela relatora da Comissão de Saúde. Em consequência, ficam prejudicados o Substitutivo da Comissão de Defesa dos Direitos da Mulher e a proposição inicial.   Votação da Redação Final. Aprovada a Redação Final assinada pela relatora, Dep. Laura Carneiro (PSD-RJ). A matéria vai ao Senado Federal (PL 4.674-B/2024). Parecer proferido em Plenário pela Relatora, Dep. Laura Carneiro (PSD-RJ) pela:• Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, que conclui pela aprovação do Projeto de Lei nº 4.674, de 2024, na forma do Substitutivo adotado pela relatora da Comissão de Saúde.• Comissão de Saúde, que conclui pela aprovação do Projeto de Lei nº 4.674, de 2024, na forma do Substitutivo adotado.• Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 4.674, de 2024, e do Substitutivo da Comissão de Defesa dos Direitos da Mulher e do Substitutivo adotado pela relatora da Comissão de Saúde.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 4.674, de 2024, do Substitutivo da Comissão de Defesa dos Direitos da Mulher e do Substitutivo adotado pela relatora da Comissão de Saúde."
+    },
+    {
+      "ordem": 14,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 4674/2024",
+      "proposicao_": {
+        "id": 2650050,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2650050",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pela Relatora, Dep. Laura Carneiro (PSD-RJ) pela: • Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, que conclui pela aprovação do Projeto de Lei nº 4.674, de 2024, na forma do Substitutivo adotado pelo relator da Comissão de Saúde. • Comissão de Saúde, que conclui pela aprovação do Projeto de Lei nº 4.674, de 2024, na forma do Substitutivo adotado. • Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 4.674, de 2024, e do Substitutivo Adotado pela Comissão de Defesa dos Direitos da Mulher e do Substitutivo Adotado pelo relator da Comissão de Saúde. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 4.674, de 2024, do Substitutivo Adotado pela na Comissão de Defesa dos Direitos da Mulher e do Substitutivo Adotado pelo relator da Comissão de Saúde.",
+        "dataApresentacao": "2024-12-04T12:19"
+      },
+      "relator": {
+        "id": 74856,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74856",
+        "nome": "Laura Carneiro",
+        "siglaPartido": "PSD",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36834",
+        "siglaUf": "RJ",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/74856.jpg",
+        "email": "dep.lauracarneiro@camara.leg.br"
+      },
+      "textoParecer": "Parecer proferido em Plenário pela Relatora, Dep. Laura Carneiro (PSD-RJ) pela:\r\n• Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, que conclui pela aprovação do Projeto de Lei nº 4.674, de 2024, na forma do Substitutivo adotado pelo relator da Comissão de Saúde.\r\n• Comissão de Saúde, que conclui pela aprovação do Projeto de Lei nº 4.674, de 2024, na forma do Substitutivo adotado.\r\n• Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 4.674, de 2024, e do Substitutivo Adotado pela Comissão de Defesa dos Direitos da Mulher e do Substitutivo Adotado pelo relator da Comissão de Saúde.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 4.674, de 2024, do Substitutivo Adotado pela na Comissão de Defesa dos Direitos da Mulher e do Substitutivo Adotado pelo relator da Comissão de Saúde.",
+      "proposicaoRelacionada_": {
+        "id": 2475487,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2475487",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "4674",
+        "ano": "2024",
+        "ementa": "“Dispõe sobre a disponibilização de exames de ultrassonografia morfológica na rede pública de saúde e dá outras providências.”",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2475487-79/",
+      "situacaoItem": "Discussão em turno único. Encerrada a discussão.  Votação em turno único. Aprovado o Substitutivo ao Projeto de Lei nº 4.674, de 2024, adotado pela relatora da Comissão de Saúde. Em consequência, ficam prejudicados o Substitutivo da Comissão de Defesa dos Direitos da Mulher e a proposição inicial.   Votação da Redação Final. Aprovada a Redação Final assinada pela relatora, Dep. Laura Carneiro (PSD-RJ). A matéria vai ao Senado Federal (PL 4.674-B/2024). Parecer proferido em Plenário pela Relatora, Dep. Laura Carneiro (PSD-RJ) pela:• Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, que conclui pela aprovação do Projeto de Lei nº 4.674, de 2024, na forma do Substitutivo adotado pela relatora da Comissão de Saúde.• Comissão de Saúde, que conclui pela aprovação do Projeto de Lei nº 4.674, de 2024, na forma do Substitutivo adotado.• Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 4.674, de 2024, e do Substitutivo da Comissão de Defesa dos Direitos da Mulher e do Substitutivo adotado pela relatora da Comissão de Saúde.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 4.674, de 2024, do Substitutivo da Comissão de Defesa dos Direitos da Mulher e do Substitutivo adotado pela relatora da Comissão de Saúde."
+    },
+    {
+      "ordem": 15,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 2475/2025",
+      "proposicao_": {
+        "id": 2515534,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2515534",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 2475,
+        "ano": 2025,
+        "ementa": "Altera a Lei nº 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos), para tornar hediondo o crime de maus-tratos aos animais, quando do evento criminoso resultar a morte do animal.",
+        "dataApresentacao": "2025-05-22T15:13"
+      },
+      "relator": {
+        "id": 220701,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220701",
+        "nome": "Delegado Matheus Laiola",
+        "siglaPartido": "UNIÃO",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/38009",
+        "siglaUf": "PR",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220701.jpg",
+        "email": "dep.delegadomatheuslaiola@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Ordem do Dia."
+    },
+    {
+      "ordem": 16,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 3220/2025",
+      "proposicao_": {
+        "id": 2531613,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2531613",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 3220,
+        "ano": 2025,
+        "ementa": "Institui o Dia Nacional da Consolidação da Independência do Brasil.",
+        "dataApresentacao": "2025-07-01T19:47"
+      },
+      "relator": {
+        "id": 139285,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/139285",
+        "nome": "Lídice da Mata",
+        "siglaPartido": "PSB",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36832",
+        "siglaUf": "BA",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/139285.jpg",
+        "email": "dep.lidicedamata@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Ordem do Dia."
+    },
+    {
+      "ordem": 17,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 4159/2025",
+      "proposicao_": {
+        "id": 2551091,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2551091",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 4159,
+        "ano": 2025,
+        "ementa": "Inscreve o nome de Padre Inácio de Sousa Rolim no Livro dos Heróis e Heroínas da Pátria.",
+        "dataApresentacao": "2025-08-21T11:32"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Ordem do Dia."
+    },
+    {
+      "ordem": 18,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 5815/2025",
+      "proposicao_": {
+        "id": 2584437,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584437",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 5815,
+        "ano": 2025,
+        "ementa": "Institui e cria o Programa Nacional de Acompanhamento Anual Pediátrico/Médico e Emocional/Psicossocial da Infância e Adolescência - PNAPE, com o objetivo de colocar crianças e adolescentes, os filhos da sociedade brasileira, a salvo das mais  diversas forma de transtorno mental, negligência, discriminação, exploração, violência, automutilação, crueldade, opressão, tráfico humano e especialmente prevenindo abuso e exploração sexual (Lei Augusto Cury). A partir da Lei Augusto Cury o Estado brasileiro não será apenas o  responsável teórico pelo desenvolvimento saudável dos seus filhos, mas acompanhará anualmente este desenvolvimento! Os predadores sexuais, em destaque, saberão que o Estado Brasileiro estará de olho em suas crianças e adolescentes através de escuta ativa e periódica.",
+        "dataApresentacao": "2025-11-12T11:12"
+      },
+      "relator": {
+        "id": 91228,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/91228",
+        "nome": "Waldemar Oliveira",
+        "siglaPartido": "AVANTE",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36898",
+        "siglaUf": "PE",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/91228.jpg",
+        "email": "dep.waldemaroliveira@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Ordem do Dia."
+    },
+    {
+      "ordem": 19,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 5542/2026",
+      "proposicao_": {
+        "id": 2647427,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2647427",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 5542,
+        "ano": 2026,
+        "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 – Lei Maria da Penha, a fim de estabelecer garantias mínimas para a execução da monitoração eletrônica como medida protetiva de urgência, inclusive quanto à emissão de alertas sonoros e luminosos, à utilização excepcional de mecanismo de contenção física remota e à proteção da vítima.",
+        "dataApresentacao": "2026-10-13T13:26"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Ordem do Dia."
+    },
+    {
+      "ordem": 20,
+      "topico": "Discussão",
+      "regime": "Prioridade (Art. 151, II, RICD)",
+      "codRegime": 20,
+      "titulo": "PL 565/2020",
+      "proposicao_": {
+        "id": 2238560,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2238560",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 565,
+        "ano": 2020,
+        "ementa": "Altera a Lei nº 8.080, de 19 de setembro de 1990, para tratar de ações de educação em saúde executadas pelos profissionais do Sistema Único de Saúde.",
+        "dataApresentacao": "2020-03-05T16:59"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Ordem do Dia."
+    },
+    {
+      "ordem": 21,
+      "topico": "Discussão",
+      "regime": "Prioridade (Art. 151, II, RICD)",
+      "codRegime": 20,
+      "titulo": "PL 5974/2023",
+      "proposicao_": {
+        "id": 2412504,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2412504",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 5974,
+        "ano": 2023,
+        "ementa": "Dispõe sobre a permissão de reprodução adaptada de obras para pessoas com deficiência intelectual.",
+        "dataApresentacao": "2023-12-12T15:44"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Ordem do Dia."
+    }
+  ],
+  "links": [
+    {
+      "rel": "self",
+      "href": "https://dadosabertos.camara.leg.br/api/v2/eventos/83141/pauta"
+    }
+  ]
+}

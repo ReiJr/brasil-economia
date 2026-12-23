@@ -1,0 +1,47 @@
+{
+  "proposicao": {
+    "id": 2382675,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2382675",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 4133,
+    "ano": 2023,
+    "ementa": "Dispõe sobre diretrizes para a formulação da política industrial, tecnológica e de comércio exterior brasileira.",
+    "dataApresentacao": "2023-08-24T16:02",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/6174",
+    "statusProposicao": {
+      "dataHora": "2026-12-18T14:05",
+      "sequencia": 107,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/220697",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Apresentação de Proposição",
+      "codTipoTramitacao": "100",
+      "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
+      "codSituacao": 926,
+      "despacho": "Apresentação do DOC n. 2255/2026 (Ofício do Senado Federal), pelo Senado Federal, que \"OFSF 1889/2026, que comunica a remessa do projeto de lei à sanção\".",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219731",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2382675/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Criação, Política industrial, Tecnológica e de Comércio Exterior Brasileira, Desenvolvimento produtivo, Desenvolvimento econômico, Inovação tecnológica, industrialização, descarbonização, Transição energética,  Desenvolvimento sustentável, diretrizes.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2318092",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Ciência, Tecnologia e Inovação",
+    "Economia",
+    "Indústria, Comércio e Serviços",
+    "Meio Ambiente e Desenvolvimento Sustentável",
+    "Relações Internacionais e Comércio Exterior"
+  ]
+}

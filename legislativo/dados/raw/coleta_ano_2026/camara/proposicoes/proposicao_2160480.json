@@ -1,0 +1,44 @@
+{
+  "proposicao": {
+    "id": 2160480,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2160480",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 2119,
+    "ano": 2019,
+    "ementa": "Fica criado o Título de \"Cidade Amiga do Idoso\", a ser conferido às cidades que se destacarem na adoção de políticas e iniciativas que visam assegurar um tratamento mais digno as pessoas idosas.",
+    "dataApresentacao": "2017-11-07T17:57",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/537871",
+    "statusProposicao": {
+      "dataHora": "2026-08-10T14:54",
+      "sequencia": 121,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/74041",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Apresentação de Proposição",
+      "codTipoTramitacao": "100",
+      "descricaoSituacao": "Transformado em Norma Jurídica",
+      "codSituacao": 1140,
+      "despacho": "Remessa do Ofício nº 630/2026/PS-GSE ao Senado Federal, informando restituição de autógrafo sancionado.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169686",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2160480/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Criação, Título de Cidade Amiga do Idoso, concessão, poder público, Título de topônimo, Município, política pública, inclusão social, inclusão cultural, investimento, qualidade de vida, envelhecimento ativo, idoso.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1618582",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Administração Pública",
+    "Direitos Humanos e Minorias"
+  ]
+}

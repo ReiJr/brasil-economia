@@ -145,13 +145,10 @@ a { color: var(--emerald); }
   color: var(--ink-soft);
 }
 
-/* Tabs */
+/* Tabs (não conflitar com a barra global MBC fixa) */
 .tabs-bar {
   background: var(--surface);
   border-bottom: 1px solid var(--border);
-  position: sticky;
-  top: 0;
-  z-index: 20;
 }
 .tabs-inner {
   display: flex;
@@ -560,5 +557,150 @@ body.mode-auditoria a.audit-only { display: inline-flex; }
   color: #15538a;
   border-color: #bfd9f5;
 }
+
+/* Acessibilidade WCAG 2.2 AA */
+:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Balanço Anual 2026 (Editorial Our World in Data / MBC) */
+.balanco-hero {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--emerald);
+  border-radius: var(--radius);
+  padding: 20px 22px;
+  margin-bottom: 18px;
+  box-shadow: var(--shadow-sm);
+}
+.balanco-hero h2 {
+  margin: 4px 0 6px;
+  font-family: var(--font-serif);
+  font-size: clamp(1.3rem, 2.2vw, 1.65rem);
+}
+.balanco-kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+.balanco-kpi {
+  background: var(--surface-warm);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 13px 15px;
+}
+.balanco-kpi strong {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  color: var(--emerald-dark);
+  font-variant-numeric: tabular-nums;
+}
+.balanco-kpi span {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.month-chart {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 8px;
+  align-items: end;
+  height: 190px;
+  padding: 14px 6px 4px;
+  border-bottom: 1px solid var(--border);
+}
+.month-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  justify-content: flex-end;
+  gap: 4px;
+}
+.month-val {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+  font-variant-numeric: tabular-nums;
+}
+.month-bars {
+  width: 100%;
+  max-width: 34px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  border-radius: 6px 6px 2px 2px;
+  overflow: hidden;
+  min-height: 4px;
+}
+.bar-camara { background: var(--emerald); width: 100%; }
+.bar-senado { background: var(--blue); width: 100%; }
+.month-lbl {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+.hbar-list { display: grid; gap: 10px; margin-top: 12px; }
+.hbar-row {
+  display: grid;
+  grid-template-columns: minmax(170px, 240px) 1fr auto;
+  gap: 10px;
+  align-items: center;
+  font-size: 0.84rem;
+  cursor: pointer;
+  padding: 4px 6px;
+  border-radius: 8px;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  width: 100%;
+  font-family: inherit;
+}
+.hbar-row:hover { background: var(--surface-soft); }
+.hbar-track {
+  height: 10px;
+  background: var(--surface-soft);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.hbar-fill { height: 100%; border-radius: 999px; }
+
+.card-meta-line {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin: 4px 0 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.details-clean {
+  margin-top: 8px;
+  font-size: 0.84rem;
+}
+.details-clean summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--ink-soft);
+  user-select: none;
+}
+@media (max-width: 720px) {
+  .month-chart { gap: 4px; height: 155px; }
+  .hbar-row { grid-template-columns: 1fr auto; }
+  .hbar-track { grid-column: 1 / -1; }
+}
+
 
 

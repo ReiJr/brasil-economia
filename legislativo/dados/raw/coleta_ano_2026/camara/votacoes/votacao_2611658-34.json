@@ -1,0 +1,82 @@
+{
+  "resumo": {
+    "id": "2611658-34",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2611658-34",
+    "data": "2026-12-16",
+    "dataHoraRegistro": "2026-12-16T20:49:41",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Projeto de Lei nº 1.381, de 2026.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2611658,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2611658",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 1381,
+        "ano": 2026,
+        "ementa": "Institui o Dia Nacional do Ceará e do Cearense e da Cearense.",
+        "dataApresentacao": "2026-03-25T08:24"
+      }
+    ],
+    "id": "2611658-34",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2611658-34",
+    "data": "2026-12-16",
+    "dataHoraRegistro": "2026-12-16T20:49:41",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+    "idEvento": 85774,
+    "descricao": "Aprovado o Projeto de Lei nº 1.381, de 2026.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-12-16T20:48:59",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-12-16T20:41:18",
+      "descricao": "Parecer proferido em Plenário pela Relatora Dep. Luizianne Lins (REDE/CE) pela:\r\n• Comissão de Cultura, que conclui pela aprovação do Projeto de Lei nº 1.381, de 2026.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 1.381, de 2026.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667013"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2666733,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666733",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Dia Nacional do Ceará e do Cearense e da Cearense",
+        "dataApresentacao": "2026-12-16T16:03"
+      },
+      {
+        "id": 2667013,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667013",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pela Relatora Dep. Luizianne Lins (REDE/CE) pela: • Comissão de Cultura, que conclui pela aprovação do Projeto de Lei nº 1.381, de 2026. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 1.381, de 2026.",
+        "dataApresentacao": "2026-12-16T12:00"
+      },
+      {
+        "id": 2611719,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2611719",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 1634,
+        "ano": 2026,
+        "ementa": "Requer, nos termos do artigo 155 do Regimento Interno, tramitação sob o regime urgência do Projeto de Lei nº 1.381, de 2026.",
+        "dataApresentacao": "2026-03-25T10:42"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

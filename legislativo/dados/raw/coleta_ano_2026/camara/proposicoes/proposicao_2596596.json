@@ -1,0 +1,47 @@
+{
+  "proposicao": {
+    "id": 2596596,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2596596",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 79,
+    "ano": 2020,
+    "ementa": "Altera o Decreto-Lei nº 1.305, de 8 de janeiro de 1974, e as Leis nºs 5.461, de 25 de junho de 1968, 5.989, de 17 de dezembro de 1973, 7.573, de 23 de dezembro de 1986, 8.706, de 14 de setembro de 1993, e 12.462, de 4 de agosto de 2011, além de dar outras providências, para dispor sobre a destinação das contribuições sociais compulsórias das empresas do setor de transporte aéreo e portuário, incluindo aquelas relativas à contratação do trabalhador portuário avulso (TPA).",
+    "dataApresentacao": "2025-12-12T20:42",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2015",
+    "statusProposicao": {
+      "dataHora": "2026-12-10T18:32",
+      "sequencia": 56,
+      "siglaOrgao": "CFT",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2010",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Devolução à CCP",
+      "codTipoTramitacao": "1010",
+      "descricaoSituacao": "Aguardando Encaminhamento",
+      "codSituacao": 910,
+      "despacho": "Devolução à CCP",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2596596/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Alteração, lei federal, destinação, Contribuição social, Contribuição previdenciária, Empresa de transporte aéreo, Empresa de transporte, Porto, Trabalhador portuário avulso, Fundo Aeroviário, Ensino profissional marítimo, Serviço Social do Transporte (Sest), Serviço Nacional de Aprendizagem do Transporte (SENAT), Regime diferenciado de contratações públicas.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3067600",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Administração Pública",
+    "Indústria, Comércio e Serviços",
+    "Previdência e Assistência Social",
+    "Trabalho e Emprego",
+    "Viação, Transporte e Mobilidade"
+  ]
+}

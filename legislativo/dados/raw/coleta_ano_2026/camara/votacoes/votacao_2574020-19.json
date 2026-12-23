@@ -1,0 +1,51 @@
+{
+  "resumo": {
+    "id": "2574020-19",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2574020-19",
+    "data": "2026-04-28",
+    "dataHoraRegistro": "2026-04-28T19:34:03",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": null,
+    "proposicaoObjeto": "PL 5319/2025",
+    "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2574020",
+    "descricao": "Alteração do Regime de Tramitação desta proposição em virtude da alteração do regime do PL 5229/2025, por ter sido aprovado o REQ 1675/2026 que está apensado ao primeiro.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [],
+    "id": "2574020-19",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2574020-19",
+    "data": "2026-04-28",
+    "dataHoraRegistro": "2026-04-28T19:34:03",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": null,
+    "idEvento": null,
+    "descricao": "Alteração do Regime de Tramitação desta proposição em virtude da alteração do regime do PL 5229/2025, por ter sido aprovado o REQ 1675/2026 que está apensado ao primeiro.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": null,
+    "dataHoraUltimaAberturaVotacao": null,
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": null,
+      "descricao": null,
+      "uriProposicaoCitada": null
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2574020,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2574020",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 5319,
+        "ano": 2025,
+        "ementa": "Aperfeiçoa a legislação sanitária e de defesa do consumidor para coibir fraudes, adulterações e irregularidades na comercialização de suplementos alimentares e dá outras providências.",
+        "dataApresentacao": "2025-10-21T17:33"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

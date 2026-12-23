@@ -1,0 +1,62 @@
+{
+  "resumo": {
+    "id": "2620930-35",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2620930-35",
+    "data": "2026-08-12",
+    "dataHoraRegistro": "2026-08-12T18:13:15",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82876",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovada a Medida Provisória nº 1.356, de 2026.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2620930,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2620930",
+        "siglaTipo": "MPV",
+        "codTipo": 291,
+        "numero": 1356,
+        "ano": 2026,
+        "ementa": "Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 305.000.000,00, para o fim que especifica.",
+        "dataApresentacao": "2026-05-04T00:00"
+      }
+    ],
+    "id": "2620930-35",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2620930-35",
+    "data": "2026-08-12",
+    "dataHoraRegistro": "2026-08-12T18:13:15",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82876",
+    "idEvento": 82876,
+    "descricao": "Aprovada a Medida Provisória nº 1.356, de 2026.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação, quanto ao mérito, em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-08-12T18:12:59",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": null,
+      "descricao": null,
+      "uriProposicaoCitada": null
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2643572,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643572",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao MPV 1356/2026",
+        "dataApresentacao": "2026-08-12T00:00"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

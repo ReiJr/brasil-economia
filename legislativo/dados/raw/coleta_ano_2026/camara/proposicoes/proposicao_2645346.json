@@ -1,0 +1,44 @@
+{
+  "proposicao": {
+    "id": 2645346,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645346",
+    "siglaTipo": "PDL",
+    "codTipo": 555,
+    "numero": 995,
+    "ano": 2026,
+    "ementa": "Escolhe o Senhor Rodrigo Otávio Soares Pacheco para o cargo de Ministro do Tribunal de Contas da União, nos termos do inciso II do § 2º do art. 73 da Constituição Federal, do inciso II do art. 105 da Lei nº 8.443, de 16 de julho de 1992, e do art. 2º do Decreto Legislativo nº 6, de 1993.",
+    "dataApresentacao": "2026-09-01T19:45",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "statusProposicao": {
+      "dataHora": "2026-09-04T00:00",
+      "sequencia": 31,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/74646",
+      "regime": null,
+      "descricaoTramitacao": "Publicação de Documento",
+      "codTipoTramitacao": "611",
+      "descricaoSituacao": "Transformado em Norma Jurídica",
+      "codSituacao": 1140,
+      "despacho": "Decreto Legislativo nº 386, de 2026.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3178351",
+      "ambito": "Regimental",
+      "apreciacao": "Indefinida"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645346/autores",
+    "descricaoTipo": "Projeto de Decreto Legislativo de Indicação de Autoridade ao TCU",
+    "ementaDetalhada": null,
+    "keywords": "escolha; Ministro do Tribunal de Contas da União; Vacância",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3176595",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Administração Pública",
+    "Finanças Públicas e Orçamento"
+  ]
+}

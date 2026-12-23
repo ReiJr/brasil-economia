@@ -1,0 +1,162 @@
+{
+  "DetalheMateria": {
+    "noNamespaceSchemaLocation": "https://legis.senado.leg.br/dadosabertos/dados/DetalheMateriav7.xsd",
+    "Metadados": {
+      "Versao": "23/12/2026 08:33:37",
+      "VersaoServico": "7",
+      "DataVersaoServico": "2021-09-14",
+      "DescricaoDataSet": "Detalhes da matéria.",
+      "Descontinuacao": {
+        "DataDepreciacao": "2025-03-18",
+        "DataDesativacaoCompleta": "2026-02-01",
+        "UrlServicoSubstituto": "https://legis.senado.leg.br/dadosabertos/processo/{idProcesso}"
+      }
+    },
+    "Materia": {
+      "IdentificacaoMateria": {
+        "CodigoMateria": "170386",
+        "SiglaCasaIdentificacaoMateria": "SF",
+        "SiglaSubtipoMateria": "PLP",
+        "DescricaoSubtipoMateria": "Projeto de Lei Complementar",
+        "NumeroMateria": "00128",
+        "AnoMateria": "2022",
+        "DescricaoObjetivoProcesso": "Revisora",
+        "DescricaoIdentificacaoMateria": "PLP 128/2022",
+        "IndicadorTramitando": "Não",
+        "IdentificacaoProcesso": "8906821"
+      },
+      "DadosBasicosMateria": {
+        "EmentaMateria": "Altera a Lei Complementar nº 79, de 7 de janeiro de 1994, para destinar recursos do Fundo Penitenciário Nacional (Funpen) à formação, ao aperfeiçoamento, à especialização e à capacitação continuada dos servidores do sistema penitenciário nacional e dos policiais penais.",
+        "IndexacaoMateria": " ALTERAÇÃO ,  LEI COMPLEMENTAR ,  DESTINAÇÃO ,  RECURSOS FINANCEIROS ,  FUNDO PENITENCIARIO NACIONAL (FUNPEN) ,  APERFEIÇOAMENTO ,  ESPECIALIZAÇÃO ,  TREINAMENTO ,  SERVIDOR ,  SISTEMA PENITENCIARIO ,  POLICIAL PENAL .",
+        "Autor": "Câmara dos Deputados",
+        "CasaIniciadoraNoLegislativo": "CD",
+        "IndicadorComplementar": "Não",
+        "DataApresentacao": "2025-09-05",
+        "NaturezaMateria": {
+          "CodigoNatureza": "11",
+          "NomeNatureza": "NORMA_GERAL",
+          "DescricaoNatureza": "Norma Geral"
+        }
+      },
+      "Classificacoes": {
+        "Classificacao": [
+          {
+            "CodigoClasse": "33804820",
+            "DescricaoClasse": "Fundos Públicos",
+            "DescricaoClasseHierarquica": "Economia e Desenvolvimento / Finanças Públicas / Fundos Públicos"
+          },
+          {
+            "CodigoClasse": "33809619",
+            "DescricaoClasse": "Segurança Pública",
+            "DescricaoClasseHierarquica": "Soberania, Defesa Nacional e Ordem Pública / Defesa do Estado e das Instituições Democráticas / Segurança Pública"
+          }
+        ]
+      },
+      "OrigemMateria": {
+        "SiglaCasaOrigem": "CD"
+      },
+      "OutrosNumerosDaMateria": {
+        "OutroNumeroDaMateria": [
+          {
+            "IdentificacaoMateria": {
+              "SiglaCasaIdentificacaoMateria": "CD",
+              "SiglaSubtipoMateria": "PLP",
+              "NumeroMateria": "00128",
+              "AnoMateria": "2022",
+              "IndicadorTramitando": "Sim"
+            },
+            "DescricaoTipoNumeracao": "OutroNúmero"
+          }
+        ]
+      },
+      "MateriasRelacionadas": {
+        "MateriaRelacionada": [
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "174309",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "REQ",
+              "NumeroMateria": "71",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          }
+        ]
+      },
+      "DecisaoEDestino": {
+        "Decisao": {
+          "Data": "2026-06-10",
+          "Sigla": "APROVADA_NO_PLENARIO",
+          "Descricao": "Aprovada pelo Plenário"
+        },
+        "Destino": {
+          "Sigla": "SANCAO",
+          "Descricao": "À sanção"
+        }
+      },
+      "NormaGerada": {
+        "IdentificacaoNorma": {
+          "CodigoNorma": "43476295",
+          "SiglaTipoNorma": "LCP",
+          "DescricaoTipoNorma": "Lei Complementar",
+          "NumeroNorma": "233",
+          "AnoNorma": "2026",
+          "UrlNorma": "https://legis.senado.leg.br/legislacao/DetalhaSigen.action?id=43476295",
+          "DataNorma": "2026-07-01",
+          "DataPublicacao": "2026-07-02",
+          "SiglaVeiculoPublicacao": "DOU",
+          "DescricaoVeiculoPublicacao": "[Diário Oficial da União  de 02/07/2026] (p. 2, col. 2)"
+        }
+      },
+      "OutrasInformacoes": {
+        "Servico": [
+          {
+            "NomeServico": "AtualizacaoMateria",
+            "DescricaoServico": "Mostra as atualizações mais recentes da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/atualizacoes/170386"
+          },
+          {
+            "NomeServico": "AutoriaMateria",
+            "DescricaoServico": "Lista o(s) autor(es) da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/autoria/170386"
+          },
+          {
+            "NomeServico": "EmendaMateria",
+            "DescricaoServico": "Emendas da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/emendas/170386"
+          },
+          {
+            "NomeServico": "MovimentacaoMateria",
+            "DescricaoServico": "Informes legislativos, movimentações, despachos, prazos, ordens do dia em que constou, etc.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/movimentacoes/170386"
+          },
+          {
+            "NomeServico": "RelatoriaMateria",
+            "DescricaoServico": "Relatoria atual e relatorias encerradas (histórico) da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/relatorias/170386"
+          },
+          {
+            "NomeServico": "SituacaoAtualMateria",
+            "DescricaoServico": "Traz a situação e a localização atuais de uma ou mais matérias",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/situacaoatual/170386"
+          },
+          {
+            "NomeServico": "TextoMateria",
+            "DescricaoServico": "Textos da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/textos/170386"
+          },
+          {
+            "NomeServico": "VotacaoMateria",
+            "DescricaoServico": "Votações da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/votacoes/170386"
+          },
+          {
+            "NomeServico": "VotacoesComissao",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/votacaoComissao/materia/PLP/128/2022"
+          }
+        ]
+      }
+    }
+  }
+}

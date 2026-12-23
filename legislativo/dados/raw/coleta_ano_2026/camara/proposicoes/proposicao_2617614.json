@@ -1,0 +1,41 @@
+{
+  "proposicao": {
+    "id": 2617614,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617614",
+    "siglaTipo": "PRC",
+    "codTipo": 444,
+    "numero": 22,
+    "ano": 2026,
+    "ementa": "Altera o Regimento Interno da Câmara dos Deputados para criar a Secretaria de Monitoramento e Fiscalização das Decisões do Sistema Interamericano de Direitos Humanos.",
+    "dataApresentacao": "2026-04-22T14:50",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "statusProposicao": {
+      "dataHora": "2026-04-23T00:00",
+      "sequencia": 32,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/220707",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Expedição de Documento",
+      "codTipoTramitacao": "190",
+      "descricaoSituacao": "Transformado em Norma Jurídica",
+      "codSituacao": 1140,
+      "despacho": "Apresentação do autógrafo.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3117448",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617614/autores",
+    "descricaoTipo": "Projeto de Resolução de Alteração do Regimento e outros",
+    "ementaDetalhada": null,
+    "keywords": null,
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3116319",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": []
+}

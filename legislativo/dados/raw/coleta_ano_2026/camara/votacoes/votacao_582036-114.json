@@ -1,0 +1,162 @@
+{
+  "resumo": {
+    "id": "582036-114",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/582036-114",
+    "data": "2026-08-12",
+    "dataHoraRegistro": "2026-08-12T18:41:17",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82876",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 5.827, de 2013.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 582036,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/582036",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 429,
+        "ano": 2024,
+        "ementa": "Dispõe sobre as custas devidas à União, na Justiça Federal de primeiro e segundo graus, e dá outras providências.  NOVA EMENTA: Dispõe sobre as custas judiciais no âmbito da Justiça Federal; cria o Fundo Especial da Justiça Federal (Fejufe); e revoga a Lei nº 9.289, de 4 de julho de 1996.",
+        "dataApresentacao": "2013-06-25T17:54"
+      }
+    ],
+    "id": "582036-114",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/582036-114",
+    "data": "2026-08-12",
+    "dataHoraRegistro": "2026-08-12T18:41:17",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82876",
+    "idEvento": 82876,
+    "descricao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 5.827, de 2013.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação do Substitutivo do Senado Federal ao Projeto de Lei nº 5.827, de 2013, com parecer pela aprovação.",
+    "dataHoraUltimaAberturaVotacao": "2026-08-12T18:41:05",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-08-12T18:59:35",
+      "descricao": "Parecer ao Substitutivo do Senado Federal proferido pelo Relator, Dep. Rubens Pereira Júnior (PT-MA) pela:\r\n• Comissão de Administração e Serviço Público, que conclui pela aprovação das alterações efetuadas na matéria constantes do Substitutivo do Senado Federal ao Projeto de Lei nº 429, de 2024, em sua integralidade.\r\n• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária da matéria; e, no mérito, pela aprovação da matéria nos termos do Parecer da Comissão de Administração e Serviço Público.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Substitutivo do Senado Federal ao Projeto de Lei nº 429, de 2024.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643362"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2643313,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643313",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Altera as Leis nºs 9.289, de 4 de julho de 1996, e 11.636, de 28 de dezembro de 2007, para dispor sobre a atualização dos valores das custas judiciais no âmbito da Justiça Federal e do Superior Tribunal de Justiça, cria o Fundo Especial da Justiça Federal (Fejufe) e o Fundo Especial do Superior Tribunal de Justiça (FESTJ) e destina receitas para o Fundo de Modernização do Conselho Nacional de Justiça, o Fundo de Fortalecimento da Cidadania e Aperfeiçoamento do Ministério Público da União e o Fundo de Fortalecimento do Acesso à Justiça, Promoção dos Direitos Fundamentais e Estruturação da Defensoria Pública da União",
+        "dataApresentacao": "2026-08-12T18:30"
+      },
+      {
+        "id": 2643128,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643128",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 429/2024 (Nº Anterior: PL 5827/2013)",
+        "dataApresentacao": "2026-08-12T15:49"
+      },
+      {
+        "id": 2643129,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643129",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 429/2024 (Nº Anterior: PL 5827/2013)-Requerimento de Retirada de Matéria da Pauta - PL 429/2024 (Nº Anterior: PL 5827/2013)",
+        "dataApresentacao": "2026-08-12T15:49"
+      },
+      {
+        "id": 2643362,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643362",
+        "siglaTipo": "PSS",
+        "codTipo": 443,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer ao Substitutivo do Senado Federal proferido pelo Relator, Dep. Rubens Pereira Júnior (PT-MA) pela: • Comissão de Administração e Serviço Público, que conclui pela aprovação das alterações efetuadas na matéria constantes do Substitutivo do Senado Federal ao Projeto de Lei nº 429, de 2024, em sua integralidade. • Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária da matéria; e, no mérito, pela aprovação da matéria nos termos do Parecer da Comissão de Administração e Serviço Público. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Substitutivo do Senado Federal ao Projeto de Lei nº 429, de 2024.",
+        "dataApresentacao": "2026-08-12T13:00"
+      },
+      {
+        "id": 2646401,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2646401",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PL 429/2024 (Nº Anterior: PL 5827/2013)",
+        "dataApresentacao": "2026-08-12T00:00"
+      },
+      {
+        "id": 2418279,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2418279",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 5827/2013",
+        "dataApresentacao": "2024-02-20T20:35"
+      },
+      {
+        "id": 2418624,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2418624",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Dispõe sobre as custas judiciais no âmbito da Justiça Federal; cria o Fundo Especial da Justiça Federal (Fejufe); e revoga a Lei nº 9.289, de 4 de julho de 1996.",
+        "dataApresentacao": "2024-02-20T00:01"
+      },
+      {
+        "id": 2369326,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2369326",
+        "siglaTipo": "REQ",
+        "codTipo": 318,
+        "numero": 1954,
+        "ano": 2023,
+        "ementa": "Requer, nos termos regimentais, inclusão na ordem do Dia o Projeto de Lei nº 5827/2013, que “dispõe sobre as custas devidas à União, na Justiça Federal de primeiro e segundo graus, e dá outras providências”.",
+        "dataApresentacao": "2023-06-14T18:48"
+      },
+      {
+        "id": 2169093,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2169093",
+        "siglaTipo": "REQ",
+        "codTipo": 304,
+        "numero": 8218,
+        "ano": 2018,
+        "ementa": "Solicita tramitação conjunta do Projeto de Lei nº 7.735/07 ao Projeto de Lei nº 5827/13.",
+        "dataApresentacao": "2018-03-09T14:38"
+      },
+      {
+        "id": 2077623,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2077623",
+        "siglaTipo": "REQ",
+        "codTipo": 308,
+        "numero": 3982,
+        "ano": 2016,
+        "ementa": "Requer revisão do despacho aposto ao PL 5827/13, de modo a também distribuí-lo à Comissão de Trabalho, de Administração e Serviço Público - CTASP, preservando-se as distribuições para demais comissões.",
+        "dataApresentacao": "2016-02-19T15:33"
+      },
+      {
+        "id": 615014,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/615014",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 10151,
+        "ano": 2014,
+        "ementa": "Requer, nos termos do art. 155, do Regimento Interno da Câmara dos Deputados, URGÊNCIA, para a tramitação do Projeto de Lei nº 5.827, de 2013, de autoria do Superior Tribunal de Justiça, que dispõe sobre as custas devidas à União, na Justiça Federal de primeiro e segundo graus, e dá outras providências.",
+        "dataApresentacao": "2014-05-13T16:42"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

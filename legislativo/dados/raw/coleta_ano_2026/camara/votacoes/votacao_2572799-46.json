@@ -1,0 +1,102 @@
+{
+  "resumo": {
+    "id": "2572799-46",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2572799-46",
+    "data": "2026-10-27",
+    "dataHoraRegistro": "2026-10-27T22:07:24",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83098",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 5.239, de 2025, adotado pela relatora da Comissão de Saúde.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2572799,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2572799",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 5239,
+        "ano": 2025,
+        "ementa": "Dispõe sobre a viabilização da primeira consulta ginecológica a partir dos 10 anos de idade no âmbito do Sistema Único de Saúde – SUS, visando à promoção da saúde reprodutiva e preventiva de meninas.",
+        "dataApresentacao": "2025-10-16T10:29"
+      }
+    ],
+    "id": "2572799-46",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2572799-46",
+    "data": "2026-10-27",
+    "dataHoraRegistro": "2026-10-27T22:07:24",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83098",
+    "idEvento": 83098,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 5.239, de 2025, adotado pela relatora da Comissão de Saúde.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-10-27T22:01:04",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-10-27T21:50:59",
+      "descricao": "Parecer proferido em Plenário pela Relatora Dep. Flávia Morais (MDB/GO) pela:\r\n• Comissão de Saúde, que conclui pela aprovação do Projeto de Lei nº 5.239, de 2025, com o Substitutivo adotado.\r\n• Comissão de Defesa dos Direitos da Mulher, que conclui pela aprovação do Projeto de Lei nº 5.239, de 2025, na forma do Substitutivo adotado pela relatora da Comissão de Saúde.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.239, de 2025, e do Substitutivo adotado pela relatora da Comissão de Saúde.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2649101"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2649100,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2649100",
+        "siglaTipo": "SBT",
+        "codTipo": 255,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Dispõe sobre a viabilização da primeira consulta ginecológica a partir dos 10 anos de idade no âmbito do Sistema Único de Saúde – SUS, visando à promoção da saúde reprodutiva e preventiva de meninas.",
+        "dataApresentacao": "2026-10-27T21:50"
+      },
+      {
+        "id": 2649037,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2649037",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Dispõe sobre a viabilização da primeira consulta ginecológica a partir dos 10 anos de idade no âmbito do Sistema Único de Saúde – SUS, visando à promoção da saúde reprodutiva e preventiva de meninas.",
+        "dataApresentacao": "2026-10-27T16:38"
+      },
+      {
+        "id": 2649101,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2649101",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pela Relatora Dep. Flávia Morais (MDB/GO) pela: • Comissão de Saúde, que conclui pela aprovação do Projeto de Lei nº 5.239, de 2025, com o Substitutivo adotado. • Comissão de Defesa dos Direitos da Mulher, que conclui pela aprovação do Projeto de Lei nº 5.239, de 2025, na forma do Substitutivo adotado pela relatora da Comissão de Saúde. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.239, de 2025, e do Substitutivo adotado pela relatora da Comissão de Saúde.",
+        "dataApresentacao": "2026-10-27T13:55"
+      },
+      {
+        "id": 2650013,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2650013",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PL 5239/2025",
+        "dataApresentacao": "2026-10-27T00:00"
+      },
+      {
+        "id": 2632811,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2632811",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 3540,
+        "ano": 2026,
+        "ementa": "Requeremos a Vossa Excelência, nos termos do art. 155 do Regimento Interno da Câmara dos Deputados, a urgência “urgentíssima” na apreciação do Projeto de Lei nº PL 5239/2025, de minha autoria .",
+        "dataApresentacao": "2026-06-16T17:31"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

@@ -1,0 +1,62 @@
+{
+  "resumo": {
+    "id": "2634542-22",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2634542-22",
+    "data": "2026-10-15",
+    "dataHoraRegistro": "2026-10-15T15:19:24",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83066",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado, em apreciação preliminar, o Parecer da Comissão Mista acerca dos pressupostos constitucionais de relevância e urgência e de sua adequação financeira e orçamentária, nos termos do artigo 8º da Resolução nº 01, de 2002-CN.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2634542,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2634542",
+        "siglaTipo": "MPV",
+        "codTipo": 291,
+        "numero": 1370,
+        "ano": 2026,
+        "ementa": "Altera a Lei nº 12.871, de 22 de outubro de 2013, a Lei nº 3.268, de 30 de setembro de 1957, a Lei nº 6.932, de 7 de julho de 1981, a Lei nº 13.959, de 18 de dezembro de 2019, e a Lei nº 10.861, de 14 de abril de 2004, para dispor sobre o Exame Nacional de Avaliação da  Formação Médica.",
+        "dataApresentacao": "2026-06-19T00:00"
+      }
+    ],
+    "id": "2634542-22",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2634542-22",
+    "data": "2026-10-15",
+    "dataHoraRegistro": "2026-10-15T15:19:24",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83066",
+    "idEvento": 83066,
+    "descricao": "Aprovado, em apreciação preliminar, o Parecer da Comissão Mista acerca dos pressupostos constitucionais de relevância e urgência e de sua adequação financeira e orçamentária, nos termos do artigo 8º da Resolução nº 01, de 2002-CN.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação preliminar em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-10-15T15:18:54",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": null,
+      "descricao": null,
+      "uriProposicaoCitada": null
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2648341,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2648341",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao MPV 1370/2026",
+        "dataApresentacao": "2026-10-15T00:00"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

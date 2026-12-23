@@ -1,0 +1,44 @@
+{
+  "proposicao": {
+    "id": 2394657,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2394657",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 4898,
+    "ano": 2023,
+    "ementa": "Dispõe sobre a criação do PROGRAMA INFÂNCIA SEM RACISMO, no ensino fundamental das escolas públicas e privadas e dá outras providências.",
+    "dataApresentacao": "2023-10-09T18:14",
+    "uriOrgaoNumerador": null,
+    "statusProposicao": {
+      "dataHora": "2026-11-25T13:55",
+      "sequencia": 31,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": null,
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Desapensação",
+      "codTipoTramitacao": "104",
+      "descricaoSituacao": "Arquivada",
+      "codSituacao": 923,
+      "despacho": "Desapensação deste do PL nº 4.887, de 2023, principal, em face da aprovação, em Plenário, do Substitutivo ao Projeto de Lei nº 4.887, de 2023, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família. (Sessão Deliberativa Extraordinária Semipresencial de 25/11/2026 - 13:55 - 190ª Sessão)",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2394657/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Criação, Programa Infância sem Racismo, ensino fundamental, escola pública, escola privada, finalidade, orientação, família, órgão público, Administração direta, Administração indireta, forma, contribuição, infância, ausência, racismo.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2342272",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Direitos Humanos e Minorias",
+    "Educação"
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "DetalheMateria": {
+    "noNamespaceSchemaLocation": "https://legis.senado.leg.br/dadosabertos/dados/DetalheMateriav7.xsd",
+    "Metadados": {
+      "Versao": "23/12/2026 08:33:37",
+      "VersaoServico": "7",
+      "DataVersaoServico": "2021-09-14",
+      "DescricaoDataSet": "Detalhes da matéria.",
+      "Descontinuacao": {
+        "DataDepreciacao": "2025-03-18",
+        "DataDesativacaoCompleta": "2026-02-01",
+        "UrlServicoSubstituto": "https://legis.senado.leg.br/dadosabertos/processo/{idProcesso}"
+      }
+    },
+    "Materia": {
+      "IdentificacaoMateria": {
+        "CodigoMateria": "173115",
+        "SiglaCasaIdentificacaoMateria": "SF",
+        "SiglaSubtipoMateria": "OFS",
+        "DescricaoSubtipoMateria": "Ofício \"S\"",
+        "NumeroMateria": "00003",
+        "AnoMateria": "2026",
+        "DescricaoIdentificacaoMateria": "OFS 3/2026",
+        "IndicadorTramitando": "Não",
+        "IdentificacaoProcesso": "9013658"
+      },
+      "DadosBasicosMateria": {
+        "EmentaMateria": "Submete à apreciação do Senado Federal, nos termos do art. 103-B, inciso IX, da Constituição Federal, a indicação da Senhora Noemia Aparecida Garcia Porto, Juíza Titular da 3ª Vara do Trabalho de Taguatinga/DF, para compor o Conselho Nacional de Justiça - CNJ.",
+        "IndexacaoMateria": " INDICAÇÃO ,  SENADO ,  ESCOLHA ,  NOME ,  AUTORIDADE ,  JUIZ DO TRABALHO ,  CARGO PUBLICO ,  CONSELHEIRO ,  CONSELHO NACIONAL DE JUSTIÇA (CNJ) .",
+        "Autor": "Tribunal Superior do Trabalho",
+        "CasaIniciadoraNoLegislativo": "SF",
+        "IndicadorComplementar": "Não",
+        "DataApresentacao": "2026-03-18",
+        "NaturezaMateria": {
+          "CodigoNatureza": "283",
+          "NomeNatureza": "INDICACAO_MEMBRO_CNJ",
+          "DescricaoNatureza": "Indicação de membro do Conselho Nacional de Justiça"
+        }
+      },
+      "OrigemMateria": {
+        "SiglaCasaOrigem": "TST"
+      },
+      "OutrosNumerosDaMateria": {
+        "OutroNumeroDaMateria": [
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "173115",
+              "SiglaCasaIdentificacaoMateria": "TST",
+              "SiglaSubtipoMateria": "OF.",
+              "NumeroMateria": "00117",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não"
+            },
+            "DescricaoTipoNumeracao": "CasaIniciadora"
+          }
+        ]
+      },
+      "DecisaoEDestino": {
+        "Decisao": {
+          "Data": "2026-04-29",
+          "Sigla": "APROVADA_NO_PLENARIO",
+          "Descricao": "Aprovada pelo Plenário"
+        }
+      },
+      "OutrasInformacoes": {
+        "Servico": [
+          {
+            "NomeServico": "AtualizacaoMateria",
+            "DescricaoServico": "Mostra as atualizações mais recentes da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/atualizacoes/173115"
+          },
+          {
+            "NomeServico": "AutoriaMateria",
+            "DescricaoServico": "Lista o(s) autor(es) da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/autoria/173115"
+          },
+          {
+            "NomeServico": "EmendaMateria",
+            "DescricaoServico": "Emendas da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/emendas/173115"
+          },
+          {
+            "NomeServico": "MovimentacaoMateria",
+            "DescricaoServico": "Informes legislativos, movimentações, despachos, prazos, ordens do dia em que constou, etc.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/movimentacoes/173115"
+          },
+          {
+            "NomeServico": "RelatoriaMateria",
+            "DescricaoServico": "Relatoria atual e relatorias encerradas (histórico) da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/relatorias/173115"
+          },
+          {
+            "NomeServico": "SituacaoAtualMateria",
+            "DescricaoServico": "Traz a situação e a localização atuais de uma ou mais matérias",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/situacaoatual/173115"
+          },
+          {
+            "NomeServico": "TextoMateria",
+            "DescricaoServico": "Textos da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/textos/173115"
+          },
+          {
+            "NomeServico": "VotacaoMateria",
+            "DescricaoServico": "Votações da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/votacoes/173115"
+          },
+          {
+            "NomeServico": "VotacoesComissao",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/votacaoComissao/materia/OFS/3/2026"
+          }
+        ]
+      }
+    }
+  }
+}

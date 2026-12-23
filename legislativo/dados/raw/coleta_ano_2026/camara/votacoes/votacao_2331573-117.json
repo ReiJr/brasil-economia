@@ -1,0 +1,542 @@
+{
+  "resumo": {
+    "id": "2331573-117",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2331573-117",
+    "data": "2026-12-16",
+    "dataHoraRegistro": "2026-12-16T19:27:29",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Rejeitadas as Emendas ao Substitutivo.",
+    "aprovacao": 0
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2331573,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2331573",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 1922,
+        "ano": 2022,
+        "ementa": "Altera a Lei n.º 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para garantir o acesso à água potável e ao esgotamento sanitário como direitos humanos, e dá outras providências.",
+        "dataApresentacao": "2022-07-06T17:15"
+      }
+    ],
+    "id": "2331573-117",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2331573-117",
+    "data": "2026-12-16",
+    "dataHoraRegistro": "2026-12-16T19:27:29",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+    "idEvento": 85774,
+    "descricao": "Rejeitadas as Emendas ao Substitutivo.",
+    "aprovacao": 0,
+    "descUltimaAberturaVotacao": "Votação das Emendas ao Substitutivo, com parecer pela rejeição.",
+    "dataHoraUltimaAberturaVotacao": "2026-12-16T19:27:08",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-12-16T19:15:12",
+      "descricao": "Parecer às Emendas de Plenário proferido pelo Relator Dep. Helder Salomão (PT/ES) pela:\r\n• Comissão de Defesa do Consumidor, que conclui pela rejeição de todas as Emendas de Plenário.\r\n• Comissão de Saúde, que conclui pela rejeição de todas as Emendas de Plenário.\r\n• Comissão de Desenvolvimento Urbano, que conclui pela rejeição de todas as Emendas de Plenário.\r\n• Comissão de Finanças e Tributação, que conclui pela não implicação sobre as despesas ou receitas públicas de todas as Emendas de Plenário.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666896"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2666877,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666877",
+        "siglaTipo": "SBT",
+        "codTipo": 255,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Altera a Lei n.º 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para garantir o acesso à água potável e ao esgotamento sanitário como direitos humanos, e dá outras providências.",
+        "dataApresentacao": "2026-12-16T18:54"
+      },
+      {
+        "id": 2666859,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666859",
+        "siglaTipo": "PRLE",
+        "codTipo": 1001,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Altera a Lei n.º 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para garantir o acesso à água potável e ao esgotamento sanitário como direitos humanos, e dá outras providências.",
+        "dataApresentacao": "2026-12-16T18:29"
+      },
+      {
+        "id": 2666813,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666813",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 10,
+        "ano": 0,
+        "ementa": "Altera a Lei n.º 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para garantir o acesso à água potável e ao esgotamento sanitário como direitos humanos, e dá outras providências.",
+        "dataApresentacao": "2026-12-16T17:28"
+      },
+      {
+        "id": 2666765,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666765",
+        "siglaTipo": "PRLE",
+        "codTipo": 1001,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Altera a Lei n.º 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para garantir o acesso à água potável e ao esgotamento sanitário como direitos humanos, e dá outras providências.",
+        "dataApresentacao": "2026-12-16T16:40"
+      },
+      {
+        "id": 2666746,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666746",
+        "siglaTipo": "PRLE",
+        "codTipo": 1001,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Altera a Lei n.º 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para garantir o acesso à água potável e ao esgotamento sanitário como direitos humanos, e dá outras providências.",
+        "dataApresentacao": "2026-12-16T16:26"
+      },
+      {
+        "id": 2666742,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666742",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Altera a Lei n.º 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para garantir o acesso à água potável e ao esgotamento sanitário como direitos humanos, e dá outras providências.",
+        "dataApresentacao": "2026-12-16T16:24"
+      },
+      {
+        "id": 2666626,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666626",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 27,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 1922/2022-Requerimento de Retirada de Matéria da Pauta - PL 1922/2022",
+        "dataApresentacao": "2026-12-16T12:20"
+      },
+      {
+        "id": 2666625,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666625",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 26,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 1922/2022",
+        "dataApresentacao": "2026-12-16T12:20"
+      },
+      {
+        "id": 2666896,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666896",
+        "siglaTipo": "PEP",
+        "codTipo": 442,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer às Emendas de Plenário proferido pelo Relator Dep. Helder Salomão (PT/ES) pela: • Comissão de Defesa do Consumidor, que conclui pela rejeição de todas as Emendas de Plenário. • Comissão de Saúde, que conclui pela rejeição de todas as Emendas de Plenário. • Comissão de Desenvolvimento Urbano, que conclui pela rejeição de todas as Emendas de Plenário. • Comissão de Finanças e Tributação, que conclui pela não implicação sobre as despesas ou receitas públicas de todas as Emendas de Plenário. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário.",
+        "dataApresentacao": "2026-12-16T12:00"
+      },
+      {
+        "id": 2666876,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666876",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pelo Relator Dep. Helder Salomão (PT/ES) pela: • Comissão de Defesa do Consumidor, que conclui pela aprovação do Projeto de Lei nº 1.922, de 2022, e dos Projetos de Lei nº 4.983, de 2023, nº 4.407, de 2026, e nº 4.964, de 2026, apensados, na forma do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Urbano. • Comissão de Saúde, que conclui pela aprovação do Projeto de Lei nº 1.922, de 2022, e dos Projetos de Lei nº 4.983, de 2023, nº 4.407, de 2026, e nº 4.964, de 2026, apensados, na forma do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Urbano. • Comissão de Desenvolvimento Urbano, que conclui pela aprovação do Projeto de Lei nº 1.922, de 2022, e dos Projetos de Lei nº 4.983, de 2023, nº 4.407, de 2026, e nº 4.964, de 2026, apensados, na forma do Substitutivo adotado. • Comissão de Finanças e Tributação, que conclui pela não implicação sobre as despesas ou receitas públicas do Projeto de Lei nº 1.922, de 2022, e dos Projetos de Lei nº 4.983, de 2023, nº 4.407, de 2026, e nº 4.964, de 2026, apensados, e do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Urbano. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 1.922, de 2022, e dos Projetos de Lei nº 4.983, de 2023, nº 4.407, de 2026, e nº 4.964, de 2026, apensados, e do Substitutivo adotado pelo relator da Comissão de Desenvolvimento Urbano.",
+        "dataApresentacao": "2026-12-16T12:00"
+      },
+      {
+        "id": 2665629,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665629",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 9,
+        "ano": 0,
+        "ementa": "Altera a Lei n.º 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para garantir o acesso à água potável e ao esgotamento sanitário como direitos humanos, e dá outras providências.",
+        "dataApresentacao": "2026-12-15T16:04"
+      },
+      {
+        "id": 2665628,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665628",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Altera a Lei n.º 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para garantir o acesso à água potável e ao esgotamento sanitário como direitos humanos, e dá outras providências.",
+        "dataApresentacao": "2026-12-15T16:04"
+      },
+      {
+        "id": 2665627,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665627",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Altera a Lei n.º 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para garantir o acesso à água potável e ao esgotamento sanitário como direitos humanos, e dá outras providências.",
+        "dataApresentacao": "2026-12-15T16:04"
+      },
+      {
+        "id": 2665626,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665626",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Altera a Lei n.º 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para garantir o acesso à água potável e ao esgotamento sanitário como direitos humanos, e dá outras providências.",
+        "dataApresentacao": "2026-12-15T16:04"
+      },
+      {
+        "id": 2665395,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665395",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 25,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 1922/2022-Requerimento de Retirada de Matéria da Pauta - PL 1922/2022",
+        "dataApresentacao": "2026-12-15T11:54"
+      },
+      {
+        "id": 2665394,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665394",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 24,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 1922/2022",
+        "dataApresentacao": "2026-12-15T11:54"
+      },
+      {
+        "id": 2665325,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665325",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 23,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 1922/2022-Requerimento de Retirada de Matéria da Pauta - PL 1922/2022",
+        "dataApresentacao": "2026-12-15T10:41"
+      },
+      {
+        "id": 2665323,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665323",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 22,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 1922/2022",
+        "dataApresentacao": "2026-12-15T10:41"
+      },
+      {
+        "id": 2665322,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665322",
+        "siglaTipo": "RPD",
+        "codTipo": 1052,
+        "numero": 21,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 1922/2022",
+        "dataApresentacao": "2026-12-15T10:40"
+      },
+      {
+        "id": 2665134,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665134",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Altera a Lei n.º 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para garantir o acesso à água potável e ao esgotamento sanitário como direitos humanos, e dá outras providências.",
+        "dataApresentacao": "2026-12-14T19:09"
+      },
+      {
+        "id": 2665015,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665015",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 20,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 1922/2022-Requerimento de Retirada de Matéria da Pauta - PL 1922/2022",
+        "dataApresentacao": "2026-12-14T16:25"
+      },
+      {
+        "id": 2665012,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665012",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 19,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 1922/2022",
+        "dataApresentacao": "2026-12-14T16:25"
+      },
+      {
+        "id": 2664645,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664645",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 17,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 1922/2022",
+        "dataApresentacao": "2026-12-11T09:27"
+      },
+      {
+        "id": 2664646,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664646",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 18,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 1922/2022-Requerimento de Retirada de Matéria da Pauta - PL 1922/2022",
+        "dataApresentacao": "2026-12-11T09:27"
+      },
+      {
+        "id": 2664354,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664354",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 16,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 1922/2022-Requerimento de Retirada de Matéria da Pauta - PL 1922/2022",
+        "dataApresentacao": "2026-12-10T16:33"
+      },
+      {
+        "id": 2664353,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664353",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 15,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 1922/2022",
+        "dataApresentacao": "2026-12-10T16:33"
+      },
+      {
+        "id": 2663882,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663882",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 14,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 1922/2022-Requerimento de Retirada de Matéria da Pauta - PL 1922/2022",
+        "dataApresentacao": "2026-12-09T16:04"
+      },
+      {
+        "id": 2663881,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663881",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 13,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 1922/2022",
+        "dataApresentacao": "2026-12-09T16:04"
+      },
+      {
+        "id": 2663670,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663670",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Altera a Lei n.º 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para garantir o acesso à água potável e ao esgotamento sanitário como direitos humanos, e dá outras providências.",
+        "dataApresentacao": "2026-12-09T13:04"
+      },
+      {
+        "id": 2663669,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663669",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Altera a Lei n.º 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para garantir o acesso à água potável e ao esgotamento sanitário como direitos humanos, e dá outras providências.",
+        "dataApresentacao": "2026-12-09T13:04"
+      },
+      {
+        "id": 2663668,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663668",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Altera a Lei n.º 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para garantir o acesso à água potável e ao esgotamento sanitário como direitos humanos, e dá outras providências.",
+        "dataApresentacao": "2026-12-09T13:04"
+      },
+      {
+        "id": 2663666,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663666",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Altera a Lei n.º 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para garantir o acesso à água potável e ao esgotamento sanitário como direitos humanos, e dá outras providências.",
+        "dataApresentacao": "2026-12-09T13:04"
+      },
+      {
+        "id": 2663663,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663663",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Altera a Lei n.º 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para garantir o acesso à água potável e ao esgotamento sanitário como direitos humanos, e dá outras providências.",
+        "dataApresentacao": "2026-12-09T13:04"
+      },
+      {
+        "id": 2663634,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663634",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 12,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 1922/2022-Destaque para Votação em Separado - PL 1922/2022",
+        "dataApresentacao": "2026-12-08T22:35"
+      },
+      {
+        "id": 2663633,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663633",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 1922/2022",
+        "dataApresentacao": "2026-12-08T22:35"
+      },
+      {
+        "id": 2663084,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663084",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 11,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 1922/2022",
+        "dataApresentacao": "2026-12-08T17:59"
+      },
+      {
+        "id": 2663019,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663019",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 10,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 1922/2022-Requerimento de Retirada de Matéria da Pauta - PL 1922/2022",
+        "dataApresentacao": "2026-12-08T17:24"
+      },
+      {
+        "id": 2663016,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663016",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 9,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 1922/2022",
+        "dataApresentacao": "2026-12-08T17:24"
+      },
+      {
+        "id": 2662608,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662608",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Altera a Lei n.º 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para garantir o acesso à água potável e ao esgotamento sanitário como direitos humanos, e dá outras providências.",
+        "dataApresentacao": "2026-12-07T17:32"
+      },
+      {
+        "id": 2609502,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2609502",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 1922/2022-Destaque para Votação em Separado - PL 1922/2022",
+        "dataApresentacao": "2026-03-17T16:26"
+      },
+      {
+        "id": 2609501,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2609501",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 1922/2022",
+        "dataApresentacao": "2026-03-17T16:26"
+      },
+      {
+        "id": 2609391,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2609391",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal - PL 1922/2022",
+        "dataApresentacao": "2026-03-17T14:11"
+      },
+      {
+        "id": 2609389,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2609389",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 1922/2022-Requerimento de Retirada de Matéria da Pauta - PL 1922/2022",
+        "dataApresentacao": "2026-03-17T14:11"
+      },
+      {
+        "id": 2609385,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2609385",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 1922/2022",
+        "dataApresentacao": "2026-03-17T14:11"
+      },
+      {
+        "id": 2609383,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2609383",
+        "siglaTipo": "RPD",
+        "codTipo": 1043,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Votação Matéria Urgente - PL 1922/2022-Requerimento de Adiamento da Votação Matéria Urgente - PL 1922/2022",
+        "dataApresentacao": "2026-03-17T14:11"
+      },
+      {
+        "id": 2609381,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2609381",
+        "siglaTipo": "RPD",
+        "codTipo": 467,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação Matéria Urgente - PL 1922/2022",
+        "dataApresentacao": "2026-03-17T14:11"
+      },
+      {
+        "id": 2609378,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2609378",
+        "siglaTipo": "RPD",
+        "codTipo": 1041,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão Matéria Urgente - PL 1922/2022-Requerimento de Adiamento da Discussão Matéria Urgente - PL 1922/2022",
+        "dataApresentacao": "2026-03-17T14:11"
+      },
+      {
+        "id": 2609376,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2609376",
+        "siglaTipo": "RPD",
+        "codTipo": 892,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - PL 1922/2022",
+        "dataApresentacao": "2026-03-17T14:11"
+      },
+      {
+        "id": 2581785,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2581785",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 4686,
+        "ano": 2025,
+        "ementa": "Requer, nos termos do artigo 155 do Regimento Interno, tramitação sob o regime urgência do Projeto de Lei nº 1922, de 2022.",
+        "dataApresentacao": "2025-11-05T10:53"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

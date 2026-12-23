@@ -1,0 +1,46 @@
+{
+  "proposicao": {
+    "id": 2639657,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2639657",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 3710,
+    "ano": 2026,
+    "ementa": "Cria a Rota Turística da Fé Jardim da Imaculada, no Município de Cidade Ocidental, Estado de Goiás.",
+    "dataApresentacao": "2026-07-15T11:25",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+    "statusProposicao": {
+      "dataHora": "2026-10-13T00:00",
+      "sequencia": 36,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/204374",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Expedição de Documento",
+      "codTipoTramitacao": "190",
+      "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
+      "codSituacao": 926,
+      "despacho": "Remessa ao Senado Federal por meio do Ofício 221/2026.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3179486",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2639657/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": null,
+    "keywords": "criação; Rota Turística da Fé Jardim da Imaculada; Cidade Ocidental (GO); Goiás; Turismo religioso; Festa religiosa; evento; dezembro; Tradição cultural; Região Integrada de Desenvolvimento do Distrito Federal e Entorno (RIDE); Cristianismo; Igreja católica",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3162697",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Turismo",
+    "Arte, Cultura e Religião",
+    "Homenagens e Datas Comemorativas",
+    "Cidades e Desenvolvimento Urbano"
+  ]
+}

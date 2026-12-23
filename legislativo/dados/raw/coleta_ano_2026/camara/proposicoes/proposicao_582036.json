@@ -1,0 +1,43 @@
+{
+  "proposicao": {
+    "id": 582036,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/582036",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 429,
+    "ano": 2024,
+    "ementa": "Dispõe sobre as custas devidas à União, na Justiça Federal de primeiro e segundo graus, e dá outras providências.\r\n\r\nNOVA EMENTA: Dispõe sobre as custas judiciais no âmbito da Justiça Federal; cria o Fundo Especial da Justiça Federal (Fejufe); e revoga a Lei nº 9.289, de 4 de julho de 1996.",
+    "dataApresentacao": "2013-06-25T17:54",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2010",
+    "statusProposicao": {
+      "dataHora": "2026-09-04T00:00",
+      "sequencia": 129,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/178887",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Transformado em Norma Jurídica com Veto Parcial",
+      "codTipoTramitacao": "1012",
+      "descricaoSituacao": "Transformado em Norma Jurídica",
+      "codSituacao": 1140,
+      "despacho": "Transformado na Lei Ordinária 15498/2026. DOU 04/09/2026 PÁG 01 COL 01 - Ed. Extra B. Vetado parcialmente. MSC-PE 740/26 Razões do veto: DOU 04/09/2026 PÁG 05 COL 01.",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/582036/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "Revogação da Lei nº 9289, de 1990.",
+    "keywords": "Pagamento, custas, União, Justiça Federal, primeiro grau, segundo grau.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1103080",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Administração Pública"
+  ]
+}

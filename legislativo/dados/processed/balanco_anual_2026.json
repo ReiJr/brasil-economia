@@ -1,0 +1,116 @@
+{
+  "ano": 2026,
+  "legislatura": "57ª Legislatura (4ª Sessão Legislativa Ordinária)",
+  "periodo_inicio": "2026-01-01",
+  "periodo_fim": "2026-12-23",
+  "status_ano": "Ano legislativo encerrado",
+  "coletado_em": "2026-12-23T11:30:46.771Z",
+  "totais_oficiais_ano": {
+    "sessoes_camara": 219,
+    "votacoes_camara_total": 2135,
+    "votacoes_camara_detalhadas": 108,
+    "votacoes_camara_nominais_detalhadas": 12,
+    "votacoes_senado_total": 88,
+    "votacoes_senado_nominais": 48,
+    "votacoes_congresso_total": 2223,
+    "materias_senado_deliberadas": 71
+  },
+  "serie_mensal": [
+    {
+      "mes": "2026-01",
+      "sessoes_camara": 0,
+      "votacoes_camara_total": 0,
+      "votacoes_camara_merito": 0,
+      "votacoes_senado_total": 0,
+      "votacoes_senado_nominais": 0
+    },
+    {
+      "mes": "2026-02",
+      "sessoes_camara": 11,
+      "votacoes_camara_total": 110,
+      "votacoes_camara_merito": 30,
+      "votacoes_senado_total": 3,
+      "votacoes_senado_nominais": 3
+    },
+    {
+      "mes": "2026-03",
+      "sessoes_camara": 31,
+      "votacoes_camara_total": 462,
+      "votacoes_camara_merito": 178,
+      "votacoes_senado_total": 3,
+      "votacoes_senado_nominais": 3
+    },
+    {
+      "mes": "2026-04",
+      "sessoes_camara": 27,
+      "votacoes_camara_total": 184,
+      "votacoes_camara_merito": 57,
+      "votacoes_senado_total": 29,
+      "votacoes_senado_nominais": 0
+    },
+    {
+      "mes": "2026-05",
+      "sessoes_camara": 38,
+      "votacoes_camara_total": 191,
+      "votacoes_camara_merito": 58,
+      "votacoes_senado_total": 10,
+      "votacoes_senado_nominais": 1
+    },
+    {
+      "mes": "2026-06",
+      "sessoes_camara": 21,
+      "votacoes_camara_total": 91,
+      "votacoes_camara_merito": 19,
+      "votacoes_senado_total": 4,
+      "votacoes_senado_nominais": 3
+    },
+    {
+      "mes": "2026-07",
+      "sessoes_camara": 18,
+      "votacoes_camara_total": 130,
+      "votacoes_camara_merito": 64,
+      "votacoes_senado_total": 5,
+      "votacoes_senado_nominais": 5
+    },
+    {
+      "mes": "2026-08",
+      "sessoes_camara": 12,
+      "votacoes_camara_total": 71,
+      "votacoes_camara_merito": 28,
+      "votacoes_senado_total": 3,
+      "votacoes_senado_nominais": 3
+    },
+    {
+      "mes": "2026-09",
+      "sessoes_camara": 6,
+      "votacoes_camara_total": 57,
+      "votacoes_camara_merito": 15,
+      "votacoes_senado_total": 2,
+      "votacoes_senado_nominais": 1
+    },
+    {
+      "mes": "2026-10",
+      "sessoes_camara": 5,
+      "votacoes_camara_total": 39,
+      "votacoes_camara_merito": 9,
+      "votacoes_senado_total": 3,
+      "votacoes_senado_nominais": 3
+    },
+    {
+      "mes": "2026-11",
+      "sessoes_camara": 25,
+      "votacoes_camara_total": 0,
+      "votacoes_camara_merito": 0,
+      "votacoes_senado_total": 12,
+      "votacoes_senado_nominais": 12
+    },
+    {
+      "mes": "2026-12",
+      "sessoes_camara": 25,
+      "votacoes_camara_total": 800,
+      "votacoes_camara_merito": 431,
+      "votacoes_senado_total": 14,
+      "votacoes_senado_nominais": 14
+    }
+  ]
+}

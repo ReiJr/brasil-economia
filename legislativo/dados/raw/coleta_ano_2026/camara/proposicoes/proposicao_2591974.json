@@ -1,0 +1,46 @@
+{
+  "proposicao": {
+    "id": 2591974,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2591974",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 6133,
+    "ano": 2025,
+    "ementa": "Cria a Universidade Federal do Esporte.",
+    "dataApresentacao": "2025-12-03T12:53",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "statusProposicao": {
+      "dataHora": "2026-07-08T12:17",
+      "sequencia": 48,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/204372",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Apresentação de Proposição",
+      "codTipoTramitacao": "100",
+      "descricaoSituacao": "Transformado em Norma Jurídica",
+      "codSituacao": 1140,
+      "despacho": "Apresentação do DOC n. 1114/2026 (Ofício do Senado Federal), pelo Senado Federal, que \"OFSF 852/2026, que comunica a restituição de projeto de lei sancionado\".",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3159096",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2591974/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Criação, Universidade Federal do Esporte (UFEsporte), Ministério da Educação, autarquia, educação superior, finalidade, ensino, pesquisa, extensão, democratização, gratuidade, acesso à educação, incentivo, produção, conhecimento, ciência e tecnologia, ciência do esporte, educação física. _Promoção, igualdade entre os sexos, igualdade racial, igualdade social, financiamento, esporte feminino, incentivo, permanência, mulher, negros, esporte, enfrentamento, misoginia, racismo, violência, discriminação. _Determinação, critério, seleção, ingresso, candidato, organização administrativa, financiamento, transferência, bens, União.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3058416",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Administração Pública",
+    "Direitos Humanos e Minorias",
+    "Educação",
+    "Esporte e Lazer"
+  ]
+}

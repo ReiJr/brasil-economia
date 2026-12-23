@@ -1,0 +1,322 @@
+{
+  "resumo": {
+    "id": "2419185-69",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2419185-69",
+    "data": "2026-04-22",
+    "dataHoraRegistro": "2026-04-22T22:52:57",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81726",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 539, de 2024, adotado pelo relator da Comissão da Amazônia e dos Povos Originários e Tradicionais.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2419185,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2419185",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 539,
+        "ano": 2024,
+        "ementa": "Altera a Lei nº 7.565, de 19 de dezembro de 1986, que institui o Código Brasileiro de Aeronáutica, para estabelecer hipóteses de autorização da realização de serviços aéreos de transporte doméstico por empresas sul-americanas na Amazônia Legal",
+        "dataApresentacao": "2024-03-04T18:21"
+      }
+    ],
+    "id": "2419185-69",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2419185-69",
+    "data": "2026-04-22",
+    "dataHoraRegistro": "2026-04-22T22:52:57",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81726",
+    "idEvento": 81726,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 539, de 2024, adotado pelo relator da Comissão da Amazônia e dos Povos Originários e Tradicionais.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-04-22T22:51:58",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-04-22T22:56:47",
+      "descricao": "Parecer às Emendas de Plenário proferido pelo Relator, Dep. Sidney Leite (PSD-AM) pela:\r\n• Comissão da Amazônia e dos Povos Originários e Tradicionais, que conclui pela rejeição de todas as Emendas de Plenário.\r\n• Comissão de Relações Exteriores e de Defesa Nacional, que conclui pela rejeição de todas as Emendas de Plenário.\r\n• Comissão de Viação e Transportes, que conclui pela rejeição de todas as Emendas de Plenário.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário. ",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617948"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2617945,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617945",
+        "siglaTipo": "PRLE",
+        "codTipo": 1001,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 7.565, de 19 de dezembro de 1986, que institui o Código Brasileiro de Aeronáutica, para estabelecer hipóteses de autorização da realização de serviços aéreos de transporte doméstico por empresas sul-americanas na Amazônia Legal.",
+        "dataApresentacao": "2026-04-22T22:35"
+      },
+      {
+        "id": 2617942,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617942",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 15,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 539/2024",
+        "dataApresentacao": "2026-04-22T22:21"
+      },
+      {
+        "id": 2617943,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617943",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 16,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico",
+        "dataApresentacao": "2026-04-22T22:21"
+      },
+      {
+        "id": 2617944,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617944",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 17,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico",
+        "dataApresentacao": "2026-04-22T22:21"
+      },
+      {
+        "id": 2617931,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617931",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 14,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal - PL 539/2024",
+        "dataApresentacao": "2026-04-22T21:39"
+      },
+      {
+        "id": 2617924,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617924",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 539/2024",
+        "dataApresentacao": "2026-04-22T21:36"
+      },
+      {
+        "id": 2617925,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617925",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 539/2024-Requerimento de Retirada de Matéria da Pauta - PL 539/2024",
+        "dataApresentacao": "2026-04-22T21:36"
+      },
+      {
+        "id": 2617926,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617926",
+        "siglaTipo": "RPD",
+        "codTipo": 892,
+        "numero": 9,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - PL 539/2024",
+        "dataApresentacao": "2026-04-22T21:36"
+      },
+      {
+        "id": 2617927,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617927",
+        "siglaTipo": "RPD",
+        "codTipo": 1041,
+        "numero": 10,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão Matéria Urgente - PL 539/2024-Requerimento de Adiamento da Discussão Matéria Urgente - PL 539/2024",
+        "dataApresentacao": "2026-04-22T21:36"
+      },
+      {
+        "id": 2617928,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617928",
+        "siglaTipo": "RPD",
+        "codTipo": 467,
+        "numero": 11,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação Matéria Urgente - PL 539/2024",
+        "dataApresentacao": "2026-04-22T21:36"
+      },
+      {
+        "id": 2617929,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617929",
+        "siglaTipo": "RPD",
+        "codTipo": 467,
+        "numero": 12,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação Matéria Urgente - PL 539/2024",
+        "dataApresentacao": "2026-04-22T21:36"
+      },
+      {
+        "id": 2617930,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617930",
+        "siglaTipo": "RPD",
+        "codTipo": 1043,
+        "numero": 13,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Votação Matéria Urgente - PL 539/2024-Requerimento de Adiamento da Votação Matéria Urgente - PL 539/2024",
+        "dataApresentacao": "2026-04-22T21:36"
+      },
+      {
+        "id": 2617922,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617922",
+        "siglaTipo": "REQ",
+        "codTipo": 313,
+        "numero": 2232,
+        "ano": 2026,
+        "ementa": "Requer a coautoria do PL 539/2024.",
+        "dataApresentacao": "2026-04-22T21:27"
+      },
+      {
+        "id": 2617884,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617884",
+        "siglaTipo": "RPD",
+        "codTipo": 892,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - PL 539/2024",
+        "dataApresentacao": "2026-04-22T20:25"
+      },
+      {
+        "id": 2617885,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617885",
+        "siglaTipo": "RPD",
+        "codTipo": 1041,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão Matéria Urgente - PL 539/2024-Requerimento de Adiamento da Discussão Matéria Urgente - PL 539/2024",
+        "dataApresentacao": "2026-04-22T20:25"
+      },
+      {
+        "id": 2617886,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617886",
+        "siglaTipo": "RPD",
+        "codTipo": 467,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação Matéria Urgente - PL 539/2024",
+        "dataApresentacao": "2026-04-22T20:25"
+      },
+      {
+        "id": 2617887,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617887",
+        "siglaTipo": "RPD",
+        "codTipo": 1043,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Votação Matéria Urgente - PL 539/2024-Requerimento de Adiamento da Votação Matéria Urgente - PL 539/2024",
+        "dataApresentacao": "2026-04-22T20:25"
+      },
+      {
+        "id": 2617881,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617881",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 539/2024",
+        "dataApresentacao": "2026-04-22T20:22"
+      },
+      {
+        "id": 2617882,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617882",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 539/2024-Requerimento de Retirada de Matéria da Pauta - PL 539/2024",
+        "dataApresentacao": "2026-04-22T20:22"
+      },
+      {
+        "id": 2617878,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617878",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 7.565, de 19 de dezembro de 1986, que institui o Código Brasileiro de Aeronáutica, para estabelecer hipóteses de autorização da realização de serviços aéreos de transporte doméstico por empresas sul-americanas na Amazônia Legal.",
+        "dataApresentacao": "2026-04-22T20:10"
+      },
+      {
+        "id": 2617702,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617702",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 7.565, de 19 de dezembro de 1986, que institui o Código Brasileiro de Aeronáutica, para estabelecer hipóteses de autorização da realização de serviços aéreos de transporte doméstico por empresas sul-americanas na Amazônia Legal.",
+        "dataApresentacao": "2026-04-22T16:57"
+      },
+      {
+        "id": 2617694,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617694",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Modifique-se o art. 1º do Projeto de Lei nº 539, de 2024, para acrescer o § 3º ao art. 216 do Código Brasileiro de Aeronáutica, com a seguinte redação:\n\t\t“Art. 216. ....................................................................................\n§ 3º Nos serviços aéreos de transporte público doméstico operados por empresas estrangeiras nos termos deste artigo, a tripulação de voo e de cabine deverá ser composta exclusivamente por aeronautas brasileiros, nos termos da Lei nº 13.475, de 28 de agosto de 2017, aplicando-se integralmente a legislação trabalhista brasileira, incluídas as convenções e acordos coletivos de trabalho celebrados pelo sindicato representativo da categoria.” (NR)",
+        "dataApresentacao": "2026-04-22T16:41"
+      },
+      {
+        "id": 2617650,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617650",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 7.565, de 19 de dezembro de 1986, que institui o Código Brasileiro de Aeronáutica, para estabelecer hipóteses de autorização da realização de serviços aéreos de transporte doméstico por empresas sul-americanas na Amazônia Legal.",
+        "dataApresentacao": "2026-04-22T15:27"
+      },
+      {
+        "id": 2617946,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617946",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pelo Relator, Dep. Sidney Leite (PSD-AM) pela: • Comissão da Amazônia e dos Povos Originários e Tradicionais, que conclui pela aprovação do Projeto de Lei nº 539, de 2024, e apensos, na forma do Substitutivo adotado. • Comissão de Relações Exteriores e de Defesa Nacional, que conclui pela aprovação do Projeto de Lei nº 539, de 2024, e apensos, na forma do Substitutivo adotado pelo relator da Comissão da Amazônia e dos Povos Originários e Tradicionais. • Comissão de Viação e Transportes, que conclui pela aprovação do Projeto de Lei nº 539, de 2024, e apensos, na forma do Substitutivo adotado pelo relator da Comissão da Amazônia e dos Povos Originários e Tradicionais. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 539, de 2024, apensos, e do Substitutivo adotado pelo relator da Comissão da Amazônia e dos Povos Originários e Tradicionais.",
+        "dataApresentacao": "2026-04-22T13:55"
+      },
+      {
+        "id": 2617948,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617948",
+        "siglaTipo": "PEP",
+        "codTipo": 442,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer às Emendas de Plenário proferido pelo Relator, Dep. Sidney Leite (PSD-AM) pela: • Comissão da Amazônia e dos Povos Originários e Tradicionais, que conclui pela rejeição de todas as Emendas de Plenário. • Comissão de Relações Exteriores e de Defesa Nacional, que conclui pela rejeição de todas as Emendas de Plenário. • Comissão de Viação e Transportes, que conclui pela rejeição de todas as Emendas de Plenário. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário.",
+        "dataApresentacao": "2026-04-22T13:55"
+      },
+      {
+        "id": 2618209,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2618209",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PL 539/2024",
+        "dataApresentacao": "2026-04-22T00:00"
+      },
+      {
+        "id": 2579221,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2579221",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 4607,
+        "ano": 2025,
+        "ementa": "Requer regime de urgência para apreciação do PL nº 539, de 2024, que “altera a Lei nº 7.565, de 19 de dezembro de 1986, que institui o Código Brasileiro de Aeronáutica, para estabelecer hipóteses de autorização da realização de serviços aéreos de transporte doméstico por empresas sulamericanas na Amazônia Legal”.",
+        "dataApresentacao": "2025-10-30T13:28"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

@@ -1,0 +1,46 @@
+{
+  "proposicao": {
+    "id": 2642167,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2642167",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 4921,
+    "ano": 2026,
+    "ementa": "Dispõe sobre a transformação de cargos vagos no quadro permanente do Tribunal Regional do Trabalho da 18 Região, sem aumento de despesas.",
+    "dataApresentacao": "2026-08-06T16:58",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+    "statusProposicao": {
+      "dataHora": "2026-12-16T19:40",
+      "sequencia": 40,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/160598",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Apresentação de Proposição",
+      "codTipoTramitacao": "100",
+      "descricaoSituacao": "Transformado em Norma Jurídica",
+      "codSituacao": 1140,
+      "despacho": "Apresentação do DOC n. 2241/2026 (Ofício do Senado Federal), pelo Senado Federal, que \"Ofício SF nº 1896/2026, que comunica restituição de Projeto de Lei sancionado\".",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218559",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2642167/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Transformação; Cargo vago; Juiz do Trabalho substituto; Desembargador do Trabalho; Tribunal Regional do Trabalho (TRT) (18. Região); Goiânia (GO)",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169104",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Administração Pública",
+    "Direito e Justiça",
+    "Finanças Públicas e Orçamento",
+    "Trabalho e Emprego"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2647427,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2647427",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 5542,
+    "ano": 2026,
+    "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 – Lei Maria da Penha, a fim de estabelecer garantias mínimas para a execução da monitoração eletrônica como medida protetiva de urgência, inclusive quanto à emissão de alertas sonoros e luminosos, à utilização excepcional de mecanismo de contenção física remota e à proteção da vítima.",
+    "dataApresentacao": "2026-10-13T13:26",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+    "statusProposicao": {
+      "dataHora": "2026-12-10T18:23",
+      "sequencia": 57,
+      "siglaOrgao": "CFT",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2010",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/220670",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Devolução à CCP",
+      "codTipoTramitacao": "1010",
+      "descricaoSituacao": "Aguardando Encaminhamento",
+      "codSituacao": 910,
+      "despacho": "Devolução à CCP",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2647427/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": null,
+    "keywords": "alteração; Lei Maria da Penha (2006); Monitoração eletrônica; Vítima; Medida protetiva de urgência; descumprimento; Agressor; contenção; acesso remoto; Pessoa monitorada; Decisão judicial; Violência contra a mulher; Violência doméstica; Violência de gênero; enfrentamento; Feminicídio; Sistema de alerta; Tornozeleira eletrônica; Tratamento de dados; diretrizes",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3183470",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Direitos Humanos e Minorias",
+    "Defesa e Segurança",
+    "Direito Penal e Processual Penal"
+  ]
+}

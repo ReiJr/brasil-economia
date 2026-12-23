@@ -1,0 +1,170 @@
+{
+  "DetalheMateria": {
+    "noNamespaceSchemaLocation": "https://legis.senado.leg.br/dadosabertos/dados/DetalheMateriav7.xsd",
+    "Metadados": {
+      "Versao": "23/12/2026 08:33:38",
+      "VersaoServico": "7",
+      "DataVersaoServico": "2021-09-14",
+      "DescricaoDataSet": "Detalhes da matéria.",
+      "Descontinuacao": {
+        "DataDepreciacao": "2025-03-18",
+        "DataDesativacaoCompleta": "2026-02-01",
+        "UrlServicoSubstituto": "https://legis.senado.leg.br/dadosabertos/processo/{idProcesso}"
+      }
+    },
+    "Materia": {
+      "IdentificacaoMateria": {
+        "CodigoMateria": "168484",
+        "SiglaCasaIdentificacaoMateria": "SF",
+        "SiglaSubtipoMateria": "PEC",
+        "DescricaoSubtipoMateria": "Proposta de Emenda à Constituição",
+        "NumeroMateria": "00022",
+        "AnoMateria": "2025",
+        "DescricaoObjetivoProcesso": "Iniciadora",
+        "DescricaoIdentificacaoMateria": "PEC 22/2025",
+        "IndicadorTramitando": "Não",
+        "IdentificacaoProcesso": "8828166"
+      },
+      "DadosBasicosMateria": {
+        "EmentaMateria": "Acrescenta o art. 139 ao Ato das Disposições Constitucionais Transitórias (ADCT), para instituir a Política Nacional de Apoio à Atividade de Transporte Rodoviário Profissional.",
+        "IndexacaoMateria": " ALTERAÇÃO ,  CONSTITUIÇÃO FEDERAL ,  ACRESCIMO ,  DISPOSITIVOS ,  DISPOSIÇÕES CONSTITUCIONAIS TRANSITORIAS ,  CRIAÇÃO ,  UNIÃO FEDERAL ,  ARTICULAÇÃO ,  ESTADOS ,  DISTRITO FEDERAL (DF) ,  MUNICIPIOS ,  SETOR PRIVADO ,  POLITICA NACIONAL ,  APOIO ,  ATIVIDADE ,  TRANSPORTE RODOVIARIO ,  TRANSPORTE DE CARGA ,  TRANSPORTE ,  PASSAGEIRO ,  OBJETIVO ,  INFRAESTRUTURA ,  CUMPRIMENTO ,  NORMAS ,  SEGURANÇA ,  RODOVIA ,  SEGURANÇA DO TRABALHO .",
+        "Autor": "Senador Jaime Bagattoli (PL/RO), Senador Esperidião Amin (PP/SC), Senador Plínio Valério (PSDB/AM), Senador Laércio Oliveira (PP/SE), Senador Romário (PL/RJ), Senador Luis Carlos Heinze (PP/RS), Senador Flávio Arns (PSB/PR), Senador Magno Malta (PL/ES), Senadora Damares Alves (REPUBLICANOS/DF), Senador Lucas Barreto (PSD/AP), Senador Oriovisto Guimarães (PSDB/PR), Senador Jorge Seif (PL/SC), Senador Alan Rick (UNIÃO/AC), Senador Dr. Hiran (PP/RR), Senador Confúcio Moura (MDB/RO), Senador Marcos Rogério (PL/RO), Senador Wellington Fagundes (PL/MT), Senador Chico Rodrigues (PSB/RR), Senador Hamilton Mourão (REPUBLICANOS/RS), Senador Cleitinho (REPUBLICANOS/MG), Senador Wilder Morais (PL/GO), Senador Jayme Campos (UNIÃO/MT), Senador Izalci Lucas (PL/DF), Senador Eduardo Girão (NOVO/CE), Senadora Tereza Cristina (PP/MS), Senador Mecias de Jesus (REPUBLICANOS/RR), Senador Jorge Kajuru (PSB/GO), Senador Marcio Bittar (UNIÃO/AC)",
+        "CasaIniciadoraNoLegislativo": "SF",
+        "IndicadorComplementar": "Não",
+        "DataApresentacao": "2025-05-08",
+        "NaturezaMateria": {
+          "CodigoNatureza": "11",
+          "NomeNatureza": "NORMA_GERAL",
+          "DescricaoNatureza": "Norma Geral"
+        }
+      },
+      "Classificacoes": {
+        "Classificacao": [
+          {
+            "CodigoClasse": "33805167",
+            "DescricaoClasse": "Transporte Terrestre",
+            "DescricaoClasseHierarquica": "Infraestrutura / Viação e Transportes / Transporte Terrestre"
+          },
+          {
+            "CodigoClasse": "33809153",
+            "DescricaoClasse": "Saúde e Segurança do Trabalho",
+            "DescricaoClasseHierarquica": "Política Social / Trabalho e Emprego / Saúde e Segurança do Trabalho"
+          }
+        ]
+      },
+      "OrigemMateria": {
+        "SiglaCasaOrigem": "SF"
+      },
+      "OutrosNumerosDaMateria": {
+        "OutroNumeroDaMateria": [
+          {
+            "IdentificacaoMateria": {
+              "SiglaCasaIdentificacaoMateria": "CD",
+              "SiglaSubtipoMateria": "PEC",
+              "NumeroMateria": "00022",
+              "AnoMateria": "2025",
+              "IndicadorTramitando": "Sim"
+            },
+            "DescricaoTipoNumeracao": "OutroNúmero"
+          }
+        ]
+      },
+      "MateriasRelacionadas": {
+        "MateriaRelacionada": [
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "171518",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "REQ",
+              "NumeroMateria": "55",
+              "AnoMateria": "2025",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "168793",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "403",
+              "AnoMateria": "2025",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "172166",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "990",
+              "AnoMateria": "2025",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          }
+        ]
+      },
+      "DecisaoEDestino": {
+        "Decisao": {
+          "Data": "2026-02-24",
+          "Sigla": "APROVADA_NO_PLENARIO",
+          "Descricao": "Aprovada pelo Plenário"
+        },
+        "Destino": {
+          "Sigla": "CAMARA",
+          "Descricao": "À Câmara dos Deputados"
+        }
+      },
+      "OutrasInformacoes": {
+        "Servico": [
+          {
+            "NomeServico": "AtualizacaoMateria",
+            "DescricaoServico": "Mostra as atualizações mais recentes da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/atualizacoes/168484"
+          },
+          {
+            "NomeServico": "AutoriaMateria",
+            "DescricaoServico": "Lista o(s) autor(es) da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/autoria/168484"
+          },
+          {
+            "NomeServico": "EmendaMateria",
+            "DescricaoServico": "Emendas da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/emendas/168484"
+          },
+          {
+            "NomeServico": "MovimentacaoMateria",
+            "DescricaoServico": "Informes legislativos, movimentações, despachos, prazos, ordens do dia em que constou, etc.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/movimentacoes/168484"
+          },
+          {
+            "NomeServico": "RelatoriaMateria",
+            "DescricaoServico": "Relatoria atual e relatorias encerradas (histórico) da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/relatorias/168484"
+          },
+          {
+            "NomeServico": "SituacaoAtualMateria",
+            "DescricaoServico": "Traz a situação e a localização atuais de uma ou mais matérias",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/situacaoatual/168484"
+          },
+          {
+            "NomeServico": "TextoMateria",
+            "DescricaoServico": "Textos da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/textos/168484"
+          },
+          {
+            "NomeServico": "VotacaoMateria",
+            "DescricaoServico": "Votações da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/votacoes/168484"
+          },
+          {
+            "NomeServico": "VotacoesComissao",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/votacaoComissao/materia/PEC/22/2025"
+          }
+        ]
+      }
+    }
+  }
+}

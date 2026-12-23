@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2435318,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2435318",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 1974,
+    "ano": 2024,
+    "ementa": "Institui a Política Nacional de Prevenção e Combate ao racismo nas Escolas.",
+    "dataApresentacao": "2024-05-21T20:29",
+    "uriOrgaoNumerador": null,
+    "statusProposicao": {
+      "dataHora": "2026-11-25T13:55",
+      "sequencia": 26,
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriUltimoRelator": null,
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Declaração de Prejudicialidade",
+      "codTipoTramitacao": "435",
+      "descricaoSituacao": "Arquivada",
+      "codSituacao": 923,
+      "despacho": "Matéria aprovada na forma do Substitutivo ao Projeto de Lei nº 4.887, de 2023, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família (Sessão Deliberativa Extraordinária Semipresencial de 25/11/2026 - 13:55 - 190ª Sessão). Esta proposição fica prejudicada, na forma do art. 191 do RICD.",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2435318/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Criação, Política Nacional de Prevenção e Combate ao Racismo nas Escolas, racismo estrutural, medida de prevenção, permanência, estudante, instituição de ensino privada, instituição de ensino pública, discriminação racial.",
+    "uriPropPrincipal": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2394657",
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2426987",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Direito Penal e Processual Penal",
+    "Direitos Humanos e Minorias",
+    "Educação"
+  ]
+}

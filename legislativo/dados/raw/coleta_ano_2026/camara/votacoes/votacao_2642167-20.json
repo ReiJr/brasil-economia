@@ -1,0 +1,112 @@
+{
+  "resumo": {
+    "id": "2642167-20",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2642167-20",
+    "data": "2026-09-01",
+    "dataHoraRegistro": "2026-09-01T22:48:37",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82944",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Projeto de Lei nº 4.921, de 2026.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2642167,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2642167",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 4921,
+        "ano": 2026,
+        "ementa": "Dispõe sobre a transformação de cargos vagos no quadro permanente do Tribunal Regional do Trabalho da 18 Região, sem aumento de despesas.",
+        "dataApresentacao": "2026-08-06T16:58"
+      }
+    ],
+    "id": "2642167-20",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2642167-20",
+    "data": "2026-09-01",
+    "dataHoraRegistro": "2026-09-01T22:48:37",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82944",
+    "idEvento": 82944,
+    "descricao": "Aprovado o Projeto de Lei nº 4.921, de 2026.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-09-01T22:43:06",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-09-01T22:42:21",
+      "descricao": "Leitura realizada em Plenário pelo Dep. Hildo Rocha (MDB-MA) do parecer da Relatora pela:\r\n• Comissão de Administração e Serviço Público, que conclui pela aprovação do Projeto de Lei nº 4.921, de 2026.\r\n• Comissão de Finanças e Tributação, que conclui pela não implicação em receitas ou despesas públicas do Projeto de Lei nº 4.921, de 2026, não cabendo pronunciamento quanto à sua adequação financeira ou orçamentária. \r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa; e, no mérito, pela aprovação do Projeto de Lei nº 4.921, de 2026.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645471"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2645194,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645194",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 4921/2026",
+        "dataApresentacao": "2026-09-01T15:49"
+      },
+      {
+        "id": 2645196,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645196",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 4921/2026-Requerimento de Retirada de Matéria da Pauta - PL 4921/2026",
+        "dataApresentacao": "2026-09-01T15:49"
+      },
+      {
+        "id": 2645166,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645166",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Dispõe sobre a transformação de cargos vagos no quadro permanente do Tribunal Regional do Trabalho da 18ª Região, sem aumento de despesas.",
+        "dataApresentacao": "2026-09-01T15:13"
+      },
+      {
+        "id": 2645471,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645471",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Leitura realizada em Plenário pelo Dep. Hildo Rocha (MDB-MA) do parecer da Relatora pela: • Comissão de Administração e Serviço Público, que conclui pela aprovação do Projeto de Lei nº 4.921, de 2026. • Comissão de Finanças e Tributação, que conclui pela não implicação em receitas ou despesas públicas do Projeto de Lei nº 4.921, de 2026, não cabendo pronunciamento quanto à sua adequação financeira ou orçamentária.  • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa; e, no mérito, pela aprovação do Projeto de Lei nº 4.921, de 2026.",
+        "dataApresentacao": "2026-09-01T13:55"
+      },
+      {
+        "id": 2645705,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645705",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PL 4921/2026",
+        "dataApresentacao": "2026-09-01T00:00"
+      },
+      {
+        "id": 2643915,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643915",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 4063,
+        "ano": 2026,
+        "ementa": "Requer a urgência para a apreciação do PL n.º 4.921/2026, que dispõe sobre a transformação de cargos vagos no quadro permanente do Tribunal Regional do Trabalho da 18ª Região, sem aumento de despesas.",
+        "dataApresentacao": "2026-08-17T15:46"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

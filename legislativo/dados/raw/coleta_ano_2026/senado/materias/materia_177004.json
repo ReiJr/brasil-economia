@@ -1,0 +1,158 @@
+{
+  "DetalheMateria": {
+    "noNamespaceSchemaLocation": "https://legis.senado.leg.br/dadosabertos/dados/DetalheMateriav7.xsd",
+    "Metadados": {
+      "Versao": "23/12/2026 08:02:14",
+      "VersaoServico": "7",
+      "DataVersaoServico": "2021-09-14",
+      "DescricaoDataSet": "Detalhes da matéria.",
+      "Descontinuacao": {
+        "DataDepreciacao": "2025-03-18",
+        "DataDesativacaoCompleta": "2026-02-01",
+        "UrlServicoSubstituto": "https://legis.senado.leg.br/dadosabertos/processo/{idProcesso}"
+      }
+    },
+    "Materia": {
+      "IdentificacaoMateria": {
+        "CodigoMateria": "177004",
+        "SiglaCasaIdentificacaoMateria": "SF",
+        "SiglaSubtipoMateria": "PLP",
+        "DescricaoSubtipoMateria": "Projeto de Lei Complementar",
+        "NumeroMateria": "00150",
+        "AnoMateria": "2022",
+        "DescricaoObjetivoProcesso": "Revisora",
+        "DescricaoIdentificacaoMateria": "PLP 150/2022",
+        "IndicadorTramitando": "Não",
+        "IdentificacaoProcesso": "9158053"
+      },
+      "DadosBasicosMateria": {
+        "EmentaMateria": "Institui a Política Nacional de Bioeconomia; e altera as Leis nºs 10.177, de 12 de janeiro de 2001, 12.187, de 29 de dezembro de 2009; e 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos), e as Leis Complementares nºs 124, de 3 de janeiro de 2007, 125, de 3 de janeiro de 2007, e 129, de 8 de janeiro de 2009.",
+        "IndexacaoMateria": " CRIAÇÃO ,  LEI COMPLEMENTAR ,  POLITICA NACIONAL ,  BIOECONOMIA ,  DESENVOLVIMENTO SUSTENTAVEL ,  CONSERVAÇÃO ,  BIODIVERSIDADE ,  DEFINIÇÃO ,  OBJETIVO ,  DIRETRIZ ,  INSTRUMENTO ,  ATUAÇÃO ,  FONTE ,  CUSTEIO ,  COMISSÃO NACIONAL ,  ORGÃO COLEGIADO ,  COMPOSIÇÃO ,  PLANO NACIONAL ,  PRIORIDADE ,  SISTEMA NACIONAL ,  INTEGRAÇÃO ,  DADOS ,  INFORMAÇÕES . ALTERAÇÃO ,  LEI FEDERAL ,  Política Nacional sobre Mudança do Clima (PNMC) ,  OBJETIVO ,  MERCADO INTERNO ,  PRODUÇÃO ,  COMPETITIVIDADE ,  SUSTENTABILIDADE ,  MERCADO INTERNACIONAL ,  REDUÇÃO ,  EMISSÃO ,  GAS CARBONICO . ALTERAÇÃO ,  LEI FEDERAL ,  LICITAÇÃO ,  CRITERIOS ,  PREFERENCIA ,  BENS ,  SERVIÇO ,  BIOECONOMIA . ALTERAÇÃO ,  LEI COMPLEMENTAR ,  SUPERINTENDENCIA DO DESENVOLVIMENTO DA AMAZONIA (SUDAM) ,  SUPERINTENDENCIA DO DESENVOLVIMENTO DO NORDESTE (SUDENE) ,  SUPERINTENDENCIA DO DESENVOLVIMENTO DA REGIÃO CENTRO OESTE (SUDECO) ,  PLANO REGIONAL ,  DESENVOLVIMENTO ,  COMPATIBILIDADE ,  DIRETRIZ ,  ESTRATEGIA ,  BIOECONOMIA . ALTERAÇÃO ,  LEI FEDERAL ,  FUNDO CONSTITUCIONAL DE FINANCIAMENTO DO NORTE (FNO) ,  FUNDO CONSTITUCIONAL DE FINANCIAMENTO DO NORDESTE (FNE) ,  FUNDO CONSTITUCIONAL DE FINANCIAMENTO DO CENTRO-OESTE (FCO) ,  FINANCIAMENTO ,  PROJETO ,  DESENVOLVIMENTO SUSTENTAVEL ,  POLITICA NACIONAL ,  BIOECONOMIA .",
+        "Autor": "Câmara dos Deputados",
+        "CasaIniciadoraNoLegislativo": "CD",
+        "IndicadorComplementar": "Sim",
+        "DataApresentacao": "2026-12-15",
+        "NaturezaMateria": {
+          "CodigoNatureza": "11",
+          "NomeNatureza": "NORMA_GERAL",
+          "DescricaoNatureza": "Norma Geral"
+        }
+      },
+      "Classificacoes": {
+        "Classificacao": [
+          {
+            "CodigoClasse": "33686030",
+            "DescricaoClasse": "Licitação e Contratos",
+            "DescricaoClasseHierarquica": "Administração Pública / Licitação e Contratos"
+          },
+          {
+            "CodigoClasse": "33804820",
+            "DescricaoClasse": "Fundos Públicos",
+            "DescricaoClasseHierarquica": "Economia e Desenvolvimento / Finanças Públicas / Fundos Públicos"
+          },
+          {
+            "CodigoClasse": "33805047",
+            "DescricaoClasse": "Desenvolvimento Regional",
+            "DescricaoClasseHierarquica": "Economia e Desenvolvimento / Desenvolvimento Regional"
+          },
+          {
+            "CodigoClasse": "33809769",
+            "DescricaoClasse": "Desenvolvimento Sustentável",
+            "DescricaoClasseHierarquica": "Meio Ambiente / Desenvolvimento Sustentável"
+          }
+        ]
+      },
+      "OrigemMateria": {
+        "SiglaCasaOrigem": "CD"
+      },
+      "OutrosNumerosDaMateria": {
+        "OutroNumeroDaMateria": [
+          {
+            "IdentificacaoMateria": {
+              "SiglaCasaIdentificacaoMateria": "CD",
+              "SiglaSubtipoMateria": "PLP",
+              "NumeroMateria": "00150",
+              "AnoMateria": "2022",
+              "IndicadorTramitando": "Sim"
+            },
+            "DescricaoTipoNumeracao": "OutroNúmero"
+          }
+        ]
+      },
+      "MateriasRelacionadas": {
+        "MateriaRelacionada": [
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "177028",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "918",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          }
+        ]
+      },
+      "DecisaoEDestino": {
+        "Decisao": {
+          "Data": "2026-12-17",
+          "Sigla": "APROVADA_NO_PLENARIO",
+          "Descricao": "Aprovada pelo Plenário"
+        },
+        "Destino": {
+          "Sigla": "SANCAO",
+          "Descricao": "À sanção"
+        }
+      },
+      "OutrasInformacoes": {
+        "Servico": [
+          {
+            "NomeServico": "AtualizacaoMateria",
+            "DescricaoServico": "Mostra as atualizações mais recentes da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/atualizacoes/177004"
+          },
+          {
+            "NomeServico": "AutoriaMateria",
+            "DescricaoServico": "Lista o(s) autor(es) da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/autoria/177004"
+          },
+          {
+            "NomeServico": "EmendaMateria",
+            "DescricaoServico": "Emendas da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/emendas/177004"
+          },
+          {
+            "NomeServico": "MovimentacaoMateria",
+            "DescricaoServico": "Informes legislativos, movimentações, despachos, prazos, ordens do dia em que constou, etc.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/movimentacoes/177004"
+          },
+          {
+            "NomeServico": "RelatoriaMateria",
+            "DescricaoServico": "Relatoria atual e relatorias encerradas (histórico) da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/relatorias/177004"
+          },
+          {
+            "NomeServico": "SituacaoAtualMateria",
+            "DescricaoServico": "Traz a situação e a localização atuais de uma ou mais matérias",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/situacaoatual/177004"
+          },
+          {
+            "NomeServico": "TextoMateria",
+            "DescricaoServico": "Textos da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/textos/177004"
+          },
+          {
+            "NomeServico": "VotacaoMateria",
+            "DescricaoServico": "Votações da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/votacoes/177004"
+          },
+          {
+            "NomeServico": "VotacoesComissao",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/votacaoComissao/materia/PLP/150/2022"
+          }
+        ]
+      }
+    }
+  }
+}

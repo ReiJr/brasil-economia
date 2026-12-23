@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2262777,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2262777",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 4529,
+    "ano": 2020,
+    "ementa": "Estabelece mecanismos de proteção ao Patrimônio Científico Brasileiro de Origem Espacial",
+    "dataApresentacao": "2020-09-10T16:34",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2003",
+    "statusProposicao": {
+      "dataHora": "2026-06-16T13:55",
+      "sequencia": 22,
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriUltimoRelator": null,
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Aprovação de Urgência (154, 155 ou 64 CF)",
+      "codTipoTramitacao": "196",
+      "descricaoSituacao": null,
+      "codSituacao": null,
+      "despacho": "Alteração do Regime de Tramitação desta proposição em virtude da alteração do regime do PL 4471/2020, por ter sido aprovado o REQ 4710/2025 que está apensado ao primeiro.",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2262777/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Proteção,  Patrimônio Científico, meteorito, queda, Território nacional, crime, remessa, país estrangeiro, penalidade, detenção.",
+    "uriPropPrincipal": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2262081",
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1929692",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Defesa e Segurança",
+    "Direito Civil e Processual Civil",
+    "Meio Ambiente e Desenvolvimento Sustentável"
+  ]
+}

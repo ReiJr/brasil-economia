@@ -1,0 +1,62 @@
+{
+  "resumo": {
+    "id": "2265457-20",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2265457-20",
+    "data": "2026-02-26",
+    "dataHoraRegistro": "2026-02-26T12:41:22",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": null,
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Alteração do Regime de Tramitação desta proposição em virtude da alteração do regime do PL 6240/2013, por ter sido aprovado o REQ 5727/2025 que está apensado ao primeiro.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2265457,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2265457",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 5215,
+        "ano": 2020,
+        "ementa": "Dispõe sobre prevenção e repressão ao desaparecimento forçado de pessoas e sobre medidas de atenção às vítimas, altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal) e a Lei nº 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos).",
+        "dataApresentacao": "2020-11-19T18:21"
+      }
+    ],
+    "id": "2265457-20",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2265457-20",
+    "data": "2026-02-26",
+    "dataHoraRegistro": "2026-02-26T12:41:22",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": null,
+    "idEvento": null,
+    "descricao": "Alteração do Regime de Tramitação desta proposição em virtude da alteração do regime do PL 6240/2013, por ter sido aprovado o REQ 5727/2025 que está apensado ao primeiro.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": null,
+    "dataHoraUltimaAberturaVotacao": null,
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": null,
+      "descricao": "Apresentação do Requerimento n. 908/2021, pela Deputada Natália Bonavides (PT/RN) e outros, que \"Requer inclusão da Deputada Natália Bonavides na coautoria do PL nº 5.215/2020\".",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2279814"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2279814,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2279814",
+        "siglaTipo": "REQ",
+        "codTipo": 147,
+        "numero": 908,
+        "ano": 2021,
+        "ementa": "Requer inclusão da Deputada Natália Bonavides na coautoria do PL nº 5.215/2020",
+        "dataApresentacao": "2021-04-29T15:36"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

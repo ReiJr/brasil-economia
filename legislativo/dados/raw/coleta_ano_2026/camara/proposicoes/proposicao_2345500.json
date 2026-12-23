@@ -1,0 +1,44 @@
+{
+  "proposicao": {
+    "id": 2345500,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2345500",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 509,
+    "ano": 2020,
+    "ementa": "Institui a Semana Nacional de Retiros Culturais.",
+    "dataApresentacao": "2023-01-03T13:05",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/536996",
+    "statusProposicao": {
+      "dataHora": "2026-03-18T00:00",
+      "sequencia": 62,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/74856",
+      "regime": "Prioridade (Art. 151, II, RICD)",
+      "descricaoTramitacao": "Apresentação de Proposição",
+      "codTipoTramitacao": "100",
+      "descricaoSituacao": "Transformado em Norma Jurídica",
+      "codSituacao": 1140,
+      "despacho": "Remessa do Ofício nº 180/2026/PS-GSE ao Senado Federal, informando restituição de autógrafo sancionado",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3100743",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2345500/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Criação, Semana Nacional de Retiros Culturais, data comemorativa, Período, Carnaval, Atividade cultural, Cristianismo.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2228742",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Arte, Cultura e Religião",
+    "Homenagens e Datas Comemorativas"
+  ]
+}

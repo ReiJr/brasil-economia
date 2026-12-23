@@ -1,0 +1,162 @@
+{
+  "resumo": {
+    "id": "2353617-79",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2353617-79",
+    "data": "2026-10-15",
+    "dataHoraRegistro": "2026-10-15T15:35:37",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83066",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 1.435, de 2023.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2353617,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2353617",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 1435,
+        "ano": 2023,
+        "ementa": "Dispõe sobre a obrigatoriedade da afixação de cartazes ilustrativos sobre o método pré-hospitalar denominado Manobra de Heimlich nas instituições de ensino e para outros nos estabelecimentos.  NOVA EMENTA: Institui a campanha nacional permanente Recrutando Anjos; obriga os estabelecimentos a afixar cartazes sobre manobras para desobstrução das vias respiratórias; e altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente).",
+        "dataApresentacao": "2023-03-27T16:48"
+      }
+    ],
+    "id": "2353617-79",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2353617-79",
+    "data": "2026-10-15",
+    "dataHoraRegistro": "2026-10-15T15:35:37",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83066",
+    "idEvento": 83066,
+    "descricao": "Aprovado o Substitutivo do Senado Federal ao Projeto de Lei nº 1.435, de 2023.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação do Substitutivo do Senado Federal ao Projeto de Lei nº 1.435, de 2023, com parecer pela aprovação.",
+    "dataHoraUltimaAberturaVotacao": "2026-10-15T15:35:23",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-10-15T15:45:53",
+      "descricao": "Leitura realizada em Plenário pelo Dep. Sargento Fahur (PL-PR) do parecer da Relatora pela:\r\n• Comissão de Educação, que conclui pela aprovação das alterações efetuadas na matéria constantes do Substitutivo do Senado Federal ao Projeto de Lei nº 1.435, de 2023. \r\n• Comissão de Saúde, que conclui pela aprovação das alterações efetuadas na matéria constantes do Substitutivo do Senado Federal ao Projeto de Lei nº 1.435, de 2023. \r\n• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária do Substitutivo do Senado Federal ao Projeto de Lei nº 1.435, de 2023.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Substitutivo do Senado Federal ao Projeto de Lei nº 1.435, de 2023.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2648288"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2648288,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2648288",
+        "siglaTipo": "PSS",
+        "codTipo": 443,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Leitura realizada em Plenário pelo Dep. Sargento Fahur (PL-PR) do parecer da Relatora pela: • Comissão de Educação, que conclui pela aprovação das alterações efetuadas na matéria constantes do Substitutivo do Senado Federal ao Projeto de Lei nº 1.435, de 2023.  • Comissão de Saúde, que conclui pela aprovação das alterações efetuadas na matéria constantes do Substitutivo do Senado Federal ao Projeto de Lei nº 1.435, de 2023.  • Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária do Substitutivo do Senado Federal ao Projeto de Lei nº 1.435, de 2023. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Substitutivo do Senado Federal ao Projeto de Lei nº 1.435, de 2023.",
+        "dataApresentacao": "2026-10-15T10:00"
+      },
+      {
+        "id": 2649209,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2649209",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Redação Final ao PL 1435/2023",
+        "dataApresentacao": "2026-10-15T00:00"
+      },
+      {
+        "id": 2638479,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2638479",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "NOVA EMENTA: Autoriza a criação da Campanha Nacional Permanente “Recrutando Anjos”, com o objetivo de promover medidas para prevenção e primeiros socorros de casos de obstrução de vias aéreas por corpo estranho (Ovace), e altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para determinar o desenvolvimento de ações educativas voltadas à prevenção de acidentes na primeira infância.",
+        "dataApresentacao": "2026-07-08T19:03"
+      },
+      {
+        "id": 2442517,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2442517",
+        "siglaTipo": "EMS",
+        "codTipo": 132,
+        "numero": 1435,
+        "ano": 2023,
+        "ementa": "Substitutivo do Senado ao Projeto de Lei nº 1.435, de 2023, que “Institui a campanha nacional permanente Recrutando Anjos; obriga os estabelecimentos a afixar cartazes sobre manobras para desobstrução das vias respiratórias; e altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente)”.\n\n\nSubstitua-se o Projeto pelo seguinte:\n\n\nAutoriza a criação da Campanha Nacional Permanente “Recrutando Anjos”, com o objetivo de promover medidas para prevenção e primeiros socorros de casos de obstrução de vias aéreas por corpo estranho (Ovace), e altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para determinar o desenvolvimento de ações educativas voltadas à prevenção de acidentes na primeira infância.",
+        "dataApresentacao": "2024-06-20T13:05"
+      },
+      {
+        "id": 2401395,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2401395",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Institui a Campanha Nacional Permanente \"Recrutando Anjos\", obriga os estabelecimentos a afixarem cartazes sobre manobras para desobstrução das vias respiratórias e altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente).",
+        "dataApresentacao": "2023-11-06T21:43"
+      },
+      {
+        "id": 2401409,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2401409",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Leitura realizada em Plenário pela Dep. Bia Kicis (PL-DF) do parecer da relatora, pela Comissão de Educação, que conclui pela aprovação dos Projetos de Lei nºs 3.729, de 2021, principal, 1.435, de 2023, e 2.275, de 2022, apensados, na forma do Substitutivo ao Projeto de Lei nº 1.435, de 2023.",
+        "dataApresentacao": "2023-11-06T18:00"
+      },
+      {
+        "id": 2401410,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2401410",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Leitura realizada em Plenário pela Dep. Bia Kicis (PL-DF) do parecer da relatora, pela Comissão de Saúde, que conclui pela aprovação dos Projetos de Lei nºs 3.729, de 2021, principal, 1.435, de 2023, e 2.275, de 2022, apensados, na forma do Substitutivo ao Projeto de Lei nº 1.435, de 2023, adotado pela relatora da Comissão de Educação.",
+        "dataApresentacao": "2023-11-06T18:00"
+      },
+      {
+        "id": 2401411,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2401411",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Leitura realizada em Plenário pela Dep. Bia Kicis (PL-DF) do parecer da relatora, pela Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária dos Projetos de Lei nºs 3.729, de 2021, principal, 1.435, de 2023, e 2.275, de 2022, apensados, e do Substitutivo adotado pela relatora da Comissão de Educação.",
+        "dataApresentacao": "2023-11-06T18:00"
+      },
+      {
+        "id": 2401412,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2401412",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Leitura realizada em Plenário pela Dep. Bia Kicis (PL-DF) do parecer da relatora, pela Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, legalidade e boa técnica legislativa dos Projetos de Lei nºs 3.729, de 2021, principal, 1.435, de 2023, e 2.275, de 2022, apensados, e do Substitutivo adotado pela relatora da Comissão de Educação.",
+        "dataApresentacao": "2023-11-06T18:00"
+      },
+      {
+        "id": 2408122,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2408122",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Institui a campanha nacional permanente Recrutando Anjos; obriga os estabelecimentos a afixar cartazes sobre manobras para desobstrução das vias respiratórias; e altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente).",
+        "dataApresentacao": "2023-11-06T00:00"
+      },
+      {
+        "id": 2400902,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2400902",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Dispõe sobre a obrigatoriedade da afixação de cartazes ilustrativos sobre o método pré-hospitalar denominado Manobra de Heimlich nas instituições de ensino e para outros nos estabelecimentos.",
+        "dataApresentacao": "2023-11-01T11:32"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

@@ -1,0 +1,43 @@
+{
+  "proposicao": {
+    "id": 2456613,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2456613",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 3453,
+    "ano": 2024,
+    "ementa": "Altera a Lei nº 8.935, de 18 de novembro de 1994, que regulamenta os serviços notariais e de registro, para incluir a responsabilidade administrativa dos notários e registradores.",
+    "dataApresentacao": "2024-09-04T19:51",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+    "statusProposicao": {
+      "dataHora": "2026-09-28T12:43",
+      "sequencia": 39,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/204410",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Apresentação de Proposição",
+      "codTipoTramitacao": "100",
+      "descricaoSituacao": "Transformado em Norma Jurídica",
+      "codSituacao": 1140,
+      "despacho": "Recebido o Ofício nº 1395/2026-SF que comunica a restituição de Projeto de Lei sancionado.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3182132",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2456613/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Alteração, Lei dos Cartórios (1994), prescrição, prazo, penalidade administrativa, Notário, Oficial de Registro.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2472842",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Direito Civil e Processual Civil"
+  ]
+}

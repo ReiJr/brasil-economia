@@ -104,6 +104,10 @@
         <div class="kpi-grid" id="kpi-grid"></div>
 
         <div class="filters-bar">
+          <label class="grow">
+            Busca rápida (cidade, parlamentar, partido, CNPJ, empresa ou área)
+            <input type="search" id="filtro-busca" aria-label="Busca rápida por CNPJ, empresa, emenda, área ou cidade" placeholder="Ex.: Salvador, Manaus, Curitiba, Osasco, Saúde, CNPJ..." />
+          </label>
           <label>
             Estado (UF)
             <select id="filtro-uf">
@@ -122,31 +126,32 @@
               <option value="">Todos os partidos</option>
             </select>
           </label>
-          <label>
-            Município
-            <select id="filtro-municipio">
-              <option value="">Todos os municípios</option>
-            </select>
-          </label>
-          <label>
-            Parlamentar
-            <select id="filtro-parlamentar">
-              <option value="">Todos os autores</option>
-            </select>
-          </label>
-          <label>
-            Ordenar por
-            <select id="filtro-ordem">
-              <option value="valor_desc">Maior valor previsto</option>
-              <option value="valor_asc">Menor valor previsto</option>
-              <option value="ano_desc">Ano mais recente</option>
-              <option value="mun_asc">Município (A–Z)</option>
-            </select>
-          </label>
-          <label class="grow">
-            Busca rápida (CNPJ, empresa, emenda, área ou cidade)
-            <input type="search" id="filtro-busca" aria-label="Busca rápida por CNPJ, empresa, emenda, área ou cidade" placeholder="Ex.: Salvador, Manaus, Curitiba, Osasco, Saúde, CNPJ..." />
-          </label>
+          <details class="adv-filters" id="detalhes-filtros-avancados">
+            <summary>+ Mais filtros (Município, Parlamentar e Ordenação)</summary>
+            <div class="adv-filters-grid">
+              <label>
+                Município
+                <select id="filtro-municipio">
+                  <option value="">Todos os municípios</option>
+                </select>
+              </label>
+              <label>
+                Parlamentar
+                <select id="filtro-parlamentar">
+                  <option value="">Todos os autores</option>
+                </select>
+              </label>
+              <label>
+                Ordenar por
+                <select id="filtro-ordem">
+                  <option value="valor_desc">Maior valor previsto</option>
+                  <option value="valor_asc">Menor valor previsto</option>
+                  <option value="ano_desc">Ano mais recente</option>
+                  <option value="mun_asc">Município (A–Z)</option>
+                </select>
+              </label>
+            </div>
+          </details>
         </div>
 
         <div class="card">

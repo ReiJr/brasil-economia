@@ -318,14 +318,64 @@ export function gerarDadosCongresso({
   const auditoriaBuscas = db.prepare('SELECT * FROM auditoria_buscas ORDER BY verificado_em DESC, id ASC').all();
 
   const datasVot = votacoes.map((v) => v.data_dia).filter(Boolean).sort();
+  const balancoPath = path.resolve('legislativo/dados/processed/balanco_anual_2026.json');
+  let balanco2026 = null;
+  if (fs.existsSync(balancoPath)) {
+    try {
+      const bRaw = JSON.parse(fs.readFileSync(balancoPath, 'utf8'));
+      const destaquesCamara = votacoes
+        .filter((v) => v.casa === 'camara' && v.tipo_votacao === 'nominal')
+        .sort((a, b) => (b.total_votos_nominais || 0) - (a.total_votos_nominais || 0))
+        .slice(0, 6);
+      const destaquesSenado = votacoes
+        .filter((v) => v.casa === 'senado' && v.tipo_votacao === 'nominal' && v.eh_votacao_principal === 1)
+        .sort((a, b) => (b.placar_sim + b.placar_nao) - (a.placar_sim + a.placar_nao))
+        .slice(0, 6);
+      const destaquesNominais = [...destaquesCamara, ...destaquesSenado].map((v) => ({
+        votacao_id: v.votacao_id,
+        casa: v.casa,
+        data_dia: v.data_dia,
+        identificacao: v.proposicao?.identificacao || v.descricao_oficial.slice(0, 70),
+        ementa: v.proposicao?.ementa || v.descricao_oficial,
+        sigla_tipo: v.explicacao_cidada?.tipo_info?.sigla || 'MAT',
+        resultado_badge: v.explicacao_cidada?.resultado_badge || v.resultado_texto,
+        resultado_tom: v.explicacao_cidada?.resultado_tom || 'neutro',
+        placar_sim: v.placar_sim,
+        placar_nao: v.placar_nao,
+        placar_abstencao: v.placar_abstencao,
+        placar_obstrucao: v.placar_obstrucao,
+        total_votos_nominais: v.total_votos_nominais,
+        temas: v.temas_cidadaos,
+        url_oficial: v.proposicao?.url_oficial || v.url_oficial,
+      }));
+      const porTipo2026 = [...contagemTiposMap.entries()]
+        .map(([sigla, total]) => ({
+          sigla,
+          nome: CATALOGO_TIPOS_PROPOSICAO[sigla]?.nome || `Matéria (${sigla})`,
+          resumo_curto: CATALOGO_TIPOS_PROPOSICAO[sigla]?.resumo_curto || '',
+          total,
+        }))
+        .sort((a, b) => b.total - a.total);
+      balanco2026 = {
+        ...bRaw,
+        por_tema: resumoTemas,
+        por_tipo: porTipo2026,
+        destaques_nominais: destaquesNominais,
+      };
+    } catch {
+      balanco2026 = null;
+    }
+  }
+
   const resumo = {
     total_parlamentares: parlamentares.length,
     total_deputados: parlamentares.filter((p) => p.casa === 'camara').length,
     total_senadores: parlamentares.filter((p) => p.casa === 'senado').length,
-    total_sessoes: sessoes.length,
+    total_sessoes: balanco2026?.totais_oficiais_ano?.sessoes_camara || sessoes.length,
     total_pauta_itens: pautaItens.length,
     total_proposicoes: proposicoes.length,
     total_votacoes: votacoes.length,
+    total_votacoes_ano_2026: balanco2026?.totais_oficiais_ano?.votacoes_congresso_total || votacoes.length,
     total_votacoes_nominais: votacoes.filter((v) => v.tipo_votacao === 'nominal').length,
     total_votacoes_principais: votacoes.filter((v) => v.eh_votacao_principal === 1).length,
     total_votos_individuais: votosJoin.length,
@@ -347,6 +397,7 @@ export function gerarDadosCongresso({
         'Ferramenta estritamente consultiva e apartidária (Movimento Brasil Conhece). Exibe dados oficiais da Câmara dos Deputados e do Senado Federal com proveniência rastreável e hashes SHA-256, sem atribuição de notas morais ou juízos partidários.',
     },
     resumo,
+    balanco_2026: balanco2026,
     catalogo_tipos: tiposGuia,
     catalogo_temas: CATALOGO_TEMAS_CIDADAOS.map(({ id, label, cor, bg }) => ({ id, label, cor, bg })),
     resumo_temas: resumoTemas,

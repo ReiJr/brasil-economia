@@ -6,7 +6,7 @@
 - **Atualizado em:** 2026-12-23
 - **Economia (1989–2026*):** DBGG 83.7% do PIB | Juro real ex-post 9.18% | Primário RTN -0.27% PIB | Desocupação 5.1% | 7 estudos auditados + Simulador v6 (2027–2036)
 - **Emendas Parlamentares:** 2.205 emendas | R$ 13,69 bi alocados | 729 municípios | 764 parlamentares | 3.668 lacunas objetivas | 2.391 minutas LAI
-- **Congresso Nacional:** 67 votações auditadas | 2.136 votos nominais | 596 parlamentares | 200 cruzados com Emendas
+- **Congresso Nacional:** 196 votações auditadas | 12.075 votos nominais | 656 parlamentares | 644 cruzados com Emendas
 
 ## Páginas Principais
 - [Portal Inicial MBC](https://brasilconhece.com.br/): Busca global unificada e visão dos 3 pilares
@@ -69,18 +69,18 @@
 - **Aracaju (SE)** [IBGE 2800308]: 34 emenda(s), R$ 376,5 mi repassados
 
 ## Votações Recentes Auditadas no Congresso Nacional
-- **PL 3024/2026 (Câmara, 2026-12-17)**: Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências. | Placar: Simbólica
-- **PL 3024/2026 (Câmara, 2026-12-17)**: Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências. | Placar: Simbólica
-- **PL 3024/2026 (Câmara, 2026-12-17)**: Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências. | Placar: Simbólica
-- **PL 3024/2026 (Câmara, 2026-12-17)**: Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências. | Placar: Simbólica
-- **PL 3024/2026 (Câmara, 2026-12-17)**: Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências. | Placar: Simbólica
-- **PL 3024/2026 (Câmara, 2026-12-17)**: Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências. | Placar: Simbólica
-- **PL 3024/2026 (Câmara, 2026-12-17)**: Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências. | Placar: Simbólica
-- **PL 3024/2026 (Câmara, 2026-12-17)**: Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências. | Placar: Simbólica
-- **PL 5294/2025 (Câmara, 2026-12-17)**: Institui a Política Nacional de Tecnologia e Inovação Social, define suas diretrizes e objetivos, estabelece atribuições para instituições de ciência e tecnologia, cria o Comitê Técnico de Avaliação de Conformidade, disciplina mecanismos de compras públicas e o regime de propriedade intelectual, e dá outras providências. | Placar: Simbólica
+- **PL 805/2024 (Câmara, 2026-12-21)**: Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para coibir a obsolescência programada e regular o direito ao reparo | Placar: Simbólica
+- **PL 805/2024 (Câmara, 2026-12-21)**: Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para coibir a obsolescência programada e regular o direito ao reparo | Placar: Simbólica
+- **PL 5086/2026 (Câmara, 2026-12-21)**: Dispõe sobre o regime jurídico específico das associações civis sem fins lucrativos de utilidade pública que instituam sistemas de beneficência e assistência mútua de interesse social. | Placar: Simbólica
+- **PL 6059/2026 (Câmara, 2026-12-21)**: Dispõe sobre medidas de prevenção e segurança para a prática de atividades físicas em academias de ginástica, centros de treinamento físico e estabelecimentos similares. | Placar: Simbólica
+- **PRC 63/2026 (Câmara, 2026-12-21)**: Altera o Regimento Interno da Câmara dos Deputados para dispor sobre o procedimento de elaboração e apreciação da redação final e da redação do vencido das proposições. | Placar: Simbólica
 - **PL 5294/2025 (Câmara, 2026-12-17)**: Institui a Política Nacional de Tecnologia e Inovação Social, define suas diretrizes e objetivos, estabelece atribuições para instituições de ciência e tecnologia, cria o Comitê Técnico de Avaliação de Conformidade, disciplina mecanismos de compras públicas e o regime de propriedade intelectual, e dá outras providências. | Placar: Simbólica
 - **PL 6147/2026 (Câmara, 2026-12-17)**: Altera o Decreto-Lei n.º 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir o uso de capacete de motociclista que dificulte a identificação do agente como causa especial de aumento de pena no crime de roubo. | Placar: Simbólica
-- **PL 6147/2026 (Câmara, 2026-12-17)**: Altera o Decreto-Lei n.º 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir o uso de capacete de motociclista que dificulte a identificação do agente como causa especial de aumento de pena no crime de roubo. | Placar: Simbólica
+- **MPV 1393/2026 (Câmara, 2026-12-17)**: Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências. | Placar: Simbólica
+- **PL 6124/2026 (Câmara, 2026-12-17)**: Altera a Lei nº 9.503, de 1997, que institui o Código de Trânsito Brasileiro, para permitir a circulação de tratores e máquinas agrícolas, sob condições específicas. | Placar: Simbólica
+- **PL 5808/2026 (Câmara, 2026-12-17)**: Altera o Anexo III da Lei nº 10.356, de 27 de dezembro de 2001, que dispõe sobre o Quadro de Pessoal e o Plano de Carreira do Tribunal de Contas da União e dá outras providências. | Placar: Simbólica
+- **PRC 71/2025 (Câmara, 2026-12-16)**: Cria a Bancada Cristã da Câmara dos Deputados e dá outras providências | Placar: Simbólica
+- **PL 657/2025 (Câmara, 2026-12-16)**: Altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial. | Placar: Simbólica
 
 ## Acervo Integral de Artigos Cidadãos Diários
 ### Congresso, Orçamento e Emendas: como as decisões impactam sua cidade e a economia (23/12/2026 · Congresso & Orçamento)

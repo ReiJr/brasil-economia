@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2620930,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2620930",
+    "siglaTipo": "MPV",
+    "codTipo": 291,
+    "numero": 1356,
+    "ano": 2026,
+    "ementa": "Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 305.000.000,00, para o fim que especifica.",
+    "dataApresentacao": "2026-05-04T00:00",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/6855",
+    "statusProposicao": {
+      "dataHora": "2026-08-17T11:28",
+      "sequencia": 50,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": null,
+      "regime": "Urgência (Art. 62, CF)",
+      "descricaoTramitacao": "Apresentação de Proposição",
+      "codTipoTramitacao": "100",
+      "descricaoSituacao": "Transformado em Norma Jurídica",
+      "codSituacao": 1140,
+      "despacho": "Apresentação do DOC n. 1391/2026 (Ofício do Congresso Nacional), pelo CN        , que \"Ofício CN 170/2026 promulgação de Medida Provisória\".",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3172769",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2620930/autores",
+    "descricaoTipo": "Medida Provisória",
+    "ementaDetalhada": "",
+    "keywords": "Abertura, Crédito extraordinário, Ministério da Integração e do Desenvolvimento Regional, ação de resposta, proteção, defesa civil, Desastre ambiental, chuva, Socorro público, vítima, Pernambuco, Paraíba, Rio Grande do Sul, Mudança climática, Calamidade pública.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3124367",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Cidades e Desenvolvimento Urbano",
+    "Finanças Públicas e Orçamento",
+    "Meio Ambiente e Desenvolvimento Sustentável"
+  ]
+}

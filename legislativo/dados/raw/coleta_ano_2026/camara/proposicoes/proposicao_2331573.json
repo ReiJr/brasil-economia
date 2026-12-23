@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2331573,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2331573",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 1922,
+    "ano": 2022,
+    "ementa": "Altera a Lei n.º 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para garantir o acesso à água potável e ao esgotamento sanitário como direitos humanos, e dá outras providências.",
+    "dataApresentacao": "2022-07-06T17:15",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2004",
+    "statusProposicao": {
+      "dataHora": "2026-12-16T12:00",
+      "sequencia": 122,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/178873",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Desapensação",
+      "codTipoTramitacao": "104",
+      "descricaoSituacao": "Aguardando Autógrafos na Mesa",
+      "codSituacao": 900,
+      "despacho": "Desapensação do Projeto de Lei nº 4.983, de 2023, apensado, em face da aprovação, em Plenário, do Substitutivo ao Projeto de Lei nº 1.922, de 2022, adotado pelo relator da Comissão de Desenvolvimento Urbano. (Sessão Deliberativa Extraordinária Semipresencial de 16/12/2026 - 12:00 - 212ª Sessão)",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2331573/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Alteração, Lei de Saneamento Básico, diretrizes, saneamento básico, água potável, esgoto sanitário, direitos humanos. _Disponibilização, bebedouro, banheiro público, logradouro público, acessibilidade. _Esgoto sanitário, população de baixa renda, área rural, área urbana. _Critério, Tarifa Social de Água e Esgoto, beneficiário, Cadastro Único para Programas Sociais do Governo Federal (CadÚnico), Benefício de Prestação Continuada (BPC), família de baixa renda. _Critério, proibição, interrupção, serviços, saneamento básico, inadimplemento. _Diretrizes, controle social, serviços públicos, saneamento básico.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2195518",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Cidades e Desenvolvimento Urbano",
+    "Direitos Humanos e Minorias",
+    "Saúde"
+  ]
+}

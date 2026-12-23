@@ -1,0 +1,152 @@
+{
+  "resumo": {
+    "id": "2355750-92",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2355750-92",
+    "data": "2026-08-12",
+    "dataHoraRegistro": "2026-08-12T19:59:28",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82876",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovadas Emendas do Senado Federal nºs 1, 2 e 3.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2355750,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2355750",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 1799,
+        "ano": 2023,
+        "ementa": "Institui campanha para avaliação completa e periódica da saúde da mulher por profissional de saúde e para a promoção da conscientização acerca da importância da prevenção de doenças.",
+        "dataApresentacao": "2023-04-12T11:22"
+      }
+    ],
+    "id": "2355750-92",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2355750-92",
+    "data": "2026-08-12",
+    "dataHoraRegistro": "2026-08-12T19:59:28",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82876",
+    "idEvento": 82876,
+    "descricao": "Aprovadas Emendas do Senado Federal nºs 1, 2 e 3.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação das Emendas do Senado Federal nºs 1, 2 e 3 ao Projeto de Lei nº 1.799, de 2023, com parecer pela aprovação.",
+    "dataHoraUltimaAberturaVotacao": "2026-08-12T19:58:15",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-08-12T19:56:41",
+      "descricao": "Parecer às Emendas do Senado Federal proferido pelo Relator, Dep. Paulo Soares (PODE-SP) pela:\r\n• Comissão de Defesa dos Direitos da Mulher, que conclui pela aprovação das alterações efetuadas na matéria constantes das Emendas do Senado Federal ao Projeto de Lei nº 1.799, de 2023.\r\n• Comissão de Saúde, que conclui pela aprovação das alterações efetuadas na matéria constantes das Emendas do Senado Federal ao Projeto de Lei nº 1.799, de 2023.\r\n• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária da matéria.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa das Emendas do Senado Federal ao Projeto de Lei nº 1.799, de 2023.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643390"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2643390,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643390",
+        "siglaTipo": "PSS",
+        "codTipo": 443,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer às Emendas do Senado Federal proferido pelo Relator, Dep. Paulo Soares (PODE-SP) pela: • Comissão de Defesa dos Direitos da Mulher, que conclui pela aprovação das alterações efetuadas na matéria constantes das Emendas do Senado Federal ao Projeto de Lei nº 1.799, de 2023. • Comissão de Saúde, que conclui pela aprovação das alterações efetuadas na matéria constantes das Emendas do Senado Federal ao Projeto de Lei nº 1.799, de 2023. • Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária da matéria. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa das Emendas do Senado Federal ao Projeto de Lei nº 1.799, de 2023.",
+        "dataApresentacao": "2026-08-12T13:00"
+      },
+      {
+        "id": 2643968,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643968",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Redação Final ao PL 1799/2023",
+        "dataApresentacao": "2026-08-12T00:00"
+      },
+      {
+        "id": 2637365,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2637365",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Dispõe sobre ações para avaliação médica completa e periódica da saúde da mulher no âmbito do Sistema Único de Saúde (SUS) e sobre a conscientização acerca da importância da prevenção de doenças e de agravos à saúde.\nNOVA EMENTA: Emendas do Senado ao Projeto de Lei nº 1.799, de 2023, que “Dispõe sobre ações para avaliação médica completa e periódica da saúde da mulher no âmbito do Sistema Único de Saúde (SUS) e sobre a conscientização acerca da importância da prevenção de doenças e de agravos à saúde”.",
+        "dataApresentacao": "2026-07-06T16:21"
+      },
+      {
+        "id": 2466083,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2466083",
+        "siglaTipo": "SBT",
+        "codTipo": 255,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "",
+        "dataApresentacao": "2024-10-30T20:13"
+      },
+      {
+        "id": 2465896,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2465896",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Institui campanha para avaliação completa e periódica da saúde da mulher por profissional de saúde e para a promoção da conscientização acerca da importância da prevenção de doenças.",
+        "dataApresentacao": "2024-10-30T14:45"
+      },
+      {
+        "id": 2466078,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2466078",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pela Relatora, Dep. Sonize Barbosa (PL-AP) pela: • Comissão de Saúde, que conclui pela aprovação do Projeto de Lei nº 1.799, de 2023, na forma do Substitutivo apresentado. • Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação orçamentária e financeira do Projeto de nº 1.799, de 2023, e do Substitutivo adotado pela relatora da Comissão de Saúde. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 1.799, de 2023, e do Substitutivo adotado pela relatora da Comissão de Saúde.",
+        "dataApresentacao": "2024-10-30T13:55"
+      },
+      {
+        "id": 2466421,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2466421",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Dispõe sobre ações para avaliação médica completa e periódica da saúde da mulher no âmbito do Sistema Único de Saúde (SUS) e sobre a conscientização acerca da importância da prevenção de doenças e de agravos à saúde.",
+        "dataApresentacao": "2024-10-30T00:01"
+      },
+      {
+        "id": 2465153,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2465153",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Institui campanha para avaliação completa e periódica da saúde da mulher por profissional de saúde e para a promoção da conscientização acerca da importância da prevenção de doenças.",
+        "dataApresentacao": "2024-10-29T17:04"
+      },
+      {
+        "id": 2464899,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2464899",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Institui campanha para avaliação completa e periódica da saúde da mulher por profissional de saúde e para a promoção da conscientização acerca da importância da prevenção de doenças.",
+        "dataApresentacao": "2024-10-29T13:03"
+      },
+      {
+        "id": 2420660,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2420660",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 714,
+        "ano": 2024,
+        "ementa": "Com base no art. 155 do Regimento Interno, requeremos regime de urgência para a apreciação do PL 1799/2023.",
+        "dataApresentacao": "2024-03-12T21:32"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

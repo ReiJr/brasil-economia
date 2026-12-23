@@ -1,0 +1,62 @@
+{
+  "resumo": {
+    "id": "530513-106",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/530513-106",
+    "data": "2026-04-17",
+    "dataHoraRegistro": "2026-04-17T10:51:40",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81699",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 2.879, de 2011, da Comissão de Viação e Transportes.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 530513,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/530513",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 5833,
+        "ano": 2026,
+        "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para dispor sobre a sinalização vertical da travessia de pedestre.",
+        "dataApresentacao": "2011-12-07T18:14"
+      }
+    ],
+    "id": "530513-106",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/530513-106",
+    "data": "2026-04-17",
+    "dataHoraRegistro": "2026-04-17T10:51:40",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81699",
+    "idEvento": 81699,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 2.879, de 2011, da Comissão de Viação e Transportes.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-04-17T10:51:19",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-04-14T12:04:40",
+      "descricao": "Apresentação do REQ n. 2058/2026 (Requerimento de Apensação), pelo Deputado Aureo Ribeiro (SOLIDARI/RJ), que \"Requer a apensação de proposições que tratam de alterações na Lei nº 9.503, de 23 de setembro de 1997, Código de Trânsito Brasileiro, ao PL nº 8.085/2014, por versarem sobre matérias correlatas\".",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2615735"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2615735,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2615735",
+        "siglaTipo": "REQ",
+        "codTipo": 304,
+        "numero": 2058,
+        "ano": 2026,
+        "ementa": "Requer a apensação de proposições que tratam de alterações na Lei nº 9.503, de 23 de setembro de 1997, Código de Trânsito Brasileiro, ao PL nº 8.085/2014, por versarem sobre matérias correlatas.",
+        "dataApresentacao": "2026-04-14T11:37"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

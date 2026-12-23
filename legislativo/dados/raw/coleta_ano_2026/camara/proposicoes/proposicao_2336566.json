@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2336566,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2336566",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 2726,
+    "ano": 2022,
+    "ementa": "Institui a Política Nacional de Convivência Sociocultural e Economia Solidária (PNCS).",
+    "dataApresentacao": "2022-11-05T19:01",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2014",
+    "statusProposicao": {
+      "dataHora": "2026-12-04T00:00",
+      "sequencia": 89,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/74848",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Expedição de Documento",
+      "codTipoTramitacao": "190",
+      "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
+      "codSituacao": 926,
+      "despacho": "Remessa ao Senado Federal por meio do Of. nº 290/2026/SGM-P.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210794",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2336566/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Criação, Política Nacional de Convivência Sociocultural e Economia Solidária (PNCS), Política pública, âmbito, Sistema Único de Saúde (SUS), fomento, Centro de convivência, Acolhimento (saúde), Atendimento multiprofissional, Inclusão social, Inclusão cultural, Economia solidária, princípios, diretrizes, finalidade. _ Criação, Imposto sobre Grandes Fortunas (IGF), fonte de recursos.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2212779",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Administração Pública",
+    "Arte, Cultura e Religião",
+    "Direitos Humanos e Minorias"
+  ]
+}

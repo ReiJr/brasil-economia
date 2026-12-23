@@ -1,0 +1,44 @@
+{
+  "proposicao": {
+    "id": 2155928,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2155928",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 6124,
+    "ano": 2026,
+    "ementa": "Altera a Lei nº 9.503, de 1997, que institui o Código de Trânsito Brasileiro, para permitir a circulação de tratores e máquinas agrícolas, sob condições específicas.",
+    "dataApresentacao": "2017-10-11T17:15",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+    "statusProposicao": {
+      "dataHora": "2026-12-18T11:28",
+      "sequencia": 70,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/220684",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Apresentação de Proposição",
+      "codTipoTramitacao": "100",
+      "descricaoSituacao": "Aguardando Sanção",
+      "codSituacao": 1150,
+      "despacho": "Remessa do Ofício nº 947/2026/PS-GSE ao Senado Federal, comunicando envio à sanção.",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2155928/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Alteração, Código de Trânsito Brasileiro, critério, autorização, circulação, trator, máquina agrícola.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1608410",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Agricultura, Pecuária, Pesca e Extrativismo",
+    "Cidades e Desenvolvimento Urbano"
+  ]
+}

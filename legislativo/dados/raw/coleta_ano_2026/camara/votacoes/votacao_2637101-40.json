@@ -1,0 +1,142 @@
+{
+  "resumo": {
+    "id": "2637101-40",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2637101-40",
+    "data": "2026-10-27",
+    "dataHoraRegistro": "2026-10-27T21:34:40",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83098",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado, em apreciação preliminar, o Parecer da Comissão Mista acerca dos pressupostos constitucionais de relevância e urgência e de sua adequação financeira e orçamentária, nos termos do artigo 8º da Resolução nº 01, de 2002-CN.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2637101,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2637101",
+        "siglaTipo": "MPV",
+        "codTipo": 291,
+        "numero": 1375,
+        "ano": 2026,
+        "ementa": "Amplia o rol de Carreiras e Planos Especiais de Cargos cujos ocupantes fazem jus à indenização de que trata a Lei nº 12.855, de 2 de setembro de 2013, altera a Lei nº 15.367, de 30 de março de 2026, para admitir que as pessoas de que tratam o art. 6º da Emenda Constitucional nº 79, de 27 de maio de 2014, e o art. 6º da Emenda Constitucional nº 98, de 6 de dezembro de 2017, exerçam o direito de opção de que tratam os art. 52 a art. 54 da referida Lei, e transforma cargos efetivos vagos.",
+        "dataApresentacao": "2026-07-03T00:00"
+      }
+    ],
+    "id": "2637101-40",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2637101-40",
+    "data": "2026-10-27",
+    "dataHoraRegistro": "2026-10-27T21:34:40",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83098",
+    "idEvento": 83098,
+    "descricao": "Aprovado, em apreciação preliminar, o Parecer da Comissão Mista acerca dos pressupostos constitucionais de relevância e urgência e de sua adequação financeira e orçamentária, nos termos do artigo 8º da Resolução nº 01, de 2002-CN.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação preliminar em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-10-27T21:34:13",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": null,
+      "descricao": null,
+      "uriProposicaoCitada": null
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2649093,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2649093",
+        "siglaTipo": "ERD",
+        "codTipo": 872,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Amplia o rol de Carreiras e Planos Especiais de Cargos cujos ocupantes fazem jus à indenização de que trata a Lei nº 12.855, de 2 de setembro de 2013, altera a Lei nº 15.367, de 30 de março de 2026, para admitir que as pessoas de que tratam o art. 6º da Emenda Constitucional nº 79, de 27 de maio de 2014, e o art. 6º da Emenda Constitucional nº 98, de 6 de dezembro de 2017, exerçam o direito de opção de que tratam os art. 52 a art. 54 da referida Lei, e transforma cargos efetivos vagos.",
+        "dataApresentacao": "2026-10-27T20:46"
+      },
+      {
+        "id": 2649060,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2649060",
+        "siglaTipo": "ERD",
+        "codTipo": 872,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Amplia o rol de Carreiras e Planos Especiais de Cargos cujos ocupantes fazem jus à indenização de que trata a Lei nº 12.855, de 2 de setembro de 2013, altera a Lei nº 15.367, de 30 de março de 2026, para admitir que as pessoas de que tratam o art. 6º da Emenda Constitucional nº 79, de 27 de maio de 2014, e o art. 6º da Emenda Constitucional nº 98, de 6 de dezembro de 2017, exerçam o direito de opção de que tratam os art. 52 a art. 54 da referida Lei, e transforma cargos efetivos vagos.",
+        "dataApresentacao": "2026-10-27T18:01"
+      },
+      {
+        "id": 2649056,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2649056",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - MPV 1375/2026",
+        "dataApresentacao": "2026-10-27T17:31"
+      },
+      {
+        "id": 2649055,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2649055",
+        "siglaTipo": "ERD",
+        "codTipo": 872,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Emenda de redação tem por objetivo conferir segurança jurídica à inclusão dos servidores do Sistema Penitenciário Federal no rol de beneficiários da indenização prevista na Lei nº 12.855, de 2013.",
+        "dataApresentacao": "2026-10-27T17:26"
+      },
+      {
+        "id": 2649042,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2649042",
+        "siglaTipo": "ERD",
+        "codTipo": 872,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Amplia o rol de Carreiras e Planos Especiais de Cargos cujos ocupantes fazem jus à indenização de que trata a Lei nº 12.855, de 2 de setembro de 2013, altera a Lei nº 15.367, de 30 de março de 2026, para admitir que as pessoas de que tratam o art. 6º da Emenda Constitucional nº 79, de 27 de maio de 2014, e o art. 6º da Emenda Constitucional nº 98, de 6 de dezembro de 2017, exerçam o direito de opção de que tratam os art. 52 a art. 54 da referida Lei, e transforma cargos efetivos vagos.",
+        "dataApresentacao": "2026-10-27T16:55"
+      },
+      {
+        "id": 2649034,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2649034",
+        "siglaTipo": "ERD",
+        "codTipo": 872,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Amplia o rol de Carreiras e Planos Especiais de Cargos cujos ocupantes fazem jus à indenização de que trata a Lei nº 12.855, de 2 de setembro de 2013, altera a Lei nº 15.367, de 30 de março de 2026, para admitir que as pessoas de que tratam o art. 6º da Emenda Constitucional nº 79, de 27 de maio de 2014, e o art. 6º da Emenda Constitucional nº 98, de 6 de dezembro de 2017, exerçam o direito de opção de que tratam os art. 52 a art. 54 da referida Lei, e transforma cargos efetivos vagos.",
+        "dataApresentacao": "2026-10-27T16:14"
+      },
+      {
+        "id": 2649027,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2649027",
+        "siglaTipo": "ERD",
+        "codTipo": 872,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Emenda de Redação tem por objetivo sanar erro material de remissão constante do art. 9º do Projeto de Lei de Conversão nº 12, de 2026.",
+        "dataApresentacao": "2026-10-27T15:45"
+      },
+      {
+        "id": 2649529,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2649529",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao MPV 1375/2026",
+        "dataApresentacao": "2026-10-27T00:00"
+      },
+      {
+        "id": 2644744,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2644744",
+        "siglaTipo": "DOC",
+        "codTipo": 1033,
+        "numero": 1457,
+        "ano": 2026,
+        "ementa": "De ordem comunica, que estão constituídas as Comissões Mistas incumbidas de emitir parecer sobre as Medidas Provisórias nos 1.373, 1.374, 1.375, 1.376, 1.379 e 1.382, de 2026.",
+        "dataApresentacao": "2026-08-27T18:26"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

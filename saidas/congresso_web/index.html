@@ -30,20 +30,20 @@
 
       <div class="kpi-strip">
         <div class="kpi-box">
-          <strong id="kpi-votacoes">—</strong>
-          <span>Votações auditadas (<span id="kpi-nominais">—</span> nominais)</span>
+          <strong id="kpi-votacoes-ano">—</strong>
+          <span>Votações no ano de 2026 (<span id="kpi-votacoes">—</span> detalhadas)</span>
         </div>
         <div class="kpi-box">
           <strong id="kpi-votos-ind">—</strong>
-          <span>Votos individuais registrados</span>
+          <span>Votos nominais auditados (<span id="kpi-nominais">—</span> votações)</span>
         </div>
         <div class="kpi-box">
           <strong id="kpi-pauta">—</strong>
-          <span>Itens de pauta do plenário</span>
+          <span>Sessões do Plenário em 2026</span>
         </div>
         <div class="kpi-box">
           <strong id="kpi-parlamentares">—</strong>
-          <span>Parlamentares ativos (Câmara + Senado)</span>
+          <span>Parlamentares (Câmara + Senado)</span>
         </div>
         <div class="kpi-box">
           <strong id="kpi-cruzados">—</strong>
@@ -65,7 +65,8 @@
 
   <nav class="tabs-bar" aria-label="Seções do Dia Legislativo Federal">
     <div class="container tabs-inner">
-      <button type="button" class="tab-btn active" data-tab="tab-votacoes">Placar &amp; Votações</button>
+      <button type="button" class="tab-btn active" data-tab="tab-balanco">Balanço 2026</button>
+      <button type="button" class="tab-btn" data-tab="tab-votacoes">Placar &amp; Votações</button>
       <button type="button" class="tab-btn" data-tab="tab-pauta">Pauta do Plenário</button>
       <button type="button" class="tab-btn" data-tab="tab-parlamentares">Parlamentares (Votos × Emendas)</button>
       <button type="button" class="tab-btn" data-tab="tab-lai">Transparência &amp; Minutas LAI</button>
@@ -73,10 +74,57 @@
     </div>
   </nav>
 
-  <main class="main-content">
+  <main class="main-content" id="conteudo-principal">
     <div class="container">
+      <!-- ABA 0: BALANÇO DO ANO LEGISLATIVO 2026 -->
+      <section id="tab-balanco" class="tab-panel active">
+        <div class="balanco-hero">
+          <span class="pill pill-camara">Retrospectiva Oficial · Ano Legislativo 2026 Encerrado</span>
+          <h2>Como foi o Ano Parlamentar de 2026 no Congresso Nacional</h2>
+          <p class="card-sub" id="balanco-subtitulo">
+            Síntese determinística da 4ª Sessão Legislativa da 57ª Legislatura (jan–dez/2026), compilada diretamente dos Dados Abertos da Câmara dos Deputados e do Senado Federal.
+          </p>
+          <div class="balanco-kpis" id="balanco-kpis-grid"></div>
+        </div>
+
+        <div class="cards-grid-2" style="margin-bottom:18px">
+          <div class="card">
+            <h3 class="card-title">Ritmo Legislativo Mês a Mês em 2026</h3>
+            <p class="card-sub">Total de votações oficiais registradas por mês na Câmara (verde) e no Senado (azul).</p>
+            <div class="month-chart" id="grafico-mensal-2026" aria-label="Gráfico mensal de votações em 2026"></div>
+            <div class="vote-legend" style="margin-top:10px;margin-bottom:0">
+              <span><span class="pill pill-camara">Verde</span> Câmara dos Deputados</span>
+              <span><span class="pill pill-senado">Azul</span> Senado Federal</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3 class="card-title">O que o Congresso mais votou em 2026 (por Tema)</h3>
+            <p class="card-sub">Clique em qualquer tema para abrir diretamente as votações filtradas.</p>
+            <div class="hbar-list" id="grafico-temas-2026"></div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-bottom:18px">
+          <h3 class="card-title">Distribuição por Tipo de Matéria em 2026 (PL, PLP, PEC, MPV, PDL, MSF...)</h3>
+          <p class="card-sub">Quantas votações detalhadas em 2026 trataram de cada tipo de proposição e o que cada sigla muda na prática.</p>
+          <div class="guide-grid" id="grid-tipos-2026"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h3 class="card-title">Principais Votações Nominais de 2026 (Câmara &amp; Senado)</h3>
+              <p class="card-sub">Ordenação puramente objetiva pelas votações nominais com maior participação de parlamentares no painel eletrônico em 2026.</p>
+            </div>
+            <button type="button" class="btn btn-primary" id="btn-ir-todas-votacoes">Explorar todas as votações →</button>
+          </div>
+          <div id="lista-destaques-2026" class="cards-stack" style="margin-top:12px"></div>
+        </div>
+      </section>
+
       <!-- ABA 1: PLACAR & VOTAÇÕES -->
-      <section id="tab-votacoes" class="tab-panel active">
+      <section id="tab-votacoes" class="tab-panel">
         <details class="guide-details" id="guia-tipos-placar">
           <summary>
             <span>Entenda em 30 segundos: o que são PL, PLP, PEC, MPV, PDL, Moções e como ler o placar</span>

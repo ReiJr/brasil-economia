@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2642328,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2642328",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 4951,
+    "ano": 2026,
+    "ementa": "Cria a Universidade Federal da Fronteira Norte.",
+    "dataApresentacao": "2026-08-10T10:05",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+    "statusProposicao": {
+      "dataHora": "2026-10-01T10:37",
+      "sequencia": 37,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/233592",
+      "regime": "Urgência (Art. 64, CF)",
+      "descricaoTramitacao": "Apresentação de Proposição",
+      "codTipoTramitacao": "100",
+      "descricaoSituacao": "Transformado em Norma Jurídica",
+      "codSituacao": 1140,
+      "despacho": "Recebido o Ofício nº 1397/2026-SF que comunica a restituição de Projeto de Lei sancionado.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3182463",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2642328/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": null,
+    "keywords": "criação; Universidade Federal da Fronteira Norte (UFFN); Autarquia; Educação superior; Graduação; Pós-graduação; Pesquisa científica; Extensão universitária; inovação; Desmembramento; Universidade Federal do Amapá (UNIFAP); Campus universitário; Oiapoque (AP); Desenvolvimento regional",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169586",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Educação",
+    "Administração Pública",
+    "Finanças Públicas e Orçamento"
+  ]
+}

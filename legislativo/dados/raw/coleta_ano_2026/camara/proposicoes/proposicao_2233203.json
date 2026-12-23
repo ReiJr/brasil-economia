@@ -1,0 +1,41 @@
+{
+  "proposicao": {
+    "id": 2233203,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2233203",
+    "siglaTipo": "REC",
+    "codTipo": 373,
+    "numero": 68,
+    "ano": 2019,
+    "ementa": "Recurso contra apreciação conclusiva das Comissões sobre o Projeto de Lei n° 2334 de 2019 que \"Permite a celebração de convênios ou parcerias pelo Instituto Nacional de Propriedade Intelectual\".",
+    "dataApresentacao": "2019-12-10T16:08",
+    "uriOrgaoNumerador": null,
+    "statusProposicao": {
+      "dataHora": "2026-11-03T13:55",
+      "sequencia": 17,
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriUltimoRelator": null,
+      "regime": ".",
+      "descricaoTramitacao": "Acessórios",
+      "codTipoTramitacao": "1245",
+      "descricaoSituacao": "Tramitação Finalizada",
+      "codSituacao": 1285,
+      "despacho": "A matéria segue a tramitação inicialmente prevista. (Sessão Deliberativa Extraordinária de 03/11/2026 - 13h55min).",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2233203/autores",
+    "descricaoTipo": "Recurso contra apreciação conclusiva de comissão (Art. 58, § 1º c/c art. 132, § 2º, RICD)",
+    "ementaDetalhada": null,
+    "keywords": null,
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1844316",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": []
+}

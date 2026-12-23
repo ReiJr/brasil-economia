@@ -1,0 +1,92 @@
+{
+  "resumo": {
+    "id": "2604013-18",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2604013-18",
+    "data": "2026-02-25",
+    "dataHoraRegistro": "2026-02-25T18:29:49",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81084",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Projeto de Decreto Legislativo nº 41, de 2026.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2604013,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604013",
+        "siglaTipo": "PDL",
+        "codTipo": 554,
+        "numero": 41,
+        "ano": 2026,
+        "ementa": "Aprova o texto do Acordo Provisório de Comércio entre o Mercado Comum do Sul (MERCOSUL) e seus Estados-Partes, de um lado, e a União Europeia (UE), de outro, assinado em Assunção, Paraguai, em 17 de janeiro de 2026.",
+        "dataApresentacao": "2026-02-24T12:36"
+      }
+    ],
+    "id": "2604013-18",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2604013-18",
+    "data": "2026-02-25",
+    "dataHoraRegistro": "2026-02-25T18:29:49",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81084",
+    "idEvento": 81084,
+    "descricao": "Aprovado o Projeto de Decreto Legislativo nº 41, de 2026.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-02-25T18:00:42",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-02-25T16:34:25",
+      "descricao": "Parecer proferido em Plenário pelo Relator, Dep. Marcos Pereira (REPUBLIC-SP) pela:\r\n• Comissão Especial, que conclui pela compatibilidade e adequação orçamentária e financeira do Projeto de Decreto Legislativo nº 41, de 2026, e do texto do Acordo; pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Decreto Legislativo nº 41, de 2026, e do texto do Acordo; e, no mérito, pela aprovação do Projeto de Decreto Legislativo nº 41, de 2026.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604785"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2604815,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604815",
+        "siglaTipo": "RPD",
+        "codTipo": 1000,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Requerimento de Encerramento da Discussão e do Encaminhamento da Votação - PDL 41/2026",
+        "dataApresentacao": "2026-02-25T17:04"
+      },
+      {
+        "id": 2604714,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604714",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "PARECER DE PLENÁRIO PDL 41/26 - ACORDO MERCOSUL-UNIÃO EUROPÉIA",
+        "dataApresentacao": "2026-02-25T14:29"
+      },
+      {
+        "id": 2604785,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604785",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pelo Relator, Dep. Marcos Pereira (REPUBLIC-SP) pela: • Comissão Especial, que conclui pela compatibilidade e adequação orçamentária e financeira do Projeto de Decreto Legislativo nº 41, de 2026, e do texto do Acordo; constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Decreto Legislativo nº 41, de 2026, e do texto do Acordo; e, no mérito, pela aprovação do Projeto de Decreto Legislativo nº 41, de 2026.",
+        "dataApresentacao": "2026-02-25T13:55"
+      },
+      {
+        "id": 2606068,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2606068",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PDL 41/2026",
+        "dataApresentacao": "2026-02-25T00:00"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

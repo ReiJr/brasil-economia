@@ -1,0 +1,43 @@
+{
+  "proposicao": {
+    "id": 2667396,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667396",
+    "siglaTipo": "PRC",
+    "codTipo": 444,
+    "numero": 63,
+    "ano": 2026,
+    "ementa": "Altera o Regimento Interno da Câmara dos Deputados para dispor sobre o procedimento de elaboração e apreciação da redação final e da redação do vencido das proposições.",
+    "dataApresentacao": "2026-12-17T18:21",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+    "statusProposicao": {
+      "dataHora": "2026-12-22T00:00",
+      "sequencia": 27,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": null,
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Expedição de Documento",
+      "codTipoTramitacao": "190",
+      "descricaoSituacao": "Encaminhada à Publicação",
+      "codSituacao": 1060,
+      "despacho": "Apresentação do autógrafo.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220678",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667396/autores",
+    "descricaoTipo": "Projeto de Resolução de Alteração do Regimento e outros",
+    "ementaDetalhada": null,
+    "keywords": "alteração; Resolução da Câmara dos Deputados; Regimento Interno da Câmara dos Deputados; Redação final; Redação do vencido; Comissão de Constituição e Justiça e de Cidadania (CCJC); Comissão especial; Mesa Diretora da Câmara dos Deputados; Competência privativa; Proposição legislativa; Processo legislativo; Apreciação conclusiva; Plenário da Câmara dos Deputados",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219354",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Processo Legislativo e Atuação Parlamentar"
+  ]
+}

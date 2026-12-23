@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2637101,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2637101",
+    "siglaTipo": "MPV",
+    "codTipo": 291,
+    "numero": 1375,
+    "ano": 2026,
+    "ementa": "Amplia o rol de Carreiras e Planos Especiais de Cargos cujos ocupantes fazem jus à indenização de que trata a Lei nº 12.855, de 2 de setembro de 2013, altera a Lei nº 15.367, de 30 de março de 2026, para admitir que as pessoas de que tratam o art. 6º da Emenda Constitucional nº 79, de 27 de maio de 2014, e o art. 6º da Emenda Constitucional nº 98, de 6 de dezembro de 2017, exerçam o direito de opção de que tratam os art. 52 a art. 54 da referida Lei, e transforma cargos efetivos vagos.",
+    "dataApresentacao": "2026-07-03T00:00",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+    "statusProposicao": {
+      "dataHora": "2026-12-02T00:00",
+      "sequencia": 65,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": null,
+      "regime": "Urgência (Art. 62, CF)",
+      "descricaoTramitacao": "Transformado em Norma Jurídica com Veto Parcial",
+      "codTipoTramitacao": "1012",
+      "descricaoSituacao": "Transformado em Norma Jurídica",
+      "codSituacao": 1140,
+      "despacho": "Transformado na Lei Ordinária 15563/2026. DOU 03/12/2026 PÁG 01 COL 02. Vetado parcialmente.(MSC-PE 922/2026)  Razões do veto: DOU 03/12/2026 PÁG 05 COL 01.",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2637101/autores",
+    "descricaoTipo": "Medida Provisória",
+    "ementaDetalhada": "",
+    "keywords": "Alteração, Lei Federal, ampliação, relação, Plano de cargos, carreiras e salários, servidor público, direitos, indenização, atuação, fronteira, combate, Crime organizado transnacional, Carreira de Analista Técnico do Poder Executivo Federal, Polícia Federal, Polícia rodoviária federal, Ministério da Justiça e Segurança Pública, Secretaria Especial da Receita Federal do Brasil, Carreira de Auditoria Federal de Finanças e Controle, Serviço Florestal Brasileiro (SFB), Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama), Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), Agência Nacional de Vigilância Sanitária (Anvisa), Agência Brasileira de Inteligência (ABIN), Controladoria-Geral da União. _ Reabertura, prazo, policial, Secretaria de Segurança Pública, Ex-Território, Rondônia, Roraima, Amapá, opção, quadro em extinção, União. _ Transformação, Cargo vago, Agente administrativo, Plano Especial de Cargos do Ministério da Fazenda (Pecfaz), Cargo efetivo, Inspetor Federal do Mercado de Capitais, da Carreira de Fiscalização da CVM, Comissão de Valores Mobiliários (CVM).",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3157732",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Administração Pública",
+    "Defesa e Segurança",
+    "Trabalho e Emprego"
+  ]
+}

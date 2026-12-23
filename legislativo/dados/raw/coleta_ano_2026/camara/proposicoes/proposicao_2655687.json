@@ -1,0 +1,44 @@
+{
+  "proposicao": {
+    "id": 2655687,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2655687",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 805,
+    "ano": 2024,
+    "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para coibir a obsolescência programada e regular o direito ao reparo",
+    "dataApresentacao": "2026-11-19T14:55",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+    "statusProposicao": {
+      "dataHora": "2026-12-21T10:00",
+      "sequencia": 36,
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/66385",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Encaminhamento (Plenário)",
+      "codTipoTramitacao": "1243",
+      "descricaoSituacao": "Aguardando Remessa à Sanção",
+      "codSituacao": 1160,
+      "despacho": "A matéria vai à Sanção (PL 805-A/2024).",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2655687/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": null,
+    "keywords": "alteração; Código de Defesa do Consumidor (1990); Direito do consumidor; Obsolescência programada; Prática abusiva; Garantia do produto; Direito ao reparo",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3199589",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Direito e Defesa do Consumidor",
+    "Indústria, Comércio e Serviços"
+  ]
+}

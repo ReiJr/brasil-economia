@@ -1,0 +1,43 @@
+{
+  "proposicao": {
+    "id": 530513,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/530513",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 5833,
+    "ano": 2026,
+    "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para dispor sobre a sinalização vertical da travessia de pedestre.",
+    "dataApresentacao": "2011-12-07T18:14",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2016",
+    "statusProposicao": {
+      "dataHora": "2026-11-10T00:00",
+      "sequencia": 135,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/160512",
+      "regime": "Ordinário (Art. 151, III, RICD)",
+      "descricaoTramitacao": "Expedição de Documento",
+      "codTipoTramitacao": "190",
+      "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
+      "codSituacao": 926,
+      "despacho": "Remessa ao Senado Federal por meio do Of. nº 249/2026/SGM-P.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3190471",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/530513/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "Instalação de semáforos dotados de sinalizador sonoro e contador regressivo.",
+    "keywords": "Alteração, Código de Trânsito Brasileiro, utilização, semáforo, sinal sonoro, passagem, pedestre.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=948745",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Cidades e Desenvolvimento Urbano"
+  ]
+}

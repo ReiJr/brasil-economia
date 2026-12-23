@@ -1,0 +1,46 @@
+{
+  "proposicao": {
+    "id": 2448730,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2448730",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 2841,
+    "ano": 2024,
+    "ementa": "Institui o Programa Nacional de Fomento às Escolas Resilientes e dá outras providências.",
+    "dataApresentacao": "2024-07-10T18:43",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/6174",
+    "statusProposicao": {
+      "dataHora": "2026-05-04T00:00",
+      "sequencia": 75,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/104552",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Expedição de Documento",
+      "codTipoTramitacao": "190",
+      "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
+      "codSituacao": 926,
+      "despacho": "Remessa ao Senado Federal por meio do Of. nº 100/2026/SGM-P.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3121943",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2448730/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Criação, Programa Nacional de Fomento às Escolas Resilientes, promoção, adaptação, instituição de ensino, mudança climática, desastre ambiental, diretrizes.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2453819",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Cidades e Desenvolvimento Urbano",
+    "Defesa e Segurança",
+    "Educação",
+    "Meio Ambiente e Desenvolvimento Sustentável"
+  ]
+}

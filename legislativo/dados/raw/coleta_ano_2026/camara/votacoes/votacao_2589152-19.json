@@ -1,0 +1,51 @@
+{
+  "resumo": {
+    "id": "2589152-19",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2589152-19",
+    "data": "2026-04-28",
+    "dataHoraRegistro": "2026-04-28T19:34:03",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": null,
+    "proposicaoObjeto": "PL 6000/2025",
+    "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2589152",
+    "descricao": "Alteração do Regime de Tramitação desta proposição em virtude da alteração do regime do PL 5229/2025, por ter sido aprovado o REQ 1675/2026 que está apensado ao primeiro.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [],
+    "id": "2589152-19",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2589152-19",
+    "data": "2026-04-28",
+    "dataHoraRegistro": "2026-04-28T19:34:03",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": null,
+    "idEvento": null,
+    "descricao": "Alteração do Regime de Tramitação desta proposição em virtude da alteração do regime do PL 5229/2025, por ter sido aprovado o REQ 1675/2026 que está apensado ao primeiro.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": null,
+    "dataHoraUltimaAberturaVotacao": null,
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": null,
+      "descricao": null,
+      "uriProposicaoCitada": null
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2589152,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2589152",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 6000,
+        "ano": 2025,
+        "ementa": "Veda e sanciona como propaganda enganosa publicidade que estimule o uso livre de suplemento alimentar baseada em sugestão de benefício e segurança não comprovados ou ocultação de risco; altera a Lei n° 8.078, de 11 de setembro de 1990, para tornar corresponsável pelos respectivos crimes quem patrocina a oferta de produtos de modo enganoso ou prejudicial à saúde e majorar a pena para os casos de propaganda restrita; altera a Lei n° 9.294, de 15 de julho de 1996, para considerar as redes sociais como meios de divulgação publicitária dos medicamentos a que se refere e criar vedação a publicidade que estimule o uso livre de medicamentos e outras substâncias nefrotóxicas; e altera a Lei n° 9.782, de 26 de janeiro de 1999, para atribuir competência à Agência Nacional de Vigilância Sanitária para classificar produtos quanto à sua nefrotoxidade, e dá outras providências.",
+        "dataApresentacao": "2025-11-26T19:54"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

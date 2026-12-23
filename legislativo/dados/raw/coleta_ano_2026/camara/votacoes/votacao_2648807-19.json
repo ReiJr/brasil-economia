@@ -1,0 +1,132 @@
+{
+  "resumo": {
+    "id": "2648807-19",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2648807-19",
+    "data": "2026-10-27",
+    "dataHoraRegistro": "2026-10-27T21:03:30",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83098",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 5.649, de 2026, adotado pelo relator da Comissão de Ciência, Tecnologia e Inovação.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2648807,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2648807",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 5649,
+        "ano": 2026,
+        "ementa": "Autoriza a concessão de apoio financeiro aos produtores independentes de cana-de-açúcar da Região Nordeste no exercício de 2026 e a destinação de recursos para linhas de financiamento reembolsável destinadas à renovação de frota e altera as Leis nºs 9.818, de 23 de agosto de 1999, 11.540, de 12 de novembro de 2007, e 14.947, de 2 de agosto de 2024.",
+        "dataApresentacao": "2026-10-22T17:17"
+      }
+    ],
+    "id": "2648807-19",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2648807-19",
+    "data": "2026-10-27",
+    "dataHoraRegistro": "2026-10-27T21:03:30",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/83098",
+    "idEvento": 83098,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 5.649, de 2026, adotado pelo relator da Comissão de Ciência, Tecnologia e Inovação.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-10-27T20:57:33",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-10-27T21:14:12",
+      "descricao": "Parecer às Emendas de Plenário proferido pelo Relator Dep. Lula da Fonte (PP/PE) pela:\r\n• Comissão de Ciência, Tecnologia e Inovação, que conclui pela rejeição da Emenda de Plenário nº 1.\r\n• Comissão de Viação e Transportes, que conclui pela rejeição da Emenda de Plenário nº 1.\r\n• Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural, que conclui pela rejeição da Emenda de Plenário nº 1.\r\n• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária da Emenda de Plenário nº 1; e, no mérito, pela rejeição.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa da Emenda de Plenário nº 1.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2649097"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2649096,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2649096",
+        "siglaTipo": "PRLE",
+        "codTipo": 1001,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Autoriza a concessão de apoio financeiro aos produtores independentes de cana-de-açúcar da Região Nordeste no exercício de 2026 e a destinação de recursos para linhas de financiamento reembolsável destinadas à renovação de frota e altera as Leis nºs 9.818, de 23 de agosto de 1999, 11.540, de 12 de novembro de 2007, e 14.947, de 2 de agosto de 2024.",
+        "dataApresentacao": "2026-10-27T21:00"
+      },
+      {
+        "id": 2649094,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2649094",
+        "siglaTipo": "SBT",
+        "codTipo": 255,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Autoriza a concessão de apoio financeiro aos produtores independentes de cana-de-açúcar da Região Nordeste no exercício de 2026 e a destinação de recursos para linhas de financiamento reembolsável destinadas à renovação de frota e altera as Leis nºs 9.818, de 23 de agosto de 1999, 11.540, de 12 de novembro de 2007, e 14.947, de 2 de agosto de 2024.",
+        "dataApresentacao": "2026-10-27T20:50"
+      },
+      {
+        "id": 2649087,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2649087",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Altera a redação do art. 15-A da Lei nº 11.540, de 12 de novembro de 2007, na forma do art. 6º do Projeto de Lei nº 5.649, de 2026, para incluir as máquinas rodoviárias entre os bens alcançados pela linha de financiamento destinada à disseminação tecnológica baseada em equipamentos inovadores nacionais e para permitir que essa linha seja operada também pelo BNDES e por sua rede de instituições financeiras habilitadas.",
+        "dataApresentacao": "2026-10-27T20:00"
+      },
+      {
+        "id": 2649077,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2649077",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Autoriza a concessão de apoio financeiro aos produtores independentes de cana-de-açúcar da Região Nordeste no exercício de 2026 e a destinação de recursos para linhas de financiamento reembolsável destinadas à renovação de frota e altera as Leis nºs 9.818, de 23 de agosto de 1999, 11.540, de 12 de novembro de 2007, e 14.947, de 2 de agosto de 2024.",
+        "dataApresentacao": "2026-10-27T19:19"
+      },
+      {
+        "id": 2649095,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2649095",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pelo Relator Dep. Lula da Fonte (PP/PE) pela: • Comissão de Ciência, Tecnologia e Inovação, que conclui pela aprovação do Projeto de Lei nº 5.649, de 2026, na forma do Substitutivo adotado. • Comissão de Viação e Transportes, que conclui pela aprovação do Projeto de Lei nº 5.649, de 2026, na forma do Substitutivo adotado pelo relator da Comissão de Ciência, Tecnologia e Inovação. • Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural, que conclui pela aprovação do Projeto de Lei nº 5.649, de 2026, na forma do Substitutivo adotado pelo relator da Comissão de Ciência, Tecnologia e Inovação. • Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária do Projeto de Lei nº 5.649, de 2026, e do Substitutivo adotado pelo relator da Comissão de Ciência e Tecnologia e Inovação; e, no mérito, pela aprovação do Projeto de Lei nº 5.649, de 2026, na forma do Substitutivo adotado pelo relator da Comissão de Ciência, Tecnologia e Inovação. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.649, de 2026, na forma do Substitutivo adotado pelo relator da Comissão de Ciência, Tecnologia e Inovação.",
+        "dataApresentacao": "2026-10-27T13:55"
+      },
+      {
+        "id": 2649097,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2649097",
+        "siglaTipo": "PEP",
+        "codTipo": 442,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer às Emendas de Plenário proferido pelo Relator Dep. Lula da Fonte (PP/PE) pela: • Comissão de Ciência, Tecnologia e Inovação, que conclui pela rejeição da Emenda de Plenário nº 1. • Comissão de Viação e Transportes, que conclui pela rejeição da Emenda de Plenário nº 1. • Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural, que conclui pela rejeição da Emenda de Plenário nº 1. • Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária da Emenda de Plenário nº 1; e, no mérito, pela rejeição. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa da Emenda de Plenário nº 1.",
+        "dataApresentacao": "2026-10-27T13:55"
+      },
+      {
+        "id": 2649540,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2649540",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PL 5649/2026",
+        "dataApresentacao": "2026-10-27T00:00"
+      },
+      {
+        "id": 2648808,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2648808",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 4328,
+        "ano": 2026,
+        "ementa": "Requer, nos termos do art. 155 do RICD, urgência para o Projeto de Lei nº 5.649, de 2026, que autoriza a concessão de apoio financeiro aos produtores independentes de cana de açúcar da Região Nordeste no exercício de 2026 e a destinação de recursos para linhas de financiamento reembolsável destinadas à renovação de frota e altera as Leis nºs 9.818, de 23 de agosto de 1999, 11.540, de 12 de novembro de 2007, e 14.947, de 2 de agosto de 2024",
+        "dataApresentacao": "2026-10-22T18:32"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

@@ -1,0 +1,18 @@
+{
+  "resumo": {
+    "id": "2170535-104",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2170535-104",
+    "data": "2026-02-26",
+    "dataHoraRegistro": "2026-02-26T12:40:33",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": null,
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Alteração do Regime de Tramitação desta proposição em virtude da alteração do regime do PL 4444/2023, por ter sido aprovado o REQ 5098/2025 que está apensado ao primeiro.",
+    "aprovacao": 1
+  },
+  "detalhe": [],
+  "votos": [],
+  "orientacoes": []
+}

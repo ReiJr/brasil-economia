@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2591970,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2591970",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 6132,
+    "ano": 2025,
+    "ementa": "Cria a Universidade Federal Indígena.",
+    "dataApresentacao": "2025-12-03T12:53",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "statusProposicao": {
+      "dataHora": "2026-06-02T18:03",
+      "sequencia": 46,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/206018",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Apresentação de Proposição",
+      "codTipoTramitacao": "100",
+      "descricaoSituacao": "Transformado em Norma Jurídica",
+      "codSituacao": 1140,
+      "despacho": "Recebimento do Ofício nº 512/2026 (SF) que comunica restituição ao Senado Federal pela Presidência da República do autógrafo do projeto de lei sancionado (PL 6132/2025).",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3141883",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2591970/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Criação, Universidade Federal Indígena (Unind), Ministério da Educação, autarquia, educação superior, sede, Brasília, finalidade, ensino, pesquisa, extensão, diálogo, conhecimento tradicional, ação afirmativa, educação indígena, língua indígena, cultura indígena. _Determinação, critério, seleção, ingresso, indígena, candidato, Organização administrativa, criação, cargo (direito do trabalho), concurso público, financiamento, transferência, bens, União.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3058412",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Administração Pública",
+    "Direitos Humanos e Minorias",
+    "Educação"
+  ]
+}

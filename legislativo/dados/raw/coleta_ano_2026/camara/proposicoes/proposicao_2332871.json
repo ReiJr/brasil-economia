@@ -1,0 +1,41 @@
+{
+  "proposicao": {
+    "id": 2332871,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2332871",
+    "siglaTipo": "REC",
+    "codTipo": 373,
+    "numero": 19,
+    "ano": 2022,
+    "ementa": "Recurso contra poder conclusivo das comissões do Projeto de Lei nº 3.083, de 2019, de autoria do Deputado Marcos Pereira - REPUBLICANOS/SP, que “altera os arts. 642- A e 883 da Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-lei nº 5.452, de 1º de maio de 1943, para dispor sobre a penhora sobre o faturamento da empresa.”",
+    "dataApresentacao": "2022-07-15T17:40",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+    "statusProposicao": {
+      "dataHora": "2026-11-03T13:55",
+      "sequencia": 18,
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriUltimoRelator": null,
+      "regime": ".",
+      "descricaoTramitacao": "Acessórios",
+      "codTipoTramitacao": "1245",
+      "descricaoSituacao": "Tramitação Finalizada",
+      "codSituacao": 1285,
+      "despacho": "A matéria segue a tramitação inicialmente prevista. (Sessão Deliberativa Extraordinária de 03/11/2026 - 13h55min).",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Indefinida"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2332871/autores",
+    "descricaoTipo": "Recurso contra apreciação conclusiva de comissão (Art. 58, § 1º c/c art. 132, § 2º, RICD)",
+    "ementaDetalhada": null,
+    "keywords": null,
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2199053",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": []
+}

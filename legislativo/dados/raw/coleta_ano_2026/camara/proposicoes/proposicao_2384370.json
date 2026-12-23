@@ -1,0 +1,46 @@
+{
+  "proposicao": {
+    "id": 2384370,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2384370",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 4225,
+    "ano": 2023,
+    "ementa": "Dispõe sobre os direitos das pessoas com Transtorno do Déficit de Atenção com Hiperatividade (TDAH), institui o dia da conscientização das pessoas com TDAH e altera a Lei 14.420, de 20 de julho de 2022.",
+    "dataApresentacao": "2023-08-30T15:29",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2009",
+    "statusProposicao": {
+      "dataHora": "2026-07-15T00:00",
+      "sequencia": 99,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/220676",
+      "regime": "Urgência",
+      "descricaoTramitacao": "Expedição de Documento",
+      "codTipoTramitacao": "190",
+      "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
+      "codSituacao": 926,
+      "despacho": "Remessa ao Senado Federal por meio do Of. nº 159/2026/SGM-P.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3162326",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2384370/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Direitos, Pessoa com transtorno do déficit de atenção com hiperatividade, definição, disponibilização, meios, educação, assistência integral à saúde, Sistema Único de Saúde (SUS), realização, avaliação, existência, grau de dificuldade. _Criação, Dia Nacional de Conscientização do Transtorno de Déficit, data comemorativa, julho. _Alteração, Lei Federal, Semana Nacional de Conscientização sobre o Transtorno do Déficit de Atenção com Hiperatividade - TDAH, comemoração, julho.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2321012",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Direitos Humanos e Minorias",
+    "Educação",
+    "Homenagens e Datas Comemorativas",
+    "Saúde"
+  ]
+}

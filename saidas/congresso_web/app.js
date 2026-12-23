@@ -60,20 +60,178 @@
       .join('');
   }
 
+  function ativarAba(target) {
+    document.querySelectorAll('.tab-btn').forEach((b) => b.classList.toggle('active', b.getAttribute('data-tab') === target));
+    document.querySelectorAll('.tab-panel').forEach((p) => p.classList.toggle('active', p.id === target));
+  }
+
   function hidratarCabecalho() {
     const r = DATA.resumo || {};
+    setText('kpi-votacoes-ano', fmtNum(r.total_votacoes_ano_2026 || r.total_votacoes));
     setText('kpi-votacoes', fmtNum(r.total_votacoes));
     setText('kpi-nominais', fmtNum(r.total_votacoes_nominais));
     setText('kpi-votos-ind', fmtNum(r.total_votos_individuais));
-    setText('kpi-pauta', fmtNum(r.total_pauta_itens));
+    setText('kpi-pauta', fmtNum(r.total_sessoes || r.total_pauta_itens));
     setText('kpi-parlamentares', fmtNum(r.total_parlamentares));
     setText('kpi-cruzados', fmtNum(r.total_vinculados_emendas));
     setText('kpi-lacunas', fmtNum(r.total_lacunas));
 
     const dt = DATA.meta?.gerado_em ? new Date(DATA.meta.gerado_em).toLocaleString('pt-BR') : '—';
-    const janela = r.periodo_inicio && r.periodo_fim ? `Janela auditada: ${r.periodo_inicio} a ${r.periodo_fim}` : 'Base oficial carregada';
+    const janela = DATA.balanco_2026
+      ? `Ano Legislativo 2026 completo (${DATA.balanco_2026.periodo_inicio} a ${DATA.balanco_2026.periodo_fim})`
+      : r.periodo_inicio && r.periodo_fim
+        ? `Janela auditada: ${r.periodo_inicio} a ${r.periodo_fim}`
+        : 'Base oficial carregada';
     setText('meta-janela-info', `${janela} · Compilado em ${dt}.`);
     setText('footer-info', `Movimento Brasil Conhece (MBC) · Dia Legislativo Federal · Atualizado em ${dt}`);
+  }
+
+  function renderBalanco2026() {
+    const b = DATA.balanco_2026;
+    const gridKpis = document.getElementById('balanco-kpis-grid');
+    const grafMes = document.getElementById('grafico-mensal-2026');
+    const grafTemas = document.getElementById('grafico-temas-2026');
+    const gridTipos = document.getElementById('grid-tipos-2026');
+    const listaDest = document.getElementById('lista-destaques-2026');
+    if (!b) return;
+
+    const tot = b.totais_oficiais_ano || {};
+    const r = DATA.resumo || {};
+    setText(
+      'balanco-subtitulo',
+      `${b.legislatura} · ${b.status_ano}. Foram ${fmtNum(tot.votacoes_congresso_total)} votações oficiais ao longo de 2026 (${fmtNum(tot.votacoes_camara_total)} na Câmara e ${fmtNum(tot.votacoes_senado_total)} no Senado), com ${fmtNum(r.total_votos_individuais)} votos nominais auditados.`
+    );
+
+    if (gridKpis) {
+      const itens = [
+        { val: fmtNum(tot.votacoes_congresso_total), lbl: 'Votações totais em 2026 (Câmara + Senado)' },
+        { val: fmtNum(tot.sessoes_camara), lbl: 'Sessões do Plenário da Câmara em 2026' },
+        { val: fmtNum(tot.votacoes_senado_nominais + (tot.votacoes_camara_nominais_detalhadas || 0)), lbl: 'Votações nominais detalhadas (painel aberto)' },
+        { val: fmtNum(r.total_votos_individuais), lbl: 'Votos individuais auditados com SHA-256' },
+        { val: fmtNum(r.total_proposicoes), lbl: 'Proposições e matérias com ementa oficial' },
+      ];
+      gridKpis.innerHTML = itens
+        .map((k) => `<div class="balanco-kpi"><strong>${esc(k.val)}</strong><span>${esc(k.lbl)}</span></div>`)
+        .join('');
+    }
+
+    if (grafMes && Array.isArray(b.serie_mensal)) {
+      const NOMES_MES = ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out', 'Nov', 'Dez'];
+      const maxMes = Math.max(1, ...b.serie_mensal.map((m) => (m.votacoes_camara_total || 0) + (m.votacoes_senado_total || 0)));
+      grafMes.innerHTML = b.serie_mensal
+        .map((m, idx) => {
+          const cam = Number(m.votacoes_camara_total || 0);
+          const sen = Number(m.votacoes_senado_total || 0);
+          const totM = cam + sen;
+          const hTot = Math.max(totM > 0 ? 8 : 2, Math.round((totM / maxMes) * 135));
+          const hSen = totM > 0 ? Math.round((sen / totM) * hTot) : 0;
+          const hCam = Math.max(0, hTot - hSen);
+          return `
+            <div class="month-col" title="${NOMES_MES[idx]}/2026: ${cam} Câmara + ${sen} Senado = ${totM} votações (${m.sessoes_camara || 0} sessões Câmara)">
+              <span class="month-val">${totM > 0 ? fmtNum(totM) : '0'}</span>
+              <div class="month-bars" style="height:${hTot}px">
+                ${hSen > 0 ? `<div class="bar-senado" style="height:${hSen}px"></div>` : ''}
+                ${hCam > 0 ? `<div class="bar-camara" style="height:${hCam}px"></div>` : ''}
+              </div>
+              <span class="month-lbl">${NOMES_MES[idx]}</span>
+            </div>
+          `;
+        })
+        .join('');
+    }
+
+    if (grafTemas && Array.isArray(b.por_tema)) {
+      const topTemas = b.por_tema.slice(0, 8);
+      const maxT = Math.max(1, ...topTemas.map((t) => t.total_votacoes));
+      grafTemas.innerHTML = topTemas
+        .map((t) => {
+          const pct = Math.round((t.total_votacoes / maxT) * 100);
+          return `
+            <button type="button" class="hbar-row" data-jump-tema="${esc(t.id)}">
+              <strong style="color:var(--ink)">${esc(t.label)}</strong>
+              <div class="hbar-track"><div class="hbar-fill" style="width:${pct}%;background:${esc(t.cor || '#0b4f3a')}"></div></div>
+              <span class="pill">${fmtNum(t.total_votacoes)}</span>
+            </button>
+          `;
+        })
+        .join('');
+
+      grafTemas.querySelectorAll('[data-jump-tema]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          temaAtivo = btn.getAttribute('data-jump-tema') || '';
+          renderGuiaTiposETemas();
+          renderVotacoes();
+          ativarAba('tab-votacoes');
+        });
+      });
+    }
+
+    if (gridTipos && Array.isArray(b.por_tipo)) {
+      gridTipos.innerHTML = b.por_tipo
+        .slice(0, 8)
+        .map(
+          (tp) => `
+            <div class="guide-mini">
+              <strong>${esc(tp.sigla)} · ${fmtNum(tp.total)} votação(ões)</strong>
+              <span>${esc(tp.nome)}</span>
+              ${tp.resumo_curto ? `<small>${esc(tp.resumo_curto)}</small>` : ''}
+            </div>
+          `
+        )
+        .join('');
+    }
+
+    if (listaDest && Array.isArray(b.destaques_nominais)) {
+      listaDest.innerHTML = b.destaques_nominais
+        .map((d) => {
+          const totB = Math.max(1, d.placar_sim + d.placar_nao + d.placar_abstencao + d.placar_obstrucao);
+          const pSim = ((d.placar_sim / totB) * 100).toFixed(1);
+          const pNao = ((d.placar_nao / totB) * 100).toFixed(1);
+          return `
+            <article class="card" style="padding:14px 16px">
+              <div class="card-head">
+                <div>
+                  <h4 class="card-title">${esc(d.identificacao)}</h4>
+                  <div class="card-meta-line">
+                    <span>${esc(d.data_dia)}</span>
+                    <span>·</span>
+                    <span>${esc(fmtCasa(d.casa))}</span>
+                    <span>·</span>
+                    ${renderTemasBadges(d.temas)}
+                  </div>
+                </div>
+                <span class="pill ${d.resultado_tom === 'aprovada' ? 'pill-aprovada' : d.resultado_tom === 'rejeitada' ? 'pill-rejeitada' : 'pill-atencao'}">${esc(d.resultado_badge)}</span>
+              </div>
+              <p class="card-sub" style="color:var(--ink-soft);margin:6px 0 8px">${esc(String(d.ementa || '').slice(0, 240))}${String(d.ementa || '').length > 240 ? '…' : ''}</p>
+              <div class="vote-bar">
+                <div class="vote-sim" style="width:${pSim}%"></div>
+                <div class="vote-nao" style="width:${pNao}%"></div>
+              </div>
+              <div class="vote-legend" style="margin-bottom:6px">
+                <span>Sim: <strong>${fmtNum(d.placar_sim)}</strong></span>
+                <span>Não: <strong>${fmtNum(d.placar_nao)}</strong></span>
+                <span>Painel nominal: <strong>${fmtNum(d.total_votos_nominais)}</strong></span>
+                <button type="button" class="btn" style="margin-left:auto" data-jump-vot="${esc(d.identificacao)}">Ver votos individuais →</button>
+              </div>
+            </article>
+          `;
+        })
+        .join('');
+
+      listaDest.querySelectorAll('[data-jump-vot]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const q = btn.getAttribute('data-jump-vot') || '';
+          const inp = document.getElementById('filtro-busca-vot');
+          const chk = document.getElementById('filtro-so-merito');
+          if (chk) chk.checked = false;
+          if (inp) inp.value = q;
+          temaAtivo = '';
+          renderGuiaTiposETemas();
+          renderVotacoes();
+          ativarAba('tab-votacoes');
+        });
+      });
+    }
   }
 
   function renderGuiaTiposETemas() {
@@ -302,52 +460,52 @@
             <div class="card-head">
               <div>
                 <h3 class="card-title">${esc(titulo)}</h3>
-                <p class="card-sub">${esc(v.data_dia)} · ${esc(v.descricao_oficial)}</p>
+                <div class="card-meta-line">
+                  <span>${esc(v.data_dia)}</span>
+                  ${tipoInfo ? `<span>· <strong>${esc(tipoInfo.sigla)}</strong> (${esc(tipoInfo.nome)})</span>` : ''}
+                  <span>· ${esc(v.tipo_votacao === 'nominal' ? 'Votação Nominal' : v.tipo_votacao === 'secreta' ? 'Votação Secreta' : 'Votação Simbólica')}</span>
+                  ${renderTemasBadges(v.temas_cidadaos)}
+                </div>
               </div>
               <div class="badge-row">
                 <span class="pill ${v.casa === 'camara' ? 'pill-camara' : 'pill-senado'}">${esc(fmtCasa(v.casa))}</span>
-                ${tipoInfo ? `<span class="pill" title="${esc(tipoInfo.resumo_curto)}">${esc(tipoInfo.sigla)} · ${esc(tipoInfo.nome)}</span>` : ''}
-                <span class="pill">${esc(v.tipo_votacao === 'nominal' ? 'Nominal' : v.tipo_votacao === 'secreta' ? 'Secreta' : 'Simbólica')}</span>
                 <span class="pill ${exp.resultado_tom === 'aprovada' ? 'pill-aprovada' : exp.resultado_tom === 'rejeitada' ? 'pill-rejeitada' : 'pill-atencao'}">${esc(exp.resultado_badge || v.resultado_texto || 'Registrada')}</span>
-                ${exp.situacao_atual ? `<span class="pill pill-situacao">Situação atual: ${esc(exp.situacao_atual)}</span>` : ''}
+                ${exp.situacao_atual ? `<span class="pill pill-situacao">Situação: ${esc(exp.situacao_atual)}</span>` : ''}
               </div>
-            </div>
-
-            <div class="badge-row" style="margin-bottom:8px">
-              ${renderTemasBadges(v.temas_cidadaos)}
-              ${prop?.tem_tema_fiscal ? '<span class="pill pill-fiscal">Impacto Fiscal / Economia</span>' : ''}
             </div>
 
             ${
               prop?.ementa
-                ? `<div class="ementa-box"><strong>O que trata a proposta (${esc(prop.identificacao)}):</strong> ${esc(prop.ementa)}</div>`
+                ? `<div class="ementa-box"><strong>O que trata (${esc(prop.identificacao)}):</strong> ${esc(prop.ementa)}</div>`
                 : ''
             }
             ${
               exp.efeito_pratico
-                ? `<div class="efeito-box"><strong>Efeito prático desta votação:</strong> ${esc(exp.efeito_pratico)}</div>`
-                : ''
-            }
-            ${
-              exp.o_que_votaram
-                ? `<p class="etapa-box"><strong>Etapa votada (${esc(exp.etapa)}):</strong> ${esc(exp.o_que_votaram)}</p>`
-                : ''
-            }
-            ${
-              v.parecer_plenario
-                ? `<div class="parecer-box"><strong>Parecer lido em plenário (registro oficial):</strong>\n${esc(v.parecer_plenario)}</div>`
+                ? `<div class="efeito-box"><strong>Efeito prático:</strong> ${esc(exp.efeito_pratico)}</div>`
                 : ''
             }
             ${placarHtml}
             ${
               exp.significado_placar
-                ? `<div class="placar-explain"><strong>O que significa este placar:</strong> ${esc(exp.significado_placar)}</div>`
+                ? `<div class="placar-explain"><strong>O que significa o placar:</strong> ${esc(exp.significado_placar)}</div>`
                 : ''
             }
-            <div class="badge-row" style="margin-top:8px">
-              ${prop?.url_oficial ? `<a class="btn" href="${esc(prop.url_oficial)}" target="_blank" rel="noopener">Ficha oficial da proposição ↗</a>` : ''}
-              ${v.url_parecer_plenario ? `<a class="btn" href="${esc(v.url_parecer_plenario)}" target="_blank" rel="noopener">Ver parecer / emenda ↗</a>` : ''}
-              ${v.url_oficial ? `<a class="btn" href="${esc(v.url_oficial)}" target="_blank" rel="noopener">Registro oficial da votação ↗</a>` : ''}
+            ${
+              v.parecer_plenario || exp.o_que_votaram
+                ? `
+                  <details class="details-clean">
+                    <summary>Ver detalhes regimentais e parecer lido em plenário</summary>
+                    <p class="card-sub" style="margin-top:6px"><strong>Registro oficial:</strong> ${esc(v.descricao_oficial)}</p>
+                    ${exp.o_que_votaram ? `<p class="etapa-box"><strong>Etapa (${esc(exp.etapa)}):</strong> ${esc(exp.o_que_votaram)}</p>` : ''}
+                    ${v.parecer_plenario ? `<div class="parecer-box"><strong>Parecer lido em plenário:</strong>\n${esc(v.parecer_plenario)}</div>` : ''}
+                  </details>
+                `
+                : ''
+            }
+            <div class="badge-row" style="margin-top:10px">
+              ${prop?.url_oficial ? `<a class="btn" href="${esc(prop.url_oficial)}" target="_blank" rel="noopener noreferrer">Ficha oficial ↗</a>` : ''}
+              ${v.url_parecer_plenario ? `<a class="btn" href="${esc(v.url_parecer_plenario)}" target="_blank" rel="noopener noreferrer">Parecer / emenda ↗</a>` : ''}
+              ${v.url_oficial ? `<a class="btn" href="${esc(v.url_oficial)}" target="_blank" rel="noopener noreferrer">Registro da votação ↗</a>` : ''}
               ${linksEcoHtml}
             </div>
             ${drawerHtml}
@@ -626,10 +784,12 @@
 
     document.querySelectorAll('.tab-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
-        const target = btn.getAttribute('data-tab');
-        document.querySelectorAll('.tab-btn').forEach((b) => b.classList.toggle('active', b === btn));
-        document.querySelectorAll('.tab-panel').forEach((p) => p.classList.toggle('active', p.id === target));
+        ativarAba(btn.getAttribute('data-tab'));
       });
+    });
+
+    document.getElementById('btn-ir-todas-votacoes')?.addEventListener('click', () => {
+      ativarAba('tab-votacoes');
     });
 
     for (const id of ['filtro-casa', 'filtro-tipo-prop', 'filtro-tipo-vot', 'filtro-uf-voto', 'filtro-partido-voto', 'filtro-so-merito']) {
@@ -649,6 +809,7 @@
 
   hidratarCabecalho();
   popularFiltros();
+  renderBalanco2026();
   renderGuiaTiposETemas();
   bindEventos();
   renderVotacoes();

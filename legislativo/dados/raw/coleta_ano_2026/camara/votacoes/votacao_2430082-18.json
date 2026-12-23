@@ -1,0 +1,51 @@
+{
+  "resumo": {
+    "id": "2430082-18",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2430082-18",
+    "data": "2026-06-16",
+    "dataHoraRegistro": "2026-06-16T21:04:31",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": null,
+    "proposicaoObjeto": "PL 1445/2024",
+    "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2430082",
+    "descricao": "Alteração do Regime de Tramitação desta proposição em virtude da alteração do regime do PL 4887/2023, por ter sido aprovado o REQ 3405/2026 que está apensado ao primeiro.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [],
+    "id": "2430082-18",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2430082-18",
+    "data": "2026-06-16",
+    "dataHoraRegistro": "2026-06-16T21:04:31",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": null,
+    "idEvento": null,
+    "descricao": "Alteração do Regime de Tramitação desta proposição em virtude da alteração do regime do PL 4887/2023, por ter sido aprovado o REQ 3405/2026 que está apensado ao primeiro.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": null,
+    "dataHoraUltimaAberturaVotacao": null,
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": null,
+      "descricao": null,
+      "uriProposicaoCitada": null
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2430082,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2430082",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 1445,
+        "ano": 2024,
+        "ementa": "Dispõe sobre a adoção de protocolo pelas instituições de ensino, públicas e privadas, em casos de preconceito, intolerância, injúria,bullying ou discriminação racial.",
+        "dataApresentacao": "2024-04-25T10:05"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

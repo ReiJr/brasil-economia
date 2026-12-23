@@ -1,0 +1,46 @@
+{
+  "proposicao": {
+    "id": 2611992,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2611992",
+    "siglaTipo": "PLP",
+    "codTipo": 140,
+    "numero": 80,
+    "ano": 2026,
+    "ementa": "Altera a Lei nº 14.301, de 7 de janeiro de 2022, para prorrogar o prazo de vigência da não incidência do Adicional ao Frete para Renovação da Marinha Mercante (AFRMM) prevista no art. 17 da Lei nº 9.432, de 8 de janeiro de 1997, nas navegações de cabotagem, interior fluvial e lacustre, desde que a origem ou o destino seja porto localizado na Região Norte ou Nordeste do País.",
+    "dataApresentacao": "2026-03-25T18:10",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+    "statusProposicao": {
+      "dataHora": "2026-12-18T14:47",
+      "sequencia": 39,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/204497",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Apresentação de Proposição",
+      "codTipoTramitacao": "100",
+      "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
+      "codSituacao": 926,
+      "despacho": "Apresentação do DOC n. 2256/2026 (Ofício do Senado Federal), pelo Senado Federal, que \"Ofício SF nº 1820/2026,  que comunica remessa de Projeto de Lei Complementar à sanção\".",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219737",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2611992/autores",
+    "descricaoTipo": "Projeto de Lei Complementar",
+    "ementaDetalhada": "",
+    "keywords": "Alteração, Lei Federal, prorrogação, prazo, vigência, não incidência, Adicional ao Frete para Renovação da Marinha Mercante (AFRMM), navegação de cabotagem, procedência, Região Norte, Região Nordeste, diretrizes.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3104722",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Economia",
+    "Finanças Públicas e Orçamento",
+    "Indústria, Comércio e Serviços",
+    "Viação, Transporte e Mobilidade"
+  ]
+}

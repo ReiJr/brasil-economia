@@ -1,0 +1,102 @@
+{
+  "resumo": {
+    "id": "2566557-49",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2566557-49",
+    "data": "2026-06-16",
+    "dataHoraRegistro": "2026-06-16T22:07:45",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82513",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 4.913, de 2025, adotado pela relatora da Comissão de Trabalho.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2566557,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2566557",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 4913,
+        "ano": 2025,
+        "ementa": "Torna obrigatória a emissão de atestado médico para acompanhante responsável legal de crianças menores de 12 (doze) anos, pelo período em que for recomendado o repouso da criança e dá outras providências.",
+        "dataApresentacao": "2025-10-01T16:56"
+      }
+    ],
+    "id": "2566557-49",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2566557-49",
+    "data": "2026-06-16",
+    "dataHoraRegistro": "2026-06-16T22:07:45",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82513",
+    "idEvento": 82513,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 4.913, de 2025, adotado pela relatora da Comissão de Trabalho.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-06-16T22:00:56",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-06-16T21:49:22",
+      "descricao": "Leitura realizada em Plenário pelo Dep. Nilto Tatto (PT-SP) do parecer da Relatora pela:\r\n• Comissão de Trabalho, que conclui pela aprovação do Projeto de Lei n° 4.913, de 2025, na forma do Substitutivo adotado.\r\n• Comissão de Saúde, que conclui pela aprovação do Projeto de Lei n° 4.913, de 2025, na forma do Substitutivo adotado pela relatora da Comissão de Trabalho.\r\n• Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, que conclui pela aprovação do Projeto de Lei n° 4.913, de 2025, na forma do Substitutivo adotado pela relatora da Comissão de Trabalho.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela inconstitucionalidade do art. 4º, caput, do Projeto de Lei nº 4.913, de 2025; e pela constitucionalidade, juridicidade e boa técnica legislativa dos demais dispositivos do Projeto de Lei n° 4.913, de 2025, desde que na forma do Substitutivo adotado pela relatora da Comissão de Trabalho.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2632919"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2632920,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2632920",
+        "siglaTipo": "SBT",
+        "codTipo": 255,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "",
+        "dataApresentacao": "2026-06-16T21:50"
+      },
+      {
+        "id": 2632919,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2632919",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Leitura realizada em Plenário pelo Dep. Nilto Tatto (PT-SP) do parecer da Relatora pela: • Comissão de Trabalho, que conclui pela aprovação do Projeto de Lei n° 4.913, de 2025, na forma do Substitutivo adotado. • Comissão de Saúde, que conclui pela aprovação do Projeto de Lei n° 4.913, de 2025, na forma do Substitutivo adotado pela relatora da Comissão de Trabalho. • Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, que conclui pela aprovação do Projeto de Lei n° 4.913, de 2025, na forma do Substitutivo adotado pela relatora da Comissão de Trabalho. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela inconstitucionalidade do art. 4º, caput, do Projeto de Lei nº 4.913, de 2025; e pela constitucionalidade, juridicidade e boa técnica legislativa dos demais dispositivos do Projeto de Lei n° 4.913, de 2025, desde que na forma do Substitutivo adotado pela relatora da Comissão de Trabalho.",
+        "dataApresentacao": "2026-06-16T13:55"
+      },
+      {
+        "id": 2638573,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2638573",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PL 4913/2025",
+        "dataApresentacao": "2026-06-16T00:00"
+      },
+      {
+        "id": 2630516,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2630516",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Dispõe sobre a emissão de atestado médico para acompanhamento de criança menor de 12 (doze) anos e assegura licença ao responsável legal, nos termos que especifica.",
+        "dataApresentacao": "2026-06-09T12:37"
+      },
+      {
+        "id": 2611437,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2611437",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 1592,
+        "ano": 2026,
+        "ementa": "Requer a urgência, nos termos do art. 155 do Regimento Interno da Câmara dos Deputados, para apreciação do Projeto de Lei 4913/2025, que torna obrigatória a emissão de atestado médico para acompanhante responsável legal de crianças menores de 12 (doze) anos, pelo período em que for recomendado o repouso da criança e dá outras providências.",
+        "dataApresentacao": "2026-03-24T12:57"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

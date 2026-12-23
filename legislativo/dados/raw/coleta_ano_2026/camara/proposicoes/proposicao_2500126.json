@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2500126,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2500126",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 1842,
+    "ano": 2025,
+    "ementa": "Reconhece o futebol praticado no Brasil como manifestação da cultura nacional e patrimônio cultural imaterial do povo brasileiro.",
+    "dataApresentacao": "2025-04-24T13:17",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/536996",
+    "statusProposicao": {
+      "dataHora": "2026-08-31T00:00",
+      "sequencia": 58,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/236375",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Expedição de Documento",
+      "codTipoTramitacao": "190",
+      "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
+      "codSituacao": 926,
+      "despacho": "Remessa ao Senado Federal por meio do Of. nº 204/2026/SGM-P.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3172936",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2500126/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Reconhecimento, futebol, cultura nacional, patrimônio cultural, patrimônio imaterial, Brasil.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2891294",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Arte, Cultura e Religião",
+    "Esporte e Lazer",
+    "Homenagens e Datas Comemorativas"
+  ]
+}

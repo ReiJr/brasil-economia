@@ -1,0 +1,41 @@
+{
+  "proposicao": {
+    "id": 2650910,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2650910",
+    "siglaTipo": "PEP",
+    "codTipo": 442,
+    "numero": 1,
+    "ano": 0,
+    "ementa": "Parecer à Emenda de Plenário proferido pelo Relator Dep. Juscelino Filho (PSDB/MA) pela:\n• Comissão de Comunicação, que conclui pela rejeição da Emenda de Plenário.\n• Comissão de Minas e Energia, que conclui pela rejeição da Emenda de Plenário.\n• Comissão de Desenvolvimento Urbano, que conclui pela rejeição da Emenda de Plenário.\n• Comissão de Finanças e Tributação, que conclui pela não implicação sobre as despesas ou receitas da Emenda de Plenário.\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa da Emenda de Plenário.",
+    "dataApresentacao": "2026-11-04T13:55",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "statusProposicao": {
+      "dataHora": null,
+      "sequencia": null,
+      "siglaOrgao": null,
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/null",
+      "uriUltimoRelator": null,
+      "regime": ".",
+      "descricaoTramitacao": null,
+      "codTipoTramitacao": null,
+      "descricaoSituacao": null,
+      "codSituacao": null,
+      "despacho": "",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Indefinida"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2650910/autores",
+    "descricaoTipo": "Parecer às Emendas de Plenário",
+    "ementaDetalhada": null,
+    "keywords": null,
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3189828",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": []
+}

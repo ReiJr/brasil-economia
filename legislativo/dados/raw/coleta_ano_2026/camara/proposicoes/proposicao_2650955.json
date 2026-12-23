@@ -1,0 +1,41 @@
+{
+  "proposicao": {
+    "id": 2650955,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2650955",
+    "siglaTipo": "PPP",
+    "codTipo": 192,
+    "numero": 1,
+    "ano": 0,
+    "ementa": "Parecer proferido em Plenário pela Relatora Dep. Lídice da Mata (PSB/BA) pela:\r\n• Comissão de Cultura, que conclui pela aprovação do Projeto de Lei nº 3.220, de 2025.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.220, de 2025.",
+    "dataApresentacao": "2026-11-04T13:55",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "statusProposicao": {
+      "dataHora": null,
+      "sequencia": null,
+      "siglaOrgao": null,
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/null",
+      "uriUltimoRelator": null,
+      "regime": ".",
+      "descricaoTramitacao": null,
+      "codTipoTramitacao": null,
+      "descricaoSituacao": null,
+      "codSituacao": null,
+      "despacho": "",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Indefinida"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2650955/autores",
+    "descricaoTipo": "Parecer Proferido em Plenário",
+    "ementaDetalhada": null,
+    "keywords": null,
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3188078",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": []
+}

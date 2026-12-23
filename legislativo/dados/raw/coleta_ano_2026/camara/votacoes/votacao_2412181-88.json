@@ -1,0 +1,172 @@
+{
+  "resumo": {
+    "id": "2412181-88",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2412181-88",
+    "data": "2026-04-29",
+    "dataHoraRegistro": "2026-04-29T21:59:51",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81831",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 5.967, de 2023, adotado pelo relator da Comissão de Segurança Pública e Combate ao Crime Organizado.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2412181,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2412181",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 5967,
+        "ano": 2023,
+        "ementa": "Acrescenta os parágrafos 1º a 5º ao art. 24 do Decreto-Lei nº 667, de 2 de julho de 1969, para assegurar aos policiais militares e bombeiros militares a carga horária de 144 horas mensais, bem como a remuneração extraordinária no trabalho realizado que extrapole a carga horária vigente, remuneração em dobro nos feriados e dá outras providências.",
+        "dataApresentacao": "2023-12-12T12:08"
+      }
+    ],
+    "id": "2412181-88",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2412181-88",
+    "data": "2026-04-29",
+    "dataHoraRegistro": "2026-04-29T21:59:51",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81831",
+    "idEvento": 81831,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 5.967, de 2023, adotado pelo relator da Comissão de Segurança Pública e Combate ao Crime Organizado.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-04-29T21:44:36",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-04-29T20:52:04",
+      "descricao": "Parecer proferido em Plenário pelo Relator, Dep. Coronel Meira (PL-PE) pela:\r\n• Comissão de Segurança Pública e Combate ao Crime Organizado, que conclui pela aprovação do Projeto de Lei nº 5.967, de 2023, do Substitutivo da Comissão de Administração e Serviço Público e do PL nº 876, de 2026, na forma do Substitutivo adotado.\r\n• Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 5.967, de 2023, do Substitutivo da Comissão de Administração e Serviço Público e do PL nº 876, de 2026, na forma do Substitutivo adotado pelo relator da Comissão de Segurança Pública e Combate ao Crime Organizado.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.967, de 2023, do Substitutivo da Comissão de Administração e Serviço Público e do PL nº 876, de 2026, bem como do Substitutivo adotado pelo relator da Comissão de Segurança Pública e Combate ao Crime Organizado.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2620180"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2620198,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2620198",
+        "siglaTipo": "SBT",
+        "codTipo": 255,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "",
+        "dataApresentacao": "2026-04-29T21:17"
+      },
+      {
+        "id": 2620180,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2620180",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pelo Relator, Dep. Coronel Meira (PL-PE) pela: • Comissão de Segurança Pública e Combate ao Crime Organizado, que conclui pela aprovação do Projeto de Lei nº 5.967, de 2023, do Substitutivo da Comissão de Administração e Serviço Público e do PL nº 876, de 2026, na forma do Substitutivo adotado. • Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 5.967, de 2023, do Substitutivo da Comissão de Administração e Serviço Público e do PL nº 876, de 2026, na forma do Substitutivo adotado pelo relator da Comissão de Segurança Pública e Combate ao Crime Organizado. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.967, de 2023, do Substitutivo da Comissão de Administração e Serviço Público e do PL nº 876, de 2026, bem como do Substitutivo adotado pelo relator da Comissão de Segurança Pública e Combate ao Crime Organizado.",
+        "dataApresentacao": "2026-04-29T13:55"
+      },
+      {
+        "id": 2622412,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2622412",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PL 5967/2023",
+        "dataApresentacao": "2026-04-29T00:00"
+      },
+      {
+        "id": 2618850,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2618850",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Acrescenta os parágrafos 1º a 5º ao art. 24 do Decreto-Lei nº 667, de 2 de julho de 1969, para assegurar aos policiais militares e bombeiros militares a carga horária de 144 horas mensais, bem como a remuneração extraordinária no trabalho realizado que extrapole a carga horária vigente, remuneração em dobro nos feriados e dá outras providências..",
+        "dataApresentacao": "2026-04-28T12:44"
+      },
+      {
+        "id": 2605493,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2605493",
+        "siglaTipo": "REQ",
+        "codTipo": 313,
+        "numero": 1192,
+        "ano": 2026,
+        "ementa": "Requer a coautoria do Projeto de Lei nº 5967/2023, que “acrescenta os parágrafos 1º a 5º ao art. 24 do Decreto-Lei nº 667, de 2 de julho de 1969, para assegurar aos policiais militares e bombeiros militares a carga horária de 144 horas mensais, bem como a remuneração extraordinária no trabalho realizado que extrapole a carga horária vigente, remuneração em dobro nos feriados e dá outras providências”.",
+        "dataApresentacao": "2026-03-02T13:03"
+      },
+      {
+        "id": 2605136,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2605136",
+        "siglaTipo": "REQ",
+        "codTipo": 313,
+        "numero": 1172,
+        "ano": 2026,
+        "ementa": "Requer a coautoria do Projeto de Lei nº 5967/2023, que “acrescenta os parágrafos 1º a 5º ao art. 24 do Decreto-Lei nº 667, de 2 de julho de 1969, para assegurar aos policiais militares e bombeiros militares a carga horária de 144 horas mensais, bem como a remuneração extraordinária no trabalho realizado que extrapole a carga horária vigente, remuneração em dobro nos feriados e dá outras providências”.",
+        "dataApresentacao": "2026-02-26T17:56"
+      },
+      {
+        "id": 2605124,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2605124",
+        "siglaTipo": "REQ",
+        "codTipo": 313,
+        "numero": 1164,
+        "ano": 2026,
+        "ementa": "Requer a inclusão de coautoria do Deputado Sargento Gonçalves (PL/RN) no Projeto de Lei nº 5967/2023.",
+        "dataApresentacao": "2026-02-26T17:02"
+      },
+      {
+        "id": 2605123,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2605123",
+        "siglaTipo": "REQ",
+        "codTipo": 313,
+        "numero": 1163,
+        "ano": 2026,
+        "ementa": "Requer inclusão de coautoria ao PL 5967/23.",
+        "dataApresentacao": "2026-02-26T17:00"
+      },
+      {
+        "id": 2605103,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2605103",
+        "siglaTipo": "REQ",
+        "codTipo": 313,
+        "numero": 1161,
+        "ano": 2026,
+        "ementa": "Requerimento de inclusão de coautoria do Deputado Soldado Noelio ao Projeto de Lei nº 5967, de 2023.",
+        "dataApresentacao": "2026-02-26T15:37"
+      },
+      {
+        "id": 2605067,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2605067",
+        "siglaTipo": "REQ",
+        "codTipo": 313,
+        "numero": 1157,
+        "ano": 2026,
+        "ementa": "Requer a inclusão de coautoria do Deputado Sargento Gonçalves (PL/RN) no Projeto de Lei nº 5967/2023.",
+        "dataApresentacao": "2026-02-26T12:59"
+      },
+      {
+        "id": 2470522,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2470522",
+        "siglaTipo": "REQ",
+        "codTipo": 313,
+        "numero": 4567,
+        "ano": 2024,
+        "ementa": "Requer a inclusão de coautoria ao Projeto de Lei nº 5967/2023.",
+        "dataApresentacao": "2024-11-19T16:24"
+      },
+      {
+        "id": 2469282,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2469282",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 4480,
+        "ano": 2024,
+        "ementa": "“Requer Urgência da inclusão do PL nº 5967/23, que acrescenta os parágrafos 1º a 5º ao art.24 do Decreto-Lei nº 667, de 2 de julho de 1969, para assegurar aos policiais militares e bombeiros militares a carga horária de 144 horas mensais, bem como a remuneração extraordinária no trabalho realizado que extrapole a carga horária vigente, remuneração em dobro nos feriados e dá outras providências na Ordem do Dia”.",
+        "dataApresentacao": "2024-11-13T15:09"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

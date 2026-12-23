@@ -1,0 +1,92 @@
+{
+  "resumo": {
+    "id": "2500126-44",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2500126-44",
+    "data": "2026-08-13",
+    "dataHoraRegistro": "2026-08-13T12:06:45",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82895",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 1.842, de 2025, da Comissão de Cultura.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2500126,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2500126",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 1842,
+        "ano": 2025,
+        "ementa": "Reconhece o futebol praticado no Brasil como manifestação da cultura nacional e patrimônio cultural imaterial do povo brasileiro.",
+        "dataApresentacao": "2025-04-24T13:17"
+      }
+    ],
+    "id": "2500126-44",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2500126-44",
+    "data": "2026-08-13",
+    "dataHoraRegistro": "2026-08-13T12:06:45",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82895",
+    "idEvento": 82895,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 1.842, de 2025, da Comissão de Cultura.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-08-13T12:06:32",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-08-13T11:58:50",
+      "descricao": "Leitura realizada em Plenário pelo Dep. Airton Faleiro (PT-PA) do parecer do Relator pela:\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 1.842, de 2025, na forma do Substitutivo da Comissão de Cultura.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643625"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2643625,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643625",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Leitura realizada em Plenário pelo Dep. Airton Faleiro (PT-PA) do parecer do Relator pela: • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 1.842, de 2025, na forma do Substitutivo da Comissão de Cultura.",
+        "dataApresentacao": "2026-08-13T10:00"
+      },
+      {
+        "id": 2647492,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2647492",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PL 1842/2025",
+        "dataApresentacao": "2026-08-13T00:00"
+      },
+      {
+        "id": 2637135,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2637135",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Reconhece o futebol praticado no Brasil como manifestação da cultura nacional e patrimônio cultural imaterial do povo brasileiro.",
+        "dataApresentacao": "2026-07-03T19:48"
+      },
+      {
+        "id": 2631705,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2631705",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 3481,
+        "ano": 2026,
+        "ementa": "Requer urgência para apreciação do Projeto de Lei nº 1.842, de 2025.",
+        "dataApresentacao": "2026-06-10T22:42"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

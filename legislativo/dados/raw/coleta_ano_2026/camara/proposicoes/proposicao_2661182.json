@@ -1,0 +1,44 @@
+{
+  "proposicao": {
+    "id": 2661182,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661182",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 6059,
+    "ano": 2026,
+    "ementa": "Dispõe sobre medidas de prevenção e segurança para a prática de atividades físicas em academias de ginástica, centros de treinamento físico e estabelecimentos similares.",
+    "dataApresentacao": "2026-12-02T12:54",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+    "statusProposicao": {
+      "dataHora": "2026-12-21T10:00",
+      "sequencia": 24,
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/204450",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Encaminhamento (Plenário)",
+      "codTipoTramitacao": "1243",
+      "descricaoSituacao": "Aguardando Envio ao Senado Federal",
+      "codSituacao": 1293,
+      "despacho": "A matéria vai ao Senado Federal (PL 6.059-A/2026).",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220927",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661182/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": null,
+    "keywords": "Medida de segurança; Atividade física; Academia de ginástica; exigência; Atestado médico; Questionário; Aptidão física; prevenção; Emergência médica",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3208346",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Saúde",
+    "Esporte e Lazer"
+  ]
+}

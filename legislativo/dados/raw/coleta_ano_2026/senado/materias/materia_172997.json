@@ -1,0 +1,294 @@
+{
+  "DetalheMateria": {
+    "noNamespaceSchemaLocation": "https://legis.senado.leg.br/dadosabertos/dados/DetalheMateriav7.xsd",
+    "Metadados": {
+      "Versao": "23/12/2026 08:33:36",
+      "VersaoServico": "7",
+      "DataVersaoServico": "2021-09-14",
+      "DescricaoDataSet": "Detalhes da matéria.",
+      "Descontinuacao": {
+        "DataDepreciacao": "2025-03-18",
+        "DataDesativacaoCompleta": "2026-02-01",
+        "UrlServicoSubstituto": "https://legis.senado.leg.br/dadosabertos/processo/{idProcesso}"
+      }
+    },
+    "Materia": {
+      "IdentificacaoMateria": {
+        "CodigoMateria": "172997",
+        "SiglaCasaIdentificacaoMateria": "SF",
+        "SiglaSubtipoMateria": "PEC",
+        "DescricaoSubtipoMateria": "Proposta de Emenda à Constituição",
+        "NumeroMateria": "00018",
+        "AnoMateria": "2025",
+        "DescricaoObjetivoProcesso": "Revisora",
+        "DescricaoIdentificacaoMateria": "PEC 18/2025",
+        "IndicadorTramitando": "Não",
+        "IdentificacaoProcesso": "9006525"
+      },
+      "DadosBasicosMateria": {
+        "EmentaMateria": "Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art.76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à Constituição Federal e os arts. 139, 140 e 141 ao Ato das Disposições Constitucionais Transitórias; e dá outras providências.",
+        "ApelidoMateria": "PEC da Segurança Pública",
+        "IndexacaoMateria": " ALTERAÇÃO ,  CONSTITUIÇÃO FEDERAL ,  FIXAÇÃO ,  RESERVA LEGAL ,  DEFINIÇÃO ,  ORGANIZAÇÃO CRIMINOSA ,  ORGANIZAÇÃO PARAMILITAR ,  MILICIA ,  SANÇÃO ,  REGIME JURIDICO ,  CRIME ,  OBRIGATORIEDADE ,  PRISÃO PROVISORIA ,  CARATER PERMANENTE ,  ESTABELECIMENTO PENAL ,  SEGURANÇA ,  RESTRIÇÃO ,  PROIBIÇÃO ,  PROGRESSÃO ,  REGIME ,  LIBERDADE PROVISORIA ,  AUDIENCIA DE CUSTODIA ,  ACORDO DE NÃO PERSECUÇÃO PENAL (ANPP) ,  CONVERSÃO ,  PENA ,  CARATER RESTRITIVO ,  SUSPENSÃO CONDICIONAL DA PENA ,  LIVRAMENTO CONDICIONAL ,  REMIÇÃO ,  SAIDA TEMPORARIA ,  MEDIDA CAUTELAR ,  NATUREZA PATRIMONIAL ,  RESPONSABILIDADE CIVIL ,  RESPONSABILIDADE PENAL ,  RESPONSABILIDADE ADMINISTRATIVA ,  PESSOA JURIDICA ,  PROTEÇÃO ,  TESTEMUNHA ,  GARANTIA ,  DIREITOS ,  VITIMA ,  FUNÇÃO ,  HIPOTESE ,  SUSPENSÃO ,  DIREITOS POLITICOS ,  COMPETENCIA PRIVATIVA ,  UNIÃO FEDERAL ,  POLICIA FEDERAL ,  POLICIA RODOVIARIA FEDERAL ,  NORMAS GERAIS ,  ATIVIDADE ,  INTELIGENCIA ,  COMPETENCIA COMUM ,  MANUTENÇÃO ,  SEGURANÇA PUBLICA ,  DEFESA ,  CRIAÇÃO ,  CONSELHO DE SEGURANÇA ,  POLITICAS PUBLICAS ,  PLANO ,  COMPETENCIA CONCORRENTE ,  GRUPO TAREFA ,  COOPERAÇÃO ,  ORGANIZAÇÃO ,  INTEGRAÇÃO ,  ORGÃOS ,  SISTEMA ,  MEDIDA SOCIOEDUCATIVA ,  CONCESSÃO ,  PENSÃO PREVIDENCIARIA ,  APOSENTADORIA POR INVALIDEZ ,  LEGISLAÇÃO ,  ENTE FEDERADO ,  AGENTE PENITENCIARIO ,  POLICIAL ,  COMPETENCIA ,  CONGRESSO NACIONAL ,  SUSTAÇÃO ,  ATO NORMATIVO ,  CONSELHO NACIONAL DE JUSTIÇA (CNJ) ,  CONSELHO NACIONAL DO MINISTERIO PUBLICO (CNMP) ,  FISCALIZAÇÃO ,  CONTROLE ,  INCLUSÃO ,  ORGÃO PUBLICO ,  MUNICIPIOS ,  DIRETRIZES GERAIS ,  GUARDA MUNICIPAL ,  POLICIA PENAL ,  CRITERIOS ,  DISTRIBUIÇÃO ,  RECURSOS ,  Fundo Nacional de Segurança Pública (FNSP) ,  FUNDO PENITENCIARIO NACIONAL (FUNPEN) ,  Sistema Único de Segurança Pública (SUSP) ,  OBJETIVO . ALTERAÇÃO ,  DISPOSIÇÕES CONSTITUCIONAIS TRANSITORIAS ,  DESVINCULAÇÃO DE RECEITAS DA UNIÃO (DRU) ,  PREVISÃO ,  FONTE ,  RECURSOS ,  Fundo Nacional de Segurança Pública (FNSP) ,  FUNDO PENITENCIARIO NACIONAL (FUNPEN) ,  DIRETRIZ ,  META FISCAL ,  GASTOS PUBLICOS .",
+        "Autor": "Câmara dos Deputados",
+        "CasaIniciadoraNoLegislativo": "CD",
+        "IndicadorComplementar": "Não",
+        "DataApresentacao": "2026-03-10",
+        "NaturezaMateria": {
+          "CodigoNatureza": "11",
+          "NomeNatureza": "NORMA_GERAL",
+          "DescricaoNatureza": "Norma Geral"
+        }
+      },
+      "Classificacoes": {
+        "Classificacao": [
+          {
+            "CodigoClasse": "33769062",
+            "DescricaoClasse": "Controle Externo",
+            "DescricaoClasseHierarquica": "Organização do Estado / Fiscalização e Controle / Controle Externo"
+          },
+          {
+            "CodigoClasse": "33805422",
+            "DescricaoClasse": "Processo Penal",
+            "DescricaoClasseHierarquica": "Jurídico / Processo / Processo Penal"
+          },
+          {
+            "CodigoClasse": "33805617",
+            "DescricaoClasse": "Direito Penal e Penitenciário",
+            "DescricaoClasseHierarquica": "Jurídico / Direito Penal e Penitenciário"
+          },
+          {
+            "CodigoClasse": "33809619",
+            "DescricaoClasse": "Segurança Pública",
+            "DescricaoClasseHierarquica": "Soberania, Defesa Nacional e Ordem Pública / Defesa do Estado e das Instituições Democráticas / Segurança Pública"
+          }
+        ]
+      },
+      "OrigemMateria": {
+        "SiglaCasaOrigem": "PR"
+      },
+      "OutrosNumerosDaMateria": {
+        "OutroNumeroDaMateria": [
+          {
+            "IdentificacaoMateria": {
+              "SiglaCasaIdentificacaoMateria": "CD",
+              "SiglaSubtipoMateria": "PEC",
+              "NumeroMateria": "00018",
+              "AnoMateria": "2025",
+              "IndicadorTramitando": "Sim"
+            },
+            "DescricaoTipoNumeracao": "OutroNúmero"
+          }
+        ]
+      },
+      "MateriasRelacionadas": {
+        "MateriaRelacionada": [
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "175962",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "711",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "175963",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "712",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "175964",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "713",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "175972",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "714",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "175976",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "717",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "175977",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "718",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "175978",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "719",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "176174",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "740",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "176173",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "741",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "CONCLUSAO_PARECER_GERAL"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "176173",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "741",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "176175",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "742",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "CONCLUSAO_PARECER_GERAL"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "176175",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "742",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          }
+        ]
+      },
+      "DecisaoEDestino": {
+        "Decisao": {
+          "Data": "2026-11-03",
+          "Sigla": "APROVADA_NO_PLENARIO",
+          "Descricao": "Aprovada pelo Plenário"
+        },
+        "Destino": {
+          "Sigla": "PROMULGACAO",
+          "Descricao": "À promulgação"
+        }
+      },
+      "NormaGerada": {
+        "IdentificacaoNorma": {
+          "CodigoNorma": "44511624",
+          "SiglaTipoNorma": "EMC-n",
+          "DescricaoTipoNorma": "Emenda Constitucional Numerada",
+          "NumeroNorma": "142",
+          "AnoNorma": "2026",
+          "UrlNorma": "https://legis.senado.leg.br/legislacao/DetalhaSigen.action?id=44511624",
+          "DataNorma": "2026-12-03",
+          "DataPublicacao": "2026-12-03",
+          "SiglaVeiculoPublicacao": "DOUE",
+          "DescricaoVeiculoPublicacao": "[Diário Oficial da União - Edição Extra  de 03/12/2026 - nº 227-A] (p. 1, col. 1)"
+        }
+      },
+      "OutrasInformacoes": {
+        "Servico": [
+          {
+            "NomeServico": "AtualizacaoMateria",
+            "DescricaoServico": "Mostra as atualizações mais recentes da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/atualizacoes/172997"
+          },
+          {
+            "NomeServico": "AutoriaMateria",
+            "DescricaoServico": "Lista o(s) autor(es) da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/autoria/172997"
+          },
+          {
+            "NomeServico": "EmendaMateria",
+            "DescricaoServico": "Emendas da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/emendas/172997"
+          },
+          {
+            "NomeServico": "MovimentacaoMateria",
+            "DescricaoServico": "Informes legislativos, movimentações, despachos, prazos, ordens do dia em que constou, etc.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/movimentacoes/172997"
+          },
+          {
+            "NomeServico": "RelatoriaMateria",
+            "DescricaoServico": "Relatoria atual e relatorias encerradas (histórico) da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/relatorias/172997"
+          },
+          {
+            "NomeServico": "SituacaoAtualMateria",
+            "DescricaoServico": "Traz a situação e a localização atuais de uma ou mais matérias",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/situacaoatual/172997"
+          },
+          {
+            "NomeServico": "TextoMateria",
+            "DescricaoServico": "Textos da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/textos/172997"
+          },
+          {
+            "NomeServico": "VotacaoMateria",
+            "DescricaoServico": "Votações da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/votacoes/172997"
+          },
+          {
+            "NomeServico": "VotacoesComissao",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/votacaoComissao/materia/PEC/18/2025"
+          }
+        ]
+      }
+    }
+  }
+}

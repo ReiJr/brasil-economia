@@ -1,0 +1,782 @@
+{
+  "resumo": {
+    "id": "2368697-51",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2368697-51",
+    "data": "2026-04-22",
+    "dataHoraRegistro": "2026-04-22T21:25:40",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81726",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Rejeitada a Preferência.",
+    "aprovacao": 0
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2368697,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2368697",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 3025,
+        "ano": 2023,
+        "ementa": "Dispõe sobre normas de controle de origem, compra, venda e transporte de ouro no território nacional e altera a Lei nº 7.766, de 11 de maio de 1989.",
+        "dataApresentacao": "2023-06-13T16:02"
+      }
+    ],
+    "id": "2368697-51",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2368697-51",
+    "data": "2026-04-22",
+    "dataHoraRegistro": "2026-04-22T21:25:40",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81726",
+    "idEvento": 81726,
+    "descricao": "Rejeitada a Preferência.",
+    "aprovacao": 0,
+    "descUltimaAberturaVotacao": "Votação do DTQ 2 (Fdr PSOL-REDE): Destaque de Preferência para o texto original do PL 3025 de 2023. (161, IV)",
+    "dataHoraUltimaAberturaVotacao": "2026-04-22T21:25:22",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-04-22T21:13:53",
+      "descricao": "Parecer às Emendas de Plenário proferido pelo Relator, Dep. Marx Beltrão (PP-AL) pela:\r\n• Comissão de Minas e Energia, que conclui pela aprovação das Emendas de Plenário nºs 5 e 10, na forma da Subemenda Substitutiva adotada, e pela rejeição das demais Emendas de Plenário.\r\n• Comissão de Finanças e Tributação, que conclui pela não implicação orçamentária e financeira das Emendas de Plenário nºs 1 a 16; e, no mérito, pela aprovação das Emendas de Plenário nºs 5 e 10, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Minas e Energia, e pela rejeição das demais Emendas de Plenário.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa; e, no mérito, pela aprovação das Emendas de Plenário nºs 5 e 10, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Minas e Energia, e pela rejeição das demais Emendas de Plenário.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617919"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2617908,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617908",
+        "siglaTipo": "SBT",
+        "codTipo": 255,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "",
+        "dataApresentacao": "2026-04-22T20:56"
+      },
+      {
+        "id": 2617912,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617912",
+        "siglaTipo": "PRLE",
+        "codTipo": 1001,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Dispõe sobre normas de controle de origem, compra, venda e transporte de ouro no território nacional e altera a Lei nº 7.766, de 11 de maio de 1989.",
+        "dataApresentacao": "2026-04-22T20:50"
+      },
+      {
+        "id": 2617861,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617861",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 16,
+        "ano": 0,
+        "ementa": "Inclui o Artigo 10-A ao Substitutivo apresentado ao Projeto de Lei nº 3025, de 2023",
+        "dataApresentacao": "2026-04-22T19:34"
+      },
+      {
+        "id": 2617813,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617813",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 15,
+        "ano": 0,
+        "ementa": "Dispõe sobre normas de controle de origem, compra, venda e transporte de ouro no território nacional e altera a Lei nº 7.766, de 11 de maio de 1989.",
+        "dataApresentacao": "2026-04-22T19:04"
+      },
+      {
+        "id": 2617789,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617789",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 14,
+        "ano": 0,
+        "ementa": "Dispõe sobre normas de controle de origem, compra, venda e transporte de ouro no território nacional e altera a Lei nº 7.766, de 11 de maio de 1989.",
+        "dataApresentacao": "2026-04-22T18:53"
+      },
+      {
+        "id": 2617780,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617780",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 13,
+        "ano": 0,
+        "ementa": "Dispõe sobre normas de controle de origem, compra, venda e transporte de ouro no território nacional e altera a Lei nº 7.766, de 11 de maio de 1989.",
+        "dataApresentacao": "2026-04-22T18:40"
+      },
+      {
+        "id": 2617771,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617771",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 12,
+        "ano": 0,
+        "ementa": "Dispõe sobre normas de controle de origem, compra, venda e transporte de ouro no território nacional e altera a Lei nº 7.766, de 11 de maio de 1989.",
+        "dataApresentacao": "2026-04-22T18:32"
+      },
+      {
+        "id": 2617748,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617748",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 11,
+        "ano": 0,
+        "ementa": "Dispõe sobre normas de controle de origem, compra, venda e transporte de ouro no território nacional e altera a Lei nº 7.766, de 11 de maio de 1989.",
+        "dataApresentacao": "2026-04-22T17:44"
+      },
+      {
+        "id": 2617735,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617735",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 10,
+        "ano": 0,
+        "ementa": "Dispõe sobre normas de controle de origem, compra, venda e transporte de ouro no território nacional e altera a Lei nº 7.766, de 11 de maio de 1989.",
+        "dataApresentacao": "2026-04-22T17:34"
+      },
+      {
+        "id": 2617732,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617732",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 36,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 3025/2023-Requerimento de Retirada de Matéria da Pauta - PL 3025/2023",
+        "dataApresentacao": "2026-04-22T17:33"
+      },
+      {
+        "id": 2617731,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617731",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 35,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 3025/2023",
+        "dataApresentacao": "2026-04-22T17:33"
+      },
+      {
+        "id": 2617722,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617722",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 9,
+        "ano": 0,
+        "ementa": "Dispõe sobre normas de controle de origem, compra, venda e transporte de ouro no território nacional e altera a Lei nº 7.766, de 11 de maio de 1989.",
+        "dataApresentacao": "2026-04-22T17:27"
+      },
+      {
+        "id": 2617717,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617717",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Dispõe sobre normas de controle de origem, compra, venda e transporte de ouro no território nacional e altera a Lei nº 7.766, de 11 de maio de 1989.",
+        "dataApresentacao": "2026-04-22T17:18"
+      },
+      {
+        "id": 2617713,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617713",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Dispõe sobre normas de controle de origem, compra, venda e transporte de ouro no território nacional e altera a Lei nº 7.766, de 11 de maio de 1989.",
+        "dataApresentacao": "2026-04-22T17:16"
+      },
+      {
+        "id": 2617711,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617711",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Dispõe sobre normas de controle de origem, compra, venda e transporte de ouro no território nacional e altera a Lei nº 7.766, de 11 de maio de 1989.",
+        "dataApresentacao": "2026-04-22T17:13"
+      },
+      {
+        "id": 2617664,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617664",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 34,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 3025/2023-Requerimento de Retirada de Matéria da Pauta - PL 3025/2023",
+        "dataApresentacao": "2026-04-22T15:59"
+      },
+      {
+        "id": 2617663,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617663",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 33,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 3025/2023",
+        "dataApresentacao": "2026-04-22T15:59"
+      },
+      {
+        "id": 2617919,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617919",
+        "siglaTipo": "PEP",
+        "codTipo": 442,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer às Emendas de Plenário proferido pelo Relator, Dep. Marx Beltrão (PP-AL) pela: • Comissão de Minas e Energia, que conclui pela aprovação das Emendas de Plenário nºs 5 e 10, na forma da Subemenda Substitutiva adotada, e pela rejeição das demais Emendas de Plenário. • Comissão de Finanças e Tributação, que conclui pela não implicação orçamentária e financeira das Emendas de Plenário nºs 1 a 16; e, no mérito, pela aprovação das Emendas de Plenário nºs 5 e 10, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Minas e Energia, e pela rejeição das demais Emendas de Plenário. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa; e, no mérito, pela aprovação das Emendas de Plenário nºs 5 e 10, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Minas e Energia, e pela rejeição das demais Emendas de Plenário.",
+        "dataApresentacao": "2026-04-22T13:55"
+      },
+      {
+        "id": 2617896,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617896",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pelo Relator, Dep. Marx Beltrão (PP-AL) pela: • Comissão de Minas e Energia, que conclui pela aprovação do Projeto de Lei nº 3.025, de 2023, na forma do Substitutivo adotado. • Comissão de Finanças e Tributação, que conclui pela não implicação financeira ou orçamentária do Projeto em receitas ou despesas públicas da União e pela compatibilidade e adequação financeira e orçamentária do Substitutivo adotado pelo relator da Comissão de Minas e Energia; e, no mérito, pela aprovação da matéria, na forma do Substitutivo adotado pelo relator da Comissão de Minas e Energia. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica; e, no mérito, pela aprovação da matéria, na forma do Substitutivo adotado pelo relator da Comissão de Minas e Energia",
+        "dataApresentacao": "2026-04-22T13:55"
+      },
+      {
+        "id": 2620182,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2620182",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PL 3025/2023",
+        "dataApresentacao": "2026-04-22T00:00"
+      },
+      {
+        "id": 2617060,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617060",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 32,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 3025/2023-Requerimento de Retirada de Matéria da Pauta - PL 3025/2023",
+        "dataApresentacao": "2026-04-16T10:30"
+      },
+      {
+        "id": 2617059,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617059",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 31,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 3025/2023",
+        "dataApresentacao": "2026-04-16T10:30"
+      },
+      {
+        "id": 2616968,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2616968",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 30,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 3025/2023",
+        "dataApresentacao": "2026-04-15T21:20"
+      },
+      {
+        "id": 2616967,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2616967",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 29,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 3025/2023",
+        "dataApresentacao": "2026-04-15T21:17"
+      },
+      {
+        "id": 2616965,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2616965",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 28,
+        "ano": 0,
+        "ementa": "Requerimento para Retirada de Tramitação de RPD/DTQ - PL 3025/2023",
+        "dataApresentacao": "2026-04-15T21:07"
+      },
+      {
+        "id": 2616960,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2616960",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Dispõe sobre normas de controle de origem, compra, venda e transporte de ouro no território nacional e altera a Lei nº 7.766, de 11 de maio de 1989.",
+        "dataApresentacao": "2026-04-15T20:31"
+      },
+      {
+        "id": 2616798,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2616798",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 27,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 3025/2023-Destaque de Emenda - PL 3025/2023",
+        "dataApresentacao": "2026-04-15T19:15"
+      },
+      {
+        "id": 2616796,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2616796",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 3025/2023",
+        "dataApresentacao": "2026-04-15T19:15"
+      },
+      {
+        "id": 2616795,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2616795",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 26,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 3025/2023-Destaque de Emenda - PL 3025/2023",
+        "dataApresentacao": "2026-04-15T19:12"
+      },
+      {
+        "id": 2616794,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2616794",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 3025/2023",
+        "dataApresentacao": "2026-04-15T19:12"
+      },
+      {
+        "id": 2616782,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2616782",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Dispõe sobre normas de controle de origem, compra, venda e transporte de ouro no território nacional e altera a Lei nº 7.766, de 11 de maio de 1989.",
+        "dataApresentacao": "2026-04-15T18:47"
+      },
+      {
+        "id": 2616781,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2616781",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Dispõe sobre normas de controle de origem, compra, venda, transporte e rastreabilidade de ouro no território nacional; e altera a Lei nº 7.766, de 11 de maio de 1989, a Medida Provisória nº 2.158-35, de 24 de agosto de 2001, a Lei nº 11.685, de 2 de junho de 2008, e a Lei nº 12.844, de 19 de julho de 2013.",
+        "dataApresentacao": "2026-04-15T18:42"
+      },
+      {
+        "id": 2616682,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2616682",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 25,
+        "ano": 0,
+        "ementa": "Requerimento para Retirada de Tramitação de RPD/DTQ - DTQ 3 => PL 3025/2023",
+        "dataApresentacao": "2026-04-15T16:14"
+      },
+      {
+        "id": 2616541,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2616541",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Dispõe sobre normas de controle de origem, compra, venda e transporte de ouro no território nacional e altera a Lei nº 7.766, de 11 de maio de 1989.",
+        "dataApresentacao": "2026-04-15T12:47"
+      },
+      {
+        "id": 2614695,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2614695",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 24,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 3025/2023",
+        "dataApresentacao": "2026-04-08T17:31"
+      },
+      {
+        "id": 2614623,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2614623",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 23,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 3025/2023-Destaque para Votação em Separado - PL 3025/2023",
+        "dataApresentacao": "2026-04-08T15:47"
+      },
+      {
+        "id": 2614622,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2614622",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 3025/2023",
+        "dataApresentacao": "2026-04-08T15:47"
+      },
+      {
+        "id": 2614621,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2614621",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 22,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 3025/2023-Destaque para Votação em Separado - PL 3025/2023",
+        "dataApresentacao": "2026-04-08T15:47"
+      },
+      {
+        "id": 2614620,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2614620",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 3025/2023",
+        "dataApresentacao": "2026-04-08T15:47"
+      },
+      {
+        "id": 2614619,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2614619",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 21,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 3025/2023-Destaque para Votação em Separado - PL 3025/2023",
+        "dataApresentacao": "2026-04-08T15:47"
+      },
+      {
+        "id": 2614618,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2614618",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 3025/2023",
+        "dataApresentacao": "2026-04-08T15:47"
+      },
+      {
+        "id": 2614600,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2614600",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Dispõe sobre normas de controle de origem, compra, venda e transporte de ouro no território nacional e altera a Lei nº 7.766, de 11 de maio de 1989.",
+        "dataApresentacao": "2026-04-08T15:25"
+      },
+      {
+        "id": 2614590,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2614590",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 20,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 3025/2023-Requerimento de Retirada de Matéria da Pauta - PL 3025/2023",
+        "dataApresentacao": "2026-04-08T14:59"
+      },
+      {
+        "id": 2614589,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2614589",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 19,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 3025/2023",
+        "dataApresentacao": "2026-04-08T14:59"
+      },
+      {
+        "id": 2614571,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2614571",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Dispõe sobre normas de controle de origem, compra, venda e transporte de ouro no território nacional e altera a Lei nº 7.766, de 11 de maio de 1989.",
+        "dataApresentacao": "2026-04-08T14:40"
+      },
+      {
+        "id": 2614566,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2614566",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 18,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 3025/2023-Destaque para Votação em Separado - PL 3025/2023",
+        "dataApresentacao": "2026-04-08T14:28"
+      },
+      {
+        "id": 2614565,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2614565",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 3025/2023",
+        "dataApresentacao": "2026-04-08T14:28"
+      },
+      {
+        "id": 2614480,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2614480",
+        "siglaTipo": "RPD",
+        "codTipo": 1043,
+        "numero": 17,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Votação - PL 3025/2023-Requerimento de Adiamento da Votação",
+        "dataApresentacao": "2026-04-08T13:28"
+      },
+      {
+        "id": 2614479,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2614479",
+        "siglaTipo": "RPD",
+        "codTipo": 467,
+        "numero": 16,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação",
+        "dataApresentacao": "2026-04-08T13:28"
+      },
+      {
+        "id": 2614478,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2614478",
+        "siglaTipo": "RPD",
+        "codTipo": 892,
+        "numero": 15,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Discussão - PL 3025/2023",
+        "dataApresentacao": "2026-04-08T13:28"
+      },
+      {
+        "id": 2614477,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2614477",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 14,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 3025/2023-Requerimento de Retirada de Matéria da Pauta - PL 3025/2023",
+        "dataApresentacao": "2026-04-08T13:28"
+      },
+      {
+        "id": 2614476,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2614476",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 13,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 3025/2023",
+        "dataApresentacao": "2026-04-08T13:28"
+      },
+      {
+        "id": 2614407,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2614407",
+        "siglaTipo": "RPD",
+        "codTipo": 1056,
+        "numero": 12,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Preferência - PL 3025/2023-Destaque de Preferência - PL 3025/2023",
+        "dataApresentacao": "2026-04-08T12:18"
+      },
+      {
+        "id": 2614406,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2614406",
+        "siglaTipo": "DTQ",
+        "codTipo": 1012,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Destaque de Preferência - PL 3025/2023",
+        "dataApresentacao": "2026-04-08T12:18"
+      },
+      {
+        "id": 2614397,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2614397",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 11,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 3025/2023-Destaque para Votação em Separado - PL 3025/2023",
+        "dataApresentacao": "2026-04-08T11:57"
+      },
+      {
+        "id": 2614396,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2614396",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 3025/2023",
+        "dataApresentacao": "2026-04-08T11:57"
+      },
+      {
+        "id": 2614029,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2614029",
+        "siglaTipo": "RPD",
+        "codTipo": 467,
+        "numero": 10,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação Matéria Urgente - PL 3025/2023",
+        "dataApresentacao": "2026-04-07T18:46"
+      },
+      {
+        "id": 2614027,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2614027",
+        "siglaTipo": "RPD",
+        "codTipo": 892,
+        "numero": 9,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - PL 3025/2023",
+        "dataApresentacao": "2026-04-07T18:43"
+      },
+      {
+        "id": 2614025,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2614025",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 3025/2023",
+        "dataApresentacao": "2026-04-07T18:39"
+      },
+      {
+        "id": 2613956,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2613956",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal - PL 3025/2023",
+        "dataApresentacao": "2026-04-07T17:43"
+      },
+      {
+        "id": 2613955,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2613955",
+        "siglaTipo": "RPD",
+        "codTipo": 1043,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Votação Matéria Urgente - PL 3025/2023-Requerimento de Adiamento da Votação Matéria Urgente - PL 3025/2023",
+        "dataApresentacao": "2026-04-07T17:43"
+      },
+      {
+        "id": 2613954,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2613954",
+        "siglaTipo": "RPD",
+        "codTipo": 467,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação Matéria Urgente - PL 3025/2023",
+        "dataApresentacao": "2026-04-07T17:43"
+      },
+      {
+        "id": 2613953,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2613953",
+        "siglaTipo": "RPD",
+        "codTipo": 1041,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão Matéria Urgente - PL 3025/2023-Requerimento de Adiamento da Discussão Matéria Urgente - PL 3025/2023",
+        "dataApresentacao": "2026-04-07T17:43"
+      },
+      {
+        "id": 2613952,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2613952",
+        "siglaTipo": "RPD",
+        "codTipo": 892,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - PL 3025/2023",
+        "dataApresentacao": "2026-04-07T17:43"
+      },
+      {
+        "id": 2613951,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2613951",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 3025/2023-Requerimento de Retirada de Matéria da Pauta - PL 3025/2023",
+        "dataApresentacao": "2026-04-07T17:43"
+      },
+      {
+        "id": 2613950,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2613950",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 3025/2023",
+        "dataApresentacao": "2026-04-07T17:43"
+      },
+      {
+        "id": 2593379,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2593379",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Dispõe sobre normas de controle de origem, compra, venda e transporte de ouro no território nacional e altera a Lei nº 7.766, de 11 de maio de 1989.",
+        "dataApresentacao": "2025-12-08T11:14"
+      },
+      {
+        "id": 2585471,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2585471",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Dispõe sobre normas de controle de origem, compra, venda e transporte de ouro no território nacional e altera a Lei nº 7.766, de 11 de maio de 1989.",
+        "dataApresentacao": "2025-11-18T11:22"
+      },
+      {
+        "id": 2416132,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2416132",
+        "siglaTipo": "REQ",
+        "codTipo": 304,
+        "numero": 4449,
+        "ano": 2023,
+        "ementa": "Requer o apensamento do Projeto de Lei nº 3025, de 2023 ao Projeto de Lei nº 936, de 2023, por tratarem de matérias correlatas.",
+        "dataApresentacao": "2023-12-21T12:41"
+      },
+      {
+        "id": 2411880,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2411880",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Dispõe sobre normas de controle de origem,\ncompra, venda e transporte de ouro no território\nnacional e altera a Lei nº 7.766, de 11 de maio de\n1989.",
+        "dataApresentacao": "2023-12-09T17:44"
+      },
+      {
+        "id": 2409511,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2409511",
+        "siglaTipo": "REQ",
+        "codTipo": 304,
+        "numero": 4187,
+        "ano": 2023,
+        "ementa": "Requer o apensamento do Projeto de Lei nº 3.025, de 2023 ao Projeto de Lei nº 1.572, de 2023, por tratarem de matérias correlatas.",
+        "dataApresentacao": "2023-12-05T15:06"
+      },
+      {
+        "id": 2371768,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2371768",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 2122,
+        "ano": 2023,
+        "ementa": "Dispõe sobre normas de controle de origem, compra, venda e transporte de ouro no território nacional e altera a Lei nº 7.766, de 11 de maio de 1989.",
+        "dataApresentacao": "2023-06-28T15:49"
+      },
+      {
+        "id": 2368722,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2368722",
+        "siglaTipo": "MSC",
+        "codTipo": 134,
+        "numero": 267,
+        "ano": 2023,
+        "ementa": "Nos termos do art. 61 da Constituição, submete à deliberação do Congresso Nacional o texto do projeto de lei que \"Dispõe sobre normas de controle de origem, compra, venda e transporte de ouro no território nacional e altera a Lei nº 7.766, de 11 de maio de 1989 \".",
+        "dataApresentacao": "2023-06-13T17:23"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

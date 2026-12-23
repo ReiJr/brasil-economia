@@ -1,0 +1,182 @@
+{
+  "resumo": {
+    "id": "2416877-89",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2416877-89",
+    "data": "2026-08-12",
+    "dataHoraRegistro": "2026-08-12T18:28:29",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82876",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 25, de 2024, adotado pelo relator da Comissão de Constituição e Justiça e de Cidadania.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2416877,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2416877",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 25,
+        "ano": 2024,
+        "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 - Código de Trânsito Brasileiro, para estabelecer a cassação do Documento de Habilitação do infrator que abandonar animal na rua, e dá outras providências.",
+        "dataApresentacao": "2024-02-05T09:02"
+      }
+    ],
+    "id": "2416877-89",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2416877-89",
+    "data": "2026-08-12",
+    "dataHoraRegistro": "2026-08-12T18:28:29",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82876",
+    "idEvento": 82876,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 25, de 2024, adotado pelo relator da Comissão de Constituição e Justiça e de Cidadania.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-08-12T18:28:15",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-08-12T18:27:40",
+      "descricao": "Leitura realizada em Plenário pelo Dep. Luiz Lima (NOVO-RJ) do parecer do Relator à Emenda de Plenário, pela:\r\n• Comissão de Meio Ambiente e Desenvolvimento Sustentável, que conclui pela rejeição da Emenda de Plenário.\r\n• Comissão de Viação e Transportes, que conclui pela rejeição da Emenda de Plenário.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa da Emenda de Plenário.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643304"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2643298,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643298",
+        "siglaTipo": "SBT",
+        "codTipo": 255,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "",
+        "dataApresentacao": "2026-08-12T18:20"
+      },
+      {
+        "id": 2643148,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643148",
+        "siglaTipo": "PRLE",
+        "codTipo": 1001,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 - Código de Trânsito Brasileiro, para estabelecer a cassação do Documento de Habilitação do infrator que abandonar animal na rua, e dá outras providências.",
+        "dataApresentacao": "2026-08-12T15:55"
+      },
+      {
+        "id": 2643294,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643294",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Leitura realizada em Plenário pelo Dep. Luiz Lima (NOVO-RJ) do parecer do Relator pela: • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 25, de 2024; dos Projetos de Lei nº 236, de 2024, nº 257, de 2024, nº 951, de 2024, e nº 5.384, de 2025, apensados; do Substitutivo da Comissão de Meio Ambiente e Desenvolvimento Sustentável; e do Substitutivo da Comissão de Viação e Transportes; e, no mérito, pela aprovação da matéria, na forma do Substitutivo adotado.",
+        "dataApresentacao": "2026-08-12T13:00"
+      },
+      {
+        "id": 2643304,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643304",
+        "siglaTipo": "PEP",
+        "codTipo": 442,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Leitura realizada em Plenário pelo Dep. Luiz Lima (NOVO-RJ) do parecer do Relator à Emenda de Plenário, pela: • Comissão de Meio Ambiente e Desenvolvimento Sustentável, que conclui pela rejeição da Emenda de Plenário. • Comissão de Viação e Transportes, que conclui pela rejeição da Emenda de Plenário. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa da Emenda de Plenário.",
+        "dataApresentacao": "2026-08-12T13:00"
+      },
+      {
+        "id": 2646397,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2646397",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PL 25/2024",
+        "dataApresentacao": "2026-08-12T00:00"
+      },
+      {
+        "id": 2636216,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2636216",
+        "siglaTipo": "REQ",
+        "codTipo": 313,
+        "numero": 3679,
+        "ano": 2026,
+        "ementa": "Requer a inclusão de coautoria no PL nº 257/2024.",
+        "dataApresentacao": "2026-07-01T14:53"
+      },
+      {
+        "id": 2635570,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2635570",
+        "siglaTipo": "REQ",
+        "codTipo": 313,
+        "numero": 3659,
+        "ano": 2026,
+        "ementa": "Requer a inclusão de coautoria no Projeto de Lei nº 25, de 2024.",
+        "dataApresentacao": "2026-06-30T15:21"
+      },
+      {
+        "id": 2620759,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2620759",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro) e a Lei nº 9.537, de 11 de dezembro de 1997, para tornar infração de trânsito e infração à segurança do tráfego aquaviário a conduta de abandono de animais mediante utilização de veículo ou embarcação.",
+        "dataApresentacao": "2026-05-04T11:30"
+      },
+      {
+        "id": 2615735,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2615735",
+        "siglaTipo": "REQ",
+        "codTipo": 304,
+        "numero": 2058,
+        "ano": 2026,
+        "ementa": "Requer a apensação de proposições que tratam de alterações na Lei nº 9.503, de 23 de setembro de 1997, Código de Trânsito Brasileiro, ao PL nº 8.085/2014, por versarem sobre matérias correlatas.",
+        "dataApresentacao": "2026-04-14T11:37"
+      },
+      {
+        "id": 2614026,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2614026",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), e a Lei nº 9.605, de 12 de fevereiro de 1998 (Lei de Crimes Ambientais) para tornar infração de trânsito a conduta de abandono de animais utilizando veículo e para tipificar as condutas de abandono e de abandono material de animal doméstico ou domesticado.",
+        "dataApresentacao": "2026-04-07T18:42"
+      },
+      {
+        "id": 2566469,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2566469",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 4019,
+        "ano": 2025,
+        "ementa": "Requer nos termos do art. 155 do Regimento Interno da Câmara dos Deputados, urgência para apreciação imediata do Projeto de Lei nº 25, de 2024, que altera a Lei nº 9.503, de 23 de setembro de 1997 - Código de Trânsito.",
+        "dataApresentacao": "2025-10-01T15:23"
+      },
+      {
+        "id": 2423197,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2423197",
+        "siglaTipo": "REQ",
+        "codTipo": 313,
+        "numero": 824,
+        "ano": 2024,
+        "ementa": "Requer, nos termos regimentais, com anuência do autor, a coautoria ao Projeto de Lei nº 25/2024.",
+        "dataApresentacao": "2024-03-25T11:39"
+      },
+      {
+        "id": 2417798,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2417798",
+        "siglaTipo": "REQ",
+        "codTipo": 313,
+        "numero": 233,
+        "ano": 2024,
+        "ementa": "Requer a coautoria do Projeto de Lei nº 25, de 2024.",
+        "dataApresentacao": "2024-02-08T18:15"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

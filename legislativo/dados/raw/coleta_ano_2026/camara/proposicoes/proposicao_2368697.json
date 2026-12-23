@@ -1,0 +1,44 @@
+{
+  "proposicao": {
+    "id": 2368697,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2368697",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 3025,
+    "ano": 2023,
+    "ementa": "Dispõe sobre normas de controle de origem, compra, venda e transporte de ouro no território nacional e altera a Lei nº 7.766, de 11 de maio de 1989.",
+    "dataApresentacao": "2023-06-13T16:02",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "statusProposicao": {
+      "dataHora": "2026-04-30T00:00",
+      "sequencia": 82,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/178843",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Expedição de Documento",
+      "codTipoTramitacao": "190",
+      "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
+      "codSituacao": 926,
+      "despacho": "Remessa ao Senado Federal por meio do Of. nº 92/2026/SGM-P.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3118178",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2368697/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Norma geral, controle, procedência, compra, venda, transporte, ouro. _ Regime de autorização, garimpagem, ouro, consideração, ativo financeiro, instrumento cambial, primeira venda, exclusividade, instituição financeira, integrante, Sistema Financeiro Nacional (SFN). _Utilização, nota fiscal eletrônica, obrigatoriedade, operação, ouro. _Transporte, custódia, ouro, acompanhamento, Guia de transporte e custódia de ouro, procedimento. _Comprovação, regularidade, posse, transporte, ouro. _Instituição financeira, integrante, Sistema Financeiro Nacional (SFN), manutenção, estrutura organizacional, gerenciamento de risco. _Impedimento, exercício, controle societário, ocupação, cargo administrativo, instituição, integrante, Sistema Financeiro Nacional (SFN), pessoa, atividade, primeira aquisição, ouro, procedência, garimpagem. _Alteração, Lei Federal, ouro, extração, Regime de autorização, garimpagem, consideração, ativo financeiro, comprovação, nota fiscal eletrônica, Guia de transporte e custódia de ouro. _Revogação, dispositivo legal, Lei Federal, Sociedade cooperativa, associação, garimpeiro, autorização, Banco Central do Brasil (BCB), operação, ouro. _Revogação, dispositivo legal, Lei Federal, Transporte, ouro, ativo financeiro, acompanhamento, nota fiscal. _Revogação, dispositivo legal, Estatuto do Garimpeiro, garantia, garimpeiro, venda direta, produtos. _Revogação, dispositivo legal, Lei da Boa-fé, autorização, compra, venda, transporte, ouro, região geográfica, garimpo.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2286678",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Economia",
+    "Energia, Recursos Hídricos e Minerais"
+  ]
+}

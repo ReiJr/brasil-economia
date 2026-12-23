@@ -1,0 +1,46 @@
+{
+  "proposicao": {
+    "id": 2643842,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643842",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 5086,
+    "ano": 2026,
+    "ementa": "Dispõe sobre o regime jurídico específico das associações civis sem fins lucrativos de utilidade pública que instituam sistemas de beneficência e assistência mútua de interesse social.",
+    "dataApresentacao": "2026-08-14T14:44",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "statusProposicao": {
+      "dataHora": "2026-12-21T10:00",
+      "sequencia": 40,
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/123086",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Encaminhamento (Plenário)",
+      "codTipoTramitacao": "1243",
+      "descricaoSituacao": "Aguardando Envio ao Senado Federal",
+      "codSituacao": 1293,
+      "despacho": "A matéria vai ao Senado Federal (PL 5.086-A/2026).",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220922",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643842/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": null,
+    "keywords": "Regime jurídico; Associação civil; Entidade sem fins lucrativos; Vínculo associativo; requisito; Estatuto; Categoria profissional; Associação de classe profissional; Associado; Pessoa física; Dependente; Custeio; exclusividade; Contribuição associativa; Benefício assistencial; Assistência à saúde; acessório; descaracterização; Plano de saúde",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3172575",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Direito Civil e Processual Civil",
+    "Previdência e Assistência Social",
+    "Saúde",
+    "Trabalho e Emprego"
+  ]
+}

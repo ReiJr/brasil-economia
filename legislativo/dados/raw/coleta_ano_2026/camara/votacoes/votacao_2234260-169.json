@@ -1,0 +1,2172 @@
+{
+  "resumo": {
+    "id": "2234260-169",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2234260-169",
+    "data": "2026-04-22",
+    "dataHoraRegistro": "2026-04-22T22:40:53",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81726",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovada a Emenda de Redação nº 1.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2234260,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2234260",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 6461,
+        "ano": 2019,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2019-12-16T20:14"
+      }
+    ],
+    "id": "2234260-169",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2234260-169",
+    "data": "2026-04-22",
+    "dataHoraRegistro": "2026-04-22T22:40:53",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81726",
+    "idEvento": 81726,
+    "descricao": "Aprovada a Emenda de Redação nº 1.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação da Emenda de Redação nº 1.",
+    "dataHoraUltimaAberturaVotacao": "2026-04-22T22:40:39",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-04-22T22:21:38",
+      "descricao": "Parecer às Emendas de Plenário proferido pela Relatora, Dep. Flávia Morais (PDT-GO) pela:\r\n• Comissão Especial, que conclui pela não implicação sobre as despesas ou receitas públicas, constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário com apoiamento regimental; e, no mérito, pela aprovação da Emenda número 29 (vinte e nove), com a Subemenda Substitutiva adotada, e pela rejeição das demais Emendas de Plenário com apoiamento regimental.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617940"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2617941,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617941",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 144,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 6461/2019",
+        "dataApresentacao": "2026-04-22T22:23"
+      },
+      {
+        "id": 2617938,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617938",
+        "siglaTipo": "ERD",
+        "codTipo": 872,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Dê-se ao art. 429 da Subemenda Substitutiva oferecida ao Projeto de Lei nº 6.461, de 2019, a seguinte redação.",
+        "dataApresentacao": "2026-04-22T22:11"
+      },
+      {
+        "id": 2617936,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617936",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 143,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2026-04-22T21:55"
+      },
+      {
+        "id": 2617935,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617935",
+        "siglaTipo": "RPD",
+        "codTipo": 336,
+        "numero": 142,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação - PL 6461/2019",
+        "dataApresentacao": "2026-04-22T21:55"
+      },
+      {
+        "id": 2617934,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617934",
+        "siglaTipo": "RPD",
+        "codTipo": 1042,
+        "numero": 141,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Votação - PL 6461/2019-Requerimento de Adiamento da Votação - PL 6461/2019",
+        "dataApresentacao": "2026-04-22T21:55"
+      },
+      {
+        "id": 2617933,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617933",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 140,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2026-04-22T21:55"
+      },
+      {
+        "id": 2617873,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617873",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 139,
+        "ano": 0,
+        "ementa": "Requerimento para Retirada de Tramitação de RPD/DTQ - PL 6461/2019",
+        "dataApresentacao": "2026-04-22T19:51"
+      },
+      {
+        "id": 2617871,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617871",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 138,
+        "ano": 0,
+        "ementa": "Requerimento para Retirada de Tramitação de RPD/DTQ - PL 6461/2019",
+        "dataApresentacao": "2026-04-22T19:49"
+      },
+      {
+        "id": 2617865,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617865",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 137,
+        "ano": 0,
+        "ementa": "Requerimento para Retirada de Tramitação de RPD/DTQ - PL 6461/2019",
+        "dataApresentacao": "2026-04-22T19:38"
+      },
+      {
+        "id": 2617855,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617855",
+        "siglaTipo": "RPD",
+        "codTipo": 1052,
+        "numero": 136,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 6461/2019",
+        "dataApresentacao": "2026-04-22T19:28"
+      },
+      {
+        "id": 2617817,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617817",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 135,
+        "ano": 0,
+        "ementa": "Requerimento para Retirada de Tramitação de RPD/DTQ - PL 6461/2019",
+        "dataApresentacao": "2026-04-22T19:11"
+      },
+      {
+        "id": 2617728,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617728",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 134,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2026-04-22T17:33"
+      },
+      {
+        "id": 2617726,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617726",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 133,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2026-04-22T17:33"
+      },
+      {
+        "id": 2617662,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617662",
+        "siglaTipo": "RPD",
+        "codTipo": 1041,
+        "numero": 132,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão Matéria Urgente - PL 6461/2019-Requerimento de Adiamento da Discussão Matéria Urgente - PL 6461/2019",
+        "dataApresentacao": "2026-04-22T15:58"
+      },
+      {
+        "id": 2617661,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617661",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 131,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2026-04-22T15:58"
+      },
+      {
+        "id": 2617659,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617659",
+        "siglaTipo": "RPD",
+        "codTipo": 892,
+        "numero": 130,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - PL 6461/2019",
+        "dataApresentacao": "2026-04-22T15:58"
+      },
+      {
+        "id": 2617658,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617658",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 129,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2026-04-22T15:58"
+      },
+      {
+        "id": 2617940,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617940",
+        "siglaTipo": "PEP",
+        "codTipo": 442,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Parecer às Emendas de Plenário proferido pela Relatora, Dep. Flávia Morais (PDT-GO) pela: • Comissão Especial, que conclui pela não implicação sobre as despesas ou receitas públicas, constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário com apoiamento regimental; e, no mérito, pela aprovação da Emenda número 29 (vinte e nove), com a Subemenda Substitutiva adotada, e pela rejeição das demais Emendas de Plenário com apoiamento regimental.",
+        "dataApresentacao": "2026-04-22T13:55"
+      },
+      {
+        "id": 2623039,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2623039",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PL 6461/2019",
+        "dataApresentacao": "2026-04-22T00:00"
+      },
+      {
+        "id": 2617058,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617058",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 128,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2026-04-16T10:30"
+      },
+      {
+        "id": 2617057,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617057",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 127,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2026-04-16T10:30"
+      },
+      {
+        "id": 2617009,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617009",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 126,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2026-04-16T08:45"
+      },
+      {
+        "id": 2617007,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617007",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 125,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2026-04-16T08:45"
+      },
+      {
+        "id": 2616822,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2616822",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 124,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal - PL 6461/2019",
+        "dataApresentacao": "2026-04-15T19:33"
+      },
+      {
+        "id": 2616808,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2616808",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 118,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2026-04-15T19:30"
+      },
+      {
+        "id": 2616809,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2616809",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 119,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2026-04-15T19:30"
+      },
+      {
+        "id": 2616810,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2616810",
+        "siglaTipo": "RPD",
+        "codTipo": 329,
+        "numero": 120,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Discussão - PL 6461/2019",
+        "dataApresentacao": "2026-04-15T19:30"
+      },
+      {
+        "id": 2616812,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2616812",
+        "siglaTipo": "RPD",
+        "codTipo": 336,
+        "numero": 121,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação - PL 6461/2019",
+        "dataApresentacao": "2026-04-15T19:30"
+      },
+      {
+        "id": 2616813,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2616813",
+        "siglaTipo": "RPD",
+        "codTipo": 1040,
+        "numero": 122,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão - PL 6461/2019-Requerimento de Adiamento da Discussão - PL 6461/2019",
+        "dataApresentacao": "2026-04-15T19:30"
+      },
+      {
+        "id": 2616814,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2616814",
+        "siglaTipo": "RPD",
+        "codTipo": 1042,
+        "numero": 123,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Votação - PL 6461/2019-Requerimento de Adiamento da Votação - PL 6461/2019",
+        "dataApresentacao": "2026-04-15T19:30"
+      },
+      {
+        "id": 2616793,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2616793",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 117,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal - PL 6461/2019",
+        "dataApresentacao": "2026-04-15T19:10"
+      },
+      {
+        "id": 2616792,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2616792",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 116,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2026-04-15T19:10"
+      },
+      {
+        "id": 2616791,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2616791",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 115,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2026-04-15T19:10"
+      },
+      {
+        "id": 2616790,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2616790",
+        "siglaTipo": "RPD",
+        "codTipo": 1043,
+        "numero": 114,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Votação Matéria Urgente - PL 6461/2019-Requerimento de Adiamento da Votação Matéria Urgente - PL 6461/2019",
+        "dataApresentacao": "2026-04-15T19:10"
+      },
+      {
+        "id": 2616789,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2616789",
+        "siglaTipo": "RPD",
+        "codTipo": 467,
+        "numero": 113,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação Matéria Urgente - PL 6461/2019",
+        "dataApresentacao": "2026-04-15T19:10"
+      },
+      {
+        "id": 2616788,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2616788",
+        "siglaTipo": "RPD",
+        "codTipo": 1041,
+        "numero": 112,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão Matéria Urgente - PL 6461/2019-Requerimento de Adiamento da Discussão Matéria Urgente - PL 6461/2019",
+        "dataApresentacao": "2026-04-15T19:10"
+      },
+      {
+        "id": 2616787,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2616787",
+        "siglaTipo": "RPD",
+        "codTipo": 892,
+        "numero": 111,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - PL 6461/2019",
+        "dataApresentacao": "2026-04-15T19:10"
+      },
+      {
+        "id": 2582057,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2582057",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 110,
+        "ano": 0,
+        "ementa": "Requerimento para Retirada de Tramitação de RPD/DTQ - DTQ 10 => PL 6461/2019",
+        "dataApresentacao": "2025-11-05T15:29"
+      },
+      {
+        "id": 2580225,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2580225",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 109,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-11-03T18:56"
+      },
+      {
+        "id": 2580224,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2580224",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 108,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-11-03T18:56"
+      },
+      {
+        "id": 2579025,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2579025",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 107,
+        "ano": 0,
+        "ementa": "Requerimento para Retirada de Tramitação de RPD/DTQ - PL 6461/2019",
+        "dataApresentacao": "2025-10-29T19:18"
+      },
+      {
+        "id": 2579007,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2579007",
+        "siglaTipo": "RPD",
+        "codTipo": 1052,
+        "numero": 106,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 6461/2019",
+        "dataApresentacao": "2025-10-29T18:42"
+      },
+      {
+        "id": 2578680,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2578680",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 105,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 6461/2019-Destaque de Emenda - PL 6461/2019",
+        "dataApresentacao": "2025-10-29T11:55"
+      },
+      {
+        "id": 2578678,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2578678",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 18,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 6461/2019",
+        "dataApresentacao": "2025-10-29T11:55"
+      },
+      {
+        "id": 2578631,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2578631",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 104,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-10-29T10:51"
+      },
+      {
+        "id": 2578630,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2578630",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 103,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-10-29T10:51"
+      },
+      {
+        "id": 2578207,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2578207",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 102,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 6461/2019",
+        "dataApresentacao": "2025-10-28T17:11"
+      },
+      {
+        "id": 2578082,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2578082",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 101,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-10-28T16:00"
+      },
+      {
+        "id": 2578081,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2578081",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 100,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-10-28T16:00"
+      },
+      {
+        "id": 2577765,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2577765",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 99,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 6461/2019",
+        "dataApresentacao": "2025-10-28T13:16"
+      },
+      {
+        "id": 2577524,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2577524",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 98,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-10-28T10:46"
+      },
+      {
+        "id": 2577522,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2577522",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 97,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-10-28T10:46"
+      },
+      {
+        "id": 2577401,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2577401",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 95,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-10-28T10:18"
+      },
+      {
+        "id": 2577403,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2577403",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 96,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-10-28T10:18"
+      },
+      {
+        "id": 2576831,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2576831",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 94,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal - PL 6461/2019",
+        "dataApresentacao": "2025-10-27T18:01"
+      },
+      {
+        "id": 2576830,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2576830",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 93,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-10-27T18:01"
+      },
+      {
+        "id": 2576829,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2576829",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 92,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-10-27T18:01"
+      },
+      {
+        "id": 2576828,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2576828",
+        "siglaTipo": "RPD",
+        "codTipo": 1043,
+        "numero": 91,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Votação Matéria Urgente - PL 6461/2019-Requerimento de Adiamento da Votação Matéria Urgente - PL 6461/2019",
+        "dataApresentacao": "2025-10-27T18:01"
+      },
+      {
+        "id": 2576827,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2576827",
+        "siglaTipo": "RPD",
+        "codTipo": 467,
+        "numero": 90,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação Matéria Urgente - PL 6461/2019",
+        "dataApresentacao": "2025-10-27T18:01"
+      },
+      {
+        "id": 2576826,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2576826",
+        "siglaTipo": "RPD",
+        "codTipo": 1041,
+        "numero": 89,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão Matéria Urgente - PL 6461/2019-Requerimento de Adiamento da Discussão Matéria Urgente - PL 6461/2019",
+        "dataApresentacao": "2025-10-27T18:01"
+      },
+      {
+        "id": 2576822,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2576822",
+        "siglaTipo": "RPD",
+        "codTipo": 892,
+        "numero": 88,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - PL 6461/2019",
+        "dataApresentacao": "2025-10-27T18:01"
+      },
+      {
+        "id": 2576716,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2576716",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 87,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-10-27T17:04"
+      },
+      {
+        "id": 2576714,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2576714",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 86,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-10-27T17:04"
+      },
+      {
+        "id": 2576691,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2576691",
+        "siglaTipo": "PRLE",
+        "codTipo": 1001,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-10-27T16:52"
+      },
+      {
+        "id": 2573923,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2573923",
+        "siglaTipo": "REQ",
+        "codTipo": 304,
+        "numero": 4345,
+        "ano": 2025,
+        "ementa": "Requer o apensamento do Projeto de Lei nº 1.032, de 2024, ao Projeto de Lei nº 6.461, de 2019.",
+        "dataApresentacao": "2025-10-21T16:03"
+      },
+      {
+        "id": 2556934,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2556934",
+        "siglaTipo": "REQ",
+        "codTipo": 304,
+        "numero": 3701,
+        "ano": 2025,
+        "ementa": "Nos termos do que dispõe o art. 142 do Regimento Interno da Câmara dos Deputados, requeiro a Vossa Excelência a apensação do Projeto de Lei nº 1.032/2024, ao Projeto de Lei nº 6461/2019, por\ntratarem de matérias correlatas, nos termos regimentais.",
+        "dataApresentacao": "2025-09-03T15:35"
+      },
+      {
+        "id": 2549732,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549732",
+        "siglaTipo": "SBT",
+        "codTipo": 255,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "",
+        "dataApresentacao": "2025-08-19T23:18"
+      },
+      {
+        "id": 2549719,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549719",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 30,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-08-19T21:14"
+      },
+      {
+        "id": 2549713,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549713",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-08-19T20:54"
+      },
+      {
+        "id": 2549695,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549695",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 85,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 6461/2019",
+        "dataApresentacao": "2025-08-19T20:02"
+      },
+      {
+        "id": 2549673,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549673",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 84,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 6461/2019-Destaque de Emenda",
+        "dataApresentacao": "2025-08-19T19:19"
+      },
+      {
+        "id": 2549672,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549672",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 17,
+        "ano": 0,
+        "ementa": "Destaque de Emenda",
+        "dataApresentacao": "2025-08-19T19:19"
+      },
+      {
+        "id": 2549671,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549671",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 83,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 6461/2019",
+        "dataApresentacao": "2025-08-19T19:19"
+      },
+      {
+        "id": 2549669,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549669",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 29,
+        "ano": 0,
+        "ementa": "O art. 3º do Substitutivo apresentado no parecer de Plenário ao Projeto de Lei nº 6.461, de 2019, que insere o art. 430-A da Consolidação das Leis do Trabalho, passa a vigorar com a seguinte redação:",
+        "dataApresentacao": "2025-08-19T19:06"
+      },
+      {
+        "id": 2549662,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549662",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 28,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-08-19T18:55"
+      },
+      {
+        "id": 2549621,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549621",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 82,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 6461/2019-Destaque de Emenda - PL 6461/2019",
+        "dataApresentacao": "2025-08-19T18:08"
+      },
+      {
+        "id": 2549620,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549620",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 16,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 6461/2019",
+        "dataApresentacao": "2025-08-19T18:08"
+      },
+      {
+        "id": 2549601,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549601",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 27,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-08-19T17:54"
+      },
+      {
+        "id": 2549598,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549598",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 80,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 6461/2019",
+        "dataApresentacao": "2025-08-19T17:51"
+      },
+      {
+        "id": 2549605,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549605",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 15,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 6461/2019",
+        "dataApresentacao": "2025-08-19T17:51"
+      },
+      {
+        "id": 2549607,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549607",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 81,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 6461/2019-Destaque de Emenda - PL 6461/2019",
+        "dataApresentacao": "2025-08-19T17:51"
+      },
+      {
+        "id": 2549599,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549599",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-08-19T17:50"
+      },
+      {
+        "id": 2549596,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549596",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 79,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 6461/2019",
+        "dataApresentacao": "2025-08-19T17:49"
+      },
+      {
+        "id": 2549579,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549579",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 78,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-08-19T17:32"
+      },
+      {
+        "id": 2549578,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549578",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 77,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-08-19T17:32"
+      },
+      {
+        "id": 2549573,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549573",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 26,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-08-19T17:27"
+      },
+      {
+        "id": 2549452,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549452",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 25,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-08-19T15:15"
+      },
+      {
+        "id": 2549438,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549438",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 24,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-08-19T15:08"
+      },
+      {
+        "id": 2549407,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549407",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 23,
+        "ano": 0,
+        "ementa": "EMENDA DE PLENÁRIO AO PROJETO DE LEI Nº 6461/2019\n\nInstitui o Estatuto do Aprendiz e dá outras providências.\n\nEMENDA",
+        "dataApresentacao": "2025-08-19T14:44"
+      },
+      {
+        "id": 2549406,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549406",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 22,
+        "ano": 0,
+        "ementa": "EMENDA DE PLENÁRIO AO PROJETO DE LEI Nº 6461/2019\n\nInstitui o Estatuto do Aprendiz e dá outras providências.\n\nEMENDA ADITIVA",
+        "dataApresentacao": "2025-08-19T14:44"
+      },
+      {
+        "id": 2549731,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2549731",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pela Relatora, Dep. Flávia Morais (PDT-GO) pela: • Comissão Especial, que conclui pela inadequação orçamentária e financeira do PL nº 3.096/2022, e da emenda nº 89 ao PL nº 6.461/2019, em face da inobservância do art. 17 da LRF e do art. 113 do ADCT; pela não implicação orçamentária e financeira do Projeto de Lei nº 6.461/2019, do Substitutivo apresentado, dos PLs nºs 2.167/2021, 3.464/2021, 3.848/2021 e 3.004/2022 e das Emendas ao PL 6.461/2019 nºs 1 a 88 e nºs 90 a 104; pela inconstitucionalidade, injuridicidade e má técnica legislativa do PL 2.167/2021, do PL 3.848/2021, do PL 3.004/2022 e do PL 3.096/2021; e pela constitucionalidade, juridicidade e boa técnica legislativa do PL nº 6.461/2019 e do PL nº 3.464/2021, de todas as Emendas apresentadas e do Substitutivo apresentado; e, no mérito, pela aprovação, na forma do Substitutivo apresentado, do Projeto de Lei nº 6.461/2019, do Projeto de Lei apensado nº 3.464/2021 e das Emendas nºs 3 a 8, 10 a 12, 14 a 20, 22, 23, 25, 27 a 48, 50, 53, 55, 57 a 70, 72 a 88, 90 a 95, 98, 99 e 102 a 104, e pela rejeição dos demais apensados e das demais Emendas.",
+        "dataApresentacao": "2025-08-19T13:55"
+      },
+      {
+        "id": 2545231,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2545231",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 76,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 6461/2019-Destaque para Votação em Separado - PL 6461/2019",
+        "dataApresentacao": "2025-08-13T20:31"
+      },
+      {
+        "id": 2545230,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2545230",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 14,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 6461/2019",
+        "dataApresentacao": "2025-08-13T20:31"
+      },
+      {
+        "id": 2545217,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2545217",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 21,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-08-13T20:17"
+      },
+      {
+        "id": 2545204,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2545204",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 13,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 6461/2019",
+        "dataApresentacao": "2025-08-13T20:01"
+      },
+      {
+        "id": 2545187,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2545187",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 75,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 6461/2019-Destaque de Emenda - PL 6461/2019",
+        "dataApresentacao": "2025-08-13T19:42"
+      },
+      {
+        "id": 2545186,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2545186",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 12,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 6461/2019",
+        "dataApresentacao": "2025-08-13T19:42"
+      },
+      {
+        "id": 2545155,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2545155",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-08-13T19:14"
+      },
+      {
+        "id": 2545118,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2545118",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 20,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-08-13T18:43"
+      },
+      {
+        "id": 2545083,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2545083",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 19,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-08-13T18:15"
+      },
+      {
+        "id": 2545077,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2545077",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 74,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 6461/2019",
+        "dataApresentacao": "2025-08-13T18:01"
+      },
+      {
+        "id": 2545053,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2545053",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 18,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-08-13T17:25"
+      },
+      {
+        "id": 2545010,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2545010",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 17,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-08-13T16:01"
+      },
+      {
+        "id": 2545009,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2545009",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 16,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-08-13T16:01"
+      },
+      {
+        "id": 2545008,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2545008",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 73,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal - PL 6461/2019",
+        "dataApresentacao": "2025-08-13T15:56"
+      },
+      {
+        "id": 2544999,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2544999",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 72,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-08-13T15:54"
+      },
+      {
+        "id": 2544998,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2544998",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 71,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-08-13T15:54"
+      },
+      {
+        "id": 2544995,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2544995",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 15,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-08-13T15:52"
+      },
+      {
+        "id": 2544939,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2544939",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 14,
+        "ano": 0,
+        "ementa": "EMENDA DE PLENÁRIO \nPROJETO DE LEI Nº 6461/2019\n\nInstitui o Estatuto do Aprendiz e dá outras providências.\nEMENDA MODIFICATIVA",
+        "dataApresentacao": "2025-08-13T15:31"
+      },
+      {
+        "id": 2544938,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2544938",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 13,
+        "ano": 0,
+        "ementa": "EMENDA DE PLENÁRIO AO PROJETO DE LEI Nº 6461/2019\n\nInstitui o Estatuto do Aprendiz e dá outras providências.\n\nEMENDA ADITIVA\nAcrescente-se ao § 5º do art. 429 do substitutivo, inciso IV contendo a seguinte redação:",
+        "dataApresentacao": "2025-08-13T15:31"
+      },
+      {
+        "id": 2544889,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2544889",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 70,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-08-13T14:46"
+      },
+      {
+        "id": 2544887,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2544887",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 69,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-08-13T14:46"
+      },
+      {
+        "id": 2544639,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2544639",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 68,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-08-13T13:08"
+      },
+      {
+        "id": 2544637,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2544637",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 67,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-08-13T13:08"
+      },
+      {
+        "id": 2544427,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2544427",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 64,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-08-13T12:35"
+      },
+      {
+        "id": 2544429,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2544429",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 66,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal - PL 6461/2019",
+        "dataApresentacao": "2025-08-13T12:34"
+      },
+      {
+        "id": 2544428,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2544428",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 65,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-08-13T12:34"
+      },
+      {
+        "id": 2543088,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2543088",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 63,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 6461/2019-Destaque de Emenda - PL 6461/2019",
+        "dataApresentacao": "2025-08-12T18:13"
+      },
+      {
+        "id": 2543087,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2543087",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 11,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 6461/2019",
+        "dataApresentacao": "2025-08-12T18:13"
+      },
+      {
+        "id": 2543075,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2543075",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 62,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-08-12T17:45"
+      },
+      {
+        "id": 2543073,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2543073",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 61,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-08-12T17:45"
+      },
+      {
+        "id": 2543070,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2543070",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 60,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 6461/2019-Destaque de Emenda - PL 6461/2019",
+        "dataApresentacao": "2025-08-12T17:42"
+      },
+      {
+        "id": 2543069,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2543069",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 10,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 6461/2019",
+        "dataApresentacao": "2025-08-12T17:42"
+      },
+      {
+        "id": 2542966,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2542966",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 59,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-08-12T15:46"
+      },
+      {
+        "id": 2542965,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2542965",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 58,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-08-12T15:46"
+      },
+      {
+        "id": 2541272,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2541272",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 12,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-08-06T22:33"
+      },
+      {
+        "id": 2541218,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2541218",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 54,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-08-06T21:38"
+      },
+      {
+        "id": 2541219,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2541219",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 55,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-08-06T21:38"
+      },
+      {
+        "id": 2541269,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2541269",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 6461/2019",
+        "dataApresentacao": "2025-08-06T20:40"
+      },
+      {
+        "id": 2541271,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2541271",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 9,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 6461/2019",
+        "dataApresentacao": "2025-08-06T20:40"
+      },
+      {
+        "id": 2541273,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2541273",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 56,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 6461/2019-Destaque para Votação em Separado - PL 6461/2019",
+        "dataApresentacao": "2025-08-06T20:40"
+      },
+      {
+        "id": 2541274,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2541274",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 57,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 6461/2019-Destaque para Votação em Separado - PL 6461/2019",
+        "dataApresentacao": "2025-08-06T20:40"
+      },
+      {
+        "id": 2541167,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2541167",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 53,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 6461/2019",
+        "dataApresentacao": "2025-08-06T20:36"
+      },
+      {
+        "id": 2541166,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2541166",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 52,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-08-06T20:01"
+      },
+      {
+        "id": 2541165,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2541165",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 51,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-08-06T20:01"
+      },
+      {
+        "id": 2541270,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2541270",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 11,
+        "ano": 0,
+        "ementa": "Suprima-se do art. 3º do Projeto de Lei em epígrafe a alteração proposta ao inciso I do art. 430 da Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, a fim de que seja mantida a redação atual. Acrescente-se, ainda, ao mesmo artigo, os seguintes dispositivos:",
+        "dataApresentacao": "2025-08-06T20:00"
+      },
+      {
+        "id": 2541147,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2541147",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 50,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-08-06T19:35"
+      },
+      {
+        "id": 2541145,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2541145",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 49,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-08-06T19:35"
+      },
+      {
+        "id": 2539675,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2539675",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 48,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-08-05T13:50"
+      },
+      {
+        "id": 2539673,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2539673",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 47,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-08-05T13:50"
+      },
+      {
+        "id": 2539534,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2539534",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 46,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal - PL 6461/2019",
+        "dataApresentacao": "2025-08-05T13:46"
+      },
+      {
+        "id": 2539533,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2539533",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 45,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-08-05T13:46"
+      },
+      {
+        "id": 2539530,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2539530",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 44,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-08-05T13:46"
+      },
+      {
+        "id": 2537785,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537785",
+        "siglaTipo": "RPD",
+        "codTipo": 1041,
+        "numero": 43,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão Matéria Urgente - PL 6461/2019-Requerimento de Adiamento da Discussão Matéria Urgente - PL 6461/2019",
+        "dataApresentacao": "2025-07-16T20:58"
+      },
+      {
+        "id": 2537784,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537784",
+        "siglaTipo": "RPD",
+        "codTipo": 1043,
+        "numero": 42,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Votação Matéria Urgente - PL 6461/2019-Requerimento de Adiamento da Votação Matéria Urgente - PL 6461/2019",
+        "dataApresentacao": "2025-07-16T20:58"
+      },
+      {
+        "id": 2537783,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537783",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 41,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-07-16T20:58"
+      },
+      {
+        "id": 2537782,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537782",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 40,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal - PL 6461/2019",
+        "dataApresentacao": "2025-07-16T20:58"
+      },
+      {
+        "id": 2537781,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537781",
+        "siglaTipo": "RPD",
+        "codTipo": 467,
+        "numero": 39,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação Matéria Urgente - PL 6461/2019",
+        "dataApresentacao": "2025-07-16T20:58"
+      },
+      {
+        "id": 2537780,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537780",
+        "siglaTipo": "RPD",
+        "codTipo": 892,
+        "numero": 38,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - PL 6461/2019",
+        "dataApresentacao": "2025-07-16T20:58"
+      },
+      {
+        "id": 2537779,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537779",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 37,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-07-16T20:58"
+      },
+      {
+        "id": 2537762,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537762",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 10,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-07-16T20:49"
+      },
+      {
+        "id": 2537761,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537761",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 9,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-07-16T20:49"
+      },
+      {
+        "id": 2537701,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537701",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 36,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 6461/2019-Destaque de Emenda - PL 6461/2019",
+        "dataApresentacao": "2025-07-16T20:14"
+      },
+      {
+        "id": 2537699,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537699",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 6461/2019",
+        "dataApresentacao": "2025-07-16T20:14"
+      },
+      {
+        "id": 2537657,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537657",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 35,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 6461/2019-Destaque para Votação em Separado - PL 6461/2019",
+        "dataApresentacao": "2025-07-16T19:46"
+      },
+      {
+        "id": 2537656,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537656",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 6461/2019",
+        "dataApresentacao": "2025-07-16T19:46"
+      },
+      {
+        "id": 2537654,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537654",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-07-16T19:44"
+      },
+      {
+        "id": 2537650,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537650",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Dê-se ao inciso I do art. 430 da Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-lei nº 5.452, de 1º de maio de 1943, com redação dada pelo art. 3º do projeto de lei em epígrafe",
+        "dataApresentacao": "2025-07-16T19:37"
+      },
+      {
+        "id": 2537648,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537648",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 6461/2019",
+        "dataApresentacao": "2025-07-16T19:33"
+      },
+      {
+        "id": 2537649,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537649",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 34,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 6461/2019-Destaque para Votação em Separado - PL 6461/2019",
+        "dataApresentacao": "2025-07-16T19:33"
+      },
+      {
+        "id": 2537631,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537631",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 33,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 6461/2019-Destaque de Emenda - PL 6461/2019",
+        "dataApresentacao": "2025-07-16T18:45"
+      },
+      {
+        "id": 2537630,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537630",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 6461/2019",
+        "dataApresentacao": "2025-07-16T18:45"
+      },
+      {
+        "id": 2537629,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537629",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-07-16T18:38"
+      },
+      {
+        "id": 2537624,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537624",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-07-16T18:26"
+      },
+      {
+        "id": 2537588,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537588",
+        "siglaTipo": "RPD",
+        "codTipo": 899,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 6461/2019",
+        "dataApresentacao": "2025-07-16T17:42"
+      },
+      {
+        "id": 2537560,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537560",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 32,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-07-16T17:28"
+      },
+      {
+        "id": 2537495,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537495",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 31,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 6461/2019",
+        "dataApresentacao": "2025-07-16T16:33"
+      },
+      {
+        "id": 2537287,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537287",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-07-16T12:35"
+      },
+      {
+        "id": 2537286,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537286",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-07-16T12:35"
+      },
+      {
+        "id": 2537268,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537268",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 30,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-07-16T12:17"
+      },
+      {
+        "id": 2537267,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537267",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 29,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-07-16T12:17"
+      },
+      {
+        "id": 2537254,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537254",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 28,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 6461/2019-Destaque para Votação em Separado - PL 6461/2019",
+        "dataApresentacao": "2025-07-16T12:07"
+      },
+      {
+        "id": 2537253,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537253",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 6461/2019",
+        "dataApresentacao": "2025-07-16T12:07"
+      },
+      {
+        "id": 2537241,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537241",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 27,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal - PL 6461/2019",
+        "dataApresentacao": "2025-07-16T12:02"
+      },
+      {
+        "id": 2537240,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537240",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 26,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-07-16T12:02"
+      },
+      {
+        "id": 2537238,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537238",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 25,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-07-16T12:02"
+      },
+      {
+        "id": 2537219,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537219",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-07-16T11:53"
+      },
+      {
+        "id": 2537097,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537097",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 24,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-07-16T10:50"
+      },
+      {
+        "id": 2537095,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2537095",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 23,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-07-16T10:50"
+      },
+      {
+        "id": 2536842,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2536842",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-07-15T19:49"
+      },
+      {
+        "id": 2536831,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2536831",
+        "siglaTipo": "RPD",
+        "codTipo": 1056,
+        "numero": 22,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Preferência - PL 6461/2019-Destaque de Preferência - PL 6461/2019",
+        "dataApresentacao": "2025-07-15T19:11"
+      },
+      {
+        "id": 2536828,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2536828",
+        "siglaTipo": "DTQ",
+        "codTipo": 1012,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Destaque de Preferência - PL 6461/2019",
+        "dataApresentacao": "2025-07-15T19:11"
+      },
+      {
+        "id": 2536714,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2536714",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 21,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-07-15T16:00"
+      },
+      {
+        "id": 2536713,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2536713",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 20,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-07-15T16:00"
+      },
+      {
+        "id": 2536685,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2536685",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 19,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-07-15T15:50"
+      },
+      {
+        "id": 2536683,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2536683",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 18,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-07-15T15:49"
+      },
+      {
+        "id": 2536668,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2536668",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 17,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 6461/2019-Destaque de Emenda - PL 6461/2019",
+        "dataApresentacao": "2025-07-15T15:26"
+      },
+      {
+        "id": 2536667,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2536667",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 6461/2019",
+        "dataApresentacao": "2025-07-15T15:26"
+      },
+      {
+        "id": 2536442,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2536442",
+        "siglaTipo": "RPD",
+        "codTipo": 1049,
+        "numero": 16,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Inversão da Pauta - PL 6461/2019-Requerimento de Inversão da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-07-15T13:26"
+      },
+      {
+        "id": 2536439,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2536439",
+        "siglaTipo": "RPD",
+        "codTipo": 876,
+        "numero": 15,
+        "ano": 0,
+        "ementa": "Requerimento de Inversão da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-07-15T13:26"
+      },
+      {
+        "id": 2536297,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2536297",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 14,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-07-15T12:53"
+      },
+      {
+        "id": 2536295,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2536295",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 13,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-07-15T12:53"
+      },
+      {
+        "id": 2535609,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535609",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-07-14T17:53"
+      },
+      {
+        "id": 2535596,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535596",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 12,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-07-14T17:36"
+      },
+      {
+        "id": 2535593,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535593",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 11,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal - PL 6461/2019",
+        "dataApresentacao": "2025-07-14T17:36"
+      },
+      {
+        "id": 2535591,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535591",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 10,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-07-14T17:36"
+      },
+      {
+        "id": 2535556,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535556",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 9,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal - PL 6461/2019",
+        "dataApresentacao": "2025-07-14T17:03"
+      },
+      {
+        "id": 2535555,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535555",
+        "siglaTipo": "RPD",
+        "codTipo": 1043,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Votação Matéria Urgente - PL 6461/2019-Requerimento de Adiamento da Votação Matéria Urgente - PL 6461/2019",
+        "dataApresentacao": "2025-07-14T17:03"
+      },
+      {
+        "id": 2535554,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535554",
+        "siglaTipo": "RPD",
+        "codTipo": 1041,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão Matéria Urgente - PL 6461/2019-Requerimento de Adiamento da Discussão Matéria Urgente - PL 6461/2019",
+        "dataApresentacao": "2025-07-14T17:03"
+      },
+      {
+        "id": 2535553,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535553",
+        "siglaTipo": "RPD",
+        "codTipo": 467,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação Matéria Urgente - PL 6461/2019",
+        "dataApresentacao": "2025-07-14T17:03"
+      },
+      {
+        "id": 2535552,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535552",
+        "siglaTipo": "RPD",
+        "codTipo": 892,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - PL 6461/2019",
+        "dataApresentacao": "2025-07-14T17:03"
+      },
+      {
+        "id": 2535550,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535550",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-07-14T17:03"
+      },
+      {
+        "id": 2535549,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535549",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-07-14T17:03"
+      },
+      {
+        "id": 2535543,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535543",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-07-14T16:39"
+      },
+      {
+        "id": 2535539,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535539",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6461/2019-Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-07-14T16:23"
+      },
+      {
+        "id": 2535537,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2535537",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6461/2019",
+        "dataApresentacao": "2025-07-14T16:23"
+      },
+      {
+        "id": 2534293,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2534293",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-07-09T17:55"
+      },
+      {
+        "id": 2496578,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2496578",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-04-09T18:48"
+      },
+      {
+        "id": 2495282,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2495282",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2025-04-03T12:13"
+      },
+      {
+        "id": 2394255,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2394255",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 3439,
+        "ano": 2023,
+        "ementa": "Requer, nos termos do artigo 155 do Regimento Interno, tramitação sob o regime urgência do Projeto de Lei nº 6461, de 2019.",
+        "dataApresentacao": "2023-10-05T10:26"
+      },
+      {
+        "id": 2318186,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2318186",
+        "siglaTipo": "REQ",
+        "codTipo": 304,
+        "numero": 332,
+        "ano": 2022,
+        "ementa": "Requer a apensação do Projeto de Lei nº 2.167, de 2021, ao Projeto de Lei nº 6.461, de 2019.",
+        "dataApresentacao": "2022-03-16T21:03"
+      },
+      {
+        "id": 2309749,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2309749",
+        "siglaTipo": "REQ",
+        "codTipo": 313,
+        "numero": 2588,
+        "ano": 2021,
+        "ementa": "Requer a retirada de assinatura de coautoria do Projeto de Lei N° 6461/2019 - Institui o Estatuto do Aprendiz e dá outras providências.",
+        "dataApresentacao": "2021-12-01T09:57"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

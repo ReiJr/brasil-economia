@@ -6,7 +6,7 @@
 - **Atualizado em:** 2026-12-23
 - **Economia (1989–2026*):** DBGG 83.7% do PIB | Juro real ex-post 9.18% | Primário RTN -0.27% PIB | Desocupação 5.1% | 7 estudos auditados + Simulador v6 (2027–2036)
 - **Emendas Parlamentares:** 2.205 emendas | R$ 13,69 bi alocados | 729 municípios | 764 parlamentares | 3.668 lacunas objetivas | 2.391 minutas LAI
-- **Congresso Nacional:** 67 votações auditadas | 2.136 votos nominais | 596 parlamentares | 200 cruzados com Emendas
+- **Congresso Nacional:** 196 votações auditadas | 12.075 votos nominais | 656 parlamentares | 644 cruzados com Emendas
 
 ## Páginas Principais
 - [Portal Inicial MBC](https://brasilconhece.com.br/): Busca global unificada e visão dos 3 pilares

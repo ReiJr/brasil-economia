@@ -1,0 +1,44 @@
+{
+  "proposicao": {
+    "id": 2406250,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2406250",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 5673,
+    "ano": 2023,
+    "ementa": "Institui a Política Nacional de Saúde Integral da Mulher.",
+    "dataApresentacao": "2023-11-23T13:52",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/537870",
+    "statusProposicao": {
+      "dataHora": "2026-07-20T00:00",
+      "sequencia": 75,
+      "siglaOrgao": "CFT",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2010",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/188097",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Designação de Relator(a)",
+      "codTipoTramitacao": "320",
+      "descricaoSituacao": "Aguardando Parecer",
+      "codSituacao": 915,
+      "despacho": "Designado Relator, Dep. Merlong Solano (PT-PI)",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2406250/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Criação, Política Nacional de Saúde Integral da Mulher, garantia, tratamento igualitário, serviços de saúde, mulher. _Atuação, prevenção, doença, promoção, saúde, mulher, inclusão, transtorno mental. _Garantia, diagnóstico precoce, câncer, acesso, tratamento médico, Doença sexualmente transmissível (DST). _Educação e formação profissional, equipe multidisciplinar, cuidado, mulher. _Atenção integral à saúde, população LGBT, mulher. _Execução, Política Nacional de Saúde Integral da Mulher, recursos, Sistema Único de Saúde (SUS).",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2363598",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Direitos Humanos e Minorias",
+    "Saúde"
+  ]
+}

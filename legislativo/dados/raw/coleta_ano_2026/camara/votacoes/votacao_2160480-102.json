@@ -1,0 +1,72 @@
+{
+  "resumo": {
+    "id": "2160480-102",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2160480-102",
+    "data": "2026-06-17",
+    "dataHoraRegistro": "2026-06-17T16:36:18",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82555",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovadas as Emendas do Senado Federal ao Projeto de Lei nº 9.038, de 2017.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2160480,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2160480",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 2119,
+        "ano": 2019,
+        "ementa": "Fica criado o Título de \"Cidade Amiga do Idoso\", a ser conferido às cidades que se destacarem na adoção de políticas e iniciativas que visam assegurar um tratamento mais digno as pessoas idosas.",
+        "dataApresentacao": "2017-11-07T17:57"
+      }
+    ],
+    "id": "2160480-102",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2160480-102",
+    "data": "2026-06-17",
+    "dataHoraRegistro": "2026-06-17T16:36:18",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82555",
+    "idEvento": 82555,
+    "descricao": "Aprovadas as Emendas do Senado Federal ao Projeto de Lei nº 9.038, de 2017.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação das Emendas do Senado Federal ao Projeto de Lei nº 9.038, de 2017, com parecer pela aprovação.",
+    "dataHoraUltimaAberturaVotacao": "2026-06-17T16:28:56",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2017-11-07T17:57:55",
+      "descricao": "Apresentação do Projeto de Lei n. 9038/2017, pelo Deputado Pompeo de Mattos (PDT-RS), que: \"Fica criado o Título de 'Cidade Amiga do Idoso', a ser conferido às cidades que se destacarem na adoção de políticas e iniciativas que visam assegurar um tratamento mais digno as pessoas idosas\".",
+      "uriProposicaoCitada": null
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2636214,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2636214",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PL 2119/2019 (Nº Anterior: PL 9038/2017)",
+        "dataApresentacao": "2026-06-17T00:00"
+      },
+      {
+        "id": 2630473,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2630473",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 3383,
+        "ano": 2026,
+        "ementa": "Requer regime de urgência para apreciação ao Projeto de Lei nº 2119/2019, que cria o título Cidade Amiga do Idoso.",
+        "dataApresentacao": "2026-06-09T11:16"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

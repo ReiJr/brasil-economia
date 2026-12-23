@@ -1,0 +1,44 @@
+{
+  "proposicao": {
+    "id": 2620905,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2620905",
+    "siglaTipo": "PDL",
+    "codTipo": 554,
+    "numero": 274,
+    "ano": 2026,
+    "ementa": "Aprova o texto do Acordo sobre o Reconhecimento Mútuo de Medidas de Proteção às Mulheres em Situações de Violência de Gênero entre os Estados Partes do MERCOSUL e Estados Associados, assinado na cidade de Assunção, República do Paraguai, em 20 de julho de 2022",
+    "dataApresentacao": "2026-05-04T18:00",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/537870",
+    "statusProposicao": {
+      "dataHora": "2026-12-14T07:41",
+      "sequencia": 68,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/73701",
+      "regime": "Urgência (Art. 151, I \"j\", RICD)",
+      "descricaoTramitacao": "Apresentação de Proposição",
+      "codTipoTramitacao": "100",
+      "descricaoSituacao": "Transformado em Norma Jurídica",
+      "codSituacao": 1140,
+      "despacho": "Apresentação do DOC n. 2161/2026 (Ofício do Senado Federal), pelo Senado Federal, que \"Ofício SF nº 1825/2026 remessa de autógrafo de Decreto Legislativo\".",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3215374",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2620905/autores",
+    "descricaoTipo": "Projeto de Decreto Legislativo de Acordos, tratados ou atos internacionais",
+    "ementaDetalhada": "",
+    "keywords": "Aprovação, ato internacional, Acordo sobre o Reconhecimento Mútuo de Medidas de Proteção às Mulheres em Situações de Violência de Gênero entre Estados Partes do MERCOSUL e Estados Associados (2022), Brasil, estado parte, Mercado Comum do Sul (Mercosul), Bolívia, Chile, Equador, cooperação jurídica internacional, violência de gênero, violência contra a mulher, proteção, mulher.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3122361",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Direitos Humanos e Minorias",
+    "Relações Internacionais e Comércio Exterior"
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "resumo": {
+    "id": "592921-66",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/592921-66",
+    "data": "2026-06-02",
+    "dataHoraRegistro": "2026-06-02T16:16:48",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82362",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Decreto Legislativo nº 1.290, de 2013, da Comissão de Relações Exteriores e de Defesa Nacional.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 592921,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/592921",
+        "siglaTipo": "PDC",
+        "codTipo": 397,
+        "numero": 1290,
+        "ano": 2013,
+        "ementa": "Aprova o texto do Protocolo de Montevidéu sobre Compromisso com a Democracia no MERCOSUL (Ushuaia II), assinado em 19 de dezembro de 2011.",
+        "dataApresentacao": "2013-09-20T11:45"
+      }
+    ],
+    "id": "592921-66",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/592921-66",
+    "data": "2026-06-02",
+    "dataHoraRegistro": "2026-06-02T16:16:48",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82362",
+    "idEvento": 82362,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Decreto Legislativo nº 1.290, de 2013, da Comissão de Relações Exteriores e de Defesa Nacional.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-06-02T16:16:12",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2017-11-13T09:27:33",
+      "descricao": "Apresentação do Requerimento de Inclusão na Ordem do Dia n. 7474/2017, pelo Deputado Celso Russomanno (PRB-SP), que: \"Requer a inclusão na Ordem do Dia dos Projetos de Decreto Legislativo nºs 1.290, de 2013, e 424, de 2016\".",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2157834"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2629740,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629740",
+        "siglaTipo": "RPD",
+        "codTipo": 892,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - PDC 1290/2013",
+        "dataApresentacao": "2026-06-02T15:25"
+      },
+      {
+        "id": 2629741,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629741",
+        "siglaTipo": "RPD",
+        "codTipo": 1041,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão Matéria Urgente - PDC 1290/2013-Requerimento de Adiamento da Discussão Matéria Urgente - PDC 1290/2013",
+        "dataApresentacao": "2026-06-02T15:25"
+      },
+      {
+        "id": 2629743,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629743",
+        "siglaTipo": "RPD",
+        "codTipo": 467,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação Matéria Urgente - PDC 1290/2013",
+        "dataApresentacao": "2026-06-02T15:25"
+      },
+      {
+        "id": 2629744,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629744",
+        "siglaTipo": "RPD",
+        "codTipo": 1043,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Votação Matéria Urgente - PDC 1290/2013-Requerimento de Adiamento da Votação Matéria Urgente - PDC 1290/2013",
+        "dataApresentacao": "2026-06-02T15:25"
+      },
+      {
+        "id": 2629745,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629745",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PDC 1290/2013",
+        "dataApresentacao": "2026-06-02T15:25"
+      },
+      {
+        "id": 2629747,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629747",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PDC 1290/2013-Requerimento de Retirada de Matéria da Pauta - PDC 1290/2013",
+        "dataApresentacao": "2026-06-02T15:25"
+      },
+      {
+        "id": 2629749,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629749",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal - PDC 1290/2013",
+        "dataApresentacao": "2026-06-02T15:25"
+      },
+      {
+        "id": 2632456,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2632456",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PDC 1290/2013",
+        "dataApresentacao": "2026-06-02T00:00"
+      },
+      {
+        "id": 2157834,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2157834",
+        "siglaTipo": "REQ",
+        "codTipo": 318,
+        "numero": 7474,
+        "ano": 2017,
+        "ementa": "Requer a inclusão na Ordem do Dia dos Projetos de Decreto Legislativo nºs 1.290, de 2013, e 424, de 2016.",
+        "dataApresentacao": "2017-10-18T22:56"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

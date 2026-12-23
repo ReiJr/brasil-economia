@@ -1,0 +1,41 @@
+{
+  "proposicao": {
+    "id": 2651122,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651122",
+    "siglaTipo": "PPP",
+    "codTipo": 192,
+    "numero": 1,
+    "ano": 0,
+    "ementa": "Leitura realizada em Plenário pelo Dep. Sargento Fahur (PL/PR) do parecer do Relator pela:\r\n• Mesa Diretora da Câmara dos Deputados, que conclui pela pela aprovação do Projeto de Resolução nº 113, de 2023.",
+    "dataApresentacao": "2026-11-05T10:00",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "statusProposicao": {
+      "dataHora": null,
+      "sequencia": null,
+      "siglaOrgao": null,
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/null",
+      "uriUltimoRelator": null,
+      "regime": ".",
+      "descricaoTramitacao": null,
+      "codTipoTramitacao": null,
+      "descricaoSituacao": null,
+      "codSituacao": null,
+      "despacho": "",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Indefinida"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651122/autores",
+    "descricaoTipo": "Parecer Proferido em Plenário",
+    "ementaDetalhada": null,
+    "keywords": null,
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3190273",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": []
+}

@@ -1,0 +1,46 @@
+{
+  "proposicao": {
+    "id": 2265457,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2265457",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 5215,
+    "ano": 2020,
+    "ementa": "Dispõe sobre prevenção e repressão ao desaparecimento forçado de pessoas e sobre medidas de atenção às vítimas, altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal) e a Lei nº 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos).",
+    "dataApresentacao": "2020-11-19T18:21",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "statusProposicao": {
+      "dataHora": "2026-03-02T00:00",
+      "sequencia": 24,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": null,
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Desapensação",
+      "codTipoTramitacao": "104",
+      "descricaoSituacao": "Arquivada",
+      "codSituacao": 923,
+      "despacho": "Desapensação deste do PL nº 6.240, de 2013, principal, em face da aprovação, em Plenário, do Substitutivo ao Projeto de Lei nº 6.240, de 2013, adotado pelo relator da Comissão de Constituição e Justiça e de Cidadania. (Sessão Deliberativa Extraordinária Semipresencial de 02/03/2026 - 18:00 - 12ª Sessão)",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2265457/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Diretrizes, prevenção, repressão, crime, desaparecimento forçado de pessoas. _Alteração, Código de Processo Penal, inquérito policial, critério, requisição, serviços de telecomunicações, informação, localização, vítima, suspeito, crime, desaparecimento forçado de pessoas. _Alteração, Código Penal, crime contra a liberdade pessoal, tipificação de conduta, desaparecimento forçado de pessoas, desaparecimento forçado qualificado, critério, delação premiada. _Alteração, Lei dos Crimes Hediondos, inclusão, crime hediondo, desaparecimento forçado de pessoas. _Criação, Dia Nacional de Enfrentamento ao Desaparecimento Forçado de Pessoas, data comemorativa, agosto, campanha educativa, enfrentamento, violação, direitos humanos, pessoa desaparecida.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1967850",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Defesa e Segurança",
+    "Direito Penal e Processual Penal",
+    "Direitos Humanos e Minorias",
+    "Homenagens e Datas Comemorativas"
+  ]
+}

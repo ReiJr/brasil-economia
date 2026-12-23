@@ -1,0 +1,192 @@
+{
+  "resumo": {
+    "id": "2592030-35",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2592030-35",
+    "data": "2026-02-26",
+    "dataHoraRegistro": "2026-02-26T13:09:10",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81115",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 6.140, de 2025, adotado pela relatora da Comissão de Defesa dos Direitos da Mulher.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2592030,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2592030",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 6140,
+        "ano": 2025,
+        "ementa": "Acrescenta dispositivo à Lei nº 10.714, de 13 de agosto de 2003, para tornar obrigatória a divulgação do serviço Ligue 180 em notícias e informações relativas à violência contra a mulher veiculadas em qualquer meio de comunicação.",
+        "dataApresentacao": "2025-12-03T14:34"
+      }
+    ],
+    "id": "2592030-35",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2592030-35",
+    "data": "2026-02-26",
+    "dataHoraRegistro": "2026-02-26T13:09:10",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81115",
+    "idEvento": 81115,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 6.140, de 2025, adotado pela relatora da Comissão de Defesa dos Direitos da Mulher.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-02-26T13:08:56",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-02-26T12:53:48",
+      "descricao": "Parecer proferido em Plenário pela Relatora, Dep. Camila Jara (PT-MS) pela:\r\n• Comissão de Comunicação, que conclui pela aprovação do Projeto de Lei nº 6.140, de 2025, na forma do Substitutivo adotado pela relatora da Comissão de Defesa dos Direitos da Mulher.\r\n• Comissão de Defesa dos Direitos da Mulher, que conclui pela aprovação do Projeto de Lei nº 6.140, de 2025, na forma do Substitutivo adotado.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 6.140, de 2025, na forma do Substitutivo adotado pela relatora da Comissão de Defesa dos Direitos da Mulher.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2605064"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2605062,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2605062",
+        "siglaTipo": "SBT",
+        "codTipo": 255,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "",
+        "dataApresentacao": "2026-02-26T12:53"
+      },
+      {
+        "id": 2605060,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2605060",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Acrescenta dispositivo à Lei nº 10.714, de 13 de agosto de 2003, para tornar obrigatória a divulgação do serviço Ligue 180 em notícias e informações relativas à violência contra a mulher veiculadas em qualquer meio de comunicação",
+        "dataApresentacao": "2026-02-26T12:46"
+      },
+      {
+        "id": 2605044,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2605044",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Acrescenta dispositivo à Lei nº 10.714, de 13 de agosto de 2003, para tornar obrigatória a divulgação do serviço Ligue 180 em notícias e informações relativas à violência contra a mulher veiculadas em qualquer meio de comunicação.",
+        "dataApresentacao": "2026-02-26T12:14"
+      },
+      {
+        "id": 2605019,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2605019",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Acrescenta dispositivo à Lei nº 10.714, de 13 de agosto de 2003, para tornar obrigatória a divulgação do serviço Ligue 180 em notícias e informações relativas à violência contra a mulher veiculadas em qualquer meio de comunicação.",
+        "dataApresentacao": "2026-02-26T10:38"
+      },
+      {
+        "id": 2605064,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2605064",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pela Relatora, Dep. Camila Jara (PT-MS) pela: • Comissão de Comunicação, que conclui pela aprovação do Projeto de Lei nº 6.140, de 2025, na forma do Substitutivo adotado pela relatora da Comissão de Defesa dos Direitos da Mulher. • Comissão de Defesa dos Direitos da Mulher, que conclui pela aprovação do Projeto de Lei nº 6.140, de 2025, na forma do Substitutivo adotado. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 6.140, de 2025, na forma do Substitutivo adotado pela relatora da Comissão de Defesa dos Direitos da Mulher.",
+        "dataApresentacao": "2026-02-26T10:00"
+      },
+      {
+        "id": 2601729,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2601729",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 6140/2025",
+        "dataApresentacao": "2026-02-09T18:55"
+      },
+      {
+        "id": 2601582,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2601582",
+        "siglaTipo": "RPD",
+        "codTipo": 892,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - PL 6140/2025",
+        "dataApresentacao": "2026-02-09T16:23"
+      },
+      {
+        "id": 2601583,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2601583",
+        "siglaTipo": "RPD",
+        "codTipo": 1041,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão Matéria Urgente - PL 6140/2025-Requerimento de Adiamento da Discussão Matéria Urgente - PL 6140/2025",
+        "dataApresentacao": "2026-02-09T16:23"
+      },
+      {
+        "id": 2601584,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2601584",
+        "siglaTipo": "RPD",
+        "codTipo": 467,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação Matéria Urgente - PL 6140/2025",
+        "dataApresentacao": "2026-02-09T16:23"
+      },
+      {
+        "id": 2601585,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2601585",
+        "siglaTipo": "RPD",
+        "codTipo": 1043,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Votação Matéria Urgente - PL 6140/2025-Requerimento de Adiamento da Votação Matéria Urgente - PL 6140/2025",
+        "dataApresentacao": "2026-02-09T16:23"
+      },
+      {
+        "id": 2601586,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2601586",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 6140/2025",
+        "dataApresentacao": "2026-02-09T16:23"
+      },
+      {
+        "id": 2601587,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2601587",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 6140/2025-Requerimento de Retirada de Matéria da Pauta - PL 6140/2025",
+        "dataApresentacao": "2026-02-09T16:23"
+      },
+      {
+        "id": 2601588,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2601588",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal - PL 6140/2025",
+        "dataApresentacao": "2026-02-09T16:23"
+      },
+      {
+        "id": 2597312,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2597312",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 5919,
+        "ano": 2025,
+        "ementa": "Requer, nos termos do Artigo 155 do Regimento Interno, tramitação sob o regime urgência do Projeto de Lei nº 6140/2025, que acrescenta dispositivo à Lei nº 10.714, de 13 de agosto de 2003, para tornar obrigatória a divulgação do serviço Ligue 180 em notícias e informações relativas à violência contra a mulher veiculada em qualquer meio de comunicação.",
+        "dataApresentacao": "2025-12-16T14:54"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

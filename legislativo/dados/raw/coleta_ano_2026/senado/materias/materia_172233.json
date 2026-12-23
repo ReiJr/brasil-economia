@@ -1,0 +1,114 @@
+{
+  "DetalheMateria": {
+    "noNamespaceSchemaLocation": "https://legis.senado.leg.br/dadosabertos/dados/DetalheMateriav7.xsd",
+    "Metadados": {
+      "Versao": "23/12/2026 08:33:37",
+      "VersaoServico": "7",
+      "DataVersaoServico": "2021-09-14",
+      "DescricaoDataSet": "Detalhes da matéria.",
+      "Descontinuacao": {
+        "DataDepreciacao": "2025-03-18",
+        "DataDesativacaoCompleta": "2026-02-01",
+        "UrlServicoSubstituto": "https://legis.senado.leg.br/dadosabertos/processo/{idProcesso}"
+      }
+    },
+    "Materia": {
+      "IdentificacaoMateria": {
+        "CodigoMateria": "172233",
+        "SiglaCasaIdentificacaoMateria": "SF",
+        "SiglaSubtipoMateria": "OFS",
+        "DescricaoSubtipoMateria": "Ofício \"S\"",
+        "NumeroMateria": "00017",
+        "AnoMateria": "2025",
+        "DescricaoIdentificacaoMateria": "OFS 17/2025",
+        "IndicadorTramitando": "Não",
+        "IdentificacaoProcesso": "8971465"
+      },
+      "DadosBasicosMateria": {
+        "EmentaMateria": "Submete à apreciação do Senado Federal, nos termos do art. 103-B, inciso VII, da Constituição Federal, a indicação do Senhor ILAN PRESSER, Juiz Federal do Tribunal Regional Federal da 1ª Região, para compor o Conselho Nacional de Justiça - CNJ, no biênio 2026/2028.",
+        "IndexacaoMateria": " INDICAÇÃO ,  SENADO ,  ESCOLHA ,  NOME ,  AUTORIDADE ,  CARGO PUBLICO ,  CONSELHEIRO ,  CONSELHO NACIONAL DE JUSTIÇA (CNJ) .",
+        "Autor": "Superior Tribunal de Justiça",
+        "CasaIniciadoraNoLegislativo": "SF",
+        "IndicadorComplementar": "Não",
+        "DataApresentacao": "2025-12-09",
+        "NaturezaMateria": {
+          "CodigoNatureza": "283",
+          "NomeNatureza": "INDICACAO_MEMBRO_CNJ",
+          "DescricaoNatureza": "Indicação de membro do Conselho Nacional de Justiça"
+        }
+      },
+      "OrigemMateria": {
+        "SiglaCasaOrigem": "SF"
+      },
+      "OutrosNumerosDaMateria": {
+        "OutroNumeroDaMateria": [
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "172233",
+              "SiglaSubtipoMateria": "OF.",
+              "NumeroMateria": "01814",
+              "AnoMateria": "2025",
+              "IndicadorTramitando": "Não"
+            },
+            "DescricaoTipoNumeracao": "CasaIniciadora"
+          }
+        ]
+      },
+      "DecisaoEDestino": {
+        "Decisao": {
+          "Data": "2026-04-29",
+          "Sigla": "APROVADA_NO_PLENARIO",
+          "Descricao": "Aprovada pelo Plenário"
+        }
+      },
+      "OutrasInformacoes": {
+        "Servico": [
+          {
+            "NomeServico": "AtualizacaoMateria",
+            "DescricaoServico": "Mostra as atualizações mais recentes da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/atualizacoes/172233"
+          },
+          {
+            "NomeServico": "AutoriaMateria",
+            "DescricaoServico": "Lista o(s) autor(es) da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/autoria/172233"
+          },
+          {
+            "NomeServico": "EmendaMateria",
+            "DescricaoServico": "Emendas da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/emendas/172233"
+          },
+          {
+            "NomeServico": "MovimentacaoMateria",
+            "DescricaoServico": "Informes legislativos, movimentações, despachos, prazos, ordens do dia em que constou, etc.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/movimentacoes/172233"
+          },
+          {
+            "NomeServico": "RelatoriaMateria",
+            "DescricaoServico": "Relatoria atual e relatorias encerradas (histórico) da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/relatorias/172233"
+          },
+          {
+            "NomeServico": "SituacaoAtualMateria",
+            "DescricaoServico": "Traz a situação e a localização atuais de uma ou mais matérias",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/situacaoatual/172233"
+          },
+          {
+            "NomeServico": "TextoMateria",
+            "DescricaoServico": "Textos da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/textos/172233"
+          },
+          {
+            "NomeServico": "VotacaoMateria",
+            "DescricaoServico": "Votações da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/votacoes/172233"
+          },
+          {
+            "NomeServico": "VotacoesComissao",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/votacaoComissao/materia/OFS/17/2025"
+          }
+        ]
+      }
+    }
+  }
+}

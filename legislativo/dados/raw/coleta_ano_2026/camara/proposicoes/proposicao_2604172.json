@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2604172,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604172",
+    "siglaTipo": "MSC",
+    "codTipo": 411,
+    "numero": 126,
+    "ano": 2026,
+    "ementa": "Submete à consideração do Congresso Nacional as emendas ao texto do Acordo constitutivo da Organização Internacional do Açúcar (OIAçúcar), particularmente sobre os Artigos 1º, 23, 25, 32, 33 e 34, aprovadas na 59ª Sessão do Conselho Internacional do Açúcar, em Londres, em 26 de novembro de 2021.",
+    "dataApresentacao": "2026-02-24T14:15",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+    "statusProposicao": {
+      "dataHora": "2026-02-25T00:00",
+      "sequencia": 30,
+      "siglaOrgao": "CCP",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/186",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/160548",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Publicação de Proposição",
+      "codTipoTramitacao": "604",
+      "descricaoSituacao": "Aguardando Encaminhamento",
+      "codSituacao": 910,
+      "despacho": "Encaminhada à publicação. Publicação Inicial no DCD de 26/02/2026.",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604172/autores",
+    "descricaoTipo": "Mensagem de Acordos, convênios, tratados e atos internacionais",
+    "ementaDetalhada": "",
+    "keywords": "",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3087005",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Administração Pública",
+    "Agricultura, Pecuária, Pesca e Extrativismo",
+    "Relações Internacionais e Comércio Exterior"
+  ]
+}

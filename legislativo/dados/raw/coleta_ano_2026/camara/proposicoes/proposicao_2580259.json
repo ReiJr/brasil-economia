@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2580259,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2580259",
+    "siglaTipo": "PLP",
+    "codTipo": 140,
+    "numero": 230,
+    "ano": 2025,
+    "ementa": "Altera a Lei Complementar nº 101, de 4 de maio de 2000, para vedar a limitação de empenho e movimentação financeira das despesas relativas ao Fundo de Universalização dos Serviços de Telecomunicações, e a Lei nº 9.998, de 17 de agosto de 2000, para os fins que especifica.",
+    "dataApresentacao": "2025-11-03T19:06",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+    "statusProposicao": {
+      "dataHora": "2026-12-21T21:12",
+      "sequencia": 42,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/204540",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Apresentação de Proposição",
+      "codTipoTramitacao": "100",
+      "descricaoSituacao": "Transformado em Norma Jurídica",
+      "codSituacao": 1140,
+      "despacho": "Apresentação do DOC n. 2328/2026 (Ofício do Congresso Nacional), pelo CN        , que \"Ofício CN nº 426/2026 Rejeição de Veto a Projeto de Lei\".",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220637",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2580259/autores",
+    "descricaoTipo": "Projeto de Lei Complementar",
+    "ementaDetalhada": "",
+    "keywords": "Alteração, Lei de Responsabilidade Fiscal (2000), Lei do Fundo de Universalização dos Serviços de Telecomunicações (2000), proibição, limitação de empenho, Programação financeira, Fundo de Universalização dos Serviços de Telecomunicações (Fust), despesa, programa (administração), aprovação, Conselho Gestor do Fundo de Universalização dos Serviços de Telecomunicações, prazo, vigência, Benefício fiscal.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3037247",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Administração Pública",
+    "Comunicações",
+    "Finanças Públicas e Orçamento"
+  ]
+}

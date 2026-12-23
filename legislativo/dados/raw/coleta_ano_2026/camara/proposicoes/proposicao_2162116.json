@@ -1,0 +1,43 @@
+{
+  "proposicao": {
+    "id": 2162116,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2162116",
+    "siglaTipo": "PEC",
+    "codTipo": 136,
+    "numero": 7,
+    "ano": 2026,
+    "ementa": "Altera a Constituição Federal para garantir recursos mínimos para o financiamento do Sistema Único de Assistência Social (SUAS)",
+    "dataApresentacao": "2017-11-09T17:14",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2003",
+    "statusProposicao": {
+      "dataHora": "2026-04-30T00:00",
+      "sequencia": 193,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/133439",
+      "regime": "Especial (Art. 202 c/c 191, I, RICD)",
+      "descricaoTramitacao": "Expedição de Documento",
+      "codTipoTramitacao": "190",
+      "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
+      "codSituacao": 926,
+      "despacho": "Remessa ao Senado Federal por meio do Of. nº 97/2026/SGM-P",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2162116/autores",
+    "descricaoTipo": "Proposta de Emenda à Constituição",
+    "ementaDetalhada": "",
+    "keywords": "Constituição Federal (1988), garantia, fonte de recursos, Sistema Único de Assistência Social (SUAS), aplicação, União, percentual, receita corrente líquida.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1620954",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Previdência e Assistência Social"
+  ]
+}

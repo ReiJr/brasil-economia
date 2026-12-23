@@ -1,0 +1,41 @@
+{
+  "proposicao": {
+    "id": 2650080,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2650080",
+    "siglaTipo": "REQ",
+    "codTipo": 392,
+    "numero": 4377,
+    "ano": 2026,
+    "ementa": "Requer, nos termos do art. 155, do Regimento Interno da Câmara dos Deputados, regime de urgência para a apreciação do Projeto de Resolução 113/2023",
+    "dataApresentacao": "2026-11-03T18:29",
+    "uriOrgaoNumerador": null,
+    "statusProposicao": {
+      "dataHora": "2026-11-05T10:00",
+      "sequencia": 7,
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriUltimoRelator": null,
+      "regime": ".",
+      "descricaoTramitacao": "Aprovação de Proposição (Plenário)",
+      "codTipoTramitacao": "1235",
+      "descricaoSituacao": "Tramitação Finalizada",
+      "codSituacao": 1285,
+      "despacho": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Indefinida"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2650080/autores",
+    "descricaoTipo": "Requerimento de Urgência (Art. 155 do RICD)",
+    "ementaDetalhada": null,
+    "keywords": null,
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3188542",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": []
+}

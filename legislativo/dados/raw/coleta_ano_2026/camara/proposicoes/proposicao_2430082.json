@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2430082,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2430082",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 1445,
+    "ano": 2024,
+    "ementa": "Dispõe sobre a adoção de protocolo pelas instituições de ensino, públicas e privadas, em casos de preconceito, intolerância, injúria,bullying ou discriminação racial.",
+    "dataApresentacao": "2024-04-25T10:05",
+    "uriOrgaoNumerador": null,
+    "statusProposicao": {
+      "dataHora": "2026-11-25T13:55",
+      "sequencia": 27,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": null,
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Desapensação",
+      "codTipoTramitacao": "104",
+      "descricaoSituacao": "Arquivada",
+      "codSituacao": 923,
+      "despacho": "Desapensação deste do PL nº 4.887, de 2023, principal, em face da aprovação, em Plenário, do Substitutivo ao Projeto de Lei nº 4.887, de 2023, adotado pela relatora da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família. (Sessão Deliberativa Extraordinária Semipresencial de 25/11/2026 - 13:55 - 190ª Sessão)",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2430082/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Adoção, Protocolo, Instituição de ensino pública, Instituição de ensino privada, Preconceito, intolerância, Bullying, Discriminação racial, segurança, Aluno, Escola, Atividade pecuária, Ação educacional.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2414038",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Direito e Justiça",
+    "Direitos Humanos e Minorias",
+    "Educação"
+  ]
+}

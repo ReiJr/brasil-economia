@@ -1,0 +1,72 @@
+{
+  "resumo": {
+    "id": "2382675-62",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2382675-62",
+    "data": "2026-02-26",
+    "dataHoraRegistro": "2026-02-26T12:36:42",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": null,
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 4131/2023.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2382675,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2382675",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 4133,
+        "ano": 2023,
+        "ementa": "Dispõe sobre diretrizes para a formulação da política industrial, tecnológica e de comércio exterior brasileira.",
+        "dataApresentacao": "2023-08-24T16:02"
+      }
+    ],
+    "id": "2382675-62",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2382675-62",
+    "data": "2026-02-26",
+    "dataHoraRegistro": "2026-02-26T12:36:42",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": null,
+    "idEvento": null,
+    "descricao": "Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 4131/2023.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": null,
+    "dataHoraUltimaAberturaVotacao": null,
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": null,
+      "descricao": null,
+      "uriProposicaoCitada": null
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2429611,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2429611",
+        "siglaTipo": "REQ",
+        "codTipo": 313,
+        "numero": 1345,
+        "ano": 2024,
+        "ementa": "Requeiro nos termos regimentais, com anuência dos autores, a coautoria do PL 4133/2023",
+        "dataApresentacao": "2024-04-24T11:03"
+      },
+      {
+        "id": 2408001,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2408001",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 4131,
+        "ano": 2023,
+        "ementa": "Requeremos urgência na apreciação do PL nº 4133/2023, que “Dispõe sobre diretrizes para a formulação da política industrial, tecnológica e de comércio exterior brasileira\".",
+        "dataApresentacao": "2023-11-29T12:50"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

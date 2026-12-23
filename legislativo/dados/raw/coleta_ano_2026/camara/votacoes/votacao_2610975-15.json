@@ -1,0 +1,122 @@
+{
+  "resumo": {
+    "id": "2610975-15",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2610975-15",
+    "data": "2026-06-17",
+    "dataHoraRegistro": "2026-06-17T19:05:30",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82555",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado, em apreciação preliminar, o Parecer da Comissão Mista, na parte em que manifesta opinião favorável quanto ao atendimento dos pressupostos constitucionais de relevância e urgência e de sua adequação financeira e orçamentária, nos termos do artigo 8º da Resolução nº 01, de 2002-CN.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2610975,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2610975",
+        "siglaTipo": "MPV",
+        "codTipo": 291,
+        "numero": 1343,
+        "ano": 2026,
+        "ementa": "Altera a Lei nº 13.703, de 8 de agosto de 2018, para criar a obrigatoriedade de cadastramento da operação de transporte e a geração do Código Identificador da Operação de Transporte - CIOT, e para dispor sobre medidas administrativas para o cumprimento da Política Nacional de Pisos Mínimos do Transporte Rodoviário de Cargas.",
+        "dataApresentacao": "2026-03-19T00:00"
+      }
+    ],
+    "id": "2610975-15",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2610975-15",
+    "data": "2026-06-17",
+    "dataHoraRegistro": "2026-06-17T19:05:30",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82555",
+    "idEvento": 82555,
+    "descricao": "Aprovado, em apreciação preliminar, o Parecer da Comissão Mista, na parte em que manifesta opinião favorável quanto ao atendimento dos pressupostos constitucionais de relevância e urgência e de sua adequação financeira e orçamentária, nos termos do artigo 8º da Resolução nº 01, de 2002-CN.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação preliminar em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-06-17T19:05:15",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": null,
+      "descricao": null,
+      "uriProposicaoCitada": null
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2633733,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2633733",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - MPV 1343/2026",
+        "dataApresentacao": "2026-06-17T18:25"
+      },
+      {
+        "id": 2633736,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2633736",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - MPV 1343/2026-Destaque para Votação em Separado - MPV 1343/2026",
+        "dataApresentacao": "2026-06-17T18:25"
+      },
+      {
+        "id": 2633496,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2633496",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - MPV 1343/2026",
+        "dataApresentacao": "2026-06-17T18:06"
+      },
+      {
+        "id": 2633497,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2633497",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - MPV 1343/2026-Destaque de Emenda - MPV 1343/2026",
+        "dataApresentacao": "2026-06-17T18:05"
+      },
+      {
+        "id": 2633487,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2633487",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - MPV 1343/2026",
+        "dataApresentacao": "2026-06-17T17:56"
+      },
+      {
+        "id": 2633489,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2633489",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - MPV 1343/2026-Destaque para Votação em Separado - MPV 1343/2026",
+        "dataApresentacao": "2026-06-17T17:56"
+      },
+      {
+        "id": 2635429,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2635429",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao MPV 1343/2026",
+        "dataApresentacao": "2026-06-17T00:00"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

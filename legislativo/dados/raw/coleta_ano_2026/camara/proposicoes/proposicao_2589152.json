@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2589152,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2589152",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 6000,
+    "ano": 2025,
+    "ementa": "Veda e sanciona como propaganda enganosa publicidade que estimule o uso livre de suplemento alimentar baseada em sugestão de benefício e segurança não comprovados ou ocultação de risco; altera a Lei n° 8.078, de 11 de setembro de 1990, para tornar corresponsável pelos respectivos crimes quem patrocina a oferta de produtos de modo enganoso ou prejudicial à saúde e majorar a pena para os casos de propaganda restrita; altera a Lei n° 9.294, de 15 de julho de 1996, para considerar as redes sociais como meios de divulgação publicitária dos medicamentos a que se refere e criar vedação a publicidade que estimule o uso livre de medicamentos e outras substâncias nefrotóxicas; e altera a Lei n° 9.782, de 26 de janeiro de 1999, para atribuir competência à Agência Nacional de Vigilância Sanitária para classificar produtos quanto à sua nefrotoxidade, e dá outras providências.",
+    "dataApresentacao": "2025-11-26T19:54",
+    "uriOrgaoNumerador": null,
+    "statusProposicao": {
+      "dataHora": "2026-12-16T12:00",
+      "sequencia": 29,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": null,
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Desapensação",
+      "codTipoTramitacao": "104",
+      "descricaoSituacao": "Arquivada",
+      "codSituacao": 923,
+      "despacho": "Desapensação deste do PL nº 5.229, de 2025, principal, em face da aprovação, em Plenário, do Substitutivo ao Projeto de Lei nº 5.229, de 2025, adotado pelo relator da Comissão de Saúde. (Sessão Deliberativa Extraordinária Semipresencial de 16/12/2026 - 12:00 - 212ª Sessão)",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2589152/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Proibição, Publicidade enganosa, incentivo, consumo, suplemento nutricional, mídia, rede social digital, Plataforma de streaming, responsabilidade solidária, ocultação, Riscos (segurança), consumidor. _ Alteração, Código de Defesa do Consumidor (1990), Crime contra as relações de consumo, aumento da pena. _ Alteração, Lei Antifumo (1996), advertência, publicidade, medicamento, suplemento nutricional, dieta, doença renal. _ Alteração, Lei do Sistema Nacional de Vigilância Sanitária (1999), Agência Nacional de Vigilância Sanitária (Anvisa), classificação, Nefrotoxicidade. Regulamentação, Bula de medicamento, embalagem do produto, Propaganda comercial, diretrizes.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3054095",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Direito e Defesa do Consumidor",
+    "Indústria, Comércio e Serviços",
+    "Saúde"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "proposicao": {
+    "id": 2259555,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2259555",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 4103,
+    "ano": 2020,
+    "ementa": "Proíbe a distribuição de animais em sorteios e afins.",
+    "dataApresentacao": "2020-08-05T17:17",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "statusProposicao": {
+      "dataHora": "2026-02-26T10:00",
+      "sequencia": 22,
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriUltimoRelator": null,
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Aprovação de Urgência (154, 155 ou 64 CF)",
+      "codTipoTramitacao": "196",
+      "descricaoSituacao": null,
+      "codSituacao": null,
+      "despacho": "Alteração do Regime de Tramitação desta proposição em virtude da alteração do regime do PL 4444/2023, por ter sido aprovado o REQ 5098/2025 que está apensado ao primeiro.",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2259555/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Proibição, distribuição, Animal vivo, sorteio, Vale-brinde, bingo, exceção, adoção, crime ambiental, maus-tratos, penalidade, detenção, multa.",
+    "uriPropPrincipal": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2170535",
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1919844",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Direito Penal e Processual Penal",
+    "Meio Ambiente e Desenvolvimento Sustentável"
+  ]
+}

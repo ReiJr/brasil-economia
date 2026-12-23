@@ -1,0 +1,132 @@
+{
+  "resumo": {
+    "id": "2448730-62",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2448730-62",
+    "data": "2026-04-29",
+    "dataHoraRegistro": "2026-04-29T20:06:54",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81831",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 2.841, de 2024, adotado pela relatora da Comissão de Educação.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2448730,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2448730",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 2841,
+        "ano": 2024,
+        "ementa": "Institui o Programa Nacional de Fomento às Escolas Resilientes e dá outras providências.",
+        "dataApresentacao": "2024-07-10T18:43"
+      }
+    ],
+    "id": "2448730-62",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2448730-62",
+    "data": "2026-04-29",
+    "dataHoraRegistro": "2026-04-29T20:06:54",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81831",
+    "idEvento": 81831,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 2.841, de 2024, adotado pela relatora da Comissão de Educação.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-04-29T19:45:01",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-04-29T19:22:06",
+      "descricao": "Parecer proferido em Plenário pela Relatora, Dep. Socorro Neri (PP-AC) pela:\r\n• Comissão de Educação, que conclui pela aprovação do Projeto de Lei nº 2.841, de 2024, do seu apenso e do Substitutivo da Comissão de Meio Ambiente e Desenvolvimento Sustentável, na forma do Substitutivo adotado.\r\n• Comissão de Finanças e Tributação, que conclui pela não implicação financeira ou orçamentária da matéria em aumento ou diminuição da receita e da despesa pública, não cabendo pronunciamento quanto à adequação financeira ou orçamentária do Projeto de Lei nº 2.841, de 2024, do seu apenso, do Substitutivo da Comissão de Meio Ambiente e Desenvolvimento Sustentável e do Substitutivo adotado pela relatora da Comissão de Educação.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 2.841, de 2024, do seu apenso, do Substitutivo da Comissão de Meio Ambiente e Desenvolvimento Sustentável e do Substitutivo adotado pela relatora da Comissão de Educação.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2620146"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2620151,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2620151",
+        "siglaTipo": "SBT",
+        "codTipo": 255,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "",
+        "dataApresentacao": "2026-04-29T19:31"
+      },
+      {
+        "id": 2620146,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2620146",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pela Relatora, Dep. Socorro Neri (PP-AC) pela: • Comissão de Educação, que conclui pela aprovação do Projeto de Lei nº 2.841, de 2024, do seu apenso, e do Substitutivo da Comissão de Meio Ambiente e Desenvolvimento Sustentável, na forma do Substitutivo adotado. • Comissão de Finanças e Tributação, que conclui pela não implicação financeira ou orçamentária da matéria em aumento ou diminuição da receita e da despesa pública, não cabendo pronunciamento quanto à adequação financeira ou orçamentária do Projeto de Lei nº 2.841, de 2024, do seu apenso, do Substitutivo da Comissão de Meio Ambiente e Desenvolvimento Sustentável e do Substitutivo adotado pela relatora da Comissão de Educação. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 2.841, de 2024, do seu apenso, do Substitutivo da Comissão de Meio Ambiente e Desenvolvimento Sustentável e do Substitutivo adotado pela relatora da Comissão de Educação.",
+        "dataApresentacao": "2026-04-29T13:55"
+      },
+      {
+        "id": 2621587,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2621587",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PL 2841/2024",
+        "dataApresentacao": "2026-04-29T00:00"
+      },
+      {
+        "id": 2619263,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2619263",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 2841/2024",
+        "dataApresentacao": "2026-04-28T19:18"
+      },
+      {
+        "id": 2619195,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2619195",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 2841/2024",
+        "dataApresentacao": "2026-04-28T18:32"
+      },
+      {
+        "id": 2619196,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2619196",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 2841/2024-Requerimento de Retirada de Matéria da Pauta - PL 2841/2024",
+        "dataApresentacao": "2026-04-28T18:32"
+      },
+      {
+        "id": 2618845,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2618845",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Institui o Programa Nacional de Fomento às Escolas Resilientes e dá outras providências.",
+        "dataApresentacao": "2026-04-28T12:40"
+      },
+      {
+        "id": 2607160,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2607160",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 1311,
+        "ano": 2026,
+        "ementa": "Requeiro, nos termos do art. 155 do Regimento Interno da Câmara dos Deputados, Regime de Urgência para o Projeto de Lei nº 2841/2024, de minha autoria, que “Institui o Programa Nacional de Fomento às Escolas Resilientes e dá outras providências",
+        "dataApresentacao": "2026-03-05T12:38"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

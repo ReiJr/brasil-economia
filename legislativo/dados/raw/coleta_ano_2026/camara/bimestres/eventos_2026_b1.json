@@ -1,0 +1,340 @@
+{
+  "bimestre": {
+    "tag": "2026_b1",
+    "inicio": "2026-01-01",
+    "fim": "2026-02-28"
+  },
+  "total": 11,
+  "dados": [
+    {
+      "id": 80872,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/eventos/80872",
+      "dataHoraInicio": "2026-02-02T18:26",
+      "dataHoraFim": "2026-02-02T21:11",
+      "situacao": "Encerrada",
+      "descricaoTipo": "Sessão Deliberativa",
+      "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
+      "localExterno": null,
+      "orgaos": [
+        {
+          "id": 180,
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+          "sigla": "PLEN",
+          "nome": "Plenário",
+          "apelido": "Plenário",
+          "codTipoOrgao": 26,
+          "tipoOrgao": "Plenário Virtual",
+          "nomePublicacao": "Plenário",
+          "nomeResumido": "Plenário"
+        }
+      ],
+      "localCamara": {
+        "nome": "Plenário da Câmara dos Deputados",
+        "predio": null,
+        "sala": null,
+        "andar": null
+      },
+      "urlRegistro": "https://www.youtube.com/watch?v=-uV86y3HGsc"
+    },
+    {
+      "id": 80911,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/eventos/80911",
+      "dataHoraInicio": "2026-02-10T11:31",
+      "dataHoraFim": "2026-02-10T13:04",
+      "situacao": "Encerrada",
+      "descricaoTipo": "Sessão Não Deliberativa Solene",
+      "descricao": "Homenagem aos 46 anos de fundação do Partido dos Trabalhadores - PT\r\n Homenagem aos 46 anos de fundação do Partido dos Trabalhadores - PT",
+      "localExterno": null,
+      "orgaos": [
+        {
+          "id": 180,
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+          "sigla": "PLEN",
+          "nome": "Plenário",
+          "apelido": "Plenário",
+          "codTipoOrgao": 26,
+          "tipoOrgao": "Plenário Virtual",
+          "nomePublicacao": "Plenário",
+          "nomeResumido": "Plenário"
+        }
+      ],
+      "localCamara": {
+        "nome": "Plenário da Câmara dos Deputados",
+        "predio": null,
+        "sala": null,
+        "andar": null
+      },
+      "urlRegistro": "https://www.youtube.com/watch?v=JlfV2dDEU0g"
+    },
+    {
+      "id": 80912,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/eventos/80912",
+      "dataHoraInicio": "2026-02-11T11:19",
+      "dataHoraFim": "2026-02-11T13:11",
+      "situacao": "Encerrada",
+      "descricaoTipo": "Sessão Não Deliberativa Solene",
+      "descricao": "Homenagem  21 anos de fundação da Associação Brasileira de Rochas Naturais (Centrorochas) e aos 52 anos do Sindicato da Indústria de Rochas Ornamentais, Cal e Calcários do Espírito Santo (Sindirochas)\r\n Homenagem 21 anos de fundação da Associação Brasileira de Rochas Naturais (Centrorochas) e aos 52 anos do Sindicato da Indústria de Rochas Ornamentais, Cal e Calcários do Espírito Santo (Sindirochas)",
+      "localExterno": null,
+      "orgaos": [
+        {
+          "id": 180,
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+          "sigla": "PLEN",
+          "nome": "Plenário",
+          "apelido": "Plenário",
+          "codTipoOrgao": 26,
+          "tipoOrgao": "Plenário Virtual",
+          "nomePublicacao": "Plenário",
+          "nomeResumido": "Plenário"
+        }
+      ],
+      "localCamara": {
+        "nome": "Plenário da Câmara dos Deputados",
+        "predio": null,
+        "sala": null,
+        "andar": null
+      },
+      "urlRegistro": "https://www.youtube.com/watch?v=zJkh0xSiUh0"
+    },
+    {
+      "id": 80928,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/eventos/80928",
+      "dataHoraInicio": "2026-02-03T13:24",
+      "dataHoraFim": "2026-02-03T19:38",
+      "situacao": "Encerrada",
+      "descricaoTipo": "Sessão Deliberativa",
+      "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
+      "localExterno": null,
+      "orgaos": [
+        {
+          "id": 180,
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+          "sigla": "PLEN",
+          "nome": "Plenário",
+          "apelido": "Plenário",
+          "codTipoOrgao": 26,
+          "tipoOrgao": "Plenário Virtual",
+          "nomePublicacao": "Plenário",
+          "nomeResumido": "Plenário"
+        }
+      ],
+      "localCamara": {
+        "nome": "Plenário da Câmara dos Deputados",
+        "predio": null,
+        "sala": null,
+        "andar": null
+      },
+      "urlRegistro": "https://www.youtube.com/watch?v=Ihm-8K8Zzdg"
+    },
+    {
+      "id": 81002,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/eventos/81002",
+      "dataHoraInicio": "2026-02-09T18:44",
+      "dataHoraFim": "2026-02-09T22:50",
+      "situacao": "Encerrada",
+      "descricaoTipo": "Sessão Deliberativa",
+      "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
+      "localExterno": null,
+      "orgaos": [
+        {
+          "id": 180,
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+          "sigla": "PLEN",
+          "nome": "Plenário",
+          "apelido": "Plenário",
+          "codTipoOrgao": 26,
+          "tipoOrgao": "Plenário Virtual",
+          "nomePublicacao": "Plenário",
+          "nomeResumido": "Plenário"
+        }
+      ],
+      "localCamara": {
+        "nome": "Plenário da Câmara dos Deputados",
+        "predio": null,
+        "sala": null,
+        "andar": null
+      },
+      "urlRegistro": "https://www.youtube.com/watch?v=1d3x897KBrM"
+    },
+    {
+      "id": 81011,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/eventos/81011",
+      "dataHoraInicio": "2026-02-10T18:27",
+      "dataHoraFim": "2026-02-10T22:44",
+      "situacao": "Encerrada",
+      "descricaoTipo": "Sessão Deliberativa",
+      "descricao": "Sessão Deliberativa Extraordinária Presencial (AM nº 123/2020)",
+      "localExterno": null,
+      "orgaos": [
+        {
+          "id": 180,
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+          "sigla": "PLEN",
+          "nome": "Plenário",
+          "apelido": "Plenário",
+          "codTipoOrgao": 26,
+          "tipoOrgao": "Plenário Virtual",
+          "nomePublicacao": "Plenário",
+          "nomeResumido": "Plenário"
+        }
+      ],
+      "localCamara": {
+        "nome": "Plenário da Câmara dos Deputados",
+        "predio": null,
+        "sala": null,
+        "andar": null
+      },
+      "urlRegistro": "https://www.youtube.com/watch?v=m8TyOlyl7RQ"
+    },
+    {
+      "id": 81024,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/eventos/81024",
+      "dataHoraInicio": "2026-02-11T14:07",
+      "dataHoraFim": "2026-02-11T17:47",
+      "situacao": "Encerrada",
+      "descricaoTipo": "Sessão Deliberativa",
+      "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
+      "localExterno": null,
+      "orgaos": [
+        {
+          "id": 180,
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+          "sigla": "PLEN",
+          "nome": "Plenário",
+          "apelido": "Plenário",
+          "codTipoOrgao": 26,
+          "tipoOrgao": "Plenário Virtual",
+          "nomePublicacao": "Plenário",
+          "nomeResumido": "Plenário"
+        }
+      ],
+      "localCamara": {
+        "nome": "Plenário da Câmara dos Deputados",
+        "predio": null,
+        "sala": null,
+        "andar": null
+      },
+      "urlRegistro": "https://www.youtube.com/watch?v=THEbEcdWvhQ"
+    },
+    {
+      "id": 81027,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/eventos/81027",
+      "dataHoraInicio": "2026-02-25T09:08",
+      "dataHoraFim": "2026-02-25T10:26",
+      "situacao": "Encerrada",
+      "descricaoTipo": "Sessão Não Deliberativa Solene",
+      "descricao": "Homenagem à Associação e ao Sindicato dos Diplomatas Brasileiros - ADB Sindical\r\n Homenagem ao Associação e Sindicato dos Diplomatas Brasileiros – ADB Sindical",
+      "localExterno": null,
+      "orgaos": [
+        {
+          "id": 180,
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+          "sigla": "PLEN",
+          "nome": "Plenário",
+          "apelido": "Plenário",
+          "codTipoOrgao": 26,
+          "tipoOrgao": "Plenário Virtual",
+          "nomePublicacao": "Plenário",
+          "nomeResumido": "Plenário"
+        }
+      ],
+      "localCamara": {
+        "nome": "Plenário da Câmara dos Deputados",
+        "predio": null,
+        "sala": null,
+        "andar": null
+      },
+      "urlRegistro": "https://www.youtube.com/watch?v=MXWivvxpHR8"
+    },
+    {
+      "id": 81075,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/eventos/81075",
+      "dataHoraInicio": "2026-02-24T14:10",
+      "dataHoraFim": "2026-02-25T00:43",
+      "situacao": "Encerrada",
+      "descricaoTipo": "Sessão Deliberativa",
+      "descricao": "Sessão Deliberativa Extraordinária Presencial (AM nº 123/2020)",
+      "localExterno": null,
+      "orgaos": [
+        {
+          "id": 180,
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+          "sigla": "PLEN",
+          "nome": "Plenário",
+          "apelido": "Plenário",
+          "codTipoOrgao": 26,
+          "tipoOrgao": "Plenário Virtual",
+          "nomePublicacao": "Plenário",
+          "nomeResumido": "Plenário"
+        }
+      ],
+      "localCamara": {
+        "nome": "Plenário da Câmara dos Deputados",
+        "predio": null,
+        "sala": null,
+        "andar": null
+      },
+      "urlRegistro": "https://www.youtube.com/watch?v=KzUmKyilU1k"
+    },
+    {
+      "id": 81084,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/eventos/81084",
+      "dataHoraInicio": "2026-02-25T14:00",
+      "dataHoraFim": "2026-02-25T20:38",
+      "situacao": "Encerrada",
+      "descricaoTipo": "Sessão Deliberativa",
+      "descricao": "Sessão Deliberativa Extraordinária Presencial (AM nº 123/2020)",
+      "localExterno": null,
+      "orgaos": [
+        {
+          "id": 180,
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+          "sigla": "PLEN",
+          "nome": "Plenário",
+          "apelido": "Plenário",
+          "codTipoOrgao": 26,
+          "tipoOrgao": "Plenário Virtual",
+          "nomePublicacao": "Plenário",
+          "nomeResumido": "Plenário"
+        }
+      ],
+      "localCamara": {
+        "nome": "Plenário da Câmara dos Deputados",
+        "predio": null,
+        "sala": null,
+        "andar": null
+      },
+      "urlRegistro": "https://www.youtube.com/watch?v=ftb3_sx5yqo"
+    },
+    {
+      "id": 81115,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/eventos/81115",
+      "dataHoraInicio": "2026-02-26T10:54",
+      "dataHoraFim": "2026-02-26T13:46",
+      "situacao": "Encerrada",
+      "descricaoTipo": "Sessão Deliberativa",
+      "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
+      "localExterno": null,
+      "orgaos": [
+        {
+          "id": 180,
+          "uri": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+          "sigla": "PLEN",
+          "nome": "Plenário",
+          "apelido": "Plenário",
+          "codTipoOrgao": 26,
+          "tipoOrgao": "Plenário Virtual",
+          "nomePublicacao": "Plenário",
+          "nomeResumido": "Plenário"
+        }
+      ],
+      "localCamara": {
+        "nome": "Plenário da Câmara dos Deputados",
+        "predio": null,
+        "sala": null,
+        "andar": null
+      },
+      "urlRegistro": "https://www.youtube.com/watch?v=NMGy1bn5bCY"
+    }
+  ]
+}

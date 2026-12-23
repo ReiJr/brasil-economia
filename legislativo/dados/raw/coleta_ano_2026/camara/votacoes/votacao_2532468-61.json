@@ -1,0 +1,62 @@
+{
+  "resumo": {
+    "id": "2532468-61",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2532468-61",
+    "data": "2026-02-26",
+    "dataHoraRegistro": "2026-02-26T12:47:51",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81115",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Projeto de Lei nº 2.213, de 2025.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2532468,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2532468",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 2213,
+        "ano": 2025,
+        "ementa": "Altera a Lei nº 13.999, de 18 de maio de 2020, para autorizar a utilização de recursos não comprometidos do Fundo Garantidor de Operações (FGO) para a cobertura de operações contratadas no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf).",
+        "dataApresentacao": "2025-07-07T14:09"
+      }
+    ],
+    "id": "2532468-61",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2532468-61",
+    "data": "2026-02-26",
+    "dataHoraRegistro": "2026-02-26T12:47:51",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81115",
+    "idEvento": 81115,
+    "descricao": "Aprovado o Projeto de Lei nº 2.213, de 2025.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-02-26T12:47:24",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": null,
+      "descricao": "Apresentação do PL n. 2213/2025 (Projeto de Lei), pelo Senado Federal, que \"Altera a Lei nº 13.999, de 18 de maio de 2020, para autorizar a utilização de recursos não comprometidos do Fundo Garantidor de Operações (FGO) para a cobertura de operações contratadas no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf)\".",
+      "uriProposicaoCitada": null
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2557801,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2557801",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 3746,
+        "ano": 2025,
+        "ementa": "Requer, nos termos do artigo 155 do Regimento Interno, tramitação sob o regime urgência do Projeto de Lei nº 2.213 de 2025.",
+        "dataApresentacao": "2025-09-09T11:26"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

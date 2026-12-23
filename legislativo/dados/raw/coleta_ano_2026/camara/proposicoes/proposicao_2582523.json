@@ -1,0 +1,43 @@
+{
+  "proposicao": {
+    "id": 2582523,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2582523",
+    "siglaTipo": "PRC",
+    "codTipo": 444,
+    "numero": 80,
+    "ano": 2025,
+    "ementa": "Altera o Regimento Interno da Câmara dos Deputados, para permitir que os membros efetivos da Mesa Diretora possam fazer parte de Liderança e de comissões permanentes e temporárias.",
+    "dataApresentacao": "2025-11-06T19:57",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+    "statusProposicao": {
+      "dataHora": "2026-04-24T00:00",
+      "sequencia": 63,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/160553",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Expedição de Documento",
+      "codTipoTramitacao": "190",
+      "descricaoSituacao": "Transformado em Norma Jurídica",
+      "codSituacao": 1140,
+      "despacho": "Apresentação de Autógrafo.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3117268",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2582523/autores",
+    "descricaoTipo": "Projeto de Resolução de Alteração do Regimento e outros",
+    "ementaDetalhada": "",
+    "keywords": "Alteração, Regimento Interno da Câmara dos Deputados, critério, autorização, Membro efetivo, Mesa Diretora, participação, Liderança partidária, Comissão permanente, Comissão temporária.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3041335",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Processo Legislativo e Atuação Parlamentar"
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "resumo": {
+    "id": "2443767-67",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2443767-67",
+    "data": "2026-12-16",
+    "dataHoraRegistro": "2026-12-16T20:37:32",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 2.616, de 2024, adotado pelo relator da Comissão de Constituição e Justiça e de Cidadania.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2443767,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2443767",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 2616,
+        "ano": 2024,
+        "ementa": "Altera o art. 127 da Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para dispor sobre a perda dos dias remidos.",
+        "dataApresentacao": "2024-06-27T14:29"
+      }
+    ],
+    "id": "2443767-67",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2443767-67",
+    "data": "2026-12-16",
+    "dataHoraRegistro": "2026-12-16T20:37:32",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+    "idEvento": 85774,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 2.616, de 2024, adotado pelo relator da Comissão de Constituição e Justiça e de Cidadania.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-12-16T20:28:29",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-12-16T20:14:26",
+      "descricao": "Parecer proferido em Plenário pelo Relator Dep. Cabo Gilberto Silva (PL/PB) pela:\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 2.616, de 2024, e da Emenda nº 1 da Comissão de Segurança Pública e Combate ao Crime Organizado; e, no mérito, pela aprovação do Projeto de Lei nº 2.616, de 2024, e da Emenda nº 1 da Comissão de Segurança Pública e Combate ao Crime Organizado, na forma do Substitutivo adotado.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666995"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2666996,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666996",
+        "siglaTipo": "SBT",
+        "codTipo": 255,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Altera o art. 127 da Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para dispor sobre a perda dos dias remidos.",
+        "dataApresentacao": "2026-12-16T20:14"
+      },
+      {
+        "id": 2666995,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666995",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pelo Relator Dep. Cabo Gilberto Silva (PL/PB) pela: • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 2.616, de 2024, e da Emenda nº 1 da Comissão de Segurança Pública e Combate ao Crime Organizado; e, no mérito, pela aprovação do Projeto de Lei nº 2.616, de 2024, e da Emenda nº 1 da Comissão de Segurança Pública e Combate ao Crime Organizado, na forma do Substitutivo adotado.",
+        "dataApresentacao": "2026-12-16T12:00"
+      },
+      {
+        "id": 2666483,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666483",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 23,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 2616/2024",
+        "dataApresentacao": "2026-12-16T10:14"
+      },
+      {
+        "id": 2666485,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666485",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 24,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 2616/2024-Requerimento de Retirada de Matéria da Pauta - PL 2616/2024",
+        "dataApresentacao": "2026-12-16T10:14"
+      },
+      {
+        "id": 2668171,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668171",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PL 2616/2024",
+        "dataApresentacao": "2026-12-16T00:00"
+      },
+      {
+        "id": 2665277,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665277",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 21,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 2616/2024",
+        "dataApresentacao": "2026-12-15T09:30"
+      },
+      {
+        "id": 2665278,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665278",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 22,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 2616/2024-Requerimento de Retirada de Matéria da Pauta - PL 2616/2024",
+        "dataApresentacao": "2026-12-15T09:30"
+      },
+      {
+        "id": 2665082,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665082",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 20,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 2616/2024",
+        "dataApresentacao": "2026-12-14T18:10"
+      },
+      {
+        "id": 2664711,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664711",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 18,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 2616/2024",
+        "dataApresentacao": "2026-12-11T10:56"
+      },
+      {
+        "id": 2664712,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664712",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 19,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 2616/2024-Requerimento de Retirada de Matéria da Pauta - PL 2616/2024",
+        "dataApresentacao": "2026-12-11T10:56"
+      },
+      {
+        "id": 2664199,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664199",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 16,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 2616/2024",
+        "dataApresentacao": "2026-12-10T11:32"
+      },
+      {
+        "id": 2664200,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664200",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 17,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 2616/2024-Requerimento de Retirada de Matéria da Pauta - PL 2616/2024",
+        "dataApresentacao": "2026-12-10T11:32"
+      },
+      {
+        "id": 2663979,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663979",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 9,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 2616/2024",
+        "dataApresentacao": "2026-12-09T17:30"
+      },
+      {
+        "id": 2663980,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663980",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 10,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 2616/2024-Requerimento de Retirada de Matéria da Pauta - PL 2616/2024",
+        "dataApresentacao": "2026-12-09T17:30"
+      },
+      {
+        "id": 2663981,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663981",
+        "siglaTipo": "RPD",
+        "codTipo": 892,
+        "numero": 11,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - PL 2616/2024",
+        "dataApresentacao": "2026-12-09T17:30"
+      },
+      {
+        "id": 2663982,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663982",
+        "siglaTipo": "RPD",
+        "codTipo": 1041,
+        "numero": 12,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão Matéria Urgente - PL 2616/2024-Requerimento de Adiamento da Discussão Matéria Urgente - PL 2616/2024",
+        "dataApresentacao": "2026-12-09T17:30"
+      },
+      {
+        "id": 2663983,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663983",
+        "siglaTipo": "RPD",
+        "codTipo": 467,
+        "numero": 13,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação Matéria Urgente - PL 2616/2024",
+        "dataApresentacao": "2026-12-09T17:30"
+      },
+      {
+        "id": 2663984,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663984",
+        "siglaTipo": "RPD",
+        "codTipo": 1043,
+        "numero": 14,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Votação Matéria Urgente - PL 2616/2024-Requerimento de Adiamento da Votação Matéria Urgente - PL 2616/2024",
+        "dataApresentacao": "2026-12-09T17:30"
+      },
+      {
+        "id": 2663986,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663986",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 15,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal - PL 2616/2024",
+        "dataApresentacao": "2026-12-09T17:30"
+      },
+      {
+        "id": 2663912,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663912",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Altera o art. 127 da Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para dispor sobre a perda dos dias remidos.",
+        "dataApresentacao": "2026-12-09T16:18"
+      },
+      {
+        "id": 2663282,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663282",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 2616/2024",
+        "dataApresentacao": "2026-12-08T21:12"
+      },
+      {
+        "id": 2663244,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663244",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Altera o art. 127 da Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para dispor sobre a perda dos dias remidos.",
+        "dataApresentacao": "2026-12-08T20:35"
+      },
+      {
+        "id": 2663131,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663131",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 2616/2024",
+        "dataApresentacao": "2026-12-08T18:39"
+      },
+      {
+        "id": 2663134,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663134",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 2616/2024-Requerimento de Retirada de Matéria da Pauta - PL 2616/2024",
+        "dataApresentacao": "2026-12-08T18:39"
+      },
+      {
+        "id": 2663138,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663138",
+        "siglaTipo": "RPD",
+        "codTipo": 892,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - PL 2616/2024",
+        "dataApresentacao": "2026-12-08T18:39"
+      },
+      {
+        "id": 2663140,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663140",
+        "siglaTipo": "RPD",
+        "codTipo": 467,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação Matéria Urgente - PL 2616/2024",
+        "dataApresentacao": "2026-12-08T18:39"
+      },
+      {
+        "id": 2663141,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663141",
+        "siglaTipo": "RPD",
+        "codTipo": 1041,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão Matéria Urgente - PL 2616/2024-Requerimento de Adiamento da Discussão Matéria Urgente - PL 2616/2024",
+        "dataApresentacao": "2026-12-08T18:39"
+      },
+      {
+        "id": 2663142,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663142",
+        "siglaTipo": "RPD",
+        "codTipo": 1043,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Votação Matéria Urgente - PL 2616/2024-Requerimento de Adiamento da Votação Matéria Urgente - PL 2616/2024",
+        "dataApresentacao": "2026-12-08T18:39"
+      },
+      {
+        "id": 2663143,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663143",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal - PL 2616/2024",
+        "dataApresentacao": "2026-12-08T18:39"
+      },
+      {
+        "id": 2662287,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662287",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Altera o art. 127 da Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para dispor sobre a perda dos dias remidos.",
+        "dataApresentacao": "2026-12-04T11:12"
+      },
+      {
+        "id": 2639642,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2639642",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 3883,
+        "ano": 2026,
+        "ementa": "Requeremos a Vossa Excelência, nos termos do art. 155 do Regimento Interno da Câmara dos Deputados, URGÊNCIA para apreciação do Projeto de Lei nº 2616, de 2024, que ‘Altera o art. 127 da Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para dispor sobre a perda dos dias remidos.’",
+        "dataApresentacao": "2026-07-15T10:50"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

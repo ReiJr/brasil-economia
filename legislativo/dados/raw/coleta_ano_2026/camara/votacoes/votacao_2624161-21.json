@@ -1,0 +1,302 @@
+{
+  "resumo": {
+    "id": "2624161-21",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2624161-21",
+    "data": "2026-09-03",
+    "dataHoraRegistro": "2026-09-03T15:57:34",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82965",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado, em apreciação preliminar, o Parecer da Comissão Mista, na parte em que manifesta opinião favorável quanto ao atendimento dos pressupostos constitucionais de relevância e urgência e de sua adequação financeira e orçamentária, nos termos do artigo 8º da Resolução nº 01, de 2002-CN.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2624161,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2624161",
+        "siglaTipo": "MPV",
+        "codTipo": 291,
+        "numero": 1357,
+        "ano": 2026,
+        "ementa": "Altera o Decreto-Lei nº 1.804, de 3 de setembro de 1980, que dispõe sobre tributação simplificada das remessas postais internacionais.",
+        "dataApresentacao": "2026-05-12T00:00"
+      }
+    ],
+    "id": "2624161-21",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2624161-21",
+    "data": "2026-09-03",
+    "dataHoraRegistro": "2026-09-03T15:57:34",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82965",
+    "idEvento": 82965,
+    "descricao": "Aprovado, em apreciação preliminar, o Parecer da Comissão Mista, na parte em que manifesta opinião favorável quanto ao atendimento dos pressupostos constitucionais de relevância e urgência e de sua adequação financeira e orçamentária, nos termos do artigo 8º da Resolução nº 01, de 2002-CN.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação preliminar em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-09-03T15:57:10",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": null,
+      "descricao": null,
+      "uriProposicaoCitada": null
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2645613,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645613",
+        "siglaTipo": "RPD",
+        "codTipo": 1060,
+        "numero": 14,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - MPV 1357/2026",
+        "dataApresentacao": "2026-09-02T17:24"
+      },
+      {
+        "id": 2645595,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645595",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 11,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - MPV 1357/2026",
+        "dataApresentacao": "2026-09-02T16:40"
+      },
+      {
+        "id": 2645596,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645596",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 13,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - MPV 1357/2026-Destaque para Votação em Separado - MPV 1357/2026",
+        "dataApresentacao": "2026-09-02T16:40"
+      },
+      {
+        "id": 2645593,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645593",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 12,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - MPV 1357/2026",
+        "dataApresentacao": "2026-09-02T16:29"
+      },
+      {
+        "id": 2645584,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645584",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 10,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - MPV 1357/2026",
+        "dataApresentacao": "2026-09-02T16:20"
+      },
+      {
+        "id": 2645586,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645586",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 11,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - MPV 1357/2026-Destaque de Emenda - MPV 1357/2026",
+        "dataApresentacao": "2026-09-02T16:20"
+      },
+      {
+        "id": 2645568,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645568",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - MPV 1357/2026",
+        "dataApresentacao": "2026-09-02T14:49"
+      },
+      {
+        "id": 2645569,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645569",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - MPV 1357/2026-Destaque de Emenda - MPV 1357/2026",
+        "dataApresentacao": "2026-09-02T14:49"
+      },
+      {
+        "id": 2645570,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645570",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - MPV 1357/2026",
+        "dataApresentacao": "2026-09-02T14:49"
+      },
+      {
+        "id": 2645571,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645571",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - MPV 1357/2026-Destaque de Emenda - MPV 1357/2026",
+        "dataApresentacao": "2026-09-02T14:49"
+      },
+      {
+        "id": 2645572,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645572",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - MPV 1357/2026",
+        "dataApresentacao": "2026-09-02T14:49"
+      },
+      {
+        "id": 2645573,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645573",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 9,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - MPV 1357/2026-Destaque de Emenda - MPV 1357/2026",
+        "dataApresentacao": "2026-09-02T14:49"
+      },
+      {
+        "id": 2645574,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645574",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 9,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - MPV 1357/2026",
+        "dataApresentacao": "2026-09-02T14:49"
+      },
+      {
+        "id": 2645575,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645575",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 10,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - MPV 1357/2026-Destaque de Emenda - MPV 1357/2026",
+        "dataApresentacao": "2026-09-02T14:49"
+      },
+      {
+        "id": 2645201,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645201",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - MPV 1357/2026-Destaque de Emenda - MPV 1357/2026",
+        "dataApresentacao": "2026-09-01T15:53"
+      },
+      {
+        "id": 2645197,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645197",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - MPV 1357/2026",
+        "dataApresentacao": "2026-09-01T15:51"
+      },
+      {
+        "id": 2645198,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645198",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - MPV 1357/2026-Destaque de Emenda - MPV 1357/2026",
+        "dataApresentacao": "2026-09-01T15:51"
+      },
+      {
+        "id": 2645012,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645012",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - MPV 1357/2026",
+        "dataApresentacao": "2026-08-31T17:15"
+      },
+      {
+        "id": 2645013,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645013",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - MPV 1357/2026-Destaque de Emenda - MPV 1357/2026",
+        "dataApresentacao": "2026-08-31T17:15"
+      },
+      {
+        "id": 2644998,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2644998",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - MPV 1357/2026",
+        "dataApresentacao": "2026-08-31T17:15"
+      },
+      {
+        "id": 2645000,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645000",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - MPV 1357/2026-Destaque de Emenda - MPV 1357/2026",
+        "dataApresentacao": "2026-08-31T17:15"
+      },
+      {
+        "id": 2645006,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645006",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - MPV 1357/2026",
+        "dataApresentacao": "2026-08-31T17:15"
+      },
+      {
+        "id": 2645009,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645009",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - MPV 1357/2026-Destaque de Emenda - MPV 1357/2026",
+        "dataApresentacao": "2026-08-31T17:15"
+      },
+      {
+        "id": 2645010,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645010",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - MPV 1357/2026",
+        "dataApresentacao": "2026-08-31T17:15"
+      },
+      {
+        "id": 2645011,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645011",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - MPV 1357/2026-Destaque de Emenda - MPV 1357/2026",
+        "dataApresentacao": "2026-08-31T17:15"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

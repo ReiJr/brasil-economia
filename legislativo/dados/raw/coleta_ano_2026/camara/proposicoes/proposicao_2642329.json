@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2642329,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2642329",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 4952,
+    "ano": 2026,
+    "ementa": "Transforma os Centros Federais de Educação Tecnológica de Minas Gerais e do Rio de Janeiro, respectivamente, na Universidade Federal de Ciência e Inovação de Minas Gerais e na Universidade Federal de Ciência e Inovação do Rio de Janeiro, e altera a Lei nº 11.892, de 29 de dezembro de 2008",
+    "dataApresentacao": "2026-08-10T10:05",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "statusProposicao": {
+      "dataHora": "2026-10-01T10:33",
+      "sequencia": 39,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/204480",
+      "regime": "Urgência (Art. 64, CF)",
+      "descricaoTramitacao": "Apresentação de Proposição",
+      "codTipoTramitacao": "100",
+      "descricaoSituacao": "Transformado em Norma Jurídica",
+      "codSituacao": 1140,
+      "despacho": "Recebido o Ofício nº 1396/2026-SF que comunica a restituição de Projeto de Lei sancionado.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3182462",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2642329/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": null,
+    "keywords": "transformação; Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG); Centro Federal de Educação Tecnológica Celso Suckow da Fonseca (CEFET/RJ); Universidade federal; Universidade Federal de Ciência e Inovação de Minas Gerais (UFCI/MG); Universidade Federal de Ciência e Inovação do Rio de Janeiro (UFCI/RJ); Educação superior; Educação tecnológica; Ensino técnico; Pós-graduação; Educação e formação profissional; Pesquisa científica; Extensão universitária; alteração; Lei da Rede Federal de Educação Profissional, Científica e Tecnológica (2008); Autarquia; Autonomia universitária",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169587",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Educação",
+    "Ciência, Tecnologia e Inovação",
+    "Administração Pública"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "proposicao": {
+    "id": 2649824,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2649824",
+    "siglaTipo": "REQ",
+    "codTipo": 392,
+    "numero": 4375,
+    "ano": 2026,
+    "ementa": "Requer regime de urgência na apreciação do PL 2167/2026",
+    "dataApresentacao": "2026-11-03T15:05",
+    "uriOrgaoNumerador": null,
+    "statusProposicao": {
+      "dataHora": "2026-11-04T13:55",
+      "sequencia": 7,
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriUltimoRelator": null,
+      "regime": ".",
+      "descricaoTramitacao": "Aprovação de Proposição (Plenário)",
+      "codTipoTramitacao": "1235",
+      "descricaoSituacao": "Tramitação Finalizada",
+      "codSituacao": 1285,
+      "despacho": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Indefinida"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2649824/autores",
+    "descricaoTipo": "Requerimento de Urgência (Art. 155 do RICD)",
+    "ementaDetalhada": null,
+    "keywords": null,
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3188196",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": []
+}

@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2637883,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2637883",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 3540,
+    "ano": 2026,
+    "ementa": "Altera a Lei nº 7.689, de 15 de dezembro de 1988, e a Lei nº 8.981, de 20 de janeiro de 1995, para fixar alíquota de Contribuição Social sobre Lucro Líquido – CSLL das sociedades resseguradoras locais e para afastar o limite de compensação de prejuízos fiscais e bases de cálculo negativas relativas às atividades de resseguro e retrocessão.",
+    "dataApresentacao": "2026-07-07T20:00",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "statusProposicao": {
+      "dataHora": "2026-10-01T10:41",
+      "sequencia": 41,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/92699",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Apresentação de Proposição",
+      "codTipoTramitacao": "100",
+      "descricaoSituacao": "Transformado em Norma Jurídica",
+      "codSituacao": 1140,
+      "despacho": "Recebido o Ofício nº 1398/2026-SF que comunica a restituição de Projeto de Lei sancionado.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3182464",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2637883/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Alteração, lei federal, fixação, alíquota, Contribuição Social sobre o Lucro Líquido (CSLL), Resseguradora, inaplicação, limite, compensação, prejuízo fiscal, base de cálculo negativa, atividade, resseguro, Retrocessão, Tributação, Benefício Fiscal.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3158459",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Economia",
+    "Finanças Públicas e Orçamento",
+    "Indústria, Comércio e Serviços"
+  ]
+}

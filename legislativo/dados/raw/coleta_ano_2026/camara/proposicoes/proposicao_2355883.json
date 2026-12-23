@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2355883,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2355883",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 1828,
+    "ano": 2023,
+    "ementa": "Autoriza a instalação, em todo o território nacional, de câmeras de reconhecimento facial nas estações ferroviárias e rodoviárias, no interior dos vagões das composições, em vias públicas e repartições públicas; e dá outras providências.",
+    "dataApresentacao": "2023-04-12T17:31",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+    "statusProposicao": {
+      "dataHora": "2026-08-31T00:00",
+      "sequencia": 107,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/204436",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Expedição de Documento",
+      "codTipoTramitacao": "190",
+      "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
+      "codSituacao": 926,
+      "despacho": "Remessa ao Senado Federal por meio do Of. nº 199/2026/SGM-P.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3172923",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2355883/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Autorização, instalação, câmera, reconhecimento facial, estação rodoviária, estação ferroviária, estação de metrô, vagão, via pública, órgão público. _Concessionário (administração pública), estação rodoviária,  estação ferroviária, estação de metrô, parceria público-privada, Órgão de segurança pública, localização, criminoso. _Utilização, imagem, câmera, elucidação, caso suspeito, abuso sexual, contra passageiro.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2257911",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Administração Pública",
+    "Defesa e Segurança",
+    "Viação, Transporte e Mobilidade"
+  ]
+}

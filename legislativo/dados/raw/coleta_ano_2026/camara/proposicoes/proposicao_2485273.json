@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2485273,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2485273",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 657,
+    "ano": 2025,
+    "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial.",
+    "dataApresentacao": "2025-02-25T13:17",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/537480",
+    "statusProposicao": {
+      "dataHora": "2026-12-16T12:00",
+      "sequencia": 73,
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/178946",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Encaminhamento (Plenário)",
+      "codTipoTramitacao": "1243",
+      "descricaoSituacao": "Aguardando Envio ao Senado Federal",
+      "codSituacao": 1293,
+      "despacho": "A matéria vai ao Senado Federal (PL 657-B/2025).",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2485273/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Alteração, Lei de Diretrizes e Bases da Educação Nacional (1996), educação especial, dispensa, laudo médico, diagnóstico médico, pessoa com deficiência, Transtorno Global do Desenvolvimento (TGD), pessoa superdotada, atendimento educacional especializado.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2860488",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Direitos Humanos e Minorias",
+    "Educação",
+    "Saúde"
+  ]
+}

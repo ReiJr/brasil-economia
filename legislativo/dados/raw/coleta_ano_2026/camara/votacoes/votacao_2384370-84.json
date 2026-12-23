@@ -1,0 +1,212 @@
+{
+  "resumo": {
+    "id": "2384370-84",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2384370-84",
+    "data": "2026-06-17",
+    "dataHoraRegistro": "2026-06-17T17:55:50",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82555",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 4.225, de 2023, adotado pela relatora da Comissão de Saúde.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2384370,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2384370",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 4225,
+        "ano": 2023,
+        "ementa": "Dispõe sobre os direitos das pessoas com Transtorno do Déficit de Atenção com Hiperatividade (TDAH), institui o dia da conscientização das pessoas com TDAH e altera a Lei 14.420, de 20 de julho de 2022.",
+        "dataApresentacao": "2023-08-30T15:29"
+      }
+    ],
+    "id": "2384370-84",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2384370-84",
+    "data": "2026-06-17",
+    "dataHoraRegistro": "2026-06-17T17:55:50",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82555",
+    "idEvento": 82555,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 4.225, de 2023, adotado pela relatora da Comissão de Saúde.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-06-17T17:55:18",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-06-17T17:46:06",
+      "descricao": "Leitura realizada em Plenário pelo Dep. Rodrigo Rollemberg (PSB-DF) do parecer da Relatora pela:\r\n• Comissão de Educação, que conclui pela aprovação dos Projetos de Lei nº 4.225/2023, nº 4.375/2023, nº 6.036/2023, nº 149/2024 e n° 6.934/2025 e do Substitutivo da Comissão de Defesa dos Direitos das Pessoas com Deficiência, na forma do Substitutivo adotado pela relatora da Comissão de Saúde.\r\n• Comissão de Saúde, que conclui pela aprovação dos Projetos de Lei nº 4.225/2023, nº 4.375/2023, nº 6.036/2023, nº 149/2024 e n° 6.934/2025 e do Substitutivo da Comissão de Defesa dos Direitos das Pessoas com Deficiência, na forma do Substitutivo adotado.\r\n• Comissão de Finanças e Tributação, que conclui pela não implicação financeira ou orçamentária em aumento ou diminuição da receita e da despesa pública do Projeto de Lei nº 4.225, de 2023, dos apensados (PL nº 4.375/2023, PL nº 6.036/2023, PL nº 149/2024 e PL nº 6.934/2025) e do Substitutivo da Comissão de Defesa dos Direitos das Pessoas com Deficiência, na forma do Substitutivo adotado pela relatora da Comissão de Saúde.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa dos Projetos de Lei nº 4.225/2023, nº 4.375/2023, nº 6.036/2023, nº 149/2024 e n° 6.934/2025, e do Substitutivo da Comissões de Defesa dos Direitos das Pessoas com Deficiência e do Substitutivo adotado pela relatora da Comissão de Saúde.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2633472"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2633472,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2633472",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Leitura realizada em Plenário pelo Dep. Rodrigo Rollemberg (PSB-DF) do parecer da Relatora pela: • Comissão de Educação, que conclui pela aprovação dos Projetos de Lei nº 4.225/2023, nº 4.375/2023, nº 6.036/2023, nº 149/2024 e n° 6.934/2025 e do Substitutivo da Comissão de Defesa dos Direitos das Pessoas com Deficiência, na forma do Substitutivo adotado pela relatora da Comissão de Saúde. • Comissão de Saúde, que conclui pela aprovação dos Projetos de Lei nº 4.225/2023, nº 4.375/2023, nº 6.036/2023, nº 149/2024 e n° 6.934/2025 e do Substitutivo da Comissão de Defesa dos Direitos das Pessoas com Deficiência, na forma do Substitutivo adotado. • Comissão de Finanças e Tributação, que conclui pela não implicação financeira ou orçamentária em aumento ou diminuição da receita e da despesa pública do Projeto de Lei nº 4.225, de 2023, dos apensados (PL nº 4.375/2023, PL nº 6.036/2023, PL nº 149/2024 e PL nº 6.934/2025) e do Substitutivo da Comissão de Defesa dos Direitos das Pessoas com Deficiência, na forma do Substitutivo adotado pela relatora da Comissão de Saúde. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa dos Projetos de Lei nº 4.225/2023, nº 4.375/2023, nº 6.036/2023, nº 149/2024 e n° 6.934/2025, e do Substitutivo da Comissões de Defesa dos Direitos das Pessoas com Deficiência e do Substitutivo adotado pela relatora da Comissão de Saúde.",
+        "dataApresentacao": "2026-06-17T13:55"
+      },
+      {
+        "id": 2639731,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2639731",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PL 4225/2023",
+        "dataApresentacao": "2026-06-17T00:00"
+      },
+      {
+        "id": 2627916,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2627916",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 4225/2023",
+        "dataApresentacao": "2026-05-26T18:22"
+      },
+      {
+        "id": 2627806,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2627806",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 4225/2023",
+        "dataApresentacao": "2026-05-26T16:16"
+      },
+      {
+        "id": 2627807,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2627807",
+        "siglaTipo": "RPD",
+        "codTipo": 892,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - PL 4225/2023",
+        "dataApresentacao": "2026-05-26T16:16"
+      },
+      {
+        "id": 2627808,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2627808",
+        "siglaTipo": "RPD",
+        "codTipo": 467,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação Matéria Urgente - PL 4225/2023",
+        "dataApresentacao": "2026-05-26T16:16"
+      },
+      {
+        "id": 2627809,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2627809",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal - PL 4225/2023",
+        "dataApresentacao": "2026-05-26T16:16"
+      },
+      {
+        "id": 2627810,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2627810",
+        "siglaTipo": "RPD",
+        "codTipo": 1041,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão Matéria Urgente - PL 4225/2023-Requerimento de Adiamento da Discussão Matéria Urgente - PL 4225/2023",
+        "dataApresentacao": "2026-05-26T16:16"
+      },
+      {
+        "id": 2627811,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2627811",
+        "siglaTipo": "RPD",
+        "codTipo": 1043,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Votação Matéria Urgente - PL 4225/2023-Requerimento de Adiamento da Votação Matéria Urgente - PL 4225/2023",
+        "dataApresentacao": "2026-05-26T16:16"
+      },
+      {
+        "id": 2627812,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2627812",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 4225/2023-Requerimento de Retirada de Matéria da Pauta - PL 4225/2023",
+        "dataApresentacao": "2026-05-26T16:16"
+      },
+      {
+        "id": 2620374,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2620374",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Dispõe sobre os direitos das pessoas com Transtorno do Déficit de Atenção com Hiperatividade (TDAH), institui o dia da conscientização das pessoas com TDAH e altera a Lei 14.420, de 20 de julho de 2022.",
+        "dataApresentacao": "2026-04-30T13:02"
+      },
+      {
+        "id": 2614045,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2614045",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Dispõe sobre os direitos das pessoas com Transtorno do Déficit de Atenção com Hiperatividade (TDAH), institui o dia da conscientização das pessoas com TDAH e altera a Lei 14.420, de 20 de julho de 2022.",
+        "dataApresentacao": "2026-04-07T19:11"
+      },
+      {
+        "id": 2611890,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2611890",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "ispõe sobre os direitos das pessoas com Transtorno do Déficit de Atenção com Hiperatividade (TDAH), institui o dia da conscientização das pessoas com TDAH e altera a Lei 14.420, de 20 de julho de 2022.",
+        "dataApresentacao": "2026-03-25T15:07"
+      },
+      {
+        "id": 2603758,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2603758",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Dispõe sobre os direitos das pessoas com Transtorno do Déficit de Atenção com Hiperatividade (TDAH), institui o dia da conscientização das pessoas com TDAH e altera a Lei 14.420, de 20 de julho de 2022.",
+        "dataApresentacao": "2026-02-23T11:01"
+      },
+      {
+        "id": 2559260,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2559260",
+        "siglaTipo": "REQ",
+        "codTipo": 304,
+        "numero": 3767,
+        "ano": 2025,
+        "ementa": "Requer o apensamento do  Projeto de Lei nº 479 de 2025, ao Projeto de Lei nº 4.225, de 2023.",
+        "dataApresentacao": "2025-09-09T19:15"
+      },
+      {
+        "id": 2558612,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2558612",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 3757,
+        "ano": 2025,
+        "ementa": "Requer regime de urgência para apreciação do Projeto de Lei 4.225, de 2023, que “Dispõe sobre os direitos das pessoas com Transtorno do Déficit de Atenção com Hiperatividade (TDAH), institui o dia da conscientização das pessoas com TDAH e altera a Lei 14.420, de 20 de julho de 2022.”",
+        "dataApresentacao": "2025-09-09T14:24"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

@@ -731,9 +731,9 @@
     "arquivo": "snapshots_banco/snapshot_congresso_atual.json",
     "fonte_sistema": "CONGRESSO_COLETA_UNIFICADA",
     "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/",
-    "coletado_em": "2026-12-21T15:20:24.083Z",
-    "raw_sha256": "a3aaa4321e688db44aa703d23ff4dbb1a8859b1e21ab154b7656ce5c239f2c84",
-    "bytes": 2241553
+    "coletado_em": "2026-12-23T11:35:32.391Z",
+    "raw_sha256": "1bf1a15321f363973c0cc30f6fb7ed0d109f399f53bf590dc8a829fdbfecf3c2",
+    "bytes": 7969801
   },
   {
     "arquivo": "coleta_2026-12-21/camara/votacoes/votacao_749470-468.json",
@@ -1006,5 +1006,2589 @@
     "coletado_em": "2026-12-21T04:14:25.364Z",
     "raw_sha256": "5db83e192dafe176b4fbe867c399eb07fea4d4fb883e10b0aca271d5c1575835",
     "bytes": 1929
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/deputados_ativos_2026.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/deputados?itens=100&ordem=ASC&ordenarPor=nome",
+    "coletado_em": "2026-12-23T11:29:21.758Z",
+    "raw_sha256": "2f3f152e50e7824784bed820e8f936089457fb372f264738d780db7d309c0373",
+    "bytes": 221185
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/bimestres/eventos_2026_b1.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/eventos?dataInicio=2026-01-01&dataFim=2026-02-28&idOrgao=180&itens=100&ordem=DESC&ordenarPor=dataHoraInicio",
+    "coletado_em": "2026-12-23T11:29:23.323Z",
+    "raw_sha256": "607f57e66cfe41dffc93543f9b67653bab785d6cb4474922bfe8b25e10089007",
+    "bytes": 11609
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/bimestres/votacoes_2026_b1.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-01-01&dataFim=2026-02-28&idOrgao=180&itens=100&ordem=DESC&ordenarPor=dataHoraRegistro",
+    "coletado_em": "2026-12-23T11:29:23.859Z",
+    "raw_sha256": "7b75e3f1b42e423145b45791298e26c16552c05ddf0ec272aa0de57fbb532607",
+    "bytes": 66007
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/bimestres/eventos_2026_b2.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/eventos?dataInicio=2026-03-01&dataFim=2026-04-30&idOrgao=180&itens=100&ordem=DESC&ordenarPor=dataHoraInicio",
+    "coletado_em": "2026-12-23T11:29:24.639Z",
+    "raw_sha256": "6b64d17fa01b52b256e8fad1c5958b8e36dd83668b7d359c669142da9e3b0824",
+    "bytes": 60617
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/bimestres/votacoes_2026_b2.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-03-01&dataFim=2026-04-30&idOrgao=180&itens=100&ordem=DESC&ordenarPor=dataHoraRegistro",
+    "coletado_em": "2026-12-23T11:29:26.670Z",
+    "raw_sha256": "8b66087530af12e54776983dda223e81024d00fbcd63a73bf32d52c66b2160f7",
+    "bytes": 391769
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/bimestres/eventos_2026_b3.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/eventos?dataInicio=2026-05-01&dataFim=2026-06-30&idOrgao=180&itens=100&ordem=DESC&ordenarPor=dataHoraInicio",
+    "coletado_em": "2026-12-23T11:29:27.128Z",
+    "raw_sha256": "1fe1f8dd06b7e4de40cd21988a1e1fd6226d79dfd797acac9059f593772df9c2",
+    "bytes": 62338
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/bimestres/votacoes_2026_b3.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-05-01&dataFim=2026-06-30&idOrgao=180&itens=100&ordem=DESC&ordenarPor=dataHoraRegistro",
+    "coletado_em": "2026-12-23T11:29:28.083Z",
+    "raw_sha256": "03762cfdc663bed4f50c2506782f3a46d832d9b64f55912d26d0ebe036ca96c5",
+    "bytes": 168197
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/bimestres/eventos_2026_b4.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/eventos?dataInicio=2026-07-01&dataFim=2026-08-31&idOrgao=180&itens=100&ordem=DESC&ordenarPor=dataHoraInicio",
+    "coletado_em": "2026-12-23T11:29:28.355Z",
+    "raw_sha256": "7c6abff7412a8427d5b8f3275c8bf65a297ccf83acb6e987075f2c94de107a5f",
+    "bytes": 31690
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/bimestres/votacoes_2026_b4.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-07-01&dataFim=2026-08-31&idOrgao=180&itens=100&ordem=DESC&ordenarPor=dataHoraRegistro",
+    "coletado_em": "2026-12-23T11:29:30.057Z",
+    "raw_sha256": "944c34de758d6b000974009c229c55dd237e65aa53552aa9746a1d422425733f",
+    "bytes": 124578
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/bimestres/eventos_2026_b5.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/eventos?dataInicio=2026-09-01&dataFim=2026-10-31&idOrgao=180&itens=100&ordem=DESC&ordenarPor=dataHoraInicio",
+    "coletado_em": "2026-12-23T11:29:30.654Z",
+    "raw_sha256": "173f20e9c4841c448d82e2370b219853136d00d42544a97d74e049490d829119",
+    "bytes": 11157
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/bimestres/votacoes_2026_b5.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-09-01&dataFim=2026-10-31&idOrgao=180&itens=100&ordem=DESC&ordenarPor=dataHoraRegistro",
+    "coletado_em": "2026-12-23T11:29:31.652Z",
+    "raw_sha256": "a4ef126d2b23980b8147338f0fb24cb7389a5acb7428838010ca876fe763115b",
+    "bytes": 55780
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/bimestres/eventos_2026_b6.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/eventos?dataInicio=2026-11-01&dataFim=2026-12-23&idOrgao=180&itens=100&ordem=DESC&ordenarPor=dataHoraInicio",
+    "coletado_em": "2026-12-23T11:29:32.057Z",
+    "raw_sha256": "2aa5a128391179b93bea7b6c56572e178742dc51da26dcd16b38e073359774da",
+    "bytes": 51318
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/bimestres/votacoes_2026_b6.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-11-01&dataFim=2026-12-23&idOrgao=180&itens=100&ordem=DESC&ordenarPor=dataHoraRegistro",
+    "coletado_em": "2026-12-23T11:29:36.457Z",
+    "raw_sha256": "112b4932755a28361b94731c09b501d1732cfef2d1fa67f2df6eb79f6dc330e3",
+    "bytes": 502481
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/pautas/pauta_ev_83141.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/eventos/83141/pauta",
+    "coletado_em": "2026-12-23T11:29:36.551Z",
+    "raw_sha256": "b174234948e9d6b8ba48fe257c8fefd017c320d4901859eac2104ca9308324ea",
+    "bytes": 33728
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/pautas/pauta_ev_83188.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/eventos/83188/pauta",
+    "coletado_em": "2026-12-23T11:29:36.620Z",
+    "raw_sha256": "c2d87cd0e5c66fdaf1b01ae77eeeb79f2ea3919b5780f2a4dfedbc84e6fdf1e4",
+    "bytes": 28083
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/pautas/pauta_ev_83159.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/eventos/83159/pauta",
+    "coletado_em": "2026-12-23T11:29:36.629Z",
+    "raw_sha256": "404e3116905803961ad68c96037ee17fa5878c25c79d2334020f20aeceefbe1d",
+    "bytes": 50933
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/pautas/pauta_ev_83266.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/eventos/83266/pauta",
+    "coletado_em": "2026-12-23T11:29:36.738Z",
+    "raw_sha256": "57ab263dbf2547c65f4d58a012df9ba09a4e1cf14f7ffd18d14040867a0e7254",
+    "bytes": 34120
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/pautas/pauta_ev_83243.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/eventos/83243/pauta",
+    "coletado_em": "2026-12-23T11:29:36.822Z",
+    "raw_sha256": "ca3d85816f6a01e21f9767aff9f6c88117d26884d0426a6735b00cd0a1c6d5ef",
+    "bytes": 73803
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/pautas/pauta_ev_83382.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/eventos/83382/pauta",
+    "coletado_em": "2026-12-23T11:29:36.890Z",
+    "raw_sha256": "a2aa5b51099d7fb7d0465454f7d062fd199edb85a28b95afab5676c2186eef0e",
+    "bytes": 18776
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/pautas/pauta_ev_85464.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/eventos/85464/pauta",
+    "coletado_em": "2026-12-23T11:29:37.032Z",
+    "raw_sha256": "eeaab0c47e658eec26af02b94bfc391c907968dc1d69402f90a41b1bed09e66b",
+    "bytes": 33982
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/pautas/pauta_ev_83419.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/eventos/83419/pauta",
+    "coletado_em": "2026-12-23T11:29:37.123Z",
+    "raw_sha256": "7ff76fe6d38dd4975c95227a967aaffa90458abd6b37ca6eb5c20070bad8afa5",
+    "bytes": 58202
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/pautas/pauta_ev_83363.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/eventos/83363/pauta",
+    "coletado_em": "2026-12-23T11:29:37.235Z",
+    "raw_sha256": "f56c9651eb209004b30ac94f041babd35d813b84663cdb9edd27fd442bc827aa",
+    "bytes": 68219
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/pautas/pauta_ev_85492.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/eventos/85492/pauta",
+    "coletado_em": "2026-12-23T11:29:37.281Z",
+    "raw_sha256": "b5ce1e32a681de8bdc67b84d803457ed311391e7b2408501032575b49f508d68",
+    "bytes": 40513
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2592030-35.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2592030-35",
+    "coletado_em": "2026-12-23T11:29:37.909Z",
+    "raw_sha256": "6c73a302b9b1b7b2928afd668afe521208405879d20ebab9c1585c30d2ecba86",
+    "bytes": 9344
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2259555-22.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2259555-22",
+    "coletado_em": "2026-12-23T11:29:38.317Z",
+    "raw_sha256": "e77c83aed6391d4489b7f1079fbf233925489ec7d488c659ab3cf50cad199f29",
+    "bytes": 2575
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2532468-61.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2532468-61",
+    "coletado_em": "2026-12-23T11:29:38.632Z",
+    "raw_sha256": "ac48bfaaa5a7581391f66183e76890a4b9bc816495cf90f807714eb514785d49",
+    "bytes": 2734
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2170535-104.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2170535-104",
+    "coletado_em": "2026-12-23T11:29:38.873Z",
+    "raw_sha256": "ef661396f5be49392a4727749717f63cbc3c7b6fccfe545908d220c336d87665",
+    "bytes": 652
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2265457-20.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2265457-20",
+    "coletado_em": "2026-12-23T11:29:38.922Z",
+    "raw_sha256": "5309a3d2d80a9207d2deffb86f0b17047a9ee69add19b3516956f690973d18b1",
+    "bytes": 2757
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2382675-62.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2382675-62",
+    "coletado_em": "2026-12-23T11:29:39.678Z",
+    "raw_sha256": "d11a48e5c724fa3200261ab4a50720f55ea425d1bfcb833d9bd5feb909d7f666",
+    "bytes": 2612
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2603342-42.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2603342-42",
+    "coletado_em": "2026-12-23T11:29:39.821Z",
+    "raw_sha256": "ce5872a6bbbab9fa8cd6302a772e3f2dce1f602eb933414a069d492eba44ed68",
+    "bytes": 256959
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2603342-21.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2603342-21",
+    "coletado_em": "2026-12-23T11:29:39.977Z",
+    "raw_sha256": "dba8d5d50e46f7d80a7f747ac0a3c0f83c7416c3577213cc2ca4e48397ec346f",
+    "bytes": 8005
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2604172-26.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2604172-26",
+    "coletado_em": "2026-12-23T11:29:40.198Z",
+    "raw_sha256": "3f8b16e02ba298451c0d240f7fe18a992f89318f4d6d93a6aba09e7c6b472a2b",
+    "bytes": 7081
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2604013-18.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2604013-18",
+    "coletado_em": "2026-12-23T11:29:40.360Z",
+    "raw_sha256": "8f85a0e81c274cd19d9a752c98ca8cc55e8c5a3729bb794f63a4473e66eba5a6",
+    "bytes": 4267
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2579832-153.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2579832-153",
+    "coletado_em": "2026-12-23T11:29:40.946Z",
+    "raw_sha256": "f4d60189b019727b57c7f560e2f31e88e7e1005a518f0466e63c8b84f918927e",
+    "bytes": 81049
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2579832-151.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2579832-151",
+    "coletado_em": "2026-12-23T11:29:41.306Z",
+    "raw_sha256": "a93e45b829b467627d249482356d0002df29a95fe6de1dfb3cd0d1cfb97c6e56",
+    "bytes": 81309
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2591970-30.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2591970-30",
+    "coletado_em": "2026-12-23T11:29:41.441Z",
+    "raw_sha256": "c0a1544361dd990b616957b514cf8cd59a0ef87a779b5b3410ffd65e184e5018",
+    "bytes": 10352
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2579832-149.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2579832-149",
+    "coletado_em": "2026-12-23T11:29:41.910Z",
+    "raw_sha256": "45dcd68e5256180ca35ed6adb96d7318a9dfdd60cab80aaeed86cefb3f369924",
+    "bytes": 81310
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2601040-31.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2601040-31",
+    "coletado_em": "2026-12-23T11:29:44.471Z",
+    "raw_sha256": "314be78b211defe02b4c5fa671336d2db5c54d26f2ef481f9ccd3836c8f81d77",
+    "bytes": 229188
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2529801-36.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2529801-36",
+    "coletado_em": "2026-12-23T11:29:45.235Z",
+    "raw_sha256": "16e2a23adb0ee9386fd9150cb821fe720a516a6d31e119fe6b31ae65079905c7",
+    "bytes": 2783
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2591974-30.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2591974-30",
+    "coletado_em": "2026-12-23T11:29:45.431Z",
+    "raw_sha256": "b2a872f5f1c573146aad3a3d493b4f04a73d6742e6c986805de7e76ba4d1d57b",
+    "bytes": 10473
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2412181-88.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2412181-88",
+    "coletado_em": "2026-12-23T11:29:45.536Z",
+    "raw_sha256": "5a5413e31d01ddca0d89d9928a53a1bb2211d4e1f3fdd95591e9a9aaf56b1ca9",
+    "bytes": 10006
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2345500-48.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2345500-48",
+    "coletado_em": "2026-12-23T11:29:45.761Z",
+    "raw_sha256": "2fc446bd5d3621b21ab8bc5f45585dd9c69c9d030c3a7a875f3882df227996b2",
+    "bytes": 2600
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2562173-30.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2562173-30",
+    "coletado_em": "2026-12-23T11:29:46.736Z",
+    "raw_sha256": "02e89de10d2d1c461497426871b570bd475b31628d1eb129d87c1968e0296641",
+    "bytes": 227637
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2617164-10.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2617164-10",
+    "coletado_em": "2026-12-23T11:29:47.190Z",
+    "raw_sha256": "b26525a3847051959f8d7591b67b4f46014c2d3171c45b6557a2e33fa41473af",
+    "bytes": 227469
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2448730-62.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2448730-62",
+    "coletado_em": "2026-12-23T11:29:47.651Z",
+    "raw_sha256": "ba2b71c5e9973b70336957bacbfd278b1e5f6a9a53e0dcbf94608132205b5624",
+    "bytes": 7053
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2456613-24.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2456613-24",
+    "coletado_em": "2026-12-23T11:29:47.876Z",
+    "raw_sha256": "73d2d93e04737d1d55c7da13fb95ad8ad5746effe7c6f9780cb028fc9f699b2b",
+    "bytes": 8402
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2392934-85.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2392934-85",
+    "coletado_em": "2026-12-23T11:29:48.463Z",
+    "raw_sha256": "9e1690ed7893aaf9293d09befcc0bd328e343c86f1e4635e8e38c90e19c01241",
+    "bytes": 8403
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2162116-181.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2162116-181",
+    "coletado_em": "2026-12-23T11:29:49.040Z",
+    "raw_sha256": "39fd70f4aea8423da54f913a6bec338519ff5bbb4844b69ee3b67bebe274e4c7",
+    "bytes": 228033
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2419185-69.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2419185-69",
+    "coletado_em": "2026-12-23T11:29:49.897Z",
+    "raw_sha256": "e29992625323d1d7f3d0718d14860f9aaab4ac4e43fecf12c45a23dba5a52fb4",
+    "bytes": 15760
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2574020-19.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2574020-19",
+    "coletado_em": "2026-12-23T11:29:49.915Z",
+    "raw_sha256": "8a571510fd1e39fa86fcebe7d47f382aa9eeae58bdb24341f5ff86ba33cb7af7",
+    "bytes": 2066
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2317939-74.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2317939-74",
+    "coletado_em": "2026-12-23T11:29:50.095Z",
+    "raw_sha256": "a5e27e5230fb3253aa86d3d79bb88b9667755ef0d9977be4dcee60e2ef523caa",
+    "bytes": 4700
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2162116-178.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2162116-178",
+    "coletado_em": "2026-12-23T11:29:50.190Z",
+    "raw_sha256": "b74ff7079f3a84745d2207c2ad59843f316730bc790b5c15d76c1382f0449f19",
+    "bytes": 265754
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2589152-19.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2589152-19",
+    "coletado_em": "2026-12-23T11:29:50.627Z",
+    "raw_sha256": "661f3d119a77c4805b49b99c79dc88634b91c9b3850542608afbe8d6c3d37ad1",
+    "bytes": 2775
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2368697-51.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2368697-51",
+    "coletado_em": "2026-12-23T11:29:51.838Z",
+    "raw_sha256": "ac899624020fffdc2aed84ee1f0a0198ad0001dd3fe61c89bc02d724afb806f3",
+    "bytes": 32945
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2617614-20.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2617614-20",
+    "coletado_em": "2026-12-23T11:29:52.034Z",
+    "raw_sha256": "0d692a4672d85f3f6db503eebf2efb1e4c9c20f78ced07c640d9a39055f87cf1",
+    "bytes": 4577
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2582523-40.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2582523-40",
+    "coletado_em": "2026-12-23T11:29:52.322Z",
+    "raw_sha256": "0d0231d2508b91fafbc623786ab1484e463690422f8320b6c042fc78357e0ddf",
+    "bytes": 13107
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2234260-169.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2234260-169",
+    "coletado_em": "2026-12-23T11:29:52.368Z",
+    "raw_sha256": "9fe4abdf4e04cc11bdf44de0b3001f58b40b93d0985dba3a34eec5acb56da81a",
+    "bytes": 81439
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2469569-38.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2469569-38",
+    "coletado_em": "2026-12-23T11:29:54.044Z",
+    "raw_sha256": "bf43815995cd5a80447625e038ad192cb69a1aa9a779df03f4163091f374141a",
+    "bytes": 198993
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2384370-84.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2384370-84",
+    "coletado_em": "2026-12-23T11:29:55.016Z",
+    "raw_sha256": "0213e9177f39a116e6b22a5fc8d2ef70686752d3e3e677450e88e5707351b133",
+    "bytes": 11638
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_530513-106.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/530513-106",
+    "coletado_em": "2026-12-23T11:29:55.125Z",
+    "raw_sha256": "5d4f961eecd4726d9e2ba80d4e7dcd61001aea724be6fcf8b2d4df631d1c19e0",
+    "bytes": 2852
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2525254-18.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2525254-18",
+    "coletado_em": "2026-12-23T11:29:55.225Z",
+    "raw_sha256": "1f66b181c2e0033ea9adffea708aa6f8ce7d89cfc2b97245dfc97fb9a23cb925",
+    "bytes": 6292
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2610975-15.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2610975-15",
+    "coletado_em": "2026-12-23T11:29:55.937Z",
+    "raw_sha256": "4037d5391791a8259a529dca9e2b122275b9ebafcfda8ec7ed69a0d5a8dd0880",
+    "bytes": 5027
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2382675-97.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2382675-97",
+    "coletado_em": "2026-12-23T11:29:56.539Z",
+    "raw_sha256": "da7817d46f72a3641dcdcdff159ab59bce16f9f390ab50d03b2af2fe2e854cee",
+    "bytes": 255104
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2566557-49.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2566557-49",
+    "coletado_em": "2026-12-23T11:29:56.817Z",
+    "raw_sha256": "85d19e9b5a1f29ed27f2db043eb9a672eb1cb9e33996a35d4b5f9598198fbc14",
+    "bytes": 6037
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2262777-22.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2262777-22",
+    "coletado_em": "2026-12-23T11:29:57.582Z",
+    "raw_sha256": "632f7e2e1cd8226277f77c210c52bc9fbf688c2ec7ac477ce47c911332c359cd",
+    "bytes": 1965
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2430082-18.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2430082-18",
+    "coletado_em": "2026-12-23T11:29:57.791Z",
+    "raw_sha256": "1631c47e99bdb5c146b0eb741aa592ce98a558abc62178a512e25bce2c371496",
+    "bytes": 2049
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2160480-102.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2160480-102",
+    "coletado_em": "2026-12-23T11:29:57.848Z",
+    "raw_sha256": "c498d651fd2ce0cf4536421781523f7b97c4ae577c625c563fd173d6b39b1906",
+    "bytes": 3092
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2435318-18.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2435318-18",
+    "coletado_em": "2026-12-23T11:29:57.974Z",
+    "raw_sha256": "4ac56759cb6c0e2d3ecfdf2f0c78b064142d674e2238762aec0f96aaa040f4a5",
+    "bytes": 1951
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2630626-19.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2630626-19",
+    "coletado_em": "2026-12-23T11:29:59.023Z",
+    "raw_sha256": "8a69b220abbd51054a37e8e217b247c0eae5e51eb4150b19a29a7c9aad885b8d",
+    "bytes": 5165
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2632835-14.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2632835-14",
+    "coletado_em": "2026-12-23T11:29:59.038Z",
+    "raw_sha256": "4f5454179786b4db6649da4e14ee27af0b043cd5779afd21476a426257a67ac5",
+    "bytes": 2302
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2394657-22.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2394657-22",
+    "coletado_em": "2026-12-23T11:29:59.429Z",
+    "raw_sha256": "5f81874ae0f945ba7352ac548df0126e8030b4f4dad6b6b745ec0913eb532478",
+    "bytes": 2016
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2630608-19.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2630608-19",
+    "coletado_em": "2026-12-23T11:29:59.541Z",
+    "raw_sha256": "e8e5cbbcc2b26b1027040eac390cca864beec326245feca17c4feb160faa9075",
+    "bytes": 4577
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2254065-140.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2254065-140",
+    "coletado_em": "2026-12-23T11:30:00.205Z",
+    "raw_sha256": "4d288373fe963887802b3deb0f9ab7234d9391daafa7b45b880903e02c509ad3",
+    "bytes": 3918
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_592921-66.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/592921-66",
+    "coletado_em": "2026-12-23T11:30:00.980Z",
+    "raw_sha256": "e062685cea5467235d87e7c054d4bc6c865ec9b2dd2784f6a97a9d60a627a53e",
+    "bytes": 5694
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2416899-15.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2416899-15",
+    "coletado_em": "2026-12-23T11:30:01.362Z",
+    "raw_sha256": "13a08b8b4eab86e183b6937e8eecb4eba1c57f252334badc8365ab36950bfa33",
+    "bytes": 2130
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2632245-21.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2632245-21",
+    "coletado_em": "2026-12-23T11:30:01.570Z",
+    "raw_sha256": "70d9601cc85d311dbae0c601bb8e3dc08818a04ffa14db0923b69404e6d31b6e",
+    "bytes": 7090
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2406250-66.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2406250-66",
+    "coletado_em": "2026-12-23T11:30:03.134Z",
+    "raw_sha256": "0530c6d8fb2be026538c4e4169f59426439bf8cd0f35121bc99646be016d2ef4",
+    "bytes": 2120
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2480299-54.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2480299-54",
+    "coletado_em": "2026-12-23T11:30:03.142Z",
+    "raw_sha256": "5138481c5bb3b042d9fd735787a22aef2a551ff7f5a5f6dd87fa0e13aa7a4174",
+    "bytes": 2267
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_289361-83.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/289361-83",
+    "coletado_em": "2026-12-23T11:30:03.614Z",
+    "raw_sha256": "2c33761653e80e2c4a8b95d7414200564675bb1e25deb222e1d8527b1a3ec2ba",
+    "bytes": 13768
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2305879-52.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2305879-52",
+    "coletado_em": "2026-12-23T11:30:04.156Z",
+    "raw_sha256": "d11153db8a31002e133630ab3c4f818316e31ebbe08548859074754bea70efce",
+    "bytes": 2431
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2500126-44.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2500126-44",
+    "coletado_em": "2026-12-23T11:30:04.176Z",
+    "raw_sha256": "422781473a7f84c3a48a28a271be73648ad852c04d04f1f27af92c62abdc2b5f",
+    "bytes": 3973
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_289361-76.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/289361-76",
+    "coletado_em": "2026-12-23T11:30:04.196Z",
+    "raw_sha256": "afc33631d51ef47d85dea69a2b24479f665d266227567ed96bbc53eab4e79fa4",
+    "bytes": 13907
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2314800-41.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2314800-41",
+    "coletado_em": "2026-12-23T11:30:04.208Z",
+    "raw_sha256": "72b5a931f428a8cda99be073d187a366006710fe76bf4263f3c26c54c5d31af4",
+    "bytes": 1850
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2560976-27.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2560976-27",
+    "coletado_em": "2026-12-23T11:30:05.000Z",
+    "raw_sha256": "bf35351dc0359aaeb5e61e9688c7104562a9ab1cea487b96ee1626f53ee80be2",
+    "bytes": 6057
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2355883-84.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2355883-84",
+    "coletado_em": "2026-12-23T11:30:05.144Z",
+    "raw_sha256": "b94fd10cea9a4b2634c6d1db7290885c20bd58cfc73c7bf981e935c758b3fd7f",
+    "bytes": 19060
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2305879-50.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2305879-50",
+    "coletado_em": "2026-12-23T11:30:05.540Z",
+    "raw_sha256": "2f6ef618808c34c66941a82473806c6c90f54cedebeff1eee751c7da7b1dfc7a",
+    "bytes": 2281
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2355883-87.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2355883-87",
+    "coletado_em": "2026-12-23T11:30:05.806Z",
+    "raw_sha256": "ec2ad63abf674c7b675b5ef3d669d533868b7c762e9f51d693d033c1d7f67c7e",
+    "bytes": 18933
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2637883-17.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2637883-17",
+    "coletado_em": "2026-12-23T11:30:05.838Z",
+    "raw_sha256": "a6b1120fdc3b1e4db52334407fc44c7ad96a2f46c5976c93ff63a45af43d1c8e",
+    "bytes": 6844
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2625609-21.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2625609-21",
+    "coletado_em": "2026-12-23T11:30:06.934Z",
+    "raw_sha256": "d91d93c71ad0897fa7cc90c28d07cb34ddd052afddd0b567d475da65d26a561a",
+    "bytes": 5007
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2355750-92.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2355750-92",
+    "coletado_em": "2026-12-23T11:30:07.022Z",
+    "raw_sha256": "785130ff5038b70c87de9f8cb2a11d696cabd1cc55cc207df5e86c6249dddf89",
+    "bytes": 8619
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_582036-114.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/582036-114",
+    "coletado_em": "2026-12-23T11:30:07.308Z",
+    "raw_sha256": "60ba2ebdb4843b348d2fac6cb649062a7d7094b6d224165f6aaa4f9ab0a0c6f0",
+    "bytes": 8902
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2580259-24.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2580259-24",
+    "coletado_em": "2026-12-23T11:30:08.605Z",
+    "raw_sha256": "9142f3455049c6840ae10c101510daf668328c2e7fe3fd1bf71edc5fbd367979",
+    "bytes": 246268
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2611992-24.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2611992-24",
+    "coletado_em": "2026-12-23T11:30:09.147Z",
+    "raw_sha256": "b0dd5894ba9408c4aea1420d07e3c12087bd150bff8e543094150910050d4016",
+    "bytes": 207020
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2620930-35.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2620930-35",
+    "coletado_em": "2026-12-23T11:30:09.871Z",
+    "raw_sha256": "a807436b9c08c61a37e7d81ed5a8c976d224daca3acdb976d863b50df972fc0d",
+    "bytes": 2188
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2620905-53.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2620905-53",
+    "coletado_em": "2026-12-23T11:30:10.189Z",
+    "raw_sha256": "15f7afd3f8f64d16cbb6467fcc1c614b484753cadd8461afc3fbdec922edfca5",
+    "bytes": 10437
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2416877-89.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2416877-89",
+    "coletado_em": "2026-12-23T11:30:10.349Z",
+    "raw_sha256": "f2f2dbb1b5b33169fb5faf611a71f113cf85de27a14d63ccb6c7ea0d6f0b98a5",
+    "bytes": 8975
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2637101-46.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2637101-46",
+    "coletado_em": "2026-12-23T11:30:10.466Z",
+    "raw_sha256": "66271ad29c8cc95b2b79607c91021a3b3b0696b3a4fcf6d5c418876e881837c5",
+    "bytes": 7337
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2572799-46.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2572799-46",
+    "coletado_em": "2026-12-23T11:30:10.588Z",
+    "raw_sha256": "55508117b907af7b10c9f55cf48080d75f2756e22af298a8ad2a542daf4a09e3",
+    "bytes": 5421
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2353617-79.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2353617-79",
+    "coletado_em": "2026-12-23T11:30:11.831Z",
+    "raw_sha256": "e82e752fcaeaab940d288c982201ff855a7991c3af564578c065d9d0c1569484",
+    "bytes": 10491
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2634542-22.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2634542-22",
+    "coletado_em": "2026-12-23T11:30:11.839Z",
+    "raw_sha256": "46f40ee2ca66266cbf1ee9d24a2ecf89ca4d70effcf49e0cf0df0168eb6f44c9",
+    "bytes": 2705
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2648807-19.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2648807-19",
+    "coletado_em": "2026-12-23T11:30:12.033Z",
+    "raw_sha256": "8e952a6b2a9c021e8b40e07e501102c14061d5cd000039e2b6918043442b073d",
+    "bytes": 9448
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2634542-24.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2634542-24",
+    "coletado_em": "2026-12-23T11:30:12.353Z",
+    "raw_sha256": "416c2aac0a385ec88059347a7ecf78ff810272284da2717a4ea176bdf16d13ac",
+    "bytes": 2410
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2637101-40.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2637101-40",
+    "coletado_em": "2026-12-23T11:30:12.450Z",
+    "raw_sha256": "d7520ff1d6a6ab79cfe8899d3207ca8955325fc2a4fe6e575aaec88c78dec6a3",
+    "bytes": 7747
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2634392-23.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2634392-23",
+    "coletado_em": "2026-12-23T11:30:13.130Z",
+    "raw_sha256": "0e8b5163b5dba5af43917be7e600f033494afd9a2b266b9514983cc423643c63",
+    "bytes": 2323
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2634392-21.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2634392-21",
+    "coletado_em": "2026-12-23T11:30:14.054Z",
+    "raw_sha256": "4b008fa3fa30f76a7d214fa31abfb2bb538dcdf03e86eeb064da84fdef7e6a36",
+    "bytes": 2826
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2624161-21.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2624161-21",
+    "coletado_em": "2026-12-23T11:30:14.067Z",
+    "raw_sha256": "a173b4574cc34a33fcf858cfca01944a1f462b82b6efa9c1fdd1ccd1a2be8d92",
+    "bytes": 10997
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2642329-22.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2642329-22",
+    "coletado_em": "2026-12-23T11:30:14.101Z",
+    "raw_sha256": "3658ea20737b5d367a8e14fe96792fe51ebf327bb500aa2d4e0285322b58cd8a",
+    "bytes": 6138
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2545792-26.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2545792-26",
+    "coletado_em": "2026-12-23T11:30:14.505Z",
+    "raw_sha256": "8fd2483723bcf5a21683376e00206ce4e38572209f63f5d2bee8656cac0740d0",
+    "bytes": 2734
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2645346-18.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2645346-18",
+    "coletado_em": "2026-12-23T11:30:14.814Z",
+    "raw_sha256": "7ffa6d99d86b2493734670951f7348827687c9a151fa45d3afc0fb35c25c2ca8",
+    "bytes": 263506
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2539048-45.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2539048-45",
+    "coletado_em": "2026-12-23T11:30:15.423Z",
+    "raw_sha256": "17b144df64c03618dd0178a2b64381ca5c3861f71b7f97b633c713c3cee0a209",
+    "bytes": 10109
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2642328-21.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2642328-21",
+    "coletado_em": "2026-12-23T11:30:15.688Z",
+    "raw_sha256": "01c52a575c8ea9afc427e9d3dce8102380ffb52dfcc06cf2430a0299765d31ae",
+    "bytes": 3948
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2642167-20.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2642167-20",
+    "coletado_em": "2026-12-23T11:30:15.756Z",
+    "raw_sha256": "27843382059cf63d7d66162eb0862514d5239cdab88bb2129e6507a9546d2455",
+    "bytes": 5481
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2639657-19.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2639657-19",
+    "coletado_em": "2026-12-23T11:30:16.630Z",
+    "raw_sha256": "1a03e6c6e1e70712d1b959516cfc11832f1f862fda51769f2880e328b11e0806",
+    "bytes": 4049
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2655687-32.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2655687-32",
+    "coletado_em": "2026-12-23T11:30:16.888Z",
+    "raw_sha256": "ea9c4cc29f00dba6f2e48353d43a1fb1240e5a6fd89ee81ab82f749aa41b88b1",
+    "bytes": 12221
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2667396-14.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2667396-14",
+    "coletado_em": "2026-12-23T11:30:17.885Z",
+    "raw_sha256": "d7162609a10ed628ef02412fc076af7179bff7151ee6b16f00a1084c26b4ff92",
+    "bytes": 2530
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2643842-33.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2643842-33",
+    "coletado_em": "2026-12-23T11:30:18.094Z",
+    "raw_sha256": "7beaea979249bb251be5a1b89db1f3fa6e0f4824669d4b235fdc98bee7105f9d",
+    "bytes": 9703
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2655687-28.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2655687-28",
+    "coletado_em": "2026-12-23T11:30:18.290Z",
+    "raw_sha256": "8bf6bc5a43e94db1b768a00a2c5a4ef681fa0765424902ce67ef4c318c068690",
+    "bytes": 12220
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2661182-18.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661182-18",
+    "coletado_em": "2026-12-23T11:30:18.476Z",
+    "raw_sha256": "30f5984534d0038945ff0da61894d37cbab545a2e3c5669bb0b90e85c8249935",
+    "bytes": 5138
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2662557-16.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662557-16",
+    "coletado_em": "2026-12-23T11:30:18.926Z",
+    "raw_sha256": "f2ae47142d59af305b2f3c70af4098895be85957d26bada125b5bde1be66aa4c",
+    "bytes": 4661
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2155928-62.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2155928-62",
+    "coletado_em": "2026-12-23T11:30:19.143Z",
+    "raw_sha256": "bff0c83b7086f2a4b4c07bd92e7bbd27c519e8a746cd58382eede9b689e6d54a",
+    "bytes": 4504
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2647154-70.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2647154-70",
+    "coletado_em": "2026-12-23T11:30:19.325Z",
+    "raw_sha256": "1b9aedfe80463a2dcff458f567a4195e8bec27ebde245afc6516d9cea0031714",
+    "bytes": 37991
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2573623-54.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2573623-54",
+    "coletado_em": "2026-12-23T11:30:19.523Z",
+    "raw_sha256": "863ed9e52584677de807dbdd7450768bab63c680c7232de63a36c6ceba085e64",
+    "bytes": 8120
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2652176-28.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2652176-28",
+    "coletado_em": "2026-12-23T11:30:19.723Z",
+    "raw_sha256": "13e8d5aab8c1222f3c620e3b04058e85fc5a679efcfbe45d808e026bcd32961d",
+    "bytes": 4438
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2561480-42.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2561480-42",
+    "coletado_em": "2026-12-23T11:30:20.174Z",
+    "raw_sha256": "73a09935ae062370d1965fb3c7651ae24316cbc9c080e7591950769e18283914",
+    "bytes": 12469
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2639692-60.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2639692-60",
+    "coletado_em": "2026-12-23T11:30:20.371Z",
+    "raw_sha256": "4e20af56b198d644fa30cc4688d7463d8c1ac543a4a8450ce510129d0741a457",
+    "bytes": 41571
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2624348-55.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2624348-55",
+    "coletado_em": "2026-12-23T11:30:20.775Z",
+    "raw_sha256": "96b5140a82aba01864dbfbc37434b37f071806882a3916eb5cb3f70bd1f13c49",
+    "bytes": 12868
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2485273-69.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2485273-69",
+    "coletado_em": "2026-12-23T11:30:20.974Z",
+    "raw_sha256": "e9230ad2dd8e76cff8f229afca3f2aa186e4ebfc5dbdc901c1c50cd0205f80d7",
+    "bytes": 5641
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2639692-58.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2639692-58",
+    "coletado_em": "2026-12-23T11:30:21.191Z",
+    "raw_sha256": "617692346095f93cbc7ecee3630c0b0e5a55751c2a2d7c94bee498b088fb810c",
+    "bytes": 295401
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2611658-34.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2611658-34",
+    "coletado_em": "2026-12-23T11:30:21.376Z",
+    "raw_sha256": "917720225076e35e68efad72dd72c102672a114a3068888d6c5f8c451130098b",
+    "bytes": 3551
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2443767-67.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2443767-67",
+    "coletado_em": "2026-12-23T11:30:21.675Z",
+    "raw_sha256": "8a07023e0f97d700c277f883f20c26306578b90c30ecfbe8378c938ca12bf373",
+    "bytes": 15006
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/votacoes/votacao_2331573-117.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2331573-117",
+    "coletado_em": "2026-12-23T11:30:21.768Z",
+    "raw_sha256": "a5a9d6fbefbff7ed1ef0fb4e9cf3db4c2bfae6f89dd8d438fff7375cee466999",
+    "bytes": 24900
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2592030.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2592030",
+    "coletado_em": "2026-12-23T11:30:22.090Z",
+    "raw_sha256": "c788f4146fffa9dd7df1918e0f72e1444cb00e3d25b96f04f8bb698932e8f26f",
+    "bytes": 2152
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2259555.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2259555",
+    "coletado_em": "2026-12-23T11:30:22.211Z",
+    "raw_sha256": "c1d0333697d5889051454f9bea8e0d20ce61d0cfaabeaaf0f1195ff501976561",
+    "bytes": 1921
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2265457.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2265457",
+    "coletado_em": "2026-12-23T11:30:22.310Z",
+    "raw_sha256": "df451d5189b9cdab8215dca330a7cba052aa84228199cb5e3e39e0f94f152c78",
+    "bytes": 2945
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2382675.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2382675",
+    "coletado_em": "2026-12-23T11:30:22.381Z",
+    "raw_sha256": "ec5a2430c3a27490fa016987a0893f0f7d72841559ed2000c508e50e17797806",
+    "bytes": 2291
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2603342.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2603342",
+    "coletado_em": "2026-12-23T11:30:22.503Z",
+    "raw_sha256": "7c91aaa7c4d0c5f496d5efb2d46b3c3a6c0f3afe7ffdbaecfe684d5e279b2d5e",
+    "bytes": 1868
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2532468.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2532468",
+    "coletado_em": "2026-12-23T11:30:22.679Z",
+    "raw_sha256": "4ca391851a9b29ea938b7e227d9dc373cc22b59d18c7c1887e5248afdf8bfd34",
+    "bytes": 2340
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2604013.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604013",
+    "coletado_em": "2026-12-23T11:30:23.245Z",
+    "raw_sha256": "bff887be50e20a870c81908180806b4f0b852edb5b6c93812046118ae0d74b3e",
+    "bytes": 2052
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2579832.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2579832",
+    "coletado_em": "2026-12-23T11:30:23.297Z",
+    "raw_sha256": "b3ed6fe085ac376b2624a615fd6db2e257b8479d17857d0957db0714e1fb54d3",
+    "bytes": 2737
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2604172.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604172",
+    "coletado_em": "2026-12-23T11:30:23.390Z",
+    "raw_sha256": "6b6d166dca7282779ae5e3cf053d36b5c7b2ed881dae9150b5ea0ba0e8c0faaf",
+    "bytes": 2010
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2529801.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2529801",
+    "coletado_em": "2026-12-23T11:30:23.422Z",
+    "raw_sha256": "365099c9114b67779cd21cbe48ff60d8c21ab1214cfb82ceb06b930493ec1744",
+    "bytes": 2221
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2601040.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2601040",
+    "coletado_em": "2026-12-23T11:30:23.596Z",
+    "raw_sha256": "9411b30d2c9ba555a4acb68c4d9a95840a81c68ce2f9e4a474d245eb59c8cf07",
+    "bytes": 2378
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2591970.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2591970",
+    "coletado_em": "2026-12-23T11:30:23.773Z",
+    "raw_sha256": "5c18cde9d49cb84b9f198bdac173595f03bbc85ab14dfc2acfce00f733b6426c",
+    "bytes": 2340
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2412181.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2412181",
+    "coletado_em": "2026-12-23T11:30:23.862Z",
+    "raw_sha256": "83fc0ee6ab06a7e7b0db28cca1937a37032849e0427f04178ba109d453fe03e0",
+    "bytes": 2267
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2562173.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2562173",
+    "coletado_em": "2026-12-23T11:30:24.252Z",
+    "raw_sha256": "5c42dbf7a13da6bc50f291baa11fa4d9d4a1a544d865c67a5ec6d365f780c706",
+    "bytes": 2648
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2448730.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2448730",
+    "coletado_em": "2026-12-23T11:30:24.432Z",
+    "raw_sha256": "c5e3ffb95f71b02079adb81614b3bc73cc95dd6b322f6e7921953745ce0c0e18",
+    "bytes": 2016
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2591974.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2591974",
+    "coletado_em": "2026-12-23T11:30:24.574Z",
+    "raw_sha256": "4943cb1ad4e38033cd0410cd5bbc400aa3fff00954fa51c13584cc02bb77c50f",
+    "bytes": 2532
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2456613.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2456613",
+    "coletado_em": "2026-12-23T11:30:24.789Z",
+    "raw_sha256": "43bf067aff334e31058926b9eb37fa390a3348621b9ac91456e2773db8c65041",
+    "bytes": 1958
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2162116.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2162116",
+    "coletado_em": "2026-12-23T11:30:25.051Z",
+    "raw_sha256": "aa2d5684d63614112b637f77eb4d1418a5924d2d97cf08808f6354280b4fc861",
+    "bytes": 1887
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2317939.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2317939",
+    "coletado_em": "2026-12-23T11:30:25.265Z",
+    "raw_sha256": "f66003145c32360801efaeb18ba3fa27bccdaa3e503d98d45ca2004a0dee318e",
+    "bytes": 2226
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2392934.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2392934",
+    "coletado_em": "2026-12-23T11:30:25.387Z",
+    "raw_sha256": "aef24d1dbd8ac4837c3fa766fb45538953634840806bd97394296a74c999ffa8",
+    "bytes": 1845
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2419185.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2419185",
+    "coletado_em": "2026-12-23T11:30:25.449Z",
+    "raw_sha256": "876fbccf289bc168a523b5eed1b06a097e73af18d5e35b5fea6f2add96e5f002",
+    "bytes": 2128
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2574020.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2574020",
+    "coletado_em": "2026-12-23T11:30:25.658Z",
+    "raw_sha256": "3d6a3f0b758de90039ea029ee6bb7b2e2755152dd951f5a611ab38e1cad7ff30",
+    "bytes": 2052
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2617614.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617614",
+    "coletado_em": "2026-12-23T11:30:25.934Z",
+    "raw_sha256": "f7bf8bfb74ba87131bd15e3575338d43b8ce486f7a4e0199cbc9e45faa19acdc",
+    "bytes": 1765
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2368697.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2368697",
+    "coletado_em": "2026-12-23T11:30:26.070Z",
+    "raw_sha256": "4caddb899a56c9bc226fe61029f987a31338b61d037c4b28fb7aa5ee482082f4",
+    "bytes": 3358
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2234260.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2234260",
+    "coletado_em": "2026-12-23T11:30:26.108Z",
+    "raw_sha256": "eac625793647377d49c5e7c694e3bf25acb8cde93dbffc4ef62ba2e0a4d2917e",
+    "bytes": 2219
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2469569.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2469569",
+    "coletado_em": "2026-12-23T11:30:26.436Z",
+    "raw_sha256": "fa79dcb26a604501fcf5a5eab1c63edb0b311979eb249e1316848126a983659d",
+    "bytes": 2146
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2582523.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2582523",
+    "coletado_em": "2026-12-23T11:30:26.496Z",
+    "raw_sha256": "c31e4cb511e5e54948f4d93f68840f071e849513720bc731299f5e35202e8c4c",
+    "bytes": 2025
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2589152.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2589152",
+    "coletado_em": "2026-12-23T11:30:26.645Z",
+    "raw_sha256": "4e526fdd0f6e991e3e561c30d694f58916e5b60b1f79601bd3840c3e0ac78ee8",
+    "bytes": 3284
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2610975.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2610975",
+    "coletado_em": "2026-12-23T11:30:26.918Z",
+    "raw_sha256": "73682ce5e10472c3500e31fb90b1be6c6f08ec4e045e4ef1df3fdfe44b914ff0",
+    "bytes": 2354
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2525254.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2525254",
+    "coletado_em": "2026-12-23T11:30:27.103Z",
+    "raw_sha256": "8893d578603ad2a4b061c35057e30d38a45f5e47f0374af37e32cdf0423f6628",
+    "bytes": 2443
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_530513.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/530513",
+    "coletado_em": "2026-12-23T11:30:27.242Z",
+    "raw_sha256": "5d5c0b815d6b0376948d08a5fe5fa47fa495a5e8fc04abc78ab049a3b84ff426",
+    "bytes": 1986
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2566557.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2566557",
+    "coletado_em": "2026-12-23T11:30:27.307Z",
+    "raw_sha256": "a6dadb1a770c249a9af0e949c40dd5253a1ce4007b5542cc965c14b9fd5b85ac",
+    "bytes": 2041
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2262777.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2262777",
+    "coletado_em": "2026-12-23T11:30:27.342Z",
+    "raw_sha256": "590c15e8bc307acc8180fdb381e532b7b8755c58884f7946b03681e6edc9626b",
+    "bytes": 1969
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2384370.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2384370",
+    "coletado_em": "2026-12-23T11:30:27.552Z",
+    "raw_sha256": "39c45c7491343c89ccb417ec17edf32bf315045ca75a46cf1206512cbbeb2eb7",
+    "bytes": 2401
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2630626.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2630626",
+    "coletado_em": "2026-12-23T11:30:27.695Z",
+    "raw_sha256": "aed7eab14c73c6d35aa39f26e0ff9c6728fbdfa9bc58724fa58873f3f981c048",
+    "bytes": 2026
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2435318.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2435318",
+    "coletado_em": "2026-12-23T11:30:28.143Z",
+    "raw_sha256": "938e6cd18c283290d1e532b9f8396d022eb82e92f9c93dc8818947562813594b",
+    "bytes": 2170
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2394657.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2394657",
+    "coletado_em": "2026-12-23T11:30:28.151Z",
+    "raw_sha256": "fe5c40c9a2753c110ffa4c608f1f94a53a61e9e8417eee16a51be1d66ec86e5a",
+    "bytes": 2107
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2632835.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2632835",
+    "coletado_em": "2026-12-23T11:30:28.266Z",
+    "raw_sha256": "cf32eed69f969d0fc3eb651c195df40e6a340674cf2810bd806dbc8f20b25c1a",
+    "bytes": 1608
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2160480.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2160480",
+    "coletado_em": "2026-12-23T11:30:28.328Z",
+    "raw_sha256": "3fb9308e7254c9224173ba21aaea33f2e3c2f78e9eb0d9b23a0cd5347e82a4f0",
+    "bytes": 2131
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2430082.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2430082",
+    "coletado_em": "2026-12-23T11:30:28.444Z",
+    "raw_sha256": "b87cafcc1d51a8b3bc2eea70046f2f52578f0f998cdeac45ff7cb4897c540941",
+    "bytes": 2158
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2630608.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2630608",
+    "coletado_em": "2026-12-23T11:30:28.528Z",
+    "raw_sha256": "ebe17261e5a4f511f0b6a8f5f57053a77d9e4db6eb558f8d1dc2541ce0810bfd",
+    "bytes": 2098
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2416899.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2416899",
+    "coletado_em": "2026-12-23T11:30:28.892Z",
+    "raw_sha256": "ad8733eed352efd2283069274efe4b57e3658a4a331e4d7b10f0552aa7d9830c",
+    "bytes": 1925
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2406250.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2406250",
+    "coletado_em": "2026-12-23T11:30:28.903Z",
+    "raw_sha256": "8e6a1938368b5286c2eae045cce19fd0f860f040fda62b33ed1780ae6365caf1",
+    "bytes": 2190
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_592921.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/592921",
+    "coletado_em": "2026-12-23T11:30:29.101Z",
+    "raw_sha256": "c09c0a32e7e5d3ee83d40d6923e2b6bce2fddfd2b0f41a1d83bc1bb8be47d30d",
+    "bytes": 2014
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2632245.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2632245",
+    "coletado_em": "2026-12-23T11:30:29.207Z",
+    "raw_sha256": "c6d9680cdbc875ee3ee68d0cfc684238ee6319c3f7ba1b076f6cf0a494e25b2e",
+    "bytes": 2116
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2254065.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2254065",
+    "coletado_em": "2026-12-23T11:30:29.415Z",
+    "raw_sha256": "7afa697e0f1c2364afa956808bf04d0a4f83d64c46aaf9dc251fbdc3bd42cb3c",
+    "bytes": 1828
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2305879.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2305879",
+    "coletado_em": "2026-12-23T11:30:29.682Z",
+    "raw_sha256": "1198c3b36624e226e738493f919544c3db6fc81ecbca67840c905400053e79a9",
+    "bytes": 2142
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2500126.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2500126",
+    "coletado_em": "2026-12-23T11:30:29.812Z",
+    "raw_sha256": "32255a8f08241788ff5fe9ad787143ca29fd02f0b5f712442ff6012353448d0f",
+    "bytes": 1946
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2480299.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2480299",
+    "coletado_em": "2026-12-23T11:30:29.928Z",
+    "raw_sha256": "f714b1b32264d2f5f39f3bc52ef964066d78d4ab982f57e30c31c48f9ee7119a",
+    "bytes": 2215
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_289361.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/289361",
+    "coletado_em": "2026-12-23T11:30:30.025Z",
+    "raw_sha256": "53ecc2fb869366d29e3dc4562e1e6d443a64ea1ba8de5692a242119dd4ca16b8",
+    "bytes": 1852
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2560976.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560976",
+    "coletado_em": "2026-12-23T11:30:30.266Z",
+    "raw_sha256": "ea4c35205fc1e37911dedcb94b3679c22c5e65142526a1b7ca658c20d2071d9d",
+    "bytes": 2336
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2314800.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2314800",
+    "coletado_em": "2026-12-23T11:30:30.502Z",
+    "raw_sha256": "ab645446e98ac857b4bc3673f2717cb80f5282d86cf93646c6727cf2a72aefb7",
+    "bytes": 2039
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2355750.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2355750",
+    "coletado_em": "2026-12-23T11:30:30.922Z",
+    "raw_sha256": "fbf87b1725a5802124b4aa8b93cd5a85a6d3c894a0a52011d9eea05bd52db52f",
+    "bytes": 2114
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2637883.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2637883",
+    "coletado_em": "2026-12-23T11:30:30.963Z",
+    "raw_sha256": "e29f2609a285df23008e2893e875c93f4e57faa1e154bfa3cc3e13a7ab9bdb8a",
+    "bytes": 2338
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2580259.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2580259",
+    "coletado_em": "2026-12-23T11:30:31.083Z",
+    "raw_sha256": "acfaa3a94f37333c70d05ed56ae49e544cea180405aeb0edbdc726385a9a8765",
+    "bytes": 2500
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2625609.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2625609",
+    "coletado_em": "2026-12-23T11:30:31.361Z",
+    "raw_sha256": "143067462a842baf3fc0dc0e9574d94e2bde2d1bcc12764e61cf47ae4ec7759a",
+    "bytes": 2692
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_582036.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/582036",
+    "coletado_em": "2026-12-23T11:30:31.474Z",
+    "raw_sha256": "43eed8410ae70c8755e524cacd4f61243babc278b13dd8000543427a7762d105",
+    "bytes": 2087
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2355883.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2355883",
+    "coletado_em": "2026-12-23T11:30:31.698Z",
+    "raw_sha256": "2ea661df676b439856f4fb5cff922a9431df28ff4f28e28e94aa99949f63ddd8",
+    "bytes": 2434
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2637101.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2637101",
+    "coletado_em": "2026-12-23T11:30:31.963Z",
+    "raw_sha256": "5755d43c76832158cd6406bd3e48df87c399d78745c2b6850467a8a63a41c340",
+    "bytes": 3334
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2611992.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2611992",
+    "coletado_em": "2026-12-23T11:30:32.299Z",
+    "raw_sha256": "747b558874c9a3365ab846648fc70f99e2efbda4231efe530e07e82c751f990c",
+    "bytes": 2483
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2572799.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2572799",
+    "coletado_em": "2026-12-23T11:30:32.761Z",
+    "raw_sha256": "87f97c01228f6806ae1c511d3fdb1d4bfce3b668fb21a9a2c29338762a5b6330",
+    "bytes": 1938
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2620905.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2620905",
+    "coletado_em": "2026-12-23T11:30:33.067Z",
+    "raw_sha256": "2cd70bfb42c80f1cdc3ca754101bea5e9e500203a20a77c8b6607cb6a800cd08",
+    "bytes": 2518
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2620930.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2620930",
+    "coletado_em": "2026-12-23T11:30:33.288Z",
+    "raw_sha256": "0814a3a8ce6f3f3753fa659601d9dab533338a2551aa8082194d19c528a7210d",
+    "bytes": 2190
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2416877.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2416877",
+    "coletado_em": "2026-12-23T11:30:33.933Z",
+    "raw_sha256": "d0dfc350e6fcabc411ffe0544867f2e1dc9767a64edd2c47b167ba7cd9bc146a",
+    "bytes": 2098
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2353617.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2353617",
+    "coletado_em": "2026-12-23T11:30:34.024Z",
+    "raw_sha256": "af7e265f68ef835f44b159af57712df1d1abeeb08c274a790421e68d6f31a054",
+    "bytes": 2280
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2634392.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2634392",
+    "coletado_em": "2026-12-23T11:30:34.399Z",
+    "raw_sha256": "a1a3108147183ff272399ab1ed9423a421123ed8322c3a292c663e665fe8543f",
+    "bytes": 2206
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2648807.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2648807",
+    "coletado_em": "2026-12-23T11:30:34.417Z",
+    "raw_sha256": "4ed435c2fece1cc1d735b70764217974f24bc80044fd5f058476a3cfe0ad8e30",
+    "bytes": 2556
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2624161.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2624161",
+    "coletado_em": "2026-12-23T11:30:34.601Z",
+    "raw_sha256": "8a8a99572c605f2cffe9d6d953abb40a3b1964023660de9c60950eaa577f8134",
+    "bytes": 2131
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2634542.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2634542",
+    "coletado_em": "2026-12-23T11:30:34.644Z",
+    "raw_sha256": "cb6a6495036c1833d08b50c92f36abf4516d8c41a1a0104c79d2422193d50e01",
+    "bytes": 2604
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2642329.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2642329",
+    "coletado_em": "2026-12-23T11:30:34.790Z",
+    "raw_sha256": "985e1be97e878f7bf2c093e242a8b084e3829958819a0a8e13eb417d225561b3",
+    "bytes": 2642
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2545792.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2545792",
+    "coletado_em": "2026-12-23T11:30:35.044Z",
+    "raw_sha256": "2af414e90823c5c0e6a2c876292e4dd77d870ee59a2ecc7e979ff6edcd0ede8b",
+    "bytes": 2299
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2639657.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2639657",
+    "coletado_em": "2026-12-23T11:30:35.231Z",
+    "raw_sha256": "5e5b23fb9487b59101201762de0aa4201d316ff0d20742d2d1afb49c7f353c42",
+    "bytes": 2083
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2642167.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2642167",
+    "coletado_em": "2026-12-23T11:30:35.383Z",
+    "raw_sha256": "ba9d7a3ee2bb4e7321f92948c42e4d7bcfc3434c54fa048802536fb7680302fc",
+    "bytes": 2113
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2539048.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2539048",
+    "coletado_em": "2026-12-23T11:30:35.448Z",
+    "raw_sha256": "2c3e0c6db9947a0dacfbd1749f9c3452ab35836a17f577ce2594fff27263d705",
+    "bytes": 1946
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2642328.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2642328",
+    "coletado_em": "2026-12-23T11:30:35.510Z",
+    "raw_sha256": "0c0803a9cdf6eac6d429c8eb74a022b13a3776b6d9589fb080bf7b02341fde14",
+    "bytes": 2055
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2645346.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645346",
+    "coletado_em": "2026-12-23T11:30:35.645Z",
+    "raw_sha256": "26970e0154d6cdcffeb41d5262eebc39fad41d9a6668b1fbe80c0b60ab994513",
+    "bytes": 1977
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2667396.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667396",
+    "coletado_em": "2026-12-23T11:30:35.895Z",
+    "raw_sha256": "cc0cd9f5201649d628882261bb51f4266681a97191c34732b22b393ca3483d5e",
+    "bytes": 2151
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2643842.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643842",
+    "coletado_em": "2026-12-23T11:30:36.094Z",
+    "raw_sha256": "de941fe9f3e659ace854433b3c63be4a864e6b6d0ce72a062355d4d8276676d5",
+    "bytes": 2284
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2661182.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661182",
+    "coletado_em": "2026-12-23T11:30:36.101Z",
+    "raw_sha256": "fe7ae597d9361dc43ae0d1051f7f9a40e9d94f67c5a7be095a6016a7ef391b59",
+    "bytes": 1953
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2155928.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2155928",
+    "coletado_em": "2026-12-23T11:30:36.688Z",
+    "raw_sha256": "f7847f1889b012126b848a2e8d2cb4a0db35d40f8985962bce9b9290e3f7da3c",
+    "bytes": 1906
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2655687.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2655687",
+    "coletado_em": "2026-12-23T11:30:36.838Z",
+    "raw_sha256": "4d77065f930682f196ee2ce10a5eb68e2f744864435b893de141c7d62bdea5fc",
+    "bytes": 1911
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2662557.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662557",
+    "coletado_em": "2026-12-23T11:30:36.856Z",
+    "raw_sha256": "924120bd21aad47a2804959aaa548238aa5f41ba185e9abdd7c388e21bf5c65c",
+    "bytes": 2021
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2647154.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2647154",
+    "coletado_em": "2026-12-23T11:30:37.340Z",
+    "raw_sha256": "d906e4c24ce1915314e63fbdd531b40c8457b51cecb9f3895e74818b188941c6",
+    "bytes": 2679
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2624348.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2624348",
+    "coletado_em": "2026-12-23T11:30:37.349Z",
+    "raw_sha256": "5aa229dea29f7c4062a556d6e9809fab5b4ad1e8d6edb023558610d0708c242b",
+    "bytes": 2698
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2561480.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2561480",
+    "coletado_em": "2026-12-23T11:30:37.568Z",
+    "raw_sha256": "1102cf1bc93b675af744b67a0ab937c3558c7f6fced506a2fe71d99a6d1b7671",
+    "bytes": 1731
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2573623.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2573623",
+    "coletado_em": "2026-12-23T11:30:37.755Z",
+    "raw_sha256": "67c3d3a25764e5faea8604175cf020e6b0d0a7565a90cb5a3ed1492e19067146",
+    "bytes": 2337
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2652176.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2652176",
+    "coletado_em": "2026-12-23T11:30:38.003Z",
+    "raw_sha256": "0bf919b1908836a2259bae8f2df3ee73623967861356d865ad5788584661cacd",
+    "bytes": 2040
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2443767.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2443767",
+    "coletado_em": "2026-12-23T11:30:38.152Z",
+    "raw_sha256": "2e02fca0cf0c2faac0f324d5261a08ee5ab0efbac65bacb47431700b7793d447",
+    "bytes": 1818
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2632454.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2632454",
+    "coletado_em": "2026-12-23T11:30:38.478Z",
+    "raw_sha256": "c560b221d0e3754c99e80afddb903863355f6a98220b53c3d174170e97b1d2da",
+    "bytes": 1595
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2331573.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2331573",
+    "coletado_em": "2026-12-23T11:30:38.493Z",
+    "raw_sha256": "a7f7e6534c664917315ec060da8aee28c191c2ca235dffac0c1274d0c3bd52b9",
+    "bytes": 2675
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2611658.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2611658",
+    "coletado_em": "2026-12-23T11:30:38.599Z",
+    "raw_sha256": "9d50f1ab3bae9010c2bacc8cd110daa544151acb3f0c75dd38d7ed85e40d21b8",
+    "bytes": 1809
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2485273.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2485273",
+    "coletado_em": "2026-12-23T11:30:38.654Z",
+    "raw_sha256": "171b050925b441cdbf1585c882e50b147bd0e1f722243fb2506826ea3ce3b469",
+    "bytes": 2082
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2637487.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2637487",
+    "coletado_em": "2026-12-23T11:30:38.854Z",
+    "raw_sha256": "86c4a0b03f99b005f72f0ef9df8cf935a4021621622e813c0cbe99760ab52642",
+    "bytes": 1647
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2643846.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643846",
+    "coletado_em": "2026-12-23T11:30:39.053Z",
+    "raw_sha256": "a7a72683ba31701dd4bbca8ae6fbcb0b596225a352a75073e2d64b2e204ca978",
+    "bytes": 1626
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2204495.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2204495",
+    "coletado_em": "2026-12-23T11:30:39.454Z",
+    "raw_sha256": "4eff1d92b60c767be70c48fdcfd39c2c4390e20e2d66b404e305138420b36337",
+    "bytes": 1817
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2233203.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2233203",
+    "coletado_em": "2026-12-23T11:30:39.528Z",
+    "raw_sha256": "cd834a4c0e38f7830b4d66936016628f0d6a1a34550b437a93236da0bd031598",
+    "bytes": 1702
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2336566.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2336566",
+    "coletado_em": "2026-12-23T11:30:39.661Z",
+    "raw_sha256": "a1c6c3250433aee84b489782692b8338c05458c982cd2ae8413c1a38a5885ae0",
+    "bytes": 2183
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2596596.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2596596",
+    "coletado_em": "2026-12-23T11:30:39.855Z",
+    "raw_sha256": "e225e327ecd41035b343a00e33fc078905fabe171b64233f352f3fc85ada0689",
+    "bytes": 2532
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2332871.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2332871",
+    "coletado_em": "2026-12-23T11:30:40.066Z",
+    "raw_sha256": "6d397ea712163d513fb6649903911522fe6b7d2a9576f6fdc8ccef060a9276c4",
+    "bytes": 1855
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2650050.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2650050",
+    "coletado_em": "2026-12-23T11:30:40.353Z",
+    "raw_sha256": "883d0c955e07d0635ad77b9d56f638356a76fd236c5de1300a80794867fa5dfb",
+    "bytes": 3461
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2515534.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2515534",
+    "coletado_em": "2026-12-23T11:30:40.362Z",
+    "raw_sha256": "56a2ed12f20df7e02a996b89d085628e2be4ef527dca5b6f126f508ed464dee9",
+    "bytes": 1943
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2360367.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2360367",
+    "coletado_em": "2026-12-23T11:30:40.471Z",
+    "raw_sha256": "0f290107d5e4c7b4200c094edba4704a1782bf5f533bf0bf426a7d511d340cd3",
+    "bytes": 2271
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2531613.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2531613",
+    "coletado_em": "2026-12-23T11:30:40.837Z",
+    "raw_sha256": "ca00684fe46b6aa7a346cce4354ea024e85ce1dd2e9bfedad04af8a899765991",
+    "bytes": 1796
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2551091.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2551091",
+    "coletado_em": "2026-12-23T11:30:40.911Z",
+    "raw_sha256": "c7df3c830ed47c748d85b678fab6704eac323ab8b56e54f0bc00b745036406a3",
+    "bytes": 1922
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2410357.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2410357",
+    "coletado_em": "2026-12-23T11:30:41.148Z",
+    "raw_sha256": "1a05da1cb2724d5642a4904af8227231d7902a0a2e3862f138d6fb73b8cb8a62",
+    "bytes": 1999
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2412504.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2412504",
+    "coletado_em": "2026-12-23T11:30:41.412Z",
+    "raw_sha256": "8afe565dcb98d0367de393df76682070448659ecc07bbc3cf143003c56ebf870",
+    "bytes": 1909
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2651139.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651139",
+    "coletado_em": "2026-12-23T11:30:41.417Z",
+    "raw_sha256": "95c6382a8942a0c5527b4bd776224a64e56f7163b91f942954347bbbf0f46c8b",
+    "bytes": 1625
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2584437.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584437",
+    "coletado_em": "2026-12-23T11:30:41.562Z",
+    "raw_sha256": "3a0f6caecf4f195a37becf46c4a7732d32f0b8e18335f05e794b35f1bced2445",
+    "bytes": 2945
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2647427.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2647427",
+    "coletado_em": "2026-12-23T11:30:41.940Z",
+    "raw_sha256": "ce432f3a52d97670006522d57c1c08f73b847ea983d95ba9e73d99f1660b27f6",
+    "bytes": 2288
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2238560.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2238560",
+    "coletado_em": "2026-12-23T11:30:42.149Z",
+    "raw_sha256": "09d79ea47a85c3e3461faf748f36f803d362a3ad6288ff5a4d793edff538352f",
+    "bytes": 1933
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2650080.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2650080",
+    "coletado_em": "2026-12-23T11:30:42.331Z",
+    "raw_sha256": "49172f337769778eb93d87f27df7303d241f28d477583b743d22ab34f5c8c4b1",
+    "bytes": 1545
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2650842.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2650842",
+    "coletado_em": "2026-12-23T11:30:42.710Z",
+    "raw_sha256": "eb95823bd9c370f26d968f736cf65c19b0116bff2a7ef89642e61e6322b3e2b0",
+    "bytes": 1735
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2650955.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2650955",
+    "coletado_em": "2026-12-23T11:30:42.792Z",
+    "raw_sha256": "abcaf3aef17322811ad8c3bfaf146f2d662eeacd2e1c7d0bebb55d6e51c4269f",
+    "bytes": 1635
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2651122.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651122",
+    "coletado_em": "2026-12-23T11:30:42.948Z",
+    "raw_sha256": "e367932706bd3df381b63ba64f09169629e14ef5d4d3bf8911e335104511bfd9",
+    "bytes": 1492
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2649824.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2649824",
+    "coletado_em": "2026-12-23T11:30:43.005Z",
+    "raw_sha256": "7abdad25fb65939e666c654d11040cc4d84a9b3a613429b6eff79486deb91626",
+    "bytes": 1450
+  },
+  {
+    "arquivo": "coleta_ano_2026/camara/proposicoes/proposicao_2650910.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2650910",
+    "coletado_em": "2026-12-23T11:30:43.074Z",
+    "raw_sha256": "c167473d5eb17a82d3f24b2225c39e7bf372fb7a2274fb1967b473d0f26e9918",
+    "bytes": 1929
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/senadores_ativos_2026.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json",
+    "coletado_em": "2026-12-23T11:30:43.323Z",
+    "raw_sha256": "efd8920413e8d36ccca8ed56e3c0ed81729075c5a9113cab23d25e006c1fc772",
+    "bytes": 228814
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/trimestres/votacoes_2026_t1.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/votacao?dataInicio=2026-01-01&dataFim=2026-03-31",
+    "coletado_em": "2026-12-23T11:30:43.426Z",
+    "raw_sha256": "6c715808c2437b618c3dc3a3d63443394fecf2aee04bd5148edafa1899fd381c",
+    "bytes": 156762
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/trimestres/votacoes_2026_t2.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/votacao?dataInicio=2026-04-01&dataFim=2026-06-30",
+    "coletado_em": "2026-12-23T11:30:43.801Z",
+    "raw_sha256": "5d0baa9ea30f960bff07b8ca6a91e90a9721da7d8c573e4808a560bdf5566ad3",
+    "bytes": 1119086
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/trimestres/votacoes_2026_t3.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/votacao?dataInicio=2026-07-01&dataFim=2026-09-30",
+    "coletado_em": "2026-12-23T11:30:43.943Z",
+    "raw_sha256": "31f6666298bb942f236ef5507def19442822c3300d7c18151a7341faa5d69adc",
+    "bytes": 263345
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/trimestres/votacoes_2026_t4.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/votacao?dataInicio=2026-10-01&dataFim=2026-12-23",
+    "coletado_em": "2026-12-23T11:30:44.175Z",
+    "raw_sha256": "266f64cb4f573300f551646830bab7557a93bfd4fba9821ddaa42c34156b52ec",
+    "bytes": 770615
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_176925.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/176925.json",
+    "coletado_em": "2026-12-23T11:30:44.252Z",
+    "raw_sha256": "fed2c827d5eadef30d04e82f7380a58e6d7b3e86a49b33194a4a0f519d1689ec",
+    "bytes": 7729
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_177138.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/177138.json",
+    "coletado_em": "2026-12-23T11:30:44.440Z",
+    "raw_sha256": "d2eaabb6d79eb5857c127e75b953fbb0436f418e24690bd43b61397b49025645",
+    "bytes": 8463
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_177004.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/177004.json",
+    "coletado_em": "2026-12-23T11:30:44.446Z",
+    "raw_sha256": "dd1b363bb7406a95263df053422bbf4138a6e1ca08e6dfe0e3e379f9b58ce8c6",
+    "bytes": 7588
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_172921.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/172921.json",
+    "coletado_em": "2026-12-23T11:30:44.456Z",
+    "raw_sha256": "63765b2b199c37b6b355a2316c459ca04a901f70e97bd3e00253dad1d3b16af8",
+    "bytes": 6333
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_158351.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/158351.json",
+    "coletado_em": "2026-12-23T11:30:44.465Z",
+    "raw_sha256": "71870ec8c1eb09a465475032b81cedc30e08c8b4458a8aba8728e7f6b5936215",
+    "bytes": 7790
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_176875.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/176875.json",
+    "coletado_em": "2026-12-23T11:30:44.480Z",
+    "raw_sha256": "97175c7cf30e3602e608ffdbad0dbb28877be7785edf93114b267df0997a6db9",
+    "bytes": 6334
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_176914.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/176914.json",
+    "coletado_em": "2026-12-23T11:30:44.525Z",
+    "raw_sha256": "7421184dc5cf1e9785e7b36f14624357a1f12adb267743a8dd764c279e76b4f1",
+    "bytes": 10325
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_176820.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/176820.json",
+    "coletado_em": "2026-12-23T11:30:44.533Z",
+    "raw_sha256": "da80c5464106d2fc3c3f7089141ef9d7bca3f60d7f6985a2083df727f7b85262",
+    "bytes": 14801
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_166999.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/166999.json",
+    "coletado_em": "2026-12-23T11:30:44.539Z",
+    "raw_sha256": "f1806f78124f425f2b49f0ba3af4798c4e18c145c85d879a033440d95b73cba3",
+    "bytes": 8426
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_175516.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/175516.json",
+    "coletado_em": "2026-12-23T11:30:44.545Z",
+    "raw_sha256": "12e86698f87d64138688376638778fc55ee29ded2d0e4315e89c3747dc81f038",
+    "bytes": 6095
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_174061.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/174061.json",
+    "coletado_em": "2026-12-23T11:30:44.551Z",
+    "raw_sha256": "d969452b5944bd8f59a203e5ae854e3a83fab5a3ae4184093137d7a4de9a1c86",
+    "bytes": 11556
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_176328.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/176328.json",
+    "coletado_em": "2026-12-23T11:30:44.559Z",
+    "raw_sha256": "d1c4bf0e6568ace9cb021cd09eea8ee239f31ed3722eb7802e1df6e5ea75bdf2",
+    "bytes": 14249
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_175647.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/175647.json",
+    "coletado_em": "2026-12-23T11:30:44.611Z",
+    "raw_sha256": "d38796068820b25c4bfa12778cb133d07603d888fadf53723ba5970f928acf7f",
+    "bytes": 8327
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_173581.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/173581.json",
+    "coletado_em": "2026-12-23T11:30:44.617Z",
+    "raw_sha256": "9688b555dd7a17930dd6d6f8889964ee874a038d2de53a94d0b17f7971034dac",
+    "bytes": 7770
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_175969.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/175969.json",
+    "coletado_em": "2026-12-23T11:30:44.626Z",
+    "raw_sha256": "6a7784d812fbbf0b8909d1f48195874cc72dcab76e0a42b603819c80a83d3930",
+    "bytes": 6520
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_172997.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/172997.json",
+    "coletado_em": "2026-12-23T11:30:44.632Z",
+    "raw_sha256": "a5f641743c6dd46b2ac19a0bcde8dc820c3dd180bab64b2494f01c7a9b499c0c",
+    "bytes": 13359
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_174386.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/174386.json",
+    "coletado_em": "2026-12-23T11:30:44.640Z",
+    "raw_sha256": "d44b8cafa492f9588f48873bd65988e2e7ac7c0215dfd0817b85c888686b19fa",
+    "bytes": 8736
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_175732.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/175732.json",
+    "coletado_em": "2026-12-23T11:30:44.649Z",
+    "raw_sha256": "f1f4a7ce580247ecebe17e9fa6b2ad61a30c4f45361276825f6f7ae5b95f53b4",
+    "bytes": 8026
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_175446.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/175446.json",
+    "coletado_em": "2026-12-23T11:30:44.702Z",
+    "raw_sha256": "c969efe2d26d5cb0a4526dbdf0559d0c29a944618be168912db24d96b43d0908",
+    "bytes": 9863
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_171683.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/171683.json",
+    "coletado_em": "2026-12-23T11:30:44.707Z",
+    "raw_sha256": "85bac5eda3f14601b4d66565834113067d622c37f7d3c11f663e0eb5fabe47a3",
+    "bytes": 8184
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_171682.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/171682.json",
+    "coletado_em": "2026-12-23T11:30:44.714Z",
+    "raw_sha256": "980930ee46435b144df16330d423e0a0722454fc764eb6360944a69586c07a64",
+    "bytes": 8412
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_175624.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/175624.json",
+    "coletado_em": "2026-12-23T11:30:44.722Z",
+    "raw_sha256": "09d3153b180d8e6e59916e6903b746166716b7cf9f030fd88102ca8122d474ed",
+    "bytes": 7670
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_167850.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/167850.json",
+    "coletado_em": "2026-12-23T11:30:44.730Z",
+    "raw_sha256": "bfe645b1b0ee60d4b0a5a9c9554a602dce95790210f57137234000483174a312",
+    "bytes": 5982
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_170850.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/170850.json",
+    "coletado_em": "2026-12-23T11:30:45.363Z",
+    "raw_sha256": "11d2febd22dfa0e299daa889dadea8988174467e9cf7150f7449b83c7af08a56",
+    "bytes": 7348
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_173694.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/173694.json",
+    "coletado_em": "2026-12-23T11:30:45.415Z",
+    "raw_sha256": "d0acb64044a1105de4cab02c65f9270f334d85af85ff3a11ab69703b52ccd9c6",
+    "bytes": 6613
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_174151.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/174151.json",
+    "coletado_em": "2026-12-23T11:30:45.421Z",
+    "raw_sha256": "e549720c65560b572e57ffe5c0e3a4f11bba3ef8ce66298541b7246ad1ec9ce9",
+    "bytes": 5154
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_170386.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/170386.json",
+    "coletado_em": "2026-12-23T11:30:45.429Z",
+    "raw_sha256": "0ae0553581657e0cd3333b74e59e9f6f974740ce6e8a0569e97ebb1e99cc17d4",
+    "bytes": 6620
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_172550.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/172550.json",
+    "coletado_em": "2026-12-23T11:30:45.432Z",
+    "raw_sha256": "c42785425c7a85cebb4f59a154e5fba5bec42198211a6c4224a4abc28327c278",
+    "bytes": 6389
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_173720.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/173720.json",
+    "coletado_em": "2026-12-23T11:30:45.439Z",
+    "raw_sha256": "6a70cb3fb36eeddf66b6a6b9d74306614b6bb2c6ff4090f5901886be317cc660",
+    "bytes": 5338
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_173688.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/173688.json",
+    "coletado_em": "2026-12-23T11:30:45.443Z",
+    "raw_sha256": "e3337f6f36ab57cb227e376e268ab2ee809c3522e52429b21d45d63486317bf1",
+    "bytes": 4931
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_173685.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/173685.json",
+    "coletado_em": "2026-12-23T11:30:45.490Z",
+    "raw_sha256": "26e271eaa2ac69c41f9e3c681c9704aa0597f2a7ee4107a35ec78253673ade14",
+    "bytes": 4928
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_173679.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/173679.json",
+    "coletado_em": "2026-12-23T11:30:45.495Z",
+    "raw_sha256": "0952d28f4fb6cec9ba5e8fa741f6ff8107ffd047e24641b944a3371fcd731804",
+    "bytes": 4961
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_173686.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/173686.json",
+    "coletado_em": "2026-12-23T11:30:45.501Z",
+    "raw_sha256": "89e168711fe2e8f67e04f8265b79bbb468583d44649adb45ae929b1dc153a328",
+    "bytes": 4958
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_172400.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/172400.json",
+    "coletado_em": "2026-12-23T11:30:45.505Z",
+    "raw_sha256": "bfbdfc31189818727e57fd10942746bec8f5e20ef49199ab477e893fb97d46ca",
+    "bytes": 5007
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_173684.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/173684.json",
+    "coletado_em": "2026-12-23T11:30:45.510Z",
+    "raw_sha256": "f20d37259568e252f7bef9641e0e0f2f859d9819bbcc62edbdae1cfea984fc3d",
+    "bytes": 4924
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_173680.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/173680.json",
+    "coletado_em": "2026-12-23T11:30:45.515Z",
+    "raw_sha256": "c7f41110b674ce09d0f28abe5971c816c1ffb3f8dbf3699714a23a6a45ba5aa7",
+    "bytes": 4950
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_171944.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/171944.json",
+    "coletado_em": "2026-12-23T11:30:45.563Z",
+    "raw_sha256": "909137251ce05f5aa67bb718a3addef7799fd26932a90fb8c6aef623289042f7",
+    "bytes": 4798
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_172233.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/172233.json",
+    "coletado_em": "2026-12-23T11:30:45.572Z",
+    "raw_sha256": "bde7865188c616f21cd863802dc2acf38ed7b623d76ca590efbd1c65ee80b8d5",
+    "bytes": 4783
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_172407.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/172407.json",
+    "coletado_em": "2026-12-23T11:30:45.580Z",
+    "raw_sha256": "cd12b6d546dae720a3cec9d2dd2b0e63959d8f9c26ad19de530cab8a4962ada6",
+    "bytes": 4976
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_172312.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/172312.json",
+    "coletado_em": "2026-12-23T11:30:45.583Z",
+    "raw_sha256": "6fc3a50c6a6389be7b9d264b48b11b459a5d61e1194f35dd7435474ad463cd88",
+    "bytes": 4794
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_172238.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/172238.json",
+    "coletado_em": "2026-12-23T11:30:45.586Z",
+    "raw_sha256": "77f7ab55c8de3a3a5fc2061b555d4afa573a9e6e940b45d46999e99c04f6fd9c",
+    "bytes": 4834
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_172467.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/172467.json",
+    "coletado_em": "2026-12-23T11:30:45.591Z",
+    "raw_sha256": "c0bd98fe0f52670edf1abb14fe8f3e1719f234cf423156c98a67acf504975ee5",
+    "bytes": 4864
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_173453.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/173453.json",
+    "coletado_em": "2026-12-23T11:30:45.636Z",
+    "raw_sha256": "9c778ccd0f8f20d0d6edf8968557ee65a613ceee7e09ac82a2299a72e57d4761",
+    "bytes": 5381
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_173452.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/173452.json",
+    "coletado_em": "2026-12-23T11:30:45.650Z",
+    "raw_sha256": "4267c15a2758d0bbe3ffe0e42919443d31b7b32aaf39764accce4c1dcefd0e1e",
+    "bytes": 5337
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_171091.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/171091.json",
+    "coletado_em": "2026-12-23T11:30:45.657Z",
+    "raw_sha256": "af720ac70ec144c8bab8d003715d1c874b268a76d68e95db92e42d73ed04e533",
+    "bytes": 4974
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_173586.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/173586.json",
+    "coletado_em": "2026-12-23T11:30:45.661Z",
+    "raw_sha256": "46e636dea3a727a2471aec8afd2851d3c92b91c49d794de8d0168110c6f7a92d",
+    "bytes": 5425
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_173115.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/173115.json",
+    "coletado_em": "2026-12-23T11:30:45.667Z",
+    "raw_sha256": "d6832bebfcae5ceb624c8c876ea4a97158e8bb9a6878300a17ff7d7dfcbe8034",
+    "bytes": 4850
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_173114.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/173114.json",
+    "coletado_em": "2026-12-23T11:30:45.673Z",
+    "raw_sha256": "24c743636e24d7149c34b798cae17a4a610af0bceb4606a6617b42637b6dc795",
+    "bytes": 4909
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_173649.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/173649.json",
+    "coletado_em": "2026-12-23T11:30:45.728Z",
+    "raw_sha256": "bb34800991b06fc9f5a1af6504fc35c0ef2ea833ac577703e27f874aeec64eb9",
+    "bytes": 5984
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_169937.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/169937.json",
+    "coletado_em": "2026-12-23T11:30:45.734Z",
+    "raw_sha256": "9ef9320bfb6d20047044ee6ad65a7be1b792fcc896e2e80778e0978132a40eb6",
+    "bytes": 4976
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_172060.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/172060.json",
+    "coletado_em": "2026-12-23T11:30:45.739Z",
+    "raw_sha256": "baf543e8308192666974a686de2126a22a77cdb4c7e1f6bcd69cf27aa6c312dc",
+    "bytes": 4980
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_170531.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/170531.json",
+    "coletado_em": "2026-12-23T11:30:45.746Z",
+    "raw_sha256": "42717ab55cf271412dae69572b0a469f1d513854ace96193fa34d148bbbf1e94",
+    "bytes": 5052
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_170896.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/170896.json",
+    "coletado_em": "2026-12-23T11:30:45.752Z",
+    "raw_sha256": "6ada5d78f5acf9cf3db0eb9f919517e2177abd584acea9dfced881c8293723e8",
+    "bytes": 4963
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_170534.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/170534.json",
+    "coletado_em": "2026-12-23T11:30:45.758Z",
+    "raw_sha256": "b87a6edd0fc9173c127ad16978df0205caca97404be2247a263ad1e098604210",
+    "bytes": 4930
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_172059.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/172059.json",
+    "coletado_em": "2026-12-23T11:30:45.816Z",
+    "raw_sha256": "34949de38866c846b60b4b18b99c310e13bec4eeebee08570ed8357e8ae515ad",
+    "bytes": 5097
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_171702.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/171702.json",
+    "coletado_em": "2026-12-23T11:30:45.821Z",
+    "raw_sha256": "0c1e94e611a2a087e6faa79e98a0e2758c70a6bc8f4d57b1209d46bc8b014d38",
+    "bytes": 5055
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_172569.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/172569.json",
+    "coletado_em": "2026-12-23T11:30:45.827Z",
+    "raw_sha256": "27c989b61ade6699e48a4d4d42f05824592dba81d0832a733aa5dfe8fd72eee4",
+    "bytes": 5188
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_170532.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/170532.json",
+    "coletado_em": "2026-12-23T11:30:45.831Z",
+    "raw_sha256": "5f8d2235e04805467a6f522520d38602fcd9cb7c6595d15265b90b640cad67a8",
+    "bytes": 5026
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_170897.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/170897.json",
+    "coletado_em": "2026-12-23T11:30:45.838Z",
+    "raw_sha256": "f23abdadb76b6b3256d357496e324109e6752a1b075ced7d67ee857764827f06",
+    "bytes": 4957
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_170530.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/170530.json",
+    "coletado_em": "2026-12-23T11:30:45.842Z",
+    "raw_sha256": "6123cae1aa14071116b90a4fd5cb6b39f29049df7c80f08b652ba8855817df5f",
+    "bytes": 4942
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_169727.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/169727.json",
+    "coletado_em": "2026-12-23T11:30:45.896Z",
+    "raw_sha256": "3d58fbd89a44cbc79b0b64883b9a5fcaae4b4a3e9925687a7941b6bb3a9b8369",
+    "bytes": 4961
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_170533.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/170533.json",
+    "coletado_em": "2026-12-23T11:30:45.903Z",
+    "raw_sha256": "1f5b51a0d788f271959de7277d58e1fdab93aa20cd2721623457deb5d6534ce3",
+    "bytes": 4955
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_169935.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/169935.json",
+    "coletado_em": "2026-12-23T11:30:45.908Z",
+    "raw_sha256": "6d27c4d33b9c621285db97762c2f0b99c33771ebe703acf3a9519d69a800f8e4",
+    "bytes": 5094
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_169690.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/169690.json",
+    "coletado_em": "2026-12-23T11:30:45.912Z",
+    "raw_sha256": "47469a1070b6398964019c3eee8d3f96ea6174c95c4c5ba56e97f7c1afa0ae55",
+    "bytes": 4964
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_169936.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/169936.json",
+    "coletado_em": "2026-12-23T11:30:45.918Z",
+    "raw_sha256": "5b8ad14e6c313aeeac7982248825af94fd27d72543fa3d72909efb84ad8f2d2a",
+    "bytes": 4983
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_172058.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/172058.json",
+    "coletado_em": "2026-12-23T11:30:45.933Z",
+    "raw_sha256": "d2d50203360309724a74546b0596e7367b810ba1be40821df3d24b2c652931df",
+    "bytes": 5104
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_173289.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/173289.json",
+    "coletado_em": "2026-12-23T11:30:45.980Z",
+    "raw_sha256": "9f9f7e173e36680be605043bff112a2d9e9763bedc0a88e5e193a5f41f472770",
+    "bytes": 7701
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_172696.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/172696.json",
+    "coletado_em": "2026-12-23T11:30:45.990Z",
+    "raw_sha256": "5fd28aa66e615ac36ee9f9c77b66cfb7aed56acb3015260f8ccb26b1a0f62896",
+    "bytes": 6592
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_156025.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/156025.json",
+    "coletado_em": "2026-12-23T11:30:46.727Z",
+    "raw_sha256": "e7a60e561c97a7601350d959342599096000b9839fecf8260d30bb64ad860d33",
+    "bytes": 6904
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_173235.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/173235.json",
+    "coletado_em": "2026-12-23T11:30:46.755Z",
+    "raw_sha256": "3b5f47e46049a8eaa735e41db460eeb7ed701f0deb349f157fd569e99b71a79a",
+    "bytes": 6415
+  },
+  {
+    "arquivo": "coleta_ano_2026/senado/materias/materia_168484.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/materia/168484.json",
+    "coletado_em": "2026-12-23T11:30:46.763Z",
+    "raw_sha256": "f26b4e3491dcd7e641f398175e7fd899350b853f5ff2db97e61ea925004a6085",
+    "bytes": 7846
   }
 ]

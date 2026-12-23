@@ -1,0 +1,92 @@
+{
+  "resumo": {
+    "id": "2662557-16",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662557-16",
+    "data": "2026-12-16",
+    "dataHoraRegistro": "2026-12-17T01:04:41",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 6.147, de 2026, adotado pelo relator da Comissão de Constituição e Justiça e de Cidadania.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2662557,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662557",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 6147,
+        "ano": 2026,
+        "ementa": "Altera o Decreto-Lei n.º 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir o uso de capacete de motociclista que dificulte a identificação do agente como causa especial de aumento de pena no crime de roubo.",
+        "dataApresentacao": "2026-12-07T15:46"
+      }
+    ],
+    "id": "2662557-16",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662557-16",
+    "data": "2026-12-16",
+    "dataHoraRegistro": "2026-12-17T01:04:41",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+    "idEvento": 85774,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 6.147, de 2026, adotado pelo relator da Comissão de Constituição e Justiça e de Cidadania.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-12-17T01:04:26",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-12-17T01:00:55",
+      "descricao": "Leitura realizada em Plenário pelo Dep. Augusto Coutinho (REPUBLIC/PE) do parecer do Relator pela:\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 6.147, de 2026; e, no mérito, pela sua aprovação, na forma do Substitutivo de Plenário adotado.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667080"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2666648,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666648",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer Preliminar de Plenário ao Projeto de Lei nº 6.147, DE 2026 que \"Altera o Decreto-Lei n.º 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir o uso de capacete de motociclista que dificulte a identificação do agente como causa especial de aumento de pena no crime de roubo.\"",
+        "dataApresentacao": "2026-12-16T13:58"
+      },
+      {
+        "id": 2667080,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667080",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Leitura realizada em Plenário pelo Dep. Augusto Coutinho (REPUBLIC/PE) do parecer do Relator pela: • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 6.147, de 2026; e, no mérito, pela sua aprovação, na forma do Substitutivo de Plenário adotado.",
+        "dataApresentacao": "2026-12-16T12:00"
+      },
+      {
+        "id": 2667937,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667937",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PL 6147/2026",
+        "dataApresentacao": "2026-12-16T00:00"
+      },
+      {
+        "id": 2662728,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662728",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 4636,
+        "ano": 2026,
+        "ementa": "Requer regime de urgência para apreciação do Projeto de Lei nº 6.147 de 2026, que “altera o Decreto-Lei n.º 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir o uso de capacete de motociclista que dificulte a identificação do agente como causa especial de aumento de pena no crime de roubo.”",
+        "dataApresentacao": "2026-12-08T11:17"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

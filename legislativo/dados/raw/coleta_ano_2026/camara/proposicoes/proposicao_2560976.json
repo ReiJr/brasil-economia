@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2560976,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560976",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 4578,
+    "ano": 2025,
+    "ementa": "Dispõe sobre as diretrizes para o desenvolvimento do futebol feminino na República Federativa do Brasil e dá outras providências.",
+    "dataApresentacao": "2025-09-15T15:16",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+    "statusProposicao": {
+      "dataHora": "2026-10-01T10:45",
+      "sequencia": 45,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/220527",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Apresentação de Proposição",
+      "codTipoTramitacao": "100",
+      "descricaoSituacao": "Transformado em Norma Jurídica",
+      "codSituacao": 1140,
+      "despacho": "Recebido o Ofício nº 1400/2026-SF que comunica a restituição de Projeto de Lei sancionado.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3182466",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560976/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "Altera a Lei nº 14.597, de 14 de Junho de 2023.",
+    "keywords": "Alteração, Lei Geral do Esporte (2023), contrato, formação esportiva, continuidade, protocolo, enfrentamento, discriminação de gênero, violência contra a mulher, infraestrutura desportiva, equipamento esportivo, igualdade entre os sexos, capacitação, comissão técnica esportiva, futebol feminino, Brasil, esporte feminino, mulher, menina, Seleção Brasileira de Futebol Feminino, atleta profissional, diretrizes.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3000322",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Direitos Humanos e Minorias",
+    "Esporte e Lazer",
+    "Trabalho e Emprego"
+  ]
+}

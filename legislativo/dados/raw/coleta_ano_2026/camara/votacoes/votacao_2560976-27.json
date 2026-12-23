@@ -1,0 +1,132 @@
+{
+  "resumo": {
+    "id": "2560976-27",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2560976-27",
+    "data": "2026-08-13",
+    "dataHoraRegistro": "2026-08-13T11:43:28",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82895",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 4.578, de 2025, adotado pela relatora da Comissão Especial.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2560976,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560976",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 4578,
+        "ano": 2025,
+        "ementa": "Dispõe sobre as diretrizes para o desenvolvimento do futebol feminino na República Federativa do Brasil e dá outras providências.",
+        "dataApresentacao": "2025-09-15T15:16"
+      }
+    ],
+    "id": "2560976-27",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2560976-27",
+    "data": "2026-08-13",
+    "dataHoraRegistro": "2026-08-13T11:43:28",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82895",
+    "idEvento": 82895,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 4.578, de 2025, adotado pela relatora da Comissão Especial.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-08-13T11:43:15",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-08-13T11:43:03",
+      "descricao": "Leitura realizada em Plenário pelo Dep. Airton Faleiro (PT-PA) do parecer da Relatora pela:\r\n• Comissão Especial, que conclui pela rejeição da Emenda de Plenário nº 1, pela não implicação sobre as despesas ou receitas públicas da Emenda e pela constitucionalidade, juridicidade e boa técnica legislativa da Emenda.\r\n\r\n",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643600"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2643591,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643591",
+        "siglaTipo": "PRLE",
+        "codTipo": 1001,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Dispõe sobre as diretrizes para o desenvolvimento do futebol feminino na República Federativa do Brasil e dá outras providências.",
+        "dataApresentacao": "2026-08-13T11:33"
+      },
+      {
+        "id": 2643534,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643534",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Dispõe sobre as diretrizes para o desenvolvimento do futebol feminino na República Federativa do Brasil e dá outras providências.",
+        "dataApresentacao": "2026-08-13T10:56"
+      },
+      {
+        "id": 2643595,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643595",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Leitura realizada em Plenário pelo Dep. Airton Faleiro (PT-PA) do parecer da Relatora pela: • Comissão Especial, que conclui pela aprovação, pela não implicação sobre as despesas ou receitas públicas, pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 4.578, de 2025, na forma do Substitutivo adotado.",
+        "dataApresentacao": "2026-08-13T10:00"
+      },
+      {
+        "id": 2643600,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643600",
+        "siglaTipo": "PEP",
+        "codTipo": 442,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Leitura realizada em Plenário pelo Dep. Airton Faleiro (PT-PA) do parecer da Relatora pela: • Comissão Especial, que conclui pela rejeição da Emenda de Plenário nº 1, pela não implicação sobre as despesas ou receitas públicas da Emenda e pela constitucionalidade, juridicidade e boa técnica legislativa da Emenda.",
+        "dataApresentacao": "2026-08-13T10:00"
+      },
+      {
+        "id": 2645081,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645081",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PL 4578/2025",
+        "dataApresentacao": "2026-08-13T00:00"
+      },
+      {
+        "id": 2643226,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643226",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Dispõe sobre as diretrizes para o desenvolvimento do futebol feminino na República Federativa do Brasil e dá outras providências.",
+        "dataApresentacao": "2026-08-12T17:04"
+      },
+      {
+        "id": 2612446,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2612446",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 1714,
+        "ano": 2026,
+        "ementa": "Requer, nos termos do artigo 155 do Regimento Interno, tramitação sob o regime urgência do Projeto de Lei nº 4.578, de 2025.",
+        "dataApresentacao": "2026-03-26T16:03"
+      },
+      {
+        "id": 2560988,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2560988",
+        "siglaTipo": "MSC",
+        "codTipo": 134,
+        "numero": 1294,
+        "ano": 2025,
+        "ementa": "Submete à deliberação do Congresso Nacional  o texto do projeto de lei que \"Dispõe sobre as diretrizes para o desenvolvimento do futebol feminino na República Federativa do Brasil e dá outras providências.\".",
+        "dataApresentacao": "2025-09-15T17:29"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

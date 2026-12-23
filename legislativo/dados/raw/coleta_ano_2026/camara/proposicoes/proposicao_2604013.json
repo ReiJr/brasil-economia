@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2604013,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604013",
+    "siglaTipo": "PDL",
+    "codTipo": 554,
+    "numero": 41,
+    "ano": 2026,
+    "ementa": "Aprova o texto do Acordo Provisório de Comércio entre o Mercado Comum do Sul (MERCOSUL) e seus Estados-Partes, de um lado, e a União Europeia (UE), de outro, assinado em Assunção, Paraguai, em 17 de janeiro de 2026.",
+    "dataApresentacao": "2026-02-24T12:36",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "statusProposicao": {
+      "dataHora": "2026-03-18T00:00",
+      "sequencia": 34,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/204506",
+      "regime": "Urgência (Art. 151, I \"j\", RICD)",
+      "descricaoTramitacao": "Recebimento",
+      "codTipoTramitacao": "500",
+      "descricaoSituacao": "Transformado em Norma Jurídica",
+      "codSituacao": 1140,
+      "despacho": "Recebido Autógrafo DO PDL n.º 41/2026.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3100362",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604013/autores",
+    "descricaoTipo": "Projeto de Decreto Legislativo de Acordos, tratados ou atos internacionais",
+    "ementaDetalhada": "",
+    "keywords": "Aprovação, Acordo comercial, Mercado Comum do Sul (Mercosul), União Europeia (UE), caráter provisório.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3086639",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Economia",
+    "Homenagens e Datas Comemorativas",
+    "Relações Internacionais e Comércio Exterior"
+  ]
+}

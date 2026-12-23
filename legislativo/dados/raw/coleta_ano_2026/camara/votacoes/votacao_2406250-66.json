@@ -1,0 +1,62 @@
+{
+  "resumo": {
+    "id": "2406250-66",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2406250-66",
+    "data": "2026-06-09",
+    "dataHoraRegistro": "2026-06-09T16:59:52",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": null,
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 2737/2026.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2406250,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2406250",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 5673,
+        "ano": 2023,
+        "ementa": "Institui a Política Nacional de Saúde Integral da Mulher.",
+        "dataApresentacao": "2023-11-23T13:52"
+      }
+    ],
+    "id": "2406250-66",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2406250-66",
+    "data": "2026-06-09",
+    "dataHoraRegistro": "2026-06-09T16:59:52",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": null,
+    "idEvento": null,
+    "descricao": "Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 2737/2026.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": null,
+    "dataHoraUltimaAberturaVotacao": null,
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": null,
+      "descricao": null,
+      "uriProposicaoCitada": null
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2623322,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2623322",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 2737,
+        "ano": 2026,
+        "ementa": "Requer, nos termos do artigo 155 do Regimento Interno, tramitação sob o regime urgência do Projeto de Lei n.º 5.673/2023.",
+        "dataApresentacao": "2026-05-11T11:30"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

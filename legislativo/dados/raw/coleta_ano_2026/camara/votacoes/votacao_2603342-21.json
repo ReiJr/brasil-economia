@@ -1,0 +1,172 @@
+{
+  "resumo": {
+    "id": "2603342-21",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2603342-21",
+    "data": "2026-02-25",
+    "dataHoraRegistro": "2026-02-25T19:04:19",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": null,
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 1090/2026.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2603342,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2603342",
+        "siglaTipo": "MSC",
+        "codTipo": 411,
+        "numero": 112,
+        "ano": 2026,
+        "ementa": "Acordo sobre a 15ª Reunião da Conferência das Partes da Convenção sobre a Conservação das Espécies Migratórias de Animais Silvestres, assinado em Nairóbi, Quênia, em 21 de dezembro de 2025",
+        "dataApresentacao": "2026-02-13T19:03"
+      }
+    ],
+    "id": "2603342-21",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2603342-21",
+    "data": "2026-02-25",
+    "dataHoraRegistro": "2026-02-25T19:04:19",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": null,
+    "idEvento": null,
+    "descricao": "Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 1090/2026.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": null,
+    "dataHoraUltimaAberturaVotacao": null,
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": null,
+      "descricao": "Apresentação da MSC n. 112/2026 (Mensagem de Acordos, convênios, tratados e atos internacionais), pelo Poder Executivo, que \"Acordo sobre a 15ª Reunião da Conferência das Partes da Convenção sobre a Conservação das Espécies Migratórias de Animais Silvestres, assinado em Nairóbi, Quênia, em 21 de dezembro de 2025\".",
+      "uriProposicaoCitada": null
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2604787,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604787",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - MSC 112/2026",
+        "dataApresentacao": "2026-02-25T16:36"
+      },
+      {
+        "id": 2604789,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604789",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 9,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - MSC 112/2026-Requerimento de Retirada de Matéria da Pauta - MSC 112/2026",
+        "dataApresentacao": "2026-02-25T16:36"
+      },
+      {
+        "id": 2604765,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604765",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Acordo sobre a 15ª Reunião da Conferência das Partes da Convenção sobre a Conservação das Espécies Migratórias de Animais Silvestres, assinado em Nairóbi, Quênia, em 21 de dezembro de 2025.",
+        "dataApresentacao": "2026-02-25T15:49"
+      },
+      {
+        "id": 2604746,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604746",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - MSC 112/2026",
+        "dataApresentacao": "2026-02-25T15:45"
+      },
+      {
+        "id": 2604748,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604748",
+        "siglaTipo": "RPD",
+        "codTipo": 892,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - MSC 112/2026",
+        "dataApresentacao": "2026-02-25T15:45"
+      },
+      {
+        "id": 2604750,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604750",
+        "siglaTipo": "RPD",
+        "codTipo": 467,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação Matéria Urgente - MSC 112/2026",
+        "dataApresentacao": "2026-02-25T15:45"
+      },
+      {
+        "id": 2604751,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604751",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal - MSC 112/2026",
+        "dataApresentacao": "2026-02-25T15:45"
+      },
+      {
+        "id": 2604753,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604753",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - MSC 112/2026-Requerimento de Retirada de Matéria da Pauta - MSC 112/2026",
+        "dataApresentacao": "2026-02-25T15:45"
+      },
+      {
+        "id": 2604754,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604754",
+        "siglaTipo": "RPD",
+        "codTipo": 1041,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão Matéria Urgente - MSC 112/2026-Requerimento de Adiamento da Discussão Matéria Urgente - MSC 112/2026",
+        "dataApresentacao": "2026-02-25T15:45"
+      },
+      {
+        "id": 2604755,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604755",
+        "siglaTipo": "RPD",
+        "codTipo": 1043,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Votação Matéria Urgente - MSC 112/2026-Requerimento de Adiamento da Votação Matéria Urgente - MSC 112/2026",
+        "dataApresentacao": "2026-02-25T15:45"
+      },
+      {
+        "id": 2604906,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604906",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pelo Relator, Dep. Nilto Tatto (PT-SP) pela: • Comissão de Relações Exteriores e de Defesa Nacional, que conclui pela aprovação do Acordo sobre a 15ª Reunião da Conferência das Partes da Convenção sobre a Conservação das Espécies Migratórias de Animais Silvestres, assinado em Nairóbi, Quênia, em 21 de dezembro de 2025, na forma do Projeto de Decreto Legislativo adotado. • Comissão de Meio Ambiente e Desenvolvimento Sustentável, que conclui pela aprovação do Projeto de Decreto Legislativo, adotado pelo relator da Comissão de Relações Exteriores e de Defesa Nacional. • Comissão de Finanças e Tributação, que conclui pela adequação orçamentário-financeira do Projeto de Decreto Legislativo adotado pelo relator da Comissão de Relações Exteriores e de Defesa Nacional; e, no mérito, pela aprovação do Projeto de Decreto Legislativo adotado pelo relator da Comissão de Relações Exteriores e de Defesa Nacional. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Decreto Legislativo adotado pelo relator da Comissão de Relações Exteriores e de Defesa Nacional.",
+        "dataApresentacao": "2026-02-25T13:55"
+      },
+      {
+        "id": 2604383,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604383",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 1090,
+        "ano": 2026,
+        "ementa": "Requer, nos termos do artigo 155 do Regimento Interno, tramitação sob o regime urgência da Mensagem nº 112, de 2026.",
+        "dataApresentacao": "2026-02-24T22:39"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

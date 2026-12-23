@@ -1,0 +1,72 @@
+{
+  "resumo": {
+    "id": "2529801-36",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2529801-36",
+    "data": "2026-04-29",
+    "dataHoraRegistro": "2026-04-29T20:34:34",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81831",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 3.158, de 2025, da Comissão de Constituição e Justiça e de Cidadania.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2529801,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2529801",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 3158,
+        "ano": 2025,
+        "ementa": "Torna insuscetíveis de fiança os crimes relacionados à pedofilia.",
+        "dataApresentacao": "2025-07-01T16:16"
+      }
+    ],
+    "id": "2529801-36",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2529801-36",
+    "data": "2026-04-29",
+    "dataHoraRegistro": "2026-04-29T20:34:34",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81831",
+    "idEvento": 81831,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 3.158, de 2025, da Comissão de Constituição e Justiça e de Cidadania.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-04-29T20:30:54",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": null,
+      "descricao": null,
+      "uriProposicaoCitada": null
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2622400,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2622400",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PL 3158/2025",
+        "dataApresentacao": "2026-04-29T00:00"
+      },
+      {
+        "id": 2573060,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2573060",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 4312,
+        "ano": 2025,
+        "ementa": "Requeiro nos termos do art. 155, do Regimento Interno da Câmara dos Deputados, regime de urgência para a apreciação do Projeto de Lei nº 3.158 de 2025, de autoria da Deputada Federal Laura Carneiro, que “Torna insuscetíveis de fiança os crimes relacionados à pedofilia”.",
+        "dataApresentacao": "2025-10-16T17:26"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

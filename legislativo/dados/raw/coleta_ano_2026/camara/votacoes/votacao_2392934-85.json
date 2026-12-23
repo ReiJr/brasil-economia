@@ -1,0 +1,152 @@
+{
+  "resumo": {
+    "id": "2392934-85",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2392934-85",
+    "data": "2026-04-28",
+    "dataHoraRegistro": "2026-04-28T22:11:48",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81785",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 4.820, de 2023, adotado pelo relator da Comissão de Saúde.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2392934,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2392934",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 4820,
+        "ano": 2023,
+        "ementa": "Institui PENSÃO ESPECIAL destinada ao portador da doença EPIDERMÓLISE BOLHOSA.",
+        "dataApresentacao": "2023-10-03T18:48"
+      }
+    ],
+    "id": "2392934-85",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2392934-85",
+    "data": "2026-04-28",
+    "dataHoraRegistro": "2026-04-28T22:11:48",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81785",
+    "idEvento": 81785,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 4.820, de 2023, adotado pelo relator da Comissão de Saúde.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-04-28T22:09:00",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-04-28T21:56:03",
+      "descricao": "Parecer proferido em Plenário pelo Relator, Dep. Fred Costa (PRD-MG) pela:\r\n• Comissão de Saúde, que conclui pela aprovação do Projeto de Lei nº 4.820, de 2023, dos apensados Projetos de Lei nºs 5.107/2023, 5.140/2023, 5.234/2023, 5.581/2023 e 305/2024, e do Substitutivo da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, na forma do Substitutivo adotado.\r\n• Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 4.820, de 2023, dos apensados Projetos de Lei nºs 5.107/2023, 5.140/2023, 5.234/2023, 5.581/2023 e 305/2024, bem como do Substitutivo da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família e do Substitutivo adotado pelo relator da Comissão de Saúde.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 4.820, de 2023, dos apensados Projetos de Lei nºs 5.107/2023, 5.140/2023, 5.234/2023, 5.581/2023 e 305/2024, do Substitutivo da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família e do Substitutivo adotado pelo relator da Comissão de Saúde.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2619317"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2619322,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2619322",
+        "siglaTipo": "SBT",
+        "codTipo": 255,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "",
+        "dataApresentacao": "2026-04-28T22:04"
+      },
+      {
+        "id": 2619317,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2619317",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pelo Relator, Dep. Fred Costa (PRD-MG) pela: • Comissão de Saúde, que conclui pela aprovação do Projeto de Lei nº 4.820, de 2023, dos apensados Projetos de Lei nºs 5.107/2023, 5.140/2023, 5.234/2023, 5.581/2023 e 305/2024, e do Substitutivo da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, na forma do Substitutivo adotado. • Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 4.820, de 2023, dos apensados Projetos de Lei nºs 5.107/2023, 5.140/2023, 5.234/2023, 5.581/2023 e 305/2024, bem como do Substitutivo da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família e do Substitutivo adotado pelo relator da Comissão de Saúde. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 4.820, de 2023, dos apensados Projetos de Lei nºs 5.107/2023, 5.140/2023, 5.234/2023, 5.581/2023 e 305/2024, do Substitutivo da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família e do Substitutivo adotado pelo relator da Comissão de Saúde.",
+        "dataApresentacao": "2026-04-28T13:55"
+      },
+      {
+        "id": 2622405,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2622405",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PL 4820/2023",
+        "dataApresentacao": "2026-04-28T00:00"
+      },
+      {
+        "id": 2617359,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617359",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Institui política de atenção integral à pessoa com epidermólise bolhosa no âmbito do Sistema Único de Saúde e cria pensão especial.",
+        "dataApresentacao": "2026-04-17T12:37"
+      },
+      {
+        "id": 2614059,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2614059",
+        "siglaTipo": "REQ",
+        "codTipo": 318,
+        "numero": 1948,
+        "ano": 2026,
+        "ementa": "Requer a inclusão na ordem do dia do PL 4820/2023 que “Institui pensão especial destinada ao portador da doença epidermólise bolhosa.”",
+        "dataApresentacao": "2026-04-07T19:37"
+      },
+      {
+        "id": 2483040,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2483040",
+        "siglaTipo": "REQ",
+        "codTipo": 313,
+        "numero": 209,
+        "ano": 2025,
+        "ementa": "Requer, nos termos do art. 102 do Regimento Interno da Câmara dos Deputados, a coautoria do Projeto de Lei no 4.820, de 3 de outubro de 2023.",
+        "dataApresentacao": "2025-02-05T17:03"
+      },
+      {
+        "id": 2407469,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2407469",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 4107,
+        "ano": 2023,
+        "ementa": "Requeiro a Vossa Excelência, nos termos do art. 155 do Regimento Interno da Câmara dos Deputados, urgência para apreciação imediata do Projeto de Lei nº 4820, de 2023, que institui PENSÃO ESPECIAL destinada ao portador da doença EPIDERMÓLISE BOLHOSA.",
+        "dataApresentacao": "2023-11-28T17:34"
+      },
+      {
+        "id": 2401911,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2401911",
+        "siglaTipo": "REQ",
+        "codTipo": 313,
+        "numero": 3859,
+        "ano": 2023,
+        "ementa": "Requer coautoria ao Projeto de Lei nº 4.820, de 2023, que “Institui PENSÃO ESPECIAL destinada ao portador da doença EPIDERMÓLISE BOLHOSA.",
+        "dataApresentacao": "2023-11-07T17:36"
+      },
+      {
+        "id": 2401900,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2401900",
+        "siglaTipo": "REQ",
+        "codTipo": 304,
+        "numero": 3853,
+        "ano": 2023,
+        "ementa": "Requer a apensação do Projeto de Lei n° 5140/2023, de 2023, ao Projeto de Lei n° 4820, de 2023.",
+        "dataApresentacao": "2023-11-07T17:21"
+      },
+      {
+        "id": 2401130,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2401130",
+        "siglaTipo": "REQ",
+        "codTipo": 313,
+        "numero": 3796,
+        "ano": 2023,
+        "ementa": "Requer, nos termos do art. 102 do Regimento Interno, a inclusão de coautoria ao Projeto de Lei nº 4.820, de 2023.",
+        "dataApresentacao": "2023-11-01T18:26"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2480299,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2480299",
+    "siglaTipo": "PDL",
+    "codTipo": 554,
+    "numero": 720,
+    "ano": 2024,
+    "ementa": "Aprova o texto da Convenção nº 187 da Organização Internacional do Trabalho (OIT) sobre o Marco Promocional para a Segurança e a Saúde no Trabalho (SST), adotada durante a 95ª Conferência Internacional do Trabalho, em maio de 2006.",
+    "dataApresentacao": "2024-12-16T17:26",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2015",
+    "statusProposicao": {
+      "dataHora": "2026-09-04T00:00",
+      "sequencia": 66,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/74856",
+      "regime": "Urgência (Art. 151, I \"j\", RICD)",
+      "descricaoTramitacao": "Transformação em Norma Jurídica",
+      "codTipoTramitacao": "251",
+      "descricaoSituacao": "Transformado em Norma Jurídica",
+      "codSituacao": 1140,
+      "despacho": "Transformado no Decreto Legislativo 390/2026. DOU 08/09/2026 PÁG 02 COL 02.",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2480299/autores",
+    "descricaoTipo": "Projeto de Decreto Legislativo de Acordos, tratados ou atos internacionais",
+    "ementaDetalhada": "",
+    "keywords": "Aprovação, ato internacional, Convenção nº 187 da Organização Internacional do Trabalho - OIT - sobre o Marco Promocional para a Segurança e a Saúde no Trabalho - SST (2006), cooperação internacional, prevenção, Acidente do trabalho, doença ocupacional, trabalhador.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2842755",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Relações Internacionais e Comércio Exterior",
+    "Saúde",
+    "Trabalho e Emprego"
+  ]
+}

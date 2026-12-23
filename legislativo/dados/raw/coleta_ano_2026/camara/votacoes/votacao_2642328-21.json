@@ -1,0 +1,82 @@
+{
+  "resumo": {
+    "id": "2642328-21",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2642328-21",
+    "data": "2026-09-02",
+    "dataHoraRegistro": "2026-09-02T17:05:24",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82956",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Projeto de Lei nº 4.951, de 2026.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2642328,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2642328",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 4951,
+        "ano": 2026,
+        "ementa": "Cria a Universidade Federal da Fronteira Norte.",
+        "dataApresentacao": "2026-08-10T10:05"
+      }
+    ],
+    "id": "2642328-21",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2642328-21",
+    "data": "2026-09-02",
+    "dataHoraRegistro": "2026-09-02T17:05:24",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82956",
+    "idEvento": 82956,
+    "descricao": "Aprovado o Projeto de Lei nº 4.951, de 2026.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-09-02T16:59:50",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-09-02T16:42:40",
+      "descricao": "Parecer proferido em Plenário pelo Relator Dep. Paulo Lemos (PT/AP) pela:\n• Comissão de Administração e Serviço Público, que conclui pela aprovação do Projeto de Lei nº 4.951, de 2026.\n\n• Comissão de Educação, que conclui pela aprovação do Projeto de Lei nº 4.951, de 2026.\n• Comissão de Finanças e Tributação, que conclui pela adequação orçamentária e financeira do Projeto de Lei nº 4.951, de 2026.\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 4.951, de 2026.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645594"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2645552,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645552",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Cria a Universidade Federal da Fronteira Norte.",
+        "dataApresentacao": "2026-09-02T14:02"
+      },
+      {
+        "id": 2645594,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645594",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pelo Relator Dep. Paulo Lemos (PT/AP) pela:\n• Comissão de Administração e Serviço Público, que conclui pela aprovação do Projeto de Lei nº 4.951, de 2026.\n\n• Comissão de Educação, que conclui pela aprovação do Projeto de Lei nº 4.951, de 2026.\n• Comissão de Finanças e Tributação, que conclui pela adequação orçamentária e financeira do Projeto de Lei nº 4.951, de 2026.\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 4.951, de 2026.",
+        "dataApresentacao": "2026-09-02T13:55"
+      },
+      {
+        "id": 2646411,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2646411",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PL 4951/2026",
+        "dataApresentacao": "2026-09-02T00:00"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

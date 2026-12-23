@@ -1,0 +1,51 @@
+{
+  "resumo": {
+    "id": "2314800-41",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2314800-41",
+    "data": "2026-08-13",
+    "dataHoraRegistro": "2026-08-13T11:57:10",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82895",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Projeto de Lei nº 4.412, de 2021.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2314800,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2314800",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 4412,
+        "ano": 2021,
+        "ementa": "Institui a Semana Nacional da Empresa Júnior.",
+        "dataApresentacao": "2022-02-17T14:36"
+      }
+    ],
+    "id": "2314800-41",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2314800-41",
+    "data": "2026-08-13",
+    "dataHoraRegistro": "2026-08-13T11:57:10",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82895",
+    "idEvento": 82895,
+    "descricao": "Aprovado o Projeto de Lei nº 4.412, de 2021.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-08-13T11:59:00",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": null,
+      "descricao": "Apresentação do Projeto de Lei n. 4412/2021, pelo Senado Federal, que \"Institui a Semana Nacional da Empresa Júnior\".",
+      "uriProposicaoCitada": null
+    },
+    "objetosPossiveis": []
+  },
+  "votos": [],
+  "orientacoes": []
+}

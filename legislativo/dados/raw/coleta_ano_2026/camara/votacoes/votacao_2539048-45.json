@@ -1,0 +1,232 @@
+{
+  "resumo": {
+    "id": "2539048-45",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2539048-45",
+    "data": "2026-09-01",
+    "dataHoraRegistro": "2026-09-01T22:27:01",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82944",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 3.652, de 2025, adotado pelo relator da Comissão de Educação.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2539048,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2539048",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 3652,
+        "ano": 2025,
+        "ementa": "Inclui teste vocacional como instrumento não avaliativo nas edições do 3o ano do ensino médio do Saeb e do Enem, para apoio à tomada de decisão dos jovens brasileiros.",
+        "dataApresentacao": "2025-07-29T15:16"
+      }
+    ],
+    "id": "2539048-45",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2539048-45",
+    "data": "2026-09-01",
+    "dataHoraRegistro": "2026-09-01T22:27:01",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82944",
+    "idEvento": 82944,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 3.652, de 2025, adotado pelo relator da Comissão de Educação.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-09-01T22:26:25",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-09-01T22:18:29",
+      "descricao": "Leitura realizada em Plenário pelo Dep. Sargento Fahur (PL-PR) do parecer do Relator pela:\r\n• Comissão de Educação, que conclui pela aprovação do Projeto de Lei nº 3.652, de 2025, na forma do Substitutivo adotado.\r\n• Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária do Projeto de Lei nº 3.652, de 2025, e do Substitutivo adotado pelo relator da Comissão de Educação.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.652, de 2025, e do Substitutivo adotado pelo relator da Comissão de Educação.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645465"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2645462,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645462",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 13,
+        "ano": 0,
+        "ementa": "Requerimento para Retirada de Tramitação de RPD/DTQ - PL 3652/2025",
+        "dataApresentacao": "2026-09-01T22:03"
+      },
+      {
+        "id": 2645347,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645347",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 12,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 3652/2025",
+        "dataApresentacao": "2026-09-01T19:48"
+      },
+      {
+        "id": 2645328,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645328",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Inclui teste vocacional como instrumento não avaliativo nas edições do 3o ano do ensino médio do Saeb e do Enem, para apoio à tomada de decisão dos jovens brasileiros.",
+        "dataApresentacao": "2026-09-01T19:23"
+      },
+      {
+        "id": 2645172,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645172",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 10,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 3652/2025",
+        "dataApresentacao": "2026-09-01T15:35"
+      },
+      {
+        "id": 2645173,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645173",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 11,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 3652/2025-Requerimento de Retirada de Matéria da Pauta - PL 3652/2025",
+        "dataApresentacao": "2026-09-01T15:35"
+      },
+      {
+        "id": 2645465,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645465",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Leitura realizada em Plenário pelo Dep. Sargento Fahur (PL-PR) do parecer do Relator pela: • Comissão de Educação, que conclui pela aprovação do Projeto de Lei nº 3.652, de 2025, na forma do Substitutivo adotado. • Comissão de Finanças e Tributação, que conclui pela adequação financeira e orçamentária do Projeto de Lei nº 3.652, de 2025, e do Substitutivo adotado pelo relator da Comissão de Educação. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.652, de 2025, e do Substitutivo adotado pelo relator da Comissão de Educação.",
+        "dataApresentacao": "2026-09-01T13:55"
+      },
+      {
+        "id": 2645075,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645075",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 3652/2025",
+        "dataApresentacao": "2026-09-01T11:14"
+      },
+      {
+        "id": 2645076,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645076",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 9,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 3652/2025-Requerimento de Retirada de Matéria da Pauta - PL 3652/2025",
+        "dataApresentacao": "2026-09-01T11:14"
+      },
+      {
+        "id": 2646429,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2646429",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PL 3652/2025",
+        "dataApresentacao": "2026-09-01T00:00"
+      },
+      {
+        "id": 2644999,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2644999",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 3652/2025",
+        "dataApresentacao": "2026-08-31T17:22"
+      },
+      {
+        "id": 2645001,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645001",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 3652/2025-Requerimento de Retirada de Matéria da Pauta - PL 3652/2025",
+        "dataApresentacao": "2026-08-31T17:22"
+      },
+      {
+        "id": 2645002,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645002",
+        "siglaTipo": "RPD",
+        "codTipo": 892,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - PL 3652/2025",
+        "dataApresentacao": "2026-08-31T17:22"
+      },
+      {
+        "id": 2645003,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645003",
+        "siglaTipo": "RPD",
+        "codTipo": 1041,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão Matéria Urgente - PL 3652/2025-Requerimento de Adiamento da Discussão Matéria Urgente - PL 3652/2025",
+        "dataApresentacao": "2026-08-31T17:22"
+      },
+      {
+        "id": 2645004,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645004",
+        "siglaTipo": "RPD",
+        "codTipo": 467,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação Matéria Urgente - PL 3652/2025",
+        "dataApresentacao": "2026-08-31T17:22"
+      },
+      {
+        "id": 2645005,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645005",
+        "siglaTipo": "RPD",
+        "codTipo": 1043,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Votação Matéria Urgente - PL 3652/2025-Requerimento de Adiamento da Votação Matéria Urgente - PL 3652/2025",
+        "dataApresentacao": "2026-08-31T17:22"
+      },
+      {
+        "id": 2645007,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645007",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal - PL 3652/2025",
+        "dataApresentacao": "2026-08-31T17:22"
+      },
+      {
+        "id": 2619097,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2619097",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Inclui teste vocacional como instrumento não avaliativo nas edições do 3o ano do ensino médio do Saeb e do Enem, para apoio à tomada de decisão dos jovens brasileiros.",
+        "dataApresentacao": "2026-04-28T16:40"
+      },
+      {
+        "id": 2609897,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2609897",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 1472,
+        "ano": 2026,
+        "ementa": "Requer regime de urgência para apreciação do PL 3652/2025.",
+        "dataApresentacao": "2026-03-17T23:17"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

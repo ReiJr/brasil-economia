@@ -1,0 +1,142 @@
+{
+  "resumo": {
+    "id": "2632245-21",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2632245-21",
+    "data": "2026-08-13",
+    "dataHoraRegistro": "2026-08-13T12:48:22",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82895",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Projeto de Lei nº 3.083, de 2026.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2632245,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2632245",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 3083,
+        "ano": 2026,
+        "ementa": "Regulamenta os programas instituídos ou administrados por fornecedores de bens e serviços visando à retenção de clientes, denominados programas de fidelidade, e estabelece regras sobre liquidez, transferência, comercialização e circulação econômica de pontos, milhas ou equivalentes.",
+        "dataApresentacao": "2026-06-12T13:03"
+      }
+    ],
+    "id": "2632245-21",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2632245-21",
+    "data": "2026-08-13",
+    "dataHoraRegistro": "2026-08-13T12:48:22",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82895",
+    "idEvento": 82895,
+    "descricao": "Aprovado o Projeto de Lei nº 3.083, de 2026.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-08-13T12:46:22",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-08-13T12:43:44",
+      "descricao": "Parecer proferido em Plenário pelo Relator, Dep. Paulo Soares (PODE-SP) pela:\r\n• Comissão de Indústria, Comércio e Serviços, que conclui pela aprovação do Projeto de Lei nº 3.083, de 2026.\r\n• Comissão de Defesa do Consumidor, que conclui pela aprovação do Projeto de Lei nº 3.083, de 2026.\r\n• Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária; e, no mérito, pela aprovação do Projeto de Lei nº 3.083, de 2026.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.083, de 2026.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643660"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2643652,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643652",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Regulamenta os programas instituídos ou administrados por fornecedores de bens e serviços visando à retenção de clientes, denominados programas de fidelidade, e estabelece regras sobre transferência, comercialização e circulação econômica de equivalentes",
+        "dataApresentacao": "2026-08-13T12:13"
+      },
+      {
+        "id": 2643603,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643603",
+        "siglaTipo": "REQ",
+        "codTipo": 304,
+        "numero": 4048,
+        "ano": 2026,
+        "ementa": "Requer a apensação, para tramitação conjunta, do Projeto de Lei nº 2.767/2023 e do Projeto de Lei nº 3.083/2026.",
+        "dataApresentacao": "2026-08-13T11:31"
+      },
+      {
+        "id": 2643532,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643532",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 3083/2026",
+        "dataApresentacao": "2026-08-13T10:51"
+      },
+      {
+        "id": 2643533,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643533",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 3083/2026-Requerimento de Retirada de Matéria da Pauta - PL 3083/2026",
+        "dataApresentacao": "2026-08-13T10:51"
+      },
+      {
+        "id": 2643443,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643443",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 3083/2026",
+        "dataApresentacao": "2026-08-13T10:03"
+      },
+      {
+        "id": 2643445,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643445",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 3083/2026-Requerimento de Retirada de Matéria da Pauta - PL 3083/2026",
+        "dataApresentacao": "2026-08-13T10:03"
+      },
+      {
+        "id": 2643660,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643660",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pelo Relator, Dep. Paulo Soares (PODE-SP) pela: • Comissão de Indústria, Comércio e Serviços, que conclui pela aprovação do Projeto de Lei nº 3.083, de 2026. • Comissão de Defesa do Consumidor, que conclui pela aprovação do Projeto de Lei nº 3.083, de 2026. • Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária; e, no mérito, pela aprovação do Projeto de Lei nº 3.083, de 2026. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.083, de 2026.",
+        "dataApresentacao": "2026-08-13T10:00"
+      },
+      {
+        "id": 2646399,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2646399",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PL 3083/2026",
+        "dataApresentacao": "2026-08-13T00:00"
+      },
+      {
+        "id": 2643378,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643378",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 4045,
+        "ano": 2026,
+        "ementa": "Requer urgência para o Projeto de Lei nº 3.083/2026, que “Regulamenta os programas instituídos ou administrados por fornecedores de bens e serviços visando à retenção de clientes, denominados programas de fidelidade, e estabelece regras sobre liquidez, transferência, comercialização e circulação econômica de pontos, milhas ou equivalentes”.",
+        "dataApresentacao": "2026-08-12T19:24"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

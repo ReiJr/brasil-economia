@@ -1,0 +1,44 @@
+{
+  "proposicao": {
+    "id": 2469569,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2469569",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 4397,
+    "ano": 2024,
+    "ementa": "Veda a disposição em convenção condominial de cláusula que restrinja, de qualquer forma, a locação de imóveis comerciais para agremiações partidárias.",
+    "dataApresentacao": "2024-11-14T16:31",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+    "statusProposicao": {
+      "dataHora": "2026-04-23T00:00",
+      "sequencia": 52,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/204450",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Expedição de Documento",
+      "codTipoTramitacao": "190",
+      "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
+      "codSituacao": 926,
+      "despacho": "Remessa ao Senado Federal por meio do Of. nº 89/2026/SGM-P.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3117446",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2469569/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "Altera a Lei nº 10.406, de 10 de Janeiro de 2002, e a Lei nº 4.591, de 16 de Dezembro de 1964",
+    "keywords": "Alteração, Código Civil (2002), Lei do Condomínio (1964), proibição, restrição, convenção condominial, locação de imóvel, condomínio comercial, finalidade, agremiação política.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2821681",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Direito Civil e Processual Civil",
+    "Política, Partidos e Eleições"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "proposicao": {
+    "id": 2566557,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2566557",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 4913,
+    "ano": 2025,
+    "ementa": "Torna obrigatória a emissão de atestado médico para acompanhante responsável legal de crianças menores de 12 (doze) anos, pelo período em que for recomendado o repouso da criança e dá outras providências.",
+    "dataApresentacao": "2025-10-01T16:56",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+    "statusProposicao": {
+      "dataHora": "2026-07-08T00:00",
+      "sequencia": 61,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/220553",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Expedição de Documento",
+      "codTipoTramitacao": "190",
+      "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
+      "codSituacao": 926,
+      "despacho": "Remessa ao Senado Federal por meio do Of. nº 155/2026/SGM-P.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3158908",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2566557/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Obrigatoriedade, profissional de saúde, concessão, atestado médico, responsável legal, criança, limite máximo, idade, diretrizes.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3011259",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Direitos Humanos e Minorias",
+    "Saúde",
+    "Trabalho e Emprego"
+  ]
+}

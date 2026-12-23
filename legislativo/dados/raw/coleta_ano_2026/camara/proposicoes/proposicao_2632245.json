@@ -1,0 +1,44 @@
+{
+  "proposicao": {
+    "id": 2632245,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2632245",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 3083,
+    "ano": 2026,
+    "ementa": "Regulamenta os programas instituídos ou administrados por fornecedores de bens e serviços visando à retenção de clientes, denominados programas de fidelidade, e estabelece regras sobre liquidez, transferência, comercialização e circulação econômica de pontos, milhas ou equivalentes.",
+    "dataApresentacao": "2026-06-12T13:03",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+    "statusProposicao": {
+      "dataHora": "2026-08-31T00:00",
+      "sequencia": 35,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/154700",
+      "regime": "Ordinário (Art. 151, III, RICD)",
+      "descricaoTramitacao": "Expedição de Documento",
+      "codTipoTramitacao": "190",
+      "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
+      "codSituacao": 926,
+      "despacho": "Remessa ao Senado Federal por meio do Of. nº 206/2026/SGM-P.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3174494",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2632245/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": null,
+    "keywords": "Regulamentação, diretrizes, Atividade comercial, Programa de fidelidade, direitos, Consumidor, retenção, Cliente.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3146386",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Indústria, Comércio e Serviços",
+    "Direito e Defesa do Consumidor"
+  ]
+}

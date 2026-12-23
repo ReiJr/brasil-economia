@@ -1,0 +1,82 @@
+{
+  "resumo": {
+    "id": "2630608-19",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2630608-19",
+    "data": "2026-06-09",
+    "dataHoraRegistro": "2026-06-09T18:27:58",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82441",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Projeto de Decreto Legislativo nº 570, de 2026.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2630608,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2630608",
+        "siglaTipo": "PDL",
+        "codTipo": 554,
+        "numero": 570,
+        "ano": 2026,
+        "ementa": "Aprova o texto do Acordo de Livre Comércio entre o Mercado Comum do Sul (MERCOSUL) e os Estados da Associação Europeia de Livre Comércio (EFTA), assinado no Rio de Janeiro, em 16 de setembro de 2025.",
+        "dataApresentacao": "2026-06-09T15:31"
+      }
+    ],
+    "id": "2630608-19",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2630608-19",
+    "data": "2026-06-09",
+    "dataHoraRegistro": "2026-06-09T18:27:58",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82441",
+    "idEvento": 82441,
+    "descricao": "Aprovado o Projeto de Decreto Legislativo nº 570, de 2026.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-06-09T18:19:12",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-06-09T18:00:48",
+      "descricao": "Parecer proferido em Plenário pelo Relator, Dep. David Soares (PODE-SP) pela:\r\n• Comissão de Relações Exteriores e de Defesa Nacional, que conclui pela aprovação do Projeto de Decreto Legislativo nº 570, de 2026.\r\n• Comissão de Indústria, Comércio e Serviços, que conclui pela aprovação do Projeto de Decreto Legislativo nº 570, de 2026.\r\n• Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação orçamentária e financeira; e, no mérito, pela aprovação do Projeto de Decreto Legislativo nº 570, de 2026.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Decreto Legislativo nº 570, de 2026.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2630721"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2630716,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2630716",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Aprova o texto do Acordo de Livre Comércio entre o MERCOSUL e os Estados da Associação Europeia de Livre Comércio (EFTA), assinado no Rio de Janeiro, em 16 de setembro de 2025.",
+        "dataApresentacao": "2026-06-09T17:42"
+      },
+      {
+        "id": 2630721,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2630721",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pelo Relator, Dep. David Soares (PODE-SP) pela: • Comissão de Relações Exteriores e de Defesa Nacional, que conclui pela aprovação do Projeto de Decreto Legislativo nº 570, de 2026. • Comissão de Indústria, Comércio e Serviços, que conclui pela aprovação do Projeto de Decreto Legislativo nº 570, de 2026. • Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação orçamentária e financeira; e, no mérito, pela aprovação do Projeto de Decreto Legislativo nº 570, de 2026. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela compatibilidade e adequação orçamentária e financeira; e, no mérito, pela aprovação do Projeto de Decreto Legislativo nº 570, de 2026.",
+        "dataApresentacao": "2026-06-09T13:55"
+      },
+      {
+        "id": 2632716,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2632716",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PDL 570/2026",
+        "dataApresentacao": "2026-06-09T00:00"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

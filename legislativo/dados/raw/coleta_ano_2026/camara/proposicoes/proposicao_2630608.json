@@ -1,0 +1,44 @@
+{
+  "proposicao": {
+    "id": 2630608,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2630608",
+    "siglaTipo": "PDL",
+    "codTipo": 554,
+    "numero": 570,
+    "ano": 2026,
+    "ementa": "Aprova o texto do Acordo de Livre Comércio entre o Mercado Comum do Sul (MERCOSUL) e os Estados da Associação Europeia de Livre Comércio (EFTA), assinado no Rio de Janeiro, em 16 de setembro de 2025.",
+    "dataApresentacao": "2026-06-09T15:31",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "statusProposicao": {
+      "dataHora": "2026-06-24T00:00",
+      "sequencia": 34,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/204511",
+      "regime": "Urgência (Art. 151, I \"j\", RICD)",
+      "descricaoTramitacao": "Recebimento",
+      "codTipoTramitacao": "500",
+      "descricaoSituacao": "Transformado em Norma Jurídica",
+      "codSituacao": 1140,
+      "despacho": "Decreto Legislativo 146/2026",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3151967",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2630608/autores",
+    "descricaoTipo": "Projeto de Decreto Legislativo de Acordos, tratados ou atos internacionais",
+    "ementaDetalhada": "",
+    "keywords": "Aprovação, ato internacional, Acordo de Livre Comércio entre o Mercado Comum do Sul - Mercosul - e os Estados da Associação Europeia de Livre Comércio - EFTA (2025), cooperação econômica, comércio internacional.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3143251",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Economia",
+    "Relações Internacionais e Comércio Exterior"
+  ]
+}

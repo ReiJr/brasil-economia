@@ -1,0 +1,92 @@
+{
+  "resumo": {
+    "id": "2652176-28",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2652176-28",
+    "data": "2026-12-16",
+    "dataHoraRegistro": "2026-12-17T00:16:56",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Projeto de Lei nº 5.808, de 2026.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2652176,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2652176",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 5808,
+        "ano": 2026,
+        "ementa": "Altera o Anexo III da Lei nº 10.356, de 27 de dezembro de 2001, que dispõe sobre o Quadro de Pessoal e o Plano de Carreira do Tribunal de Contas da União e dá outras providências.",
+        "dataApresentacao": "2026-11-10T15:56"
+      }
+    ],
+    "id": "2652176-28",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2652176-28",
+    "data": "2026-12-16",
+    "dataHoraRegistro": "2026-12-17T00:16:56",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85774",
+    "idEvento": 85774,
+    "descricao": "Aprovado o Projeto de Lei nº 5.808, de 2026.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-12-17T00:16:48",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-12-17T00:14:44",
+      "descricao": "Parecer proferido em Plenário pelo Relator Dep. Lula da Fonte (PP/PE) pela:\r\n• Comissão de Administração e Serviço Público, que conclui pela aprovação, no mérito, do Projeto de Lei nº 5.808, de 2026.\r\n• Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação orçamentária e financeira do Projeto de Lei nº 5.808, de 2026.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.808, de 2026.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667068"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2666834,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666834",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Altera o Anexo III da Lei nº 10.356, de 27 de dezembro de 2001, que dispõe sobre o Quadro de Pessoal e o Plano de Carreira do Tribunal de Contas da União e dá outras providências.",
+        "dataApresentacao": "2026-12-16T18:08"
+      },
+      {
+        "id": 2666722,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2666722",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 4698,
+        "ano": 2026,
+        "ementa": "Requer regime de urgência na apreciação do PL 5808/2026.",
+        "dataApresentacao": "2026-12-16T15:56"
+      },
+      {
+        "id": 2667068,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667068",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pelo Relator Dep. Lula da Fonte (PP/PE) pela: • Comissão de Administração e Serviço Público, que conclui pela aprovação, no mérito, do Projeto de Lei nº 5.808, de 2026. • Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação orçamentária e financeira do Projeto de Lei nº 5.808, de 2026. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.808, de 2026.",
+        "dataApresentacao": "2026-12-16T12:00"
+      },
+      {
+        "id": 2667177,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667177",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PL 5808/2026",
+        "dataApresentacao": "2026-12-16T00:00"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

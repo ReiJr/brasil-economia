@@ -1,0 +1,305 @@
+{
+  "DetalheMateria": {
+    "noNamespaceSchemaLocation": "https://legis.senado.leg.br/dadosabertos/dados/DetalheMateriav7.xsd",
+    "Metadados": {
+      "Versao": "23/12/2026 08:03:16",
+      "VersaoServico": "7",
+      "DataVersaoServico": "2021-09-14",
+      "DescricaoDataSet": "Detalhes da matéria.",
+      "Descontinuacao": {
+        "DataDepreciacao": "2025-03-18",
+        "DataDesativacaoCompleta": "2026-02-01",
+        "UrlServicoSubstituto": "https://legis.senado.leg.br/dadosabertos/processo/{idProcesso}"
+      }
+    },
+    "Materia": {
+      "IdentificacaoMateria": {
+        "CodigoMateria": "176820",
+        "SiglaCasaIdentificacaoMateria": "SF",
+        "SiglaSubtipoMateria": "PEC",
+        "DescricaoSubtipoMateria": "Proposta de Emenda à Constituição",
+        "NumeroMateria": "00026",
+        "AnoMateria": "2026",
+        "DescricaoObjetivoProcesso": "Iniciadora",
+        "DescricaoIdentificacaoMateria": "PEC 26/2026",
+        "IndicadorTramitando": "Não",
+        "IdentificacaoProcesso": "9149935"
+      },
+      "DadosBasicosMateria": {
+        "EmentaMateria": "Altera a Constituição Federal para dispor sobre transparência remuneratória; o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios de elevado valor; a instituição pela União de contribuição de intervenção no domínio econômico sobre serviços digitais prestados por agentes econômicos de grande porte; programa permanente de aperfeiçoamento da gestão de benefícios; a criação pela União de Fundo de Investimentos Estruturantes; a instituição do Conselho Federal de Governança Fiscal; mecanismo de contenção de despesas acionado quando constatado o crescimento da dívida pública; a explicitação dos critérios para a concessão de benefícios da seguridade social nas vias administrativa e judicial; e dá outras providências.",
+        "ApelidoMateria": "PEC do ajuste fiscal",
+        "IndexacaoMateria": " ALTERAÇÃO ,  CONSTITUIÇÃO FEDERAL ,  TRANSPARENCIA ,  REMUNERAÇÃO ,  AGENTE PUBLICO ,  DIVULGAÇÃO ,  SITE ,  INTERNET ,  CRITERIOS ,  COOPERAÇÃO ,  PACTO FEDERATIVO ,  GESTÃO ,  SERVIÇO PUBLICO ,  OBJETIVO ,  EFICIENCIA ,  DESPESA PUBLICA . COMPETENCIA TRIBUTARIA ,  UNIÃO FEDERAL ,  CONTRIBUIÇÃO DE INTERVENÇÃO NO DOMINIO ECONOMICO (CIDE) ,  INCIDENCIA ,  PRESTAÇÃO DE SERVIÇO ,  TECNOLOGIA DIGITAL . CONSELHO FEDERAL ,  GOVERNANÇA PUBLICA ,  POLITICA FISCAL ,  CONTENÇÃO ,  LIMITAÇÃO ,  CRESCIMENTO ,  DESPESA PUBLICA ,  DIVIDA PUBLICA ,  SUSTENTABILIDADE ,  ORÇAMENTO . UNIÃO FEDERAL ,  APERFEIÇOAMENTO ,  GESTÃO ,  CRITERIOS ,  CONCESSÃO ,  BENEFICIO PREVIDENCIARIO ,  ASSISTENCIA SOCIAL ,  SEGURIDADE SOCIAL ,  COMBATE ,  FRAUDE ,  IRREGULARIDADE ,  PAGAMENTO ,  PROCESSO ADMINISTRATIVO . CRITERIOS ,  DESTINAÇÃO ,  RECURSOS FINANCEIROS ,  FUNDO DE MANUTENÇÃO E DESENVOLVIMENTO DA EDUCAÇÃO BASICA E DE VALORIZAÇÃO DOS PROFISSIONAIS DA EDUCAÇÃO (FUNDEB) ,  ESCOLA DE TEMPO INTEGRAL ,  EDUCAÇÃO BASICA ,  ALIMENTAÇÃO ESCOLAR ,  TRANSPORTE ESCOLAR . COMPETENCIA TERRITORIAL ,  AÇÃO CIVEL ,  FORO ,  DOMICILIO ,  AUTOR ,  HIPOTESE ,  UNIÃO FEDERAL ,  REU . PROCEDIMENTO ,  ANALISE ,  COMPATIBILIDADE ,  EMISSÃO ,  PRECATORIO ,  AMBITO ,  CONSELHO NACIONAL DE JUSTIÇA (CNJ) ,  CRIAÇÃO ,  ORGÃO ,  CONCILIAÇÃO . ASSISTENCIA SOCIAL ,  AUTORIZAÇÃO ,  DEDUÇÃO ,  DESPESA ,  BASE DE CALCULO ,  REQUISITOS ,  RENDA FAMILIAR ,  BENEFICIO DE PRESTAÇÃO CONTINUADA (BPC) ,  PROCESSO ADMINISTRATIVO ,  PROCESSO JUDICIAL ,  ANALISE ,  BENEFICIO . UNIÃO FEDERAL ,  CRIAÇÃO ,  ORÇAMENTO ,  DESPESA DE CAPITAL ,  FUNDO DE INVESTIMENTO ,  OBJETIVO ,  AUMENTO ,  TAXA ,  INVESTIMENTO ,  CAPACIDADE ,  PRODUÇÃO . UNIÃO FEDERAL ,  ESTADOS ,  DISTRITO FEDERAL (DF) ,  MUNICIPIOS ,  CRITERIOS ,  OBRIGATORIEDADE ,  INCLUSÃO ,  ORÇAMENTO ,  PAGAMENTO ,  OBRIGAÇÃO ,  NATUREZA PECUNIARIA ,  AMBITO ,  CONTRATO ,  CONCESSÃO ,  SERVIÇOS PUBLICOS .",
+        "Autor": "Senador Jaques Wagner (PT/BA), Senador Humberto Costa (PT/PE), Senador Camilo Santana (PT/CE), Senador Weverton (PDT/MA), Senador Veneziano Vital do Rêgo (MDB/PB), Senadora Eliziane Gama (PSD/MA), Senador Beto Faro (PT/PA), Senador Marcelo Castro (MDB/PI), Senadora Teresa Leitão (PT/PE), Senador Omar Aziz (PSD/AM), Senador Fabiano Contarato (PT/ES), Senador Sérgio Petecão (PSD/AC), Senadora Jussara Lima (PSD/PI), Senador Rogério Carvalho (PT/SE), Senadora Leany Lemos (PSB/DF), Senador Randolfe Rodrigues (PT/AP), Senador Paulo Paim (PT/RS), Senadora Zenaide Maia (PSD/RN), Senador Jorge Kajuru (PSB/GO), Senadora Ana Paula Lobato (PSB/MA), Senador Carlos Fávaro (PSD/MT), Senador Otto Alencar (PSD/BA), Senador Chico Rodrigues (PSB/RR), Senadora Dra. Eudócia (PSDB/AL), Senador Fernando Dueire (PSD/PE), Senador Renzo Braz (PP/MG), Senador Eduardo Braga (MDB/AM)",
+        "CasaIniciadoraNoLegislativo": "SF",
+        "IndicadorComplementar": "Não",
+        "DataApresentacao": "2026-12-08",
+        "NaturezaMateria": {
+          "CodigoNatureza": "11",
+          "NomeNatureza": "NORMA_GERAL",
+          "DescricaoNatureza": "Norma Geral"
+        }
+      },
+      "Classificacoes": {
+        "Classificacao": [
+          {
+            "CodigoClasse": "33260515",
+            "DescricaoClasse": "Orçamento Público",
+            "DescricaoClasseHierarquica": "Orçamento Público"
+          },
+          {
+            "CodigoClasse": "33686120",
+            "DescricaoClasse": "Transparência e Governança Públicas",
+            "DescricaoClasseHierarquica": "Administração Pública / Transparência e Governança Públicas"
+          },
+          {
+            "CodigoClasse": "33804940",
+            "DescricaoClasse": "Tributos",
+            "DescricaoClasseHierarquica": "Economia e Desenvolvimento / Tributos"
+          },
+          {
+            "CodigoClasse": "33809288",
+            "DescricaoClasse": "Educação Básica",
+            "DescricaoClasseHierarquica": "Política Social / Educação / Educação Básica"
+          }
+        ]
+      },
+      "OrigemMateria": {
+        "SiglaCasaOrigem": "SF"
+      },
+      "OutrosNumerosDaMateria": {
+        "OutroNumeroDaMateria": [
+          {
+            "IdentificacaoMateria": {
+              "SiglaCasaIdentificacaoMateria": "CD",
+              "SiglaSubtipoMateria": "PEC",
+              "NumeroMateria": "00026",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Sim"
+            },
+            "DescricaoTipoNumeracao": "OutroNúmero"
+          }
+        ]
+      },
+      "MateriasRelacionadas": {
+        "MateriaRelacionada": [
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "176883",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "857",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "176890",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "859",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "176901",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "863",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "176903",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "865",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "176904",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "866",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "176905",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "867",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "176907",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "869",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "176908",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "870",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "176909",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "871",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "176910",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "872",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "176911",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "873",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "176912",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "874",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "176913",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "875",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          }
+        ]
+      },
+      "DecisaoEDestino": {
+        "Decisao": {
+          "Data": "2026-12-10",
+          "Sigla": "APROVADA_NO_PLENARIO",
+          "Descricao": "Aprovada pelo Plenário"
+        },
+        "Destino": {
+          "Sigla": "CAMARA",
+          "Descricao": "À Câmara dos Deputados"
+        }
+      },
+      "NormaGerada": {
+        "IdentificacaoNorma": {
+          "CodigoNorma": "44620375",
+          "SiglaTipoNorma": "EMC-n",
+          "DescricaoTipoNorma": "Emenda Constitucional Numerada",
+          "NumeroNorma": "143",
+          "AnoNorma": "2026",
+          "UrlNorma": "https://legis.senado.leg.br/legislacao/DetalhaSigen.action?id=44620375",
+          "DataNorma": "2026-12-11",
+          "DataPublicacao": "2026-12-13",
+          "SiglaVeiculoPublicacao": "DOUE",
+          "DescricaoVeiculoPublicacao": "[Diário Oficial da União - Edição Extra  de 13/12/2026 - nº 233-F] (p. 1, col. 1)"
+        }
+      },
+      "OutrasInformacoes": {
+        "Servico": [
+          {
+            "NomeServico": "AtualizacaoMateria",
+            "DescricaoServico": "Mostra as atualizações mais recentes da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/atualizacoes/176820"
+          },
+          {
+            "NomeServico": "AutoriaMateria",
+            "DescricaoServico": "Lista o(s) autor(es) da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/autoria/176820"
+          },
+          {
+            "NomeServico": "EmendaMateria",
+            "DescricaoServico": "Emendas da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/emendas/176820"
+          },
+          {
+            "NomeServico": "MovimentacaoMateria",
+            "DescricaoServico": "Informes legislativos, movimentações, despachos, prazos, ordens do dia em que constou, etc.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/movimentacoes/176820"
+          },
+          {
+            "NomeServico": "RelatoriaMateria",
+            "DescricaoServico": "Relatoria atual e relatorias encerradas (histórico) da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/relatorias/176820"
+          },
+          {
+            "NomeServico": "SituacaoAtualMateria",
+            "DescricaoServico": "Traz a situação e a localização atuais de uma ou mais matérias",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/situacaoatual/176820"
+          },
+          {
+            "NomeServico": "TextoMateria",
+            "DescricaoServico": "Textos da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/textos/176820"
+          },
+          {
+            "NomeServico": "VotacaoMateria",
+            "DescricaoServico": "Votações da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/votacoes/176820"
+          },
+          {
+            "NomeServico": "VotacoesComissao",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/votacaoComissao/materia/PEC/26/2026"
+          }
+        ]
+      }
+    }
+  }
+}

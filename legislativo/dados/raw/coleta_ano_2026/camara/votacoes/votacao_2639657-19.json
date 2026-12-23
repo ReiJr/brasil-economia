@@ -1,0 +1,92 @@
+{
+  "resumo": {
+    "id": "2639657-19",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2639657-19",
+    "data": "2026-09-01",
+    "dataHoraRegistro": "2026-09-01T22:34:14",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82944",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Projeto de Lei nº 3.710, de 2026.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2639657,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2639657",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 3710,
+        "ano": 2026,
+        "ementa": "Cria a Rota Turística da Fé Jardim da Imaculada, no Município de Cidade Ocidental, Estado de Goiás.",
+        "dataApresentacao": "2026-07-15T11:25"
+      }
+    ],
+    "id": "2639657-19",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2639657-19",
+    "data": "2026-09-01",
+    "dataHoraRegistro": "2026-09-01T22:34:14",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82944",
+    "idEvento": 82944,
+    "descricao": "Aprovado o Projeto de Lei nº 3.710, de 2026.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-09-01T22:33:53",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-09-01T22:39:56",
+      "descricao": "Leitura realizada em Plenário pelo Dep. General Girão (PL-RN) do parecer da Relatora pela:\r\n• Comissão de Turismo, que conclui pela aprovação do Projeto de Lei nº 3.710, de 2026.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.710, de 2026.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645469"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2645469,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645469",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Leitura realizada em Plenário pelo Dep. General Girão (PL-RN) do parecer da Relatora pela: • Comissão de Turismo, que conclui pela aprovação do Projeto de Lei nº 3.710, de 2026. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.710, de 2026.",
+        "dataApresentacao": "2026-09-01T13:55"
+      },
+      {
+        "id": 2646454,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2646454",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PL 3710/2026",
+        "dataApresentacao": "2026-09-01T00:00"
+      },
+      {
+        "id": 2645008,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2645008",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Cria a Rota Turística da Fé Jardim da Imaculada, no Município de Cidade Ocidental, Estado de Goiás.",
+        "dataApresentacao": "2026-08-31T17:25"
+      },
+      {
+        "id": 2644267,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2644267",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 4082,
+        "ano": 2026,
+        "ementa": "Requer regime de urgência para apreciação do Projeto de Lei nº 3.710, de 2026, que “Cria a Rota Turística da Fé Jardim da Imaculada, no Município de Cidade Ocidental, Estado de Goiás. ”",
+        "dataApresentacao": "2026-08-20T12:22"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

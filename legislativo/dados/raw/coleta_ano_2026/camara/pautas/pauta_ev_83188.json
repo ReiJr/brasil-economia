@@ -1,0 +1,574 @@
+{
+  "dados": [
+    {
+      "ordem": 1,
+      "topico": "Redações Finais (RICD, art. 83, I)",
+      "regime": "Ordinário (Art. 151, III, RICD)",
+      "codRegime": 14,
+      "titulo": "PL 5833/2026 (Nº Anterior: PL 2879/2011)",
+      "proposicao_": {
+        "id": 530513,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/530513",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 5833,
+        "ano": 2026,
+        "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para dispor sobre a sinalização vertical da travessia de pedestre.",
+        "dataApresentacao": "2011-12-07T18:14"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/530513-128/",
+      "situacaoItem": "Encerrada a discussão.  Matéria sobre a Mesa. Discussão da Redação Final. Aprovada a Redação Final nos termos do art. 198, parágrafo 5º do Regimento Interno da Câmara dos Deputados. A Matéria vai ao Senado Federal (PL 2.879-D/2011)."
+    },
+    {
+      "ordem": 2,
+      "topico": "Redações Finais (RICD, art. 83, I)",
+      "regime": "Prioridade (Art. 151, II, RICD)",
+      "codRegime": 20,
+      "titulo": "PL 1932/2021",
+      "proposicao_": {
+        "id": 2305879,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2305879",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 1932,
+        "ano": 2021,
+        "ementa": "Altera a Lei nº 8.080, de 19 de setembro de 1990, para determinar que o abastecimento de medicamentos e de produtos para a saúde nos entes da federação será controlado por meio de sistema integrado de acompanhamento em tempo real do consumo e do estoque.",
+        "dataApresentacao": "2021-11-05T17:06"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2305879-70/",
+      "situacaoItem": "Matéria sobre a Mesa. Encerrada a discussão.  Discussão da Redação Final. Aprovada a Redação Final nos termos do art. 198, parágrafo 5º do Regimento Interno da Câmara dos Deputados. A Matéria vai à sanção (PL 1.932-D/2021)."
+    },
+    {
+      "ordem": 3,
+      "topico": "Requerimentos de Urgência Art. 155",
+      "regime": "Matéria Sobre a Mesa",
+      "codRegime": 99,
+      "titulo": "REQ 4057/2026",
+      "proposicao_": {
+        "id": 2643846,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643846",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 4057,
+        "ano": 2026,
+        "ementa": "Requer urgência para o Projeto de Lei nº 5.086/2026, que “Dispõe sobre o regime jurídico específico das associações civis sem fins lucrativos de utilidade pública que instituam sistemas de beneficência e assistência mútua de interesse social”.",
+        "dataApresentacao": "2026-08-14T14:56"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2643842,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643842",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "5086",
+        "ano": "2026",
+        "ementa": "Dispõe sobre o regime jurídico específico das associações civis sem fins lucrativos de utilidade pública que instituam sistemas de beneficência e assistência mútua de interesse social.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Ordem do Dia."
+    },
+    {
+      "ordem": 4,
+      "topico": "Requerimentos de Urgência Art. 155",
+      "regime": "Matéria Sobre a Mesa",
+      "codRegime": 99,
+      "titulo": "REQ 4377/2026",
+      "proposicao_": {
+        "id": 2650080,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2650080",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 4377,
+        "ano": 2026,
+        "ementa": "Requer, nos termos do art. 155, do Regimento Interno da Câmara dos Deputados, regime de urgência para a apreciação do Projeto de Resolução 113/2023",
+        "dataApresentacao": "2026-11-03T18:29"
+      },
+      "relator": {
+        "id": 74646,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74646",
+        "nome": "Aécio Neves",
+        "siglaPartido": "PSDB",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36835",
+        "siglaUf": "MG",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/74646.jpg",
+        "email": "dep.aecioneves@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2389679,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2389679",
+        "siglaTipo": "PRC",
+        "codTipo": "141",
+        "numero": "113",
+        "ano": "2023",
+        "ementa": "Dá ao túnel que conecta os anexos II e IV da Câmara dos Deputados a denominação José Richa.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2650080-7/",
+      "situacaoItem": "Matéria sobre a Mesa. Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD)."
+    },
+    {
+      "ordem": 5,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 3099/2019",
+      "proposicao_": {
+        "id": 2204495,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2204495",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 3099,
+        "ano": 2019,
+        "ementa": "Institui no calendário nacional o \"Dia Nacional do Autocuidado\".",
+        "dataApresentacao": "2019-05-22T19:59"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Ordem do Dia."
+    },
+    {
+      "ordem": 6,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 79/2020",
+      "proposicao_": {
+        "id": 2596596,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2596596",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 79,
+        "ano": 2020,
+        "ementa": "Altera o Decreto-Lei nº 1.305, de 8 de janeiro de 1974, e as Leis nºs 5.461, de 25 de junho de 1968, 5.989, de 17 de dezembro de 1973, 7.573, de 23 de dezembro de 1986, 8.706, de 14 de setembro de 1993, e 12.462, de 4 de agosto de 2011, além de dar outras providências, para dispor sobre a destinação das contribuições sociais compulsórias das empresas do setor de transporte aéreo e portuário, incluindo aquelas relativas à contratação do trabalhador portuário avulso (TPA).",
+        "dataApresentacao": "2025-12-12T20:42"
+      },
+      "relator": {
+        "id": 160600,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
+        "nome": "Arthur Oliveira Maia",
+        "siglaPartido": "UNIÃO",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/38009",
+        "siglaUf": "BA",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/160600.jpg",
+        "email": "dep.arthuroliveiramaia@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Ordem do Dia."
+    },
+    {
+      "ordem": 7,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 2994/2020",
+      "proposicao_": {
+        "id": 2254065,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2254065",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 2994,
+        "ano": 2020,
+        "ementa": "Altera a Lei nº 11.771, de 17 de setembro de 2008, para dispor sobre o Turismo Colaborativo.",
+        "dataApresentacao": "2020-05-29T13:40"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Ordem do Dia."
+    },
+    {
+      "ordem": 8,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 2726/2022",
+      "proposicao_": {
+        "id": 2336566,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2336566",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 2726,
+        "ano": 2022,
+        "ementa": "Institui a Política Nacional de Convivência Sociocultural e Economia Solidária (PNCS).",
+        "dataApresentacao": "2022-11-05T19:01"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Ordem do Dia."
+    },
+    {
+      "ordem": 9,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 2374/2023",
+      "proposicao_": {
+        "id": 2360367,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2360367",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 2374,
+        "ano": 2023,
+        "ementa": "Altera a Lei n.º 11.947, de 16 de junho de 2009 e a Lei n.º 14.113, de 25 de dezembro de 2020 de modo a assegurar que haja a inclusão das escolas comunitárias e o repasse direto dos recursos do Programa Nacional de Alimentação Escolar – PNAE e do Programa Dinheiro Direto na Escola – PDDE, e dá outras providências.",
+        "dataApresentacao": "2023-05-05T09:26"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Ordem do Dia."
+    },
+    {
+      "ordem": 10,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 2475/2025",
+      "proposicao_": {
+        "id": 2515534,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2515534",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 2475,
+        "ano": 2025,
+        "ementa": "Altera a Lei nº 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos), para tornar hediondo o crime de maus-tratos aos animais, quando do evento criminoso resultar a morte do animal.",
+        "dataApresentacao": "2025-05-22T15:13"
+      },
+      "relator": {
+        "id": 220701,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220701",
+        "nome": "Delegado Matheus Laiola",
+        "siglaPartido": "UNIÃO",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/38009",
+        "siglaUf": "PR",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220701.jpg",
+        "email": "dep.delegadomatheuslaiola@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Ordem do Dia."
+    },
+    {
+      "ordem": 11,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 4159/2025",
+      "proposicao_": {
+        "id": 2551091,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2551091",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 4159,
+        "ano": 2025,
+        "ementa": "Inscreve o nome de Padre Inácio de Sousa Rolim no Livro dos Heróis e Heroínas da Pátria.",
+        "dataApresentacao": "2025-08-21T11:32"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Ordem do Dia."
+    },
+    {
+      "ordem": 12,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 3507/2026",
+      "proposicao_": {
+        "id": 2651139,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651139",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pelo Relator Dep. Hildo Rocha (MDB/MA) pela: • Comissão de Cultura, que conclui pela aprovação do Projeto de Lei nº 3.507, de 2026. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.507, de 2026.",
+        "dataApresentacao": "2026-07-07T09:17"
+      },
+      "relator": {
+        "id": 178884,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178884",
+        "nome": "Hildo Rocha",
+        "siglaPartido": "MDB",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36899",
+        "siglaUf": "MA",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/178884.jpg",
+        "email": "dep.hildorocha@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2637478,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2637478",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "3507",
+        "ano": "2026",
+        "ementa": "Reconhece o artesanato tradicional do Estado do Maranhão como manifestação da cultura nacional.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2637478-26/",
+      "situacaoItem": "Discussão em turno único. Parecer proferido em Plenário pelo Relator Dep. Hildo Rocha (MDB/MA) pela:• Comissão de Cultura, que conclui pela aprovação do Projeto de Lei nº 3.507, de 2026.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.507, de 2026. Discutiu a Matéria a Deputada Erika Kokay (PT/DF). Encerrada a discussão.  Votação em turno único. Aprovado o Projeto de Lei nº 3.507, de 2026. Votação da Redação Final. Aprovada a Redação Final assinada pelo relator, Dep. Hildo Rocha (MDB-MA). A matéria vai ao Senado Federal (PL 3.507-A/2026)."
+    },
+    {
+      "ordem": 12,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 3507/2026",
+      "proposicao_": {
+        "id": 2651139,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651139",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pelo Relator Dep. Hildo Rocha (MDB/MA) pela: • Comissão de Cultura, que conclui pela aprovação do Projeto de Lei nº 3.507, de 2026. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.507, de 2026.",
+        "dataApresentacao": "2026-07-07T09:17"
+      },
+      "relator": {
+        "id": 178884,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178884",
+        "nome": "Hildo Rocha",
+        "siglaPartido": "MDB",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36899",
+        "siglaUf": "MA",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/178884.jpg",
+        "email": "dep.hildorocha@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2637478,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2637478",
+        "siglaTipo": "PL",
+        "codTipo": "139",
+        "numero": "3507",
+        "ano": "2026",
+        "ementa": "Reconhece o artesanato tradicional do Estado do Maranhão como manifestação da cultura nacional.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2637478-28/",
+      "situacaoItem": "Discussão em turno único. Parecer proferido em Plenário pelo Relator Dep. Hildo Rocha (MDB/MA) pela:• Comissão de Cultura, que conclui pela aprovação do Projeto de Lei nº 3.507, de 2026.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.507, de 2026. Discutiu a Matéria a Deputada Erika Kokay (PT/DF). Encerrada a discussão.  Votação em turno único. Aprovado o Projeto de Lei nº 3.507, de 2026. Votação da Redação Final. Aprovada a Redação Final assinada pelo relator, Dep. Hildo Rocha (MDB-MA). A matéria vai ao Senado Federal (PL 3.507-A/2026)."
+    },
+    {
+      "ordem": 13,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PL 5542/2026",
+      "proposicao_": {
+        "id": 2647427,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2647427",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 5542,
+        "ano": 2026,
+        "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 – Lei Maria da Penha, a fim de estabelecer garantias mínimas para a execução da monitoração eletrônica como medida protetiva de urgência, inclusive quanto à emissão de alertas sonoros e luminosos, à utilização excepcional de mecanismo de contenção física remota e à proteção da vítima.",
+        "dataApresentacao": "2026-10-13T13:26"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": null,
+      "situacaoItem": "Matéria não apreciada em face do encerramento da Ordem do Dia."
+    },
+    {
+      "ordem": 14,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PRC 113/2023",
+      "proposicao_": {
+        "id": 2651122,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651122",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Leitura realizada em Plenário pelo Dep. Sargento Fahur (PL/PR) do parecer do Relator pela: • Mesa Diretora da Câmara dos Deputados, que conclui pela pela aprovação do Projeto de Resolução nº 113, de 2023.",
+        "dataApresentacao": "2023-09-21T12:12"
+      },
+      "relator": {
+        "id": 74646,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74646",
+        "nome": "Aécio Neves",
+        "siglaPartido": "PSDB",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36835",
+        "siglaUf": "MG",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/74646.jpg",
+        "email": "dep.aecioneves@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2389679,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2389679",
+        "siglaTipo": "PRC",
+        "codTipo": "141",
+        "numero": "113",
+        "ano": "2023",
+        "ementa": "Dá ao túnel que conecta os anexos II e IV da Câmara dos Deputados a denominação José Richa.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2389679-27/",
+      "situacaoItem": "Discussão em turno único. Leitura realizada em Plenário pelo Dep. Sargento Fahur (PL/PR) do parecer do Relator pela:• Mesa Diretora da Câmara dos Deputados, que conclui pela pela aprovação do Projeto de Resolução nº 113, de 2023. Encerrada a discussão.  Votação em turno único. Aprovado o Projeto de Resolução nº 113, de 2023.  Votação da Redação Final. Aprovada a Redação Final, assinada pelo relator, Dep. Aécio Neves (PSDB/MG).  A matéria vai à promulgação (PRC 113-A/2023). Promulgada a Resolução nº 38/2026."
+    },
+    {
+      "ordem": 14,
+      "topico": "Discussão",
+      "regime": "Urgência (Art. 155, RICD)",
+      "codRegime": 21,
+      "titulo": "PRC 113/2023",
+      "proposicao_": {
+        "id": 2651122,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2651122",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Leitura realizada em Plenário pelo Dep. Sargento Fahur (PL/PR) do parecer do Relator pela: • Mesa Diretora da Câmara dos Deputados, que conclui pela pela aprovação do Projeto de Resolução nº 113, de 2023.",
+        "dataApresentacao": "2023-09-21T12:12"
+      },
+      "relator": {
+        "id": 74646,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74646",
+        "nome": "Aécio Neves",
+        "siglaPartido": "PSDB",
+        "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36835",
+        "siglaUf": "MG",
+        "idLegislatura": 57,
+        "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/74646.jpg",
+        "email": "dep.aecioneves@camara.leg.br"
+      },
+      "textoParecer": null,
+      "proposicaoRelacionada_": {
+        "id": 2389679,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2389679",
+        "siglaTipo": "PRC",
+        "codTipo": "141",
+        "numero": "113",
+        "ano": "2023",
+        "ementa": "Dá ao túnel que conecta os anexos II e IV da Câmara dos Deputados a denominação José Richa.",
+        "dataApresentacao": null
+      },
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2389679-29/",
+      "situacaoItem": "Discussão em turno único. Leitura realizada em Plenário pelo Dep. Sargento Fahur (PL/PR) do parecer do Relator pela:• Mesa Diretora da Câmara dos Deputados, que conclui pela pela aprovação do Projeto de Resolução nº 113, de 2023. Encerrada a discussão.  Votação em turno único. Aprovado o Projeto de Resolução nº 113, de 2023.  Votação da Redação Final. Aprovada a Redação Final, assinada pelo relator, Dep. Aécio Neves (PSDB/MG).  A matéria vai à promulgação (PRC 113-A/2023). Promulgada a Resolução nº 38/2026."
+    },
+    {
+      "ordem": 15,
+      "topico": "Discussão",
+      "regime": "Prioridade (Art. 151, II, RICD)",
+      "codRegime": 20,
+      "titulo": "PL 565/2020",
+      "proposicao_": {
+        "id": 2238560,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2238560",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 565,
+        "ano": 2020,
+        "ementa": "Altera a Lei nº 8.080, de 19 de setembro de 1990, para tratar de ações de educação em saúde executadas pelos profissionais do Sistema Único de Saúde.",
+        "dataApresentacao": "2020-03-05T16:59"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2238560-42/",
+      "situacaoItem": "Discussão em turno único. Discutiu a Matéria a Deputada Erika Kokay (PT/DF). Encerrada a discussão.  Votação em turno único. Aprovado o Projeto de Lei nº 565, de 2020.  Votação da Emenda de Redação da Comissão de Constituição e Justiça e de Cidadania. Aprovada a Emenda de Redação. A matéria vai à Comissão de Constituição e Justiça e de Cidadania, para elaboração da Redação Final."
+    },
+    {
+      "ordem": 15,
+      "topico": "Discussão",
+      "regime": "Prioridade (Art. 151, II, RICD)",
+      "codRegime": 20,
+      "titulo": "PL 565/2020",
+      "proposicao_": {
+        "id": 2238560,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2238560",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 565,
+        "ano": 2020,
+        "ementa": "Altera a Lei nº 8.080, de 19 de setembro de 1990, para tratar de ações de educação em saúde executadas pelos profissionais do Sistema Único de Saúde.",
+        "dataApresentacao": "2020-03-05T16:59"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2238560-44/",
+      "situacaoItem": "Discussão em turno único. Discutiu a Matéria a Deputada Erika Kokay (PT/DF). Encerrada a discussão.  Votação em turno único. Aprovado o Projeto de Lei nº 565, de 2020.  Votação da Emenda de Redação da Comissão de Constituição e Justiça e de Cidadania. Aprovada a Emenda de Redação. A matéria vai à Comissão de Constituição e Justiça e de Cidadania, para elaboração da Redação Final."
+    },
+    {
+      "ordem": 16,
+      "topico": "Discussão",
+      "regime": "Prioridade (Art. 151, II, RICD)",
+      "codRegime": 20,
+      "titulo": "PL 5974/2023",
+      "proposicao_": {
+        "id": 2412504,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2412504",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 5974,
+        "ano": 2023,
+        "ementa": "Dispõe sobre a permissão de reprodução adaptada de obras para pessoas com deficiência intelectual.",
+        "dataApresentacao": "2023-12-12T15:44"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2412504-60/",
+      "situacaoItem": "Discussão em turno único. Discutiu a Matéria a Deputada Erika Kokay (PT/DF). Encerrada a discussão.  Aprovado o Substitutivo ao Projeto de Lei nº 5.974, de 2023, da Comissão de Defesa dos Direitos das Pessoas com Deficiência. Votação em turno único. Em consequência, fica prejudicada a proposição inicial. Votação das Subemendas nºs 1 e 2 ao Substitutivo da Comissão de Cultura. Aprovadas as Subemendas nºs 1 e 2 ao Substitutivo da Comissão de Cultura. A matéria vai à Comissão de Constituição e Justiça e de Cidadania, para elaboração da Redação Final."
+    },
+    {
+      "ordem": 16,
+      "topico": "Discussão",
+      "regime": "Prioridade (Art. 151, II, RICD)",
+      "codRegime": 20,
+      "titulo": "PL 5974/2023",
+      "proposicao_": {
+        "id": 2412504,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2412504",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 5974,
+        "ano": 2023,
+        "ementa": "Dispõe sobre a permissão de reprodução adaptada de obras para pessoas com deficiência intelectual.",
+        "dataApresentacao": "2023-12-12T15:44"
+      },
+      "relator": null,
+      "textoParecer": null,
+      "proposicaoRelacionada_": null,
+      "uriVotacao": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2412504-64/",
+      "situacaoItem": "Discussão em turno único. Discutiu a Matéria a Deputada Erika Kokay (PT/DF). Encerrada a discussão.  Aprovado o Substitutivo ao Projeto de Lei nº 5.974, de 2023, da Comissão de Defesa dos Direitos das Pessoas com Deficiência. Votação em turno único. Em consequência, fica prejudicada a proposição inicial. Votação das Subemendas nºs 1 e 2 ao Substitutivo da Comissão de Cultura. Aprovadas as Subemendas nºs 1 e 2 ao Substitutivo da Comissão de Cultura. A matéria vai à Comissão de Constituição e Justiça e de Cidadania, para elaboração da Redação Final."
+    }
+  ],
+  "links": [
+    {
+      "rel": "self",
+      "href": "https://dadosabertos.camara.leg.br/api/v2/eventos/83188/pauta"
+    }
+  ]
+}

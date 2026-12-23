@@ -1,0 +1,43 @@
+{
+  "proposicao": {
+    "id": 2234260,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2234260",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 6461,
+    "ano": 2019,
+    "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+    "dataApresentacao": "2019-12-16T20:14",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/538763",
+    "statusProposicao": {
+      "dataHora": "2026-12-18T11:28",
+      "sequencia": 220,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/160598",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Apresentação de Proposição",
+      "codTipoTramitacao": "100",
+      "descricaoSituacao": "Aguardando Sanção",
+      "codSituacao": 1150,
+      "despacho": "Remessa do Ofício nº  945/2026/PS-GSE ao Senado Federal, que comunica o envio à sanção.",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2234260/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Criação, Estatuto do Aprendiz, jovem aprendiz, Direito à profissionalização, Aprendizagem (direito do trabalho), Contrato de aprendizagem, contrato de trabalho, cota, Formação técnico-profissional metódica, jornada de trabalho, Fundo de Garantia do Tempo de Serviço (FGTS), férias, Vale-transporte, estabilidade provisória, gestante, Programa de aprendizagem, Certificado de qualificação profissional. \r\n_Alteração, Consolidação das Leis Trabalhistas (CLT), revogação, dispositivo legal, proteção, trabalho, menor de idade, jovem aprendiz. _Revogação, Lei da Aprendizagem.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1847157",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Trabalho e Emprego"
+  ]
+}

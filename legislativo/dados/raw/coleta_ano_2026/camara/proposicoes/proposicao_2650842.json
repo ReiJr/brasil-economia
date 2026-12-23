@@ -1,0 +1,41 @@
+{
+  "proposicao": {
+    "id": 2650842,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2650842",
+    "siglaTipo": "PEP",
+    "codTipo": 442,
+    "numero": 1,
+    "ano": 0,
+    "ementa": "Parecer às Emendas de Plenário proferido pelo Relator Dep. Nikolas Ferreira (PL/MG) pela:\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa das Emendas de Plenário nºs 1 e 2 e da Subemenda Substitutiva adotada; e, no mérito, pela rejeição da Emenda de Plenário nº 1 e pela aprovação da Emenda de Plenário nº 2, na forma da Subemenda Substitutiva adotada.",
+    "dataApresentacao": "2026-11-04T13:55",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "statusProposicao": {
+      "dataHora": null,
+      "sequencia": null,
+      "siglaOrgao": null,
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/null",
+      "uriUltimoRelator": null,
+      "regime": ".",
+      "descricaoTramitacao": null,
+      "codTipoTramitacao": null,
+      "descricaoSituacao": null,
+      "codSituacao": null,
+      "despacho": "",
+      "url": null,
+      "ambito": "Regimental",
+      "apreciacao": "Indefinida"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2650842/autores",
+    "descricaoTipo": "Parecer às Emendas de Plenário",
+    "ementaDetalhada": null,
+    "keywords": null,
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3188164",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": []
+}

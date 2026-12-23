@@ -1,0 +1,41 @@
+{
+  "proposicao": {
+    "id": 2650050,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2650050",
+    "siglaTipo": "PPP",
+    "codTipo": 192,
+    "numero": 1,
+    "ano": 0,
+    "ementa": "Parecer proferido em Plenário pela Relatora, Dep. Laura Carneiro (PSD-RJ) pela:\r\n• Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, que conclui pela aprovação do Projeto de Lei nº 4.674, de 2024, na forma do Substitutivo adotado pelo relator da Comissão de Saúde.\r\n• Comissão de Saúde, que conclui pela aprovação do Projeto de Lei nº 4.674, de 2024, na forma do Substitutivo adotado.\r\n• Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 4.674, de 2024, e do Substitutivo Adotado pela Comissão de Defesa dos Direitos da Mulher e do Substitutivo Adotado pelo relator da Comissão de Saúde.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 4.674, de 2024, do Substitutivo Adotado pela na Comissão de Defesa dos Direitos da Mulher e do Substitutivo Adotado pelo relator da Comissão de Saúde.",
+    "dataApresentacao": "2026-11-03T13:55",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "statusProposicao": {
+      "dataHora": "2026-11-03T13:55",
+      "sequencia": 1,
+      "siglaOrgao": "PLEN",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+      "uriUltimoRelator": null,
+      "regime": ".",
+      "descricaoTramitacao": "Análise Parecer",
+      "codTipoTramitacao": "319",
+      "descricaoSituacao": null,
+      "codSituacao": null,
+      "despacho": "Parecer proferido em Plenário pela Relatora, Dep. Laura Carneiro (PSD-RJ) pela:• Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, que conclui pela aprovação do Projeto de Lei nº 4.674, de 2024, na forma do Substitutivo adotado pelo relator da Comissão de Saúde.• Comissão de Saúde, que conclui pela aprovação do Projeto de Lei nº 4.674, de 2024, na forma do Substitutivo adotado.• Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 4.674, de 2024, e do Substitutivo Adotado pela Comissão de Defesa dos Direitos da Mulher e do Substitutivo Adotado pelo relator da Comissão de Saúde.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 4.674, de 2024, do Substitutivo Adotado pela na Comissão de Defesa dos Direitos da Mulher e do Substitutivo Adotado pelo relator da Comissão de Saúde.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3186549",
+      "ambito": "Regimental",
+      "apreciacao": "Indefinida"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2650050/autores",
+    "descricaoTipo": "Parecer Proferido em Plenário",
+    "ementaDetalhada": null,
+    "keywords": null,
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3186549",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": []
+}

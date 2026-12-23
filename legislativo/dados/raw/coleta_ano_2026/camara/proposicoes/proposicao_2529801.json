@@ -1,0 +1,44 @@
+{
+  "proposicao": {
+    "id": 2529801,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2529801",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 3158,
+    "ano": 2025,
+    "ementa": "Torna insuscetíveis de fiança os crimes relacionados à pedofilia.",
+    "dataApresentacao": "2025-07-01T16:16",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2003",
+    "statusProposicao": {
+      "dataHora": "2026-05-06T00:00",
+      "sequencia": 48,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/220695",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Expedição de Documento",
+      "codTipoTramitacao": "190",
+      "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
+      "codSituacao": 926,
+      "despacho": "Remessa ao Senado Federal por meio do Of. nº 101/2026/SGM-P.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3122226",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2529801/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "Altera o Decreto-Lei nº 3.689 de 1941.",
+    "keywords": "Alteração, Código de Processo Penal (1941), proibição, fiança, Corrupção de menores, Satisfação de lascívia mediante presença de criança ou adolescente, Favorecimento da prostituição ou outra forma de exploração sexual de criança ou adolescente ou vulnerável, Divulgação de cena de estupro ou de cena de estupro de vulnerável, de cena de sexo ou de pornografia, Crime contra a criança e o adolescente, pornografia infantil.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2945932",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Direito Penal e Processual Penal",
+    "Direitos Humanos e Minorias"
+  ]
+}

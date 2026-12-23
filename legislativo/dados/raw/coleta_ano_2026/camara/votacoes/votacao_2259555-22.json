@@ -1,0 +1,62 @@
+{
+  "resumo": {
+    "id": "2259555-22",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2259555-22",
+    "data": "2026-02-26",
+    "dataHoraRegistro": "2026-02-26T12:40:33",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": null,
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Alteração do Regime de Tramitação desta proposição em virtude da alteração do regime do PL 4444/2023, por ter sido aprovado o REQ 5098/2025 que está apensado ao primeiro.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2259555,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2259555",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 4103,
+        "ano": 2020,
+        "ementa": "Proíbe a distribuição de animais em sorteios e afins.",
+        "dataApresentacao": "2020-08-05T17:17"
+      }
+    ],
+    "id": "2259555-22",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2259555-22",
+    "data": "2026-02-26",
+    "dataHoraRegistro": "2026-02-26T12:40:33",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": null,
+    "idEvento": null,
+    "descricao": "Alteração do Regime de Tramitação desta proposição em virtude da alteração do regime do PL 4444/2023, por ter sido aprovado o REQ 5098/2025 que está apensado ao primeiro.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": null,
+    "dataHoraUltimaAberturaVotacao": null,
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": null,
+      "descricao": "Apresentação do Requerimento de Apensação n. 2794/2020, pelo Deputado Ricardo Izar (PP/SP), que \"Com base no art. 142 do Regimento Interno, requer o apensamento do PL 4103/2020 ao PL 9911/2018 por versarem sobre o mesmo assunto. \".",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2265600"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2265600,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2265600",
+        "siglaTipo": "REQ",
+        "codTipo": 304,
+        "numero": 2794,
+        "ano": 2020,
+        "ementa": "Com base no art. 142 do Regimento Interno, requer o apensamento do PL 4103/2020 ao PL 9911/2018 por versarem sobre o mesmo assunto.",
+        "dataApresentacao": "2020-11-25T18:55"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

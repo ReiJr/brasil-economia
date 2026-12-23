@@ -1,0 +1,102 @@
+{
+  "resumo": {
+    "id": "2617614-20",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2617614-20",
+    "data": "2026-04-22",
+    "dataHoraRegistro": "2026-04-22T22:01:33",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81726",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Projeto de Resolução nº 22, de 2026.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2617614,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617614",
+        "siglaTipo": "PRC",
+        "codTipo": 444,
+        "numero": 22,
+        "ano": 2026,
+        "ementa": "Altera o Regimento Interno da Câmara dos Deputados para criar a Secretaria de Monitoramento e Fiscalização das Decisões do Sistema Interamericano de Direitos Humanos.",
+        "dataApresentacao": "2026-04-22T14:50"
+      }
+    ],
+    "id": "2617614-20",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2617614-20",
+    "data": "2026-04-22",
+    "dataHoraRegistro": "2026-04-22T22:01:33",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81726",
+    "idEvento": 81726,
+    "descricao": "Aprovado o Projeto de Resolução nº 22, de 2026.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-04-22T21:59:17",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-04-22T23:32:01",
+      "descricao": "Parecer proferido em Plenário pela Relatora, Dep. Amanda Gentil (PP-MA) pela:\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Resolução nº 22, de 2026; e, no mérito, por sua aprovação.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617952"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2617773,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617773",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Emenda de Plenário  para alterar os incisos II, X e XI do art. 21-V do Projeto de Resolução nº 22, de 2026, que altera o Regimento Interno da Câmara dos Deputados para criar a Secretaria de Monitoramento e Fiscalização das Decisões do Sistema Interamericano de Direitos Humanos.",
+        "dataApresentacao": "2026-04-22T18:35"
+      },
+      {
+        "id": 2617708,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617708",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Altera o Regimento Interno da Câmara dos Deputados para criar a Secretaria de Monitoramento e Fiscalização das Decisões do Sistema Interamericano de Direitos Humanos.",
+        "dataApresentacao": "2026-04-22T16:59"
+      },
+      {
+        "id": 2617639,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617639",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 2189,
+        "ano": 2026,
+        "ementa": "Requer, nos termos do art. 155, do Regimento Interno da Câmara dos Deputados, regime de urgência para a apreciação do Projeto de Resolução 22/2026",
+        "dataApresentacao": "2026-04-22T15:19"
+      },
+      {
+        "id": 2617952,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617952",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pela Relatora, Dep. Amanda Gentil (PP-MA) pela: • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Resolução nº 22, de 2026; e, no mérito, por sua aprovação.",
+        "dataApresentacao": "2026-04-22T13:55"
+      },
+      {
+        "id": 2618197,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2618197",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PRC 22/2026",
+        "dataApresentacao": "2026-04-22T00:00"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

@@ -1,0 +1,302 @@
+{
+  "resumo": {
+    "id": "2582523-40",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2582523-40",
+    "data": "2026-04-22",
+    "dataHoraRegistro": "2026-04-22T20:31:27",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81726",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Resolução nº 80, de 2025, adotado pelo relator da Mesa Diretora da Câmara dos Deputados.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2582523,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2582523",
+        "siglaTipo": "PRC",
+        "codTipo": 444,
+        "numero": 80,
+        "ano": 2025,
+        "ementa": "Altera o Regimento Interno da Câmara dos Deputados, para permitir que os membros efetivos da Mesa Diretora possam fazer parte de Liderança e de comissões permanentes e temporárias.",
+        "dataApresentacao": "2025-11-06T19:57"
+      }
+    ],
+    "id": "2582523-40",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2582523-40",
+    "data": "2026-04-22",
+    "dataHoraRegistro": "2026-04-22T20:31:27",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81726",
+    "idEvento": 81726,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Resolução nº 80, de 2025, adotado pelo relator da Mesa Diretora da Câmara dos Deputados.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-04-22T20:30:38",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-04-22T20:47:51",
+      "descricao": "Parecer às Emendas de Plenário proferido pelo Relator, Dep. Antonio Brito (PSD-BA) pela:\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário; e, no mérito, pela sua rejeição.\r\n• Mesa Diretora da Câmara dos Deputados, que conclui pela rejeição das Emendas de Plenário números 1 e 2.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617901"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2617844,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617844",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 16,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PRC 80/2025",
+        "dataApresentacao": "2026-04-22T19:23"
+      },
+      {
+        "id": 2617872,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617872",
+        "siglaTipo": "PRLE",
+        "codTipo": 1001,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Altera o Regimento Interno da Câmara dos Deputados, para permitir que os membros efetivos da Mesa Diretora possam fazer parte de Liderança e de comissões permanentes e temporárias.",
+        "dataApresentacao": "2026-04-22T19:09"
+      },
+      {
+        "id": 2617816,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617816",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Altera o Regimento Interno da Câmara dos Deputados, para permitir que os membros efetivos da Mesa Diretora possam fazer parte de Liderança e de comissões permanentes e temporárias.",
+        "dataApresentacao": "2026-04-22T19:07"
+      },
+      {
+        "id": 2617660,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617660",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Altera o Regimento Interno da Câmara dos Deputados, para permitir que os membros efetivos da Mesa Diretora possam fazer parte de Liderança e de comissões permanentes e temporárias.",
+        "dataApresentacao": "2026-04-22T15:56"
+      },
+      {
+        "id": 2617895,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617895",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pelo Relator, Dep. Antonio Brito (PSD-BA) pela: • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa dos Projetos de Resolução nº 80, de 2025, principal, e nº 1, de 2026, apensado; e, no mérito, pela aprovação das proposições, nos termos do Substitutivo adotado pelo relator da Mesa Diretora da Câmara dos Deputados. • Mesa Diretora da Câmara dos Deputados, que conclui pela aprovação, nos termos do Substitutivo adotado.",
+        "dataApresentacao": "2026-04-22T13:55"
+      },
+      {
+        "id": 2617901,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2617901",
+        "siglaTipo": "PEP",
+        "codTipo": 442,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer às Emendas de Plenário proferido pelo Relator, Dep. Antonio Brito (PSD-BA) pela: • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário; e, no mérito, pela sua rejeição. • Mesa Diretora da Câmara dos Deputados, que conclui pela rejeição das Emendas de Plenário números 1 e 2.",
+        "dataApresentacao": "2026-04-22T13:55"
+      },
+      {
+        "id": 2618290,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2618290",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PRC 80/2025",
+        "dataApresentacao": "2026-04-22T00:00"
+      },
+      {
+        "id": 2602487,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2602487",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 14,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PRC 80/2025",
+        "dataApresentacao": "2026-02-11T12:43"
+      },
+      {
+        "id": 2602488,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2602488",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 15,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PRC 80/2025-Requerimento de Retirada de Matéria da Pauta - PRC 80/2025",
+        "dataApresentacao": "2026-02-11T12:43"
+      },
+      {
+        "id": 2602307,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2602307",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Altera o Regimento Interno da Câmara dos Deputados, para permitir que os membros efetivos da Mesa Diretora possam fazer parte de Liderança e de comissões permanentes e temporárias.",
+        "dataApresentacao": "2026-02-10T20:14"
+      },
+      {
+        "id": 2602271,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2602271",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Altera o Regimento Interno da Câmara dos Deputados, para permitir que os membros efetivos da Mesa Diretora possam fazer parte de Liderança e de comissões permanentes e temporárias.",
+        "dataApresentacao": "2026-02-10T19:21"
+      },
+      {
+        "id": 2602148,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2602148",
+        "siglaTipo": "RPD",
+        "codTipo": 892,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - PRC 80/2025",
+        "dataApresentacao": "2026-02-10T17:29"
+      },
+      {
+        "id": 2602150,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2602150",
+        "siglaTipo": "RPD",
+        "codTipo": 1041,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão Matéria Urgente - PRC 80/2025-Requerimento de Adiamento da Discussão Matéria Urgente - PRC 80/2025",
+        "dataApresentacao": "2026-02-10T17:29"
+      },
+      {
+        "id": 2602151,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2602151",
+        "siglaTipo": "RPD",
+        "codTipo": 467,
+        "numero": 9,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação Matéria Urgente - PRC 80/2025",
+        "dataApresentacao": "2026-02-10T17:29"
+      },
+      {
+        "id": 2602152,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2602152",
+        "siglaTipo": "RPD",
+        "codTipo": 1043,
+        "numero": 10,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Votação Matéria Urgente - PRC 80/2025-Requerimento de Adiamento da Votação Matéria Urgente - PRC 80/2025",
+        "dataApresentacao": "2026-02-10T17:29"
+      },
+      {
+        "id": 2602153,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2602153",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 11,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PRC 80/2025",
+        "dataApresentacao": "2026-02-10T17:29"
+      },
+      {
+        "id": 2602154,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2602154",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 12,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PRC 80/2025-Requerimento de Retirada de Matéria da Pauta - PRC 80/2025",
+        "dataApresentacao": "2026-02-10T17:29"
+      },
+      {
+        "id": 2602155,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2602155",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 13,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal - PRC 80/2025",
+        "dataApresentacao": "2026-02-10T17:29"
+      },
+      {
+        "id": 2602074,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2602074",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PRC 80/2025",
+        "dataApresentacao": "2026-02-10T16:05"
+      },
+      {
+        "id": 2602075,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2602075",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PRC 80/2025-Requerimento de Retirada de Matéria da Pauta - PRC 80/2025",
+        "dataApresentacao": "2026-02-10T16:05"
+      },
+      {
+        "id": 2601722,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2601722",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PRC 80/2025",
+        "dataApresentacao": "2026-02-09T18:44"
+      },
+      {
+        "id": 2601725,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2601725",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PRC 80/2025",
+        "dataApresentacao": "2026-02-09T18:44"
+      },
+      {
+        "id": 2601673,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2601673",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PRC 80/2025",
+        "dataApresentacao": "2026-02-09T17:20"
+      },
+      {
+        "id": 2601676,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2601676",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PRC 80/2025-Requerimento de Retirada de Matéria da Pauta - PRC 80/2025",
+        "dataApresentacao": "2026-02-09T17:20"
+      },
+      {
+        "id": 2600133,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2600133",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 55,
+        "ano": 2026,
+        "ementa": "Requerimento de Urgência ao PRC nº 80/2025, que \"Altera o Regimento Interno da Câmara dos Deputados, para permitir que os membros efetivos da Mesa Diretora possam fazer parte de Liderança e de comissões permanentes e temporárias\".",
+        "dataApresentacao": "2026-02-02T13:36"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

@@ -1,0 +1,112 @@
+{
+  "resumo": {
+    "id": "2637883-17",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2637883-17",
+    "data": "2026-08-13",
+    "dataHoraRegistro": "2026-08-13T11:53:59",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82895",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 3.540, de 2026, adotado pelo relator da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2637883,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2637883",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 3540,
+        "ano": 2026,
+        "ementa": "Altera a Lei nº 7.689, de 15 de dezembro de 1988, e a Lei nº 8.981, de 20 de janeiro de 1995, para fixar alíquota de Contribuição Social sobre Lucro Líquido – CSLL das sociedades resseguradoras locais e para afastar o limite de compensação de prejuízos fiscais e bases de cálculo negativas relativas às atividades de resseguro e retrocessão.",
+        "dataApresentacao": "2026-07-07T20:00"
+      }
+    ],
+    "id": "2637883-17",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2637883-17",
+    "data": "2026-08-13",
+    "dataHoraRegistro": "2026-08-13T11:53:59",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82895",
+    "idEvento": 82895,
+    "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 3.540, de 2026, adotado pelo relator da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-08-13T11:47:45",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-08-13T12:46:16",
+      "descricao": "Leitura realizada em Plenário pelo Dep. Felipe Carreras (PSB-PE) do parecer do Relator pela:\r\n• Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, que conclui pela aprovação do Projeto de Lei nº 3.540, de 2026, na forma do Substitutivo adotado.\r\n• Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária; e, no mérito, pela aprovação, na forma do Substitutivo adotado pelo relator da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.540, de 2026, e do Substitutivo adotado pelo relator da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643661"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2643447,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643447",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 3540/2026",
+        "dataApresentacao": "2026-08-13T10:03"
+      },
+      {
+        "id": 2643448,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643448",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 3540/2026-Requerimento de Retirada de Matéria da Pauta - PL 3540/2026",
+        "dataApresentacao": "2026-08-13T10:03"
+      },
+      {
+        "id": 2643661,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643661",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Leitura realizada em Plenário pelo Dep. Felipe Carreras (PSB-PE) do parecer do Relator pela: • Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, que conclui pela aprovação do Projeto de Lei nº 3.540, de 2026, na forma do Substitutivo adotado. • Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária; e, no mérito, pela aprovação, na forma do Substitutivo adotado pelo relator da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 3.540, de 2026, e do Substitutivo adotado pelo relator da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família.",
+        "dataApresentacao": "2026-08-13T10:00"
+      },
+      {
+        "id": 2643970,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643970",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PL 3540/2026",
+        "dataApresentacao": "2026-08-13T00:00"
+      },
+      {
+        "id": 2639145,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2639145",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 7.689, de 15 de dezembro de 1988, e a Lei nº 8.981, de 20 de janeiro de 1995, para fixar alíquota de Contribuição Social sobre Lucro Líquido – CSLL das sociedades resseguradoras locais e para afastar o limite de compensação de prejuízos fiscais e bases de cálculo negativas relativas às atividades de resseguro e retrocessão.",
+        "dataApresentacao": "2026-07-10T14:18"
+      },
+      {
+        "id": 2624873,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2624873",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 2869,
+        "ano": 2026,
+        "ementa": "Requer, nos termos do art. 155 do RICD, urgência para o Projeto de Lei Complementar nº 139, de 2026, que altera a Lei nº 7.689, de 15 de dezembro de 1988, e a Lei nº 8.981, de 20 de janeiro de 1995, para fixar alíquota de Contribuição Social sobre Lucro Líquido – CSLL das sociedades resseguradoras locais e para afastar o limite de compensação de prejuízos fiscais e bases de cálculo negativas relativas às atividades de resseguro e retrocessão.",
+        "dataApresentacao": "2026-05-14T15:15"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

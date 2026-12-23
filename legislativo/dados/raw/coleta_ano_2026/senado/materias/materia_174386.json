@@ -1,0 +1,208 @@
+{
+  "DetalheMateria": {
+    "noNamespaceSchemaLocation": "https://legis.senado.leg.br/dadosabertos/dados/DetalheMateriav7.xsd",
+    "Metadados": {
+      "Versao": "23/12/2026 08:33:36",
+      "VersaoServico": "7",
+      "DataVersaoServico": "2021-09-14",
+      "DescricaoDataSet": "Detalhes da matéria.",
+      "Descontinuacao": {
+        "DataDepreciacao": "2025-03-18",
+        "DataDesativacaoCompleta": "2026-02-01",
+        "UrlServicoSubstituto": "https://legis.senado.leg.br/dadosabertos/processo/{idProcesso}"
+      }
+    },
+    "Materia": {
+      "IdentificacaoMateria": {
+        "CodigoMateria": "174386",
+        "SiglaCasaIdentificacaoMateria": "SF",
+        "SiglaSubtipoMateria": "PEC",
+        "DescricaoSubtipoMateria": "Proposta de Emenda à Constituição",
+        "NumeroMateria": "00221",
+        "AnoMateria": "2019",
+        "DescricaoObjetivoProcesso": "Revisora",
+        "DescricaoIdentificacaoMateria": "PEC 221/2019",
+        "IndicadorTramitando": "Não",
+        "IdentificacaoProcesso": "9056435"
+      },
+      "DadosBasicosMateria": {
+        "EmentaMateria": "Altera o art. 7º da Constituição Federal para reduzir a duração máxima semanal do trabalho e prever 2 (dois) dias de repouso semanal remunerado, sem qualquer redução salarial; e dá outras providências.",
+        "ApelidoMateria": "Fim da escala 6x1",
+        "IndexacaoMateria": " ALTERAÇÃO ,  CONSTITUIÇÃO FEDERAL ,  REDUÇÃO ,  JORNADA DE TRABALHO ,  AUMENTO ,  REPOUSO SEMANAL ,  EMPREGADO ,  PREFERENCIA ,  DIA ,  DOMINGO ,  PROIBIÇÃO ,  DESCONTO SALARIAL ,  CORTE ,  REMUNERAÇÃO ,  POSSIBILIDADE ,  COMPENSAÇÃO ,  HORARIO ,  REQUISITOS ,  ACORDO COLETIVO DE TRABALHO ,  PACTO ,  TRABALHADOR ,  EMPREGADOR ,  FLEXIBILIDADE ,  GARANTIA ,  REGIME DIFERENCIADO ,  APLICAÇÃO IMEDIATA ,  NORMAS ,  CONTRATO DE TRABALHO ,  VIGENCIA ,  PRESERVAÇÃO ,  IRREDUTIBILIDADE ,  SALARIO ,  PISO SALARIAL ,  FIXAÇÃO ,  PRAZO ,  FASE ,  IMPLEMENTAÇÃO ,  PODER PUBLICO ,  CONTRATO ADMINISTRATIVO ,  ADAPTAÇÃO ,  TERMO ADITIVO ,  EQUILIBRIO ,  EFEITOS FINANCEIROS ,  INCIDENCIA ,  LICITAÇÃO ,  CONCESSÃO ,  PARCERIA PUBLICO-PRIVADA (PPP) .",
+        "Autor": "Câmara dos Deputados",
+        "CasaIniciadoraNoLegislativo": "CD",
+        "IndicadorComplementar": "Não",
+        "DataApresentacao": "2026-05-28",
+        "NaturezaMateria": {
+          "CodigoNatureza": "11",
+          "NomeNatureza": "NORMA_GERAL",
+          "DescricaoNatureza": "Norma Geral"
+        }
+      },
+      "Classificacoes": {
+        "Classificacao": [
+          {
+            "CodigoClasse": "33809062",
+            "DescricaoClasse": "Jornada de Trabalho",
+            "DescricaoClasseHierarquica": "Política Social / Trabalho e Emprego / Jornada de Trabalho"
+          },
+          {
+            "CodigoClasse": "33809122",
+            "DescricaoClasse": "Remuneração",
+            "DescricaoClasseHierarquica": "Política Social / Trabalho e Emprego / Remuneração"
+          }
+        ]
+      },
+      "OrigemMateria": {
+        "SiglaCasaOrigem": "CD"
+      },
+      "OutrosNumerosDaMateria": {
+        "OutroNumeroDaMateria": [
+          {
+            "IdentificacaoMateria": {
+              "SiglaCasaIdentificacaoMateria": "CD",
+              "SiglaSubtipoMateria": "PEC",
+              "NumeroMateria": "00221",
+              "AnoMateria": "2019",
+              "IndicadorTramitando": "Sim"
+            },
+            "DescricaoTipoNumeracao": "OutroNúmero"
+          }
+        ]
+      },
+      "MateriasRelacionadas": {
+        "MateriaRelacionada": [
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "175590",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "633",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "175603",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "636",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "175609",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "637",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "175947",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "706",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          },
+          {
+            "IdentificacaoMateria": {
+              "CodigoMateria": "175960",
+              "SiglaCasaIdentificacaoMateria": "SF",
+              "SiglaSubtipoMateria": "RQS",
+              "NumeroMateria": "710",
+              "AnoMateria": "2026",
+              "IndicadorTramitando": "Não",
+              "SiglaTipoRelacao": "REFERENCIA"
+            }
+          }
+        ]
+      },
+      "DecisaoEDestino": {
+        "Decisao": {
+          "Data": "2026-10-14",
+          "Sigla": "APROVADA_NO_PLENARIO",
+          "Descricao": "Aprovada pelo Plenário"
+        },
+        "Destino": {
+          "Sigla": "PROMULGACAO",
+          "Descricao": "À promulgação"
+        }
+      },
+      "NormaGerada": {
+        "IdentificacaoNorma": {
+          "CodigoNorma": "44184944",
+          "SiglaTipoNorma": "EMC-n",
+          "DescricaoTipoNorma": "Emenda Constitucional Numerada",
+          "NumeroNorma": "141",
+          "AnoNorma": "2026",
+          "UrlNorma": "https://legis.senado.leg.br/legislacao/DetalhaSigen.action?id=44184944",
+          "DataNorma": "2026-10-16",
+          "ObservacaoNorma": "Quanto à vigência desta Emenda Constitucional, vide o art. 10.",
+          "DataPublicacao": "2026-10-16",
+          "SiglaVeiculoPublicacao": "DOUE",
+          "DescricaoVeiculoPublicacao": "[Diário Oficial da União - Edição Extra  de 16/10/2026] (p. 2, col. 2)"
+        }
+      },
+      "OutrasInformacoes": {
+        "Servico": [
+          {
+            "NomeServico": "AtualizacaoMateria",
+            "DescricaoServico": "Mostra as atualizações mais recentes da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/atualizacoes/174386"
+          },
+          {
+            "NomeServico": "AutoriaMateria",
+            "DescricaoServico": "Lista o(s) autor(es) da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/autoria/174386"
+          },
+          {
+            "NomeServico": "EmendaMateria",
+            "DescricaoServico": "Emendas da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/emendas/174386"
+          },
+          {
+            "NomeServico": "MovimentacaoMateria",
+            "DescricaoServico": "Informes legislativos, movimentações, despachos, prazos, ordens do dia em que constou, etc.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/movimentacoes/174386"
+          },
+          {
+            "NomeServico": "RelatoriaMateria",
+            "DescricaoServico": "Relatoria atual e relatorias encerradas (histórico) da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/relatorias/174386"
+          },
+          {
+            "NomeServico": "SituacaoAtualMateria",
+            "DescricaoServico": "Traz a situação e a localização atuais de uma ou mais matérias",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/situacaoatual/174386"
+          },
+          {
+            "NomeServico": "TextoMateria",
+            "DescricaoServico": "Textos da matéria",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/textos/174386"
+          },
+          {
+            "NomeServico": "VotacaoMateria",
+            "DescricaoServico": "Votações da matéria.",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/materia/votacoes/174386"
+          },
+          {
+            "NomeServico": "VotacoesComissao",
+            "UrlServico": "https://legis.senado.leg.br/dadosabertos/votacaoComissao/materia/PEC/221/2019"
+          }
+        ]
+      }
+    }
+  }
+}

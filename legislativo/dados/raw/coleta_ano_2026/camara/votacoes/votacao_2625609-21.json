@@ -1,0 +1,82 @@
+{
+  "resumo": {
+    "id": "2625609-21",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2625609-21",
+    "data": "2026-08-12",
+    "dataHoraRegistro": "2026-08-12T19:25:31",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82876",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovado o Projeto de Lei nº 5.961, de 2025.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2625609,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2625609",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 5961,
+        "ano": 2025,
+        "ementa": "Autoriza a criação do Fundo de Crédito à Exportação (FCE), e altera a Lei nº 5.662, de 21 de junho de 1971, para autorizar a constituição de subsidiárias e controladas pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES), e a Lei nº 12.712, de 30 de agosto de 2012, para adequar normas operacionais de garantia para operações de Seguro de Crédito à Exportação",
+        "dataApresentacao": "2026-05-18T15:56"
+      }
+    ],
+    "id": "2625609-21",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2625609-21",
+    "data": "2026-08-12",
+    "dataHoraRegistro": "2026-08-12T19:25:31",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/82876",
+    "idEvento": 82876,
+    "descricao": "Aprovado o Projeto de Lei nº 5.961, de 2025.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação em turno único.",
+    "dataHoraUltimaAberturaVotacao": "2026-08-12T19:25:20",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-08-12T19:18:01",
+      "descricao": "Parecer proferido em Plenário pelo Relator, Dep. Isnaldo Bulhões Jr. (MDB-AL) pela:\r\n• Comissão de Desenvolvimento Econômico, que conclui pela aprovação do Projeto de Lei nº 5.961, de 2025.\r\n• Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação orçamentária e financeira; e, no mérito, pela aprovação do Projeto de Lei nº 5.961, de 2025.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.961, de 2025.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643372"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2643372,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643372",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pelo Relator, Dep. Isnaldo Bulhões Jr. (MDB-AL) pela: • Comissão de Desenvolvimento Econômico, que conclui pela aprovação do Projeto de Lei nº 5.961, de 2025. • Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação orçamentária e financeira; e, no mérito, pela aprovação do Projeto de Lei nº 5.961, de 2025. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.961, de 2025.",
+        "dataApresentacao": "2026-08-12T13:00"
+      },
+      {
+        "id": 2637804,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2637804",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Autoriza a criação do Fundo de Crédito à Exportação (FCE), e altera a Lei nº 5.662, de 21 de junho de 1971, para autorizar a constituição de subsidiárias e controladas pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES), e a Lei nº 12.712, de 30 de agosto de 2012, para adequar normas operacionais de garantia para operações de Seguro de Crédito à Exportação.",
+        "dataApresentacao": "2026-07-07T18:21"
+      },
+      {
+        "id": 2629575,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2629575",
+        "siglaTipo": "REQ",
+        "codTipo": 392,
+        "numero": 3253,
+        "ano": 2026,
+        "ementa": "Requer, nos termos do art. 155 do RICD, urgência para o Projeto de Lei nº 5.961, de 2025, que autoriza a criação do Fundo de Crédito à Exportação (FCE), e altera a Lei nº 5.662, de 21 de junho de 1971, para autorizar a constituição de subsidiárias e controladas pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES), e a Lei nº 12.712, de 30 de agosto de 2012, para adequar normas operacionais de garantia para operações de Seguro de Crédito à Exportação",
+        "dataApresentacao": "2026-06-02T10:04"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

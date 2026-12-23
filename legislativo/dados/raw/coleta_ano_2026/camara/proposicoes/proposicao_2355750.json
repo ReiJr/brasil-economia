@@ -1,0 +1,43 @@
+{
+  "proposicao": {
+    "id": 2355750,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2355750",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 1799,
+    "ano": 2023,
+    "ementa": "Institui campanha para avaliação completa e periódica da saúde da mulher por profissional de saúde e para a promoção da conscientização acerca da importância da prevenção de doenças.",
+    "dataApresentacao": "2023-04-12T11:22",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/537870",
+    "statusProposicao": {
+      "dataHora": "2026-09-22T14:50",
+      "sequencia": 114,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/154700",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Apresentação de Proposição",
+      "codTipoTramitacao": "100",
+      "descricaoSituacao": "Transformado em Norma Jurídica",
+      "codSituacao": 1140,
+      "despacho": "Apresentação do DOC n. 1574/2026 (Ofício da Primeira-Secretaria), pelo Deputado Carlos Veras (PT/PE -Fdr PT-PCdoB-PV), que \"Of. nº 736/2026/PS-GSE, que comunica ao Senado Federal a restituição do PL nº. PL 1799/2023, sancionado\".",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3181568",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2355750/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Criação, Campanha educativa, Campanha de saúde, profissional de saúde, avaliação, saúde, mulher, prevenção, doença, diretrizes.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2257544",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Saúde"
+  ]
+}

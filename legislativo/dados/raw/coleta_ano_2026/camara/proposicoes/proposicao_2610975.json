@@ -1,0 +1,44 @@
+{
+  "proposicao": {
+    "id": 2610975,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2610975",
+    "siglaTipo": "MPV",
+    "codTipo": 291,
+    "numero": 1343,
+    "ano": 2026,
+    "ementa": "Altera a Lei nº 13.703, de 8 de agosto de 2018, para criar a obrigatoriedade de cadastramento da operação de transporte e a geração do Código Identificador da Operação de Transporte - CIOT, e para dispor sobre medidas administrativas para o cumprimento da Política Nacional de Pisos Mínimos do Transporte Rodoviário de Cargas.",
+    "dataApresentacao": "2026-03-19T00:00",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+    "statusProposicao": {
+      "dataHora": "2026-10-07T11:19",
+      "sequencia": 46,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": null,
+      "regime": "Urgência (Art. 62, CF)",
+      "descricaoTramitacao": "Apresentação de Proposição",
+      "codTipoTramitacao": "100",
+      "descricaoSituacao": "Transformado em Norma Jurídica",
+      "codSituacao": 1140,
+      "despacho": "Recebido o Ofício nº 214/2026-CN que comunica o término de prazo para edição de decreto legislativo.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3183046",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2610975/autores",
+    "descricaoTipo": "Medida Provisória",
+    "ementaDetalhada": "",
+    "keywords": "Alteração, Lei Federal, regulação, cadastramento, operação, transporte rodoviário, transporte de carga, Código de Identificação de Operação de Transporte (CIOT), fiscalização, Agência Nacional de Transportes Terrestres (ANTT), obrigatoriedade, Política Nacional de Pisos Mínimos do Transporte Rodoviário de Cargas, descumprimento, penalidade administrativa.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3102087",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Trabalho e Emprego",
+    "Viação, Transporte e Mobilidade"
+  ]
+}

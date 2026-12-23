@@ -1,0 +1,44 @@
+{
+  "proposicao": {
+    "id": 2360367,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2360367",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 2374,
+    "ano": 2023,
+    "ementa": "Altera a Lei n.º 11.947, de 16 de junho de 2009 e a Lei n.º 14.113, de 25 de dezembro de 2020 de modo a assegurar que haja a inclusão das escolas comunitárias e o repasse direto dos recursos do Programa Nacional de Alimentação Escolar – PNAE e do Programa Dinheiro Direto na Escola – PDDE, e dá outras providências.",
+    "dataApresentacao": "2023-05-05T09:26",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2009",
+    "statusProposicao": {
+      "dataHora": "2026-12-18T00:00",
+      "sequencia": 97,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/220533",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Expedição de Documento",
+      "codTipoTramitacao": "190",
+      "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
+      "codSituacao": 926,
+      "despacho": "Remessa ao Senado Federal por meio do Of. nº 336/2026/SGM-P.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219323",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2360367/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Alteração, Lei da Alimentação Escolar, inclusão, Instituição de ensino comunitária, Instituição de ensino confessional, Instituição de ensino filantrópica, repasse, recursos financeiros, Programa Nacional de Alimentação Escolar (Pnae), Programa Dinheiro Direto na Escola (PDDE).",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2268837",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Educação",
+    "Finanças Públicas e Orçamento"
+  ]
+}

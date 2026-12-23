@@ -1,0 +1,44 @@
+{
+  "proposicao": {
+    "id": 2317939,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2317939",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 580,
+    "ano": 2022,
+    "ementa": "Altera a Lei 12.305, de\n2010, que Institui a\nPolítica Nacional de\nResíduos Sólidos, a fim\nde dispor sobre\npenalidade para quem\njoga lixo em via ou\nqualquer tipo de\nlogradouro.",
+    "dataApresentacao": "2022-03-15T13:41",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/6174",
+    "statusProposicao": {
+      "dataHora": "2026-05-05T17:17",
+      "sequencia": 89,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/160161",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Recebimento - Redação Final",
+      "codTipoTramitacao": "506",
+      "descricaoSituacao": "Aguardando Apreciação pelo Senado Federal",
+      "codSituacao": 926,
+      "despacho": "Apresentação da RDF n. 1 PLEN (Redação Final), pelo Deputado Marcelo Queiroz (PSDB/RJ).",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3123407",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2317939/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Alteração, Política Nacional de Resíduos Sólidos, Plano Municipal de Gestão Integrada de Resíduos Sólidos, Lei Municipal, previsão, penalidade, pessoa física, pessoa jurídica, descarte, lixo, via pública, local público, Responsabilidade civil, Responsabilidade administrativa, Responsabilidade penal, dano ambiental.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2148435",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Administração Pública",
+    "Meio Ambiente e Desenvolvimento Sustentável"
+  ]
+}

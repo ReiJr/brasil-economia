@@ -1,0 +1,1712 @@
+{
+  "resumo": {
+    "id": "2579832-149",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2579832-149",
+    "data": "2026-02-24",
+    "dataHoraRegistro": "2026-02-24T23:02:58",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81075",
+    "proposicaoObjeto": null,
+    "uriProposicaoObjeto": null,
+    "descricao": "Aprovada a parte do Substitutivo do Senado Federal ao Projeto de Lei nº 5.582, de 2025, com parecer pela aprovação.",
+    "aprovacao": 1
+  },
+  "detalhe": {
+    "efeitosRegistrados": [],
+    "proposicoesAfetadas": [
+      {
+        "id": 2579832,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2579832",
+        "siglaTipo": "PL",
+        "codTipo": 139,
+        "numero": 5582,
+        "ano": 2025,
+        "ementa": "Altera a Lei nº 12.850, de 2 de agosto de 2013, o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, o Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal, a Lei nº 8.072, de 25 de julho de 1990, a Lei nº 7.960, de 21 de dezembro de 1989, e a Lei nº 7.210, de 11 de julho de 1984, para dispor sobre o combate às organizações criminosas no País.",
+        "dataApresentacao": "2025-11-01T21:08"
+      }
+    ],
+    "id": "2579832-149",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2579832-149",
+    "data": "2026-02-24",
+    "dataHoraRegistro": "2026-02-24T23:02:58",
+    "siglaOrgao": "PLEN",
+    "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+    "idOrgao": 180,
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/81075",
+    "idEvento": 81075,
+    "descricao": "Aprovada a parte do Substitutivo do Senado Federal ao Projeto de Lei nº 5.582, de 2025, com parecer pela aprovação.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação da parte do Substitutivo do Senado Federal ao Projeto de Lei nº 5.582, de 2025, com parecer pela aprovação.",
+    "dataHoraUltimaAberturaVotacao": "2026-02-24T23:02:47",
+    "ultimaApresentacaoProposicao": {
+      "dataHoraRegistro": "2026-02-24T21:33:30",
+      "descricao": "Parecer ao Substitutivo do Senado Federal proferido pelo Relator, Dep. Guilherme Derrite (PP-SP) pela:\r\n• Comissão de Segurança Pública e Combate ao Crime Organizado, que conclui pela rejeição do Substitutivo adotado pelo Senado Federal ao Projeto de Lei nº 5.582, de 2025, ressalvadas as seguintes matérias, pela aprovação: art. 2º do Substitutivo, quanto ao disposto e 2º, § 4º, art. 21-W, § 4º, inciso II, art. 22, § 1º, § 3º, § 4º (exceto inciso VII) e § 7º, todos da Lei 12.850/2013, inserindo-os no dispositivo correspondente do substitutivo aprovado na Câmara dos Deputados, sem alteração direta da Lei nº 12.850/2013; art. 2º do Substitutivo do Senado Federal, quanto ao art. 2ª, § 4º, VII; ao art. 2º-B; ao art. 3º VII; aos arts. 11 e 11-a; e aos arts. 21-C, § 2º, e 22-A, da Lei nº 12.850, de 2 de agosto de 2013, na forma da Emenda de Redação anexa; art. 6º do Substitutivo do Senado Federal, quanto ao art. 124-B, §§ 1º e 3º, do Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), na forma da Emenda de Redação anexa; art. 14 do Substitutivo, quanto aos arts. 2º, 3º, II, \"a\" e \"d\", 4º e 5º, da Lei nº 13.756, de 12 de dezembro de 2018; art. 15 do Substitutivo, quanto aos arts. 30-A ao 30-G; art. 16 do Substitutivo do Senado Federal, quanto aos art. 21-A, 24-B, 24-C e 24-D, 39 e 40 do respectivo diploma legal; art. 19, § 1º, III, do Substitutivo do Senado Federal; arts. 20 a 25 do Substitutivo; art. 27, inciso I, exceto 30-H, do Substitutivo; supressões promovidas pelo Senado Federal ao texto aprovado pela Câmara dos Deputados, relativamente ao art. 2º, inciso III; ao art. 3º, inciso II; e ao art. 6º, § 6º.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela pela constitucionalidade, juridicidade e boa técnica legislativa do Substitutivo do Senado Federal.",
+      "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604376"
+    },
+    "objetosPossiveis": [
+      {
+        "id": 2604375,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604375",
+        "siglaTipo": "RPD",
+        "codTipo": 1055,
+        "numero": 73,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Proposição Autônoma - PL 5582/2025-Destaque para Proposição Autônoma - PL 5582/2025",
+        "dataApresentacao": "2026-02-24T21:29"
+      },
+      {
+        "id": 2604374,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604374",
+        "siglaTipo": "DTQ",
+        "codTipo": 1013,
+        "numero": 38,
+        "ano": 0,
+        "ementa": "Destaque para Proposição Autônoma - PL 5582/2025",
+        "dataApresentacao": "2026-02-24T21:29"
+      },
+      {
+        "id": 2604361,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604361",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 72,
+        "ano": 0,
+        "ementa": "Requerimento para Retirada de Tramitação de RPD/DTQ - DTQ 32 => PL 5582/2025",
+        "dataApresentacao": "2026-02-24T20:25"
+      },
+      {
+        "id": 2604359,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604359",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 71,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 5582/2025-Destaque para Votação em Separado - PL 5582/2025",
+        "dataApresentacao": "2026-02-24T20:20"
+      },
+      {
+        "id": 2604358,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604358",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 37,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 5582/2025",
+        "dataApresentacao": "2026-02-24T20:20"
+      },
+      {
+        "id": 2604342,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604342",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 70,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 5582/2025-Destaque para Votação em Separado - PL 5582/2025",
+        "dataApresentacao": "2026-02-24T19:48"
+      },
+      {
+        "id": 2604340,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604340",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 36,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 5582/2025",
+        "dataApresentacao": "2026-02-24T19:48"
+      },
+      {
+        "id": 2604338,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604338",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 69,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 5582/2025-Destaque para Votação em Separado - PL 5582/2025",
+        "dataApresentacao": "2026-02-24T19:47"
+      },
+      {
+        "id": 2604337,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604337",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 35,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 5582/2025",
+        "dataApresentacao": "2026-02-24T19:47"
+      },
+      {
+        "id": 2604336,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604336",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 68,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 5582/2025-Destaque para Votação em Separado - PL 5582/2025",
+        "dataApresentacao": "2026-02-24T19:44"
+      },
+      {
+        "id": 2604334,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604334",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 34,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 5582/2025",
+        "dataApresentacao": "2026-02-24T19:44"
+      },
+      {
+        "id": 2604329,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604329",
+        "siglaTipo": "DTQ",
+        "codTipo": 1013,
+        "numero": 33,
+        "ano": 0,
+        "ementa": "Destaque para Proposição Autônoma - PL 5582/2025",
+        "dataApresentacao": "2026-02-24T19:33"
+      },
+      {
+        "id": 2604311,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604311",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "PARECER DE PLENÁRIO AO SUBSTITUTIVO DO SENADO FEDERAL AO PROJETO DE LEI Nº 5.582, DE 2025 - READEQUAÇÃO DA CONCLUSÃO, RESUMINDO OS DISPOSITIVOS LEGAIS, A PEDIDO DA SGM",
+        "dataApresentacao": "2026-02-24T18:50"
+      },
+      {
+        "id": 2604297,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604297",
+        "siglaTipo": "RPD",
+        "codTipo": 1000,
+        "numero": 67,
+        "ano": 0,
+        "ementa": "Requerimento de Encerramento da Discussão e do Encaminhamento da Votação - PL 5582/2025",
+        "dataApresentacao": "2026-02-24T18:27"
+      },
+      {
+        "id": 2604276,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604276",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 66,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 5582/2025-Destaque para Votação em Separado - PL 5582/2025",
+        "dataApresentacao": "2026-02-24T17:39"
+      },
+      {
+        "id": 2604275,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604275",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 32,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 5582/2025",
+        "dataApresentacao": "2026-02-24T17:39"
+      },
+      {
+        "id": 2604273,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604273",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "PARECER DE PLENÁRIO AO SUBSTITUTIVO DO SENADO FEDERAL AO PROJETO DE LEI Nº 5.582, DE 2025",
+        "dataApresentacao": "2026-02-24T17:29"
+      },
+      {
+        "id": 2604142,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604142",
+        "siglaTipo": "RPD",
+        "codTipo": 1056,
+        "numero": 65,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Preferência - PL 5582/2025-Destaque de Preferência - PL 5582/2025",
+        "dataApresentacao": "2026-02-24T14:47"
+      },
+      {
+        "id": 2604141,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604141",
+        "siglaTipo": "DTQ",
+        "codTipo": 1012,
+        "numero": 31,
+        "ano": 0,
+        "ementa": "Destaque de Preferência - PL 5582/2025",
+        "dataApresentacao": "2026-02-24T14:47"
+      },
+      {
+        "id": 2604376,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2604376",
+        "siglaTipo": "PSS",
+        "codTipo": 443,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer ao Substitutivo do Senado Federal proferido pelo Relator, Dep. Guilherme Derrite (PP-SP) pela: • Comissão de Segurança Pública e Combate ao Crime Organizado, que conclui pela rejeição do Substitutivo adotado pelo Senado Federal ao Projeto de Lei nº 5.582, de 2025, ressalvadas as seguintes matérias, pela aprovação: art. 2º do Substitutivo, quanto ao disposto e 2º, § 4º, art. 21-W, § 4º, inciso II, art. 22, § 1º, § 3º, § 4º (exceto inciso VII) e § 7º, todos da Lei 12.850/2013, inserindo-os no dispositivo correspondente do substitutivo aprovado na Câmara dos Deputados, sem alteração direta da Lei nº 12.850/2013; art. 2º do Substitutivo do Senado Federal, quanto ao art. 2ª, § 4º, VII; ao art. 2º-B; ao art. 3º VII; aos arts. 11 e 11-a; e aos arts. 21-C, § 2º, e 22-A, da Lei nº 12.850, de 2 de agosto de 2013, na forma da Emenda de Redação anexa; art. 6º do Substitutivo do Senado Federal, quanto ao art. 124-B, §§ 1º e 3º, do Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), na forma da Emenda de Redação anexa; art. 14 do Substitutivo, quanto aos arts. 2º, 3º, II, \"a\" e \"d\", 4º e 5º, da Lei nº 13.756, de 12 de dezembro de 2018; art. 15 do Substitutivo, quanto aos arts. 30-A ao 30-G; art. 16 do Substitutivo do Senado Federal, quanto aos art. 21-A, 24-B, 24-C e 24-D, 39 e 40 do respectivo diploma legal; art. 19, § 1º, III, do Substitutivo do Senado Federal; arts. 20 a 25 do Substitutivo; art. 27, inciso I, exceto 30-H, do Substitutivo; supressões promovidas pelo Senado Federal ao texto aprovado pela Câmara dos Deputados, relativamente ao art. 2º, inciso III; ao art. 3º, inciso II; e ao art. 6º, § 6º. • Comissão de Segurança Pública e Combate ao Crime Organizado, que conclui pela rejeição do Substitutivo adotado pelo Senado Federal ao Projeto de Lei nº 5.582, de 2025, ressalvadas as seguintes matérias, pela aprovação: art. 2º do Substitutivo, quanto ao disposto e 2º, § 4º, art. 21-W, § 4º, inciso II, art. 22, § 1º, § 3º, § 4º (exceto inciso VII) e § 7º, todos da Lei 12.850/2013, inserindo-os no dispositivo correspondente do substitutivo aprovado na Câmara dos Deputados, sem alteração direta da Lei nº 12.850/2013; art. 2º do Substitutivo do Senado Federal, quanto ao art. 2ª, § 4º, VII; ao art. 2º-B; ao art. 3º VII; aos arts. 11 e 11-a; e aos arts. 21-C, § 2º, e 22-A, da Lei nº 12.850, de 2 de agosto de 2013, na forma da Emenda de Redação anexa; art. 6º do Substitutivo do Senado Federal, quanto ao art. 124-B, §§ 1º e 3º, do Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), na forma da Emenda de Redação anexa; art. 14 do Substitutivo, quanto aos arts. 2º, 3º, II, \"a\" e \"d\", 4º e 5º, da Lei nº 13.756, de 12 de dezembro de 2018; art. 15 do Substitutivo, quanto aos arts. 30-A ao 30-G; art. 16 do Substitutivo do Senado Federal, quanto aos art. 21-A, 24-B, 24-C e 24-D, 39 e 40 do respectivo diploma legal; art. 19, § 1º, III, do Substitutivo do Senado Federal; arts. 20 a 25 do Substitutivo; art. 27, inciso I, exceto 30-H, do Substitutivo; supressões promovidas pelo Senado Federal ao texto aprovado pela Câmara dos Deputados, relativamente ao art. 2º, inciso III; ao art. 3º, inciso II; e ao art. 6º, § 6º. • Comissão de Segurança Pública e Combate ao Crime Organizado, que conclui pela rejeição do Substitutivo adotado pelo Senado Federal ao Projeto de Lei nº 5.582, de 2025, ressalvadas as seguintes matérias, pela aprovação: art. 2º do Substitutivo, quanto ao disposto e 2º, § 4º, art. 21-W, § 4º, inciso II, art. 22, § 1º, § 3º, § 4º (exceto inciso VII) e § 7º, todos da Lei 12.850/2013, inserindo-os no dispositivo correspondente do substitutivo aprovado na Câmara dos Deputados, sem alteração direta da Lei nº 12.850/2013; art. 2º do Substitutivo do Senado Federal, quanto ao art. 2ª, § 4º, VII; ao art. 2º-B; ao art. 3º VII; aos arts. 11 e 11-a; e aos arts. 21-C, § 2º, e 22-A, da Lei nº 12.850, de 2 de agosto de 2013, na forma da Emenda de Redação anexa; art. 6º do Substitutivo do Senado Federal, quanto ao art. 124-B, §§ 1º e 3º, do Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), na forma da Emenda de Redação anexa; art. 14 do Substitutivo, quanto aos arts. 2º, 3º, II, \"a\" e \"d\", 4º e 5º, da Lei nº 13.756, de 12 de dezembro de 2018; art. 15 do Substitutivo, quanto aos arts. 30-A ao 30-G; art. 16 do Substitutivo do Senado Federal, quanto aos art. 21-A, 24-B, 24-C e 24-D, 39 e 40 do respectivo diploma legal; art. 19, § 1º, III, do Substitutivo do Senado Federal; arts. 20 a 25 do Substitutivo; art. 27, inciso I, exceto 30-H, do Substitutivo; supressões promovidas pelo Senado Federal ao texto aprovado pela Câmara dos Deputados, relativamente ao art. 2º, inciso III; ao art. 3º, inciso II; e ao art. 6º, § 6º. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela pela constitucionalidade, juridicidade e boa técnica legislativa do Substitutivo do Senado Federal. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela pela constitucionalidade, juridicidade e boa técnica legislativa do Substitutivo do Senado Federal. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela pela constitucionalidade, juridicidade e boa técnica legislativa do Substitutivo do Senado Federal.",
+        "dataApresentacao": "2026-02-24T13:55"
+      },
+      {
+        "id": 2606630,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2606630",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Redação Final ao PL 5582/2025",
+        "dataApresentacao": "2026-02-24T00:00"
+      },
+      {
+        "id": 2586602,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586602",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 64,
+        "ano": 0,
+        "ementa": "Requerimento para Retirada de Tramitação de RPD/DTQ - DTQ 26 => PL 5582/2025",
+        "dataApresentacao": "2025-11-18T21:15"
+      },
+      {
+        "id": 2586601,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586601",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 63,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T20:57"
+      },
+      {
+        "id": 2586597,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586597",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 62,
+        "ano": 0,
+        "ementa": "Requerimento para Retirada de Tramitação de RPD/DTQ - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T20:21"
+      },
+      {
+        "id": 2586596,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586596",
+        "siglaTipo": "RPD",
+        "codTipo": 1052,
+        "numero": 61,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico",
+        "dataApresentacao": "2025-11-18T20:16"
+      },
+      {
+        "id": 2586595,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586595",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 60,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T20:16"
+      },
+      {
+        "id": 2586594,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586594",
+        "siglaTipo": "DTQ",
+        "codTipo": 1012,
+        "numero": 30,
+        "ano": 0,
+        "ementa": "Destaque de Preferência - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T20:15"
+      },
+      {
+        "id": 2586588,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586588",
+        "siglaTipo": "PRLE",
+        "codTipo": 1001,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer às emendas de Plenário",
+        "dataApresentacao": "2025-11-18T20:02"
+      },
+      {
+        "id": 2586584,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586584",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 59,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 5582/2025-Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T19:57"
+      },
+      {
+        "id": 2586583,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586583",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 29,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T19:57"
+      },
+      {
+        "id": 2586582,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586582",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 58,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T19:57"
+      },
+      {
+        "id": 2586576,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586576",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 57,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T19:51"
+      },
+      {
+        "id": 2586573,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586573",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 55,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 5582/2025-Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T19:47"
+      },
+      {
+        "id": 2586572,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586572",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 27,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T19:47"
+      },
+      {
+        "id": 2586575,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586575",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 56,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 5582/2025-Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T19:44"
+      },
+      {
+        "id": 2586574,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586574",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 28,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T19:44"
+      },
+      {
+        "id": 2586571,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586571",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 36,
+        "ano": 0,
+        "ementa": "EMENDA AO PL 5582 QUE Altera a Lei nº 12.850, de 2 de agosto de 2013, o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, o Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal, a Lei nº 8.072, de 25 de julho de 1990, a Lei nº 7.960, de 21 de dezembro de 1989, e a Lei nº 7.210, de 11 de julho de 1984, para dispor sobre o combate às organizações criminosas no País.",
+        "dataApresentacao": "2025-11-18T19:41"
+      },
+      {
+        "id": 2586570,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586570",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 35,
+        "ano": 0,
+        "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 e as Leis nº 7.210, de 11 de julho de 1984; nº 13.260, de 16 de março de 2016; nº 12.850, de 2 de agosto de 2013; nº 8.072, de 25 de julho de 1990; nº 11.343, de 23 de agosto de 2006; e nº 10.826, de 22 de dezembro de 2003, para criar o “Marco Legal do Combate ao Crime Organizado no Brasil”",
+        "dataApresentacao": "2025-11-18T19:40"
+      },
+      {
+        "id": 2586569,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586569",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 54,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 5582/2025-Destaque para Votação em Separado - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T19:37"
+      },
+      {
+        "id": 2586568,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586568",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 26,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T19:37"
+      },
+      {
+        "id": 2586567,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586567",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 53,
+        "ano": 0,
+        "ementa": "Requerimento para Retirada de Tramitação de RPD/DTQ",
+        "dataApresentacao": "2025-11-18T19:36"
+      },
+      {
+        "id": 2586566,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586566",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 25,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T19:34"
+      },
+      {
+        "id": 2586562,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586562",
+        "siglaTipo": "RPD",
+        "codTipo": 1000,
+        "numero": 52,
+        "ano": 0,
+        "ementa": "Requerimento de Encerramento da Discussão e do Encaminhamento da Votação - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T19:30"
+      },
+      {
+        "id": 2586559,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586559",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 51,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 5582/2025-Destaque para Votação em Separado - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T19:21"
+      },
+      {
+        "id": 2586557,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586557",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 24,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T19:21"
+      },
+      {
+        "id": 2586555,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586555",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 50,
+        "ano": 0,
+        "ementa": "Requerimento para Retirada de Tramitação de RPD/DTQ - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T19:21"
+      },
+      {
+        "id": 2586544,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586544",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 49,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T19:10"
+      },
+      {
+        "id": 2586542,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586542",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 34,
+        "ano": 0,
+        "ementa": "Cria o “Marco Legal do Combate ao Crime Organizado no Brasil”.",
+        "dataApresentacao": "2025-11-18T19:09"
+      },
+      {
+        "id": 2586541,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586541",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 48,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 5582/2025-Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T19:04"
+      },
+      {
+        "id": 2586540,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586540",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 23,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T19:04"
+      },
+      {
+        "id": 2586535,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586535",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 33,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 12.850, de 2 de agosto de 2013, o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, o Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal, a Lei nº 8.072, de 25 de julho de 1990, a Lei nº 7.960, de 21 de dezembro de 1989, e a Lei nº 7.210, de 11 de julho de 1984, para dispor sobre o combate às organizações criminosas no País.",
+        "dataApresentacao": "2025-11-18T18:50"
+      },
+      {
+        "id": 2586538,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586538",
+        "siglaTipo": "REQ",
+        "codTipo": 312,
+        "numero": 4981,
+        "ano": 2025,
+        "ementa": "Requerimento para Retirada de Tramitação de RPD/DTQ - EMP 10 => PL 5582/2025",
+        "dataApresentacao": "2025-11-18T18:44"
+      },
+      {
+        "id": 2586520,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586520",
+        "siglaTipo": "SBT",
+        "codTipo": 255,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "",
+        "dataApresentacao": "2025-11-18T18:24"
+      },
+      {
+        "id": 2586511,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586511",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Cria o “Marco Legal do Combate ao Crime Organizado no Brasil”.",
+        "dataApresentacao": "2025-11-18T18:17"
+      },
+      {
+        "id": 2586506,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586506",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 47,
+        "ano": 0,
+        "ementa": "Requerimento para Retirada de Tramitação de RPD/DTQ - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T18:03"
+      },
+      {
+        "id": 2586503,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586503",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 46,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 5582/2025-Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T18:02"
+      },
+      {
+        "id": 2586502,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586502",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 22,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T18:02"
+      },
+      {
+        "id": 2586488,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586488",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 45,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 5582/2025-Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T17:44"
+      },
+      {
+        "id": 2586487,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586487",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 21,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T17:44"
+      },
+      {
+        "id": 2586472,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586472",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 32,
+        "ano": 0,
+        "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 e as Leis nº 7.210, de 11 de julho de 1984; nº 13.260, de 16 de março de 2016; nº 12.850, de 2 de agosto de 2013; nº 8.072, de 25 de julho de 1990; nº 11.343, de 23 de agosto de 2006; e nº 10.826, de 22 de dezembro de 2003, para criar o “Marco Legal do Combate ao Crime Organizado no Brasil”",
+        "dataApresentacao": "2025-11-18T17:26"
+      },
+      {
+        "id": 2586471,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586471",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 31,
+        "ano": 0,
+        "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 e as Leis nº 7.210, de 11 de julho de 1984; nº 13.260, de 16 de março de 2016; nº 12.850, de 2 de agosto de 2013; nº 8.072, de 25 de julho de 1990; nº 11.343, de 23 de agosto de 2006; e nº 10.826, de 22 de dezembro de 2003, para criar o “Marco Legal do Combate ao Crime Organizado no Brasil”",
+        "dataApresentacao": "2025-11-18T17:26"
+      },
+      {
+        "id": 2586431,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586431",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 30,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 12.850, de 2 de agosto de 2013, o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, o Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal, a Lei nº 8.072, de 25 de julho de 1990, a Lei nº 7.960, de 21 de dezembro de 1989, e a Lei nº 7.210, de 11 de julho de 1984, para dispor sobre o combate às organizações criminosas no País.",
+        "dataApresentacao": "2025-11-18T16:56"
+      },
+      {
+        "id": 2586430,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586430",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 44,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 5582/2025-Requerimento de Retirada de Matéria da Pauta - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T16:54"
+      },
+      {
+        "id": 2586428,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586428",
+        "siglaTipo": "RPD",
+        "codTipo": 1043,
+        "numero": 43,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Votação Matéria Urgente - PL 5582/2025-Requerimento de Adiamento da Votação Matéria Urgente - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T16:54"
+      },
+      {
+        "id": 2586426,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586426",
+        "siglaTipo": "RPD",
+        "codTipo": 1041,
+        "numero": 42,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Discussão Matéria Urgente - PL 5582/2025-Requerimento de Adiamento da Discussão Matéria Urgente - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T16:54"
+      },
+      {
+        "id": 2586424,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586424",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 41,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T16:54"
+      },
+      {
+        "id": 2586423,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586423",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 40,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T16:54"
+      },
+      {
+        "id": 2586421,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586421",
+        "siglaTipo": "RPD",
+        "codTipo": 467,
+        "numero": 39,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação Matéria Urgente - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T16:54"
+      },
+      {
+        "id": 2586420,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586420",
+        "siglaTipo": "RPD",
+        "codTipo": 892,
+        "numero": 38,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T16:54"
+      },
+      {
+        "id": 2586398,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586398",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 29,
+        "ano": 0,
+        "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940, a Lei Complementar nº 64, de 18 de maio de 1990 e as Leis nº 7.210, de 11 de julho de 1984; nº 13.260, de 16 de março de 2016; nº 12.850, de 2 de agosto de 2013; nº 8.072, de 25 de julho de 1990; nº 11.343, de 23 de agosto de 2006; e nº 10.826, de 22 de dezembro de 2003, para criar o “Marco Legal do Combate ao Crime Organizado no Brasil”",
+        "dataApresentacao": "2025-11-18T16:35"
+      },
+      {
+        "id": 2586395,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586395",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 37,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 5582/2025-Destaque para Votação em Separado - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T16:28"
+      },
+      {
+        "id": 2586393,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586393",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 20,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T16:28"
+      },
+      {
+        "id": 2586391,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586391",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 36,
+        "ano": 0,
+        "ementa": "Requerimento para Retirada de Tramitação de RPD/DTQ - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T16:25"
+      },
+      {
+        "id": 2586388,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586388",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 28,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 12.850, de 2 de agosto de 2013, o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, o Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal, a Lei nº 8.072, de 25 de julho de 1990, a Lei nº 7.960, de 21 de dezembro de 1989, e a Lei nº 7.210, de 11 de julho de 1984, para dispor sobre o combate às organizações criminosas no País.",
+        "dataApresentacao": "2025-11-18T16:23"
+      },
+      {
+        "id": 2586345,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586345",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 27,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 12.850, de 2 de agosto de 2013, o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, o Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal, a Lei nº 8.072, de 25 de julho de 1990, a Lei nº 7.960, de 21 de dezembro de 1989, e a Lei nº 7.210, de 11 de julho de 1984, para dispor sobre o combate às organizações criminosas no País.",
+        "dataApresentacao": "2025-11-18T15:28"
+      },
+      {
+        "id": 2586256,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586256",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 26,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 12.850, de 2 de agosto de 2013, o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, o Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal, a Lei nº 8.072, de 25 de julho de 1990, a Lei nº 7.960, de 21 de dezembro de 1989, e a Lei nº 7.210, de 11 de julho de 1984, para dispor sobre o combate às organizações criminosas no País.",
+        "dataApresentacao": "2025-11-18T14:54"
+      },
+      {
+        "id": 2586193,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586193",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 25,
+        "ano": 0,
+        "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940, a Lei Complementar nº 64, de 18 de maio de 1990 e as Leis nº 7.210, de 11 de julho de 1984; nº 13.260, de 16 de março de 2016; nº 12.850, de 2 de agosto de 2013; nº 8.072, de 25 de julho de 1990; nº 11.343, de 23 de agosto de 2006; e nº 10.826, de 22 de dezembro de 2003, para criar o “Marco Legal do Combate ao Crime Organizado no Brasil”.",
+        "dataApresentacao": "2025-11-18T14:51"
+      },
+      {
+        "id": 2586187,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586187",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 24,
+        "ano": 0,
+        "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 e as Leis nº 7.210, de 11 de julho de 1984; nº 13.260, de 16 de março de 2016; nº 12.850, de 2 de agosto de 2013; nº 8.072, de 25 de julho de 1990; nº 11.343, de 23 de agosto de 2006; e nº 10.826, de 22 de dezembro de 2003, para criar o “Marco Legal do Combate ao Crime Organizado no Brasil”.",
+        "dataApresentacao": "2025-11-18T14:51"
+      },
+      {
+        "id": 2586145,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586145",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 35,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 5582/2025-Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T14:47"
+      },
+      {
+        "id": 2586141,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586141",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 19,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T14:47"
+      },
+      {
+        "id": 2586104,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586104",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 23,
+        "ano": 0,
+        "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 e as Leis nº 7.210, de 11 de julho de 1984; nº 13.260, de 16 de março de 2016; nº 12.850, de 2 de agosto de 2013; nº 8.072, de 25 de julho de 1990; nº 11.343, de 23 de agosto de 2006; e nº 10.826, de 22 de dezembro de 2003, para criar o “Marco Legal do Combate ao Crime Organizado no Brasil”",
+        "dataApresentacao": "2025-11-18T14:42"
+      },
+      {
+        "id": 2586007,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586007",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 18,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T14:32"
+      },
+      {
+        "id": 2586009,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586009",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 34,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 5582/2025-Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T14:32"
+      },
+      {
+        "id": 2586002,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586002",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 33,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 5582/2025-Requerimento de Retirada de Matéria da Pauta - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T14:32"
+      },
+      {
+        "id": 2585999,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2585999",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 32,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T14:32"
+      },
+      {
+        "id": 2585923,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2585923",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 31,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 5582/2025-Requerimento de Retirada de Matéria da Pauta - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T14:23"
+      },
+      {
+        "id": 2585921,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2585921",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 30,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T14:23"
+      },
+      {
+        "id": 2586593,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586593",
+        "siglaTipo": "PEP",
+        "codTipo": 442,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer às Emendas de Plenário proferido pelo Relator, Dep. Guilherme Derrite (PP-SP) pela: • Comissão de Segurança Pública e Combate ao Crime Organizado, que conclui pela rejeição de todas as Emendas de Plenário. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário.",
+        "dataApresentacao": "2025-11-18T13:55"
+      },
+      {
+        "id": 2586516,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2586516",
+        "siglaTipo": "PPP",
+        "codTipo": 192,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Parecer proferido em Plenário pelo Relator, Dep. Guilherme Derrite (PP-SP) pela: • Comissão de Segurança Pública e Combate ao Crime Organizado, que conclui pela aprovação do Projeto de Lei nº 5.582, de 2025, na forma do Substitutivo adotado.  • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.582, de 2025, e do Substitutivo adotado pelo relator da Comissão de Segurança Pública e Combate ao Crime Organizado.",
+        "dataApresentacao": "2025-11-18T13:55"
+      },
+      {
+        "id": 2585688,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2585688",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Cria o “Marco Legal do Combate ao Crime Organizado no Brasil”.",
+        "dataApresentacao": "2025-11-18T13:42"
+      },
+      {
+        "id": 2585516,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2585516",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 17,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T13:01"
+      },
+      {
+        "id": 2585517,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2585517",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 29,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 5582/2025-Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T12:57"
+      },
+      {
+        "id": 2585512,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2585512",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 22,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 12.850, de 2 de agosto de 2013, o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, o Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal, a Lei nº 8.072, de 25 de julho de 1990, a Lei nº 7.960, de 21 de dezembro de 1989, e a Lei nº 7.210, de 11 de julho de 1984, para dispor sobre o combate às organizações criminosas no País.",
+        "dataApresentacao": "2025-11-18T12:47"
+      },
+      {
+        "id": 2585504,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2585504",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 28,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 5582/2025-Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T12:35"
+      },
+      {
+        "id": 2585503,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2585503",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 16,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T12:35"
+      },
+      {
+        "id": 2585492,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2585492",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 21,
+        "ano": 0,
+        "ementa": "Emenda Modificativa que altera os arts. 10 e 11 do Substitutivo do Relator para aperfeiçoar o regime de intervenção judicial e de desarticulação patrimonial aplicável a pessoas jurídicas beneficiadas por organizações criminosas ultraviolentas, paramilitares ou milícias privadas, disciplinando o afastamento de sócios, a possibilidade de venda antecipada de ativos em caráter cautelar e a liquidação judicial definitiva, com destinação dos recursos nos termos do inciso VI do art. 3º da Lei nº 13.756, de 2018 (Lei do Fundo Nacional de Segurança Pública).",
+        "dataApresentacao": "2025-11-18T12:30"
+      },
+      {
+        "id": 2585475,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2585475",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 27,
+        "ano": 0,
+        "ementa": "Requerimento para Retirada de Tramitação de RPD/DTQ - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T11:27"
+      },
+      {
+        "id": 2585455,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2585455",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 26,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 5582/2025-Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T10:47"
+      },
+      {
+        "id": 2585454,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2585454",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 15,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T10:47"
+      },
+      {
+        "id": 2585452,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2585452",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 20,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 12.850, de 2 de agosto de 2013, o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, o Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal, a Lei nº 8.072, de 25 de julho de 1990, a Lei nº 7.960, de 21 de dezembro de 1989, e a Lei nº 7.210, de 11 de julho de 1984, para dispor sobre o combate às organizações criminosas no País.",
+        "dataApresentacao": "2025-11-18T10:18"
+      },
+      {
+        "id": 2585441,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2585441",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 14,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T09:23"
+      },
+      {
+        "id": 2585442,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2585442",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 25,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 5582/2025-Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-18T09:23"
+      },
+      {
+        "id": 2585434,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2585434",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 19,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 12.850, de 2 de agosto de 2013, o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, o Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal, a Lei nº 8.072, de 25 de julho de 1990, a Lei nº 7.960, de 21 de dezembro de 1989, e a Lei nº 7.210, de 11 de julho de 1984, para dispor sobre o combate às organizações criminosas no País.",
+        "dataApresentacao": "2025-11-18T09:05"
+      },
+      {
+        "id": 2590144,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2590144",
+        "siglaTipo": "RDF",
+        "codTipo": 197,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Redação Final ao PL 5582/2025",
+        "dataApresentacao": "2025-11-18T00:00"
+      },
+      {
+        "id": 2584769,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584769",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 18,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 12.850, de 2 de agosto de 2013, o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, o Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal, a Lei nº 8.072, de 25 de julho de 1990, a Lei nº 7.960, de 21 de dezembro de 1989, e a Lei nº 7.210, de 11 de julho de 1984, para dispor sobre o combate às organizações criminosas no País.",
+        "dataApresentacao": "2025-11-12T20:43"
+      },
+      {
+        "id": 2584760,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584760",
+        "siglaTipo": "RPD",
+        "codTipo": 1043,
+        "numero": 23,
+        "ano": 0,
+        "ementa": "Votação Nominal do Requerimento de Adiamento da Votação Matéria Urgente - PL 5582/2025",
+        "dataApresentacao": "2025-11-12T20:37"
+      },
+      {
+        "id": 2584761,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584761",
+        "siglaTipo": "RPD",
+        "codTipo": 1051,
+        "numero": 24,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal",
+        "dataApresentacao": "2025-11-12T20:37"
+      },
+      {
+        "id": 2584758,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584758",
+        "siglaTipo": "RPD",
+        "codTipo": 332,
+        "numero": 21,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal",
+        "dataApresentacao": "2025-11-12T20:34"
+      },
+      {
+        "id": 2584757,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584757",
+        "siglaTipo": "RPD",
+        "codTipo": 467,
+        "numero": 20,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Votação Matéria Urgente",
+        "dataApresentacao": "2025-11-12T20:34"
+      },
+      {
+        "id": 2584756,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584756",
+        "siglaTipo": "RPD",
+        "codTipo": 892,
+        "numero": 19,
+        "ano": 0,
+        "ementa": "Requerimento de Adiamento da Discussão Matéria Urgente",
+        "dataApresentacao": "2025-11-12T20:34"
+      },
+      {
+        "id": 2584755,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584755",
+        "siglaTipo": "RPD",
+        "codTipo": 328,
+        "numero": 18,
+        "ano": 0,
+        "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 5582/2025",
+        "dataApresentacao": "2025-11-12T20:34"
+      },
+      {
+        "id": 2584759,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584759",
+        "siglaTipo": "RPD",
+        "codTipo": 1041,
+        "numero": 22,
+        "ano": 0,
+        "ementa": "Requerimento de Votação Nominal",
+        "dataApresentacao": "2025-11-12T20:34"
+      },
+      {
+        "id": 2584754,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584754",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 17,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 5582/2025-Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-12T20:33"
+      },
+      {
+        "id": 2584753,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584753",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 13,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-12T20:33"
+      },
+      {
+        "id": 2584752,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584752",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 17,
+        "ano": 0,
+        "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 e as Leis nº 7.210, de 11 de julho de 1984; nº 13.260, de 16 de março de 2016; nº 12.850, de 2 de agosto de 2013; nº 8.072, de 25 de julho de 1990; nº 11.343, de 23 de agosto de 2006; e nº 10.826, de 22 de dezembro de 2003, para criar o “Marco Legal do Combate ao Crime Organizado no Brasil”.",
+        "dataApresentacao": "2025-11-12T20:28"
+      },
+      {
+        "id": 2584749,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584749",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 16,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 5582/2025-Destaque para Votação em Separado - PL 5582/2025",
+        "dataApresentacao": "2025-11-12T20:09"
+      },
+      {
+        "id": 2584748,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584748",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 12,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 5582/2025",
+        "dataApresentacao": "2025-11-12T20:09"
+      },
+      {
+        "id": 2584743,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584743",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Cria o “Marco Legal do Combate ao Crime Organizado Ultraviolento no Brasil”.",
+        "dataApresentacao": "2025-11-12T19:37"
+      },
+      {
+        "id": 2584710,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584710",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 16,
+        "ano": 0,
+        "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940, a Lei Complementar nº 64, de 18 de maio de 1990 e as Leis nº 7.210, de 11 de julho de 1984; nº 12.850, de 2 de agosto de 2013; nº 8.072, de 25 de julho de 1990; e nº 10.826, de 22 de dezembro de 2003, para criar o “Marco Legal do Combate ao Crime Organizado no Brasil”.",
+        "dataApresentacao": "2025-11-12T18:27"
+      },
+      {
+        "id": 2584699,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584699",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 15,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 5582/2025",
+        "dataApresentacao": "2025-11-12T18:15"
+      },
+      {
+        "id": 2584698,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584698",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 15,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 12.850, de 2 de agosto de 2013, o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, o Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal, a Lei nº 8.072, de 25 de julho de 1990, a Lei nº 7.960, de 21 de dezembro de 1989, e a Lei nº 7.210, de 11 de julho de 1984, para dispor sobre o combate às organizações criminosas no País.",
+        "dataApresentacao": "2025-11-12T18:07"
+      },
+      {
+        "id": 2584696,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584696",
+        "siglaTipo": "RPD",
+        "codTipo": 1056,
+        "numero": 14,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Preferência - PL 5582/2025-Destaque de Preferência - PL 5582/2025",
+        "dataApresentacao": "2025-11-12T18:02"
+      },
+      {
+        "id": 2584695,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584695",
+        "siglaTipo": "DTQ",
+        "codTipo": 1012,
+        "numero": 11,
+        "ano": 0,
+        "ementa": "Destaque de Preferência - PL 5582/2025",
+        "dataApresentacao": "2025-11-12T18:02"
+      },
+      {
+        "id": 2584694,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584694",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 13,
+        "ano": 0,
+        "ementa": "Requerimento para Retirada de Tramitação de RPD/DTQ - PL 5582/2025",
+        "dataApresentacao": "2025-11-12T17:52"
+      },
+      {
+        "id": 2584685,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584685",
+        "siglaTipo": "DTQ",
+        "codTipo": 1012,
+        "numero": 10,
+        "ano": 0,
+        "ementa": "Destaque de Preferência - PL 5582/2025",
+        "dataApresentacao": "2025-11-12T17:25"
+      },
+      {
+        "id": 2584686,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584686",
+        "siglaTipo": "RPD",
+        "codTipo": 1056,
+        "numero": 12,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Preferência - PL 5582/2025-Destaque de Preferência - PL 5582/2025",
+        "dataApresentacao": "2025-11-12T17:25"
+      },
+      {
+        "id": 2584678,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584678",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 11,
+        "ano": 0,
+        "ementa": "Requerimento para Retirada de Tramitação de RPD/DTQ - PL 5582/2025",
+        "dataApresentacao": "2025-11-12T17:24"
+      },
+      {
+        "id": 2584674,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584674",
+        "siglaTipo": "RPD",
+        "codTipo": 1053,
+        "numero": 10,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque para Votação em Separado - PL 5582/2025-Destaque para Votação em Separado - PL 5582/2025",
+        "dataApresentacao": "2025-11-12T17:09"
+      },
+      {
+        "id": 2584673,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584673",
+        "siglaTipo": "RPD",
+        "codTipo": 1056,
+        "numero": 9,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Preferência - PL 5582/2025-Destaque de Preferência - PL 5582/2025",
+        "dataApresentacao": "2025-11-12T17:09"
+      },
+      {
+        "id": 2584672,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584672",
+        "siglaTipo": "DTQ",
+        "codTipo": 846,
+        "numero": 9,
+        "ano": 0,
+        "ementa": "Destaque para Votação em Separado - PL 5582/2025",
+        "dataApresentacao": "2025-11-12T17:09"
+      },
+      {
+        "id": 2584671,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584671",
+        "siglaTipo": "DTQ",
+        "codTipo": 1012,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Destaque de Preferência - PL 5582/2025",
+        "dataApresentacao": "2025-11-12T17:09"
+      },
+      {
+        "id": 2584657,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584657",
+        "siglaTipo": "RPD",
+        "codTipo": 1056,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Preferência - PL 5582/2025-Destaque de Preferência - PL 5582/2025",
+        "dataApresentacao": "2025-11-12T16:33"
+      },
+      {
+        "id": 2584656,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584656",
+        "siglaTipo": "DTQ",
+        "codTipo": 1012,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Destaque de Preferência - PL 5582/2025",
+        "dataApresentacao": "2025-11-12T16:33"
+      },
+      {
+        "id": 2584644,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584644",
+        "siglaTipo": "RPD",
+        "codTipo": 1056,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Preferência - PL 5582/2025-Destaque de Preferência - PL 5582/2025",
+        "dataApresentacao": "2025-11-12T16:14"
+      },
+      {
+        "id": 2584643,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584643",
+        "siglaTipo": "DTQ",
+        "codTipo": 1012,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Destaque de Preferência - PL 5582/2025",
+        "dataApresentacao": "2025-11-12T16:14"
+      },
+      {
+        "id": 2584641,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584641",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 14,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 12.850, de 2 de agosto de 2013, o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, o Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal, a Lei nº 8.072, de 25 de julho de 1990, a Lei nº 7.960, de 21 de dezembro de 1989, e a Lei nº 7.210, de 11 de julho de 1984, para dispor sobre o combate às organizações criminosas no País.",
+        "dataApresentacao": "2025-11-12T16:14"
+      },
+      {
+        "id": 2584604,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584604",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 5582/2025-Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-12T15:36"
+      },
+      {
+        "id": 2584603,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584603",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-12T15:36"
+      },
+      {
+        "id": 2584602,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584602",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 5582/2025-Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-12T15:35"
+      },
+      {
+        "id": 2584601,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584601",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-12T15:35"
+      },
+      {
+        "id": 2584600,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584600",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 5582/2025-Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-12T15:35"
+      },
+      {
+        "id": 2584599,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584599",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-12T15:35"
+      },
+      {
+        "id": 2584588,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584588",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 13,
+        "ano": 0,
+        "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 e as Leis nº 7.210, de 11 de julho de 1984; nº 13.260, de 16 de março de 2016; nº 12.850, de 2 de agosto de 2013; nº 8.072, de 25 de julho de 1990; nº 11.343, de 23 de agosto de 2006; e nº 10.826, de 22 de dezembro de 2003, para criar o “Marco Legal do Combate ao Crime Organizado no Brasil”",
+        "dataApresentacao": "2025-11-12T15:15"
+      },
+      {
+        "id": 2584587,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584587",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 12,
+        "ano": 0,
+        "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 e as Leis nº 7.210, de 11 de julho de 1984; nº 13.260, de 16 de março de 2016; nº 12.850, de 2 de agosto de 2013; nº 8.072, de 25 de julho de 1990; nº 11.343, de 23 de agosto de 2006; e nº 10.826, de 22 de dezembro de 2003, para criar o “Marco Legal do Combate ao Crime Organizado no Brasil”",
+        "dataApresentacao": "2025-11-12T15:15"
+      },
+      {
+        "id": 2584585,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584585",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 11,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 12.850, de 2 de agosto de 2013, o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, o Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal, a Lei nº 8.072, de 25 de julho de 1990, a Lei nº 7.960, de 21 de dezembro de 1989, e a Lei nº 7.210, de 11 de julho de 1984, para dispor sobre o combate às organizações criminosas no País.",
+        "dataApresentacao": "2025-11-12T15:13"
+      },
+      {
+        "id": 2584561,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584561",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 10,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 12.850, de 2 de agosto de 2013, o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, o Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal, a Lei nº 8.072, de 25 de julho de 1990, a Lei nº 7.960, de 21 de dezembro de 1989, e a Lei nº 7.210, de 11 de julho de 1984, para dispor sobre o combate às organizações criminosas no País.",
+        "dataApresentacao": "2025-11-12T14:55"
+      },
+      {
+        "id": 2584560,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584560",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 5582/2025-Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-12T14:54"
+      },
+      {
+        "id": 2584559,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584559",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-12T14:54"
+      },
+      {
+        "id": 2584558,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584558",
+        "siglaTipo": "RPD",
+        "codTipo": 890,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Requerimento Procedimental Genérico - PL 5582/2025",
+        "dataApresentacao": "2025-11-12T14:54"
+      },
+      {
+        "id": 2584554,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584554",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 9,
+        "ano": 0,
+        "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 e as Leis nº 7.210, de 11 de julho de 1984; nº 13.260, de 16 de março de 2016; nº 12.850, de 2 de agosto de 2013; nº 8.072, de 25 de julho de 1990; nº 11.343, de 23 de agosto de 2006; e nº 10.826, de 22 de dezembro de 2003, para criar o “Marco Legal do Combate ao Crime Organizado no Brasil”.",
+        "dataApresentacao": "2025-11-12T14:42"
+      },
+      {
+        "id": 2584486,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2584486",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 8,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 12.850, de 2 de agosto de 2013, o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, o Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal, a Lei nº 8.072, de 25 de julho de 1990, a Lei nº 7.960, de 21 de dezembro de 1989, e a Lei nº 7.210, de 11 de julho de 1984, para dispor sobre o combate às organizações criminosas no País.",
+        "dataApresentacao": "2025-11-12T12:23"
+      },
+      {
+        "id": 2583987,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2583987",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940, a Lei Complementar nº 64, de 18 de maio de 1990 e as Leis nº 7.210, de 11 de julho de 1984; nº 12.850, de 2 de agosto de 2013; nº 8.072, de 25 de julho de 1990; e nº 10.826, de 22 de dezembro de 2003, para criar o “Marco Legal do Combate ao Crime Organizado no Brasil”.",
+        "dataApresentacao": "2025-11-11T19:36"
+      },
+      {
+        "id": 2583976,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2583976",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 7,
+        "ano": 0,
+        "ementa": "Inclui dispositivo para tratar adequadamente indivíduos, grupos, organizações ou movimentos sociais que pratiquem crimes com o intuito de se beneficiarem de políticas públicas.",
+        "dataApresentacao": "2025-11-11T19:25"
+      },
+      {
+        "id": 2583854,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2583854",
+        "siglaTipo": "RPD",
+        "codTipo": 1054,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Votação Nominal do Destaque de Emenda - PL 5582/2025-Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-11T17:30"
+      },
+      {
+        "id": 2583853,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2583853",
+        "siglaTipo": "DTQ",
+        "codTipo": 1011,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Destaque de Emenda - PL 5582/2025",
+        "dataApresentacao": "2025-11-11T17:30"
+      },
+      {
+        "id": 2583850,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2583850",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 6,
+        "ano": 0,
+        "ementa": "SUBSTITUTIVO AO PROJETO DE LEI Nº 5.582, DE 2025: Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 e as Leis nº 7.210, de 11 de julho de 1984; nº 13.260, de 16 de março de 2016; nº 12.850, de 2 de agosto de 2013; nº 8.072, de 25 de julho de 1990; nº 11.343, de 23 de agosto de 2006; e nº 10.826, de 22 de dezembro de 2003, para criar o “Marco Legal do Combate ao Crime Organizado no Brasil”.",
+        "dataApresentacao": "2025-11-11T17:24"
+      },
+      {
+        "id": 2583817,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2583817",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 5,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 12.850, de 2 de agosto de 2013, o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 Código Penal, o Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal, a Lei nº 8.072, de 25 de julho de 1990, a Lei nº 7.960, de 21 de dezembro de 1989, e a Lei nº 7.210, de 11 de julho de 1984, para dispor sobre o combate às organizações criminosas no País.",
+        "dataApresentacao": "2025-11-11T16:56"
+      },
+      {
+        "id": 2583621,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2583621",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 4,
+        "ano": 0,
+        "ementa": "Constitui crime financiar, promover, realizar, difundir\nou fazer apologia pública de facção criminosa, milícia privada,\norganização criminosa equiparada ou de seus integrantes,\ninclusive por meio de obras artísticas, eventos, redes sociais,\nplataformas digitais, produções audiovisuais ou quaisquer\nmeios de comunicação.",
+        "dataApresentacao": "2025-11-11T13:44"
+      },
+      {
+        "id": 2583556,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2583556",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 3,
+        "ano": 0,
+        "ementa": "Altera o art 11 do Pl  5.582 de 2025 que Altera a Lei nº 12.850, de 2 de agosto de 2013, o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, o Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal, a Lei nº 8.072, de 25 de julho de 1990, a Lei nº 7.960, de 21 de dezembro de 1989, e a Lei nº 7.210, de 11 de julho de 1984, para dispor sobre o combate às organizações criminosas no País.",
+        "dataApresentacao": "2025-11-11T11:24"
+      },
+      {
+        "id": 2583555,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2583555",
+        "siglaTipo": "EMP",
+        "codTipo": 870,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Inclui Artigo que faz com que condenados iniciem a pena em regime fechado, quando enquadrados  no âmbito da lei 5.582 de 2025,  que altera a Lei nº 12.850, de 2 de agosto de 2013, o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, o Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal, a Lei nº 8.072, de 25 de julho de 1990, a Lei nº 7.960, de 21 de dezembro de 1989, e a Lei nº 7.210, de 11 de julho de 1984, para dispor sobre o combate às organizações criminosas no País.",
+        "dataApresentacao": "2025-11-11T11:23"
+      },
+      {
+        "id": 2583522,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2583522",
+        "siglaTipo": "EMP",
+        "codTipo": 131,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Altera a Lei nº 12.850, de 2 de agosto de 2013, o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, o Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal, a Lei nº 8.072, de 25 de julho de 1990, a Lei nº 7.960, de 21 de dezembro de 1989, e a Lei nº 7.210, de 11 de julho de 1984, para dispor sobre o combate às organizações criminosas no País.",
+        "dataApresentacao": "2025-11-11T10:34"
+      },
+      {
+        "id": 2583386,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2583386",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 2,
+        "ano": 0,
+        "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940, a Lei Complementar nº 64, de 18 de maio de 1990 e as Leis nº 7.210, de 11 de julho de 1984; nº 13.260, de 16 de março de 2016; nº 12.850, de 2 de agosto de 2013; nº 8.072, de 25 de julho de 1990; nº 11.343, de 23 de agosto de 2006; e nº 10.826, de 22 de dezembro de 2003, para criar o “Marco Legal do Combate ao Crime Organizado no Brasil”.",
+        "dataApresentacao": "2025-11-10T22:01"
+      },
+      {
+        "id": 2583123,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2583123",
+        "siglaTipo": "REQ",
+        "codTipo": 304,
+        "numero": 4730,
+        "ano": 2025,
+        "ementa": "Requer que sejam apensados o PL 5558/2025, de minha autoria, e o PL 5582/2025, de autoria do Poder Executivo.",
+        "dataApresentacao": "2025-11-10T11:02"
+      },
+      {
+        "id": 2583051,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2583051",
+        "siglaTipo": "PRLP",
+        "codTipo": 891,
+        "numero": 1,
+        "ano": 0,
+        "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 e as Leis nº 7.210, de 11 de julho de 1984; nº 13.260, de 16 de março de 2016; nº 12.850, de 2 de agosto de 2013; nº 8.072, de 25 de julho de 1990; nº 11.343, de 23 de agosto de 2006; e nº 10.826, de 22 de dezembro de 2003, para criar o “Marco Legal do Combate ao Crime Organizado no Brasil”.",
+        "dataApresentacao": "2025-11-07T20:50"
+      },
+      {
+        "id": 2581369,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2581369",
+        "siglaTipo": "REQ",
+        "codTipo": 304,
+        "numero": 4666,
+        "ano": 2025,
+        "ementa": "Requer que seja apensado o Projeto de Lei nº 5.582, de 2025, de autoria do Poder Executivo, ao Projeto de Lei nº 1.283, de 2025, de autoria do Dep. Danilo Forte.",
+        "dataApresentacao": "2025-11-04T16:48"
+      },
+      {
+        "id": 2579845,
+        "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2579845",
+        "siglaTipo": "MSC",
+        "codTipo": 406,
+        "numero": 1619,
+        "ano": 2025,
+        "ementa": "Nos termos do art. 64, § 1º, da Constituição, submete à deliberação do Congresso Nacional o texto do projeto de lei que “Altera a Lei nº 12.850, de 2 de agosto de 2013, o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, o Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal, a Lei nº 8.072, de 25 de julho de 1990, a Lei nº 7.960, de 21 de dezembro de 1989, e a Lei nº 7.210, de 11 de julho de 1984, para dispor sobre o combate às organizações criminosas no País.”.",
+        "dataApresentacao": "2025-11-03T09:37"
+      }
+    ]
+  },
+  "votos": [],
+  "orientacoes": []
+}

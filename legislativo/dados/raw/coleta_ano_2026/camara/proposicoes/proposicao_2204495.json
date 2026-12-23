@@ -1,0 +1,43 @@
+{
+  "proposicao": {
+    "id": 2204495,
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2204495",
+    "siglaTipo": "PL",
+    "codTipo": 139,
+    "numero": 3099,
+    "ano": 2019,
+    "ementa": "Institui no calendário nacional o \"Dia Nacional do Autocuidado\".",
+    "dataApresentacao": "2019-05-22T19:59",
+    "uriOrgaoNumerador": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2014",
+    "statusProposicao": {
+      "dataHora": "2026-12-11T14:08",
+      "sequencia": 128,
+      "siglaOrgao": "MESA",
+      "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4",
+      "uriUltimoRelator": "https://dadosabertos.camara.leg.br/api/v2/deputados/204541",
+      "regime": "Urgência (Art. 155, RICD)",
+      "descricaoTramitacao": "Apresentação de Proposição",
+      "codTipoTramitacao": "100",
+      "descricaoSituacao": "Transformado em Norma Jurídica",
+      "codSituacao": 1140,
+      "despacho": "Remessa do Ofício nº 936/2026/PS-GSE ao Senado Federal, informando restituição de autógrafo sancionado.",
+      "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219898",
+      "ambito": "Regimental",
+      "apreciacao": "Proposição Sujeita à Apreciação do Plenário"
+    },
+    "uriAutores": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2204495/autores",
+    "descricaoTipo": "Projeto de Lei",
+    "ementaDetalhada": "",
+    "keywords": "Criação, Dia Nacional do Autocuidado, data comemorativa, julho, ações.",
+    "uriPropPrincipal": null,
+    "uriPropAnterior": null,
+    "uriPropPosterior": null,
+    "urlInteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1751589",
+    "urnFinal": null,
+    "texto": null,
+    "justificativa": null
+  },
+  "temas": [
+    "Homenagens e Datas Comemorativas"
+  ]
+}
