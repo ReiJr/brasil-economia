@@ -6,7 +6,15 @@
     <atom:link href="https://brasilconhece.com.br/feed.xml" rel="self" type="application/rss+xml" />
     <description>Portal cívico aberto, apartidário e auditável sobre Economia Brasileira, Emendas Parlamentares e Congresso Nacional.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 03:04:55 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:30:05 GMT</lastBuildDate>
+    <item>
+      <title>Como proteger o orçamento da família em um país de juros e spread altos</title>
+      <link>https://brasilconhece.com.br/artigos/artigo_2026-12-22_protecao_bolso_juros.html</link>
+      <guid isPermaLink="true">https://brasilconhece.com.br/artigos/artigo_2026-12-22_protecao_bolso_juros.html</guid>
+      <category>Proteção &amp; Educação Financeira</category>
+      <pubDate>Tue, 22 Dec 2026 11:00:00 GMT</pubDate>
+      <description>Educação financeira cidadã sem fórmulas mágicas: entendendo inflação, crédito caro e reserva de emergência a partir dos dados oficiais do BCB e IBGE. — Qual gasto mensal da sua casa mais subiu nos últimos 12 meses — e que ajuste prático ajudaria a proteger melhor sua renda?</description>
+    </item>
     <item>
       <title>Banco Central, Selic e Dívida: por que os juros pesam tanto no Brasil?</title>
       <link>https://brasilconhece.com.br/artigos/artigo_2026-12-21_economia_bc_juros.html</link>
@@ -52,7 +60,7 @@
       <link>https://brasilconhece.com.br/boletins/index.html#boletim_fiscal_congresso_economia</link>
       <guid isPermaLink="true">https://brasilconhece.com.br/boletins/index.html#boletim_fiscal_congresso_economia</guid>
       <category>Boletim Cross-Pilar</category>
-      <pubDate>Wed, 23 Dec 2026 03:04:55 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 03:30:05 GMT</pubDate>
       <description>Como 8 votações de tema fiscal no Congresso dialogam com a Dívida Bruta de 83,7% e R$ 3,51 bilhões em emendas rastreadas.</description>
     </item>
     <item>
@@ -60,7 +68,7 @@
       <link>https://brasilconhece.com.br/boletins/index.html#boletim_cruzamento_votos_emendas</link>
       <guid isPermaLink="true">https://brasilconhece.com.br/boletins/index.html#boletim_cruzamento_votos_emendas</guid>
       <category>Boletim Cross-Pilar</category>
-      <pubDate>Wed, 23 Dec 2026 03:04:55 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 03:30:05 GMT</pubDate>
       <description>O MBC já vincula 200 parlamentares entre Câmara/Senado e o Radar de Emendas usando chave oficial única — sem juízo moral nem acusações.</description>
     </item>
     <item>
@@ -68,7 +76,7 @@
       <link>https://brasilconhece.com.br/boletins/index.html#boletim_panorama_mbc</link>
       <guid isPermaLink="true">https://brasilconhece.com.br/boletins/index.html#boletim_panorama_mbc</guid>
       <category>Boletim Cross-Pilar</category>
-      <pubDate>Wed, 23 Dec 2026 03:04:55 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 03:30:05 GMT</pubDate>
       <description>Resumo cidadão conectando 67 votações no Congresso, 38 anos de séries econômicas e 260 municípios no Radar de Emendas.</description>
     </item>
   </channel>

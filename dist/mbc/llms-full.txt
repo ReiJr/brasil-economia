@@ -18,6 +18,7 @@
 - [Metodologia, Protocolos & API Aberta](https://brasilconhece.com.br/sobre/index.html): Regras anti-viés, não-acusação, LGPD e documentação técnica
 
 ## Artigos Cidadãos Recentes (HTML estático indexável)
+- [Como proteger o orçamento da família em um país de juros e spread altos (22/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-22_protecao_bolso_juros.html): Educação financeira cidadã sem fórmulas mágicas: entendendo inflação, crédito caro e reserva de emergência a partir dos dados oficiais do BCB e IBGE.
 - [Banco Central, Selic e Dívida: por que os juros pesam tanto no Brasil? (21/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-21_economia_bc_juros.html): Com juro real de 9,18% e Dívida Bruta em 83,7% do PIB, o novo Estudo 07 do MBC mostra o que os dados de 1989 a 2026 revelam.
 - [Como proteger o orçamento da família em um país de juros e spread altos (20/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-20_protecao_bolso_juros.html): Educação financeira cidadã sem fórmulas mágicas: entendendo inflação, crédito caro e reserva de emergência a partir dos dados oficiais do BCB e IBGE.
 - [Guia prático de cidadania: como acompanhar e cobrar seus eleitos com fatos (19/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-19_cidadania_cobrar_eleitos.html): Aprenda em 3 passos a consultar como seu deputado ou senador votou, verificar emendas da sua cidade e usar a Lei de Acesso à Informação (LAI).
@@ -81,6 +82,23 @@
 - **PL 6147/2026 (Câmara, 2026-12-17)**: Altera o Decreto-Lei n.º 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir o uso de capacete de motociclista que dificulte a identificação do agente como causa especial de aumento de pena no crime de roubo. | Placar: Simbólica
 
 ## Acervo Integral de Artigos Cidadãos Diários
+### Como proteger o orçamento da família em um país de juros e spread altos (22/12/2026 · Proteção & Educação Financeira)
+URL: https://brasilconhece.com.br/artigos/artigo_2026-12-22_protecao_bolso_juros.html
+
+Educação financeira cidadã sem fórmulas mágicas: entendendo inflação, crédito caro e reserva de emergência a partir dos dados oficiais do BCB e IBGE.
+
+#### Por que dívida no cartão e cheque especial viram bola de neve no Brasil
+Nos dados oficiais do Banco Central acompanhados pelo MBC, o Brasil convive com juro real elevado (9,18%) e um dos maiores spreads bancários do mundo (cerca de 21 pontos percentuais na média do crédito livre). Na prática, isso significa que emprestar dinheiro sai muito caro para a família brasileira.
+Por isso, antes de pensar em qualquer aplicação complexa, a proteção número 1 do orçamento doméstico é evitar pagar juros compostos contra si mesmo — principalmente no rotativo do cartão, no cheque especial e em parcelamentos longos com juros embutidos.
+
+#### Três escudos práticos para o dia a dia (educação financeira, não conselho de ativo)
+1) Regra da inflação pessoal: o IPCA mede a média nacional, mas cada casa sente a inflação de um jeito (alimentos, aluguel, energia, transporte). Anotar os 5 maiores gastos fixos do mês mostra onde o poder de compra está vazando.
+2) Reserva de emergência líquida: ter um colchão separado para imprevistos (começando com o que couber no mês, mesmo pequeno) impede que uma emergência médica ou de trabalho force a família a entrar em dívida cara.
+3) Comparação pelo Custo Efetivo Total (CET): sempre que precisar financiar ou parcelar algo, peça o CET anual — ele inclui taxas, seguros e impostos, revelando o preço real além da parcela mensal.
+
+**Para refletir:** Qual gasto mensal da sua casa mais subiu nos últimos 12 meses — e que ajuste prático ajudaria a proteger melhor sua renda?
+**Nota editorial:** Artigo educativo, consultivo e apartidário do Movimento Brasil Conhece (MBC). Baseado exclusivamente em séries oficiais auditadas (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara e Senado). Não constitui recomendação de investimento nem acusação contra pessoas ou partidos.
+
 ### Banco Central, Selic e Dívida: por que os juros pesam tanto no Brasil? (21/12/2026 · Economia & Seu Bolso)
 URL: https://brasilconhece.com.br/artigos/artigo_2026-12-21_economia_bc_juros.html
 

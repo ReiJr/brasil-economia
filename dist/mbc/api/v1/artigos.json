@@ -1,10 +1,10 @@
 {
   "meta": {
-    "atualizado_em_utc": "2026-12-21T17:49:19.435Z",
+    "atualizado_em_utc": "2026-12-22T19:55:43.782Z",
     "versao_schema": "1.0.0",
     "protocolo": "escritor/PROTOCOLO_ESCRITOR.md",
     "agente": "escritor/agentes/03_agente_editor_artigos_diarios.md",
-    "total_artigos": 5,
+    "total_artigos": 6,
     "trilhas": [
       {
         "id": "economia",
@@ -28,9 +28,79 @@
       }
     ],
     "aviso_editorial": "Artigo educativo, consultivo e apartidário do Movimento Brasil Conhece (MBC). Baseado exclusivamente em séries oficiais auditadas (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara e Senado). Não constitui recomendação de investimento nem acusação contra pessoas ou partidos.",
-    "raw_sha256": "6e635afc69f4551f53fb3327afba9887390091f2b0b4172127b707a3fe78eb06"
+    "raw_sha256": "0f698a057b25aaff7d1f6fcd49108b12756706a23b64884e901ec9abba0c310a"
   },
   "artigos": [
+    {
+      "id": "artigo_2026-12-22_protecao_bolso_juros",
+      "data": "2026-12-22",
+      "trilha": "protecao",
+      "trilha_label": "Proteção & Educação Financeira",
+      "titulo": "Como proteger o orçamento da família em um país de juros e spread altos",
+      "subtitulo": "Educação financeira cidadã sem fórmulas mágicas: entendendo inflação, crédito caro e reserva de emergência a partir dos dados oficiais do BCB e IBGE.",
+      "tempo_leitura_min": 4,
+      "status": "editorial_ia_validado",
+      "origem_redacao": "azure_ai_foundry",
+      "secoes": [
+        {
+          "subtitulo": "Por que dívida no cartão e cheque especial viram bola de neve no Brasil",
+          "paragrafos": [
+            "Nos dados oficiais do Banco Central acompanhados pelo MBC, o Brasil convive com juro real elevado (9,18%) e um dos maiores spreads bancários do mundo (cerca de 21 pontos percentuais na média do crédito livre). Na prática, isso significa que emprestar dinheiro sai muito caro para a família brasileira.",
+            "Por isso, antes de pensar em qualquer aplicação complexa, a proteção número 1 do orçamento doméstico é evitar pagar juros compostos contra si mesmo — principalmente no rotativo do cartão, no cheque especial e em parcelamentos longos com juros embutidos."
+          ]
+        },
+        {
+          "subtitulo": "Três escudos práticos para o dia a dia (educação financeira, não conselho de ativo)",
+          "paragrafos": [
+            "1) Regra da inflação pessoal: o IPCA mede a média nacional, mas cada casa sente a inflação de um jeito (alimentos, aluguel, energia, transporte). Anotar os 5 maiores gastos fixos do mês mostra onde o poder de compra está vazando.",
+            "2) Reserva de emergência líquida: ter um colchão separado para imprevistos (começando com o que couber no mês, mesmo pequeno) impede que uma emergência médica ou de trabalho force a família a entrar em dívida cara.",
+            "3) Comparação pelo Custo Efetivo Total (CET): sempre que precisar financiar ou parcelar algo, peça o CET anual — ele inclui taxas, seguros e impostos, revelando o preço real além da parcela mensal."
+          ]
+        }
+      ],
+      "debate_economico": null,
+      "dica_cidada": {
+        "titulo": "Checklist de proteção financeira para esta semana",
+        "passos": [
+          "Liste todas as dívidas atuais da casa ordenadas pela maior taxa de juros (CET), priorizando renegociar ou quitar a mais cara primeiro.",
+          "Compare sempre o preço à vista contra o parcelado: um \"desconto\" à vista de 5% a 10% frequentemente supera o rendimento líquido do dinheiro parado.",
+          "Desconfie de qualquer promessa de lucro fácil ou ganhos fora da realidade do mercado oficial — educação financeira começa pela cautela."
+        ]
+      },
+      "pergunta_reflexao": "Qual gasto mensal da sua casa mais subiu nos últimos 12 meses — e que ajuste prático ajudaria a proteger melhor sua renda?",
+      "resumo_whatsapp": "🛡️ *Artigo MBC — Proteja seu Bolso nos Juros Altos*\n\nNo Brasil (juro real de 9,18% e spread médio de ~21 p.p.), a primeira defesa da família é fugir de juros compostos caros, conferir o CET e montar uma reserva de emergência.\n\nVeja o guia completo no Movimento Brasil Conhece.",
+      "links_mbc": [
+        {
+          "label": "Entender Juros e Spread (Economia)",
+          "href": "../economia/index.html?tab=tab-juros"
+        },
+        {
+          "label": "Glossário sem Economês",
+          "href": "../economia/index.html?tab=tab-glossario"
+        }
+      ],
+      "nota_editorial": "Artigo educativo, consultivo e apartidário do Movimento Brasil Conhece (MBC). Baseado exclusivamente em séries oficiais auditadas (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara e Senado). Não constitui recomendação de investimento nem acusação contra pessoas ou partidos.",
+      "fontes_oficiais": [
+        {
+          "sistema": "BRASIL_ECONOMIA_AUDIT",
+          "descricao": "Séries oficiais IBGE, BCB SGS, Tesouro RTN, BIS, FMI, WDI e PWT 11.0 (1989–2026*)",
+          "url": "saidas/simulador_web/dados_simulador_audit.json",
+          "raw_sha256": "b0876e79209ca395aa068eb9d2c0613f4dd6f559a88b2d0fd8954c0c7affc739"
+        },
+        {
+          "sistema": "RADAR_EMENDAS_SQLITE",
+          "descricao": "Base SQLite auditada de Emendas Parlamentares (CGU, Transferegov, PNCP, TCE-SP, Receita/BrasilAPI)",
+          "url": "transparencia/dados/processed/radar_emendas.sqlite",
+          "raw_sha256": "6fbc44e3c6774aafbdba426c5db216d4601cc621165612b09b030b35e2f9b578"
+        },
+        {
+          "sistema": "CONGRESSO_MBC_SQLITE",
+          "descricao": "Base SQLite auditada do Dia Legislativo Federal (Câmara API v2 e Senado Dados Abertos)",
+          "url": "legislativo/dados/processed/congresso.sqlite",
+          "raw_sha256": "8bf5d89e3a69738a852144a036ae53ba31963aeeb386816dfe72e5c238345fda"
+        }
+      ]
+    },
     {
       "id": "artigo_2026-12-21_economia_bc_juros",
       "data": "2026-12-21",

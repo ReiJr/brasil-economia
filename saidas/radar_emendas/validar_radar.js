@@ -129,6 +129,16 @@ if (faltando.length > 0) {
   ok(`Todos os IDs DOM de app.js existem em index.html (${idsApp.length} verificados)`);
 }
 
+// 6b. Checagem estática: nenhuma variável el* usada sem declaração em app.js
+const elDeclaradas = new Set([...appJs.matchAll(/\b(?:const|let|var)\s+(el[A-Z]\w*)\b/g)].map((m) => m[1]));
+const elUsadas = new Set([...appJs.matchAll(/\b(el[A-Z]\w*)\b/g)].map((m) => m[1]));
+const elIndefinidas = [...elUsadas].filter((v) => !elDeclaradas.has(v));
+if (elIndefinidas.length > 0) {
+  fail(`Variáveis DOM não declaradas em app.js: ${elIndefinidas.join(', ')}`);
+} else {
+  ok(`Zero variáveis DOM não declaradas em app.js (${elDeclaradas.size} verificadas)`);
+}
+
 // 7. Secretarias TCE-SP e bancada de parlamentares presentes
 if ((data?.parlamentares?.length || 0) < 70) {
   fail(`Esperava ao menos 70 parlamentares carregados, veio ${data?.parlamentares?.length || 0}`);

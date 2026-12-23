@@ -1,6 +1,6 @@
 {
-  "gerado_em_utc": "2026-12-23T03:04:55.506Z",
-  "total_itens": 1697,
+  "gerado_em_utc": "2026-12-23T03:30:05.537Z",
+  "total_itens": 1698,
   "itens": [
     {
       "id": "eco:estudo_01",
@@ -91,6 +91,15 @@
       "subtitulo": "Boletim MBC (Panorama Geral do Brasil (3 Pilares)) · Resumo cidadão conectando 67 votações no Congresso, 38 anos de séries econômicas e 260 municípios no Radar de Emendas.",
       "url": "boletins/index.html#boletim_panorama_mbc",
       "keywords": "boletim explicador escritor panorama geral do brasil (3 pilares) panorama brasil conhece: o retrato auditado dos 3 pilares em 2 minutos resumo cidadao conectando 67 votacoes no congresso, 38 anos de series economicas e 260 municipios no radar de emendas. congresso economia emendas"
+    },
+    {
+      "id": "art:artigo_2026-12-22_protecao_bolso_juros",
+      "tipo": "artigo",
+      "pilar": "economia",
+      "titulo": "Como proteger o orçamento da família em um país de juros e spread altos",
+      "subtitulo": "Artigo Diário (2026-12-22 · Proteção & Educação Financeira) · Educação financeira cidadã sem fórmulas mágicas: entendendo inflação, crédito caro e reserva de emergência a partir dos dados oficiais do BCB e IBGE.",
+      "url": "artigos/index.html#artigo_2026-12-22_protecao_bolso_juros",
+      "keywords": "artigo diario editor 2026-12-22 protecao protecao & educacao financeira como proteger o orcamento da familia em um pais de juros e spread altos educacao financeira cidada sem formulas magicas: entendendo inflacao, credito caro e reserva de emergencia a partir dos dados oficiais do bcb e ibge. qual gasto mensal da sua casa mais subiu nos ultimos 12 meses — e que ajuste pratico ajudaria a proteger melhor sua renda?"
     },
     {
       "id": "art:artigo_2026-12-21_economia_bc_juros",

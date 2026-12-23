@@ -18,6 +18,7 @@
 - [Metodologia, Protocolos & API Aberta](https://brasilconhece.com.br/sobre/index.html): Regras anti-viés, não-acusação, LGPD e documentação técnica
 
 ## Artigos Cidadãos Recentes (HTML estático indexável)
+- [Como proteger o orçamento da família em um país de juros e spread altos (22/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-22_protecao_bolso_juros.html): Educação financeira cidadã sem fórmulas mágicas: entendendo inflação, crédito caro e reserva de emergência a partir dos dados oficiais do BCB e IBGE.
 - [Banco Central, Selic e Dívida: por que os juros pesam tanto no Brasil? (21/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-21_economia_bc_juros.html): Com juro real de 9,18% e Dívida Bruta em 83,7% do PIB, o novo Estudo 07 do MBC mostra o que os dados de 1989 a 2026 revelam.
 - [Como proteger o orçamento da família em um país de juros e spread altos (20/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-20_protecao_bolso_juros.html): Educação financeira cidadã sem fórmulas mágicas: entendendo inflação, crédito caro e reserva de emergência a partir dos dados oficiais do BCB e IBGE.
 - [Guia prático de cidadania: como acompanhar e cobrar seus eleitos com fatos (19/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-19_cidadania_cobrar_eleitos.html): Aprenda em 3 passos a consultar como seu deputado ou senador votou, verificar emendas da sua cidade e usar a Lei de Acesso à Informação (LAI).

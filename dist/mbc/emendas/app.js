@@ -811,11 +811,26 @@
     const fatia = ultimasLinhasFiltradas.slice(inicio, inicio + ITENS_POR_PAGINA);
 
     elTituloTab.textContent = `Emendas e Repasses Rastreados (${ultimasLinhasFiltradas.length} registro(s))`;
+    const temFiltroAtivo = Boolean(
+      elFiltroUf.value || elFiltroAno.value || elFiltroPartido.value || elFiltroMun.value || elFiltroParl.value || elFiltroBusca.value.trim()
+    );
     elPaginacao.innerHTML = `
+      ${temFiltroAtivo ? '<button type="button" class="btn-secondary btn-limpar-filtros-visao" style="font-size:0.78rem;padding:5px 10px;">× Limpar filtros</button>' : ''}
       <span>Página ${paginaAtual} de ${totalPaginas}</span>
       <button type="button" class="btn-secondary" id="pg-prev" ${paginaAtual <= 1 ? 'disabled' : ''}>Anterior</button>
       <button type="button" class="btn-secondary" id="pg-next" ${paginaAtual >= totalPaginas ? 'disabled' : ''}>Próxima</button>
     `;
+    elPaginacao.querySelector('.btn-limpar-filtros-visao')?.addEventListener('click', () => {
+      elFiltroUf.value = '';
+      elFiltroAno.value = '';
+      elFiltroPartido.value = '';
+      elFiltroMun.value = '';
+      elFiltroParl.value = '';
+      elFiltroBusca.value = '';
+      regiaoAtiva = '';
+      popularFiltrosPorUf();
+      atualizarTudo();
+    });
     document.getElementById('pg-prev')?.addEventListener('click', () => {
       paginaAtual -= 1;
       renderTabelaEmendas();
@@ -834,7 +849,7 @@
       const motivoExtra = partidoSel
         ? `<div class="why-box" style="margin-top:8px;text-align:left;">
             <strong>Por que o partido ${esc(partidoSel)} (${parlsDoPartido.length} parlamentar(es) na bancada) aparece sem registros neste recorte?</strong><br/>
-            Este recorte consulta a API pública de <strong>Transferências Especiais ("Emendas Pix" — Transferegov, 2024–2026)</strong>. Todos os parlamentares de ${esc(partidoSel)} em SP retornaram <strong>0 planos</strong> nessa modalidade. Isso ocorre quando:
+            Este recorte consulta as APIs públicas de <strong>Transferências Especiais ("Emendas Pix" — Transferegov)</strong> e <strong>Portal da Transparência (CGU, 2024–2026)</strong>. No recorte selecionado (${esc(elFiltroUf.value || 'Brasil — 27 UFs')}), ${esc(partidoSel)} retornou <strong>0 registros</strong> com os filtros atuais. Isso ocorre quando:
             (1) o parlamentar/partido opta por alocar emendas individuais apenas por <strong>Finalidade Definida</strong> (Saúde/SUS, Educação ou Convênios tradicionais, fora do módulo "Emenda Pix");
             (2) o parlamentar esteve licenciado (ex.: cargo de Ministro/Secretário); ou
             (3) trata-se de <strong>Emendas Conjuntas (Bancada RP7 ou Comissões RP8)</strong>, que pela Constituição (Art. 166-A) <strong>não podem</strong> ser executadas como Transferência Especial e exigem consulta ao Portal da Transparência (CGU) ou Siga Brasil.
@@ -880,6 +895,12 @@
             ? `<div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:5px;">${badgesLacDetalhe}</div><button type="button" class="btn-secondary btn-ver-lacunas-emenda" style="padding:4px 8px;font-size:0.75rem;" data-emenda="${esc(rep.codigo_emenda)}">Abrir ${qtdLacRep} lacuna(s) &amp; LAI →</button>`
             : '<span class="badge badge-ok">Completo</span>';
 
+        const cargoCurto = String(em?.parlamentar_cargo || '')
+          .replace(/Senador\(a\) da República/i, 'Senador(a)')
+          .replace(/Deputado\(a\) Federal/i, 'Deputado(a)')
+          .replace(/\s*\(Em exercício\)/i, ' · Em exercício')
+          .replace(/\s*\(Licenciado[^)]*\)/i, ' · Licenciado');
+
         return `
           <tr>
             <td>
@@ -889,11 +910,11 @@
             </td>
             <td>
               <strong>${esc(em?.parlamentar_nome || '—')}</strong>${partidoHtml}<br/>
-              <span class="muted">${esc(em?.parlamentar_cargo || '')}</span>
+              <span class="muted" style="font-size:0.78rem;">${esc(cargoCurto)}</span>
             </td>
             <td>
               <strong>${esc(rep.municipio_nome)} (${esc(rep.municipio_uf)})</strong><br/>
-              <span class="muted">${esc(rep.titular_conta)}</span>
+              <span class="muted" style="font-size:0.78rem;">${esc(rep.titular_conta)}</span>
             </td>
             <td>
               <strong>${esc(fmtMoeda(rep.valor_repassado))}</strong><br/>
@@ -905,7 +926,7 @@
               <a href="${esc(rep.fonte_url)}" target="_blank" rel="noopener noreferrer">Endpoint oficial</a>
               <div class="muted"><code>${esc(rep.raw_sha256.slice(0, 10))}…</code></div>
             </td>
-            <td><button type="button" class="btn-secondary btn-ver-repasse" data-repasse="${esc(rep.id)}">Inspecionar</button></td>
+            <td><button type="button" class="btn-secondary btn-ver-repasse" data-repasse="${esc(rep.id)}">Inspecionar →</button></td>
           </tr>
         `;
       })
@@ -914,8 +935,9 @@
     elTabelaEmendas.querySelectorAll('.btn-ver-repasse').forEach((btn) => {
       btn.addEventListener('click', () => {
         garantirOpcaoSeletorRepasse(btn.dataset.repasse);
-        renderDetalheRepasse(btn.dataset.repasse);
         ativarAba('tab-detalhe');
+        renderDetalheRepasse(btn.dataset.repasse);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
       });
     });
 
@@ -981,25 +1003,49 @@
       .join(' ');
 
     const licenciadosComEmendas = lista.filter((p) => p.em_exercicio !== 1 && (statsPorParl.get(p.id)?.qtd || 0) > 0);
+    const resumoMeta = [
+      `Transferegov + API CGU (${uf || `${ufs.length} UFs`})`,
+      licenciadosComEmendas.length > 0 ? `${licenciadosComEmendas.length} licenciado(s) c/ emendas` : null,
+      partidosSemDados.length > 0 ? `${partidosSemDados.length} sigla(s) sem registro neste recorte` : 'Todas as siglas com cobertura',
+    ]
+      .filter(Boolean)
+      .join(' · ');
+
     const avisoLicenciados =
       licenciadosComEmendas.length > 0
-        ? `<div style="margin:6px 0;"><strong>Inclui parlamentares licenciados / 57ª Legislatura com emendas (${licenciadosComEmendas.length}):</strong> ${licenciadosComEmendas
-            .map((p) => `<span class="badge badge-info">${esc(p.nome)} (${esc(p.partido || 'S/P')})</span>`)
-            .join(' ')}</div>`
+        ? `<div class="cobertura-subbloco">
+             <strong>Parlamentares licenciados / 57ª Legislatura com emendas (${licenciadosComEmendas.length}):</strong>
+             <div class="cobertura-chips-wrap">${licenciadosComEmendas
+               .map((p) => `<span class="badge badge-info">${esc(p.nome)} (${esc(p.partido || 'S/P')})</span>`)
+               .join('')}</div>
+           </div>`
         : '';
 
     elCardCoberturaPartidos.innerHTML = `
-      <strong>Transparência da Cobertura (Transferegov + API Oficial da CGU Ativa):</strong>
-      <p style="margin:6px 0;">
-        Este painel combina <strong>Transferências Especiais ("Emendas Pix" — Transferegov, 2024–2026)</strong> com a <strong>API do Portal da Transparência (CGU)</strong>, incluindo <strong>Emendas com Finalidade Definida</strong> (Saúde, Educação, Convênios — cobrindo PSOL, NOVO, PCdoB e Senadores), <strong>Emendas Conjuntas da Bancada de SP (RP7)</strong> e checagem <strong>CEIS/CNEP</strong>.
-      </p>
-      ${avisoLicenciados}
-      ${
-        partidosSemDados.length > 0
-          ? `<div style="margin:6px 0;"><strong>Partidos ainda sem registros neste recorte:</strong> ${chipsSemDados}</div>
-             <p class="muted" style="margin:4px 0;"><strong>Por quê?</strong> Parlamentares podem ter estado licenciados em cargos no Poder Executivo (ex.: Ministérios) ou sem emendas liquidadas no período consultado.</p>`
-          : '<p class="muted" style="margin:4px 0;">Todos os partidos representados na UF possuem emendas integradas neste recorte.</p>'
-      }
+      <details class="cobertura-details">
+        <summary class="cobertura-summary">
+          <div class="cobertura-summary-left">
+            <span class="badge badge-info">Cobertura</span>
+            <span><strong>Transparência da Cobertura:</strong> ${esc(resumoMeta)}</span>
+          </div>
+          <span class="cobertura-toggle-lbl">Ver detalhes ▾</span>
+        </summary>
+        <div class="cobertura-body">
+          <p style="margin:0 0 8px;">
+            Este painel combina <strong>Transferências Especiais ("Emendas Pix" — Transferegov, 2024–2026)</strong> com a <strong>API do Portal da Transparência (CGU)</strong>, incluindo <strong>Emendas com Finalidade Definida</strong> (Saúde, Educação, Convênios), <strong>Emendas Conjuntas das Bancadas Estaduais (RP7)</strong> e checagem <strong>CEIS/CNEP</strong>.
+          </p>
+          ${avisoLicenciados}
+          ${
+            partidosSemDados.length > 0
+              ? `<div class="cobertura-subbloco">
+                   <strong>Siglas/bancadas ainda sem registros neste recorte (${partidosSemDados.length}):</strong>
+                   <div class="cobertura-chips-wrap">${chipsSemDados}</div>
+                   <p class="muted" style="margin:6px 0 0;"><strong>Por quê?</strong> Parlamentares podem ter estado licenciados em cargos no Poder Executivo (ex.: Ministérios) ou sem emendas liquidadas no período consultado.</p>
+                 </div>`
+              : '<p class="muted" style="margin:6px 0 0;">Todos os partidos representados na UF possuem emendas integradas neste recorte.</p>'
+          }
+        </div>
+      </details>
     `;
 
     elTabelaBancada.innerHTML = lista
@@ -1044,11 +1090,17 @@
     const rep = DATA.repasses.find((x) => x.id === repasseId) || DATA.repasses[0];
     if (!rep) return;
     if (modoChunksUf && rep.municipio_uf && !ufsCarregadas.has(rep.municipio_uf)) {
-      elCardTrilha.innerHTML = `<div class="muted">Carregando detalhes oficiais, pagamentos (CNPJ), sócios QSA e contratos PNCP de <strong>${esc(rep.municipio_uf)}</strong>...</div>`;
+      elCardTrilha.innerHTML = `<div class="muted" style="padding:8px 0;">Carregando detalhes oficiais, pagamentos (CNPJ), sócios QSA e contratos PNCP de <strong>${esc(rep.municipio_uf)}</strong>...</div>`;
       elCardLacunasRep.style.display = 'none';
       elCardDocs.style.display = 'none';
-      elTabelaPag.innerHTML = '<tr><td colspan="5" class="muted">Carregando dados do estado sob demanda...</td></tr>';
-      carregarUfSobDemanda(rep.municipio_uf).then(() => renderDetalheRepasse(rep.id));
+      elTabelaPagamentos.innerHTML = '<tr><td colspan="5" class="muted">Carregando dados do estado sob demanda...</td></tr>';
+      carregarUfSobDemanda(rep.municipio_uf).then((ok) => {
+        if (ok) {
+          renderDetalheRepasse(rep.id);
+        } else {
+          elCardTrilha.innerHTML = `<div class="muted">Não foi possível carregar o pacote detalhado de <strong>${esc(rep.municipio_uf)}</strong> agora. Recarregue a página para tentar novamente.</div>`;
+        }
+      });
       return;
     }
     const em = emendaPorCodigo.get(rep.codigo_emenda);
@@ -1336,8 +1388,9 @@
     elFunil.querySelectorAll('.btn-drawer-rastro').forEach((btn) => {
       btn.addEventListener('click', () => {
         garantirOpcaoSeletorRepasse(btn.dataset.repasse);
-        renderDetalheRepasse(btn.dataset.repasse);
         ativarAba('tab-detalhe');
+        renderDetalheRepasse(btn.dataset.repasse);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
       });
     });
 
@@ -1616,8 +1669,9 @@
     elListaLacunas.querySelectorAll('.btn-ir-repasse').forEach((btn) => {
       btn.addEventListener('click', () => {
         garantirOpcaoSeletorRepasse(btn.dataset.repasse);
-        renderDetalheRepasse(btn.dataset.repasse);
         ativarAba('tab-detalhe');
+        renderDetalheRepasse(btn.dataset.repasse);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
       });
     });
   }
