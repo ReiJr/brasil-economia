@@ -1,0 +1,40 @@
+name: Publicar Vídeo Institucional / Reels no Facebook e Instagram
+
+on:
+  workflow_dispatch:
+    inputs:
+      video_url:
+        description: "URL HTTPS pública do vídeo MP4 (Azure Blob Storage)"
+        required: false
+        default: "https://mbcbrprodvmuizfuh.blob.core.windows.net/reels/apresentacao_mbc_portal.mp4"
+      cover_url:
+        description: "URL HTTPS pública da capa JPG 9:16"
+        required: false
+        default: "https://mbcbrprodvmuizfuh.blob.core.windows.net/reels/apresentacao_mbc_portal_poster.jpg"
+      titulo:
+        description: "Título do vídeo no Facebook"
+        required: false
+        default: "O que é o Movimento Brasil Conhece (MBC)? Conhecimento cidadão em dados oficiais"
+
+jobs:
+  publicar_video:
+    name: Publicar Vídeo/Reels na Página do Facebook e Instagram (@brasilconhece)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Publicar Vídeo no Facebook e Reels no Instagram
+        env:
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          META_FB_PAGE_ID: ${{ secrets.META_FB_PAGE_ID }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+          MBC_VIDEO_URL: ${{ inputs.video_url }}
+          MBC_COVER_URL: ${{ inputs.cover_url }}
+          MBC_VIDEO_TITULO: ${{ inputs.titulo }}
+        run: node escritor/social/publicar_video_avulso.mjs
