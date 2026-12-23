@@ -10,197 +10,198 @@
       "versao_schema": "2.0.0",
       "trilha": "economia",
       "trilha_label": "Economia & Seu Bolso",
-      "titulo": "Nova Equipe Econômica (2027–2036): o que esperar de Samuel Pessôa e Laura Carvalho juntos?",
-      "subtitulo": "Com Luiz Carlos Trabuco na Fazenda, Felipe Salto no Tesouro, Samuel Pessôa na SPE e Laura Carvalho na SRE, o Estudo 08 do MBC simulou 10 anos sob as duas escolas econômicas para mostrar o que funciona e o que pode travar.",
+      "titulo": "Equipe do Trabuco em 2027: o que muda na sua vida se vencer a visão liberal ou a desenvolvimentista?",
+      "subtitulo": "Com Luiz Carlos Trabuco na Fazenda, nomes liberais-ortodoxos (Samuel Pessôa, Felipe Salto, George Santoro) e uma voz desenvolvimentista (Laura Carvalho) sentam à mesma mesa. Traduzimos o Estudo 08 (v6.2) para o bolso do povo: emprego, comida, parcelas e serviços públicos.",
       "tempo_leitura_min": 6,
       "status": "aprovado_publicacao",
       "origem_redacao": "sintese_deterministica",
       "destaques_numericos": [
         {
-          "valor": "+7,6% a +10,3%",
-          "rotulo": "PIB em 2036 (Agenda Pessôa)",
-          "contexto": "L1 completa: DBGG cai para 83,8%–93,2% do PIB",
-          "fonte": "Estudo 08 MBC"
+          "valor": "+8,7% vs. -3,1%",
+          "rotulo": "Renda dos 40% na linha Liberal (L1)",
+          "contexto": "Ortodoxa vê alta forte; Heterodoxa alerta para perda",
+          "fonte": "Estudo 08 · v6.2"
         },
         {
-          "valor": "+9,2% a +10,9%",
-          "rotulo": "PIB em 2036 (Equipe Plural)",
-          "contexto": "L3: maior ganho de renda dos 40% (+7,7% a +10,0%)",
-          "fonte": "Estudo 08 MBC"
-        },
-        {
-          "valor": "-1,5% a -2,2%",
-          "rotulo": "Risco se travar no Congresso",
-          "contexto": "L2: perda de PIB e asfixia de serviços (100% MC)",
+          "valor": "+4,9% a +10,0%",
+          "rotulo": "Renda dos 40% na Equipe Plural (L3)",
+          "contexto": "Única rota de 2027 positiva nas duas escolas",
           "fonte": "Estudo 08 · 1.000 MC"
         },
         {
-          "valor": "83,7% PIB",
-          "rotulo": "Ponto de partida (DBGG 2026*)",
-          "contexto": "Juro real 9,18% e primário -0,27% PIB",
-          "fonte": "BCB / Tesouro RTN"
+          "valor": "-5,3% a -7,2%",
+          "rotulo": "Perda no bolso se travar no Congresso",
+          "contexto": "L2: piora de renda e asfixia de serviços (100% MC)",
+          "fonte": "Estudo 08 · v6.2"
+        },
+        {
+          "valor": "9,18% / 20,9 p.p.",
+          "rotulo": "Juro real e spread na largada (2026*)",
+          "contexto": "DBGG em 83,7% PIB e desemprego no piso de 5,1%",
+          "fonte": "BCB / IBGE / RTN"
         }
       ],
       "grafico_principal": {
         "tipo": "barras_comparativas",
-        "titulo": "Estudo 08: Dívida Bruta (DBGG % do PIB) projetada para 2036 nos 4 cenários (média SFC/NK)",
-        "subtitulo": "Quanto menor a barra, mais controlada a dívida pública em 10 anos — comparado à Inércia se nada mudar",
-        "unidade": "% PIB",
-        "fonte": "Estudo 08 MBC (estudo08_resumo_cenarios.csv · 1.000 sorteios Monte Carlo)",
+        "titulo": "Poder de compra dos 40% mais pobres em 2036 (índice 2026 = 100 · média SFC/NK)",
+        "subtitulo": "Quanto maior a barra, mais a renda real das famílias avança em 10 anos nos cenários da Equipe Trabuco (Estudo 08 v6.2)",
+        "unidade": "pts",
+        "fonte": "Estudo 08 MBC v6.2 (estudo08_resumo_cenarios.csv · 1.000 sorteios Monte Carlo)",
         "dados": [
-          { "label": "L0 Inércia (LC 200)", "valor": 163.35, "destaque": false, "nota": "139,3% SFC | 187,4% NK" },
-          { "label": "L2 Ortodoxa Travada", "valor": 143.55, "destaque": false, "nota": "128,0% SFC | 159,1% NK" },
-          { "label": "L3 Equipe Plural", "valor": 95.8, "destaque": false, "nota": "97,1% SFC | 94,5% NK" },
-          { "label": "L1 Agenda Pessôa", "valor": 88.5, "destaque": true, "nota": "93,2% SFC | 83,8% NK" }
+          { "label": "L3 Equipe Plural", "valor": 126.9, "destaque": true, "nota": "124,8 SFC | 129,0 NK (+4,9% a +10%)" },
+          { "label": "L1 Linha Liberal", "valor": 121.3, "destaque": false, "nota": "115,2 SFC (-3,1%) | 127,4 NK (+8,7%)" },
+          { "label": "L0 Se nada mudar", "valor": 118.1, "destaque": false, "nota": "118,9 SFC | 117,3 NK (Inércia)" },
+          { "label": "L2 Travada Congresso", "valor": 110.7, "destaque": false, "nota": "110,4 SFC | 111,1 NK (-7,2% a -5,3%)" }
         ]
       },
       "secoes": [
         {
-          "subtitulo": "1. Por que o anúncio da nova Fazenda chamou atenção — e qual o ponto de partida real",
+          "subtitulo": "1. Quem é a nova equipe do Trabuco — e por que isso importa para quem paga boletos?",
           "paragrafos": [
-            "Em 23 de dezembro de 2026, o futuro ministro da Fazenda, Luiz Carlos Trabuco, confirmou uma equipe plural que assume em janeiro de 2027: nomes de referência do campo fiscalista/ortodoxo — Felipe Salto (Tesouro Nacional), George Santoro (Secretaria-Executiva) e Samuel Pessôa (Política Econômica — SPE) — ao lado de Laura Carvalho (Reformas Econômicas — SRE), referência do campo social-desenvolvimentista, mantendo Robinson Barreirinhas (Receita) e Anelize Almeida (PGFN) na transição da Reforma Tributária.",
-            "Essa equipe herda um ponto de partida cheio de contrastes reais: o desemprego está no piso histórico (5,10%) e o déficit primário federal quase zerou (-0,27% do PIB), mas a Selic em 13,75%, o juro real em 9,18% e o spread bancário de 20,88 pontos percentuais levaram a conta de juros a 8,99% do PIB e empurraram a Dívida Bruta (DBGG) para 83,70% do PIB — disparando o gatilho da EC 143/2026 logo na largada. Se nada mudar (Cenário L0 — Inércia), a dívida dispara para 139% a 187% do PIB até 2036 nas duas escolas econômicas."
+            "Quando sai uma lista de nomes para o Ministério da Fazenda, muita gente pensa que é assunto só de Brasília ou da Faria Lima. Não é: as decisões tomadas ali definem o juro da parcela no cartão, o preço da comida no supermercado, se há vaga com carteira assinada e se o hospital ou a escola da sua cidade recebem verba para funcionar.",
+            "Na composição confirmada em 23 de dezembro de 2026, o futuro ministro Luiz Carlos Trabuco montou um time deliberadamente plural para 2027: de um lado, nomes ligados à tradição fiscalista e liberal-ortodoxa — Felipe Salto (Tesouro), George Santoro (Executiva) e Samuel Pessôa (Política Econômica — SPE); do outro, Laura Carvalho (Reformas Econômicas — SRE), referência do campo social-desenvolvimentista, além de Robinson Barreirinhas (Receita) e Anelize Almeida (PGFN) conduzindo a Reforma Tributária. Eles assumem com desemprego baixo (5,1%) e déficit primário quase zerado (-0,27% do PIB), mas com juro real altíssimo (9,18%), spread bancário de 20,88 pontos e Dívida Bruta em 83,7% do PIB."
           ]
         },
         {
-          "subtitulo": "2. O que entrega a agenda liberal-ortodoxa completa (L1 — estilo Samuel Pessôa)?",
+          "subtitulo": "2. Se prevalecer a visão mais liberal-ortodoxa (L1): qual o ganho e qual o risco no seu dia a dia?",
           "paragrafos": [
-            "Para testar sem achismo, o Estudo 08 do MBC simulou 2027–2036 em dois modelos rivais lado a lado — Pós-Keynesiano (SFC, visão heterodoxa) e Novo-Keynesiano (NK, visão ortodoxa) — mais 1.000 sorteios Monte Carlo. No cenário L1 completo (100% da EC 143 + Reforma Tributária elevando produtividade em +0,70 p.p./ano + queda de 4,5 p.p. no spread bancário), a dívida cai para 83,8% a 93,2% do PIB até 2036, o juro real recua para 2,3% a 4,3% e o PIB sobe +7,6% a +10,3% acima da inércia.",
-            "A descoberta mais importante vem ao ligar um pilar de cada vez: o ajuste fiscal sozinho derruba 64% a 73% da dívida, mas isoladamente NÃO faz o PIB nem a renda dos 40% mais pobres crescerem (-2,46% SFC e -0,75% NK). Quem puxa de verdade a prosperidade e a renda da base são a produtividade/Reforma Tributária (+5,5 a +6,3 p.p. no PIB) e o barateamento do crédito (+3,0 p.p.)."
+            "Na agenda liberal-ortodoxa (estilo Samuel Pessôa — cenário L1 do Simulador v6.2), a prioridade número um é dar um choque de confiança nas contas públicas: cortar renúncias tributárias, rever vinculações obrigatórias, manter obras federais enxutas (0,60% do PIB, apostando em concessões/PPPs) e acelerar a Reforma Tributária e o crédito bancário. O Estudo 08 mostra que essa receita divide ao meio os economistas — e o motivo toca direto a vida do trabalhador.",
+            "Na visão Ortodoxa (NK), o resultado para o povo é muito positivo: a dívida volta para 83,8%, o juro real despenca de 9,18% para 2,3% até 2036, o crédito fica mais barato, empresas voltam a investir e a renda real dos 40% mais pobres sobe +8,7% (com PIB +10,3%). Já na visão Heterodoxa (SFC), cortar gastos mantendo obras travadas esfria a economia (PIB negativo até 2030 e apenas +0,5% em 10 anos), comprime o custeio de serviços públicos (0,35% do PIB) e reduz o poder de compra dos 40% mais pobres em -3,1% — porque, sem demanda e infraestrutura, as reformas de oferta demoram muito mais para virar salário na ponta."
           ]
         },
         {
-          "subtitulo": "3. O maior perigo político (L2) vs. a chance de convergência da Equipe Plural (L3)",
+          "subtitulo": "3. E se prevalecer uma linha mais desenvolvimentista — o que acontece com emprego, obras e preços?",
           "paragrafos": [
-            "O maior consenso negativo do estudo aparece no cenário L2 (Agenda Ortodoxa Travada no Congresso): se lobbies bloquearem o corte de renúncias e encherem a Reforma Tributária de exceções, sobra apenas um aperto linear que comprime obras e custeio público para 0,33% do PIB. Em 10 anos, o PIB encolhe -1,5% a -2,2%, a renda dos 40% mais pobres cai -5,3% a -6,0%, e o risco de asfixia dos serviços públicos chega a 100% nos sorteios Monte Carlo.",
-            "Já no cenário L3 (Convergência da Equipe Plural), combinar disciplina fiscal (95%) + produtividade (+0,65 p.p.) + queda maior do spread (-5,5 p.p.) + recomposição gradual de obras estruturantes e transição verde (GND 4 subindo para 1,05% do PIB) elimina a freada inicial de 2027 e entrega o maior crescimento (+9,2% a +10,9%) e a maior alta na renda dos 40% mais pobres (+7,7% a +10,0%). A condição inegociável: financiar as obras extras com corte real de privilégios tributários e PPPs para manter a dívida sob controle (94,5% a 97,1% do PIB)."
+            "No outro extremo do debate (Preset 5 do Simulador v6.2 — Impulso Desenvolvimentista), o Estado acelera obras públicas em estradas, saneamento, habitação e transição verde (1,65% do PIB), barateia crédito produtivo e protege os serviços públicos, sem aperto fiscal rígido. Aqui acontece o espelho exato da divisão anterior.",
+            "Na visão Heterodoxa (SFC), o cidadão sente melhora rápida no trabalho e nos serviços: obras puxam empregos na construção e na indústria, o custeio público fica protegido (0,59% do PIB), a inflação segue moderada (3,3%) e o PIB cresce +8,2%. Já na visão Ortodoxa (NK), gastar sem âncora fiscal acende o alerta de risco: a dívida escala para 191,8%, o Banco Central mantém juros reais altíssimos (12,3%) e a inflação sobe para 5,4% ao ano — corroendo no supermercado e no financiamento parte do ganho de salário."
           ]
         },
         {
-          "subtitulo": "4. Como Congresso, Emendas e Economia se cruzam nessa história em 2027",
+          "subtitulo": "4. O ponto de encontro possível da Equipe Trabuco (L3) — e o pior cenário que todos querem evitar (L2)",
           "paragrafos": [
-            "Nenhuma equipe econômica governa sozinha: tanto o corte de renúncias fiscais quanto a regulamentação limpa da Reforma Tributária (CBS/IBS) e a qualidade das emendas parlamentares dependem diretamente do Congresso Nacional. Por isso o Portal MBC permite acompanhar ao mesmo tempo as simulações econômicas até 2036, as votações nominais em Brasília e a execução das emendas nos 27 estados."
+            "É exatamente por causa desse empate teórico que o desenho plural da equipe de Trabuco chama atenção. No cenário L3 (Convergência da Equipe Plural), o governo combina disciplina fiscal real (95% de entrega cortando privilégios e renúncias) + Reforma Tributária limpa (+0,65 p.p. de produtividade) + queda forte do spread bancário (-5,5 p.p.) + recomposição gradual de obras e transição verde (1,05% do PIB). É o primeiro caminho de 2027 em que as duas escolas concordam no sinal positivo: o PIB sobe +6,3% (SFC) a +10,9% (NK) e a renda dos 40% mais pobres avança +4,9% a +10,0%, vencendo a inércia em 100% dos 1.000 sorteios Monte Carlo.",
+            "O alerta máximo vem do cenário L2 (Reformas Travadas no Congresso): se lobbies bloquearem o corte de privilégios tributários e encherem a Reforma Tributária de exceções, sobram apenas cortes lineares na máquina pública (0,33% PIB) e menos obras (0,48%). Nesse cenário, ortodoxos e heterodoxos concordam 100% no desastre para o povo: a renda dos 40% mais pobres encolhe -5,3% a -7,2%, faltam verbas em serviços essenciais e a dívida ainda dispara para 132,5% a 159,1%."
           ]
         }
       ],
       "exemplo_pratico": {
-        "titulo": "Na prática: os 4 termômetros para o cidadão vigiar nos primeiros 180 dias de 2027",
-        "cenario": "Em vez de torcer por um nome ou criticar por antecipação, acompanhe 4 entregas concretas que revelam se o Brasil caminha para L1, L3 ou para a armadilha L2:",
+        "titulo": "No seu bolso em 2027: como comparar as medidas sem cair em economês",
+        "cenario": "Imagine uma família trabalhadora que depende de salário, paga parcelas no banco e usa escola ou posto de saúde público. Veja o que observar nos primeiros 180 dias da equipe Trabuco:",
         "passos_calculo": [
-          "Termômetro 1 (Corte de privilégios vs. corte linear): o pacote fiscal corta renúncias tributárias sem retorno comprovado ou corta custeio de universidades, fiscalização e obras?",
-          "Termômetro 2 (Reforma Tributária limpa): a regulamentação da CBS/IBS preserva a simplicidade que gera produtividade (+0,65 a +0,70 p.p./ano) ou abre novas exceções setoriais no Congresso?",
-          "Termômetro 3 (Spread bancário de 20,88 p.p.): há avanços concretos em concorrência bancária, garantias, Open Finance e coordenação serena com o Banco Central para derrubar o juro real?",
-          "Termômetro 4 (Unidade na Fazenda e obras com fonte clara): as obras estruturantes e PPPs têm seleção técnica e financiamento transparente, sem ampliar o déficit?"
+          "1. No boleto e no financiamento (Spread 20,88 p.p. e Juro Real 9,18%): a equipe está reduzindo os juros cobrados nos bancos com concorrência, garantias e coordenação serena com o Banco Central, ou a Selic continua travada por ruído fiscal?",
+          "2. No supermercado (Inflação IPCA): as medidas mantêm os preços perto da meta (3% a 3,5%) sem precisar sufocar o consumo, ou desancoram expectativas para cima de 5%?",
+          "3. No emprego e na obra da sua cidade (GND 4 hoje em 0,55% PIB): o ajuste corta privilégios e isenções tributárias ineficientes para sobrar dinheiro para obras e PPPs, ou está cortando a manutenção de hospitais, universidades e estradas?",
+          "4. No Congresso (o risco L2): deputados e senadores estão aprovando a Reforma Tributária limpa e o corte de renúncias, ou criando exceções setoriais que empurram a conta para o cidadão comum?"
         ],
-        "conclusao": "Com esses 4 sinais objetivos — todos verificáveis em dados públicos no Portal MBC — qualquer brasileiro consegue avaliar o rumo da economia sem cair em torcida partidária."
+        "conclusao": "O cidadão não precisa escolher uma torcida ideológica: basta acompanhar esses 4 sinais objetivos — todos abertos e auditáveis no Portal MBC — para saber se a economia está melhorando sua vida de verdade."
       },
       "infografico_fluxo": {
-        "titulo": "Do anúncio na Fazenda até a renda e o crédito da sua família",
+        "titulo": "Das escolhas na Fazenda (2027) até o dia a dia da sua família",
         "etapas": [
           {
             "passo": "1",
             "pilar": "Economia",
-            "titulo": "Fiscal + PTF + Crédito",
-            "descricao": "Corte de renúncias estanca a DBGG; Reforma Tributária e menor spread puxam o PIB."
+            "titulo": "Corte de Privilégios ou Serviços?",
+            "descricao": "Cortar renúncias destrava queda de juros sem sufocar postos de saúde e escolas."
           },
           {
             "passo": "2",
-            "pilar": "Congresso",
-            "titulo": "Voto das Reformas",
-            "descricao": "Se o Congresso travar reformas e deixar só corte linear (L2), o país perde renda."
+            "pilar": "Economia",
+            "titulo": "Crédito + Obras + Tributária",
+            "descricao": "Spread menor, Reforma Tributária e obras (L3) elevam renda dos 40% nas 2 escolas."
           },
           {
             "passo": "3",
-            "pilar": "Emendas & Obras",
-            "titulo": "Qualidade do Gasto",
-            "descricao": "Obras estruturantes (GND 4) e emendas bem executadas chegam na ponta sem inflar déficit."
+            "pilar": "Congresso & Emendas",
+            "titulo": "O Filtro de Brasília",
+            "descricao": "Se o Congresso travar reformas (L2), sobra só aperto nos serviços e queda de renda."
           },
           {
             "passo": "4",
             "pilar": "Você",
-            "titulo": "Simular e Acompanhar",
-            "descricao": "Teste L1, L2 e L3 no Simulador v6.1 do MBC e confira os votos fiscais em Brasília."
+            "titulo": "Simular e Cobrar",
+            "descricao": "Teste L1, Desenvolvimentista e L3 no Simulador v6.2 e acompanhe os votos no MBC."
           }
         ]
       },
       "debate_economico": {
-        "visao_ortodoxa": "A crítica ortodoxa mais forte lembra que não há garantia de que uma equipe plural coopere sem ruído: se SPE e SRE emitirem sinais contraditórios ou se obras subirem antes do corte real de renúncias e revisão de obrigatórias, o prêmio de risco sobe, trava a queda dos juros e aproxima o país de L2. Com dívida em 83,7%, estabilizar com folga (L1: 83,8%–93,2%) protege contra choques externos.",
-        "visao_heterodoxa": "A crítica heterodoxa mais forte aponta que a agenda ortodoxa pura (L1) depende de ganhos de produtividade (+0,70 p.p./ano) que o Brasil não entrega há 35 anos, enquanto o ajuste fiscal isolado corta renda dos 40% mais pobres e estagna o PIB. Manter obras federais em 0,60% do PIB por mais uma década subestima gargalos reais de infraestrutura e expõe famílias a perda de renda em 2027–2028."
+        "visao_ortodoxa": "Para a visão liberal-ortodoxa, o maior alívio duradouro para o povo vem de derrubar a dívida (83,8%) e o juro real (de 9,2% para 2,3%), controlando a inflação e liberando crédito barato e investimento privado. O alerta é que aumentar obras públicas antes de cortar renúncias e despesas obrigatórias pode subir a dívida (+10,8 p.p. em L3 vs. L1) e travar a queda dos juros se houver ruído interno na Fazenda.",
+        "visao_heterodoxa": "Para a visão social-desenvolvimentista, austeridade dura sem obras públicas (L1) esfria o mercado de trabalho, reduz o ganho real da Reforma Tributária e corta a renda dos 40% mais pobres (-3,1%) enquanto comprime serviços públicos (0,35% PIB). O caminho sustentável exige investir em infraestrutura e transição verde (1,05%+ do PIB) e baixar o spread para fazer o crescimento ajudar a pagar a própria dívida."
       },
       "dica_cidada": {
-        "titulo": "O que você pode testar agora no Portal MBC",
+        "titulo": "Teste você mesmo em 1 minuto no Portal MBC",
         "passos": [
-          "Abra o Simulador Interativo v6.1 (Economia) e clique nos 3 novos planos prontos da Equipe Lula IV (7. Agenda Samuel Pessôa, 8. Ortodoxa Travada e 9. Equipe Plural).",
-          "Ative o Raio-X do Estudo 08 para ver a decomposição dos 3 pilares e, no Modo Técnico, a tabela completa de 1.000 sorteios Monte Carlo.",
-          "Acompanhe no módulo Congresso as votações com impacto fiscal e tributário para conferir se as reformas estão avançando na prática."
+          "Abra o Simulador Interativo v6.2 (Economia) e clique nos 3 cenários em destaque da Equipe Trabuco 2027 (Liberal-Ortodoxa L1, Travada L2 e Equipe Plural L3).",
+          "Alterne a barra de Lente Econômica entre 'Visão Ortodoxa', 'Visão Heterodoxa' e 'Comparar os 2 Lados' para enxergar exatamente onde elas concordam e onde discordam.",
+          "Acompanhe no módulo Congresso e no Radar de Emendas se as reformas e o dinheiro de obras estão saindo do papel na sua cidade."
         ]
       },
       "acoes_no_portal": [
         {
           "pilar": "Economia",
-          "titulo": "Simular os 3 Cenários Lula IV (Estudo 08)",
-          "descricao": "Compare Agenda Pessôa (L1), Congresso Travado (L2) e Equipe Plural (L3) até 2036 sob as duas escolas.",
+          "titulo": "Simulador v6.2 — Equipe Trabuco 2027",
+          "descricao": "Compare no bolso do cidadão: linha Liberal-Ortodoxa (L1), Desenvolvimentista (5) e Equipe Plural (L3) até 2036.",
           "href": "../economia/index.html?tab=tab-simulador",
-          "cta": "Abrir Simulador v6.1"
-        },
-        {
-          "pilar": "Economia",
-          "titulo": "Estudo 07 — Banco Central (1989–2026)",
-          "descricao": "Veja como a coordenação entre política fiscal e Banco Central afeta a queda da Selic e do juro real.",
-          "href": "../economia/index.html?tab=tab-bc",
-          "cta": "Ver Banco Central"
+          "cta": "Testar Simulador v6.2"
         },
         {
           "pilar": "Congresso",
           "titulo": "Votações Fiscais & Tributárias",
-          "descricao": "Acompanhe como deputados e senadores votam nos projetos que definem a produtividade e as contas públicas.",
+          "descricao": "Confira como deputados e senadores votam nos projetos que podem destravar a economia ou gerar o risco L2.",
           "href": "../congresso/index.html",
-          "cta": "Abrir Congresso"
+          "cta": "Ver Votos no Congresso"
+        },
+        {
+          "pilar": "Emendas",
+          "titulo": "Radar de Emendas na Sua Cidade",
+          "descricao": "Veja quanto chegou em obras e serviços no seu município e onde há lacunas de transparência.",
+          "href": "../emendas/index.html",
+          "cta": "Consultar Minha Cidade"
         }
       ],
       "roteiro_reels": {
-        "duracao_alvo_seg": 40,
+        "duracao_alvo_seg": 44,
         "voz": "pt-BR-ThalitaMultilingualNeural",
         "cenas": [
           {
             "id": "gancho",
             "visual": "capa",
-            "titulo_tela": "Pessôa + Laura na Fazenda?",
-            "texto_tela": "Simulamos 10 anos da nova equipe econômica (2027–2036) nas duas escolas da economia — sem torcida.",
-            "narracao": "Samuel Pessôa e Laura Carvalho na mesma equipe da Fazenda. O que esperar de verdade nos próximos dez anos?"
+            "titulo_tela": "Equipe do Trabuco: o que muda na sua vida?",
+            "texto_tela": "Liberais e desenvolvimentistas na mesma Fazenda em 2027. Como isso afeta seu salário, suas parcelas e o supermercado?",
+            "narracao": "Luiz Carlos Trabuco montou uma Fazenda com visões opostas: Samuel Pessôa e Felipe Salto de um lado, Laura Carvalho do outro. Mas na prática, o que muda na sua vida?"
           },
           {
             "id": "grafico",
             "visual": "grafico",
-            "titulo_tela": "Dívida em 2036: 4 cenários",
-            "texto_tela": "Inércia explode para 139%–187%. Agenda completa (L1) derruba para 84%–93%. Equipe Plural (L3): 95%–97%.",
-            "narracao": "No Estudo oito do Movimento Brasil Conhece, rodamos mil simulações. Se nada mudar, a dívida explode. Com a agenda completa, ela cai para menos de noventa e cinco por cento do PIB."
+            "titulo_tela": "Renda dos 40% mais pobres em 2036",
+            "texto_tela": "Linha Liberal divide escolas (+8,7% vs. -3,1%). Equipe Plural cresce nos 2 lados (+4,9% a +10%). Congresso travado derruba a renda (-7,2%).",
+            "narracao": "Simulamos dez anos nas duas escolas da economia. Se vencer só o corte liberal sem obras, os ortodoxos veem juro caindo e renda subindo quase nove por cento, mas os heterodoxos alertam para queda de três por cento na renda dos mais pobres."
           },
           {
             "id": "exemplo",
             "visual": "exemplo",
-            "titulo_tela": "A descoberta dos 3 pilares",
-            "texto_tela": "Só corte fiscal derruba dívida, mas NÃO puxa renda. Reforma Tributária e menor spread são o motor do PIB.",
-            "narracao": "A maior descoberta: cortar gastos sozinho segura a dívida, mas não faz a renda subir. Quem puxa o crescimento são a Reforma Tributária e a queda do spread bancário. Já o pior cenário é travar as reformas no Congresso."
+            "titulo_tela": "Liberal × Desenvolvimentista × Plural",
+            "texto_tela": "Desenvolvimentismo puro acelera obras, mas risco fiscal pode pressionar juros e inflação. Convergência (L3) une corte de privilégios + obras + menos spread.",
+            "narracao": "Já no modelo desenvolvimentista puro, obras e empregos aceleram, mas sem âncora fiscal os juros e a inflação podem encarecer o mercado. O único ponto em que os dois lados concordam é na convergência: cortar privilégios tributários, simplificar impostos e investir em obras."
           },
           {
             "id": "acao",
             "visual": "fluxo",
-            "titulo_tela": "Simule você mesmo até 2036",
-            "texto_tela": "Teste os 3 cenários novos da Equipe Lula IV no Simulador gratuito do Portal MBC.",
-            "narracao": "Você pode testar os três cenários novos de graça no Simulador do Portal Brasil Conhece, comparando a visão ortodoxa e a heterodoxa lado a lado."
+            "titulo_tela": "O maior inimigo do seu bolso",
+            "texto_tela": "Se o Congresso travar reformas (L2), sobra só corte em serviços públicos e queda de renda. Teste no Simulador gratuito do MBC!",
+            "narracao": "E atenção: o pior cenário para o povo acontece se o Congresso travar as reformas e cortar só serviços públicos. Você pode simular tudo isso de graça no Portal Brasil Conhece."
           },
           {
             "id": "cta",
             "visual": "cta",
             "titulo_tela": "brasilconhece.com.br",
-            "texto_tela": "Leia o Estudo 08 completo e teste o Simulador v6.1 · Siga @brasilconhece",
-            "narracao": "Leia o artigo completo e faça sua própria simulação em brasil conhece ponto com ponto br."
+            "texto_tela": "Teste os cenários da Equipe Trabuco no Simulador v6.2 · Siga @brasilconhece",
+            "narracao": "Leia o artigo completo e teste o simulador em brasil conhece ponto com ponto br. Siga o Movimento Brasil Conhece."
           }
         ]
       },
-      "pergunta_reflexao": "Entre estabilizar a dívida com mais margem de segurança (L1) ou buscar mais crescimento com obras financiadas por corte de privilégios (L3), qual entrega você considera mais decisiva acompanhar em 2027?",
-      "resumo_whatsapp": "📊 *Estudo 08 MBC — Nova Equipe Econômica (2027–2036)*\n\nSamuel Pessôa e Laura Carvalho juntos na Fazenda: simulamos 10 anos nas duas escolas econômicas (1.000 sorteios Monte Carlo)!\n\n✅ L1 (Agenda Pessôa): PIB +7,6% a +10,3% e dívida cai p/ 83,8%–93,2%\n🚀 L3 (Equipe Plural): maior PIB (+9,2% a +10,9%) e maior renda na base (+7,7% a +10%)\n⚠️ L2 (Travada no Congresso): pior armadilha (-1,5% a -2,2% PIB)\n\nLeia completo + gráfico + vídeo e teste no Simulador em brasilconhece.com.br"
+      "pergunta_reflexao": "Pensando no dia a dia da sua família em 2027, o que pesa mais primeiro: derrubar juros e inflação com mais rigidez fiscal, ou acelerar obras e serviços públicos mesmo com mais debate sobre a dívida?",
+      "resumo_whatsapp": "💡 *Equipe do Trabuco em 2027: o que muda na sua vida?*\n\nSimulamos 10 anos (Estudo 08 v6.2) sob as duas visões da economia para traduzir em português claro o impacto no seu bolso:\n\n🔸 *Linha Liberal-Ortodoxa (L1):* divide escolas — Ortodoxos veem juro caindo a 2,3% e renda dos 40% em +8,7%; Heterodoxos alertam para estagnação e queda de -3,1% na renda.\n🔹 *Linha Desenvolvimentista:* obras e serviços sobem (+8,2% PIB no SFC), mas sem âncora fiscal juros (12,3%) e inflação (5,4%) podem pressionar o mercado.\n✅ *Convergência da Equipe Plural (L3):* única rota positiva nas 2 escolas (+6,3% a +10,9% PIB e +4,9% a +10% na renda).\n⚠️ *Pior risco (L2):* reformas travadas no Congresso derrubam a renda (-5,3% a -7,2%).\n\nLeia completo, assista ao vídeo e simule você mesmo em brasilconhece.com.br"
     }
   ]
 }

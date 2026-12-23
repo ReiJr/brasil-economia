@@ -4,7 +4,9 @@ Aplicação web estática, aberta e 100% autocontida (zero CDNs, zero backend, z
 
 ---
 
-## Novidades da v6.1 (Estudo 08 — Nova Equipe Econômica Lula IV · 23/12/2026)
+## Novidades da v6.1 / v6.2 (Estudo 08 — Nova Equipe Econômica Lula IV · Simetria Teórica `SFC` vs. `NK`)
+
+- **Correção de simetria teórica no fechamento Heterodoxo (`SFC`, `v6.2`):** incorpora a **Lei de Kaldor-Verdoorn** (reformas puras de oferta sob austeridade severa sem obras públicas realizam menos PTF), o **Resíduo Brasil nos juros** (consistente com o Estudo 05) e o custo real/distributivo da compressão de serviços/vinculações sem obras — tornando a **Agenda Samuel Pessôa (`L1`)** o espelho simétrico exato do **Impulso Desenvolvimentista** (Ortodoxa otimista vs. Heterodoxa cética), enquanto o **Pacto Híbrido (6)** preserva convergência sustentável plena nas duas escolas.
 
 - **3 novos cenários na Aba 2 (total de 9 planos prontos — 6 clássicos + 3 Lula IV):**
   - `7. Agenda Liberal-Ortodoxa (Estilo Samuel Pessôa)` (`L1`: entrega fiscal plena, `GND 4 = 0,60%`, `PTF = +0,70 p.p.`, `spread = -4,5 p.p.`);

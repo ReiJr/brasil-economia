@@ -70,8 +70,18 @@ assert(
   "Componentes v6 da Aba 2 presentes (Lente Visível, Banner de Perfil, Veredito Acima da Dobra e Gráfico Largo com 4 Abas)"
 );
 assert(
-  htmlIds.has("sim-lula4-xray") && htmlIds.has("chart-e08-pilares") && htmlIds.has("e08-horizons-grid") && htmlIds.has("e08-mc-table-body"),
-  "Componentes v6.1 do Estudo 08 presentes (Raio-X Equipe Lula IV, Decomposição 3 Pilares, Horizontes e Monte Carlo)"
+  htmlIds.has("sim-lula4-xray") &&
+    htmlIds.has("chart-e08-pilares") &&
+    htmlIds.has("e08-horizons-grid") &&
+    htmlIds.has("e08-mc-table-body") &&
+    htmlIds.has("btn-jump-e08") &&
+    htmlIds.has("sim-subnav") &&
+    htmlIds.has("sim-page-simular") &&
+    htmlIds.has("sim-page-equipe") &&
+    htmlIds.has("sim-page-debate") &&
+    html.includes("lula4-citizen-grid") &&
+    html.includes("lula4-bignums"),
+  "Componentes v6.2/UX do Estudo 08 presentes (3 sub-páginas, Big Numbers, Tradução Cidadã, Pilares, Horizontes e Monte Carlo)"
 );
 
 // 8. Testes unitários do motor matemático (9 presets — 6 clássicos + 3 Equipe Lula IV)
@@ -79,7 +89,7 @@ const engine = require(appPath);
 assert(engine.PRESETS.length === 9, `PRESETS contém exatamente ${engine.PRESETS.length} cenários (6 clássicos + 3 Lula IV)`);
 const baseData = D.baseline_simulador;
 const presetsMap = {};
-console.log("\n--- Verificação dos 9 Presets (v6.1 · 2036) ---");
+console.log("\n--- Verificação dos 9 Presets (v6.2 · 2036) ---");
 for (const pr of engine.PRESETS) {
   const res = engine.simulateScenario(pr.inputs, null, baseData);
   presetsMap[pr.id] = res;
@@ -102,9 +112,9 @@ assert(!rPacto.SFC.asfixiaReal && !rPacto.NK.asfixiaReal && rPacto.SFC.dPIB_vs_b
 const rL1 = presetsMap.lula4_ortodoxa;
 const rL2 = presetsMap.lula4_travada;
 const rL3 = presetsMap.lula4_plural;
-assert(rL1 && !rL1.SFC.asfixiaReal && !rL1.NK.asfixiaReal && rL1.SFC.anoDesligouGatilho === 2033 && rL1.NK.anoDesligouGatilho === 2031 && rL1.SFC.dPIB_vs_base_pct > 7 && rL1.NK.dPIB_vs_base_pct > 10, "Preset 7 (L1 Agenda Samuel Pessôa): desliga gatilho (2033/2031), PIB +7,6%/+10,3% e sem asfixia final");
-assert(rL2 && rL2.SFC.asfixiaReal && rL2.NK.asfixiaReal && rL2.SFC.dPIB_vs_base_pct < -2 && rL2.NK.dPIB_vs_base_pct < -1, "Preset 8 (L2 Ortodoxa Travada): perda de PIB e asfixiaReal === true em ambas as escolas");
-assert(rL3 && rL3.SFC.dPIB_vs_base_pct > 9 && rL3.NK.dPIB_vs_base_pct > 10.5 && rL3.SFC.dRenda40_vs_base_pct > 7.5 && rL3.NK.dRenda40_vs_base_pct > 9.5, "Preset 9 (L3 Equipe Plural Lula IV): maior ganho de PIB (+9,2%/+10,9%) e Renda 40% (+7,7%/+10,0%)");
+assert(rL1 && !rL1.NK.asfixiaReal && rL1.NK.anoDesligouGatilho === 2031 && rL1.NK.dPIB_vs_base_pct > 10 && rL1.SFC.dPIB_vs_base_pct < 1.5 && rL1.SFC.dRenda40_vs_base_pct < -2.0 && rL1.SFC.asfixiaReal, "Preset 7 (L1 Agenda Samuel Pessôa): divergência simétrica — NK vê sucesso (+10,3% PIB, OFF 2031) e SFC alerta (+0,5% PIB, -3,1% Renda 40%, custeio comprimido)");
+assert(rL2 && rL2.SFC.asfixiaReal && rL2.NK.asfixiaReal && rL2.SFC.dPIB_vs_base_pct < -3 && rL2.NK.dPIB_vs_base_pct < -1, "Preset 8 (L2 Ortodoxa Travada): perda de PIB e asfixiaReal === true em ambas as escolas");
+assert(rL3 && rL3.SFC.dPIB_vs_base_pct > 6 && rL3.NK.dPIB_vs_base_pct > 10.5 && rL3.SFC.dRenda40_vs_base_pct > 4.5 && rL3.NK.dRenda40_vs_base_pct > 9.5, "Preset 9 (L3 Equipe Plural Lula IV): ganho positivo de PIB (+6,3%/+10,9%) e Renda 40% (+4,9%/+10,0%) em ambas as escolas");
 
 if (failures > 0) {
   console.error(`\nTotal de falhas: ${failures}`);

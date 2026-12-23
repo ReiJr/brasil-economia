@@ -96,36 +96,42 @@
       id: "lula4_ortodoxa",
       grupo: "lula4",
       nome: "7. Agenda Liberal-Ortodoxa (Estilo Samuel Pessôa)",
-      desc: "Entrega fiscal plena + Reforma Tributária/PTF (+0,70 p.p.) + queda de spread (-4,5 p.p.), mantendo obras em 0,60% (PPPs).",
+      impactoChip: "Divisão forte · NK +10,3% | SFC +0,5%",
+      impactoBadge: "badge-amber",
+      desc: "Austeridade fiscal plena (além da EC 143: renúncias + obrigatórias) + PTF (+0,70) + Spread (-4,5) com obras em 0,60% — forte divergência NK vs. SFC.",
       corrente: "Lula IV · Liberal-Ortodoxa (SPE)",
       correnteBadge: "badge-amber",
-      naPratica: "Entrega 100% do ajuste de renúncias e revisão de obrigatórias, mantém GND 4 enxuto em 0,60% PIB (delegando infraestrutura a concessões/PPPs), acelera produtividade (+0,70 p.p./ano com CBS/abertura) e reduz spread em -4,5 p.p. com câmbio livre.",
-      aposta: "Derruba a dívida e o juro neutro r* rapidamente (desligando o gatilho da EC 143 em 2031–2033) para que produtividade e crédito barato puxem o PIB e a renda sem depender de expansão fiscal.",
-      risco: "Na visão Heterodoxa (SFC), gera leve freada inicial em 2027–2028 (-0,07% PIB em 2027) e depende integralmente de aprovar reformas microeconômicas e de crédito no Congresso.",
+      naPratica: "Entrega 100% do ajuste fiscal (corte de renúncias, revisão de vinculações obrigatórias e estado enxuto com GND 4 em 0,60% PIB via PPPs), somado a reformas de oferta/PTF (+0,70 p.p./ano) e queda de spread (-4,5 p.p.) com câmbio livre.",
+      aposta: "Na visão Ortodoxa (NK), derruba a dívida (83,8%) e o juro real (2,3%) rapidamente, desligando o gatilho em 2031 para que produtividade e setor privado puxem PIB (+10,3%) e renda (+8,7%).",
+      risco: "Na visão Heterodoxa (SFC — Kaldor-Verdoorn), austeridade severa sem obras públicas freia a demanda, reduz o retorno real das reformas de oferta (PIB +0,5%), mantém o custeio comprimido (0,35%) e reduz a renda dos 40% mais pobres (-3,1%).",
       inputs: { aperto: 100, gnd4: 0.60, ptf: 0.70, spread: -4.5, cambio: 0 },
     },
     {
       id: "lula4_travada",
       grupo: "lula4",
       nome: "8. Ortodoxa Travada no Congresso (Só Aperto)",
+      impactoChip: "Alerta comum · PIB -3,6% a -1,5%",
+      impactoBadge: "badge-coral",
       desc: "Teste de estresse: Congresso barra PTF e parte das renúncias; sobra aperto de 65%, obras em 0,48% e asfixia de serviços.",
       corrente: "Lula IV · Teste de Estresse",
       correnteBadge: "badge-coral",
       naPratica: "Simula o risco político da agenda ortodoxa: lobbies barram o corte pleno de renúncias e travam reformas microeconômicas (PTF = +0,10 p.p.; spread = -1,0 p.p.), deixando aperto fiscal parcial (65%) e obras comprimidas em 0,48% PIB.",
       aposta: "Nenhuma escola defende este cenário — serve como alerta quantitativo do que ocorre quando só a tesoura fiscal passa, sem produtividade nem barateamento do crédito.",
-      risco: "Em 100% dos 1.000 sorteios Monte Carlo, o país perde PIB (-1,5% a -2,2%) e renda dos 40% (-5,3% a -6,0%), asfixia o custeio em 0,33% PIB e não consegue estabilizar a dívida.",
+      risco: "Em 100% dos 1.000 sorteios Monte Carlo, o país perde PIB (-1,5% a -3,6%) e renda dos 40% (-5,3% a -7,2%), asfixia o custeio em 0,33% PIB e não consegue estabilizar a dívida (132,5% a 159,1%).",
       inputs: { aperto: 65, gnd4: 0.48, ptf: 0.10, spread: -1.0, cambio: 0 },
     },
     {
       id: "lula4_plural",
       grupo: "lula4",
       nome: "9. Equipe Plural Lula IV (Convergência)",
+      impactoChip: "Ambas positivas · PIB +6,3% a +10,9%",
+      impactoBadge: "badge-emerald",
       desc: "Trabuco + Salto + Santoro + Pessôa + Laura Carvalho: fiscal (95%) + PTF (+0,65) + Obras/Verde (1,05%) + Spread (-5,5 p.p.).",
       corrente: "Lula IV · Equipe Plural (23/12/2026)",
       correnteBadge: "badge-indigo",
       naPratica: "Representa a síntese da equipe confirmada em 23/12/2026: disciplina fiscal (95%) e reforma tributária/PTF (+0,65 p.p.) somadas à agenda de obras estruturantes/transição verde (GND 4 = 1,05% PIB), queda forte de spread (-5,5 p.p.) e leve competitividade cambial (+2%).",
-      aposta: "Evita a freada inicial de 2027 (já positivo desde o Ano 1) e entrega o maior ganho de PIB (+9,2% a +10,9%) e renda dos 40% mais pobres (+7,7% a +10,0%) sob ambas as escolas.",
-      risco: "Deixa a DBGG 4 a 11 p.p. acima do cenário L1 puro (94,5%–97,1% em 2036): exige financiar o salto de obras 100% com corte de renúncias ou PPPs para evitar que o gatilho da EC 143 continue ligado no cenário SFC.",
+      aposta: "Tira as duas escolas do choque frontal: cresce já em 2027 e entrega ganho robusto de PIB (+6,3% SFC a +10,9% NK) e renda dos 40% mais pobres (+4,9% a +10,0%), vencendo a inércia em 100% dos sorteios Monte Carlo.",
+      risco: "Trade-off transparente: na lente NK, as obras extras elevam a DBGG em +10,8 p.p. frente a L1 (94,5% vs. 83,8%), e na lente SFC (100,9%) o gatilho da EC 143 segue ligado — exigindo financiar obras com 100% de corte de renúncias e PPPs.",
       inputs: { aperto: 95, gnd4: 1.05, ptf: 0.65, spread: -5.5, cambio: 2 },
     },
   ];
@@ -133,7 +139,7 @@
   const SCHOOL_DEFAULTS = {
     SFC: {
       phi_d: 0.03, lambda_infra: 0.14, k_mult: 1.45, phi_prim: 0.05, phi_pi: 0.45,
-      kappa_pi: 0.13, eta_y_r: 0.16, eta_r_fbkf: 0.18, crowding_in: 0.45, histerese: 0.14,
+      kappa_pi: 0.13, eta_y_r: 0.16, eta_r_fbkf: 0.18, crowding_in: 0.45, histerese: 0.16,
       el_fx_ind: 0.13, el_fx_y: 0.07, el_fx_pi: 0.05, r_star_base: 5.4, cred_max: 0.45,
     },
     NK: {
@@ -578,10 +584,15 @@
       const dd_from_26 = clamp(d - b.dbgg0, -20.0, 40.0);
       const eff_phi_d = schoolKey === "NK" ? p.phi_d * 0.65 : p.phi_d;
       const cred_strength = a >= 0.70 ? Math.min(1.0, (a - 0.55) / 0.45) * ramp3 : 0.25 * a * ramp3;
-      const cred_r_cut = (schoolKey === "NK" ? 2.25 : 0.85) * cred_strength;
-      const prim_bonus = (schoolKey === "NK" ? 0.55 : 0.18) * Math.max(0.0, s_t + 0.27);
-      const ptf_bonus = (schoolKey === "NK" ? 0.45 : 0.20) * ptf_target * ramp4;
-      const spread_r_bonus = (schoolKey === "NK" ? 0.14 : 0.06) * (-spread_t);
+      // Lei de Kaldor-Verdoorn no SFC: sob austeridade severa sem obras públicas, reformas puras de oferta realizam menos PTF
+      const ptf_eff_mult = schoolKey === "NK"
+        ? 1.0
+        : clamp(0.42 + 0.70 * (gnd4_t - b.gnd4_0_pct) - 0.12 * a + 0.015 * Math.max(0, cambio_t), 0.30, 1.05);
+      // Resíduo Brasil (Estudo 05): no SFC, austeridade fiscal isolada derruba r* muito menos que no NK
+      const cred_r_cut = (schoolKey === "NK" ? 2.25 : 0.30) * cred_strength;
+      const prim_bonus = (schoolKey === "NK" ? 0.55 : 0.07) * Math.max(0.0, s_t + 0.27);
+      const ptf_bonus = (schoolKey === "NK" ? 0.45 : 0.65 * ptf_eff_mult) * ptf_target * ramp4;
+      const spread_r_bonus = (schoolKey === "NK" ? 0.14 : (0.06 + 0.14 * Math.min(1.0, Math.max(0.0, (gnd4_t - 0.55) / 0.65)))) * (-spread_t);
       const r_star_0 = schoolKey === "NK" ? 6.0 : 5.6;
       const r_star = clamp(
         r_star_0 + eff_phi_d * dd_from_26 - cred_r_cut - prim_bonus - ptf_bonus - spread_r_bonus,
@@ -594,18 +605,21 @@
       r = clamp(0.45 * r + 0.55 * r_target, 1.8, 13.5);
 
       const gnd4_pot = p.lambda_infra * (gnd4_t - b.gnd4_0_pct) * 2.0;
-      const spread_pot = (-spread_t) * 0.042;
-      const asfixia_drag = custeio < 0.49 && a < 0.75 ? 0.24 + (gnd4_t < 0.50 ? 0.10 : 0.0) : custeio < 0.45 ? 0.06 : 0.0;
+      const spread_pot = (-spread_t) * (schoolKey === "NK" ? 0.042 : (0.026 + 0.022 * Math.min(1.0, Math.max(0.0, gnd4_t - 0.55))));
+      const asfixia_drag = schoolKey === "NK"
+        ? (custeio < 0.49 && a < 0.75 ? 0.24 + (gnd4_t < 0.50 ? 0.10 : 0.0) : custeio < 0.45 ? 0.06 : 0.0)
+        : (custeio < 0.49 && a < 0.75 ? 0.28 + (gnd4_t < 0.50 ? 0.12 : 0.0) : custeio < 0.45 ? (gnd4_t < 0.80 ? 0.22 : 0.08) : 0.0);
       const hist_drag = p.histerese * Math.max(0.0, -hiato);
-      const g_pot = clamp(1.95 + ptf_target * ramp5 + gnd4_pot + spread_pot - asfixia_drag - hist_drag, 0.5, 4.6);
+      const g_pot = clamp(1.95 + ptf_target * ptf_eff_mult * ramp5 + gnd4_pot + spread_pot - asfixia_drag - hist_drag, 0.5, 4.6);
 
       const d_gnd4 = gnd4_t - gnd4_prev;
       const d_prim_nao_obra = (s_t - s_prev) + fator_custo_gnd4 * d_gnd4;
-      const impulso_fiscal = p.k_mult * (1.15 * d_gnd4 - 0.62 * d_prim_nao_obra);
+      const auster_level_drag = schoolKey === "SFC" ? 0.18 * Math.max(0.0, s_t - 0.30) * Math.max(0.0, 1.0 - (gnd4_t - 0.55) * 1.4) : 0.0;
+      const impulso_fiscal = p.k_mult * (1.15 * d_gnd4 - 0.62 * d_prim_nao_obra) - auster_level_drag;
 
       const r_gap = r - 6.0;
       const hiato_novo = clamp(
-        0.44 * hiato + impulso_fiscal - p.eta_y_r * r_gap * 0.34 + (-spread_t) * 0.07 + p.el_fx_y * d_cambio,
+        0.44 * hiato + impulso_fiscal - p.eta_y_r * r_gap * 0.34 + (-spread_t) * (schoolKey === "NK" ? 0.07 : 0.05) + p.el_fx_y * d_cambio,
         -5.5,
         5.5
       );
@@ -618,7 +632,7 @@
         : 0.006 * Math.max(0, d - 110.0) + 0.06 * Math.max(0, -s_t);
       const fx_level_pi = (schoolKey === "NK" ? 0.035 : 0.015) * Math.max(0, cambio_t);
       const pi_target = clamp(
-        3.1 + p.kappa_pi * hiato + p.el_fx_pi * d_cambio + fx_level_pi - 0.32 * ptf_target * ramp4 + fiscal_pi,
+        3.1 + p.kappa_pi * hiato + p.el_fx_pi * d_cambio + fx_level_pi - 0.32 * ptf_target * ptf_eff_mult * ramp4 + fiscal_pi,
         2.0,
         9.5
       );
@@ -634,7 +648,7 @@
 
       const fbkf_target = clamp(
         b.fbkf0 + (1.0 + p.crowding_in) * (gnd4_t - b.gnd4_0_pct) - p.eta_r_fbkf * (r - 6.8) * 0.65 +
-          (-spread_t) * 0.18 + 0.35 * ptf_target * ramp4 + (schoolKey === "SFC" ? 0.04 : -0.02) * cambio_t,
+          (-spread_t) * 0.18 + 0.35 * ptf_target * ptf_eff_mult * ramp4 + (schoolKey === "SFC" ? 0.04 : -0.02) * cambio_t,
         12.5,
         24.5
       );
@@ -642,13 +656,15 @@
 
       const ind_target = clamp(
         b.ind_va0 + p.el_fx_ind * cambio_t + 0.35 * (gnd4_t - b.gnd4_0_pct) + (-spread_t) * 0.11 +
-          0.65 * ptf_target * ramp4 - 0.12 * Math.max(0, r - 7.5),
+          0.65 * ptf_target * ptf_eff_mult * ramp4 - 0.12 * Math.max(0, r - 7.5),
         10.5,
         19.5
       );
       ind = 0.55 * ind + 0.45 * ind_target;
 
-      const corte_social_efetivo = ec143_ativo && gatilho ? (a < 0.70 ? -0.42 : -0.18) : 0.0;
+      const corte_social_efetivo = ec143_ativo && gatilho
+        ? (a < 0.70 ? -0.42 : (schoolKey === "SFC" && gnd4_t < 0.80 ? -0.38 : -0.18))
+        : (schoolKey === "SFC" && a >= 0.85 && gnd4_t < 0.70 ? -0.14 : 0.0);
       const ganho_social_gnd4 = 0.28 * Math.max(0, gnd4_t - b.gnd4_0_pct);
       const imposto_inflac = -0.28 * Math.max(0, pi - 4.5);
       renda40 = renda40 * (1.0 + (0.90 * g + corte_social_efetivo + ganho_social_gnd4 + imposto_inflac) / 100.0);
@@ -1334,9 +1350,11 @@
   }
 
   const simState = {
-    presetId: "ec143_plena",
-    basePresetId: "ec143_plena",
-    inputs: Object.assign({}, PRESETS[1].inputs),
+    presetId: "lula4_plural",
+    basePresetId: "lula4_plural",
+    presetCat: "lula4",        // "lula4" | "classicos"
+    activePage: "simular",     // "simular" | "equipe" | "debate"
+    inputs: Object.assign({}, PRESETS[8].inputs),
     schoolLens: "ambas",
     chartMetric: "dbgg",       // "dbgg" | "pib" | "renda40" | "juros_ipca"
     activeProfile: null,       // null | "hetero" | "orto" | "hib"
@@ -1344,13 +1362,52 @@
     lastResult: null,
   };
 
+  function switchSimPage(pageId, scrollToNav) {
+    const valid = ["simular", "equipe", "debate"].includes(pageId) ? pageId : "simular";
+    simState.activePage = valid;
+    document.querySelectorAll("#sim-subnav .sim-subnav-btn").forEach((btn) => {
+      const on = btn.dataset.simPage === valid;
+      btn.classList.toggle("active", on);
+      if (on) btn.setAttribute("aria-current", "page");
+      else btn.removeAttribute("aria-current");
+    });
+    document.querySelectorAll("#tab-simulador .sim-subpage").forEach((panel) => {
+      panel.classList.toggle("active", panel.id === `sim-page-${valid}`);
+    });
+    if (scrollToNav) {
+      const nav = document.getElementById("sim-subnav");
+      if (nav) nav.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }
+
+  function setPresetCategory(cat) {
+    const valid = cat === "classicos" ? "classicos" : "lula4";
+    simState.presetCat = valid;
+    document.querySelectorAll("#sim-presets .preset-cat-btn").forEach((btn) => {
+      const on = btn.dataset.presetCat === valid;
+      btn.classList.toggle("active", on);
+      btn.setAttribute("aria-selected", on ? "true" : "false");
+    });
+    document.querySelectorAll("#sim-presets .preset-cat-panel").forEach((p) => {
+      p.classList.toggle("active", p.dataset.presetPanel === valid);
+    });
+  }
+
+  function syncDisclosuresForMode() {
+    const open = !isCitizenMode();
+    document.querySelectorAll("#tab-simulador details.sim-disclosure").forEach((d) => {
+      d.open = open;
+    });
+  }
+
   function openQuizDrawer(open) {
     const drawer = document.getElementById("sim-quiz-drawer");
     const btnOpen = document.getElementById("btn-open-quiz");
-    if (!drawer || !btnOpen) return;
+    const btnReopen = document.getElementById("btn-reopen-quiz");
+    if (!drawer) return;
     drawer.classList.toggle("open", open);
-    btnOpen.setAttribute("aria-expanded", open ? "true" : "false");
-    btnOpen.textContent = open ? "Recolher Teste de Perfil ↑" : "Fazer Teste de Perfil (30s)";
+    if (btnOpen) btnOpen.setAttribute("aria-expanded", open ? "true" : "false");
+    if (btnReopen) btnReopen.textContent = open ? "Fechar Teste de Perfil ↑" : "Abrir Teste de Perfil (30s)";
   }
 
   function updateLensLabelsForMode() {
@@ -1394,12 +1451,14 @@
     simState.presetId = pr.id;
     simState.basePresetId = pr.id;
     simState.inputs = Object.assign({}, pr.inputs);
+    setPresetCategory(pr.grupo === "lula4" ? "lula4" : "classicos");
+    if (simState.activePage !== "simular") switchSimPage("simular", false);
     if (newLens) setSchoolLens(newLens, true);
     syncSlidersFromState();
     updatePresetHighlight();
     runAndRenderSim();
     if (scrollTargetId) {
-      const el = document.getElementById(typeof scrollTargetId === "string" ? scrollTargetId : "sim-lens-bar");
+      const el = document.getElementById(typeof scrollTargetId === "string" ? scrollTargetId : "sim-subnav");
       if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
     }
   }
@@ -1408,40 +1467,53 @@
     const presetWrap = document.getElementById("sim-presets");
     const classicos = PRESETS.filter((pr) => pr.grupo !== "lula4");
     const lula4 = PRESETS.filter((pr) => pr.grupo === "lula4");
-    const renderPresetBtn = (pr) =>
-      `<button type="button" class="preset-btn ${pr.id === simState.presetId ? "active" : ""}" data-preset="${pr.id}"><span class="preset-name">${pr.nome}</span><span class="preset-desc">${pr.desc}</span></button>`;
+    const renderPresetBtn = (pr) => {
+      const isAct = pr.id === simState.presetId;
+      const chipHtml = pr.impactoChip ? `<span class="preset-impact-chip badge ${pr.impactoBadge || "badge-muted"}">${pr.impactoChip}</span>` : "";
+      return `<button type="button" class="preset-btn ${isAct ? "active" : ""}" data-preset="${pr.id}" aria-pressed="${isAct ? "true" : "false"}"><span class="preset-name">${pr.nome}</span>${chipHtml}<span class="preset-desc">${pr.desc}</span></button>`;
+    };
 
     presetWrap.innerHTML = `
-      <div class="preset-grid">${classicos.map(renderPresetBtn).join("")}</div>
-      <div class="preset-group-head">
-        <span class="preset-group-title">
-          Especial 2027 · Nova Equipe Econômica (Lula IV — 23/12/2026)
-          <span class="badge badge-indigo">Estudo 08 · Novo</span>
-        </span>
-        <span class="preset-group-sub">Trabuco · Santoro · Salto · Samuel Pessôa · Laura Carvalho · Barreirinhas</span>
+      <div class="preset-tabs-bar">
+        <div class="preset-cat-pills" role="tablist" aria-label="Categoria de cenários">
+          <button type="button" class="preset-cat-btn active" data-preset-cat="lula4" role="tab" aria-selected="true">Equipe Trabuco 2027 (3)</button>
+          <button type="button" class="preset-cat-btn" data-preset-cat="classicos" role="tab" aria-selected="false">Cenários Clássicos (6)</button>
+        </div>
+        <span class="preset-group-sub">Clique em um plano para atualizar os 4 Big Numbers e o gráfico abaixo</span>
       </div>
-      <div class="preset-grid preset-grid-lula4">${lula4.map(renderPresetBtn).join("")}</div>
+      <div class="preset-grid preset-grid-lula4 preset-cat-panel active" data-preset-panel="lula4">${lula4.map(renderPresetBtn).join("")}</div>
+      <div class="preset-grid preset-cat-panel" data-preset-panel="classicos">${classicos.map(renderPresetBtn).join("")}</div>
     `;
+
+    presetWrap.querySelectorAll(".preset-cat-btn").forEach((btn) => {
+      btn.addEventListener("click", () => setPresetCategory(btn.dataset.presetCat));
+    });
 
     presetWrap.querySelectorAll(".preset-btn").forEach((btn) => {
       btn.addEventListener("click", () => applySimPreset(btn.dataset.preset, false));
     });
 
-    document.getElementById("btn-open-quiz").addEventListener("click", () => {
+    document.querySelectorAll("#sim-subnav .sim-subnav-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const target = btn.dataset.simPage;
+        switchSimPage(target, false);
+        if (target === "debate") openQuizDrawer(true);
+      });
+    });
+
+    document.querySelectorAll("[data-goto-sim-page]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const target = btn.dataset.gotoSimPage;
+        switchSimPage(target, true);
+      });
+    });
+
+    document.getElementById("btn-quiz-close").addEventListener("click", () => openQuizDrawer(false));
+    document.getElementById("btn-reopen-quiz").addEventListener("click", () => {
       const drawer = document.getElementById("sim-quiz-drawer");
       const willOpen = !drawer.classList.contains("open");
       openQuizDrawer(willOpen);
       if (willOpen) drawer.scrollIntoView({ behavior: "smooth", block: "nearest" });
-    });
-    document.getElementById("btn-quiz-close").addEventListener("click", () => openQuizDrawer(false));
-    document.getElementById("btn-jump-presets").addEventListener("click", () => {
-      presetWrap.scrollIntoView({ behavior: "smooth", block: "center" });
-      presetWrap.classList.add("preset-pulse");
-      setTimeout(() => presetWrap.classList.remove("preset-pulse"), 900);
-    });
-    document.getElementById("btn-reopen-quiz").addEventListener("click", () => {
-      openQuizDrawer(true);
-      document.getElementById("sim-quiz-drawer").scrollIntoView({ behavior: "smooth", block: "start" });
     });
 
     document.querySelectorAll("#sim-lens-switch .lens-btn").forEach((btn) => {
@@ -1477,7 +1549,7 @@
       simState.activeProfile = null;
       resetDeepParams();
       setSchoolLens("ambas", true);
-      applySimPreset("ec143_plena", false);
+      applySimPreset("lula4_plural", false);
     });
 
     document.getElementById("sel-escola").addEventListener("change", (e) => {
@@ -1518,9 +1590,36 @@
     initSimQuiz();
     initEstudo08LulaIV();
     updateLensLabelsForMode();
+    syncDisclosuresForMode();
     syncSlidersFromState();
     updateDeepParamLabels();
     runAndRenderSim();
+  }
+
+  function formatTeamPt(str) {
+    if (!str) return "";
+    const reps = [
+      ["Secretario-Executivo", "Secretário-Executivo"],
+      ["Secretario de Politica Economica", "Secretário de Política Econômica"],
+      ["Secretaria de Reformas Economicas", "Secretária de Reformas Econômicas"],
+      ["Secretario do Tesouro Nacional", "Secretário do Tesouro Nacional"],
+      ["Samuel Pessoa", "Samuel Pessôa"],
+      ["Coordenacao macroeconomica", "Coordenação macroeconômica"],
+      ["Gestao fiscal operacional", "Gestão fiscal operacional"],
+      ["concessoes", "concessões"],
+      ["Gestao da divida publica", "Gestão da dívida pública"],
+      ["transparencia", "transparência"],
+      ["Ancora fiscal", "Âncora fiscal"],
+      ["subsidios/renuncias", "subsídios/renúncias"],
+      ["revisao de obrigatorias", "revisão de obrigatórias"],
+      ["transicao verde", "transição verde"],
+      ["protecao da renda", "proteção da renda"],
+      ["Implementacao operacional", "Implementação operacional"],
+      ["Tributaria", "Tributária"],
+    ];
+    let out = String(str);
+    for (const [a, b] of reps) out = out.replace(a, b);
+    return out;
   }
 
   // ========================================================================
@@ -1538,18 +1637,18 @@
         .map(
           (m) => `
           <div class="lula4-member">
-            <span class="lula4-member-role">${m.cargo}</span>
-            <span class="lula4-member-name">${m.nome}</span>
-            <span class="lula4-member-focus">${m.foco}</span>
+            <span class="lula4-member-role">${formatTeamPt(m.cargo)}</span>
+            <span class="lula4-member-name">${formatTeamPt(m.nome)}</span>
+            <span class="lula4-member-focus">${formatTeamPt(m.foco)}</span>
           </div>`
         )
         .join("");
     }
 
     const btnL1 = document.getElementById("btn-e08-load-l1");
-    if (btnL1) btnL1.addEventListener("click", () => applySimPreset("lula4_ortodoxa", "sim-action-guide"));
+    if (btnL1) btnL1.addEventListener("click", () => applySimPreset("lula4_ortodoxa", "sim-subnav"));
     const btnL3 = document.getElementById("btn-e08-load-l3");
-    if (btnL3) btnL3.addEventListener("click", () => applySimPreset("lula4_plural", "sim-action-guide"));
+    if (btnL3) btnL3.addEventListener("click", () => applySimPreset("lula4_plural", "sim-subnav"));
 
     document.querySelectorAll("#e08-pilar-metric .pill-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -1592,19 +1691,19 @@
         field: "contrib_marg_PIB_pp",
         ySuffix: " p.p.",
         takeaway:
-          "<strong>Em uma frase:</strong> Só o ajuste fiscal derruba a dívida, mas deixa o PIB de lado (-0,9% SFC / +0,9% NK). Quem realmente faz a economia crescer na agenda Samuel Pessôa é a <strong>Produtividade/Reforma Tributária (+5,5 a +6,3 p.p.)</strong> e a <strong>queda do Spread (+3,0 p.p.)</strong>.",
+          "<strong>Em uma frase:</strong> Na visão Ortodoxa (NK), PTF (+6,3 p.p.) e Spread (+3,1 p.p.) levam a agenda Samuel Pessôa a <strong>+10,3% de PIB</strong>. Já na visão Heterodoxa (SFC — Kaldor-Verdoorn), austeridade sem obras derruba o retorno da oferta e o PIB empata (+0,5%), só destravando com as obras da Equipe Plural (<strong>+5,9 p.p. extras</strong>).",
       },
       renda40: {
         field: "contrib_marg_Renda40_pp",
         ySuffix: " p.p.",
         takeaway:
-          "<strong>Em uma frase:</strong> Apenas o corte fiscal (Pilar 1) reduz a renda dos 40% mais pobres em ambas as escolas (-2,5% SFC / -0,8% NK). O ganho na base nasce da <strong>PTF (+4,9 a +6,5 p.p.)</strong>, do <strong>crédito barato (+2,9 a +3,4 p.p.)</strong> e do extra de obras da Equipe Plural (+1,4 a +1,8 p.p.).",
+          "<strong>Em uma frase:</strong> Na visão Ortodoxa (NK), PTF e crédito elevam a renda dos 40% mais pobres em <strong>+8,7%</strong>. Na visão Heterodoxa (SFC), o aperto fiscal sem obras corta a renda da base (-3,1% mesmo no pacote completo) — que só vira positiva (+4,9%) com o eixo social/obras da Equipe Plural (+8,1 p.p.).",
       },
       dbgg: {
         field: "contrib_marg_DBGG_pp",
         ySuffix: " p.p.",
         takeaway:
-          "<strong>Em uma frase:</strong> O Pilar 1 (Fiscal) faz o trabalho pesado na dívida (<strong>-29,7 p.p. SFC / -76,2 p.p. NK</strong>). Os Pilares 2 e 3 dão o empurrão final que desliga o gatilho da EC 143, enquanto as obras extras de L3 adicionam +3,8 a +10,8 p.p. na DBGG se não 100% compensadas.",
+          "<strong>Em uma frase:</strong> Na visão Ortodoxa (NK), o ajuste fiscal + reformas derrubam a dívida a <strong>83,8%</strong> (-103,7 p.p. vs. Inércia), e as obras extras de L3 adicionam +10,8 p.p. Na visão Heterodoxa (SFC), o extra de obras de L3 faz o PIB crescer mais rápido e <strong>ajuda a baixar a dívida em -9,2 p.p.</strong> (110,1% → 100,9%).",
       },
     };
     const cfg = cfgMap[e08PilarMetric] || cfgMap.pib;
@@ -1649,7 +1748,7 @@
         badgeTxt: "L1 · Agenda Liberal-Ortodoxa",
         title: "Agenda Pura Estilo Samuel Pessôa",
         desc: "Fiscal pleno (100%) + PTF/Tributária (+0,70) + Spread (-4,5 p.p.) + Obras 0,60% (PPPs).",
-        foot: "Desliga gatilho em 2031 (NK) / 2033 (SFC)",
+        foot: "Divisão forte: NK OFF 2031 (+10,3%) vs. SFC (+0,5%, -3,1% base)",
       },
       {
         cid: "L2_Ortodoxa_Travada",
@@ -1669,7 +1768,7 @@
         badgeTxt: "L3 · Equipe Anunciada 23/12",
         title: "Equipe Plural Lula IV (Convergência)",
         desc: "Fiscal (95%) + PTF (+0,65) + Obras/Verde (1,05%) + Spread (-5,5 p.p.) + Câmbio (+2%).",
-        foot: "Positivo já em 2027 · Maior PIB e Renda 40%",
+        foot: "Ambas positivas (+6,3% a +10,9% PIB) · NK OFF 2033",
       },
     ];
 
@@ -1724,7 +1823,7 @@
       .join("");
 
     wrap.querySelectorAll("[data-e08-preset]").forEach((btn) => {
-      btn.addEventListener("click", () => applySimPreset(btn.dataset.e08Preset, "sim-action-guide"));
+      btn.addEventListener("click", () => applySimPreset(btn.dataset.e08Preset, "sim-subnav"));
     });
   }
 
@@ -1768,7 +1867,11 @@
   }
 
   function updatePresetHighlight() {
-    document.querySelectorAll("#sim-presets .preset-btn").forEach((b) => b.classList.toggle("active", b.dataset.preset === simState.presetId));
+    document.querySelectorAll("#sim-presets .preset-btn").forEach((b) => {
+      const on = b.dataset.preset === simState.presetId;
+      b.classList.toggle("active", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+    });
   }
 
   function syncSlidersFromState() {
@@ -1937,23 +2040,63 @@
     let verdict = "";
     let nextTip = "";
 
+    const nkMuchBetter = (nk.dPIB_vs_base_pct - sfc.dPIB_vs_base_pct) >= 3.5 && nk.dPIB_vs_base_pct >= 5.0 && (sfc.dPIB_vs_base_pct < 2.5 || sfc.dRenda40_vs_base_pct < 0);
+    const sfcMuchBetter = !sfc.asfixiaReal && (nk.final.dbgg - sfc.final.dbgg >= 24 || (sfc.dPIB_vs_base_pct - nk.dPIB_vs_base_pct) >= 2.8);
+    const bothGrowWithTriggerAlert = asfixiaReal && inp.aperto >= 75 && sfc.dPIB_vs_base_pct >= 4.0 && nk.dPIB_vs_base_pct >= 4.0 && sfc.dRenda40_vs_base_pct >= 2.0 && nk.dRenda40_vs_base_pct >= 2.0;
+
     if (asfixiaReal && inp.aperto < 75) {
       badgeTxt = "Risco de Asfixia de Serviços";
       badgeCls = "badge-coral";
       toneCls = "tone-danger";
       verdict = `Com o Congresso barrando o corte de renúncias, o gatilho da EC 143 comprime o custeio a ${fmt(custShow, 2)}% PIB sem estabilizar a dívida.`;
       nextTip = `Suba <strong>1. Aperto fiscal (entrega de renúncias)</strong> para <strong>90%–100%</strong> e adicione <strong>3. Produtividade</strong> para substituir o corte linear de serviços por corte de privilégios e crescimento.`;
+    } else if (nkMuchBetter) {
+      if (lens === "NK") {
+        badgeTxt = "Crescimento via Credibilidade (Visão Ortodoxa)";
+        badgeCls = "badge-emerald";
+        toneCls = "tone-ok";
+        verdict = `Na visão ${schoolShort("NK")}, o choque fiscal derruba juros (${fmt(nk.final.r, 1)}%) e dívida (${fmt(nk.final.dbgg, 1)}%), e reformas de produtividade/crédito puxam o PIB (${fmtSigned(nk.dPIB_vs_base_pct, 1, "%")}) e a renda dos 40% (${fmtSigned(nk.dRenda40_vs_base_pct, 1, "%")}). Clique em "Comparar os 2 Lados" para ver a crítica heterodoxa.`;
+      } else if (lens === "SFC") {
+        badgeTxt = "Austeridade Freia Demanda e Renda (Visão Heterodoxa)";
+        badgeCls = "badge-coral";
+        toneCls = "tone-danger";
+        verdict = `Na visão ${schoolShort("SFC")} (Kaldor-Verdoorn), austeridade severa com obras baixas reduz o retorno das reformas de oferta (PIB ${fmtSigned(sfc.dPIB_vs_base_pct, 1, "%")}), mantém juro em ${fmt(sfc.final.r, 1)}%, comprime o custeio (${fmt(sfc.final.custeio, 2)}% PIB) e derruba a renda dos 40% (${fmtSigned(sfc.dRenda40_vs_base_pct, 1, "%")}).`;
+      } else {
+        badgeTxt = "Resultado Dividido Entre Escolas";
+        badgeCls = "badge-indigo";
+        toneCls = "tone-indigo";
+        verdict = `Forte disputa de premissas: a ${schoolShort("NK")} projeta PIB ${fmtSigned(nk.dPIB_vs_base_pct, 1, "%")}, juro de ${fmt(nk.final.r, 1)}% e dívida em ${fmt(nk.final.dbgg, 1)}%, enquanto a ${schoolShort("SFC")} vê freio de demanda (PIB ${fmtSigned(sfc.dPIB_vs_base_pct, 1, "%")}), perda na renda dos 40% (${fmtSigned(sfc.dRenda40_vs_base_pct, 1, "%")}) e custeio comprimido (${fmt(sfc.final.custeio, 2)}%).`;
+      }
+      nextTip = `Para testar convergência entre as duas escolas, combine a disciplina fiscal com <strong>2. Obras Estruturantes (1,05%–1,25% PIB)</strong> e <strong>4. Queda do Spread (-5,5 a -6,0 p.p.)</strong> — veja como a visão Heterodoxa também passa a projetar crescimento forte!`;
+    } else if (bothGrowWithTriggerAlert) {
+      if (lens === "NK" && !nk.asfixiaReal) {
+        badgeTxt = "Crescimento Forte e Gatilho Desligado (Ortodoxa)";
+        badgeCls = "badge-emerald";
+        toneCls = "tone-ok";
+        verdict = `Na visão ${schoolShort("NK")}, o plano entrega PIB ${fmtSigned(nk.dPIB_vs_base_pct, 1, "%")}, renda dos 40% ${fmtSigned(nk.dRenda40_vs_base_pct, 1, "%")} e desliga o gatilho (${nk.anoDesligouGatilho || "2033"}), com dívida em ${fmt(nk.final.dbgg, 1)}% PIB.`;
+      } else if (lens === "SFC") {
+        badgeTxt = "Crescimento Positivo com Trava EC 143 Ativa";
+        badgeCls = "badge-amber";
+        toneCls = "tone-warn";
+        verdict = `Na visão ${schoolShort("SFC")}, as obras e o spread destravam o crescimento (PIB ${fmtSigned(sfc.dPIB_vs_base_pct, 1, "%")}, renda dos 40% ${fmtSigned(sfc.dRenda40_vs_base_pct, 1, "%")}), mas a DBGG (${fmt(sfc.final.dbgg, 1)}%) ainda mantém o gatilho da EC 143 comprimindo o custeio em ${fmt(sfc.final.custeio, 2)}% PIB.`;
+      } else {
+        badgeTxt = "Crescimento nas Duas Escolas (Alerta de Gatilho)";
+        badgeCls = "badge-indigo";
+        toneCls = "tone-indigo";
+        verdict = `As duas escolas projetam crescimento robusto (PIB ${fmtSigned(sfc.dPIB_vs_base_pct, 1, "%")} a ${fmtSigned(nk.dPIB_vs_base_pct, 1, "%")} e renda dos 40% ${fmtSigned(sfc.dRenda40_vs_base_pct, 1, "%")} a ${fmtSigned(nk.dRenda40_vs_base_pct, 1, "%")}). A atenção está no financiamento: a visão Ortodoxa desliga o gatilho (${nk.anoDesligouGatilho || "2033"}), mas a Heterodoxa ainda mantém custeio comprimido (${fmt(sfc.final.custeio, 2)}% PIB).`;
+      }
+      nextTip = `Para desligar o gatilho nas duas escolas sem comprimir serviços, suba <strong>1. Aperto fiscal (corte de renúncias)</strong> para <strong>100%</strong>, <strong>2. Obras</strong> para <strong>1,25%</strong> e <strong>3. Produtividade</strong> para <strong>+0,85 p.p.</strong> (como no Pacto Híbrido).`;
     } else if (asfixiaReal && inp.aperto >= 75) {
       badgeTxt = "Gatilho EC 143 Travado";
       badgeCls = "badge-amber";
       toneCls = "tone-warn";
       verdict = lens === "SFC"
-        ? `Na visão ${schoolShort("SFC")}, o corte fiscal sem ganho forte de produtividade freia a atividade e mantém o custeio comprimido em ${fmt(sfc.final.custeio, 2)}% PIB.`
+        ? `Na visão ${schoolShort("SFC")}, o corte fiscal sem recomposição de obras freia a atividade e mantém o custeio comprimido em ${fmt(sfc.final.custeio, 2)}% PIB.`
         : lens === "NK"
         ? `Na visão ${schoolShort("NK")}, o ajuste fiscal derruba juros (${fmt(nk.final.r, 1)}%), mas sem produtividade o gatilho segue ligado até 2036.`
         : `O corte fiscal sozinho alivia a dívida, mas sem produtividade e queda de spread o gatilho da EC 143 segue ligado até 2036 (custeio em ${fmt(custShow, 2)}% PIB).`;
-      nextTip = `Mantenha a entrega fiscal, mas eleve <strong>3. Produtividade (+0,75 p.p./ano)</strong> e <strong>4. Queda do Spread (-5 p.p.)</strong>: veja a dívida estabilizar e o gatilho desligar antes de 2036.`;
-    } else if (!asfixiaReal && (diffDbgg >= 24 || diffPib >= 2.8)) {
+      nextTip = `Mantenha a entrega fiscal, mas eleve <strong>2. Obras Estruturantes (1,05%–1,25%)</strong>, <strong>3. Produtividade (+0,75 p.p./ano)</strong> e <strong>4. Queda do Spread (-5,5 p.p.)</strong>: veja a dívida estabilizar e o gatilho desligar nas duas escolas.`;
+    } else if (sfcMuchBetter) {
       if (lens === "SFC") {
         badgeTxt = "Expansão Forte na Visão Heterodoxa";
         badgeCls = "badge-teal";
@@ -1978,7 +2121,7 @@
       verdict = lens === "ambas"
         ? `Funciona sob as duas teorias: o PIB cresce forte (+${fmt(avgPib, 1)}%), a renda dos 40% sobe, a dívida estabiliza e a máquina pública se mantém operacional.`
         : `Na visão ${schoolShort(lens)}, PIB sobe ${fmtSigned(activeObj.dPIB_vs_base_pct, 1, "%")} e a dívida recua para ${fmt(activeObj.final.dbgg, 1)}% PIB — e a outra escola também concorda com a trajetória sustentável.`;
-      nextTip = `Plano robusto! Para testar os limites de risco, ative o <strong>Modo Técnico</strong> na barra lateral e ajuste o prêmio de risco fiscal (&phi;<sub>d</sub>) ou o multiplicador (k).`;
+      nextTip = `Plano robusto! Para testar os limites de risco, ative o <strong>Modo Técnico</strong> no topo da página e ajuste o prêmio de risco fiscal (&phi;<sub>d</sub>) ou o multiplicador (k).`;
     } else if (!asfixiaReal && (nk.final.dbgg > 115 || sfc.final.dbgg > 115) && avgPib < 2.0) {
       badgeTxt = "Estagnação com Dívida Crescente";
       badgeCls = "badge-amber";
@@ -2020,8 +2163,11 @@
     const btn = el.querySelector("[data-scroll-conclusion]");
     if (btn) {
       btn.addEventListener("click", () => {
-        const panel = document.getElementById("sim-conclusion-panel");
-        if (panel) panel.scrollIntoView({ behavior: "smooth", block: "center" });
+        const det = document.getElementById("sim-details-bolso");
+        if (det) {
+          det.open = true;
+          det.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
       });
     }
   }
@@ -2036,7 +2182,7 @@
     const lensCardCls = lens === "SFC" ? "lens-sfc" : lens === "NK" ? "lens-nk" : "";
 
     const kpiPib = document.getElementById("kpi-pib");
-    kpiPib.className = `kpi-card ${lensCardCls}`;
+    kpiPib.className = `kpi-card deep-only ${lensCardCls}`;
     kpiPib.innerHTML = `
       <div class="kpi-label"><span>${cit ? "Crescimento do PIB (2036)" : "PIB 2036 vs. Inércia"}</span><span class="badge badge-teal">2026=100</span></div>
       ${
@@ -2049,15 +2195,34 @@
              <div class="kpi-delta">Índice ${fmt(primary.final.Y, 1)} (${schoolShort(lens)} · vs. Inércia)</div>`
       }`;
 
-    const gatObj = lens === "ambas" ? (!nk.final.gatilho || !sfc.final.gatilho) : !primary.final.gatilho;
-    const anoDesl = lens === "NK" ? nk.anoDesligouGatilho : lens === "SFC" ? sfc.anoDesligouGatilho : (nk.anoDesligouGatilho || sfc.anoDesligouGatilho);
-    const gatBadge = !sfc.ec143_ativo
-      ? `<span class="badge badge-muted">${cit ? "Sem trava EC 143" : "Sem EC 143"}</span>`
-      : gatObj
-        ? `<span class="badge badge-emerald">${cit ? "Trava OFF" : "Gatilho OFF"} (${anoDesl})</span>`
+    const nkOff = !nk.final.gatilho;
+    const sfcOff = !sfc.final.gatilho;
+    const bothOff = nkOff && sfcOff;
+    let gatBadge = "";
+    let dbggOkCls = "";
+    if (!sfc.ec143_ativo) {
+      gatBadge = `<span class="badge badge-muted">${cit ? "Sem trava EC 143" : "Sem EC 143"}</span>`;
+    } else if (lens === "ambas") {
+      if (bothOff) {
+        const anosTxt = nk.anoDesligouGatilho === sfc.anoDesligouGatilho ? `${nk.anoDesligouGatilho}` : `${sfc.anoDesligouGatilho}/${nk.anoDesligouGatilho}`;
+        gatBadge = `<span class="badge badge-emerald">${cit ? "Trava OFF" : "Gatilho OFF"} (${anosTxt})</span>`;
+        dbggOkCls = "alert-ok";
+      } else if (nkOff) {
+        gatBadge = `<span class="badge badge-amber">${cit ? "OFF só Ortodoxa" : "OFF só NK"} (${nk.anoDesligouGatilho})</span>`;
+      } else if (sfcOff) {
+        gatBadge = `<span class="badge badge-teal">${cit ? "OFF só Heterodoxa" : "OFF só SFC"} (${sfc.anoDesligouGatilho})</span>`;
+      } else {
+        gatBadge = `<span class="badge badge-coral">${cit ? "Trava ATIVA" : "Gatilho LIGADO"}</span>`;
+      }
+    } else {
+      const primOff = !primary.final.gatilho;
+      gatBadge = primOff
+        ? `<span class="badge badge-emerald">${cit ? "Trava OFF" : "Gatilho OFF"} (${primary.anoDesligouGatilho})</span>`
         : `<span class="badge badge-coral">${cit ? "Trava ATIVA" : "Gatilho LIGADO"}</span>`;
+      if (primOff) dbggOkCls = "alert-ok";
+    }
     const kpiDbgg = document.getElementById("kpi-dbgg");
-    kpiDbgg.className = `kpi-card ${lensCardCls} ${sfc.ec143_ativo && gatObj ? "alert-ok" : ""}`;
+    kpiDbgg.className = `kpi-card ${lensCardCls} ${dbggOkCls}`;
     kpiDbgg.innerHTML = `
       <div class="kpi-label"><span>${cit ? "Dívida Pública (2036)" : "DBGG 2036 (% PIB)"}</span>${gatBadge}</div>
       ${
@@ -2099,7 +2264,7 @@
       }`;
 
     const kpiInd = document.getElementById("kpi-ind-fbkf");
-    kpiInd.className = `kpi-card ${lensCardCls}`;
+    kpiInd.className = `kpi-card deep-only ${lensCardCls}`;
     kpiInd.innerHTML = `
       <div class="kpi-label"><span>${cit ? "Investimento & Indústria" : "FBKF & Indústria (% VA)"}</span><span class="badge badge-muted">2036</span></div>
       ${
@@ -2367,6 +2532,12 @@
     } else if (concordam && sfc.dPIB_vs_base_pct <= 0.5 && nk.dPIB_vs_base_pct <= 0.5) {
       synthCls = "callout-warn";
       synthTxt = `<strong>OS DOIS LADOS CONCORDAM NO ALERTA:</strong> ambas as escolas veem estagnação ou piora nesta combinação (diferença pequena de ${fmt(diffPib, 1)} p.p. no PIB). Vale buscar reformas de produtividade, crédito e melhor qualidade do gasto.`;
+    } else if ((nk.dPIB_vs_base_pct - sfc.dPIB_vs_base_pct) >= 3.5 && (sfc.dPIB_vs_base_pct < 2.5 || sfc.dRenda40_vs_base_pct < 0)) {
+      synthCls = "callout-warn";
+      synthTxt = `<strong>HÁ FORTE DISPUTA DE PREMISSAS (${fmt(diffPib, 1)} p.p. de diferença no PIB e ${fmt(diffDbgg, 1)} p.p. na Dívida):</strong> a visão Ortodoxa (NK) aposta que o choque fiscal + reformas de oferta derrubam juros e puxam o crescimento, enquanto a visão Heterodoxa (SFC — Kaldor-Verdoorn) alerta que austeridade severa sem obras públicas freia a demanda, reduz o retorno da PTF e derruba a renda dos 40% mais pobres.`;
+    } else if (sfc.dPIB_vs_base_pct >= 4.0 && nk.dPIB_vs_base_pct >= 4.0 && sfc.dRenda40_vs_base_pct >= 2.0 && nk.dRenda40_vs_base_pct >= 2.0) {
+      synthCls = sfc.asfixiaReal || nk.asfixiaReal ? "callout-info" : "callout-ok";
+      synthTxt = `<strong>CONVERGÊNCIA POSITIVA EM PIB E RENDA (+${fmt(sfc.dPIB_vs_base_pct, 1)}% SFC vs. +${fmt(nk.dPIB_vs_base_pct, 1)}% NK):</strong> as duas escolas concordam que combinar disciplina fiscal, produtividade, queda de spread e obras gera crescimento real e melhora a renda dos 40% mais pobres.${sfc.asfixiaReal ? " O ponto de atenção está na trava da EC 143 no SFC (custeio em " + fmt(sfc.final.custeio, 2) + "%), resolvida ao financiar 100% das obras com corte de renúncias/PPPs." : ""}`;
     } else {
       synthCls = "callout-warn";
       synthTxt = `<strong>HÁ FORTE DISPUTA DE PREMISSAS (${fmt(diffDbgg, 1)} p.p. de diferença na Dívida):</strong> o placar depende de qual mecanismo você considera mais forte no Brasil — o efeito indutor de obras e demanda (visão Desenvolvimentista/SFC) ou a reação dos juros e da inflação à alta da dívida pública (visão Ortodoxa/NK).`;
@@ -2421,8 +2592,7 @@
     wrap.querySelectorAll("[data-arena-lens]").forEach((btn) => {
       btn.addEventListener("click", () => {
         setSchoolLens(btn.dataset.arenaLens);
-        const lb = document.getElementById("sim-lens-bar");
-        if (lb) lb.scrollIntoView({ behavior: "smooth", block: "start" });
+        switchSimPage("simular", true);
       });
     });
   }
@@ -2482,7 +2652,7 @@
           titulo: "Perfil Pragmático / Híbrido",
           badge: "badge-emerald",
           resumo: "Você vê valor em organizar o Estado e cortar privilégios, mas sem abrir mão de investir em infraestrutura, produtividade e redução dos juros bancários.",
-          forte: "Na simulação, combina instrumentos que entregam ganhos de PIB (+12% a +13%) e renda nos 40% mais pobres sob AMBAS as escolas econômicas, desligando o gatilho da dívida até 2032–33.",
+          forte: "Na simulação v6.2, combina instrumentos que entregam ganhos de PIB (+10,3% a +13,5%) e renda nos 40% mais pobres (+10% a +13%) sob AMBAS as escolas econômicas, desligando o gatilho da dívida em 2032.",
           estresse: "Crítica mais forte dos dois lados: exige alto capital político por 10 anos; ortodoxos temem que o Fundo de Obras vire exceção fora do teto, e heterodoxos temem que as travas fiscais comprimam serviços caso o Congresso barre o corte de renúncias.",
           btn1Preset: "pacto_hibrido",
           btn1Lens: "ambas",
@@ -2535,12 +2705,12 @@
       resultEl.querySelector("[data-quiz-apply='mine']").addEventListener("click", () => {
         simState.activeProfile = perfilKey;
         openQuizDrawer(false);
-        applySimPreset(pf.btn1Preset, "sim-lens-bar", pf.btn1Lens);
+        applySimPreset(pf.btn1Preset, "sim-subnav", pf.btn1Lens);
       });
       resultEl.querySelector("[data-quiz-apply='opp']").addEventListener("click", () => {
         simState.activeProfile = perfilKey;
         openQuizDrawer(false);
-        applySimPreset(pf.btn2Preset, "sim-lens-bar", pf.btn2Lens);
+        applySimPreset(pf.btn2Preset, "sim-subnav", pf.btn2Lens);
       });
     });
   }
@@ -3875,6 +4045,7 @@
       document.querySelectorAll("#mode-toggle .mode-btn").forEach((b) => b.classList.toggle("active", b.dataset.mode === mode));
       document.body.dataset.mode = mode;
       updateLensLabelsForMode();
+      syncDisclosuresForMode();
       runAndRenderSim();
       renderE05LP();
       renderE06SmComparator();
@@ -3924,8 +4095,12 @@
       const params = new URLSearchParams(window.location.search);
       const qTab = params.get("tab");
       const qSearch = params.get("q");
+      const qPage = params.get("page");
       if (qTab && document.getElementById(qTab)) {
         switchTab(qTab);
+        if (qTab === "tab-simulador" && qPage) {
+          switchSimPage(qPage, false);
+        }
         if (qTab === "tab-glossario" && qSearch) {
           glossCat = "Todos";
           glossQuery = qSearch;

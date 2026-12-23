@@ -434,22 +434,18 @@
         </section>
 
         <!-- ================================================================
-             ABA 2 — SIMULADOR INTERATIVO (2027–2036 · V6)
+             ABA 2 — SIMULADOR INTERATIVO (2027–2036 · V6.2 · 3 SUB-PÁGINAS)
              ================================================================ -->
         <section id="tab-simulador" class="tab-panel" role="tabpanel">
-          <div class="hero-banner">
+          <div class="hero-banner sim-hero-compact">
             <div>
-              <h2>2. Simulador Interativo (2027–2036): Teste Suas Escolhas</h2>
+              <h2>2. Simulador Interativo (2027–2036)</h2>
               <p class="citizen-only">
-                Descubra seu perfil econômico em 30 segundos ou teste os <strong>9 planos prontos</strong> — incluindo os <strong>3 cenários da nova Equipe Econômica Lula IV</strong> (agenda liberal-ortodoxa estilo Samuel Pessôa, Congresso travado e Equipe Plural).
+                Escolha um cenário pronto ou mova as alavancas para ver, em <strong>4 números diretos</strong>, o impacto na renda, nos juros e nos serviços até 2036. Ative o <strong>Modo Técnico</strong> no topo para fórmulas, tabelas e Monte Carlo.
               </p>
               <p class="deep-only">
-                Motor estrutural dual (<code>Modelo A — SFC</code> vs. <code>Modelo B — NK</code>) calibrado ao baseline real de fim de 2026 (<code>DBGG = 83,70%</code>, <code>FBKF = 16,68%</code>, <code>Ind./VA = 13,81%</code>, <code>Juro Real = 9,18%</code>, <code>Custeio Adm. = 0,55%</code>, <code>GND 4 = 0,55%</code>). Desvios calculados contra a Inércia LC 200 sob os mesmos parâmetros.
+                Motor estrutural dual (<code>Modelo A — SFC</code> vs. <code>Modelo B — NK</code>, revisão <code>v6.2</code>) calibrado ao baseline real de fim de 2026 (<code>DBGG = 83,70%</code>, <code>FBKF = 16,68%</code>, <code>Ind./VA = 13,81%</code>, <code>Juro Real = 9,18%</code>, <code>Custeio Adm. = 0,55%</code>, <code>GND 4 = 0,55%</code>).
               </p>
-              <div class="sim-entry-actions" id="sim-entry-bar">
-                <button type="button" class="btn btn-primary" id="btn-open-quiz" aria-expanded="false">Fazer Teste de Perfil (30s)</button>
-                <button type="button" class="btn" id="btn-jump-presets">Escolher um Plano Pronto ↓</button>
-              </div>
             </div>
             <div class="hero-actions deep-only">
               <span class="badge badge-teal">SFC (Pós-Keynesiano)</span>
@@ -457,366 +453,503 @@
             </div>
           </div>
 
-          <!-- Gaveta Expansível do Mini-Quiz no Topo da Aba 2 -->
-          <div class="quiz-drawer" id="sim-quiz-drawer">
-            <div class="quiz-card" id="sim-quiz-box">
-              <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem;margin-bottom:.65rem">
-                <div>
-                  <span class="badge badge-indigo">Teste Rápido · 100% Apartidário</span>
-                  <h4 style="margin:.35rem 0 0;font-family:var(--font-serif);font-size:1.05rem">Descubra seu Perfil Econômico e Teste a Visão Oposta</h4>
-                </div>
-                <div style="display:flex;align-items:center;gap:.6rem">
-                  <span style="font-size:.76rem;color:var(--muted)">3 perguntas · sem certo ou errado</span>
-                  <button type="button" class="btn btn-sm" id="btn-quiz-close">Fechar teste &times;</button>
-                </div>
+          <!-- Navegação em 3 Sub-Páginas (Agente UX/UI · Lei de Hick & Chunking) -->
+          <nav class="sim-subnav" id="sim-subnav" aria-label="Etapas do Simulador 2027–2036">
+            <button type="button" class="sim-subnav-btn active" id="btn-jump-presets" data-sim-page="simular" aria-current="page">
+              <span class="sim-step-num">1</span>
+              <span class="sim-step-txt">
+                <strong>Simular (Big Numbers)</strong>
+                <small>Planos, alavancas e gráfico</small>
+              </span>
+            </button>
+            <button type="button" class="sim-subnav-btn" id="btn-jump-e08" data-sim-page="equipe">
+              <span class="sim-step-num">2</span>
+              <span class="sim-step-txt">
+                <strong>Equipe Trabuco 2027 <span class="tab-pill-new">Estudo 08</span></strong>
+                <small>Impacto no bolso, equipe e pilares</small>
+              </span>
+            </button>
+            <button type="button" class="sim-subnav-btn" id="btn-open-quiz" data-sim-page="debate" aria-expanded="false">
+              <span class="sim-step-num">3</span>
+              <span class="sim-step-txt">
+                <strong>2 Escolas &amp; Quiz (30s)</strong>
+                <small>Teste de perfil e debate simétrico</small>
+              </span>
+            </button>
+          </nav>
+
+          <!-- ============================================================
+               SUB-PÁGINA 1 — SIMULAR (BIG NUMBERS + ALAVANCAS + GRÁFICO)
+               ============================================================ -->
+          <div class="sim-subpage active" id="sim-page-simular">
+            <!-- Barra de Lente Econômica -->
+            <div class="lens-bar" id="sim-lens-bar">
+              <div class="lens-bar-info">
+                <strong>Lente Econômica Ativa</strong>
+                <span>Veja por uma escola ou compare as duas ao mesmo tempo.</span>
               </div>
-
-              <div class="quiz-q" data-q="q1">
-                <p class="quiz-q-title">1. Hoje, o que mais trava o Brasil na sua opinião?</p>
-                <div class="quiz-opts">
-                  <label class="quiz-opt"><input type="radio" name="quiz-q1" value="orto" /><span>Dívida pública crescente, rigidez do orçamento e baixa produtividade do setor privado</span></label>
-                  <label class="quiz-opt"><input type="radio" name="quiz-q1" value="hib" /><span>Gargalos nos dois lados: contas públicas rígidas somadas a pouco investimento e crédito caro</span></label>
-                  <label class="quiz-opt"><input type="radio" name="quiz-q1" value="hetero" /><span>Juros reais excessivos, décadas de corte em obras públicas e perda de peso da indústria</span></label>
-                </div>
-              </div>
-
-              <div class="quiz-q" data-q="q2">
-                <p class="quiz-q-title">2. Quando o governo investe mais em obras e infraestrutura, o que você acha que acontece?</p>
-                <div class="quiz-opts">
-                  <label class="quiz-opt"><input type="radio" name="quiz-q2" value="orto" /><span>Se elevar a dívida sem compensação, aumenta o risco fiscal, encarece os juros e freia o setor privado</span></label>
-                  <label class="quiz-opt"><input type="radio" name="quiz-q2" value="hib" /><span>Pode gerar alto retorno econômico, mas só se tiver boa seleção de projetos e âncora fiscal junto</span></label>
-                  <label class="quiz-opt"><input type="radio" name="quiz-q2" value="hetero" /><span>Estimula o investimento privado complementar, amplia emprego e o crescimento ajuda a pagar a conta</span></label>
-                </div>
-              </div>
-
-              <div class="quiz-q" data-q="q3">
-                <p class="quiz-q-title">3. Qual deve ser a prioridade nº 1 para os próximos 10 anos?</p>
-                <div class="quiz-opts">
-                  <label class="quiz-opt"><input type="radio" name="quiz-q3" value="orto" /><span>Estabilizar a dívida e derrubar o juro neutro primeiro, abrindo espaço ao investimento privado</span></label>
-                  <label class="quiz-opt"><input type="radio" name="quiz-q3" value="hib" /><span>Combinar âncora fiscal com obras seletivas, reforma de produtividade e redução do spread bancário</span></label>
-                  <label class="quiz-opt"><input type="radio" name="quiz-q3" value="hetero" /><span>Reduzir juros e spread, reindustrializar o país e fortalecer a renda da base primeiro</span></label>
-                </div>
-              </div>
-
-              <div style="display:flex;flex-wrap:wrap;gap:.55rem;align-items:center">
-                <button type="button" class="btn btn-primary" id="btn-quiz-eval">Ver meu perfil e testar no simulador</button>
-                <button type="button" class="btn btn-sm" id="btn-quiz-clear">Limpar respostas</button>
-              </div>
-              <div id="sim-quiz-result" style="display:none"></div>
-            </div>
-          </div>
-
-          <!-- Barra de Lente Econômica (Visível na Visão Cidadã e no Modo Técnico) -->
-          <div class="lens-bar" id="sim-lens-bar">
-            <div class="lens-bar-info">
-              <strong>Lente Econômica Ativa</strong>
-              <span>Escolha se quer ver os resultados por uma escola ou comparar os dois lados ao mesmo tempo.</span>
-            </div>
-            <div class="lens-switch" id="sim-lens-switch" role="tablist" aria-label="Lente econômica do simulador">
-              <button type="button" class="lens-btn" data-lens="SFC" role="tab" aria-selected="false">
-                <span class="lens-main-lbl">Visão Heterodoxa</span>
-                <small class="lens-sub-lbl">Obras, demanda e indústria</small>
-              </button>
-              <button type="button" class="lens-btn" data-lens="NK" role="tab" aria-selected="false">
-                <span class="lens-main-lbl">Visão Ortodoxa</span>
-                <small class="lens-sub-lbl">Dívida, risco e credibilidade</small>
-              </button>
-              <button type="button" class="lens-btn active" data-lens="ambas" role="tab" aria-selected="true">
-                <span class="lens-main-lbl">Comparar os 2 Lados</span>
-                <small class="lens-sub-lbl">Heterodoxa vs. Ortodoxa</small>
-              </button>
-            </div>
-          </div>
-
-          <!-- Banner Contextual de Perfil (exibido ao aplicar perfil do Quiz) -->
-          <div class="profile-banner" id="sim-profile-banner" style="display:none"></div>
-
-          <div class="context-box deep-only">
-            <span class="context-kicker">Contexto Técnico · Condições Iniciais de 2027</span>
-            <p>
-              Como a dívida bruta (<button type="button" class="gloss-link" data-gloss="DBGG">DBGG (?)</button>) subiu de <code>78,64%</code> (dez/2025) para <code>83,70%</code> (out/2026), o <button type="button" class="gloss-link" data-gloss="Gatilho Fiscal">Gatilho da EC 143/2026 (?)</button> já começa <strong>LIGADO em 2027</strong> nos cenários com EC 143 ativa (<code>aperto &ge; 25%</code>). O <strong>Termômetro da Máquina Pública</strong> monitora se o custeio administrativo cai abaixo do piso histórico de <code>0,51%</code> do PIB (2021).
-            </p>
-          </div>
-
-          <div class="preset-section" id="sim-presets"></div>
-
-          <!-- Card Explicativo Dinâmico da Ação Político-Econômica Selecionada -->
-          <div class="action-guide-card" id="sim-action-guide"></div>
-
-          <div class="sim-layout">
-            <aside class="controls-panel">
-              <h3>
-                <span>Alavancas de Política</span>
-                <button type="button" class="btn btn-sm" id="btn-sim-reset">Resetar</button>
-              </h3>
-
-              <div class="slider-item">
-                <div class="slider-top">
-                  <label class="slider-label" for="sl-aperto">1. Aperto fiscal / Entrega da EC 143</label>
-                  <span class="slider-val" id="val-aperto">100%</span>
-                </div>
-                <input type="range" id="sl-aperto" min="0" max="100" step="5" value="100" />
-                <p class="slider-hint">0% = Inércia LC 200 (sem gatilho EC 143); 40% = execução parcial; 100% = entrega plena de renúncias.</p>
-              </div>
-
-              <div class="slider-item">
-                <div class="slider-top">
-                  <label class="slider-label" for="sl-gnd4">2. Obras e Infraestrutura (GND 4)</label>
-                  <span class="slider-val" id="val-gnd4">0,85% PIB</span>
-                </div>
-                <input type="range" id="sl-gnd4" min="0.40" max="1.80" step="0.05" value="0.85" />
-                <p class="slider-hint">Hoje em 0,55% PIB. Eleva PIB e produtividade futura, mas exige espaço fiscal ou Fundo Estruturante.</p>
-              </div>
-
-              <div class="slider-item">
-                <div class="slider-top">
-                  <label class="slider-label" for="sl-ptf">3. Agenda de Produtividade (PTF)</label>
-                  <span class="slider-val" id="val-ptf">+0,15 p.p./ano</span>
-                </div>
-                <input type="range" id="sl-ptf" min="0.0" max="1.5" step="0.05" value="0.15" />
-                <p class="slider-hint">Educação, reforma tributária, abertura inteligente e P&amp;D. Gera crescimento sem inflação.</p>
-              </div>
-
-              <div class="slider-item">
-                <div class="slider-top">
-                  <label class="slider-label" for="sl-spread">4. Queda do Spread Bancário</label>
-                  <span class="slider-val" id="val-spread">-1,5 p.p.</span>
-                </div>
-                <input type="range" id="sl-spread" min="-8" max="0" step="0.5" value="-1.5" />
-                <p class="slider-hint">Spread atual ~21 p.p. Reduzir juros na ponta destrava investimento privado e indústria.</p>
-              </div>
-
-              <div class="slider-item">
-                <div class="slider-top">
-                  <label class="slider-label" for="sl-cambio">5. Câmbio Real Competitivo</label>
-                  <span class="slider-val" id="val-cambio">0%</span>
-                </div>
-                <input type="range" id="sl-cambio" min="-5" max="15" step="1" value="0" />
-                <p class="slider-hint">Positivo = real mais competitivo para exportar/indústria, com pressão inflacionária de curto prazo.</p>
-              </div>
-
-              <div class="deep-controls-box deep-only">
-                <h4>Laboratório de Premissas (Modo Técnico)</h4>
-                <label class="slider-label" for="sel-escola" style="display:block;margin-bottom:.3rem">Lente Econômica (sincronizada)</label>
-                <select id="sel-escola" class="school-select">
-                  <option value="ambas">Comparar as 2 Escolas Lado a Lado</option>
-                  <option value="SFC">Apenas Modelo A — Pós-Keynesiano / SFC</option>
-                  <option value="NK">Apenas Modelo B — Novo-Keynesiano / BCB</option>
-                </select>
-                <div id="deep-param-status" class="callout callout-info" style="padding:.5rem .65rem;font-size:.73rem;margin:.2rem 0 .7rem"></div>
-
-                <div class="slider-item">
-                  <div class="slider-top">
-                    <label class="slider-label" for="sl-phi-d">Prêmio de Risco Fiscal (&phi;<sub>d</sub>)</label>
-                    <span class="slider-val" id="val-phi-d">Padrão</span>
-                  </div>
-                  <input type="range" id="sl-phi-d" min="0.02" max="0.22" step="0.01" value="0.10" />
-                </div>
-
-                <div class="slider-item">
-                  <div class="slider-top">
-                    <label class="slider-label" for="sl-lambda-infra">Retorno Infraestrutura (&lambda;<sub>infra</sub>)</label>
-                    <span class="slider-val" id="val-lambda-infra">Padrão</span>
-                  </div>
-                  <input type="range" id="sl-lambda-infra" min="0.04" max="0.18" step="0.01" value="0.11" />
-                </div>
-
-                <div class="slider-item">
-                  <div class="slider-top">
-                    <label class="slider-label" for="sl-k-mult">Multiplicador Fiscal (k)</label>
-                    <span class="slider-val" id="val-k-mult">Padrão</span>
-                  </div>
-                  <input type="range" id="sl-k-mult" min="0.70" max="1.80" step="0.05" value="1.15" />
-                </div>
-
-                <button type="button" class="btn btn-sm" id="btn-reset-params" style="width:100%;justify-content:center;margin-top:.3rem">
-                  Restaurar padrões SFC vs. NK
+              <div class="lens-switch" id="sim-lens-switch" role="tablist" aria-label="Lente econômica do simulador">
+                <button type="button" class="lens-btn" data-lens="SFC" role="tab" aria-selected="false">
+                  <span class="lens-main-lbl">Visão Heterodoxa</span>
+                  <small class="lens-sub-lbl">Obras e demanda</small>
+                </button>
+                <button type="button" class="lens-btn" data-lens="NK" role="tab" aria-selected="false">
+                  <span class="lens-main-lbl">Visão Ortodoxa</span>
+                  <small class="lens-sub-lbl">Dívida e juros</small>
+                </button>
+                <button type="button" class="lens-btn active" data-lens="ambas" role="tab" aria-selected="true">
+                  <span class="lens-main-lbl">Comparar os 2 Lados</span>
+                  <small class="lens-sub-lbl">Heterodoxa vs. Ortodoxa</small>
                 </button>
               </div>
-            </aside>
+            </div>
 
-            <div>
-              <!-- Faixa de Veredito Acima da Dobra -->
-              <div class="verdict-strip" id="sim-verdict-strip"></div>
+            <!-- Banner Contextual de Perfil (exibido ao aplicar perfil do Quiz) -->
+            <div class="profile-banner" id="sim-profile-banner" style="display:none"></div>
 
-              <!-- 6 KPI Cards Limpos (Lente Única ou 2 Mini-Colunas Rotuladas) -->
-              <div class="kpi-grid">
-                <div class="kpi-card" id="kpi-pib"></div>
-                <div class="kpi-card" id="kpi-dbgg"></div>
-                <div class="kpi-card" id="kpi-juro"></div>
-                <div class="kpi-card" id="kpi-renda40"></div>
-                <div class="kpi-card" id="kpi-ind-fbkf"></div>
-                <div class="kpi-card" id="kpi-maquina"></div>
-              </div>
+            <div class="context-box deep-only">
+              <span class="context-kicker">Contexto Técnico · Condições Iniciais de 2027</span>
+              <p>
+                Como a dívida bruta (<button type="button" class="gloss-link" data-gloss="DBGG">DBGG (?)</button>) subiu de <code>78,64%</code> (dez/2025) para <code>83,70%</code> (out/2026), o <button type="button" class="gloss-link" data-gloss="Gatilho Fiscal">Gatilho da EC 143/2026 (?)</button> já começa <strong>LIGADO em 2027</strong> nos cenários com EC 143 ativa (<code>aperto &ge; 25%</code>). O <strong>Termômetro da Máquina Pública</strong> monitora se o custeio administrativo cai abaixo do piso histórico de <code>0,51%</code> do PIB (2021).
+              </p>
+            </div>
 
-              <!-- 1 Gráfico Principal Largo com 4 Abas de Métrica (Fim do Espaguete) -->
-              <div class="chart-card sim-main-chart">
-                <div class="chart-head">
-                  <div>
-                    <h4 class="chart-title" id="sim-chart-title">Trajetória da Dívida Pública (2026–2036)</h4>
-                    <p class="chart-sub" id="sim-chart-sub">% do PIB · Sua escolha frente à referência tracejada "Se nada mudar (Inércia)"</p>
+            <!-- Seletor Compacto de Cenários por Categoria (Equipe 2027 | Clássicos) -->
+            <div class="preset-section" id="sim-presets"></div>
+
+            <div class="sim-layout">
+              <aside class="controls-panel">
+                <h3>
+                  <span>Alavancas de Política</span>
+                  <button type="button" class="btn btn-sm" id="btn-sim-reset">Resetar</button>
+                </h3>
+
+                <div class="slider-item">
+                  <div class="slider-top">
+                    <label class="slider-label" for="sl-aperto">1. Aperto fiscal (EC 143)</label>
+                    <span class="slider-val" id="val-aperto">100%</span>
                   </div>
-                  <div class="pill-group" id="sim-chart-tabs">
-                    <button type="button" class="pill-btn active" data-metric="dbgg">Dívida Pública</button>
-                    <button type="button" class="pill-btn" data-metric="pib">Crescimento do PIB</button>
-                    <button type="button" class="pill-btn" data-metric="renda40">Renda dos 40%</button>
-                    <button type="button" class="pill-btn" data-metric="juros_ipca">Juros &amp; Inflação</button>
+                  <input type="range" id="sl-aperto" min="0" max="100" step="5" value="100" />
+                  <p class="slider-hint deep-only">0% = Inércia LC 200 (sem gatilho EC 143); 40% = execução parcial; 100% = entrega plena de renúncias.</p>
+                </div>
+
+                <div class="slider-item">
+                  <div class="slider-top">
+                    <label class="slider-label" for="sl-gnd4">2. Obras Públicas (GND 4)</label>
+                    <span class="slider-val" id="val-gnd4">0,85% PIB</span>
+                  </div>
+                  <input type="range" id="sl-gnd4" min="0.40" max="1.80" step="0.05" value="0.85" />
+                  <p class="slider-hint deep-only">Hoje em 0,55% PIB. Eleva PIB e produtividade futura, mas exige espaço fiscal ou Fundo Estruturante.</p>
+                </div>
+
+                <div class="slider-item">
+                  <div class="slider-top">
+                    <label class="slider-label" for="sl-ptf">3. Produtividade (PTF)</label>
+                    <span class="slider-val" id="val-ptf">+0,15 p.p./ano</span>
+                  </div>
+                  <input type="range" id="sl-ptf" min="0.0" max="1.5" step="0.05" value="0.15" />
+                  <p class="slider-hint deep-only">Educação, reforma tributária, abertura inteligente e P&amp;D. Gera crescimento sem inflação.</p>
+                </div>
+
+                <div class="slider-item">
+                  <div class="slider-top">
+                    <label class="slider-label" for="sl-spread">4. Queda do Spread Bancário</label>
+                    <span class="slider-val" id="val-spread">-1,5 p.p.</span>
+                  </div>
+                  <input type="range" id="sl-spread" min="-8" max="0" step="0.5" value="-1.5" />
+                  <p class="slider-hint deep-only">Spread atual ~21 p.p. Reduzir juros na ponta destrava investimento privado e indústria.</p>
+                </div>
+
+                <div class="slider-item">
+                  <div class="slider-top">
+                    <label class="slider-label" for="sl-cambio">5. Câmbio Competitivo</label>
+                    <span class="slider-val" id="val-cambio">0%</span>
+                  </div>
+                  <input type="range" id="sl-cambio" min="-5" max="15" step="1" value="0" />
+                  <p class="slider-hint deep-only">Positivo = real mais competitivo para exportar/indústria, com pressão inflacionária de curto prazo.</p>
+                </div>
+
+                <div class="controls-citizen-tip citizen-only">
+                  <span>Mova qualquer controle para ver o impacto na hora.</span>
+                  <button type="button" class="btn btn-sm btn-open-tech" style="width:100%;justify-content:center;margin-top:.45rem">Abrir Parâmetros Técnicos →</button>
+                </div>
+
+                <div class="deep-controls-box deep-only">
+                  <h4>Laboratório de Premissas (Modo Técnico)</h4>
+                  <label class="slider-label" for="sel-escola" style="display:block;margin-bottom:.3rem">Lente Econômica (sincronizada)</label>
+                  <select id="sel-escola" class="school-select">
+                    <option value="ambas">Comparar as 2 Escolas Lado a Lado</option>
+                    <option value="SFC">Apenas Modelo A — Pós-Keynesiano / SFC</option>
+                    <option value="NK">Apenas Modelo B — Novo-Keynesiano / BCB</option>
+                  </select>
+                  <div id="deep-param-status" class="callout callout-info" style="padding:.5rem .65rem;font-size:.73rem;margin:.2rem 0 .7rem"></div>
+
+                  <div class="slider-item">
+                    <div class="slider-top">
+                      <label class="slider-label" for="sl-phi-d">Prêmio de Risco Fiscal (&phi;<sub>d</sub>)</label>
+                      <span class="slider-val" id="val-phi-d">Padrão</span>
+                    </div>
+                    <input type="range" id="sl-phi-d" min="0.02" max="0.22" step="0.01" value="0.10" />
+                  </div>
+
+                  <div class="slider-item">
+                    <div class="slider-top">
+                      <label class="slider-label" for="sl-lambda-infra">Retorno Infraestrutura (&lambda;<sub>infra</sub>)</label>
+                      <span class="slider-val" id="val-lambda-infra">Padrão</span>
+                    </div>
+                    <input type="range" id="sl-lambda-infra" min="0.04" max="0.18" step="0.01" value="0.11" />
+                  </div>
+
+                  <div class="slider-item">
+                    <div class="slider-top">
+                      <label class="slider-label" for="sl-k-mult">Multiplicador Fiscal (k)</label>
+                      <span class="slider-val" id="val-k-mult">Padrão</span>
+                    </div>
+                    <input type="range" id="sl-k-mult" min="0.70" max="1.80" step="0.05" value="1.15" />
+                  </div>
+
+                  <button type="button" class="btn btn-sm" id="btn-reset-params" style="width:100%;justify-content:center;margin-top:.3rem">
+                    Restaurar padrões SFC vs. NK
+                  </button>
+                </div>
+              </aside>
+
+              <div>
+                <!-- Faixa de Veredito Acima da Dobra -->
+                <div class="verdict-strip" id="sim-verdict-strip"></div>
+
+                <!-- Big Numbers: 4 essenciais na Visão Cidadã (2x2) · todos os 6 no Modo Técnico (3x2) -->
+                <div class="kpi-grid">
+                  <div class="kpi-card" id="kpi-renda40"></div>
+                  <div class="kpi-card" id="kpi-juro"></div>
+                  <div class="kpi-card" id="kpi-dbgg"></div>
+                  <div class="kpi-card" id="kpi-maquina"></div>
+                  <div class="kpi-card deep-only" id="kpi-pib"></div>
+                  <div class="kpi-card deep-only" id="kpi-ind-fbkf"></div>
+                </div>
+
+                <!-- 1 Gráfico Principal Largo com 4 Abas de Métrica -->
+                <div class="chart-card sim-main-chart">
+                  <div class="chart-head">
+                    <div>
+                      <h4 class="chart-title" id="sim-chart-title">Trajetória da Dívida Pública (2026–2036)</h4>
+                      <p class="chart-sub" id="sim-chart-sub">% do PIB · Sua escolha frente à referência tracejada "Se nada mudar (Inércia)"</p>
+                    </div>
+                    <div class="pill-group" id="sim-chart-tabs">
+                      <button type="button" class="pill-btn active" data-metric="dbgg">Dívida Pública</button>
+                      <button type="button" class="pill-btn" data-metric="pib">Crescimento do PIB</button>
+                      <button type="button" class="pill-btn" data-metric="renda40">Renda dos 40%</button>
+                      <button type="button" class="pill-btn" data-metric="juros_ipca">Juros &amp; Inflação</button>
+                    </div>
+                  </div>
+                  <div class="chart-takeaway" id="sim-chart-takeaway"></div>
+                  <div class="chart-legend" id="legend-sim-main"></div>
+                  <div class="chart-box" id="chart-sim-main"></div>
+                </div>
+
+                <!-- Progressive Disclosure: Explicação do Plano + Impacto no Bolso (fechado na Visão Cidadã, aberto no Modo Técnico) -->
+                <details class="sim-disclosure" id="sim-details-bolso">
+                  <summary>
+                    <span>Ver explicação do plano, impacto detalhado no bolso e alertas</span>
+                    <span class="sim-disclosure-hint">Expandir detalhes ▾</span>
+                  </summary>
+                  <div class="sim-disclosure-body">
+                    <div class="action-guide-card" id="sim-action-guide"></div>
+                    <div class="conclusion-panel" id="sim-conclusion-panel"></div>
+                  </div>
+                </details>
+
+                <div class="deep-only" style="margin-top:1rem">
+                  <div class="table-toolbar">
+                    <div>
+                      <h4 style="margin:0;font-size:.94rem">Projeção Ano a Ano (2027–2036) — SFC vs. NK</h4>
+                    </div>
+                    <button type="button" class="btn btn-primary btn-sm" id="btn-csv-sim">Baixar Simulação CSV</button>
+                  </div>
+                  <div class="table-wrap">
+                    <table>
+                      <thead>
+                        <tr>
+                          <th>Ano</th><th class="num">PIB SFC</th><th class="num">PIB NK</th>
+                          <th class="num">DBGG SFC %</th><th class="num">DBGG NK %</th>
+                          <th class="num">Juro SFC %</th><th class="num">Juro NK %</th>
+                          <th class="num">Prim. NK %</th><th class="num">Custeio %</th>
+                          <th class="num">Renda 40% (SFC|NK)</th><th>Gatilho (SFC|NK)</th>
+                        </tr>
+                      </thead>
+                      <tbody id="sim-table-body"></tbody>
+                    </table>
                   </div>
                 </div>
-                <div class="chart-takeaway" id="sim-chart-takeaway"></div>
-                <div class="chart-legend" id="legend-sim-main"></div>
-                <div class="chart-box" id="chart-sim-main"></div>
+              </div>
+            </div>
+
+            <div class="sim-page-footer">
+              <button type="button" class="btn btn-primary" data-goto-sim-page="equipe">Avançar: 2. Raio-X Equipe Trabuco 2027 →</button>
+              <button type="button" class="btn" data-goto-sim-page="debate">3. Comparar 2 Escolas &amp; Quiz →</button>
+            </div>
+          </div>
+
+          <!-- ============================================================
+               SUB-PÁGINA 2 — EQUIPE TRABUCO 2027 (ESTUDO 08 DEDICADO)
+               ============================================================ -->
+          <div class="sim-subpage" id="sim-page-equipe">
+            <section class="lula4-xray" id="sim-lula4-xray" aria-labelledby="lula4-xray-title">
+              <div class="lula4-head">
+                <div>
+                  <div style="display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;margin-bottom:.35rem">
+                    <span class="badge badge-indigo">Estudo 08 · v6.2</span>
+                    <span class="badge badge-amber">Equipe Trabuco 2027</span>
+                  </div>
+                  <h3 class="section-title" id="lula4-xray-title" style="margin:0">Equipe do Trabuco em 2027: Liberal vs. Desenvolvimentista</h3>
+                  <p class="section-lead citizen-only" style="margin:.3rem 0 0">
+                    Resumo direto em <strong>3 números grandes</strong> e o impacto real no seu dia a dia — sem parede de texto.
+                  </p>
+                  <p class="section-lead deep-only" style="margin:.3rem 0 0">
+                    Decomposição marginal dos 3 pilares da agenda ortodoxa (<code>L1</code>), horizontes de 3, 4 e 10 anos (<code>2029 · 2030 · 2036</code>) e análise probabilística Monte Carlo (<code>1.000 sorteios</code>, <code>SEED = 202508</code>) com paridade matemática exata ao motor v6.2 (simetria teórica SFC vs. NK).
+                  </p>
+                </div>
+                <div class="lula4-head-actions">
+                  <button type="button" class="btn btn-primary btn-sm" id="btn-e08-load-l3">Simular Equipe Plural →</button>
+                  <button type="button" class="btn btn-sm" id="btn-e08-load-l1">Simular Linha Liberal →</button>
+                </div>
               </div>
 
-              <!-- Painel de Conclusão Inteligente (Escolha + Parâmetros -> Impacto Real) -->
-              <div class="conclusion-panel" id="sim-conclusion-panel"></div>
+              <!-- 3 Big Numbers no Topo da Página 2 (Escaneável em 3 segundos) -->
+              <div class="lula4-bignums">
+                <div class="lula4-bignum is-emerald">
+                  <span class="lula4-bn-kicker">Convergência Plural (L3)</span>
+                  <strong>+4,9% a +10,0%</strong>
+                  <p>Renda dos 40% mais pobres em 2036 — única rota de 2027 positiva nas 2 escolas.</p>
+                </div>
+                <div class="lula4-bignum is-amber">
+                  <span class="lula4-bn-kicker">Linha Liberal Pura (L1)</span>
+                  <strong>+8,7% vs. -3,1%</strong>
+                  <p>Divisão total: Ortodoxos veem juro caindo a 2,3%; Heterodoxos veem perda na base.</p>
+                </div>
+                <div class="lula4-bignum is-coral">
+                  <span class="lula4-bn-kicker">Congresso Travado (L2)</span>
+                  <strong>-5,3% a -7,2%</strong>
+                  <p>Pior risco para o bolso: queda de renda e asfixia de serviços em 100% dos sorteios.</p>
+                </div>
+              </div>
 
-              <div class="deep-only">
+              <!-- Tradução Cidadã Enxuta (3 Cards — 1 ganho + 1 risco cada) -->
+              <div class="lula4-citizen-grid" aria-label="Impacto no cotidiano do brasileiro entre as visões econômicas">
+                <div class="lula4-citizen-card is-ort">
+                  <span class="badge badge-amber">Linha Liberal-Ortodoxa (L1)</span>
+                  <h5>Foco: dívida menor e juros baixos</h5>
+                  <ul>
+                    <li><strong>Ganho (Ortodoxa):</strong> juro real cai a 2,3% e destrava crédito e renda (+8,7%).</li>
+                    <li><strong>Risco (Heterodoxa):</strong> obras travadas (0,60%) e aperto comprimem serviços e renda (-3,1%).</li>
+                  </ul>
+                </div>
+                <div class="lula4-citizen-card is-dev">
+                  <span class="badge badge-teal">Eixo Desenvolvimentista (5)</span>
+                  <h5>Foco: obras públicas e serviços</h5>
+                  <ul>
+                    <li><strong>Ganho (Heterodoxa):</strong> obras (1,65%) e serviços protegidos puxam PIB (+8,2%).</li>
+                    <li><strong>Risco (Ortodoxa):</strong> sem âncora fiscal, juro (12,3%) e inflação (5,4%) pesam no bolso.</li>
+                  </ul>
+                </div>
+                <div class="lula4-citizen-card is-plu">
+                  <span class="badge badge-emerald">Equipe Trabuco Convergente (L3)</span>
+                  <h5>Foco: cortar privilégios + investir</h5>
+                  <ul>
+                    <li><strong>Consenso:</strong> cortar renúncias + Reforma Tributária + obras elevam renda nas 2 escolas.</li>
+                    <li><strong>Alerta:</strong> se travar no Congresso (L2), sobra só corte em serviços e perda de renda.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Gaveta 1: Equipe Econômica (fechada na Visão Cidadã, aberta no Modo Técnico) -->
+              <details class="sim-disclosure" style="margin-top:1rem">
+                <summary>
+                  <span>Quem compõe a Equipe Econômica do Trabuco (6 cargos)</span>
+                  <span class="sim-disclosure-hint">Ver nomes e papéis ▾</span>
+                </summary>
+                <div class="sim-disclosure-body">
+                  <div class="lula4-team-strip" id="e08-team-strip" style="margin-top:0"></div>
+                </div>
+              </details>
+
+              <!-- Gaveta 2: Gráfico de 3 Pilares + Horizontes 2029/2030/2036 -->
+              <details class="sim-disclosure" style="margin-top:.75rem">
+                <summary>
+                  <span>Ver gráfico dos 3 pilares e linha do tempo (2029 · 2030 · 2036)</span>
+                  <span class="sim-disclosure-hint">Aprofundar dados ▾</span>
+                </summary>
+                <div class="sim-disclosure-body">
+                  <div class="chart-card" style="margin-top:0">
+                    <div class="chart-head">
+                      <div>
+                        <h4 class="chart-title">Decomposição da Agenda Samuel Pessôa (2036): O Que Entrega Cada Pilar?</h4>
+                        <p class="chart-sub">Contribuição marginal de cada peça (Só Fiscal → + Produtividade/Tributária → + Spread Bancário → Diferencial Plural L3)</p>
+                      </div>
+                      <div class="pill-group" id="e08-pilar-metric">
+                        <button type="button" class="pill-btn active" data-metric="pib">Ganho no PIB</button>
+                        <button type="button" class="pill-btn" data-metric="renda40">Renda 40% Pobres</button>
+                        <button type="button" class="pill-btn" data-metric="dbgg">Alívio na Dívida</button>
+                      </div>
+                    </div>
+                    <div class="chart-takeaway" id="e08-pilar-takeaway"></div>
+                    <div class="chart-legend" id="legend-e08-pilares"></div>
+                    <div class="chart-box" id="chart-e08-pilares"></div>
+                    <div class="chart-source">Fonte: Estudo 08 (`estudo08_decomposicao_pilares_pessoa.csv`, motor v6.2 SFC vs. NK sobre baseline real de out/2026).</div>
+                  </div>
+
+                  <div class="lula4-subhead">
+                    <h4>Linha do Tempo: Curto Prazo (2029) · Fim do Mandato (2030) · Ano 10 (2036)</h4>
+                    <p>Clique em qualquer cenário abaixo para carregá-lo instantaneamente na Página 1 (Simulador).</p>
+                  </div>
+                  <div class="lula4-horizons-grid" id="e08-horizons-grid"></div>
+                </div>
+              </details>
+
+              <!-- Modo Técnico: Monte Carlo (1.000 sorteios) -->
+              <div class="deep-only" style="margin-top:1.1rem">
                 <div class="table-toolbar">
                   <div>
-                    <h4 style="margin:0;font-size:.94rem">Projeção Ano a Ano (2027–2036) — SFC vs. NK</h4>
+                    <h4 style="margin:0;font-size:.94rem">Robustez Probabilística — Monte Carlo (1.000 sorteios · <code>SEED = 202508</code>)</h4>
+                    <p class="section-lead" style="margin:.15rem 0 0;font-size:.78rem">Intervalo [P5–P95] variando simultaneamente &phi;<sub>d</sub>, &lambda;<sub>infra</sub>, multiplicador k, execução fiscal e juros globais.</p>
                   </div>
-                  <button type="button" class="btn btn-primary btn-sm" id="btn-csv-sim">Baixar Simulação CSV</button>
+                  <button type="button" class="btn btn-primary btn-sm" id="btn-csv-e08">Baixar CSV Estudo 08</button>
                 </div>
                 <div class="table-wrap">
                   <table>
                     <thead>
                       <tr>
-                        <th>Ano</th><th class="num">PIB SFC</th><th class="num">PIB NK</th>
-                        <th class="num">DBGG SFC %</th><th class="num">DBGG NK %</th>
-                        <th class="num">Juro SFC %</th><th class="num">Juro NK %</th>
-                        <th class="num">Prim. NK %</th><th class="num">Custeio %</th>
-                        <th class="num">Renda 40% (SFC|NK)</th><th>Gatilho (SFC|NK)</th>
+                        <th>Cenário (2036)</th>
+                        <th>Escola</th>
+                        <th class="num">&Delta;PIB Mediana [P5–P95]</th>
+                        <th class="num">DBGG Mediana [P5–P95]</th>
+                        <th class="num">P(DBGG &lt; 100%)</th>
+                        <th class="num">P(PIB &gt; Inércia)</th>
+                        <th class="num">P(Gatilho OFF)</th>
+                        <th class="num">P(Asfixia 2036)</th>
                       </tr>
                     </thead>
-                    <tbody id="sim-table-body"></tbody>
+                    <tbody id="e08-mc-table-body"></tbody>
                   </table>
                 </div>
               </div>
+            </section>
+
+            <div class="deep-cta-banner citizen-only">
+              <p>Quer abrir automaticamente os <strong>gráficos completos, parâmetros técnicos e os 1.000 sorteios Monte Carlo</strong>?</p>
+              <button type="button" class="btn btn-primary btn-sm btn-open-tech">Ativar Modo Técnico →</button>
+            </div>
+
+            <div class="sim-page-footer">
+              <button type="button" class="btn" data-goto-sim-page="simular">← Voltar: 1. Simular (Big Numbers)</button>
+              <button type="button" class="btn btn-primary" data-goto-sim-page="debate">Avançar: 3. Comparar 2 Escolas &amp; Quiz →</button>
             </div>
           </div>
 
-          <!-- ARENA LADO A LADO ("QUAL LADO FAZ MAIS SENTIDO PARA VOCÊ?") -->
-          <div class="arena-section">
-            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:.6rem;margin-bottom:.35rem">
-              <div>
-                <h3 class="section-title" style="margin:0">Qual Lado Faz Mais Sentido para Você?</h3>
-                <p class="section-lead" style="margin:.2rem 0 0">
-                  Veja exatamente a sua combinação atual julgada pelas duas grandes escolas econômicas — e alterne a lente dos gráficos em 1 clique.
-                </p>
-              </div>
-              <button type="button" class="btn btn-sm" id="btn-reopen-quiz">Refazer ou abrir Teste de Perfil ↑</button>
-            </div>
-            <div id="sim-two-sides"></div>
-          </div>
-
-          <!-- RAIO-X ESTUDO 08 — NOVA EQUIPE ECONÔMICA LULA IV (23/12/2026) -->
-          <section class="lula4-xray" id="sim-lula4-xray" aria-labelledby="lula4-xray-title">
-            <div class="lula4-head">
-              <div>
-                <div style="display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;margin-bottom:.35rem">
-                  <span class="badge badge-indigo">Estudo 08 · Atualizado em 23/12/2026</span>
-                  <span class="badge badge-amber">Foco: Agenda Liberal-Ortodoxa &amp; Equipe Plural</span>
-                </div>
-                <h3 class="section-title" id="lula4-xray-title" style="margin:0">Raio-X da Nova Equipe Econômica (Lula IV · 2027–2036)</h3>
-                <p class="section-lead citizen-only" style="margin:.3rem 0 0">
-                  O que esperar de uma agenda mais liberal-ortodoxa (estilo <strong>Samuel Pessôa</strong> na SPE) frente ao teste de estresse de um <strong>Congresso travado</strong> e à convergência da <strong>equipe plural anunciada por Luiz Carlos Trabuco</strong>?
-                </p>
-                <p class="section-lead deep-only" style="margin:.3rem 0 0">
-                  Decomposição marginal dos 3 pilares da agenda ortodoxa (<code>L1</code>), horizontes de 3, 4 e 10 anos (<code>2029 · 2030 · 2036</code>) e análise probabilística Monte Carlo (<code>1.000 sorteios</code>, <code>SEED = 202508</code>) com paridade matemática exata ao motor v6.
-                </p>
-              </div>
-              <div class="lula4-head-actions">
-                <button type="button" class="btn btn-primary btn-sm" id="btn-e08-load-l1">Carregar Agenda Samuel Pessôa ↑</button>
-                <button type="button" class="btn btn-sm" id="btn-e08-load-l3">Carregar Equipe Plural ↑</button>
-              </div>
-            </div>
-
-            <div class="lula4-team-strip" id="e08-team-strip"></div>
-
-            <!-- Visual 1: Decomposição dos 3 Pilares -->
-            <div class="chart-card" style="margin-top:1rem">
-              <div class="chart-head">
+          <!-- ============================================================
+               SUB-PÁGINA 3 — COMPARAR 2 ESCOLAS & QUIZ DE PERFIL (30s)
+               ============================================================ -->
+          <div class="sim-subpage" id="sim-page-debate">
+            <div class="arena-section" style="margin-top:0">
+              <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:.6rem;margin-bottom:.55rem">
                 <div>
-                  <h4 class="chart-title">Decomposição da Agenda Samuel Pessôa (2036): O Que Entrega Cada Pilar?</h4>
-                  <p class="chart-sub">Contribuição marginal de cada peça (Só Fiscal → + Produtividade/Tributária → + Spread Bancário → Diferencial Plural L3)</p>
+                  <h3 class="section-title" style="margin:0">Qual Lado Faz Mais Sentido para Você?</h3>
+                  <p class="section-lead" style="margin:.2rem 0 0">
+                    Compare sua simulação atual nas duas escolas econômicas ou faça o teste rápido de 30 segundos.
+                  </p>
                 </div>
-                <div class="pill-group" id="e08-pilar-metric">
-                  <button type="button" class="pill-btn active" data-metric="pib">Ganho no PIB</button>
-                  <button type="button" class="pill-btn" data-metric="renda40">Renda 40% Pobres</button>
-                  <button type="button" class="pill-btn" data-metric="dbgg">Alívio na Dívida</button>
+                <button type="button" class="btn btn-primary btn-sm" id="btn-reopen-quiz">Abrir Teste de Perfil (30s)</button>
+              </div>
+
+              <!-- Gaveta Expansível do Mini-Quiz -->
+              <div class="quiz-drawer" id="sim-quiz-drawer">
+                <div class="quiz-card" id="sim-quiz-box">
+                  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem;margin-bottom:.65rem">
+                    <div>
+                      <span class="badge badge-indigo">Teste Rápido · 100% Apartidário</span>
+                      <h4 style="margin:.35rem 0 0;font-family:var(--font-serif);font-size:1.05rem">Descubra seu Perfil Econômico e Teste a Visão Oposta</h4>
+                    </div>
+                    <div style="display:flex;align-items:center;gap:.6rem">
+                      <span style="font-size:.76rem;color:var(--muted)">3 perguntas · sem certo ou errado</span>
+                      <button type="button" class="btn btn-sm" id="btn-quiz-close">Fechar teste &times;</button>
+                    </div>
+                  </div>
+
+                  <div class="quiz-q" data-q="q1">
+                    <p class="quiz-q-title">1. Hoje, o que mais trava o Brasil na sua opinião?</p>
+                    <div class="quiz-opts">
+                      <label class="quiz-opt"><input type="radio" name="quiz-q1" value="orto" /><span>Dívida pública crescente, rigidez do orçamento e baixa produtividade do setor privado</span></label>
+                      <label class="quiz-opt"><input type="radio" name="quiz-q1" value="hib" /><span>Gargalos nos dois lados: contas públicas rígidas somadas a pouco investimento e crédito caro</span></label>
+                      <label class="quiz-opt"><input type="radio" name="quiz-q1" value="hetero" /><span>Juros reais excessivos, décadas de corte em obras públicas e perda de peso da indústria</span></label>
+                    </div>
+                  </div>
+
+                  <div class="quiz-q" data-q="q2">
+                    <p class="quiz-q-title">2. Quando o governo investe mais em obras e infraestrutura, o que você acha que acontece?</p>
+                    <div class="quiz-opts">
+                      <label class="quiz-opt"><input type="radio" name="quiz-q2" value="orto" /><span>Se elevar a dívida sem compensação, aumenta o risco fiscal, encarece os juros e freia o setor privado</span></label>
+                      <label class="quiz-opt"><input type="radio" name="quiz-q2" value="hib" /><span>Pode gerar alto retorno econômico, mas só se tiver boa seleção de projetos e âncora fiscal junto</span></label>
+                      <label class="quiz-opt"><input type="radio" name="quiz-q2" value="hetero" /><span>Estimula o investimento privado complementar, amplia emprego e o crescimento ajuda a pagar a conta</span></label>
+                    </div>
+                  </div>
+
+                  <div class="quiz-q" data-q="q3">
+                    <p class="quiz-q-title">3. Qual deve ser a prioridade nº 1 para os próximos 10 anos?</p>
+                    <div class="quiz-opts">
+                      <label class="quiz-opt"><input type="radio" name="quiz-q3" value="orto" /><span>Estabilizar a dívida e derrubar o juro neutro primeiro, abrindo espaço ao investimento privado</span></label>
+                      <label class="quiz-opt"><input type="radio" name="quiz-q3" value="hib" /><span>Combinar âncora fiscal com obras seletivas, reforma de produtividade e redução do spread bancário</span></label>
+                      <label class="quiz-opt"><input type="radio" name="quiz-q3" value="hetero" /><span>Reduzir juros e spread, reindustrializar o país e fortalecer a renda da base primeiro</span></label>
+                    </div>
+                  </div>
+
+                  <div style="display:flex;flex-wrap:wrap;gap:.55rem;align-items:center">
+                    <button type="button" class="btn btn-primary" id="btn-quiz-eval">Ver meu perfil e testar no simulador</button>
+                    <button type="button" class="btn btn-sm" id="btn-quiz-clear">Limpar respostas</button>
+                  </div>
+                  <div id="sim-quiz-result" style="display:none"></div>
                 </div>
               </div>
-              <div class="chart-takeaway" id="e08-pilar-takeaway"></div>
-              <div class="chart-legend" id="legend-e08-pilares"></div>
-              <div class="chart-box" id="chart-e08-pilares"></div>
-              <div class="chart-source">Fonte: Estudo 08 (`estudo08_decomposicao_pilares_pessoa.csv`, motor v6 SFC vs. NK sobre baseline real de out/2026).</div>
+
+              <div id="sim-two-sides"></div>
             </div>
 
-            <!-- Visual 2: Comparador de 3 Horizontes (2029, 2030, 2036) -->
-            <div class="lula4-subhead">
-              <h4>Linha do Tempo: Curto Prazo (2029) · Fim do Mandato (2030) · Ano 10 (2036)</h4>
-              <p>Clique em qualquer cenário abaixo para carregá-lo instantaneamente nos controles do simulador acima.</p>
-            </div>
-            <div class="lula4-horizons-grid" id="e08-horizons-grid"></div>
-
-            <!-- Modo Técnico: Monte Carlo (1.000 sorteios) -->
-            <div class="deep-only" style="margin-top:1.1rem">
-              <div class="table-toolbar">
-                <div>
-                  <h4 style="margin:0;font-size:.94rem">Robustez Probabilística — Monte Carlo (1.000 sorteios · <code>SEED = 202508</code>)</h4>
-                  <p class="section-lead" style="margin:.15rem 0 0;font-size:.78rem">Intervalo [P5–P95] variando simultaneamente &phi;<sub>d</sub>, &lambda;<sub>infra</sub>, multiplicador k, execução fiscal e juros globais.</p>
+            <details class="sim-disclosure" style="margin-top:1.1rem">
+              <summary>
+                <span>Ver resumo das principais conclusões dos 9 cenários (2027–2036)</span>
+                <span class="sim-disclosure-hint">Expandir síntese ▾</span>
+              </summary>
+              <div class="sim-disclosure-body">
+                <div class="conclusions-box" style="margin-top:0">
+                  <h3>Principais Conclusões do Simulador (2027–2036)</h3>
+                  <div class="conclusions-grid">
+                    <div class="conc-col">
+                      <h4 style="color:var(--teal)">Lição Central dos 9 Cenários</h4>
+                      <ul>
+                        <li><strong>A pior armadilha é o Ajuste Travado (40%–65%):</strong> tanto na EC 143 parcial quanto na agenda ortodoxa barrada no Congresso (<code>L2</code>), o país perde PIB (<code>-1,5%</code> a <code>-4,3%</code>) e renda dos 40% mais pobres, asfixia o custeio (<code>0,33%</code> PIB) e a dívida segue subindo.</li>
+                        <li><strong>Austeridade pura sem obras (<code>L1</code>) divide radicalmente as escolas:</strong> sucesso na lente Ortodoxa (<code>+10,3%</code> PIB, dívida <code>83,8%</code>), mas estagnação (<code>+0,5%</code>) e perda na base (<code>-3,1%</code>) na lente Heterodoxa (Kaldor-Verdoorn).</li>
+                      </ul>
+                    </div>
+                    <div class="conc-col">
+                      <h4 style="color:var(--emerald)">Onde Há Consenso (SFC = NK)</h4>
+                      <ul>
+                        <li><strong>Pacto Híbrido (6)</strong> é a convergência sustentável plena: entrega <code>+10,3%–13,5%</code> de PIB, <code>+10%–13%</code> de renda na base e desliga o gatilho em <code>2032</code> nas duas escolas. A <strong>Equipe Plural Lula IV (9)</strong> também entrega ganho positivo em ambas (<code>+6,3%</code> a <code>+10,9%</code> PIB), desde que financie obras com corte integral de renúncias/PPPs.</li>
+                      </ul>
+                    </div>
+                    <div class="conc-col">
+                      <h4 style="color:var(--amber)">Simetria das Divergências</h4>
+                      <ul>
+                        <li>No <strong>Impulso Desenvolvimentista (5)</strong>, a Heterodoxa aplaude (<code>+8,2%</code> PIB, serviços protegidos) e a Ortodoxa alerta (juros <code>12,3%</code>, dívida <code>191,8%</code>).</li>
+                        <li>Na <strong>Agenda Samuel Pessôa (7)</strong>, ocorre o <strong>espelho exato</strong>: a Ortodoxa aplaude (<code>+10,3%</code> PIB, juro <code>2,3%</code>, dívida <code>83,8%</code>) e a Heterodoxa alerta (PIB <code>+0,5%</code>, renda 40% <code>-3,1%</code>, custeio <code>0,35%</code>).</li>
+                      </ul>
+                    </div>
+                  </div>
                 </div>
-                <button type="button" class="btn btn-primary btn-sm" id="btn-csv-e08">Baixar CSV Estudo 08</button>
               </div>
-              <div class="table-wrap">
-                <table>
-                  <thead>
-                    <tr>
-                      <th>Cenário (2036)</th>
-                      <th>Escola</th>
-                      <th class="num">&Delta;PIB Mediana [P5–P95]</th>
-                      <th class="num">DBGG Mediana [P5–P95]</th>
-                      <th class="num">P(DBGG &lt; 100%)</th>
-                      <th class="num">P(PIB &gt; Inércia)</th>
-                      <th class="num">P(Gatilho OFF)</th>
-                      <th class="num">P(Asfixia 2036)</th>
-                    </tr>
-                  </thead>
-                  <tbody id="e08-mc-table-body"></tbody>
-                </table>
-              </div>
-            </div>
-          </section>
+            </details>
 
-          <div class="deep-cta-banner citizen-only">
-            <p>Quer abrir o <strong>Laboratório de Premissas</strong> (&phi;<sub>d</sub>, &lambda;<sub>infra</sub>, multiplicador k), ver a tabela Monte Carlo (1.000 sorteios) do Estudo 08 e exportar sua simulação em CSV?</p>
-            <button type="button" class="btn btn-primary btn-sm btn-open-tech">Ativar Modo Técnico →</button>
-          </div>
-
-          <div class="conclusions-box">
-            <h3>Principais Conclusões do Simulador (2027–2036)</h3>
-            <div class="conclusions-grid">
-              <div class="conc-col">
-                <h4 style="color:var(--teal)">Lição Central dos 9 Cenários</h4>
-                <ul>
-                  <li><strong>A pior armadilha é o Ajuste Travado (40%–65%):</strong> tanto na EC 143 parcial quanto na agenda ortodoxa barrada no Congresso (<code>L2</code>), o país perde PIB e renda dos 40% mais pobres, asfixia o custeio (<code>0,33%</code> PIB) e a dívida segue subindo.</li>
-                  <li><strong>Na agenda estilo Samuel Pessôa (<code>L1</code>):</strong> o fiscal derruba 64%–73% da dívida, mas <strong>Reforma Tributária/PTF (+5,5 a +6,3 p.p.) e queda de spread (+3,0 p.p.)</strong> são o motor real do PIB e da renda.</li>
-                </ul>
-              </div>
-              <div class="conc-col">
-                <h4 style="color:var(--emerald)">Onde Há Consenso (SFC = NK)</h4>
-                <ul>
-                  <li><strong>Pacto Híbrido (6)</strong> e <strong>Agenda Pessôa completa (7)</strong> estabilizam a dívida e desligam o gatilho sem asfixia final. A <strong>Equipe Plural Lula IV (9)</strong> entrega ainda mais PIB (<code>+9,2%</code> a <code>+10,9%</code>) e renda na base (<code>+7,7%</code> a <code>+10,0%</code>), desde que financie obras sem afrouxar o corte de renúncias.</li>
-                </ul>
-              </div>
-              <div class="conc-col">
-                <h4 style="color:var(--amber)">Onde as Escolas Divergem</h4>
-                <ul>
-                  <li>No curto prazo (<code>2027–2029</code>) de <code>L1</code>, a visão Heterodoxa projeta leve freada inicial (<code>-0,07%</code> PIB em 2027), enquanto a Ortodoxa já projeta ganho positivo pela queda rápida dos juros.</li>
-                  <li>No <strong>Impulso Desenvolvimentista (5)</strong>, a visão Heterodoxa vê forte expansão com serviços protegidos, enquanto a Ortodoxa alerta para juros próximos de <code>10%</code> e dívida acima de <code>170%</code> PIB.</li>
-                </ul>
-              </div>
+            <div class="sim-page-footer">
+              <button type="button" class="btn btn-primary" data-goto-sim-page="simular">← Voltar: 1. Simular (Big Numbers)</button>
+              <button type="button" class="btn" data-goto-sim-page="equipe">2. Ver Equipe Trabuco 2027</button>
             </div>
           </div>
         </section>

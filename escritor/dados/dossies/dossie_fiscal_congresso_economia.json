@@ -1,7 +1,7 @@
 {
   "dossie_id": "dossie_fiscal_congresso_economia",
   "tema": "Economia, Impostos & Orçamento",
-  "gerado_em_utc": "2026-12-23T18:19:38.259Z",
+  "gerado_em_utc": "2026-12-23T19:15:25.645Z",
   "pilares_conectados": [
     "congresso",
     "economia",
@@ -319,7 +319,7 @@
       "sistema": "BRASIL_ECONOMIA_AUDIT",
       "descricao": "Séries oficiais IBGE, BCB SGS, Tesouro RTN, BIS, FMI, WDI e PWT 11.0 (1989–2026*)",
       "url": "saidas/simulador_web/dados_simulador_audit.json",
-      "raw_sha256": "3f7c452420586922710dde1dd62b855d10fe50b0e6342b4c21f7d490604afeda"
+      "raw_sha256": "d50d5d3e5d045c5cbead5c43d2fdc7f1f393c35bdeaf5db781b731cca22fea5c"
     },
     {
       "sistema": "RADAR_EMENDAS_SQLITE",

@@ -59,7 +59,7 @@ SCHOOL_DEFAULTS = {
         "eta_y_r": 0.16,
         "eta_r_fbkf": 0.18,
         "crowding_in": 0.45,
-        "histerese": 0.14,
+        "histerese": 0.16,
         "el_fx_ind": 0.13,
         "el_fx_y": 0.07,
         "el_fx_pi": 0.05,
@@ -224,10 +224,19 @@ def simulate_single_model(inputs: dict, school_key: str, custom_params: dict | N
         dd_from_26 = clamp(d - b["dbgg0"], -20.0, 40.0)
         eff_phi_d = p["phi_d"] * 0.65 if school_key == "NK" else p["phi_d"]
         cred_strength = (min(1.0, (a - 0.55) / 0.45) * ramp3) if a >= 0.70 else (0.25 * a * ramp3)
-        cred_r_cut = (2.25 if school_key == "NK" else 0.85) * cred_strength
-        prim_bonus = (0.55 if school_key == "NK" else 0.18) * max(0.0, s_t + 0.27)
-        ptf_bonus = (0.45 if school_key == "NK" else 0.20) * ptf_target * ramp4
-        spread_r_bonus = (0.14 if school_key == "NK" else 0.06) * (-spread_t)
+        ptf_eff_mult = (
+            1.0
+            if school_key == "NK"
+            else clamp(0.42 + 0.70 * (gnd4_t - b["gnd4_0_pct"]) - 0.12 * a + 0.015 * max(0.0, cambio_t), 0.30, 1.05)
+        )
+        cred_r_cut = (2.25 if school_key == "NK" else 0.30) * cred_strength
+        prim_bonus = (0.55 if school_key == "NK" else 0.07) * max(0.0, s_t + 0.27)
+        ptf_bonus = (0.45 if school_key == "NK" else 0.65 * ptf_eff_mult) * ptf_target * ramp4
+        spread_r_bonus = (
+            0.14
+            if school_key == "NK"
+            else (0.06 + 0.14 * min(1.0, max(0.0, (gnd4_t - 0.55) / 0.65)))
+        ) * (-spread_t)
         r_star_0 = 6.0 if school_key == "NK" else 5.6
         r_star = clamp(
             r_star_0 + eff_phi_d * dd_from_26 - cred_r_cut - prim_bonus - ptf_bonus - spread_r_bonus,
@@ -240,18 +249,44 @@ def simulate_single_model(inputs: dict, school_key: str, custom_params: dict | N
         r = clamp(0.45 * r + 0.55 * r_target, 1.8, 13.5)
 
         gnd4_pot = p["lambda_infra"] * (gnd4_t - b["gnd4_0_pct"]) * 2.0
-        spread_pot = (-spread_t) * 0.042
-        asfixia_drag = (0.24 + (0.10 if gnd4_t < 0.50 else 0.0)) if (custeio < 0.49 and a < 0.75) else (0.06 if custeio < 0.45 else 0.0)
+        spread_pot = (-spread_t) * (
+            0.042 if school_key == "NK" else (0.026 + 0.022 * min(1.0, max(0.0, gnd4_t - 0.55)))
+        )
+        if school_key == "NK":
+            asfixia_drag = (
+                (0.24 + (0.10 if gnd4_t < 0.50 else 0.0))
+                if (custeio < 0.49 and a < 0.75)
+                else (0.06 if custeio < 0.45 else 0.0)
+            )
+        else:
+            asfixia_drag = (
+                (0.28 + (0.12 if gnd4_t < 0.50 else 0.0))
+                if (custeio < 0.49 and a < 0.75)
+                else ((0.22 if gnd4_t < 0.80 else 0.08) if custeio < 0.45 else 0.0)
+            )
         hist_drag = p["histerese"] * max(0.0, -hiato)
-        g_pot = clamp(1.95 + ptf_target * ramp5 + gnd4_pot + spread_pot - asfixia_drag - hist_drag, 0.5, 4.6)
+        g_pot = clamp(
+            1.95 + ptf_target * ptf_eff_mult * ramp5 + gnd4_pot + spread_pot - asfixia_drag - hist_drag,
+            0.5,
+            4.6,
+        )
 
         d_gnd4 = gnd4_t - gnd4_prev
         d_prim_nao_obra = (s_t - s_prev) + fator_custo_gnd4 * d_gnd4
-        impulso_fiscal = p["k_mult"] * (1.15 * d_gnd4 - 0.62 * d_prim_nao_obra)
+        auster_level_drag = (
+            0.18 * max(0.0, s_t - 0.30) * max(0.0, 1.0 - (gnd4_t - 0.55) * 1.4)
+            if school_key == "SFC"
+            else 0.0
+        )
+        impulso_fiscal = p["k_mult"] * (1.15 * d_gnd4 - 0.62 * d_prim_nao_obra) - auster_level_drag
 
         r_gap = r - 6.0
         hiato_novo = clamp(
-            0.44 * hiato + impulso_fiscal - p["eta_y_r"] * r_gap * 0.34 + (-spread_t) * 0.07 + p["el_fx_y"] * d_cambio,
+            0.44 * hiato
+            + impulso_fiscal
+            - p["eta_y_r"] * r_gap * 0.34
+            + (-spread_t) * (0.07 if school_key == "NK" else 0.05)
+            + p["el_fx_y"] * d_cambio,
             -5.5,
             5.5,
         )
@@ -266,7 +301,12 @@ def simulate_single_model(inputs: dict, school_key: str, custom_params: dict | N
         )
         fx_level_pi = (0.035 if school_key == "NK" else 0.015) * max(0.0, cambio_t)
         pi_target = clamp(
-            3.1 + p["kappa_pi"] * hiato + p["el_fx_pi"] * d_cambio + fx_level_pi - 0.32 * ptf_target * ramp4 + fiscal_pi,
+            3.1
+            + p["kappa_pi"] * hiato
+            + p["el_fx_pi"] * d_cambio
+            + fx_level_pi
+            - 0.32 * ptf_target * ptf_eff_mult * ramp4
+            + fiscal_pi,
             2.0,
             9.5,
         )
@@ -285,7 +325,7 @@ def simulate_single_model(inputs: dict, school_key: str, custom_params: dict | N
             + (1.0 + p["crowding_in"]) * (gnd4_t - b["gnd4_0_pct"])
             - p["eta_r_fbkf"] * (r - 6.8) * 0.65
             + (-spread_t) * 0.18
-            + 0.35 * ptf_target * ramp4
+            + 0.35 * ptf_target * ptf_eff_mult * ramp4
             + (0.04 if school_key == "SFC" else -0.02) * cambio_t,
             12.5,
             24.5,
@@ -297,14 +337,24 @@ def simulate_single_model(inputs: dict, school_key: str, custom_params: dict | N
             + p["el_fx_ind"] * cambio_t
             + 0.35 * (gnd4_t - b["gnd4_0_pct"])
             + (-spread_t) * 0.11
-            + 0.65 * ptf_target * ramp4
+            + 0.65 * ptf_target * ptf_eff_mult * ramp4
             - 0.12 * max(0.0, r - 7.5),
             10.5,
             19.5,
         )
         ind = 0.55 * ind + 0.45 * ind_target
 
-        corte_social_efetivo = (-0.42 if a < 0.70 else -0.18) if (ec143_ativo and gatilho) else 0.0
+        if ec143_ativo and gatilho:
+            if a < 0.70:
+                corte_social_efetivo = -0.42
+            elif school_key == "SFC" and gnd4_t < 0.80:
+                corte_social_efetivo = -0.38
+            else:
+                corte_social_efetivo = -0.18
+        elif school_key == "SFC" and a >= 0.85 and gnd4_t < 0.70:
+            corte_social_efetivo = -0.14
+        else:
+            corte_social_efetivo = 0.0
         ganho_social_gnd4 = 0.28 * max(0.0, gnd4_t - b["gnd4_0_pct"])
         imposto_inflac = -0.28 * max(0.0, pi - 4.5)
         renda40 = renda40 * (1.0 + (0.90 * g + corte_social_efetivo + ganho_social_gnd4 + imposto_inflac) / 100.0)

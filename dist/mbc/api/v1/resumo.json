@@ -1,5 +1,5 @@
 {
-  "gerado_em_utc": "2026-12-23T18:19:38.414Z",
+  "gerado_em_utc": "2026-12-23T19:15:19.359Z",
   "aviso_metodologico": "Portal cívico estritamente consultivo, aberto e apartidário. Exibe apenas dados de fontes oficiais com proveniência rastreável, sem emitir acusações ou juízos partidários.",
   "economia": {
     "periodo_historico": "1989–2026*",
@@ -18,8 +18,8 @@
     "proveniencia": {
       "fonte_sistema": "BRASIL_ECONOMIA_AUDIT",
       "fonte_url": "saidas/simulador_web/dados_simulador_audit.json",
-      "coletado_em": "2026-12-23T18:01:03Z",
-      "raw_sha256": "3f7c452420586922710dde1dd62b855d10fe50b0e6342b4c21f7d490604afeda"
+      "coletado_em": "2026-12-23T18:43:09Z",
+      "raw_sha256": "d50d5d3e5d045c5cbead5c43d2fdc7f1f393c35bdeaf5db781b731cca22fea5c"
     }
   },
   "emendas": {

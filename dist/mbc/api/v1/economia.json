@@ -1,7 +1,7 @@
 {
   "meta": {
     "projeto": "Brasil Economia — Simulador Web Interativo Aberto",
-    "gerado_em_utc": "2026-12-23T18:19:38.414Z",
+    "gerado_em_utc": "2026-12-23T19:15:19.359Z",
     "fontes": [
       "BCB SGS (Séries 433, 4390, 432, 13521, 10844, 4449, 11427, 11752, 13762, 5793, 5760, 20786, 21082, 3546, 27574) & Olinda Focus IPCA 12m",
       "IBGE SIDRA (Contas Nacionais 1846/1621, Contas Econômicas 2072 e PNAD Contínua 6381/4097/8529)",
@@ -9,7 +9,7 @@
       "BIS (WS_CBPOL) / FMI (WEO & PFMH) / World Bank (WDI) / Penn World Table 11.0 (FRED) / OECD MEI (10Y) / Ipeadata (Swap 360d, EMBI+, Salário Mínimo)"
     ],
     "nota_2026": "Os dados de 2026 correspondem ao acumulado oficial em 12 meses até out/nov/dez de 2026 (RTN/BCB/IBGE) sobre PIB 4T até 2026Q3 (preliminar).",
-    "raw_sha256": "3f7c452420586922710dde1dd62b855d10fe50b0e6342b4c21f7d490604afeda"
+    "raw_sha256": "d50d5d3e5d045c5cbead5c43d2fdc7f1f393c35bdeaf5db781b731cca22fea5c"
   },
   "kpis": {
     "cagr_pib_pc_1990_2024": 1.31,
