@@ -1,0 +1,20 @@
+{
+  "agente": "Agente 04 — Produtor Editorial Multimídia (MBC)",
+  "iniciado_em_utc": "2026-12-23T04:38:02.100Z",
+  "concluido_em_utc": "2026-12-23T04:39:39.249Z",
+  "data_edicao": "2026-12-23",
+  "modo_ia": true,
+  "artigo_principal": {
+    "id": "artigo_2026-12-23_congresso_pl_plp_pec",
+    "data": "2026-12-23",
+    "trilha": "congresso",
+    "titulo": "Congresso, Orçamento e Emendas: como as decisões impactam sua cidade e a economia",
+    "versao_schema": "2.0.0",
+    "tem_grafico": true,
+    "tem_exemplo_pratico": true,
+    "tem_infografico_fluxo": true,
+    "tem_roteiro_reels": true
+  },
+  "reel_status": "gerado_com_narracao_ptbr",
+  "total_artigos_acervo": 7
+}

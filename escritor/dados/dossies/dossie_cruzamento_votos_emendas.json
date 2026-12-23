@@ -1,7 +1,7 @@
 {
   "dossie_id": "dossie_cruzamento_votos_emendas",
   "tema": "Transparência Parlamentar & Rastreabilidade",
-  "gerado_em_utc": "2026-12-22T19:01:39.612Z",
+  "gerado_em_utc": "2026-12-23T04:43:31.633Z",
   "pilares_conectados": [
     "congresso",
     "emendas",
@@ -20,28 +20,28 @@
         "valor_repassado": 1688229377.33
       },
       {
+        "uf": "AM",
+        "municipios": 23,
+        "emendas": 55,
+        "valor_repassado": 744402432.39
+      },
+      {
+        "uf": "AP",
+        "municipios": 13,
+        "emendas": 60,
+        "valor_repassado": 714545885.32
+      },
+      {
+        "uf": "MA",
+        "municipios": 25,
+        "emendas": 80,
+        "valor_repassado": 708382073.38
+      },
+      {
         "uf": "MG",
         "municipios": 53,
         "emendas": 128,
         "valor_repassado": 705191186.73
-      },
-      {
-        "uf": "DF",
-        "municipios": 1,
-        "emendas": 45,
-        "valor_repassado": 489532971.26
-      },
-      {
-        "uf": "RJ",
-        "municipios": 32,
-        "emendas": 136,
-        "valor_repassado": 324004257.66
-      },
-      {
-        "uf": "MT",
-        "municipios": 54,
-        "emendas": 103,
-        "valor_repassado": 300828986.11
       }
     ]
   },
@@ -59,40 +59,40 @@
         "total": 9
       }
     ],
-    "emendas_total": 1268,
+    "emendas_total": 3668,
     "emendas_por_tipo": [
       {
         "tipo_lacuna": "SEM_FORNECEDOR_FINAL_PUBLICADO",
         "severidade": "atencao",
-        "total": 431
+        "total": 1261
       },
       {
         "tipo_lacuna": "EMPENHO_SEM_EXECUCAO_DECLARADA",
         "severidade": "info",
-        "total": 407
+        "total": 1215
       },
       {
         "tipo_lacuna": "SEM_PAGAMENTOS_PONTA",
         "severidade": "atencao",
-        "total": 242
-      },
-      {
-        "tipo_lacuna": "SEM_CONTRATO_PNCP",
-        "severidade": "atencao",
-        "total": 85
+        "total": 791
       },
       {
         "tipo_lacuna": "SEM_CONTA_EXCLUSIVA",
         "severidade": "lacuna_critica",
-        "total": 65
+        "total": 171
+      },
+      {
+        "tipo_lacuna": "SEM_CONTRATO_PNCP",
+        "severidade": "atencao",
+        "total": 168
       },
       {
         "tipo_lacuna": "CNPJ_SEM_ENRIQUECIMENTO_RFB",
         "severidade": "info",
-        "total": 38
+        "total": 62
       }
     ],
-    "minutas_lai_totais": 845
+    "minutas_lai_totais": 2413
   },
   "fatos_economia": {
     "gnd4_2026_pct": 0.55,
@@ -110,7 +110,7 @@
       "sistema": "RADAR_EMENDAS_SQLITE",
       "descricao": "Base SQLite auditada de Emendas Parlamentares (CGU, Transferegov, PNCP, TCE-SP, Receita/BrasilAPI)",
       "url": "transparencia/dados/processed/radar_emendas.sqlite",
-      "raw_sha256": "6fbc44e3c6774aafbdba426c5db216d4601cc621165612b09b030b35e2f9b578"
+      "raw_sha256": "8f70028331db0135f2468f29fe9fdb35d5df3e7f5abb04889fe29a84ffd7c9ff"
     },
     {
       "sistema": "CONGRESSO_MBC_SQLITE",

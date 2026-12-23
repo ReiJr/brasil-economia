@@ -46,6 +46,19 @@ export function montarDossies({ outDir = PATHS.outDir } = {}) {
 
   const sim = JSON.parse(fs.readFileSync(PATHS.simJson, 'utf8'));
   const kpisEco = sim.aba1?.kpis || {};
+  const serieRecente = (sim.aba1?.serie_anual || []).filter((r) => Number(r.ano) >= 2019).map((r) => ({
+    periodo: r.periodo,
+    ano: r.ano,
+    ipca_pct: r.ipca_pct,
+    selic_pct: r.selic_pct,
+    juro_real_pct: r.juro_real_pct,
+    juros_nominais_pct_pib: r.juros_nominais_pct_pib,
+    dbgg_pct_pib: r.dbgg_pct_pib,
+    gnd4_pct_pib: r.gnd4_pct_pib,
+    spread_pp: r.spread_pp,
+    desocupacao_pct: r.desocupacao_pct,
+    rendimento_real_brl: r.rendimento_real_brl,
+  }));
 
   const dbEme = new DatabaseSync(PATHS.radarDb, { readOnly: true });
   const dbCong = new DatabaseSync(PATHS.congressoDb, { readOnly: true });
@@ -220,7 +233,10 @@ export function montarDossies({ outDir = PATHS.outDir } = {}) {
           primario_rtn_2026_pct_pib: kpisEco.primario_rtn_2026_pct_pib,
           gnd4_2026_pct: kpisEco.gnd4_2026_pct,
           fbkf_2025_pct: kpisEco.fbkf_2025_pct,
+          spread_credito_2025_pp: kpisEco.spread_credito_2025_pp,
           desocupacao_2026_out_pct: kpisEco.desocupacao_2026_out_pct,
+          informalidade_ult_pct: kpisEco.informalidade_ult_pct,
+          serie_recente: serieRecente,
           nota_2026: sim.meta?.nota_2026,
         },
         fatos_emendas: {

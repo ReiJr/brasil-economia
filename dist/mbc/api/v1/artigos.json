@@ -1,10 +1,11 @@
 {
   "meta": {
-    "atualizado_em_utc": "2026-12-22T19:55:43.782Z",
-    "versao_schema": "1.0.0",
+    "atualizado_em_utc": "2026-12-23T04:38:28.973Z",
+    "versao_schema": "2.0.0",
+    "cadencia": "Segunda, Quarta e Sexta-feira às 08h00 BRT (Azure Logic App)",
     "protocolo": "escritor/PROTOCOLO_ESCRITOR.md",
-    "agente": "escritor/agentes/03_agente_editor_artigos_diarios.md",
-    "total_artigos": 6,
+    "agente": "escritor/agentes/04_agente_produtor_multimidia.md",
+    "total_artigos": 7,
     "trilhas": [
       {
         "id": "economia",
@@ -28,9 +29,274 @@
       }
     ],
     "aviso_editorial": "Artigo educativo, consultivo e apartidário do Movimento Brasil Conhece (MBC). Baseado exclusivamente em séries oficiais auditadas (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara e Senado). Não constitui recomendação de investimento nem acusação contra pessoas ou partidos.",
-    "raw_sha256": "0f698a057b25aaff7d1f6fcd49108b12756706a23b64884e901ec9abba0c310a"
+    "raw_sha256": "acecc7df44d1ad84415ab29d905b96e71279628630434caab5d20606bc69db5b"
   },
   "artigos": [
+    {
+      "id": "artigo_2026-12-23_congresso_pl_plp_pec",
+      "data": "2026-12-23",
+      "versao_schema": "2.0.0",
+      "trilha": "congresso",
+      "trilha_label": "Congresso & Orçamento",
+      "titulo": "Congresso, Orçamento e Emendas: como as decisões impactam sua cidade e a economia",
+      "subtitulo": "Na janela oficial de 2026, veja como as votações no Congresso influenciam o orçamento público, os juros e os recursos que chegam aos municípios.",
+      "tempo_leitura_min": 6,
+      "status": "editorial_ia_validado",
+      "origem_redacao": "azure_ai_foundry",
+      "destaques_numericos": [
+        {
+          "valor": "67",
+          "rotulo": "Votações no Congresso",
+          "contexto": "Período de 2026-11-10 a 2026-12-17",
+          "fonte": "Câmara / Senado"
+        },
+        {
+          "valor": "R$ 13,69 bilhões",
+          "rotulo": "Valor total alocado em emendas",
+          "contexto": "Em 2.205 emendas parlamentares para 729 municípios",
+          "fonte": "CGU / Transferegov"
+        },
+        {
+          "valor": "83,7%",
+          "rotulo": "Dívida Bruta do Governo Geral (DBGG)",
+          "contexto": "Percentual do PIB em 2026 (até outubro)",
+          "fonte": "Tesouro Nacional"
+        },
+        {
+          "valor": "9,18%",
+          "rotulo": "Juro real oficial",
+          "contexto": "Taxa acima da inflação em outubro de 2026",
+          "fonte": "Banco Central do Brasil (BCB)"
+        }
+      ],
+      "grafico_principal": {
+        "tipo": "barras_horizontais",
+        "titulo": "Raio-X das votações no Congresso (2026-11-10 a 2026-12-17)",
+        "subtitulo": "Comparação entre itens de pauta, votações totais, nominais e simbólicas",
+        "unidade": " registros",
+        "fonte": "Câmara dos Deputados (API v2) & Senado Dados Abertos · MBC",
+        "dados": [
+          {
+            "label": "Itens de pauta",
+            "valor": 237,
+            "destaque": false
+          },
+          {
+            "label": "Votações totais",
+            "valor": 67,
+            "destaque": true
+          },
+          {
+            "label": "Votações nominais",
+            "valor": 23,
+            "destaque": false,
+            "nota": "Com lista individual de votos"
+          },
+          {
+            "label": "Votações simbólicas",
+            "valor": 44,
+            "destaque": false,
+            "nota": "Acordo de lideranças"
+          }
+        ]
+      },
+      "secoes": [
+        {
+          "subtitulo": "1. O que o Congresso decide e como isso afeta o orçamento público",
+          "paragrafos": [
+            "O Congresso Nacional vota projetos que vão desde leis ordinárias (PL), que afetam o dia a dia, até propostas que mudam a Constituição (PEC). Essas decisões influenciam diretamente o orçamento público, que é o planejamento de quanto o governo pode gastar e investir.",
+            "Entre novembro e dezembro de 2026, foram 67 votações oficiais, incluindo 23 nominais, onde é possível ver o voto individual de cada parlamentar. Essas votações definem prioridades para o país e impactam indicadores econômicos como a Dívida Bruta do Governo Geral (DBGG), que está em 83,7% do PIB, e a taxa de juros real, que permanece alta em 9,18%."
+          ]
+        },
+        {
+          "subtitulo": "2. Emendas parlamentares: o elo entre Brasília e sua cidade",
+          "paragrafos": [
+            "Paralelamente às votações, o Congresso indica emendas parlamentares, que são recursos orçamentários destinados a estados e municípios para obras, serviços e investimentos locais.",
+            "Em 2026, foram acompanhadas 2.205 emendas distribuídas em 729 municípios, totalizando R$ 13,69 bilhões alocados. Deste montante, 57,4% já foram executados, ou seja, efetivamente aplicados no território.",
+            "Esse mecanismo conecta as decisões do Congresso com a realidade local, impactando diretamente a qualidade de vida dos cidadãos."
+          ]
+        },
+        {
+          "subtitulo": "3. Como as decisões do Congresso influenciam a economia e o seu bolso",
+          "paragrafos": [
+            "As votações aprovam gastos e políticas que afetam a economia nacional. Um orçamento público equilibrado ajuda a controlar a dívida e a inflação, o que pode refletir em juros menores e mais empregos.",
+            "Por outro lado, um aumento da dívida pública pode pressionar os juros para cima, como mostra o juro real oficial de 9,18% em 2026, acima da inflação de 4,63%. Isso encarece o crédito e pode impactar o custo de vida e o orçamento doméstico.",
+            "Portanto, entender o que é votado no Congresso ajuda a compreender os efeitos econômicos que chegam até você."
+          ]
+        },
+        {
+          "subtitulo": "4. Transparência e cidadania: como acompanhar e cobrar seus representantes",
+          "paragrafos": [
+            "O Movimento Brasil Conhece (MBC) oferece ferramentas para que qualquer cidadão acompanhe as votações, veja quem votou o quê e entenda o impacto das decisões.",
+            "No portal MBC, é possível filtrar votações por tema, consultar a execução das emendas no seu estado e município, e verificar o histórico dos parlamentares.",
+            "Essa transparência fortalece a cidadania ativa, permitindo que você cobre seus representantes com base em fatos e dados oficiais."
+          ]
+        }
+      ],
+      "exemplo_pratico": {
+        "titulo": "Na prática: conferindo em 3 minutos o que o Congresso votou e como isso impacta sua cidade",
+        "cenario": "Imagine que você quer saber se seu deputado votou a favor de um projeto que pode trazer recursos para a saúde do seu município.",
+        "passos_calculo": [
+          "Passo 1: Acesse o pilar Congresso no portal MBC e filtre para mostrar apenas votações nominais, onde o voto individual aparece.",
+          "Passo 2: Busque o nome do seu deputado e veja como ele votou no projeto de interesse.",
+          "Passo 3: Vá para o pilar Emendas e confira se há emendas vinculadas ao seu município e o valor já executado."
+        ],
+        "conclusao": "Assim, você entende a relação entre o voto do parlamentar, o orçamento aprovado e os recursos que chegam na sua cidade, tudo com dados oficiais e sem complicação."
+      },
+      "infografico_fluxo": {
+        "titulo": "Da votação em Brasília até o impacto na sua vida",
+        "etapas": [
+          {
+            "passo": "1",
+            "pilar": "Congresso",
+            "titulo": "Decisão e votação",
+            "descricao": "O plenário vota projetos que definem gastos, leis e prioridades."
+          },
+          {
+            "passo": "2",
+            "pilar": "Economia",
+            "titulo": "Impacto fiscal",
+            "descricao": "As decisões influenciam a dívida pública, juros e inflação."
+          },
+          {
+            "passo": "3",
+            "pilar": "Emendas",
+            "titulo": "Recursos para municípios",
+            "descricao": "Emendas indicam valores para obras e serviços locais."
+          },
+          {
+            "passo": "4",
+            "pilar": "Você",
+            "titulo": "Acompanhe e cobre",
+            "descricao": "Use o Portal MBC para consultar votos e execução das emendas."
+          }
+        ]
+      },
+      "debate_economico": {
+        "visao_ortodoxa": "A visão ortodoxa destaca que o controle rigoroso do orçamento, com previsão clara dos impactos fiscais antes das votações, é essencial para manter a dívida pública sob controle e permitir a queda sustentável dos juros, beneficiando a economia no longo prazo.",
+        "visao_heterodoxa": "A visão heterodoxa argumenta que as decisões do Congresso devem considerar também os benefícios sociais e produtivos das leis, como investimentos em saúde, educação e infraestrutura, que podem gerar crescimento econômico e melhorar a qualidade de vida, mesmo que aumentem temporariamente a dívida."
+      },
+      "dica_cidada": {
+        "titulo": "Como acompanhar a pauta do Congresso sem se perder",
+        "passos": [
+          "No portal MBC, filtre as votações para mostrar somente as de mérito, ocultando requerimentos e destaques.",
+          "Use os filtros temáticos para encontrar votações que impactam sua vida, como Economia, Saúde ou Educação.",
+          "Verifique sempre se a votação foi nominal (com voto individual) ou simbólica antes de compartilhar informações."
+        ]
+      },
+      "acoes_no_portal": [
+        {
+          "pilar": "Congresso",
+          "titulo": "Placar & Votações de Mérito",
+          "descricao": "Explore as 67 votações auditadas com filtros por tema e casa legislativa.",
+          "href": "../congresso/index.html",
+          "cta": "Abrir Congresso"
+        },
+        {
+          "pilar": "Congresso",
+          "titulo": "Glossário Legislativo",
+          "descricao": "Entenda termos como PL, PLP, PEC e votação simbólica em segundos.",
+          "href": "../congresso/index.html?tab=tab-glossario",
+          "cta": "Ver Glossário"
+        },
+        {
+          "pilar": "Emendas",
+          "titulo": "Radar de Emendas Parlamentares",
+          "descricao": "Veja como o orçamento aprovado se traduz em repasses para os 27 estados.",
+          "href": "../emendas/index.html",
+          "cta": "Abrir Emendas"
+        }
+      ],
+      "roteiro_reels": {
+        "duracao_alvo_seg": 39,
+        "voz": "pt-BR-ThalitaMultilingualNeural",
+        "cenas": [
+          {
+            "id": "gancho",
+            "visual": "capa",
+            "titulo_tela": "Como o Congresso impacta seu bolso?",
+            "texto_tela": "Descubra em 40 segundos como votações influenciam orçamento, juros e recursos na sua cidade.",
+            "narracao": "Você sabe como as decisões do Congresso chegam até sua cidade e afetam sua vida financeira? Vamos entender juntos."
+          },
+          {
+            "id": "grafico",
+            "visual": "grafico",
+            "titulo_tela": "67 votações no Congresso",
+            "texto_tela": "23 nominais com voto individual, 44 simbólicas por acordo de lideranças.",
+            "narracao": "Entre novembro e dezembro de 2026, foram 67 votações, sendo 23 nominais, onde cada voto é registrado e público."
+          },
+          {
+            "id": "exemplo",
+            "visual": "exemplo",
+            "titulo_tela": "Emendas: dinheiro para sua cidade",
+            "texto_tela": "R$ 13,69 bilhões alocados em 729 municípios para obras e serviços locais.",
+            "narracao": "Essas votações indicam emendas que já liberaram quase 14 bilhões de reais para municípios, impactando saúde, educação e infraestrutura."
+          },
+          {
+            "id": "acao",
+            "visual": "fluxo",
+            "titulo_tela": "Acompanhe no Portal MBC",
+            "texto_tela": "Veja votos nominais, filtre por tema e confira execução das emendas.",
+            "narracao": "No portal Movimento Brasil Conhece, você confere quem votou o quê e acompanha o destino dos recursos na sua região."
+          },
+          {
+            "id": "cta",
+            "visual": "cta",
+            "titulo_tela": "brasilconhece.com.br",
+            "texto_tela": "Transparência real para você acompanhar o Congresso e o orçamento.",
+            "narracao": "Acesse brasilconhece.com.br e fortaleça sua cidadania com informações oficiais e claras."
+          }
+        ]
+      },
+      "pergunta_reflexao": "Você acha que todas as votações que impactam o orçamento deveriam ter registro nominal e estimativa pública do impacto fiscal?",
+      "resumo_whatsapp": "🏛️ *Congresso, Orçamento e Emendas: entenda como as decisões impactam sua cidade e a economia*\n\nEntre nov e dez/2026, foram 67 votações no Congresso, com 23 nominais. R$ 13,69 bi em emendas para 729 municípios, enquanto a dívida pública está em 83,7% do PIB e o juro real em 9,18%.\n\nConfira como acompanhar e cobrar seus representantes em 3 minutos no portal MBC.\n\nLeia mais em brasilconhece.com.br",
+      "links_mbc": [
+        {
+          "label": "Placar & Votações do Congresso",
+          "href": "../congresso/index.html"
+        },
+        {
+          "label": "Glossário Legislativo",
+          "href": "../congresso/index.html?tab=tab-glossario"
+        },
+        {
+          "label": "Radar de Emendas Parlamentares",
+          "href": "../emendas/index.html"
+        }
+      ],
+      "nota_editorial": "Artigo educativo, consultivo e apartidário do Movimento Brasil Conhece (MBC). Baseado exclusivamente em séries oficiais auditadas (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara e Senado). Não constitui recomendação de investimento nem acusação contra pessoas ou partidos.",
+      "fontes_oficiais": [
+        {
+          "sistema": "BRASIL_ECONOMIA_AUDIT",
+          "descricao": "Séries oficiais IBGE, BCB SGS, Tesouro RTN, BIS, FMI, WDI e PWT 11.0 (1989–2026*)",
+          "url": "saidas/simulador_web/dados_simulador_audit.json",
+          "raw_sha256": "af78645880ce6ac1b3cdd06bc5b31787421fafccf5e570a36fe49d466634f9d7"
+        },
+        {
+          "sistema": "RADAR_EMENDAS_SQLITE",
+          "descricao": "Base SQLite auditada de Emendas Parlamentares (CGU, Transferegov, PNCP, TCE-SP, Receita/BrasilAPI)",
+          "url": "transparencia/dados/processed/radar_emendas.sqlite",
+          "raw_sha256": "8f70028331db0135f2468f29fe9fdb35d5df3e7f5abb04889fe29a84ffd7c9ff"
+        },
+        {
+          "sistema": "CONGRESSO_MBC_SQLITE",
+          "descricao": "Base SQLite auditada do Dia Legislativo Federal (Câmara API v2 e Senado Dados Abertos)",
+          "url": "legislativo/dados/processed/congresso.sqlite",
+          "raw_sha256": "ad4c4d4d699fd9b44609dfe436063039a4ccb4cf12dbcbdcb78c83a3db409937"
+        }
+      ],
+      "midia": {
+        "infografico_rel": "cards/artigo_2026-12-23_congresso_pl_plp_pec/infografico.jpg",
+        "slides_rel": [
+          "cards/artigo_2026-12-23_congresso_pl_plp_pec/slide_01.jpg",
+          "cards/artigo_2026-12-23_congresso_pl_plp_pec/slide_02.jpg",
+          "cards/artigo_2026-12-23_congresso_pl_plp_pec/slide_03.jpg",
+          "cards/artigo_2026-12-23_congresso_pl_plp_pec/slide_04.jpg"
+        ],
+        "reel_mp4_url": "https://mbcbrprodvmuizfuh.blob.core.windows.net/reels/artigo_2026-12-23_congresso_pl_plp_pec.mp4",
+        "reel_poster_rel": "cards/artigo_2026-12-23_congresso_pl_plp_pec/reel_poster.jpg"
+      }
+    },
     {
       "id": "artigo_2026-12-22_protecao_bolso_juros",
       "data": "2026-12-22",

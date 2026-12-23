@@ -18,6 +18,7 @@
 - [Metodologia, Protocolos & API Aberta](https://brasilconhece.com.br/sobre/index.html): Regras anti-viés, não-acusação, LGPD e documentação técnica
 
 ## Artigos Cidadãos Recentes (HTML estático indexável)
+- [Congresso, Orçamento e Emendas: como as decisões impactam sua cidade e a economia (23/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-23_congresso_pl_plp_pec.html): Na janela oficial de 2026, veja como as votações no Congresso influenciam o orçamento público, os juros e os recursos que chegam aos municípios.
 - [Como proteger o orçamento da família em um país de juros e spread altos (22/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-22_protecao_bolso_juros.html): Educação financeira cidadã sem fórmulas mágicas: entendendo inflação, crédito caro e reserva de emergência a partir dos dados oficiais do BCB e IBGE.
 - [Banco Central, Selic e Dívida: por que os juros pesam tanto no Brasil? (21/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-21_economia_bc_juros.html): Com juro real de 9,18% e Dívida Bruta em 83,7% do PIB, o novo Estudo 07 do MBC mostra o que os dados de 1989 a 2026 revelam.
 - [Como proteger o orçamento da família em um país de juros e spread altos (20/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-20_protecao_bolso_juros.html): Educação financeira cidadã sem fórmulas mágicas: entendendo inflação, crédito caro e reserva de emergência a partir dos dados oficiais do BCB e IBGE.
@@ -82,6 +83,36 @@
 - **PL 6147/2026 (Câmara, 2026-12-17)**: Altera o Decreto-Lei n.º 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir o uso de capacete de motociclista que dificulte a identificação do agente como causa especial de aumento de pena no crime de roubo. | Placar: Simbólica
 
 ## Acervo Integral de Artigos Cidadãos Diários
+### Congresso, Orçamento e Emendas: como as decisões impactam sua cidade e a economia (23/12/2026 · Congresso & Orçamento)
+URL: https://brasilconhece.com.br/artigos/artigo_2026-12-23_congresso_pl_plp_pec.html
+
+Na janela oficial de 2026, veja como as votações no Congresso influenciam o orçamento público, os juros e os recursos que chegam aos municípios.
+
+#### 1. O que o Congresso decide e como isso afeta o orçamento público
+O Congresso Nacional vota projetos que vão desde leis ordinárias (PL), que afetam o dia a dia, até propostas que mudam a Constituição (PEC). Essas decisões influenciam diretamente o orçamento público, que é o planejamento de quanto o governo pode gastar e investir.
+Entre novembro e dezembro de 2026, foram 67 votações oficiais, incluindo 23 nominais, onde é possível ver o voto individual de cada parlamentar. Essas votações definem prioridades para o país e impactam indicadores econômicos como a Dívida Bruta do Governo Geral (DBGG), que está em 83,7% do PIB, e a taxa de juros real, que permanece alta em 9,18%.
+
+#### 2. Emendas parlamentares: o elo entre Brasília e sua cidade
+Paralelamente às votações, o Congresso indica emendas parlamentares, que são recursos orçamentários destinados a estados e municípios para obras, serviços e investimentos locais.
+Em 2026, foram acompanhadas 2.205 emendas distribuídas em 729 municípios, totalizando R$ 13,69 bilhões alocados. Deste montante, 57,4% já foram executados, ou seja, efetivamente aplicados no território.
+Esse mecanismo conecta as decisões do Congresso com a realidade local, impactando diretamente a qualidade de vida dos cidadãos.
+
+#### 3. Como as decisões do Congresso influenciam a economia e o seu bolso
+As votações aprovam gastos e políticas que afetam a economia nacional. Um orçamento público equilibrado ajuda a controlar a dívida e a inflação, o que pode refletir em juros menores e mais empregos.
+Por outro lado, um aumento da dívida pública pode pressionar os juros para cima, como mostra o juro real oficial de 9,18% em 2026, acima da inflação de 4,63%. Isso encarece o crédito e pode impactar o custo de vida e o orçamento doméstico.
+Portanto, entender o que é votado no Congresso ajuda a compreender os efeitos econômicos que chegam até você.
+
+#### 4. Transparência e cidadania: como acompanhar e cobrar seus representantes
+O Movimento Brasil Conhece (MBC) oferece ferramentas para que qualquer cidadão acompanhe as votações, veja quem votou o quê e entenda o impacto das decisões.
+No portal MBC, é possível filtrar votações por tema, consultar a execução das emendas no seu estado e município, e verificar o histórico dos parlamentares.
+Essa transparência fortalece a cidadania ativa, permitindo que você cobre seus representantes com base em fatos e dados oficiais.
+
+**Visão Ortodoxa / Novo-Keynesiana:** A visão ortodoxa destaca que o controle rigoroso do orçamento, com previsão clara dos impactos fiscais antes das votações, é essencial para manter a dívida pública sob controle e permitir a queda sustentável dos juros, beneficiando a economia no longo prazo.
+**Visão Heterodoxa / Pós-Keynesiana:** A visão heterodoxa argumenta que as decisões do Congresso devem considerar também os benefícios sociais e produtivos das leis, como investimentos em saúde, educação e infraestrutura, que podem gerar crescimento econômico e melhorar a qualidade de vida, mesmo que aumentem temporariamente a dívida.
+
+**Para refletir:** Você acha que todas as votações que impactam o orçamento deveriam ter registro nominal e estimativa pública do impacto fiscal?
+**Nota editorial:** Artigo educativo, consultivo e apartidário do Movimento Brasil Conhece (MBC). Baseado exclusivamente em séries oficiais auditadas (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara e Senado). Não constitui recomendação de investimento nem acusação contra pessoas ou partidos.
+
 ### Como proteger o orçamento da família em um país de juros e spread altos (22/12/2026 · Proteção & Educação Financeira)
 URL: https://brasilconhece.com.br/artigos/artigo_2026-12-22_protecao_bolso_juros.html
 

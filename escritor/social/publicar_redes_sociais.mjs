@@ -31,6 +31,7 @@ const REGISTRO_FILE = path.join(ROOT, 'escritor', 'dados', 'publicacoes_sociais.
 const GRAPH_VERSION = process.env.META_GRAPH_VERSION || 'v22.0';
 const GRAPH_BASE = `https://graph.facebook.com/${GRAPH_VERSION}`;
 const SITE_BASE = (process.env.MBC_SITE_BASE || 'https://brasilconhece.com.br').replace(/\/+$/, '');
+const REELS_BASE = (process.env.MBC_REELS_BASE_URL || 'https://mbcbrprodvmuizfuh.blob.core.windows.net/reels').replace(/\/+$/, '');
 
 const HASHTAGS_POR_TRILHA = {
   economia: '#BrasilConhece #EconomiaBrasileira #BancoCentral #Selic #DadosOficiais #EducacaoEconomica',
@@ -119,10 +120,33 @@ export function montarLegendas(artigo) {
     .join('\n')
     .slice(0, 2100);
 
+  const legendaReels = [
+    `🎬 ${artigo.titulo}`,
+    '',
+    `📌 ${trilhaLabel} · ${fmtDataBr(artigo.data)}`,
+    '',
+    artigo.subtitulo,
+    '',
+    `💬 ${artigo.pergunta_reflexao}`,
+    'Salve este Reels e leia o artigo completo com gráficos interativos e fontes oficiais em brasilconhece.com.br (link na bio).',
+    '',
+    'ℹ️ Conteúdo educativo, apartidário e 100% auditável (IBGE, BCB, Tesouro, CGU, Câmara e Senado).',
+    `${hashtags} #ReelsBrasil #EducacaoCivica`,
+  ]
+    .filter((line, idx, arr) => !(line === '' && arr[idx - 1] === ''))
+    .join('\n')
+    .slice(0, 2100);
+
+  const reelUrl = artigo.midia?.reel_mp4_url || `${REELS_BASE}/${artigo.id}.mp4`;
+  const reelPosterUrl = `${SITE_BASE}/artigos/cards/${artigo.id}/reel_poster.jpg`;
+
   return {
     urlArtigo,
     legendaInstagram,
     legendaFacebook,
+    legendaReels,
+    reelUrl,
+    reelPosterUrl,
     slidesUrls: [1, 2, 3, 4].map((n) => `${SITE_BASE}/artigos/cards/${artigo.id}/slide_0${n}.jpg`),
     slidesLocais: [1, 2, 3, 4].map((n) => path.join(CARDS_DIR, artigo.id, `slide_0${n}.jpg`)),
   };
@@ -309,6 +333,77 @@ async function publicarNoFacebook({ pageId, pageToken, slidesUrls, legendaFacebo
   };
 }
 
+async function verificarReelDisponivel(reelUrl, tentativas = 4, intervaloMs = 5000) {
+  for (let i = 1; i <= tentativas; i += 1) {
+    try {
+      const r = await fetch(reelUrl, { method: 'HEAD' });
+      const ct = r.headers.get('content-type') || '';
+      const cl = Number(r.headers.get('content-length') || 0);
+      if (r.ok && (ct.includes('video') || ct.includes('octet-stream')) && cl > 50000) {
+        return true;
+      }
+    } catch {
+      // ignora e tenta novamente
+    }
+    if (i < tentativas) {
+      await new Promise((res) => setTimeout(res, intervaloMs));
+    }
+  }
+  return false;
+}
+
+async function publicarReelNoInstagram({ igUserId, accessToken, videoUrl, coverUrl, legendaReels }) {
+  const params = {
+    media_type: 'REELS',
+    video_url: videoUrl,
+    caption: legendaReels,
+    share_to_feed: 'true',
+  };
+  if (coverUrl) {
+    try {
+      const head = await fetch(coverUrl, { method: 'HEAD' });
+      if (head.ok) params.cover_url = coverUrl;
+    } catch {
+      // segue sem cover_url customizada
+    }
+  }
+
+  const container = await graphRequest(`${igUserId}/media`, {
+    method: 'POST',
+    params,
+    accessToken,
+  });
+
+  // Vídeos Reels podem levar de 20s a 120s de processamento na Meta
+  await aguardarContainerIg(container.id, accessToken, 40, 4000);
+
+  const published = await graphRequest(`${igUserId}/media_publish`, {
+    method: 'POST',
+    params: { creation_id: container.id },
+    accessToken,
+  });
+
+  return {
+    ig_reel_id: published.id,
+    ig_reel_container_id: container.id,
+  };
+}
+
+async function publicarVideoNoFacebook({ pageId, pageToken, videoUrl, titulo, legendaFacebook }) {
+  const resp = await graphRequest(`${pageId}/videos`, {
+    method: 'POST',
+    params: {
+      file_url: videoUrl,
+      title: titulo,
+      description: legendaFacebook,
+    },
+    accessToken: pageToken,
+  });
+  return {
+    fb_video_id: resp.id,
+  };
+}
+
 async function publicarNoInstagram({ igUserId, accessToken, slidesUrls, legendaInstagram }) {
   // 1. Cria 4 containers filhos do carrossel
   const childIds = [];
@@ -423,8 +518,9 @@ async function main() {
   const pacote = montarLegendas(alvo);
   const valFb = validarLegendaSocial(pacote.legendaFacebook, 'facebook');
   const valIg = validarLegendaSocial(pacote.legendaInstagram, 'instagram');
-  if (!valFb.aprovado || !valIg.aprovado) {
-    throw new Error(`Gate Editorial bloqueou legenda social: ${[...valFb.erros, ...valIg.erros].join('; ')}`);
+  const valReel = validarLegendaSocial(pacote.legendaReels, 'reels');
+  if (!valFb.aprovado || !valIg.aprovado || !valReel.aprovado) {
+    throw new Error(`Gate Editorial bloqueou legenda social: ${[...valFb.erros, ...valIg.erros, ...valReel.erros].join('; ')}`);
   }
 
   const faltandoLocais = pacote.slidesLocais.filter((p) => !fs.existsSync(p));
@@ -445,10 +541,13 @@ async function main() {
           titulo: alvo.titulo,
           slides_verificados: pacote.slidesLocais.length,
           slides_urls: pacote.slidesUrls,
+          reel_url: pacote.reelUrl,
           gate_facebook: valFb,
           gate_instagram: valIg,
+          gate_reels: valReel,
           preview_facebook_chars: pacote.legendaFacebook.length,
           preview_instagram_chars: pacote.legendaInstagram.length,
+          preview_reels_chars: pacote.legendaReels.length,
         },
         null,
         2
@@ -485,15 +584,24 @@ async function main() {
       titulo: alvo.titulo,
       url_artigo: pacote.urlArtigo,
       slides_urls: pacote.slidesUrls,
+      reel_url: pacote.reelUrl,
       fb_post_id: null,
       ig_media_id: null,
+      fb_video_id: null,
+      ig_reel_id: null,
       ig_username: ativos.igUsername || null,
       publicado_em_utc: null,
     };
     registro.publicacoes.unshift(entrada);
   }
 
-  const resultados = { artigo_id: alvo.id, facebook: 'ja_publicado', instagram: 'ja_publicado' };
+  const resultados = {
+    artigo_id: alvo.id,
+    facebook: 'ja_publicado',
+    instagram: 'ja_publicado',
+    facebook_video: 'sem_video_ou_ja_publicado',
+    instagram_reels: 'sem_video_ou_ja_publicado',
+  };
 
   if (!entrada.fb_post_id || forcar) {
     const fbRes = await publicarNoFacebook({
@@ -508,7 +616,6 @@ async function main() {
 
   if (ativos.igUserId) {
     if (!entrada.ig_media_id || forcar) {
-      // Instagram Graph API usa o System User Token com instagram_content_publish (ou Page Token se autorizado)
       const igRes = await publicarNoInstagram({
         igUserId: ativos.igUserId,
         accessToken: token,
@@ -521,6 +628,47 @@ async function main() {
     }
   } else {
     resultados.instagram = 'nao_vinculado_no_graph_api';
+  }
+
+  // Publicação de Vídeo / Reels (se o MP4 estiver disponível no Azure Blob Storage)
+  const reelPronto = await verificarReelDisponivel(pacote.reelUrl);
+  if (reelPronto) {
+    entrada.reel_url = pacote.reelUrl;
+    if (!entrada.fb_video_id || forcar) {
+      try {
+        const fbVid = await publicarVideoNoFacebook({
+          pageId: ativos.pageId,
+          pageToken: ativos.pageToken,
+          videoUrl: pacote.reelUrl,
+          titulo: alvo.titulo,
+          legendaFacebook: pacote.legendaFacebook,
+        });
+        entrada.fb_video_id = fbVid.fb_video_id;
+        resultados.facebook_video = `publicado:${fbVid.fb_video_id}`;
+      } catch (err) {
+        console.warn(`AVISO Vídeo Facebook falhou (carrossel mantido): ${err.message}`);
+        resultados.facebook_video = `erro:${err.message.slice(0, 120)}`;
+      }
+    }
+    if (ativos.igUserId && (!entrada.ig_reel_id || forcar)) {
+      try {
+        const igReel = await publicarReelNoInstagram({
+          igUserId: ativos.igUserId,
+          accessToken: token,
+          videoUrl: pacote.reelUrl,
+          coverUrl: pacote.reelPosterUrl,
+          legendaReels: pacote.legendaReels,
+        });
+        entrada.ig_reel_id = igReel.ig_reel_id;
+        resultados.instagram_reels = `publicado:${igReel.ig_reel_id}`;
+      } catch (err) {
+        console.warn(`AVISO Reels Instagram falhou (carrossel mantido): ${err.message}`);
+        resultados.instagram_reels = `erro:${err.message.slice(0, 120)}`;
+      }
+    }
+  } else {
+    resultados.facebook_video = 'mp4_nao_publicado_no_blob';
+    resultados.instagram_reels = 'mp4_nao_publicado_no_blob';
   }
 
   entrada.publicado_em_utc = new Date().toISOString();

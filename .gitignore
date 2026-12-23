@@ -17,9 +17,11 @@ transparencia/dados/raw/
 # Pacotes zip redundantes já descompactados no repositório
 estudos/02_analise_avancada_gpu/resultados_colab/resultados_colab_gpu.zip
 
-# Cards JPEG gerados automaticamente em build/CI para carrosséis sociais
+# Cards JPEG e vídeos Reels MP4 gerados automaticamente em build/CI
 escritor/dados/cards/
+escritor/dados/reels/
 dist/mbc/artigos/cards/
+dist/mbc/artigos/reels/
 
 # Arquivos temporários de SO / editores
 .DS_Store

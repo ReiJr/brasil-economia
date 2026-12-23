@@ -40,46 +40,198 @@ function fmtBi(v) {
 
 function renderArtigoEstaticoHtml(artigo, todosArtigos) {
   const urlCanon = `${SITE_BASE}/artigos/${encodeURIComponent(artigo.id)}.html`;
-  const ogImage = `${SITE_BASE}/artigos/cards/${encodeURIComponent(artigo.id)}/slide_01.jpg`;
+  const hasGraf = Boolean(artigo.grafico_principal?.dados?.length >= 2);
+  const ogImage = hasGraf
+    ? `${SITE_BASE}/artigos/cards/${encodeURIComponent(artigo.id)}/infografico.jpg`
+    : `${SITE_BASE}/artigos/cards/${encodeURIComponent(artigo.id)}/slide_01.jpg`;
   const dataIso = artigo.data || new Date().toISOString().slice(0, 10);
   const outros = (todosArtigos || []).filter((a) => a.id !== artigo.id).slice(0, 4);
 
+  const midia = artigo.midia || {};
+  const temReel = Boolean(artigo.roteiro_reels?.cenas?.length >= 3 && midia.reel_mp4_url);
+  const posterAbs = `${SITE_BASE}/artigos/cards/${encodeURIComponent(artigo.id)}/reel_poster.jpg`;
+
+  const graphNodes = [
+    {
+      '@type': 'NewsArticle',
+      headline: artigo.titulo,
+      description: artigo.subtitulo,
+      datePublished: `${dataIso}T08:00:00-03:00`,
+      dateModified: `${dataIso}T08:00:00-03:00`,
+      inLanguage: 'pt-BR',
+      isAccessibleForFree: true,
+      image: [ogImage],
+      mainEntityOfPage: { '@type': 'WebPage', '@id': urlCanon },
+      author: {
+        '@type': 'Organization',
+        name: 'Movimento Brasil Conhece (MBC)',
+        url: `${SITE_BASE}/`,
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Movimento Brasil Conhece (MBC)',
+        url: `${SITE_BASE}/`,
+        logo: { '@type': 'ImageObject', url: `${SITE_BASE}/assets/icon.svg` },
+      },
+      articleSection: artigo.trilha_label || artigo.trilha,
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Início', item: `${SITE_BASE}/` },
+        { '@type': 'ListItem', position: 2, name: 'Artigos Cidadãos', item: `${SITE_BASE}/artigos/index.html` },
+        { '@type': 'ListItem', position: 3, name: artigo.titulo, item: urlCanon },
+      ],
+    },
+  ];
+
+  if (temReel) {
+    graphNodes.push({
+      '@type': 'VideoObject',
+      name: `Reels MBC: ${artigo.titulo}`,
+      description: artigo.subtitulo,
+      thumbnailUrl: [posterAbs],
+      uploadDate: `${dataIso}T08:00:00-03:00`,
+      duration: `PT${artigo.roteiro_reels?.duracao_alvo_seg || 36}S`,
+      contentUrl: midia.reel_mp4_url,
+      inLanguage: 'pt-BR',
+      publisher: { '@type': 'Organization', name: 'Movimento Brasil Conhece (MBC)' },
+    });
+  }
+
   const jsonLd = {
     '@context': 'https://schema.org',
-    '@graph': [
-      {
-        '@type': 'NewsArticle',
-        headline: artigo.titulo,
-        description: artigo.subtitulo,
-        datePublished: `${dataIso}T08:00:00-03:00`,
-        dateModified: `${dataIso}T08:00:00-03:00`,
-        inLanguage: 'pt-BR',
-        isAccessibleForFree: true,
-        image: [ogImage],
-        mainEntityOfPage: { '@type': 'WebPage', '@id': urlCanon },
-        author: {
-          '@type': 'Organization',
-          name: 'Movimento Brasil Conhece (MBC)',
-          url: `${SITE_BASE}/`,
-        },
-        publisher: {
-          '@type': 'Organization',
-          name: 'Movimento Brasil Conhece (MBC)',
-          url: `${SITE_BASE}/`,
-          logo: { '@type': 'ImageObject', url: `${SITE_BASE}/assets/icon.svg` },
-        },
-        articleSection: artigo.trilha_label || artigo.trilha,
-      },
-      {
-        '@type': 'BreadcrumbList',
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Início', item: `${SITE_BASE}/` },
-          { '@type': 'ListItem', position: 2, name: 'Artigos Cidadãos', item: `${SITE_BASE}/artigos/index.html` },
-          { '@type': 'ListItem', position: 3, name: artigo.titulo, item: urlCanon },
-        ],
-      },
-    ],
+    '@graph': graphNodes,
   };
+
+  const destaquesHtml = (artigo.destaques_numericos || []).length
+    ? `
+      <div class="art-kpi-grid" aria-label="Números oficiais em destaque">
+        ${artigo.destaques_numericos
+          .slice(0, 4)
+          .map(
+            (d, i) => `
+          <div class="art-kpi-card ${i === 0 ? 'is-gold' : ''}">
+            <span class="art-kpi-val">${escHtml(d.valor)}</span>
+            <span class="art-kpi-lbl">${escHtml(d.rotulo)}</span>
+            <span class="art-kpi-ctx">${escHtml(d.contexto || '')}${d.fonte ? ` · ${escHtml(d.fonte)}` : ''}</span>
+          </div>`
+          )
+          .join('')}
+      </div>`
+    : '';
+
+  let mediaBlockHtml = '';
+  if (hasGraf || temReel) {
+    let chartPart = '';
+    if (hasGraf) {
+      const g = artigo.grafico_principal;
+      const maxAbs = Math.max(...g.dados.map((d) => Math.abs(Number(d.valor || 0))), 1);
+      const unidade = g.unidade || '';
+      const infoRel = midia.infografico_rel || `cards/${encodeURIComponent(artigo.id)}/infografico.jpg`;
+      chartPart = `
+        <div class="art-chart-card" role="region" aria-label="${escHtml(g.titulo)}">
+          <h2 class="art-chart-title">${escHtml(g.titulo)}</h2>
+          ${g.subtitulo ? `<p class="art-chart-sub">${escHtml(g.subtitulo)}</p>` : ''}
+          <div class="art-bars">
+            ${g.dados
+              .map((d) => {
+                const val = Number(d.valor || 0);
+                const pct = Math.max(4, Math.min(100, Math.round((Math.abs(val) / maxAbs) * 100)));
+                const cls = d.destaque ? 'is-highlight' : val < 0 ? 'is-neg' : '';
+                const vFmt = val.toLocaleString('pt-BR', { maximumFractionDigits: 2 });
+                return `
+                  <div class="art-bar-row">
+                    <span class="art-bar-lbl">${escHtml(d.label)}</span>
+                    <div class="art-bar-track"><div class="art-bar-fill ${cls}" style="width:${pct}%"></div></div>
+                    <span class="art-bar-val">${escHtml(vFmt)}${escHtml(unidade)}</span>
+                  </div>`;
+              })
+              .join('')}
+          </div>
+          <div class="art-chart-foot">
+            <span><strong>Fonte oficial:</strong> ${escHtml(g.fonte)}</span>
+            <a href="${escHtml(infoRel)}" target="_blank" rel="noopener noreferrer">Baixar infográfico em HD (1200×675) ↗</a>
+          </div>
+        </div>`;
+    }
+
+    let reelPart = '';
+    if (temReel) {
+      const posterRel = midia.reel_poster_rel || `cards/${encodeURIComponent(artigo.id)}/reel_poster.jpg`;
+      const cenasLi = (artigo.roteiro_reels.cenas || [])
+        .map((c) => `<li><strong>${escHtml(c.titulo_tela)}:</strong> ${escHtml(c.narracao)}</li>`)
+        .join('');
+      reelPart = `
+        <aside class="art-reel-box" aria-label="Resumo em vídeo Reels">
+          <div class="art-reel-head">
+            <span>▶ Reels · Resumo em vídeo</span>
+            <span>~${escHtml(artigo.roteiro_reels?.duracao_alvo_seg || 36)}s</span>
+          </div>
+          <video class="art-reel-video" controls playsinline preload="none" poster="${escHtml(posterRel)}" aria-label="Vídeo explicativo: ${escHtml(artigo.titulo)}">
+            <source src="${escHtml(midia.reel_mp4_url)}" type="video/mp4" />
+            Seu navegador não suporta vídeo HTML5.
+          </video>
+          <details class="art-reel-transcript">
+            <summary>Ler transcrição completa do vídeo</summary>
+            <ol>${cenasLi}</ol>
+          </details>
+        </aside>`;
+    }
+
+    mediaBlockHtml = `<div class="art-media-grid ${reelPart ? '' : 'no-reel'}">${chartPart}${reelPart}</div>`;
+  }
+
+  const exemploHtml = artigo.exemplo_pratico?.passos_calculo?.length
+    ? `
+      <section class="art-example-card" aria-label="Exemplo prático no dia a dia">
+        <h2>${escHtml(artigo.exemplo_pratico.titulo)}</h2>
+        ${artigo.exemplo_pratico.cenario ? `<p style="margin:0 0 8px;font-size:0.93rem;color:var(--ink-soft)">${escHtml(artigo.exemplo_pratico.cenario)}</p>` : ''}
+        <ul class="art-example-steps">
+          ${artigo.exemplo_pratico.passos_calculo.map((p) => `<li>${escHtml(p)}</li>`).join('')}
+        </ul>
+        ${artigo.exemplo_pratico.conclusao ? `<p class="art-example-conclusion">${escHtml(artigo.exemplo_pratico.conclusao)}</p>` : ''}
+      </section>`
+    : '';
+
+  const fluxoHtml = artigo.infografico_fluxo?.etapas?.length
+    ? `
+      <section class="art-flow-wrap" aria-label="Mapa de conexão com o portal">
+        <h2 style="font-family:var(--font-serif);font-size:1.18rem;margin:0;color:var(--ink)">${escHtml(artigo.infografico_fluxo.titulo)}</h2>
+        <div class="art-flow-grid">
+          ${artigo.infografico_fluxo.etapas
+            .map(
+              (et) => `
+            <div class="art-flow-step">
+              <span class="art-flow-badge">${escHtml(et.passo)}. ${escHtml(et.pilar)}</span>
+              <strong>${escHtml(et.titulo)}</strong>
+              <p>${escHtml(et.descricao)}</p>
+            </div>`
+            )
+            .join('')}
+        </div>
+      </section>`
+    : '';
+
+  const acoesPortalHtml = Array.isArray(artigo.acoes_no_portal) && artigo.acoes_no_portal.length
+    ? `
+      <section style="margin-top:22px" aria-label="Ações práticas no Portal MBC">
+        <h2 style="font-family:var(--font-serif);font-size:1.18rem;margin:0;color:var(--emerald-dark)">O que você pode fazer agora no Portal MBC</h2>
+        <div class="art-actions-grid">
+          ${artigo.acoes_no_portal
+            .map(
+              (ac) => `
+            <a class="art-action-card" href="${escHtml(ac.href)}">
+              <span class="art-action-pilar">${escHtml(ac.pilar)}</span>
+              <strong>${escHtml(ac.titulo)}</strong>
+              <p>${escHtml(ac.descricao)}</p>
+              <span class="art-action-cta">${escHtml(ac.cta || 'Abrir no Portal')} →</span>
+            </a>`
+            )
+            .join('')}
+        </div>
+      </section>`
+    : '';
 
   const secoesHtml = (artigo.secoes || [])
     .map(
@@ -189,7 +341,11 @@ function renderArtigoEstaticoHtml(artigo, todosArtigos) {
         </nav>
 
         <article class="card" style="padding:26px">
+          ${destaquesHtml}
+          ${mediaBlockHtml}
           ${secoesHtml}
+          ${exemploHtml}
+          ${fluxoHtml}
           ${debateHtml}
 
           ${passosHtml ? `
@@ -198,11 +354,13 @@ function renderArtigoEstaticoHtml(artigo, todosArtigos) {
             <ul style="margin:0;padding-left:20px;font-size:0.93rem;color:var(--ink-soft);line-height:1.65">${passosHtml}</ul>
           </div>` : ''}
 
+          ${acoesPortalHtml}
+
           <div style="margin-top:18px;background:var(--surface-warm);border-left:4px solid var(--gold-bright);border-radius:10px;padding:14px 16px;font-size:0.94rem;color:var(--ink)">
             <strong>Para refletir:</strong> ${escHtml(artigo.pergunta_reflexao)}
           </div>
 
-          ${linksHtml ? `<div style="margin-top:18px;display:flex;gap:8px;flex-wrap:wrap">${linksHtml} <a class="btn btn-primary btn-sm" href="index.html">Ver todos os artigos →</a></div>` : ''}
+          ${!acoesPortalHtml && linksHtml ? `<div style="margin-top:18px;display:flex;gap:8px;flex-wrap:wrap">${linksHtml} <a class="btn btn-primary btn-sm" href="index.html">Ver todos os artigos →</a></div>` : `<div style="margin-top:18px;display:flex;gap:8px;flex-wrap:wrap"><a class="btn btn-primary btn-sm" href="index.html">Ver todos os artigos →</a></div>`}
 
           <div style="margin-top:22px;padding-top:16px;border-top:1px solid var(--border);font-size:0.82rem;color:var(--muted)">
             <p style="margin:0 0 8px"><strong>Selo Editorial MBC:</strong> ${escHtml(artigo.nota_editorial)}</p>

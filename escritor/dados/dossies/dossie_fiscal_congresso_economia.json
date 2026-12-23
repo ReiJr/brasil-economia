@@ -1,7 +1,7 @@
 {
   "dossie_id": "dossie_fiscal_congresso_economia",
   "tema": "Economia, Impostos & Orçamento",
-  "gerado_em_utc": "2026-12-22T19:01:39.612Z",
+  "gerado_em_utc": "2026-12-23T04:43:31.633Z",
   "pilares_conectados": [
     "congresso",
     "economia",
@@ -194,17 +194,125 @@
     "primario_rtn_2026_pct_pib": -0.27,
     "gnd4_2026_pct": 0.55,
     "fbkf_2025_pct": 16.68,
+    "spread_credito_2025_pp": 21,
     "desocupacao_2026_out_pct": 5.1,
+    "informalidade_ult_pct": 37.5,
+    "serie_recente": [
+      {
+        "periodo": "2019",
+        "ano": 2019,
+        "ipca_pct": 4.31,
+        "selic_pct": 5.95,
+        "juro_real_pct": 1.57,
+        "juros_nominais_pct_pib": 4.97,
+        "dbgg_pct_pib": 74.44,
+        "gnd4_pct_pib": 0.51,
+        "spread_pp": 18.84,
+        "desocupacao_pct": 12.03,
+        "rendimento_real_brl": 3364
+      },
+      {
+        "periodo": "2020",
+        "ano": 2020,
+        "ipca_pct": 4.52,
+        "selic_pct": 2.75,
+        "juro_real_pct": -1.69,
+        "juros_nominais_pct_pib": 4.11,
+        "dbgg_pct_pib": 86.94,
+        "gnd4_pct_pib": 0.55,
+        "spread_pp": 15.91,
+        "desocupacao_pct": 13.47,
+        "rendimento_real_brl": 3500
+      },
+      {
+        "periodo": "2021",
+        "ano": 2021,
+        "ipca_pct": 10.06,
+        "selic_pct": 4.44,
+        "juro_real_pct": -5.11,
+        "juros_nominais_pct_pib": 4.98,
+        "dbgg_pct_pib": 77.31,
+        "gnd4_pct_pib": 0.4,
+        "spread_pp": 14.86,
+        "desocupacao_pct": 13.5,
+        "rendimento_real_brl": 3288
+      },
+      {
+        "periodo": "2022",
+        "ano": 2022,
+        "ipca_pct": 5.78,
+        "selic_pct": 12.38,
+        "juro_real_pct": 6.24,
+        "juros_nominais_pct_pib": 5.82,
+        "dbgg_pct_pib": 71.68,
+        "gnd4_pct_pib": 0.4,
+        "spread_pp": 17.99,
+        "desocupacao_pct": 9.51,
+        "rendimento_real_brl": 3200
+      },
+      {
+        "periodo": "2023",
+        "ano": 2023,
+        "ipca_pct": 4.62,
+        "selic_pct": 13.03,
+        "juro_real_pct": 8.04,
+        "juros_nominais_pct_pib": 6.56,
+        "dbgg_pct_pib": 73.83,
+        "gnd4_pct_pib": 0.54,
+        "spread_pp": 20.45,
+        "desocupacao_pct": 8.04,
+        "rendimento_real_brl": 3375
+      },
+      {
+        "periodo": "2024",
+        "ano": 2024,
+        "ipca_pct": 4.83,
+        "selic_pct": 10.89,
+        "juro_real_pct": 5.78,
+        "juros_nominais_pct_pib": 8.07,
+        "dbgg_pct_pib": 76.27,
+        "gnd4_pct_pib": 0.51,
+        "spread_pp": 18.66,
+        "desocupacao_pct": 6.92,
+        "rendimento_real_brl": 3523
+      },
+      {
+        "periodo": "2025",
+        "ano": 2025,
+        "ipca_pct": 4.26,
+        "selic_pct": 14.33,
+        "juro_real_pct": 9.66,
+        "juros_nominais_pct_pib": 7.91,
+        "dbgg_pct_pib": 78.64,
+        "gnd4_pct_pib": 0.55,
+        "spread_pp": 20.32,
+        "desocupacao_pct": 5.95,
+        "rendimento_real_brl": 3654
+      },
+      {
+        "periodo": "2026*",
+        "ano": 2026,
+        "ipca_pct": 4.63,
+        "selic_pct": null,
+        "juro_real_pct": 9.18,
+        "juros_nominais_pct_pib": 8.99,
+        "dbgg_pct_pib": 83.7,
+        "gnd4_pct_pib": 0.55,
+        "spread_pp": null,
+        "desocupacao_pct": 5.1,
+        "rendimento_real_brl": 3791
+      }
+    ],
     "nota_2026": "Os dados de 2026 correspondem ao acumulado oficial em 12 meses até out/nov/dez de 2026 (RTN/BCB/IBGE) sobre PIB 4T até 2026Q3 (preliminar)."
   },
   "fatos_emendas": {
-    "total_emendas": 741,
-    "total_alocado": 3507786779.09,
-    "total_empenhado": 3431083985.49,
-    "total_executado": 1920152286.29,
-    "taxa_execucao_pct": 54.74,
-    "total_lacunas": 1268,
-    "total_minutas_lai": 823
+    "total_emendas": 2205,
+    "total_alocado": 13689517945.73,
+    "total_empenhado": 13612815152.13,
+    "total_executado": 7858588748.15,
+    "taxa_execucao_pct": 57.41,
+    "total_lacunas": 3668,
+    "total_minutas_lai": 2391
   },
   "fontes_oficiais": [
     {
@@ -217,7 +325,7 @@
       "sistema": "RADAR_EMENDAS_SQLITE",
       "descricao": "Base SQLite auditada de Emendas Parlamentares (CGU, Transferegov, PNCP, TCE-SP, Receita/BrasilAPI)",
       "url": "transparencia/dados/processed/radar_emendas.sqlite",
-      "raw_sha256": "6fbc44e3c6774aafbdba426c5db216d4601cc621165612b09b030b35e2f9b578"
+      "raw_sha256": "8f70028331db0135f2468f29fe9fdb35d5df3e7f5abb04889fe29a84ffd7c9ff"
     },
     {
       "sistema": "CONGRESSO_MBC_SQLITE",

@@ -88,19 +88,31 @@ async function run() {
     assert.ok(checkFin.erros.some((e) => e.includes('recomendacao_ativo_irregular')));
     console.log('PASS : Gate editorial de artigos bloqueia recomendação financeira irregular');
 
-    // Teste 10: Publicador social gera legendas válidas (FB + IG) e bloqueia conteúdo irregular
+    // Teste 10: Publicador social gera legendas válidas (FB + IG + Reels) e bloqueia conteúdo irregular
     const pacoteSocial = montarLegendas(seedRes.gerados[0]);
     assert.equal(pacoteSocial.slidesUrls.length, 4, 'Carrossel deve ter exatamente 4 slides');
     assert.equal(validarLegendaSocial(pacoteSocial.legendaFacebook, 'facebook').aprovado, true);
     assert.equal(validarLegendaSocial(pacoteSocial.legendaInstagram, 'instagram').aprovado, true);
+    assert.equal(validarLegendaSocial(pacoteSocial.legendaReels, 'reels').aprovado, true);
     assert.equal(
       validarLegendaSocial(`${pacoteSocial.legendaInstagram} Compre ações de XYZ com retorno garantido!`, 'instagram').aprovado,
       false,
       'Gate social deve rejeitar recomendação financeira irregular'
     );
-    console.log('PASS : Publicador social gera legendas FB/IG válidas e aplica Gate Editorial');
+    console.log('PASS : Publicador social gera legendas FB/IG/Reels válidas e aplica Gate Editorial');
 
-    console.log('\nTotal de testes do módulo escritor/ aprovados: 10/10');
+    // Teste 11: Schema Multimídia v2.0.0 completo (gráfico real, exemplo prático, fluxo 4 etapas, roteiro Reels)
+    for (const art of seedRes.gerados) {
+      assert.equal(art.versao_schema, '2.0.0', `Artigo ${art.id} deve usar schema 2.0.0`);
+      assert.ok(art.grafico_principal?.dados?.length >= 2, `Artigo ${art.id} deve conter grafico_principal com dados reais`);
+      assert.ok(art.exemplo_pratico?.passos_calculo?.length >= 2, `Artigo ${art.id} deve conter exemplo_pratico`);
+      assert.ok(art.infografico_fluxo?.etapas?.length >= 3, `Artigo ${art.id} deve conter infografico_fluxo`);
+      assert.ok(art.acoes_no_portal?.length >= 2, `Artigo ${art.id} deve conter acoes_no_portal`);
+      assert.ok(art.roteiro_reels?.cenas?.length >= 4, `Artigo ${art.id} deve conter roteiro_reels`);
+    }
+    console.log('PASS : Agente 04 produz artigos v2.0.0 com gráfico real, exemplo prático, fluxo, ações e roteiro Reels');
+
+    console.log('\nTotal de testes do módulo escritor/ aprovados: 11/11');
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true });
   }

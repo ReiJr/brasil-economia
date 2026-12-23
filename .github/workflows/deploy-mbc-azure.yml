@@ -5,9 +5,8 @@ on:
     branches: ["main"]
   pull_request:
     branches: ["main"]
-  schedule:
-    # Todo dia às 08:00 BRT (11:00 UTC) — atualiza Congresso, gera Artigo Diário, publica Portal e posta no Facebook + Instagram
-    - cron: "41 13 * * *"
+  # Agendamento oficial migrado para Azure Logic App (mbcbr-prod-scheduler-artigos):
+  # Segunda, Quarta e Sexta-feira às 08:00 BRT (E. South America Standard Time) via workflow_dispatch
   workflow_dispatch:
     inputs:
       coletar_congresso_ao_vivo:
@@ -16,8 +15,14 @@ on:
         default: "true"
         type: choice
         options: ["true", "false"]
+      gerar_reels:
+        description: "Gerar vídeo Reels 9:16 com narração PT-BR (Azure Speech) e publicar no Blob?"
+        required: false
+        default: "true"
+        type: choice
+        options: ["true", "false"]
       publicar_redes_sociais:
-        description: "Ação nas redes sociais (Facebook + Instagram) após o deploy?"
+        description: "Ação nas redes sociais (Facebook + Instagram Carrossel & Reels) após o deploy?"
         required: false
         default: "verificar_credenciais"
         type: choice
@@ -33,7 +38,7 @@ concurrency:
 
 jobs:
   build_and_validate:
-    name: Build Determinístico & Validação Completa (3 Pilares + Escritor + Cards + MCP)
+    name: Build Determinístico & Produção Multimídia Agente 04 (3 Pilares + Artigos v2 + Reels + MCP)
     runs-on: ubuntu-latest
     steps:
       - name: Checkout do repositório
@@ -46,44 +51,81 @@ jobs:
         with:
           node-version: "24"
 
-      - name: Configurar Python 3.12 (gerador de carrossel 1080x1350)
+      - name: Configurar Python 3.12 (Carrossel, Infográficos & Reels 9:16)
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Instalar Pillow para geração determinística dos cards
-        run: python -m pip install --quiet pillow
+      - name: Instalar Pillow e verificar FFmpeg (Reels 1080x1920)
+        run: |
+          python -m pip install --quiet pillow
+          ffmpeg -version | head -n 1
 
       - name: (Opcional/Agendado) Coletar Dia Legislativo Federal ao vivo
-        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.coletar_congresso_ao_vivo == 'true')
+        if: github.event_name == 'workflow_dispatch' && inputs.coletar_congresso_ao_vivo == 'true'
         run: |
           node legislativo/conectores/coletar_dia_legislativo.mjs --dias=45
           node legislativo/rodar_pipeline.mjs
 
-      - name: Gerar Boletins Cross-Pilar e Artigo Diário (Agente Editor + Azure AI Foundry)
+      - name: Agente 04 — Produzir Artigo v2.0.0, Infográficos, Carrossel e Reels 9:16
         env:
           AZURE_AI_ENDPOINT: ${{ secrets.AZURE_AI_ENDPOINT }}
           AZURE_AI_API_KEY: ${{ secrets.AZURE_AI_API_KEY }}
           AZURE_AI_DEPLOYMENT: ${{ vars.AZURE_AI_DEPLOYMENT }}
+          AZURE_SPEECH_REGION: brazilsouth
         run: |
-          node escritor/gerar_boletins.mjs
-          if [ -n "$AZURE_AI_ENDPOINT" ] && [ -n "$AZURE_AI_API_KEY" ]; then
-            node escritor/gerar_artigo_diario.mjs --com-ia
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            REEL_FLAG=""
+            if [ "${{ inputs.gerar_reels }}" = "false" ]; then
+              REEL_FLAG="--sem-reels"
+            fi
+            if [ -n "$AZURE_AI_ENDPOINT" ] && [ -n "$AZURE_AI_API_KEY" ]; then
+              node escritor/orquestrar_producao_editorial.mjs --com-ia $REEL_FLAG
+            else
+              node escritor/orquestrar_producao_editorial.mjs --sem-audio $REEL_FLAG
+            fi
           else
-            node escritor/gerar_artigo_diario.mjs
+            node escritor/gerar_boletins.mjs
+            python escritor/social/gerar_cards_artigo.py --ultimos=15
+            node escritor/social/publicar_redes_sociais.mjs --dry-run
           fi
-          python escritor/social/gerar_cards_artigo.py --ultimos=15
-          node escritor/social/publicar_redes_sociais.mjs --dry-run
           node escritor/testes/rodar_testes.mjs
 
-      - name: Salvar novo artigo diário no acervo do repositório (agendamento ou disparo manual)
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+      - name: Login no Azure via OIDC para publicar Reels MP4 no Blob Storage
+        if: github.event_name == 'workflow_dispatch' && inputs.gerar_reels != 'false' && secrets.AZURE_CLIENT_ID != ''
+        uses: azure/login@v2
+        with:
+          client-id: ${{ secrets.AZURE_CLIENT_ID }}
+          tenant-id: ${{ secrets.AZURE_TENANT_ID }}
+          subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+
+      - name: Publicar Reels MP4 no Azure Blob Storage público (container reels)
+        if: github.event_name == 'workflow_dispatch' && inputs.gerar_reels != 'false' && secrets.AZURE_CLIENT_ID != ''
+        run: |
+          if ls escritor/dados/reels/*.mp4 1> /dev/null 2>&1; then
+            STORAGE_KEY=$(az storage account keys list -g "${{ vars.AZURE_RESOURCE_GROUP || 'rg-mbc-prod' }}" -n mbcbrprodvmuizfuh --query "[0].value" -o tsv)
+            az storage blob upload-batch \
+              --account-name mbcbrprodvmuizfuh \
+              --account-key "$STORAGE_KEY" \
+              --destination reels \
+              --source escritor/dados/reels \
+              --pattern "*.mp4" \
+              --overwrite true \
+              --content-type "video/mp4" \
+              --content-cache-control "public, max-age=31536000" \
+              --only-show-errors
+          else
+            echo "Nenhum MP4 novo em escritor/dados/reels para upload."
+          fi
+
+      - name: Salvar novo artigo no acervo do repositório (agendamento Azure ou disparo manual)
+        if: github.event_name == 'workflow_dispatch'
         run: |
           git config user.name "mbc-editor-bot"
           git config user.email "mbc-editor-bot@users.noreply.github.com"
           git add escritor/dados/artigos_diarios.json escritor/dados/boletins.json
           if ! git diff --cached --quiet; then
-            git commit -m "chore(editor): artigo diário MBC $(date -u +%Y-%m-%d) [skip ci]"
+            git commit -m "chore(editor): edição multimídia MBC $(date -u +%Y-%m-%d) [skip ci]"
             git push
           fi
 
@@ -190,10 +232,8 @@ jobs:
           AZURE_RESOURCE_GROUP: ${{ vars.AZURE_RESOURCE_GROUP }}
 
   publish_social_media:
-    name: Publicar Artigo Diário no Facebook & Instagram (Meta Graph API)
-    if: >-
-      github.event_name == 'schedule' ||
-      (github.event_name == 'workflow_dispatch' && inputs.publicar_redes_sociais != 'false')
+    name: Publicar Carrossel & Reels no Facebook e Instagram (Meta Graph API)
+    if: github.event_name == 'workflow_dispatch' && inputs.publicar_redes_sociais != 'false'
     needs: [build_and_validate, deploy_static_web_app]
     runs-on: ubuntu-latest
     steps:
@@ -218,15 +258,15 @@ jobs:
           python escritor/social/gerar_cards_artigo.py --ultimos=15
 
       - name: Verificar credenciais Meta Graph API (sem publicar)
-        if: github.event_name == 'workflow_dispatch' && inputs.publicar_redes_sociais == 'verificar_credenciais'
+        if: inputs.publicar_redes_sociais == 'verificar_credenciais'
         env:
           META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
           META_FB_PAGE_ID: ${{ secrets.META_FB_PAGE_ID }}
           META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
         run: node escritor/social/publicar_redes_sociais.mjs --verificar-credenciais
 
-      - name: Publicar Carrossel 4 Slides no Facebook e Instagram
-        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.publicar_redes_sociais == 'publicar')
+      - name: Publicar Carrossel 4 Slides + Reels no Facebook e Instagram
+        if: inputs.publicar_redes_sociais == 'publicar'
         env:
           META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
           META_FB_PAGE_ID: ${{ secrets.META_FB_PAGE_ID }}
@@ -234,12 +274,12 @@ jobs:
         run: node escritor/social/publicar_redes_sociais.mjs
 
       - name: Registrar publicação (idempotência) no repositório
-        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.publicar_redes_sociais == 'publicar')
+        if: inputs.publicar_redes_sociais == 'publicar'
         run: |
           git config user.name "mbc-editor-bot"
           git config user.email "mbc-editor-bot@users.noreply.github.com"
           git add escritor/dados/publicacoes_sociais.json
           if ! git diff --cached --quiet; then
-            git commit -m "chore(social): registro de publicação FB/IG $(date -u +%Y-%m-%d) [skip ci]"
+            git commit -m "chore(social): registro de publicação FB/IG + Reels $(date -u +%Y-%m-%d) [skip ci]"
             git push
           fi

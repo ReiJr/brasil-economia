@@ -1,23 +1,23 @@
 {
   "meta": {
-    "gerado_em_utc": "2026-12-22T20:01:06.365Z",
+    "gerado_em_utc": "2026-12-23T04:38:02.573Z",
     "versao_schema": "1.0.0",
     "protocolo": "escritor/PROTOCOLO_ESCRITOR.md",
     "modo_geracao": "sintese_deterministica",
     "total_boletins": 3,
     "aviso_editorial": "Síntese estritamente consultiva, apartidária e auditável (Movimento Brasil Conhece). Todos os números vêm diretamente das bases oficiais do IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara e Senado. A presença conjunta de votos nominais e emendas parlamentares na mesma plataforma tem caráter informativo e NÃO estabelece nexo causal nem constitui acusação.",
-    "raw_sha256": "5ac29ca80e2a37fbe2e4bfd47b86ce69ebc5a272c9c36203bc72976a07cb27a5"
+    "raw_sha256": "65e0db1a839d6d04e63f1a30f189f3920a4b4460a021638840bf13e796a884f3"
   },
   "boletins": [
     {
       "id": "boletim_fiscal_congresso_economia",
       "dossie_id": "dossie_fiscal_congresso_economia",
       "tema": "Economia, Impostos & Orçamento",
-      "publicado_em": "2026-12-22T20:01:06.365Z",
+      "publicado_em": "2026-12-23T04:38:02.573Z",
       "status": "sintese_deterministica",
       "origem_redacao": "sintese_deterministica",
       "titulo": "Pauta fiscal no Congresso, juros reais e orçamento: ligando os 3 pilares",
-      "subtitulo": "Como 8 votações de tema fiscal no Congresso dialogam com a Dívida Bruta de 83,7% e R$ 3,51 bilhões em emendas rastreadas.",
+      "subtitulo": "Como 8 votações de tema fiscal no Congresso dialogam com a Dívida Bruta de 83,7% e R$ 13,69 bilhões em emendas rastreadas.",
       "pilares": [
         "congresso",
         "economia",
@@ -26,10 +26,10 @@
       "blocos": {
         "congresso": {
           "titulo": "1. O que aconteceu no Congresso Nacional",
-          "texto": "Na janela oficial auditada (2026-11-10 a 2026-12-21), foram registradas 67 votações em plenário, incluindo 8 deliberações com impacto fiscal, tributário ou orçamentário mapeado. Entre os itens indexados estão: PL 5086/2026 (Câmara, 2026-12-21); PL 5294/2025 (Câmara, 2026-12-17); MPV 1393/2026 (Câmara, 2026-12-17).",
+          "texto": "Na janela oficial auditada (2026-11-10 a 2026-12-17), foram registradas 67 votações em plenário, incluindo 8 deliberações com impacto fiscal, tributário ou orçamentário mapeado. Entre os itens indexados estão: PL 5294/2025 (Câmara, 2026-12-17); MPV 1393/2026 (Câmara, 2026-12-17); PL 5808/2026 (Câmara, 2026-12-17).",
           "destaques": [
             "8 votações de tema fiscal mapeadas na janela",
-            "Janela oficial: 2026-11-10 a 2026-12-21"
+            "Janela oficial: 2026-11-10 a 2026-12-17"
           ],
           "link_portal": "../congresso/index.html?tema=economia_fiscal"
         },
@@ -42,16 +42,16 @@
         },
         "emendas": {
           "titulo": "3. Contexto do Orçamento e Emendas Parlamentares",
-          "texto": "No recorte consultivo do Radar de Emendas (2024–2026), estão mapeadas 741 emendas totalizando R$ 3,51 bilhões alocados, R$ 3,43 bilhões empenhados e R$ 1,92 bilhões executados (54,7% do alocado). O acompanhamento mostra quanto do orçamento aprovado pelo Legislativo efetivamente chega à ponta nos municípios.",
+          "texto": "No recorte consultivo do Radar de Emendas (2024–2026), estão mapeadas 2.205 emendas totalizando R$ 13,69 bilhões alocados, R$ 13,61 bilhões empenhados e R$ 7,86 bilhões executados (57,4% do alocado). O acompanhamento mostra quanto do orçamento aprovado pelo Legislativo efetivamente chega à ponta nos municípios.",
           "destaques": [
-            "R$ 3,51 bilhões alocados em 741 emendas",
-            "Execução registrada: 54,7% do valor alocado"
+            "R$ 13,69 bilhões alocados em 2.205 emendas",
+            "Execução registrada: 57,4% do valor alocado"
           ],
           "link_portal": "../emendas/index.html"
         },
         "transparencia_lai": {
           "titulo": "4. O que ainda falta saber (Transparência & LAI)",
-          "texto": "A transparência ativa ainda apresenta lacunas objetivas: no Congresso foram sinalizadas proposições fiscais sem estimativa de impacto indexada na API (Art. 113 do ADCT: 0 ocorrências na janela); nas emendas, o Radar mapeia 1.268 lacunas objetivas com 823 minutas prontas para revisão humana via Lei de Acesso à Informação.",
+          "texto": "A transparência ativa ainda apresenta lacunas objetivas: no Congresso foram sinalizadas proposições fiscais sem estimativa de impacto indexada na API (Art. 113 do ADCT: 0 ocorrências na janela); nas emendas, o Radar mapeia 3.668 lacunas objetivas com 2.391 minutas prontas para revisão humana via Lei de Acesso à Informação.",
           "acoes_cidada": [
             "Abrir as votações fiscais no pilar Congresso e conferir o texto oficial de cada proposição",
             "Testar cenários fiscais e de investimento (GND 4) no Simulador Econômico 2027–2036",
@@ -60,26 +60,26 @@
           "link_portal": "../emendas/index.html?tab=tab-lai"
         }
       },
-      "resumo_whatsapp": "📊 *Boletim MBC — Congresso, Economia e Orçamento*\n\n🏛️ Congresso (2026-11-10 a 2026-12-21): 8 votações de tema fiscal mapeadas.\n📈 Economia (dados oficiais): Dívida Bruta 83,7% do PIB | Juro real 9,18% | Primário -0,27% do PIB.\n💰 Emendas (2024–2026): R$ 3,51 bilhões alocados (54,7% executados).\n\nVeja as duas visões econômicas e todas as fontes oficiais no Movimento Brasil Conhece.",
+      "resumo_whatsapp": "📊 *Boletim MBC — Congresso, Economia e Orçamento*\n\n🏛️ Congresso (2026-11-10 a 2026-12-17): 8 votações de tema fiscal mapeadas.\n📈 Economia (dados oficiais): Dívida Bruta 83,7% do PIB | Juro real 9,18% | Primário -0,27% do PIB.\n💰 Emendas (2024–2026): R$ 13,69 bilhões alocados (57,4% executados).\n\nVeja as duas visões econômicas e todas as fontes oficiais no Movimento Brasil Conhece.",
       "nota_nao_acusacao": "Síntese estritamente consultiva, apartidária e auditável (Movimento Brasil Conhece). Todos os números vêm diretamente das bases oficiais do IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara e Senado. A presença conjunta de votos nominais e emendas parlamentares na mesma plataforma tem caráter informativo e NÃO estabelece nexo causal nem constitui acusação.",
       "fontes_oficiais": [
         {
           "sistema": "BRASIL_ECONOMIA_AUDIT",
           "descricao": "Séries oficiais IBGE, BCB SGS, Tesouro RTN, BIS, FMI, WDI e PWT 11.0 (1989–2026*)",
           "url": "saidas/simulador_web/dados_simulador_audit.json",
-          "raw_sha256": "b0876e79209ca395aa068eb9d2c0613f4dd6f559a88b2d0fd8954c0c7affc739"
+          "raw_sha256": "af78645880ce6ac1b3cdd06bc5b31787421fafccf5e570a36fe49d466634f9d7"
         },
         {
           "sistema": "RADAR_EMENDAS_SQLITE",
           "descricao": "Base SQLite auditada de Emendas Parlamentares (CGU, Transferegov, PNCP, TCE-SP, Receita/BrasilAPI)",
           "url": "transparencia/dados/processed/radar_emendas.sqlite",
-          "raw_sha256": "6fbc44e3c6774aafbdba426c5db216d4601cc621165612b09b030b35e2f9b578"
+          "raw_sha256": "8f70028331db0135f2468f29fe9fdb35d5df3e7f5abb04889fe29a84ffd7c9ff"
         },
         {
           "sistema": "CONGRESSO_MBC_SQLITE",
           "descricao": "Base SQLite auditada do Dia Legislativo Federal (Câmara API v2 e Senado Dados Abertos)",
           "url": "legislativo/dados/processed/congresso.sqlite",
-          "raw_sha256": "32a609288627ade0f420fdc3f1e1d01db525e6abd0a0c41c8edd9c5a41feb7f4"
+          "raw_sha256": "ad4c4d4d699fd9b44609dfe436063039a4ccb4cf12dbcbdcb78c83a3db409937"
         }
       ]
     },
@@ -87,7 +87,7 @@
       "id": "boletim_cruzamento_votos_emendas",
       "dossie_id": "dossie_cruzamento_votos_emendas",
       "tema": "Transparência Parlamentar & Rastreabilidade",
-      "publicado_em": "2026-12-22T20:01:06.365Z",
+      "publicado_em": "2026-12-23T04:38:02.573Z",
       "status": "sintese_deterministica",
       "origem_redacao": "sintese_deterministica",
       "titulo": "Votos nominais e emendas no mesmo cadastro: o que os dados abertos mostram",
@@ -100,10 +100,10 @@
       "blocos": {
         "congresso": {
           "titulo": "1. Cadastro Único do Parlamento (Câmara + Senado)",
-          "texto": "A base legislativa reúne 596 parlamentares ativos com identificadores oficiais da Câmara e do Senado. Deste total, 200 já estão vinculados deterministicamente ao Radar de Emendas, sendo 142 com emendas ativas no recorte e 132 com votos nominais e emendas consultáveis no mesmo perfil.",
+          "texto": "A base legislativa reúne 596 parlamentares ativos com identificadores oficiais da Câmara e do Senado. Deste total, 200 já estão vinculados deterministicamente ao Radar de Emendas, sendo 142 com emendas ativas no recorte e 103 com votos nominais e emendas consultáveis no mesmo perfil.",
           "destaques": [
             "200 parlamentares com ponte canônica Congresso × Emendas",
-            "132 com votos nominais e emendas na mesma tela"
+            "103 com votos nominais e emendas na mesma tela"
           ],
           "link_portal": "../congresso/index.html?tab=tab-parlamentares"
         },
@@ -125,7 +125,7 @@
         },
         "transparencia_lai": {
           "titulo": "4. Onde a Transparência Ativa Precisa Avançar",
-          "texto": "Somando os dois módulos, o MBC identificou 23 lacunas legislativas (como votações simbólicas sem registro individual ou ausência de estimativa fiscal na API) e 1.268 lacunas na execução de emendas, gerando 846 minutas LAI pendentes de revisão humana.",
+          "texto": "Somando os dois módulos, o MBC identificou 22 lacunas legislativas (como votações simbólicas sem registro individual ou ausência de estimativa fiscal na API) e 3.668 lacunas na execução de emendas, gerando 2.413 minutas LAI pendentes de revisão humana.",
           "acoes_cidada": [
             "Pesquisar seu deputado ou senador na aba Parlamentares (Votos × Emendas)",
             "Verificar o status de execução e as lacunas objetivas do seu município"
@@ -133,26 +133,26 @@
           "link_portal": "../congresso/index.html?tab=tab-lai"
         }
       },
-      "resumo_whatsapp": "🔎 *Boletim MBC — Votos × Emendas com Dados Abertos*\n\n✅ 200 parlamentares já conectados entre Congresso e Radar de Emendas pelo cadastro oficial.\n📋 846 minutas LAI prontas para revisão cidadã onde faltam dados públicos.\nℹ️ Ferramenta 100% consultiva e apartidária: fatos oficiais com link primário, sem acusações.",
+      "resumo_whatsapp": "🔎 *Boletim MBC — Votos × Emendas com Dados Abertos*\n\n✅ 200 parlamentares já conectados entre Congresso e Radar de Emendas pelo cadastro oficial.\n📋 2.413 minutas LAI prontas para revisão cidadã onde faltam dados públicos.\nℹ️ Ferramenta 100% consultiva e apartidária: fatos oficiais com link primário, sem acusações.",
       "nota_nao_acusacao": "Síntese estritamente consultiva, apartidária e auditável (Movimento Brasil Conhece). Todos os números vêm diretamente das bases oficiais do IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara e Senado. A presença conjunta de votos nominais e emendas parlamentares na mesma plataforma tem caráter informativo e NÃO estabelece nexo causal nem constitui acusação.",
       "fontes_oficiais": [
         {
           "sistema": "BRASIL_ECONOMIA_AUDIT",
           "descricao": "Séries oficiais IBGE, BCB SGS, Tesouro RTN, BIS, FMI, WDI e PWT 11.0 (1989–2026*)",
           "url": "saidas/simulador_web/dados_simulador_audit.json",
-          "raw_sha256": "b0876e79209ca395aa068eb9d2c0613f4dd6f559a88b2d0fd8954c0c7affc739"
+          "raw_sha256": "af78645880ce6ac1b3cdd06bc5b31787421fafccf5e570a36fe49d466634f9d7"
         },
         {
           "sistema": "RADAR_EMENDAS_SQLITE",
           "descricao": "Base SQLite auditada de Emendas Parlamentares (CGU, Transferegov, PNCP, TCE-SP, Receita/BrasilAPI)",
           "url": "transparencia/dados/processed/radar_emendas.sqlite",
-          "raw_sha256": "6fbc44e3c6774aafbdba426c5db216d4601cc621165612b09b030b35e2f9b578"
+          "raw_sha256": "8f70028331db0135f2468f29fe9fdb35d5df3e7f5abb04889fe29a84ffd7c9ff"
         },
         {
           "sistema": "CONGRESSO_MBC_SQLITE",
           "descricao": "Base SQLite auditada do Dia Legislativo Federal (Câmara API v2 e Senado Dados Abertos)",
           "url": "legislativo/dados/processed/congresso.sqlite",
-          "raw_sha256": "32a609288627ade0f420fdc3f1e1d01db525e6abd0a0c41c8edd9c5a41feb7f4"
+          "raw_sha256": "ad4c4d4d699fd9b44609dfe436063039a4ccb4cf12dbcbdcb78c83a3db409937"
         }
       ]
     },
@@ -160,11 +160,11 @@
       "id": "boletim_panorama_mbc",
       "dossie_id": "dossie_panorama_mbc",
       "tema": "Panorama Geral do Brasil (3 Pilares)",
-      "publicado_em": "2026-12-22T20:01:06.365Z",
+      "publicado_em": "2026-12-23T04:38:02.573Z",
       "status": "sintese_deterministica",
       "origem_redacao": "sintese_deterministica",
       "titulo": "Panorama Brasil Conhece: o retrato auditado dos 3 pilares em 2 minutos",
-      "subtitulo": "Resumo cidadão conectando 67 votações no Congresso, 38 anos de séries econômicas e 260 municípios no Radar de Emendas.",
+      "subtitulo": "Resumo cidadão conectando 67 votações no Congresso, 38 anos de séries econômicas e 729 municípios no Radar de Emendas.",
       "pilares": [
         "congresso",
         "economia",
@@ -173,9 +173,9 @@
       "blocos": {
         "congresso": {
           "titulo": "1. Pulso do Congresso Nacional",
-          "texto": "Entre 2026-11-10 e 2026-12-21, o MBC auditou 46 sessões plenárias, 237 itens de pauta e 67 votações (25 nominais, somando 2.944 votos individuais com hash SHA-256).",
+          "texto": "Entre 2026-11-10 e 2026-12-17, o MBC auditou 47 sessões plenárias, 237 itens de pauta e 67 votações (23 nominais, somando 2.136 votos individuais com hash SHA-256).",
           "destaques": [
-            "2.944 votos individuais conferidos contra o placar oficial",
+            "2.136 votos individuais conferidos contra o placar oficial",
             "237 itens de pauta indexados"
           ],
           "link_portal": "../congresso/index.html"
@@ -189,9 +189,9 @@
         },
         "emendas": {
           "titulo": "3. Pulso do Orçamento na Ponta (Emendas)",
-          "texto": "O Radar acompanha 741 emendas distribuídas por 260 municípios, somando R$ 3,51 bilhões alocados e R$ 1,92 bilhões com execução registrada nas bases públicas federais e estaduais consultadas.",
+          "texto": "O Radar acompanha 2.205 emendas distribuídas por 729 municípios, somando R$ 13,69 bilhões alocados e R$ 7,86 bilhões com execução registrada nas bases públicas federais e estaduais consultadas.",
           "destaques": [
-            "260 municípios consultáveis por busca direta",
+            "729 municípios consultáveis por busca direta",
             "Trilha completa: Emenda → Repasse → Contrato PNCP / Secretaria TCE"
           ],
           "link_portal": "../emendas/index.html"
@@ -206,26 +206,26 @@
           "link_portal": "../sobre/index.html"
         }
       },
-      "resumo_whatsapp": "🇧🇷 *Panorama Movimento Brasil Conhece (MBC)*\n\n🏛️ Congresso: 67 votações (2.944 votos nominais)\n📈 Economia: Desocupação 5,1% | Juro real 9,18% | DBGG 83,7%\n💰 Emendas: R$ 3,51 bilhões em 260 municípios\n\nDados 100% oficiais, auditáveis e sem viés partidário.",
+      "resumo_whatsapp": "🇧🇷 *Panorama Movimento Brasil Conhece (MBC)*\n\n🏛️ Congresso: 67 votações (2.136 votos nominais)\n📈 Economia: Desocupação 5,1% | Juro real 9,18% | DBGG 83,7%\n💰 Emendas: R$ 13,69 bilhões em 729 municípios\n\nDados 100% oficiais, auditáveis e sem viés partidário.",
       "nota_nao_acusacao": "Síntese estritamente consultiva, apartidária e auditável (Movimento Brasil Conhece). Todos os números vêm diretamente das bases oficiais do IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara e Senado. A presença conjunta de votos nominais e emendas parlamentares na mesma plataforma tem caráter informativo e NÃO estabelece nexo causal nem constitui acusação.",
       "fontes_oficiais": [
         {
           "sistema": "BRASIL_ECONOMIA_AUDIT",
           "descricao": "Séries oficiais IBGE, BCB SGS, Tesouro RTN, BIS, FMI, WDI e PWT 11.0 (1989–2026*)",
           "url": "saidas/simulador_web/dados_simulador_audit.json",
-          "raw_sha256": "b0876e79209ca395aa068eb9d2c0613f4dd6f559a88b2d0fd8954c0c7affc739"
+          "raw_sha256": "af78645880ce6ac1b3cdd06bc5b31787421fafccf5e570a36fe49d466634f9d7"
         },
         {
           "sistema": "RADAR_EMENDAS_SQLITE",
           "descricao": "Base SQLite auditada de Emendas Parlamentares (CGU, Transferegov, PNCP, TCE-SP, Receita/BrasilAPI)",
           "url": "transparencia/dados/processed/radar_emendas.sqlite",
-          "raw_sha256": "6fbc44e3c6774aafbdba426c5db216d4601cc621165612b09b030b35e2f9b578"
+          "raw_sha256": "8f70028331db0135f2468f29fe9fdb35d5df3e7f5abb04889fe29a84ffd7c9ff"
         },
         {
           "sistema": "CONGRESSO_MBC_SQLITE",
           "descricao": "Base SQLite auditada do Dia Legislativo Federal (Câmara API v2 e Senado Dados Abertos)",
           "url": "legislativo/dados/processed/congresso.sqlite",
-          "raw_sha256": "32a609288627ade0f420fdc3f1e1d01db525e6abd0a0c41c8edd9c5a41feb7f4"
+          "raw_sha256": "ad4c4d4d699fd9b44609dfe436063039a4ccb4cf12dbcbdcb78c83a3db409937"
         }
       ]
     }

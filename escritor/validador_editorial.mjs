@@ -158,6 +158,47 @@ export function validarArtigo(artigo) {
     }
   }
 
+  // Validação dos blocos multimídia v2.0.0 (retrocompatível com artigos v1)
+  if (artigo.grafico_principal) {
+    const g = artigo.grafico_principal;
+    if (!g.titulo || !g.fonte || !Array.isArray(g.dados) || g.dados.length < 2) {
+      erros.push('grafico_principal inválido: exige titulo, fonte e pelo menos 2 pontos numéricos');
+    } else {
+      for (const pt of g.dados) {
+        if (!pt.label || typeof pt.valor !== 'number' || !Number.isFinite(pt.valor)) {
+          erros.push(`Ponto inválido em grafico_principal.dados: ${JSON.stringify(pt)}`);
+        }
+      }
+    }
+  }
+
+  if (artigo.exemplo_pratico) {
+    const ex = artigo.exemplo_pratico;
+    if (!ex.titulo || !ex.cenario || !Array.isArray(ex.passos_calculo) || ex.passos_calculo.length < 2) {
+      erros.push('exemplo_pratico inválido: exige titulo, cenario e ao menos 2 passos_calculo');
+    }
+  }
+
+  if (artigo.infografico_fluxo) {
+    const fl = artigo.infografico_fluxo;
+    if (!fl.titulo || !Array.isArray(fl.etapas) || fl.etapas.length < 3) {
+      erros.push('infografico_fluxo inválido: exige titulo e ao menos 3 etapas');
+    }
+  }
+
+  if (artigo.roteiro_reels) {
+    const rr = artigo.roteiro_reels;
+    if (!Array.isArray(rr.cenas) || rr.cenas.length < 4) {
+      erros.push('roteiro_reels inválido: exige ao menos 4 cenas cronometradas');
+    } else {
+      for (const cena of rr.cenas) {
+        if (!cena.titulo_tela || !cena.narracao || String(cena.narracao).trim().length < 15) {
+          erros.push(`Cena incompleta em roteiro_reels: ${cena.id || 'sem-id'}`);
+        }
+      }
+    }
+  }
+
   const textoCompleto = JSON.stringify(artigo);
   if (REGEX_CPF_COMPLETO.test(textoCompleto)) {
     erros.push('Violação LGPD: possível CPF completo detectado no artigo');
@@ -166,9 +207,15 @@ export function validarArtigo(artigo) {
   const textoEditorial = JSON.stringify({
     titulo: artigo.titulo,
     subtitulo: artigo.subtitulo,
+    destaques_numericos: artigo.destaques_numericos,
+    grafico_principal: artigo.grafico_principal,
     secoes: artigo.secoes,
+    exemplo_pratico: artigo.exemplo_pratico,
+    infografico_fluxo: artigo.infografico_fluxo,
     debate_economico: artigo.debate_economico,
     dica_cidada: artigo.dica_cidada,
+    acoes_no_portal: artigo.acoes_no_portal,
+    roteiro_reels: artigo.roteiro_reels,
     pergunta_reflexao: artigo.pergunta_reflexao,
     resumo_whatsapp: artigo.resumo_whatsapp,
   });

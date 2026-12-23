@@ -477,6 +477,91 @@ def render_slide_4_cta(artigo: dict[str, Any]) -> Image.Image:
     return img
 
 
+def render_infografico_widescreen(artigo: dict[str, Any]) -> Image.Image:
+    """Gera imagem editorial 1200x675 (16:9) com gráfico de dados reais + KPIs para ilustrar o artigo e Open Graph."""
+    iw, ih = 1200, 675
+    img = Image.new("RGB", (iw, ih), CREAM)
+    draw = ImageDraw.Draw(img)
+
+    # Cabeçalho institucional
+    draw.rectangle([0, 0, iw, 96], fill=EMERALD_DARK)
+    draw.rectangle([0, 96, iw, 102], fill=GOLD_BRIGHT)
+    draw_mbc_emblem(draw, 58, 48, radius=26)
+    trilha_lbl, _ = TRILHA_ACENTOS.get(artigo.get("trilha", "economia"), ("ARTIGO CIDADÃO", GOLD_BRIGHT))
+    draw.text((100, 22), f"INFOGRÁFICO OFICIAL  |  {trilha_lbl}", font=font("sans_bold", 20), fill=GOLD_BRIGHT)
+    draw.text((100, 52), "Movimento Brasil Conhece (MBC)  ·  brasilconhece.com.br", font=font("sans", 16), fill=CREAM_MUTED)
+    data_br = fmt_data_br(artigo.get("data", ""))
+    tw_d = draw.textlength(data_br, font=font("sans_bold", 18))
+    draw.text((iw - 36 - tw_d, 36), data_br, font=font("sans_bold", 18), fill=WHITE)
+
+    graf = artigo.get("grafico_principal") or {}
+    dados = (graf.get("dados") or [])[:7]
+    destaques = (artigo.get("destaques_numericos") or [])[:3]
+
+    # Título do gráfico / artigo
+    tit_g = clean_text(graf.get("titulo") or artigo.get("titulo", ""))
+    f_t, l_t, sz_t = fit_lines(draw, tit_g, "serif_bold", 28, 22, iw - 72, 2)
+    cy = draw_lines(draw, 36, 120, l_t, f_t, EMERALD_DARK, int(sz_t * 1.2))
+    sub_g = clean_text(graf.get("subtitulo") or artigo.get("subtitulo", ""))
+    f_s, l_s, _ = fit_lines(draw, sub_g, "sans", 18, 15, iw - 72, 1)
+    cy = draw_lines(draw, 36, cy + 4, l_s, f_s, MUTED, 22)
+
+    body_top = max(cy + 14, 196)
+    body_bot = ih - 56
+    has_kpis = len(destaques) >= 2
+    chart_right = 805 if has_kpis else iw - 36
+
+    # Área do gráfico de barras horizontais nítido
+    draw.rounded_rectangle([36, body_top, chart_right, body_bot], radius=16, fill=WHITE, outline=BORDER, width=2)
+    if dados:
+        unidade = graf.get("unidade", "")
+        vals = [abs(float(d.get("valor", 0))) for d in dados]
+        max_v = max(vals) if vals and max(vals) > 0 else 1.0
+        n = len(dados)
+        inner_top = body_top + 22
+        inner_h = (body_bot - 22) - inner_top
+        row_h = inner_h // max(1, n)
+        bar_h = min(34, max(18, int(row_h * 0.56)))
+        bar_x = 236
+        bar_max_w = chart_right - bar_x - 115
+        for idx, d in enumerate(dados):
+            val = float(d.get("valor", 0))
+            ry = inner_top + idx * row_h + (row_h - bar_h) // 2
+            is_hi = bool(d.get("destaque"))
+            lbl = clean_text(str(d.get("label", "")))[:22]
+            draw.text((54, ry + max(0, (bar_h - 19) // 2)), lbl, font=font("sans_bold", 16 if is_hi else 15), fill=EMERALD_DARK if is_hi else INK_SOFT)
+            draw.rounded_rectangle([bar_x, ry, bar_x + bar_max_w, ry + bar_h], radius=7, fill=EMERALD_SOFT)
+            cw = max(10, int(bar_max_w * (abs(val) / max_v)))
+            col = GOLD if is_hi else (EMERALD if val >= 0 else (180, 62, 54))
+            draw.rounded_rectangle([bar_x, ry, bar_x + cw, ry + bar_h], radius=7, fill=col)
+            vt = f"{val:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
+            if vt.endswith(",00"):
+                vt = vt[:-3]
+            draw.text((bar_x + cw + 8, ry + max(0, (bar_h - 19) // 2)), f"{vt}{unidade}", font=font("sans_bold", 15), fill=EMERALD_DARK if is_hi else INK)
+    else:
+        f_fb, l_fb, sz_fb = fit_lines(draw, artigo.get("subtitulo", ""), "sans", 24, 18, chart_right - 84, 6)
+        draw_lines(draw, 60, body_top + 36, l_fb, f_fb, INK_SOFT, int(sz_fb * 1.45))
+
+    # Coluna lateral de KPIs oficiais
+    if has_kpis:
+        kx1, kx2 = chart_right + 18, iw - 36
+        n_k = len(destaques)
+        gap_k = 12
+        kh = ((body_bot - body_top) - gap_k * (n_k - 1)) // n_k
+        for idx, d in enumerate(destaques):
+            kt = body_top + idx * (kh + gap_k)
+            kb = kt + kh
+            draw.rounded_rectangle([kx1, kt, kx2, kb], radius=14, fill=EMERALD_DARK if idx == 0 else WHITE, outline=GOLD if idx == 0 else BORDER, width=2)
+            draw.text((kx1 + 18, kt + 14), clean_text(d.get("valor", "")), font=font("serif_bold", 30), fill=GOLD_BRIGHT if idx == 0 else EMERALD)
+            f_r, l_r, _ = fit_lines(draw, d.get("rotulo", ""), "sans_bold", 16, 13, kx2 - kx1 - 36, 2)
+            ry = draw_lines(draw, kx1 + 18, kt + 54, l_r, f_r, WHITE if idx == 0 else INK, 20)
+            draw.text((kx1 + 18, min(kb - 24, ry + 4)), clean_text(d.get("fonte", ""))[:32], font=font("sans", 13), fill=CREAM_MUTED if idx == 0 else MUTED)
+
+    fonte = clean_text(graf.get("fonte") or "Fontes oficiais auditadas: BCB, IBGE, Tesouro Nacional, CGU, Câmara e Senado")
+    draw.text((36, ih - 36), f"Fonte: {fonte[:108]}", font=font("sans", 14), fill=MUTED)
+    return img
+
+
 def gerar_cards_para_artigo(artigo: dict[str, Any], out_root: Path) -> dict[str, Any]:
     art_id = str(artigo["id"])
     art_dir = out_root / art_id
@@ -495,6 +580,11 @@ def gerar_cards_para_artigo(artigo: dict[str, Any], out_root: Path) -> dict[str,
         img.convert("RGB").save(fpath, format="JPEG", quality=92, optimize=True, progressive=False)
         arquivos.append(fname)
 
+    # Infográfico widescreen 1200x675 (artigo + Open Graph)
+    info_img = render_infografico_widescreen(artigo)
+    info_path = art_dir / "infografico.jpg"
+    info_img.convert("RGB").save(info_path, format="JPEG", quality=92, optimize=True, progressive=False)
+
     manifest = {
         "artigo_id": art_id,
         "data": artigo.get("data"),
@@ -502,6 +592,7 @@ def gerar_cards_para_artigo(artigo: dict[str, Any], out_root: Path) -> dict[str,
         "titulo": artigo.get("titulo"),
         "dimensoes": f"{W}x{H}",
         "slides": arquivos,
+        "infografico": "infografico.jpg",
     }
     (art_dir / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
     return manifest

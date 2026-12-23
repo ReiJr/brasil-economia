@@ -1,6 +1,6 @@
 {
-  "gerado_em_utc": "2026-12-23T03:30:05.537Z",
-  "total_itens": 1698,
+  "gerado_em_utc": "2026-12-23T05:14:15.664Z",
+  "total_itens": 1699,
   "itens": [
     {
       "id": "eco:estudo_01",
@@ -70,9 +70,9 @@
       "tipo": "boletim",
       "pilar": "economia",
       "titulo": "Pauta fiscal no Congresso, juros reais e orçamento: ligando os 3 pilares",
-      "subtitulo": "Boletim MBC (Economia, Impostos & Orçamento) · Como 8 votações de tema fiscal no Congresso dialogam com a Dívida Bruta de 83,7% e R$ 3,51 bilhões em emendas rastreadas.",
+      "subtitulo": "Boletim MBC (Economia, Impostos & Orçamento) · Como 8 votações de tema fiscal no Congresso dialogam com a Dívida Bruta de 83,7% e R$ 13,69 bilhões em emendas rastreadas.",
       "url": "boletins/index.html#boletim_fiscal_congresso_economia",
-      "keywords": "boletim explicador escritor economia, impostos & orcamento pauta fiscal no congresso, juros reais e orcamento: ligando os 3 pilares como 8 votacoes de tema fiscal no congresso dialogam com a divida bruta de 83,7% e r$ 3,51 bilhoes em emendas rastreadas. congresso economia emendas"
+      "keywords": "boletim explicador escritor economia, impostos & orcamento pauta fiscal no congresso, juros reais e orcamento: ligando os 3 pilares como 8 votacoes de tema fiscal no congresso dialogam com a divida bruta de 83,7% e r$ 13,69 bilhoes em emendas rastreadas. congresso economia emendas"
     },
     {
       "id": "bol:boletim_cruzamento_votos_emendas",
@@ -88,9 +88,18 @@
       "tipo": "boletim",
       "pilar": "economia",
       "titulo": "Panorama Brasil Conhece: o retrato auditado dos 3 pilares em 2 minutos",
-      "subtitulo": "Boletim MBC (Panorama Geral do Brasil (3 Pilares)) · Resumo cidadão conectando 67 votações no Congresso, 38 anos de séries econômicas e 260 municípios no Radar de Emendas.",
+      "subtitulo": "Boletim MBC (Panorama Geral do Brasil (3 Pilares)) · Resumo cidadão conectando 67 votações no Congresso, 38 anos de séries econômicas e 729 municípios no Radar de Emendas.",
       "url": "boletins/index.html#boletim_panorama_mbc",
-      "keywords": "boletim explicador escritor panorama geral do brasil (3 pilares) panorama brasil conhece: o retrato auditado dos 3 pilares em 2 minutos resumo cidadao conectando 67 votacoes no congresso, 38 anos de series economicas e 260 municipios no radar de emendas. congresso economia emendas"
+      "keywords": "boletim explicador escritor panorama geral do brasil (3 pilares) panorama brasil conhece: o retrato auditado dos 3 pilares em 2 minutos resumo cidadao conectando 67 votacoes no congresso, 38 anos de series economicas e 729 municipios no radar de emendas. congresso economia emendas"
+    },
+    {
+      "id": "art:artigo_2026-12-23_congresso_pl_plp_pec",
+      "tipo": "artigo",
+      "pilar": "congresso",
+      "titulo": "Congresso, Orçamento e Emendas: como as decisões impactam sua cidade e a economia",
+      "subtitulo": "Artigo Diário (2026-12-23 · Congresso & Orçamento) · Na janela oficial de 2026, veja como as votações no Congresso influenciam o orçamento público, os juros e os recursos que chegam aos municípios.",
+      "url": "artigos/index.html#artigo_2026-12-23_congresso_pl_plp_pec",
+      "keywords": "artigo diario editor 2026-12-23 congresso congresso & orcamento congresso, orcamento e emendas: como as decisoes impactam sua cidade e a economia na janela oficial de 2026, veja como as votacoes no congresso influenciam o orcamento publico, os juros e os recursos que chegam aos municipios. voce acha que todas as votacoes que impactam o orcamento deveriam ter registro nominal e estimativa publica do impacto fiscal?"
     },
     {
       "id": "art:artigo_2026-12-22_protecao_bolso_juros",

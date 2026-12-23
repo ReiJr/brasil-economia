@@ -1,7 +1,7 @@
 {
   "dossie_id": "dossie_panorama_mbc",
   "tema": "Panorama Geral do Brasil (3 Pilares)",
-  "gerado_em_utc": "2026-12-22T19:01:39.612Z",
+  "gerado_em_utc": "2026-12-23T04:43:31.633Z",
   "pilares_conectados": [
     "congresso",
     "economia",
@@ -171,10 +171,10 @@
     "informalidade_ult_pct": 37.5
   },
   "fatos_emendas": {
-    "total_emendas": 741,
-    "total_municipios": 260,
-    "total_alocado": 3507786779.09,
-    "total_executado": 1920152286.29,
+    "total_emendas": 2205,
+    "total_municipios": 729,
+    "total_alocado": 13689517945.73,
+    "total_executado": 7858588748.15,
     "top_ufs": [
       {
         "uf": "SP",
@@ -183,28 +183,28 @@
         "valor_repassado": 1688229377.33
       },
       {
+        "uf": "AM",
+        "municipios": 23,
+        "emendas": 55,
+        "valor_repassado": 744402432.39
+      },
+      {
+        "uf": "AP",
+        "municipios": 13,
+        "emendas": 60,
+        "valor_repassado": 714545885.32
+      },
+      {
+        "uf": "MA",
+        "municipios": 25,
+        "emendas": 80,
+        "valor_repassado": 708382073.38
+      },
+      {
         "uf": "MG",
         "municipios": 53,
         "emendas": 128,
         "valor_repassado": 705191186.73
-      },
-      {
-        "uf": "DF",
-        "municipios": 1,
-        "emendas": 45,
-        "valor_repassado": 489532971.26
-      },
-      {
-        "uf": "RJ",
-        "municipios": 32,
-        "emendas": 136,
-        "valor_repassado": 324004257.66
-      },
-      {
-        "uf": "MT",
-        "municipios": 54,
-        "emendas": 103,
-        "valor_repassado": 300828986.11
       }
     ]
   },
@@ -219,7 +219,7 @@
       "sistema": "RADAR_EMENDAS_SQLITE",
       "descricao": "Base SQLite auditada de Emendas Parlamentares (CGU, Transferegov, PNCP, TCE-SP, Receita/BrasilAPI)",
       "url": "transparencia/dados/processed/radar_emendas.sqlite",
-      "raw_sha256": "6fbc44e3c6774aafbdba426c5db216d4601cc621165612b09b030b35e2f9b578"
+      "raw_sha256": "8f70028331db0135f2468f29fe9fdb35d5df3e7f5abb04889fe29a84ffd7c9ff"
     },
     {
       "sistema": "CONGRESSO_MBC_SQLITE",
