@@ -122,6 +122,7 @@
   const elAviso = document.getElementById('aviso-metodologico');
   const elMeta = document.getElementById('meta-atualizacao');
   const elKpi = document.getElementById('kpi-grid');
+  const elPanorama = document.getElementById('painel-panorama-emendas');
   const elBarraEstados = document.getElementById('barra-estados-uf');
   const elFiltroUf = document.getElementById('filtro-uf');
   const elFiltroAno = document.getElementById('filtro-ano');
@@ -183,7 +184,7 @@
   const exercicios = (DATA.meta.exercicios_coletados || [2024, 2025, 2026]).slice().sort();
   const dataColetaFmt = new Date(DATA.meta.gerado_em).toLocaleDateString('pt-BR');
 
-  elAnoPill.textContent = `Ano corrente: ${anoCorrente} · Exercícios ${exercicios[0]}–${exercicios[exercicios.length - 1]}`;
+  elAnoPill.textContent = `Pilar 2 · Radar de Emendas · ${DATA.ufs_chunks?.length || 27} UFs (${exercicios[0]}–${exercicios[exercicios.length - 1]})`;
   elChips.innerHTML = `
     <span class="context-chip"><strong>Ano Corrente:</strong> ${esc(anoCorrente)}</span>
     <span class="context-chip"><strong>Exercícios Coletados:</strong> ${esc(exercicios.join(', '))}</span>
@@ -747,24 +748,196 @@
     }
 
     const kpis = [
-      { lbl: 'Emendas / Planos', val: String(repassesFiltrados.length), sub: `${muns.size} município(s) atendido(s)` },
+      { lbl: 'Emendas / Planos', val: repassesFiltrados.length.toLocaleString('pt-BR'), sub: `${muns.size.toLocaleString('pt-BR')} município(s) atendido(s)` },
       { lbl: 'Volume Previsto', val: fmtCompacto(totalPrevisto), sub: fmtMoeda(totalPrevisto) },
-      { lbl: 'Empenhado (SIAFI)', val: fmtCompacto(totalEmpenhado), sub: `${pctEmp}% do previsto (${fmtMoeda(totalEmpenhado)})` },
+      { lbl: 'Empenhado (SIAFI)', val: fmtCompacto(totalEmpenhado), sub: `${pctEmp}% do previsto` },
       { lbl: 'Executado Declarado', val: fmtCompacto(totalExecutado), sub: `${pctExec}% em relatórios/extrato` },
-      { lbl: 'Lacunas Detectadas', val: String(qtdLacunas), sub: `${qtdMinutas} minuta(s) LAI pronta(s)` },
+      { lbl: 'Lacunas & Minutas LAI', val: qtdLacunas.toLocaleString('pt-BR'), sub: `${qtdMinutas.toLocaleString('pt-BR')} minuta(s) LAI pronta(s)` },
     ];
 
     elKpi.innerHTML = kpis
       .map(
         (k) => `
-        <div class="kpi">
-          <div class="kpi-lbl">${esc(k.lbl)}</div>
-          <div class="kpi-val">${esc(k.val)}</div>
-          <div class="kpi-sub">${esc(k.sub)}</div>
+        <div class="kpi-box">
+          <strong>${esc(k.val)}</strong>
+          <span class="kpi-box-lbl">${esc(k.lbl)}</span>
+          <span>${esc(k.sub)}</span>
         </div>
       `
       )
       .join('');
+
+    renderPanoramaEmendas(repassesFiltrados, { totalPrevisto, totalEmpenhado, totalExecutado, pctEmp, pctExec });
+  }
+
+  function renderPanoramaEmendas(repassesFiltrados, totais) {
+    if (!elPanorama) return;
+    const ufAtual = elFiltroUf.value;
+    const anoAtual = elFiltroAno.value;
+    const buscaAtual = elFiltroBusca.value.trim().toLowerCase();
+
+    // 1. Top 6 Estados (quando Brasil inteiro) ou Top 6 Municípios (quando 1 UF selecionada)
+    const mapaDest = new Map();
+    const mapaAreas = new Map();
+    const mapaAnos = new Map();
+
+    for (const rep of repassesFiltrados) {
+      const em = emendaPorCodigo.get(rep.codigo_emenda);
+      const val = Number(rep.valor_repassado || 0);
+
+      // Destino (UF ou Município)
+      const destKey = ufAtual ? rep.codigo_ibge : rep.municipio_uf;
+      const destLabel = ufAtual
+        ? rep.municipio_nome
+        : `${rep.municipio_uf} · ${catUfs[rep.municipio_uf]?.nome || rep.municipio_uf}`;
+      if (!mapaDest.has(destKey)) mapaDest.set(destKey, { key: destKey, label: destLabel, total: 0, qtd: 0 });
+      const dIt = mapaDest.get(destKey);
+      dIt.total += val;
+      dIt.qtd += 1;
+
+      // Área / Função de Governo
+      const areaRaw = String(em?.funcao_governo || 'Transferência Especial').trim();
+      const areaNorm = areaRaw.split('/')[0].trim() || 'Outras Áreas';
+      if (!mapaAreas.has(areaNorm)) mapaAreas.set(areaNorm, { label: areaNorm, total: 0, qtd: 0 });
+      const aIt = mapaAreas.get(areaNorm);
+      aIt.total += val;
+      aIt.qtd += 1;
+
+      // Ano da Emenda
+      const ano = String(em?.ano_emenda || anoCorrente);
+      if (!mapaAnos.has(ano)) mapaAnos.set(ano, { ano, total: 0, qtd: 0 });
+      const yIt = mapaAnos.get(ano);
+      yIt.total += val;
+      yIt.qtd += 1;
+    }
+
+    const topDest = [...mapaDest.values()].sort((a, b) => b.total - a.total).slice(0, 6);
+    const maxDest = Math.max(...topDest.map((x) => x.total), 1);
+
+    const topAreas = [...mapaAreas.values()].sort((a, b) => b.total - a.total).slice(0, 5);
+    const maxArea = Math.max(...topAreas.map((x) => x.total), 1);
+    const areaCores = ['', 'hbar-fill-gold', 'hbar-fill-blue', 'hbar-fill-teal', 'hbar-fill-purple'];
+
+    const listaAnos = exercicios.map((a) => {
+      const k = String(a);
+      return mapaAnos.get(k) || { ano: k, total: 0, qtd: 0 };
+    });
+
+    const pctEmpNum = Math.min(100, Math.max(0, Number(totais.pctEmp || 0)));
+    const pctExecNum = Math.min(100, Math.max(0, Number(totais.pctExec || 0)));
+
+    elPanorama.innerHTML = `
+      <div class="panorama-card">
+        <h3>${ufAtual ? `Execução & Principais Cidades em ${esc(catUfs[ufAtual]?.nome || ufAtual)}` : 'Execução Orçamentária & Top Estados (27 UFs)'}</h3>
+        <p class="panorama-sub">${ufAtual ? 'Clique em qualquer município abaixo para filtrar diretamente na tabela.' : 'Clique em qualquer estado abaixo para abrir o recorte detalhado.'}</p>
+
+        <div class="exec-bar-group">
+          <div class="exec-bar-item">
+            <div class="exec-bar-head">
+              <strong>Empenhado no SIAFI (reservado pela União)</strong>
+              <span>${esc(totais.pctEmp)}% · ${esc(fmtCompacto(totais.totalEmpenhado))}</span>
+            </div>
+            <div class="exec-track"><div class="exec-fill-emp" style="width:${pctEmpNum}%"></div></div>
+          </div>
+          <div class="exec-bar-item">
+            <div class="exec-bar-head">
+              <strong>Executado Declarado (prestação de contas na ponta)</strong>
+              <span>${esc(totais.pctExec)}% · ${esc(fmtCompacto(totais.totalExecutado))}</span>
+            </div>
+            <div class="exec-track"><div class="exec-fill-exec" style="width:${pctExecNum}%"></div></div>
+          </div>
+        </div>
+
+        <div class="hbar-list">
+          ${
+            topDest.length
+              ? topDest
+                  .map((d) => {
+                    const w = Math.max(5, Math.round((d.total / maxDest) * 100));
+                    const ativo = ufAtual ? elFiltroMun.value === d.key : false;
+                    return `
+                      <button type="button" class="hbar-row btn-pan-dest ${ativo ? 'is-active' : ''}" data-dest="${esc(d.key)}" data-modo="${ufAtual ? 'mun' : 'uf'}" title="${esc(d.label)}: ${esc(fmtMoeda(d.total))} (${d.qtd} emendas)">
+                        <span class="hbar-lbl">${esc(d.label)}</span>
+                        <div class="hbar-track"><div class="hbar-fill" style="width:${w}%"></div></div>
+                        <span class="hbar-val">${esc(fmtCompacto(d.total))} (${d.qtd})</span>
+                      </button>`;
+                  })
+                  .join('')
+              : '<span class="muted" style="font-size:0.84rem;">Sem destinos para exibir com os filtros atuais.</span>'
+          }
+        </div>
+      </div>
+
+      <div class="panorama-card">
+        <h3>Para onde vai o recurso (por Área) &amp; Exercícios</h3>
+        <p class="panorama-sub">Clique em uma área ou em um ano (2024–2026) para filtrar a lista em 1 clique.</p>
+
+        <div class="hbar-list">
+          ${
+            topAreas.length
+              ? topAreas
+                  .map((a, idx) => {
+                    const w = Math.max(5, Math.round((a.total / maxArea) * 100));
+                    const ativo = buscaAtual === a.label.toLowerCase();
+                    return `
+                      <button type="button" class="hbar-row btn-pan-area ${ativo ? 'is-active' : ''}" data-area="${esc(a.label)}" title="${esc(a.label)}: ${esc(fmtMoeda(a.total))} (${a.qtd} emendas)">
+                        <span class="hbar-lbl">${esc(a.label)}</span>
+                        <div class="hbar-track"><div class="hbar-fill ${areaCores[idx % areaCores.length]}" style="width:${w}%"></div></div>
+                        <span class="hbar-val">${esc(fmtCompacto(a.total))} (${a.qtd})</span>
+                      </button>`;
+                  })
+                  .join('')
+              : '<span class="muted" style="font-size:0.84rem;">Sem áreas para exibir com os filtros atuais.</span>'
+          }
+        </div>
+
+        <div class="year-mini-grid" aria-label="Filtrar por ano da emenda">
+          ${listaAnos
+            .map(
+              (y) => `
+            <button type="button" class="year-mini-btn ${anoAtual === y.ano ? 'active' : ''}" data-ano="${esc(y.ano)}">
+              <strong>${esc(y.ano)} · ${esc(fmtCompacto(y.total))}</strong>
+              <span>${y.qtd.toLocaleString('pt-BR')} emenda(s)</span>
+            </button>`
+            )
+            .join('')}
+        </div>
+      </div>
+    `;
+
+    elPanorama.querySelectorAll('.btn-pan-dest').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const modo = btn.dataset.modo;
+        const val = btn.dataset.dest;
+        if (modo === 'uf') {
+          elFiltroUf.value = val;
+          popularFiltrosPorUf();
+          atualizarTudo();
+        } else {
+          elFiltroMun.value = elFiltroMun.value === val ? '' : val;
+          paginaAtual = 1;
+          renderTabelaEmendas();
+        }
+      });
+    });
+
+    elPanorama.querySelectorAll('.btn-pan-area').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const area = btn.dataset.area || '';
+        elFiltroBusca.value = elFiltroBusca.value.trim().toLowerCase() === area.toLowerCase() ? '' : area;
+        paginaAtual = 1;
+        renderTabelaEmendas();
+      });
+    });
+
+    elPanorama.querySelectorAll('.year-mini-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const ano = btn.dataset.ano || '';
+        elFiltroAno.value = elFiltroAno.value === ano ? '' : ano;
+        paginaAtual = 1;
+        renderTabelaEmendas();
+      });
+    });
   }
 
   function verEmendasDoParlamentar(parlId) {

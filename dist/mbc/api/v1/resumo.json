@@ -1,5 +1,5 @@
 {
-  "gerado_em_utc": "2026-12-23T11:41:09.411Z",
+  "gerado_em_utc": "2026-12-23T12:00:20.334Z",
   "aviso_metodologico": "Portal cívico estritamente consultivo, aberto e apartidário. Exibe apenas dados de fontes oficiais com proveniência rastreável, sem emitir acusações ou juízos partidários.",
   "economia": {
     "periodo_historico": "1989–2026*",
@@ -70,7 +70,7 @@
       "fonte_sistema": "CONGRESSO_MBC_SQLITE",
       "fonte_url": "saidas/congresso_web/dados_congresso.js",
       "coletado_em": "2026-12-23T11:34:04.333Z",
-      "raw_sha256": "9fa47d226ca0ce084ab03b7617a91031f6eae2b2c03c3c730c8f931c714bcdec"
+      "raw_sha256": "a6ca559b368227251e1ceb46106b83b9914850a395001e901a81e07413aef6f4"
     }
   },
   "pilares_extras": []

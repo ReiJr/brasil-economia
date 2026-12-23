@@ -49,108 +49,88 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-.app-shell {
-  display: grid;
-  grid-template-columns: 264px 1fr;
-  min-height: 100vh;
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
 }
 
-.sidebar {
-  background: linear-gradient(180deg, var(--sidebar-bg) 0%, #094231 100%);
-  color: var(--sidebar-text);
-  padding: 22px 16px;
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  position: sticky;
-  top: 0;
-  height: 100vh;
-  overflow-y: auto;
-  border-right: 1px solid rgba(229, 169, 40, 0.25);
+/* Hero Institucional Unificado MBC (Irmão do Congresso) */
+.hero {
+  background:
+    radial-gradient(circle at 86% 16%, rgba(229, 169, 40, 0.2), transparent 44%),
+    linear-gradient(135deg, #073829 0%, #0b4f3a 55%, #0d3a4b 100%);
+  color: #ffffff;
+  padding: 34px 0 38px;
+  border-bottom: 3px solid var(--gold-bright);
 }
 
-.brand {
+.hero-top {
   display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.hero-eyebrow {
+  display: inline-flex;
   align-items: center;
-  gap: 11px;
+  gap: 8px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #e6f5ee;
+  margin-bottom: 10px;
 }
 
-.brand-badge {
-  width: 38px;
-  height: 38px;
-  border-radius: 10px;
-  background: rgba(229, 169, 40, 0.16);
-  border: 1.5px solid var(--gold-bright);
-  color: #fff;
-  display: grid;
-  place-items: center;
-  font-weight: 800;
-  font-size: 0.88rem;
+.hero-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--gold-bright);
   flex-shrink: 0;
 }
 
-.brand h1 {
-  margin: 0;
+.hero h1 {
   font-family: var(--font-serif);
-  font-size: 1.05rem;
-  letter-spacing: -0.01em;
+  font-size: clamp(1.65rem, 3vw, 2.35rem);
+  line-height: 1.16;
+  margin: 0 0 10px;
+  color: #ffffff;
 }
 
-.brand p {
-  margin: 2px 0 0;
-  font-size: 0.75rem;
-  color: var(--sidebar-muted);
-}
-
-.year-pill {
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  color: #e6f5ee;
-  border-radius: 9px;
-  padding: 7px 10px;
-  font-size: 0.75rem;
-  font-weight: 600;
-  text-align: center;
-}
-
-.section-lbl {
-  display: block;
-  font-size: 0.69rem;
-  text-transform: uppercase;
-  letter-spacing: 0.07em;
-  color: var(--sidebar-muted);
-  margin-bottom: 7px;
-  font-weight: 700;
+.hero-lead {
+  color: #d7ebe2;
+  max-width: 70ch;
+  margin: 0;
+  font-size: 0.97rem;
 }
 
 .mode-switch {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 4px;
+  display: inline-flex;
   background: rgba(0, 0, 0, 0.24);
-  padding: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
   border-radius: 10px;
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 4px;
+  gap: 4px;
+  flex-shrink: 0;
 }
 
 .mode-btn {
   border: 0;
   background: transparent;
-  color: var(--sidebar-text);
-  padding: 7px 6px;
+  color: #e6f5ee;
+  font-size: 0.84rem;
+  font-weight: 600;
+  padding: 7px 14px;
   border-radius: 7px;
   cursor: pointer;
-  font-size: 0.81rem;
-  font-weight: 600;
   font-family: inherit;
-  transition: background 0.15s ease, color 0.15s ease;
-}
-
-.mode-btn small {
-  display: block;
-  font-weight: 400;
-  font-size: 0.67rem;
-  color: var(--sidebar-muted);
+  transition: background 0.14s ease, color 0.14s ease;
 }
 
 .mode-btn.active {
@@ -163,95 +143,85 @@ body[data-mode="auditoria"] .mode-btn.active {
   color: #ffffff;
 }
 
-.mode-btn.active small {
-  color: var(--muted);
-}
-
-body[data-mode="auditoria"] .mode-btn.active small {
-  color: #ede9fe;
-}
-
-.nav {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-}
-
-.tab-btn {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  border: 0;
-  background: transparent;
-  color: var(--sidebar-text);
-  text-align: left;
-  padding: 10px 11px;
-  border-radius: 9px;
-  cursor: pointer;
-  font-size: 0.86rem;
-  font-family: inherit;
-  transition: background 0.14s ease;
-}
-
-.tab-btn:hover {
-  background: rgba(255, 255, 255, 0.1);
-}
-
-.tab-btn.active {
-  background: rgba(255, 255, 255, 0.16);
-  color: #ffffff;
-  font-weight: 700;
-  box-shadow: inset 3px 0 0 var(--gold-bright);
-}
-
-.tab-num {
-  width: 22px;
-  height: 22px;
-  border-radius: 6px;
-  background: rgba(255, 255, 255, 0.13);
+/* KPI Strip Translúcido no Hero (Igual ao Congresso) */
+.kpi-strip {
   display: grid;
-  place-items: center;
-  font-size: 0.72rem;
-  font-weight: 700;
-  flex-shrink: 0;
+  grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+  gap: 12px;
+  margin-top: 22px;
 }
 
-.sidebar-footer {
-  margin-top: auto;
-  border-top: 1px solid rgba(255, 255, 255, 0.14);
-  padding-top: 12px;
-  font-size: 0.73rem;
-  color: var(--sidebar-muted);
-}
-
-.main {
-  padding: 24px 32px 48px;
-  max-width: 1320px;
-  width: 100%;
+.kpi-box {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 11px;
+  padding: 13px 15px;
   min-width: 0;
 }
 
-.top-context-bar {
+.kpi-box strong {
+  display: block;
+  font-size: 1.38rem;
+  line-height: 1.16;
+  color: #ffffff;
+  font-variant-numeric: tabular-nums;
+}
+
+.kpi-box .kpi-box-lbl {
+  display: block;
+  font-size: 0.79rem;
+  font-weight: 600;
+  color: #f3faf7;
+  margin-top: 3px;
+}
+
+.kpi-box span {
+  display: block;
+  font-size: 0.74rem;
+  color: #cfe8dc;
+  margin-top: 2px;
+}
+
+/* Faixa de Protocolo & Contexto (Igual ao Congresso) */
+.protocol-banner {
+  background: var(--surface-warm);
+  border-bottom: 1px solid var(--border);
+  padding: 10px 0;
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+
+.protocol-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.protocol-text strong {
+  color: var(--primary-dark);
+}
+
+.protocol-meta-row {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  flex-wrap: wrap;
   gap: 10px;
-  margin-bottom: 12px;
+  flex-wrap: wrap;
 }
 
 .context-chips {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 7px;
+  align-items: center;
 }
 
 .context-chip {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 999px;
-  padding: 4px 12px;
-  font-size: 0.78rem;
+  padding: 3px 11px;
+  font-size: 0.76rem;
   color: var(--muted);
 }
 
@@ -261,24 +231,313 @@ body[data-mode="auditoria"] .mode-btn.active small {
 
 .context-actions {
   display: flex;
-  gap: 8px;
+  gap: 7px;
   flex-wrap: wrap;
 }
 
-.notice-banner {
-  background: var(--surface-warm);
-  color: var(--ink-soft);
-  border: 1px solid var(--border);
-  border-left: 3px solid var(--primary);
-  border-radius: var(--radius-sm);
-  padding: 10px 14px;
-  font-size: 0.82rem;
-  margin-bottom: 18px;
-  line-height: 1.45;
+.btn-compact {
+  padding: 5px 11px;
+  font-size: 0.78rem;
 }
 
-.notice-banner strong {
+/* Barra Horizontal de Abas (Igual ao Congresso) */
+.tabs-bar {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.tabs-inner {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding: 10px 0;
+  scrollbar-width: thin;
+}
+
+.tab-btn {
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ink-soft);
+  padding: 8px 14px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 0.86rem;
+  font-weight: 600;
+  font-family: inherit;
+  white-space: nowrap;
+  transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+}
+
+.tab-btn:hover {
+  background: var(--surface-soft);
   color: var(--primary-dark);
+}
+
+.tab-btn.active {
+  background: var(--primary);
+  color: #ffffff;
+  border-color: var(--primary);
+}
+
+.main-content {
+  padding: 24px 0 48px;
+}
+
+.uf-coverage-card {
+  padding: 13px 16px;
+  margin-bottom: 16px;
+}
+
+/* Painel Visual de Panorama (Irmão do Balanço 2026 do Congresso) */
+.panorama-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.panorama-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+
+.panorama-card h3 {
+  font-family: var(--font-serif);
+  font-size: 1.08rem;
+  margin: 0;
+  color: var(--text);
+}
+
+.panorama-sub {
+  margin: -6px 0 2px;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.exec-bar-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 11px 13px;
+}
+
+.exec-bar-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.exec-bar-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 0.79rem;
+}
+
+.exec-bar-head strong {
+  color: var(--text);
+}
+
+.exec-bar-head span {
+  font-weight: 700;
+  color: var(--primary-dark);
+  font-variant-numeric: tabular-nums;
+}
+
+.exec-track {
+  height: 9px;
+  background: #dce8e2;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.exec-fill-emp {
+  height: 100%;
+  background: var(--primary);
+  border-radius: 999px;
+}
+
+.exec-fill-exec {
+  height: 100%;
+  background: var(--gold-bright);
+  border-radius: 999px;
+}
+
+.hbar-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hbar-row {
+  display: grid;
+  grid-template-columns: minmax(110px, 165px) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 4px 6px;
+  cursor: pointer;
+  text-align: left;
+  font-family: inherit;
+  transition: background 0.12s ease, border-color 0.12s ease;
+}
+
+.hbar-row:hover {
+  background: var(--surface-soft);
+  border-color: var(--border);
+}
+
+.hbar-row.is-active {
+  background: var(--primary-soft);
+  border-color: #9fd4bc;
+}
+
+.hbar-lbl {
+  font-size: 0.81rem;
+  font-weight: 600;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hbar-track {
+  height: 11px;
+  background: #edf3f0;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.hbar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--primary);
+  min-width: 6px;
+}
+
+.hbar-fill-gold { background: #d49415; }
+.hbar-fill-blue { background: #15538a; }
+.hbar-fill-purple { background: #6d28d9; }
+.hbar-fill-teal { background: #0f766e; }
+
+.hbar-val {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.year-mini-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 6px;
+  border-top: 1px solid var(--border);
+}
+
+.year-mini-btn {
+  border: 1px solid var(--border);
+  background: var(--surface-soft);
+  border-radius: 9px;
+  padding: 8px 10px;
+  text-align: left;
+  cursor: pointer;
+  font-family: inherit;
+  transition: border-color 0.12s ease, background 0.12s ease;
+}
+
+.year-mini-btn:hover {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+}
+
+.year-mini-btn.active {
+  border-color: var(--primary);
+  background: var(--primary);
+  color: #ffffff;
+}
+
+.year-mini-btn strong {
+  display: block;
+  font-size: 0.88rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.year-mini-btn span {
+  display: block;
+  font-size: 0.73rem;
+  color: var(--muted);
+  margin-top: 1px;
+}
+
+.year-mini-btn.active span {
+  color: #d7ebe2;
+}
+
+.radar-footer {
+  background: #07261c;
+  color: #a9c7ba;
+  padding: 18px 0;
+  font-size: 0.8rem;
+  border-top: 2px solid var(--gold-bright);
+}
+
+.radar-footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 960px) {
+  .panorama-grid-2 {
+    grid-template-columns: 1fr;
+  }
+  .hero {
+    padding: 26px 0 30px;
+  }
+  .kpi-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .kpi-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .kpi-box {
+    padding: 10px 11px;
+  }
+  .kpi-box strong {
+    font-size: 1.12rem;
+  }
+  .kpi-box:last-child {
+    grid-column: 1 / -1;
+  }
+  .hbar-row {
+    grid-template-columns: 105px minmax(0, 1fr) auto;
+    gap: 6px;
+  }
+  .year-mini-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .audit-banner {

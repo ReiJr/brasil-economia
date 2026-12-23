@@ -8,78 +8,60 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body data-mode="cidadao">
-  <div class="app-shell">
-    <aside class="sidebar" aria-label="Navegação principal">
-      <div class="brand">
-        <div class="brand-badge" aria-hidden="true">RE</div>
+  <header class="hero">
+    <div class="container">
+      <div class="hero-top">
         <div>
-          <h1>Radar de Emendas</h1>
-          <p>Brasil Economia · Módulo Consultivo</p>
+          <div class="hero-eyebrow">
+            <span class="hero-dot" aria-hidden="true"></span>
+            <span id="sidebar-ano-corrente">Pilar 2 · Radar Consultivo de Emendas · 27 Estados (2024–2026)</span>
+          </div>
+          <h1>Radar de Emendas em português claro</h1>
+          <p class="hero-lead">
+            Acompanhe o caminho das emendas parlamentares federais nos <strong>27 estados</strong> — do empenho no <strong>SIAFI</strong> até o município, fornecedores (<strong>CNPJ</strong>), contratos no <strong>PNCP</strong> e minutas prontas da <strong>LAI</strong>.
+          </p>
         </div>
-      </div>
 
-      <div class="year-pill" id="sidebar-ano-corrente">Ano corrente: 2026 · Base 2024–2026</div>
-
-      <div class="mode-box">
-        <span class="section-lbl">Nível de Leitura</span>
         <div class="mode-switch" id="mode-toggle" role="group" aria-label="Modo de leitura">
-          <button type="button" class="mode-btn active" data-mode="cidadao">
-            Cidadão<small>Linguagem clara</small>
-          </button>
-          <button type="button" class="mode-btn" data-mode="auditoria">
-            Auditoria<small>Empenhos &amp; Hashes</small>
-          </button>
+          <button type="button" class="mode-btn active" data-mode="cidadao">Modo Cidadão</button>
+          <button type="button" class="mode-btn" data-mode="auditoria">Modo Auditoria</button>
         </div>
       </div>
 
-      <nav class="nav" role="tablist" aria-label="Seções do Radar">
-        <span class="section-lbl">Explorar</span>
-        <button type="button" class="tab-btn active" role="tab" data-tab="tab-visao" aria-selected="true">
-          <span class="tab-num">1</span>
-          <span>Visão Geral &amp; Emendas</span>
-        </button>
-        <button type="button" class="tab-btn" role="tab" data-tab="tab-bancada" aria-selected="false">
-          <span class="tab-num">2</span>
-          <span>Bancada &amp; Partidos</span>
-        </button>
-        <button type="button" class="tab-btn" role="tab" data-tab="tab-detalhe" aria-selected="false">
-          <span class="tab-num">3</span>
-          <span>Rastro &amp; Fornecedores</span>
-        </button>
-        <button type="button" class="tab-btn" role="tab" data-tab="tab-lai" aria-selected="false">
-          <span class="tab-num">4</span>
-          <span>Lacunas de Empenho &amp; LAI</span>
-        </button>
-        <button type="button" class="tab-btn" role="tab" data-tab="tab-secretarias" aria-selected="false">
-          <span class="tab-num">5</span>
-          <span>Cruzamentos, PNCP &amp; TCEs</span>
-        </button>
-        <button type="button" class="tab-btn" role="tab" data-tab="tab-glossario" aria-selected="false">
-          <span class="tab-num">6</span>
-          <span>Glossário &amp; Protocolo</span>
-        </button>
-      </nav>
+      <div class="kpi-strip" id="kpi-grid"></div>
+    </div>
+  </header>
 
-      <div class="sidebar-footer">
-        <p id="meta-atualizacao">Carregando metadados...</p>
+  <div class="protocol-banner" role="note">
+    <div class="container protocol-inner">
+      <div class="protocol-text">
+        <strong>Protocolo de Não-Acusação MBC:</strong>
+        <span id="aviso-metodologico"></span>
       </div>
-    </aside>
-
-    <main class="main" id="conteudo-principal">
-      <div class="top-context-bar">
+      <div class="protocol-meta-row">
         <div class="context-chips" id="context-chips"></div>
         <div class="context-actions">
-          <button type="button" class="btn-secondary" id="btn-abrir-guia-anos">Como funcionam os anos &amp; Vídeo</button>
-          <button type="button" class="btn-secondary audit-only" id="btn-exportar-csv">Baixar CSV filtrado</button>
-          <button type="button" class="btn-secondary audit-only" id="btn-exportar-json">Baixar JSON auditado</button>
+          <button type="button" class="btn-secondary btn-compact" id="btn-abrir-guia-anos">Como funcionam os anos &amp; Vídeo</button>
+          <button type="button" class="btn-secondary btn-compact audit-only" id="btn-exportar-csv">Baixar CSV filtrado</button>
+          <button type="button" class="btn-secondary btn-compact audit-only" id="btn-exportar-json">Baixar JSON auditado</button>
         </div>
       </div>
+    </div>
+  </div>
 
-      <header class="notice-banner" role="note">
-        <strong>Aviso Consultivo (Protocolo de Não-Acusação):</strong>
-        <span id="aviso-metodologico"></span>
-      </header>
+  <nav class="tabs-bar" role="tablist" aria-label="Seções do Radar de Emendas">
+    <div class="container tabs-inner">
+      <button type="button" class="tab-btn active" role="tab" data-tab="tab-visao" aria-selected="true">Visão Geral &amp; Emendas</button>
+      <button type="button" class="tab-btn" role="tab" data-tab="tab-bancada" aria-selected="false">Bancada &amp; Partidos</button>
+      <button type="button" class="tab-btn" role="tab" data-tab="tab-detalhe" aria-selected="false">Rastro &amp; Fornecedores</button>
+      <button type="button" class="tab-btn" role="tab" data-tab="tab-lai" aria-selected="false">Lacunas &amp; Minutas LAI</button>
+      <button type="button" class="tab-btn" role="tab" data-tab="tab-secretarias" aria-selected="false">Cruzamentos, PNCP &amp; TCEs</button>
+      <button type="button" class="tab-btn" role="tab" data-tab="tab-glossario" aria-selected="false">Glossário &amp; Vídeo</button>
+    </div>
+  </nav>
 
+  <main class="main-content" id="conteudo-principal">
+    <div class="container">
       <div class="audit-banner audit-only" id="audit-mode-banner" role="status">
         <div class="audit-banner-title">
           <span class="badge badge-audit">MODO AUDITORIA ATIVO</span>
@@ -88,20 +70,15 @@
         <ul class="audit-changes-list">
           <li>Exibe <strong>colunas técnicas extras</strong>: estágio do empenho (Alocado vs. Empenhado vs. Executado), nº do plano, conta bancária Caixa, código IBGE e hash <code>SHA-256</code>;</li>
           <li>Destrava a <strong>matriz técnica de fontes consultadas vs. não consultadas</strong> (Transferegov, CGU Docs, TCE-SP, PNCP) e links diretos de APIs oficiais nos cards de lacuna;</li>
-          <li>Habilita os botões de <strong>exportação em CSV filtrado e JSON completo</strong> no topo da página para auditoria independente.</li>
+          <li>Habilita os botões de <strong>exportação em CSV filtrado e JSON completo</strong> na faixa de protocolo acima.</li>
         </ul>
       </div>
 
       <!-- ABA 1: VISÃO GERAL -->
       <section class="panel active" id="tab-visao" role="tabpanel">
-        <div class="panel-head">
-          <h2>Visão Geral de Emendas &amp; Execução Orçamentária</h2>
-          <p>Filtre por estado, ano, partido, município ou parlamentar para acompanhar o caminho do dinheiro público e onde faltam informações.</p>
-        </div>
+        <div class="card uf-coverage-card" id="barra-estados-uf"></div>
 
-        <div class="card" id="barra-estados-uf" style="padding:12px 14px;margin-bottom:14px;"></div>
-
-        <div class="kpi-grid" id="kpi-grid"></div>
+        <div class="panorama-grid-2" id="painel-panorama-emendas" aria-label="Panorama visual das emendas no recorte atual"></div>
 
         <div class="filters-bar">
           <label class="grow">
@@ -460,8 +437,15 @@
           </div>
         </div>
       </section>
-    </main>
-  </div>
+    </div>
+  </main>
+
+  <footer class="radar-footer">
+    <div class="container radar-footer-inner">
+      <span>Movimento Brasil Conhece (MBC) · Radar Consultivo de Emendas (27 UFs) · Protocolo de Não-Acusação</span>
+      <span id="meta-atualizacao">Carregando metadados...</span>
+    </div>
+  </footer>
 
   <script src="dados_radar.js"></script>
   <script src="app.js"></script>
