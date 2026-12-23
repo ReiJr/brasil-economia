@@ -278,6 +278,7 @@
     let currentMatches = [];
 
     const ROTULO_TIPO = {
+      uf: 'Estado (UF)',
       municipio: 'Município',
       parlamentar: 'Parlamentar',
       partido: 'Partido',
@@ -301,7 +302,7 @@
         else if (item.keywords && item.keywords.includes(tk)) score += 3;
         else return 0;
       }
-      if (item.tipo === 'municipio' || item.tipo === 'parlamentar') score += 2;
+      if (item.tipo === 'uf' || item.tipo === 'municipio' || item.tipo === 'parlamentar') score += 2;
       return score;
     }
 

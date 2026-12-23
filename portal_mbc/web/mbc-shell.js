@@ -212,12 +212,17 @@
   function selecionarOpcao(selectEl, valor) {
     if (!selectEl || !valor) return false;
     const alvoNorm = String(valor).trim().toLowerCase();
+    // 1ª passada: igualdade exata (evita falso positivo em siglas curtas de UF/partido)
     for (const opt of selectEl.options) {
-      if (
-        opt.value.toLowerCase() === alvoNorm ||
-        opt.textContent.trim().toLowerCase() === alvoNorm ||
-        opt.textContent.trim().toLowerCase().includes(alvoNorm)
-      ) {
+      if (opt.value.toLowerCase() === alvoNorm || opt.textContent.trim().toLowerCase() === alvoNorm) {
+        selectEl.value = opt.value;
+        disparar(selectEl, 'change');
+        return true;
+      }
+    }
+    // 2ª passada: correspondência parcial no rótulo
+    for (const opt of selectEl.options) {
+      if (opt.textContent.trim().toLowerCase().includes(alvoNorm)) {
         selectEl.value = opt.value;
         disparar(selectEl, 'change');
         return true;
@@ -305,6 +310,12 @@
           if (bInput) {
             bInput.value = q;
             disparar(bInput, 'input');
+          }
+        } else if (tab === 'tab-lai') {
+          const lInput = document.getElementById('filtro-busca-lacuna');
+          if (lInput) {
+            lInput.value = q;
+            disparar(lInput, 'input');
           }
         } else {
           const fInput = document.getElementById('filtro-busca');

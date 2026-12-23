@@ -3,9 +3,9 @@
 > Portal cívico brasileiro aberto, apartidário e 100% auditável que reúne Economia Brasileira (1989–2026*), Radar de Emendas Parlamentares, Dia Legislativo Federal (Congresso Nacional) e Artigos Cidadãos diários baseados exclusivamente em fontes oficiais (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, TCE-SP, Câmara dos Deputados e Senado Federal).
 
 ## Dados Oficiais Carregados Agora
-- **Atualizado em:** 2026-12-22
+- **Atualizado em:** 2026-12-23
 - **Economia (1989–2026*):** DBGG 83.7% do PIB | Juro real ex-post 9.18% | Primário RTN -0.27% PIB | Desocupação 5.1% | 7 estudos auditados + Simulador v6 (2027–2036)
-- **Emendas Parlamentares:** 741 emendas | R$ 3,51 bi alocados | 260 municípios | 257 parlamentares | 1.268 lacunas objetivas | 823 minutas LAI
+- **Emendas Parlamentares:** 2.205 emendas | R$ 13,69 bi alocados | 729 municípios | 764 parlamentares | 3.668 lacunas objetivas | 2.391 minutas LAI
 - **Congresso Nacional:** 67 votações auditadas | 2.136 votos nominais | 596 parlamentares | 200 cruzados com Emendas
 
 ## Páginas Principais
@@ -51,20 +51,20 @@
 
 ## Principais Municípios Rastreados no Radar de Emendas
 - **São Paulo (SP)** [IBGE 3550308]: 156 emenda(s), R$ 1,28 bi repassados
+- **Manaus (AM)** [IBGE 1302603]: 21 emenda(s), R$ 634,7 mi repassados
+- **Macapá (AP)** [IBGE 1600303]: 34 emenda(s), R$ 614,5 mi repassados
+- **Teresina (PI)** [IBGE 2211001]: 32 emenda(s), R$ 607,8 mi repassados
+- **Salvador (BA)** [IBGE 2927408]: 68 emenda(s), R$ 587,7 mi repassados
+- **São Luís (MA)** [IBGE 2111300]: 44 emenda(s), R$ 556,4 mi repassados
+- **Goiânia (GO)** [IBGE 5208707]: 37 emenda(s), R$ 538,8 mi repassados
 - **Belo Horizonte (MG)** [IBGE 3106200]: 55 emenda(s), R$ 531,3 mi repassados
+- **Curitiba (PR)** [IBGE 4106902]: 64 emenda(s), R$ 523,7 mi repassados
+- **Porto Velho (RO)** [IBGE 1100205]: 28 emenda(s), R$ 520,8 mi repassados
+- **Maceió (AL)** [IBGE 2704302]: 22 emenda(s), R$ 507,0 mi repassados
 - **Brasília (DF)** [IBGE 5300108]: 45 emenda(s), R$ 489,5 mi repassados
-- **Rio de Janeiro (RJ)** [IBGE 3304557]: 60 emenda(s), R$ 157,6 mi repassados
-- **Cuiabá (MT)** [IBGE 5103403]: 24 emenda(s), R$ 155,2 mi repassados
-- **Osasco (SP)** [IBGE 3534401]: 4 emenda(s), R$ 38,0 mi repassados
-- **Praia Grande (SP)** [IBGE 3541000]: 4 emenda(s), R$ 33,6 mi repassados
-- **Mairiporã (SP)** [IBGE 3528502]: 6 emenda(s), R$ 29,8 mi repassados
-- **Uberlândia (MG)** [IBGE 3170206]: 4 emenda(s), R$ 24,9 mi repassados
-- **Morungaba (SP)** [IBGE 3532009]: 3 emenda(s), R$ 20,5 mi repassados
-- **São João de Meriti (RJ)** [IBGE 3305109]: 5 emenda(s), R$ 20,3 mi repassados
-- **Campos dos Goytacazes (RJ)** [IBGE 3301009]: 6 emenda(s), R$ 19,6 mi repassados
-- **Piraí (RJ)** [IBGE 3304003]: 6 emenda(s), R$ 19,1 mi repassados
-- **Barretos (SP)** [IBGE 3505500]: 2 emenda(s), R$ 16,4 mi repassados
-- **Carapicuíba (SP)** [IBGE 3510609]: 5 emenda(s), R$ 15,7 mi repassados
+- **Florianópolis (SC)** [IBGE 4205407]: 42 emenda(s), R$ 467,0 mi repassados
+- **Vitória (ES)** [IBGE 3205309]: 29 emenda(s), R$ 449,2 mi repassados
+- **Aracaju (SE)** [IBGE 2800308]: 34 emenda(s), R$ 376,5 mi repassados
 
 ## Votações Recentes Auditadas no Congresso Nacional
 - **PL 3024/2026 (Câmara, 2026-12-17)**: Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências. | Placar: Simbólica

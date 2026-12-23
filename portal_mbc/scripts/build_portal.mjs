@@ -226,7 +226,7 @@ function construirContratoApi({ sim, radar, cong, boletins, artigos, geradoEm, d
   const partidoSet = new Set();
 
   for (const p of radar.data.parlamentares || []) {
-    if (p.partido) partidoSet.add(p.partido);
+    if (p.partido && !String(p.partido).toUpperCase().startsWith('BANCADA')) partidoSet.add(p.partido);
     parlMap.set(p.id, {
       parlamentar_id: p.id,
       nome: p.nome,
@@ -312,15 +312,20 @@ function construirContratoApi({ sim, radar, cong, boletins, artigos, geradoEm, d
     }))
     .sort((a, b) => b.valor_alocado - a.valor_alocado || a.nome.localeCompare(b.nome, 'pt-BR'));
 
-  const lacunasPorTipoMap = new Map();
-  for (const l of radar.data.lacunas || []) {
-    const k = l.tipo_lacuna || 'OUTROS';
-    if (!lacunasPorTipoMap.has(k)) {
-      lacunasPorTipoMap.set(k, { tipo_lacuna: k, severidade: l.severidade || 'info', total: 0 });
+  let lacunasPorTipo = [];
+  if ((radar.data.lacunas || []).length > 0) {
+    const lacunasPorTipoMap = new Map();
+    for (const l of radar.data.lacunas || []) {
+      const k = l.tipo_lacuna || 'OUTROS';
+      if (!lacunasPorTipoMap.has(k)) {
+        lacunasPorTipoMap.set(k, { tipo_lacuna: k, severidade: l.severidade || 'info', total: 0 });
+      }
+      lacunasPorTipoMap.get(k).total += 1;
     }
-    lacunasPorTipoMap.get(k).total += 1;
+    lacunasPorTipo = [...lacunasPorTipoMap.values()].sort((a, b) => b.total - a.total);
+  } else if (Array.isArray(radar.data.lacunas_por_tipo)) {
+    lacunasPorTipo = radar.data.lacunas_por_tipo;
   }
-  const lacunasPorTipo = [...lacunasPorTipoMap.values()].sort((a, b) => b.total - a.total);
 
   const partidosLista = [...partidoSet].sort((a, b) => a.localeCompare(b, 'pt-BR'));
 
@@ -604,6 +609,23 @@ function construirContratoApi({ sim, radar, cong, boletins, artigos, geradoEm, d
       subtitulo: `${g.categoria} · ${g.o_que_e.slice(0, 120)}`,
       url: `emendas/index.html?tab=tab-glossario&q=${encodeURIComponent(g.termo.split('(')[0].trim())}`,
       keywords: normalizarTexto(`${g.termo} ${g.categoria} ${g.o_que_e}`),
+    });
+  }
+
+  const catalogoUfs = radar.data.catalogo_ufs || {};
+  for (const u of ufsResumo) {
+    const infoUf = catalogoUfs[u.uf] || {};
+    const nomeUf = infoUf.nome || u.uf;
+    const regiaoUf = infoUf.regiao || 'Brasil';
+    const valFmt = u.valor_repassado.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
+    searchItems.push({
+      id: `uf:${u.uf}`,
+      tipo: 'uf',
+      pilar: 'emendas',
+      titulo: `${nomeUf} (${u.uf})`,
+      subtitulo: `Região ${regiaoUf} · ${u.total_emendas} emenda(s) · ${u.total_municipios} município(s) · ${valFmt}`,
+      url: `emendas/index.html?uf=${encodeURIComponent(u.uf)}`,
+      keywords: normalizarTexto(`${u.uf} ${nomeUf} estado ${regiaoUf} emendas bancada`),
     });
   }
 

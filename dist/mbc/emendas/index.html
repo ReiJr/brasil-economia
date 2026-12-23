@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Brasil Economia — Radar Consultivo de Emendas &amp; Transparência (2024–2026)</title>
+  <meta name="description" content="Radar Consultivo de Emendas Parlamentares das 27 UFs do Brasil (2024–2026): Transferegov, CGU, PNCP, Receita Federal, TCEs e minutas LAI auditáveis." />
+  <title>Brasil Conhece — Radar Consultivo de Emendas &amp; Transparência (27 UFs · 2024–2026)</title>
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="../mbc-shell.css" />
   <link rel="manifest" href="../manifest.webmanifest" />
@@ -53,7 +54,7 @@
         </button>
         <button type="button" class="tab-btn" role="tab" data-tab="tab-secretarias" aria-selected="false">
           <span class="tab-num">5</span>
-          <span>Secretarias (TCE-SP)</span>
+          <span>Cruzamentos, PNCP &amp; TCEs</span>
         </button>
         <button type="button" class="tab-btn" role="tab" data-tab="tab-glossario" aria-selected="false">
           <span class="tab-num">6</span>
@@ -66,7 +67,7 @@
       </div>
     </aside>
 
-    <main class="main">
+    <main class="main" id="conteudo-principal">
       <div class="top-context-bar">
         <div class="context-chips" id="context-chips"></div>
         <div class="context-actions">
@@ -146,13 +147,13 @@
           </label>
           <label class="grow">
             Busca rápida (CNPJ, empresa, emenda, área ou cidade)
-            <input type="search" id="filtro-busca" placeholder="Ex.: Osasco, Praia Grande, Itaquera, Urbanismo, Laborclin..." />
+            <input type="search" id="filtro-busca" aria-label="Busca rápida por CNPJ, empresa, emenda, área ou cidade" placeholder="Ex.: Salvador, Manaus, Curitiba, Osasco, Saúde, CNPJ..." />
           </label>
         </div>
 
         <div class="card">
           <div class="card-header-row">
-            <h3 id="titulo-tabela-emendas">Emendas e Repasses Rastreados</h3>
+            <h3 id="titulo-tabela-emendas" aria-live="polite">Emendas e Repasses Rastreados</h3>
             <div class="pager" id="paginacao-emendas"></div>
           </div>
           <div class="table-wrap">
@@ -178,7 +179,7 @@
       <section class="panel" id="tab-bancada" role="tabpanel">
         <div class="panel-head">
           <h2>Bancada Federal &amp; Partidos (Deputados e Senadores)</h2>
-          <p>Cadastro oficial da Câmara dos Deputados (todos os deputados de SP da 57ª Legislatura) e do Senado Federal, cruzado com as Transferências Especiais coletadas (2024–2026).</p>
+          <p>Cadastro oficial da Câmara dos Deputados (57ª Legislatura), do Senado Federal e das 27 Bancadas Estaduais (RP7) em todo o Brasil, cruzado com as emendas coletadas (2024–2026).</p>
         </div>
 
         <div class="kpi-grid" id="kpi-bancada"></div>
@@ -211,7 +212,7 @@
           </label>
           <label class="grow">
             Buscar parlamentar
-            <input type="search" id="bancada-busca" placeholder="Nome do deputado(a) ou senador(a)..." />
+            <input type="search" id="bancada-busca" aria-label="Buscar parlamentar por nome, partido ou estado" placeholder="Nome do deputado(a), senador(a) ou bancada..." />
           </label>
         </div>
 
@@ -313,11 +314,11 @@
           </label>
           <label class="grow">
             Filtrar lacunas por parlamentar, partido, município ou emenda
-            <input type="search" id="filtro-busca-lacuna" placeholder="Ex.: Jilmar Tatto, PL, PT, Osasco, Barretos, 2025..." />
+            <input type="search" id="filtro-busca-lacuna" aria-label="Filtrar lacunas por parlamentar, partido, município ou emenda" placeholder="Ex.: Recife, Salvador, Curitiba, PL, PT, 2025..." />
           </label>
         </div>
 
-        <div id="lista-lacunas" class="stack"></div>
+        <div id="lista-lacunas" class="stack" aria-live="polite"></div>
       </section>
 
       <!-- ABA 5: SECRETARIAS MUNICIPAIS (TCE-SP), PNCP & CRUZAMENTOS -->
@@ -335,7 +336,7 @@
 
         <div class="filters-bar">
           <label>
-            Município SP (TCE-SP / PNCP)
+            Município (TCE-SP / PNCP)
             <select id="filtro-sec-mun">
               <option value="">Todos os municípios coletados</option>
             </select>
@@ -439,7 +440,7 @@
         <div class="filters-bar">
           <label class="grow">
             Buscar no glossário
-            <input type="search" id="filtro-glossario" placeholder="Ex.: Empenho, Liquidação, Restos a Pagar, Emenda Pix, PNCP, TCE-SP, LAI..." />
+            <input type="search" id="filtro-glossario" aria-label="Buscar termo no glossário" placeholder="Ex.: Empenho, Liquidação, Restos a Pagar, Emenda Pix, PNCP, TCE, LAI..." />
           </label>
         </div>
 

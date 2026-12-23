@@ -81,7 +81,11 @@ export function gerarDadosRadar({
       e.valor_alocado DESC,
       l.id
   `).all();
-  const pedidosLai = db.prepare('SELECT * FROM pedidos_lai ORDER BY id').all();
+  const pedidosLai = db.prepare(`
+    SELECT id, lacuna_id, orgao_destino, canal, email_destino, url_canal, email_parlamentar, assunto, status, protocolo_oficial
+    FROM pedidos_lai
+    ORDER BY id
+  `).all();
   const auditoriaBuscas = db.prepare('SELECT * FROM auditoria_buscas ORDER BY fonte_sistema, id').all();
   let cruzamentos = [];
   try {
@@ -119,12 +123,123 @@ export function gerarDadosRadar({
   const totalExecutado = emendas.reduce((acc, e) => acc + Number(e.valor_pago || 0), 0);
   const totalPagamentosPonta = pagamentos.reduce((acc, p) => acc + Number(p.valor_pago || 0), 0);
 
+  const ehFornecedorPriv = (p) =>
+    !(p.natureza_juridica || '').toLowerCase().includes('município') &&
+    !(p.natureza_juridica || '').toLowerCase().includes('órgão público') &&
+    String(p.cnae_principal_codigo || '') !== '8411600';
+
+  const ufPorIbge = new Map(municipios.map((m) => [m.codigo_ibge, m.uf]));
+  const ufPorRepasse = new Map(repasses.map((r) => [r.id, r.municipio_uf]));
+  const ufPorEmenda = new Map(repasses.map((r) => [r.codigo_emenda, r.municipio_uf]));
+  const minutaPorLacuna = new Map(pedidosLai.map((p) => [p.lacuna_id, p]));
+
+  // Resumo compacto por repasse (mantém Aba 1 e Funil 100% exatos sem baixar chunks de UF)
+  const repasseStats = {};
+  for (const r of repasses) {
+    repasseStats[r.id] = { l: 0, m: 0, p: 0, t: [] };
+  }
+  for (const p of pagamentos) {
+    if (repasseStats[p.repasse_id] && ehFornecedorPriv(p)) {
+      repasseStats[p.repasse_id].p += 1;
+    }
+  }
+  const lacunasPorTipoMap = new Map();
+  for (const l of lacunas) {
+    const k = l.tipo_lacuna || 'OUTROS';
+    if (!lacunasPorTipoMap.has(k)) {
+      lacunasPorTipoMap.set(k, { tipo_lacuna: k, severidade: l.severidade || 'info', total: 0 });
+    }
+    lacunasPorTipoMap.get(k).total += 1;
+    if (l.repasse_id && repasseStats[l.repasse_id]) {
+      const st = repasseStats[l.repasse_id];
+      st.l += 1;
+      if (minutaPorLacuna.has(l.id)) st.m += 1;
+      if (!st.t.some((x) => x[0] === l.tipo_lacuna)) {
+        st.t.push([l.tipo_lacuna, l.severidade]);
+      }
+    }
+  }
+  const lacunasPorTipo = [...lacunasPorTipoMap.values()].sort((a, b) => b.total - a.total);
+
+  // Separar dados pesados em chunks sob demanda por UF (ufs/<uf>.js)
+  const ufsUnicas = [...new Set(municipios.map((m) => m.uf).filter(Boolean))].sort();
+  const chunksPorUf = new Map();
+  for (const uf of ufsUnicas) {
+    chunksPorUf.set(uf, {
+      uf,
+      pagamentos: [],
+      socios: [],
+      contratos: [],
+      documentos: [],
+      auditoria_buscas: [],
+      lacunas: [],
+      pedidos_lai: [],
+    });
+  }
+
+  const cnpjsPorUf = new Map(ufsUnicas.map((uf) => [uf, new Set()]));
+  for (const p of pagamentos) {
+    const uf = ufPorRepasse.get(p.repasse_id);
+    if (uf && chunksPorUf.has(uf)) {
+      chunksPorUf.get(uf).pagamentos.push(p);
+      if (p.cnpj_beneficiario) cnpjsPorUf.get(uf).add(p.cnpj_beneficiario);
+    }
+  }
+  for (const c of contratos) {
+    const uf = ufPorIbge.get(c.codigo_ibge);
+    if (uf && chunksPorUf.has(uf)) {
+      chunksPorUf.get(uf).contratos.push(c);
+      if (c.cnpj_contratado) cnpjsPorUf.get(uf).add(c.cnpj_contratado);
+    }
+  }
+  for (const s of socios) {
+    for (const [uf, cnpjSet] of cnpjsPorUf.entries()) {
+      if (cnpjSet.has(s.cnpj)) {
+        chunksPorUf.get(uf).socios.push(s);
+      }
+    }
+  }
+  for (const d of documentos) {
+    const uf = ufPorIbge.get(d.codigo_ibge);
+    if (uf && chunksPorUf.has(uf)) {
+      chunksPorUf.get(uf).documentos.push(d);
+    }
+  }
+  for (const a of auditoriaBuscas) {
+    const uf = (a.codigo_ibge && ufPorIbge.get(a.codigo_ibge)) || (a.codigo_emenda && ufPorEmenda.get(a.codigo_emenda));
+    if (uf && chunksPorUf.has(uf)) {
+      chunksPorUf.get(uf).auditoria_buscas.push(a);
+    }
+  }
+  for (const l of lacunas) {
+    const uf = l.municipio_uf || ufPorIbge.get(l.codigo_ibge);
+    if (uf && chunksPorUf.has(uf)) {
+      chunksPorUf.get(uf).lacunas.push(l);
+      const min = minutaPorLacuna.get(l.id);
+      if (min) chunksPorUf.get(uf).pedidos_lai.push(min);
+    }
+  }
+
+  const dirUfs = path.join(path.dirname(caminhoSaida), 'ufs');
+  fs.mkdirSync(dirUfs, { recursive: true });
+  for (const oldFile of fs.readdirSync(dirUfs).filter((f) => f.endsWith('.js'))) {
+    fs.unlinkSync(path.join(dirUfs, oldFile));
+  }
+  const chunksGerados = [];
+  for (const [uf, chunk] of chunksPorUf.entries()) {
+    const ufFile = path.join(dirUfs, `${uf.toLowerCase()}.js`);
+    const jsChunk = `// Chunk sob demanda da UF ${uf} gerado por gerar_dados_radar.mjs\nwindow.__MBC_RADAR_LOAD_UF__&&window.__MBC_RADAR_LOAD_UF__(${JSON.stringify(uf)},${JSON.stringify(chunk)});\n`;
+    fs.writeFileSync(ufFile, jsChunk, 'utf8');
+    chunksGerados.push({ uf, bytes: Buffer.byteLength(jsChunk, 'utf8') });
+  }
+
   const payload = {
     meta: {
       gerado_em: agoraIso(),
       ano_corrente: 2026,
       exercicios_coletados: anosDisponiveis,
-      versao_schema: '1.1.0',
+      versao_schema: '1.2.0',
+      modo_chunks_uf: true,
       aviso_metodologico:
         'Ferramenta estritamente consultiva. Exibe fatos públicos verificáveis com fonte oficial e identifica lacunas de transparência ativa sem emitir juízo de valor ou acusações.',
     },
@@ -143,26 +258,34 @@ export function gerarDadosRadar({
       total_lacunas: lacunas.length,
       total_minutas_lai: pedidosLai.length,
     },
+    ufs_chunks: ufsUnicas,
+    repasse_stats: repasseStats,
+    lacunas_por_tipo: lacunasPorTipo,
     municipios,
     parlamentares,
     emendas,
     repasses,
-    pagamentos,
-    socios,
-    contratos,
-    documentos,
+    pagamentos: [],
+    socios: [],
+    contratos: [],
+    documentos: [],
     secretarias_tce: secretariasTce,
     cruzamentos,
-    auditoria_buscas: auditoriaBuscas,
+    auditoria_buscas: [],
     catalogo_ufs: catalogoUfs,
     verificacao_partidos: verificacaoPartidos,
-    lacunas,
-    pedidos_lai: pedidosLai,
+    lacunas: [],
+    pedidos_lai: [],
   };
 
-  const conteudoJs = `// Arquivo gerado automaticamente por saidas/radar_emendas/gerar_dados_radar.mjs\n// Nao editar manualmente: regenere a partir do banco SQLite auditado.\nwindow.RADAR_EMENDAS_DATA = ${JSON.stringify(payload, null, 2)};\n`;
+  const conteudoJs = `// Arquivo gerado automaticamente por saidas/radar_emendas/gerar_dados_radar.mjs\n// Nao editar manualmente: regenere a partir do banco SQLite auditado.\nwindow.RADAR_EMENDAS_DATA=${JSON.stringify(payload)};\n`;
   fs.writeFileSync(caminhoSaida, conteudoJs, 'utf8');
-  return { caminhoSaida, resumo: payload.resumo };
+  return {
+    caminhoSaida,
+    bytes_base: Buffer.byteLength(conteudoJs, 'utf8'),
+    total_chunks_uf: chunksGerados.length,
+    resumo: payload.resumo,
+  };
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {

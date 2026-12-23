@@ -3,9 +3,9 @@
 > Portal cívico brasileiro aberto, apartidário e 100% auditável que reúne Economia Brasileira (1989–2026*), Radar de Emendas Parlamentares, Dia Legislativo Federal (Congresso Nacional) e Artigos Cidadãos diários baseados exclusivamente em fontes oficiais (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, TCE-SP, Câmara dos Deputados e Senado Federal).
 
 ## Dados Oficiais Carregados Agora
-- **Atualizado em:** 2026-12-22
+- **Atualizado em:** 2026-12-23
 - **Economia (1989–2026*):** DBGG 83.7% do PIB | Juro real ex-post 9.18% | Primário RTN -0.27% PIB | Desocupação 5.1% | 7 estudos auditados + Simulador v6 (2027–2036)
-- **Emendas Parlamentares:** 741 emendas | R$ 3,51 bi alocados | 260 municípios | 257 parlamentares | 1.268 lacunas objetivas | 823 minutas LAI
+- **Emendas Parlamentares:** 2.205 emendas | R$ 13,69 bi alocados | 729 municípios | 764 parlamentares | 3.668 lacunas objetivas | 2.391 minutas LAI
 - **Congresso Nacional:** 67 votações auditadas | 2.136 votos nominais | 596 parlamentares | 200 cruzados com Emendas
 
 ## Páginas Principais

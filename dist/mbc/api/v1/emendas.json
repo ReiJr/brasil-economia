@@ -1,31 +1,32 @@
 {
   "meta": {
-    "gerado_em": "2026-12-21T02:07:07.490Z",
+    "gerado_em": "2026-12-23T03:04:27.061Z",
     "ano_corrente": 2026,
     "exercicios_coletados": [
       2026,
       2025,
       2024
     ],
-    "versao_schema": "1.1.0",
+    "versao_schema": "1.2.0",
+    "modo_chunks_uf": true,
     "aviso_metodologico": "Ferramenta estritamente consultiva. Exibe fatos públicos verificáveis com fonte oficial e identifica lacunas de transparência ativa sem emitir juízo de valor ou acusações.",
-    "gerado_em_utc": "2026-12-22T19:04:16.995Z",
-    "raw_sha256": "de67e3cd36688a3a0ecffd8db1c3a0ed22a74fe7f83f814feb6bebfd70ae42cb"
+    "gerado_em_utc": "2026-12-23T03:04:55.506Z",
+    "raw_sha256": "0625e7ced8709e4a9088b156137f43237f23c717aeaa31dca1aa13d493c69066"
   },
   "resumo": {
-    "total_emendas": 741,
-    "total_parlamentares": 257,
-    "total_alocado": 3507786779.09,
-    "total_empenhado": 3431083985.49,
-    "total_executado": 1920152286.29,
-    "total_municipios": 260,
-    "total_pagamentos_ponta": 604,
-    "valor_pagamentos_ponta": 1340387047.96,
-    "total_contratos_pncp": 123,
+    "total_emendas": 2205,
+    "total_parlamentares": 764,
+    "total_alocado": 13689517945.73,
+    "total_empenhado": 13612815152.13,
+    "total_executado": 7858588748.15,
+    "total_municipios": 729,
+    "total_pagamentos_ponta": 1614,
+    "valor_pagamentos_ponta": 4620520848.38,
+    "total_contratos_pncp": 161,
     "total_secretarias_tce": 36,
-    "total_cruzamentos": 35,
-    "total_lacunas": 1268,
-    "total_minutas_lai": 823
+    "total_cruzamentos": 102,
+    "total_lacunas": 3668,
+    "total_minutas_lai": 2391
   },
   "ufs": [
     {
@@ -35,10 +36,76 @@
       "valor_repassado": 1688229377.33
     },
     {
+      "uf": "AM",
+      "total_municipios": 23,
+      "total_emendas": 55,
+      "valor_repassado": 744402432.39
+    },
+    {
+      "uf": "AP",
+      "total_municipios": 13,
+      "total_emendas": 60,
+      "valor_repassado": 714545885.32
+    },
+    {
+      "uf": "MA",
+      "total_municipios": 25,
+      "total_emendas": 80,
+      "valor_repassado": 708382073.38
+    },
+    {
       "uf": "MG",
       "total_municipios": 53,
       "total_emendas": 128,
       "valor_repassado": 705191186.73
+    },
+    {
+      "uf": "BA",
+      "total_municipios": 20,
+      "total_emendas": 95,
+      "valor_repassado": 684524410.9
+    },
+    {
+      "uf": "PI",
+      "total_municipios": 24,
+      "total_emendas": 60,
+      "valor_repassado": 667922679.77
+    },
+    {
+      "uf": "GO",
+      "total_municipios": 21,
+      "total_emendas": 72,
+      "valor_repassado": 620699246.6
+    },
+    {
+      "uf": "RO",
+      "total_municipios": 21,
+      "total_emendas": 60,
+      "valor_repassado": 607013872.44
+    },
+    {
+      "uf": "PR",
+      "total_municipios": 26,
+      "total_emendas": 96,
+      "valor_repassado": 592516477.52
+    },
+    {
+      "uf": "AL",
+      "total_municipios": 20,
+      "total_emendas": 52,
+      "valor_repassado": 585269317.93
+    },
+    {
+      "uf": "SC",
+      "total_municipios": 25,
+      "total_emendas": 76,
+      "valor_repassado": 558597421.87
+    },
+    {
+      "uf": "ES",
+      "total_municipios": 26,
+      "total_emendas": 68,
+      "valor_repassado": 549102279.41
     },
     {
       "uf": "DF",
@@ -47,25 +114,86 @@
       "valor_repassado": 489532971.26
     },
     {
+      "uf": "CE",
+      "total_municipios": 25,
+      "total_emendas": 68,
+      "valor_repassado": 486896891.33
+    },
+    {
+      "uf": "SE",
+      "total_municipios": 17,
+      "total_emendas": 60,
+      "valor_repassado": 454086158.79
+    },
+    {
+      "uf": "PE",
+      "total_municipios": 22,
+      "total_emendas": 72,
+      "valor_repassado": 343752039.38
+    },
+    {
+      "uf": "AC",
+      "total_municipios": 14,
+      "total_emendas": 56,
+      "valor_repassado": 341834389.19
+    },
+    {
       "uf": "RJ",
       "total_municipios": 32,
       "total_emendas": 136,
       "valor_repassado": 324004257.66
     },
     {
+      "uf": "RR",
+      "total_municipios": 13,
+      "total_emendas": 48,
+      "valor_repassado": 321386366.84
+    },
+    {
       "uf": "MT",
       "total_municipios": 54,
       "total_emendas": 103,
       "valor_repassado": 300828986.11
+    },
+    {
+      "uf": "PA",
+      "total_municipios": 21,
+      "total_emendas": 62,
+      "valor_repassado": 261910320.91
+    },
+    {
+      "uf": "RN",
+      "total_municipios": 24,
+      "total_emendas": 68,
+      "valor_repassado": 250985873.15
+    },
+    {
+      "uf": "PB",
+      "total_municipios": 23,
+      "total_emendas": 60,
+      "valor_repassado": 244465531.31
+    },
+    {
+      "uf": "RS",
+      "total_municipios": 22,
+      "total_emendas": 100,
+      "valor_repassado": 233137926.65
+    },
+    {
+      "uf": "MS",
+      "total_municipios": 18,
+      "total_emendas": 48,
+      "valor_repassado": 133775901.22
+    },
+    {
+      "uf": "TO",
+      "total_municipios": 26,
+      "total_emendas": 48,
+      "valor_repassado": 76523670.34
     }
   ],
   "partidos": [
     "AVANTE",
-    "BANCADA-DF",
-    "BANCADA-MG",
-    "BANCADA-MT",
-    "BANCADA-RJ",
-    "BANCADA-SP",
     "CIDADANIA",
     "MDB",
     "MISSÃO",
@@ -100,6 +228,54 @@
       "valor_repassado": 1284312908.61
     },
     {
+      "codigo_ibge": "1302603",
+      "nome": "Manaus",
+      "uf": "AM",
+      "total_emendas": 21,
+      "total_repasses": 21,
+      "valor_repassado": 634674420.33
+    },
+    {
+      "codigo_ibge": "1600303",
+      "nome": "Macapá",
+      "uf": "AP",
+      "total_emendas": 34,
+      "total_repasses": 34,
+      "valor_repassado": 614532202.62
+    },
+    {
+      "codigo_ibge": "2211001",
+      "nome": "Teresina",
+      "uf": "PI",
+      "total_emendas": 32,
+      "total_repasses": 32,
+      "valor_repassado": 607751555.52
+    },
+    {
+      "codigo_ibge": "2927408",
+      "nome": "Salvador",
+      "uf": "BA",
+      "total_emendas": 68,
+      "total_repasses": 68,
+      "valor_repassado": 587747389.33
+    },
+    {
+      "codigo_ibge": "2111300",
+      "nome": "São Luís",
+      "uf": "MA",
+      "total_emendas": 44,
+      "total_repasses": 44,
+      "valor_repassado": 556382622.4
+    },
+    {
+      "codigo_ibge": "5208707",
+      "nome": "Goiânia",
+      "uf": "GO",
+      "total_emendas": 37,
+      "total_repasses": 37,
+      "valor_repassado": 538754800.55
+    },
+    {
       "codigo_ibge": "3106200",
       "nome": "Belo Horizonte",
       "uf": "MG",
@@ -108,12 +284,116 @@
       "valor_repassado": 531302577.49
     },
     {
+      "codigo_ibge": "4106902",
+      "nome": "Curitiba",
+      "uf": "PR",
+      "total_emendas": 64,
+      "total_repasses": 64,
+      "valor_repassado": 523674328.43
+    },
+    {
+      "codigo_ibge": "1100205",
+      "nome": "Porto Velho",
+      "uf": "RO",
+      "total_emendas": 28,
+      "total_repasses": 28,
+      "valor_repassado": 520805148.28
+    },
+    {
+      "codigo_ibge": "2704302",
+      "nome": "Maceió",
+      "uf": "AL",
+      "total_emendas": 22,
+      "total_repasses": 22,
+      "valor_repassado": 507016696.06
+    },
+    {
       "codigo_ibge": "5300108",
       "nome": "Brasília",
       "uf": "DF",
       "total_emendas": 45,
       "total_repasses": 45,
       "valor_repassado": 489532971.26
+    },
+    {
+      "codigo_ibge": "4205407",
+      "nome": "Florianópolis",
+      "uf": "SC",
+      "total_emendas": 42,
+      "total_repasses": 42,
+      "valor_repassado": 466981819.22
+    },
+    {
+      "codigo_ibge": "3205309",
+      "nome": "Vitória",
+      "uf": "ES",
+      "total_emendas": 29,
+      "total_repasses": 29,
+      "valor_repassado": 449163189.34
+    },
+    {
+      "codigo_ibge": "2800308",
+      "nome": "Aracaju",
+      "uf": "SE",
+      "total_emendas": 34,
+      "total_repasses": 34,
+      "valor_repassado": 376520352.17
+    },
+    {
+      "codigo_ibge": "2304400",
+      "nome": "Fortaleza",
+      "uf": "CE",
+      "total_emendas": 37,
+      "total_repasses": 37,
+      "valor_repassado": 349390637.3
+    },
+    {
+      "codigo_ibge": "1200401",
+      "nome": "Rio Branco",
+      "uf": "AC",
+      "total_emendas": 27,
+      "total_repasses": 27,
+      "valor_repassado": 246895546.35
+    },
+    {
+      "codigo_ibge": "2611606",
+      "nome": "Recife",
+      "uf": "PE",
+      "total_emendas": 41,
+      "total_repasses": 41,
+      "valor_repassado": 239106744.38
+    },
+    {
+      "codigo_ibge": "1400100",
+      "nome": "Boa Vista",
+      "uf": "RR",
+      "total_emendas": 18,
+      "total_repasses": 18,
+      "valor_repassado": 196349494.44
+    },
+    {
+      "codigo_ibge": "2408102",
+      "nome": "Natal",
+      "uf": "RN",
+      "total_emendas": 36,
+      "total_repasses": 36,
+      "valor_repassado": 194583326.13
+    },
+    {
+      "codigo_ibge": "4314902",
+      "nome": "Porto Alegre",
+      "uf": "RS",
+      "total_emendas": 69,
+      "total_repasses": 69,
+      "valor_repassado": 175881791.11
+    },
+    {
+      "codigo_ibge": "2507507",
+      "nome": "João Pessoa",
+      "uf": "PB",
+      "total_emendas": 28,
+      "total_repasses": 28,
+      "valor_repassado": 175126431.22
     },
     {
       "codigo_ibge": "3304557",
@@ -132,164 +412,12 @@
       "valor_repassado": 155247236.64
     },
     {
-      "codigo_ibge": "3534401",
-      "nome": "Osasco",
-      "uf": "SP",
-      "total_emendas": 4,
-      "total_repasses": 4,
-      "valor_repassado": 37998641
-    },
-    {
-      "codigo_ibge": "3541000",
-      "nome": "Praia Grande",
-      "uf": "SP",
-      "total_emendas": 4,
-      "total_repasses": 4,
-      "valor_repassado": 33567885.8
-    },
-    {
-      "codigo_ibge": "3528502",
-      "nome": "Mairiporã",
-      "uf": "SP",
-      "total_emendas": 6,
-      "total_repasses": 6,
-      "valor_repassado": 29774500
-    },
-    {
-      "codigo_ibge": "3170206",
-      "nome": "Uberlândia",
-      "uf": "MG",
-      "total_emendas": 4,
-      "total_repasses": 4,
-      "valor_repassado": 24919112.08
-    },
-    {
-      "codigo_ibge": "3532009",
-      "nome": "Morungaba",
-      "uf": "SP",
-      "total_emendas": 3,
-      "total_repasses": 3,
-      "valor_repassado": 20456583.43
-    },
-    {
-      "codigo_ibge": "3305109",
-      "nome": "São João de Meriti",
-      "uf": "RJ",
-      "total_emendas": 5,
-      "total_repasses": 5,
-      "valor_repassado": 20284649.73
-    },
-    {
-      "codigo_ibge": "3301009",
-      "nome": "Campos dos Goytacazes",
-      "uf": "RJ",
-      "total_emendas": 6,
-      "total_repasses": 6,
-      "valor_repassado": 19570312.08
-    },
-    {
-      "codigo_ibge": "3304003",
-      "nome": "Piraí",
-      "uf": "RJ",
-      "total_emendas": 6,
-      "total_repasses": 6,
-      "valor_repassado": 19059000
-    },
-    {
-      "codigo_ibge": "3505500",
-      "nome": "Barretos",
-      "uf": "SP",
-      "total_emendas": 2,
-      "total_repasses": 2,
-      "valor_repassado": 16355000
-    },
-    {
-      "codigo_ibge": "3510609",
-      "nome": "Carapicuíba",
-      "uf": "SP",
-      "total_emendas": 5,
-      "total_repasses": 5,
-      "valor_repassado": 15671250
-    },
-    {
-      "codigo_ibge": "3509205",
-      "nome": "Cajamar",
-      "uf": "SP",
-      "total_emendas": 2,
-      "total_repasses": 2,
-      "valor_repassado": 13365000
-    },
-    {
-      "codigo_ibge": "3509502",
-      "nome": "Campinas",
-      "uf": "SP",
-      "total_emendas": 6,
-      "total_repasses": 6,
-      "valor_repassado": 11982400
-    },
-    {
-      "codigo_ibge": "3530607",
-      "nome": "Mogi das Cruzes",
-      "uf": "SP",
-      "total_emendas": 2,
-      "total_repasses": 2,
-      "valor_repassado": 11880000
-    },
-    {
-      "codigo_ibge": "3523107",
-      "nome": "Itaquaquecetuba",
-      "uf": "SP",
-      "total_emendas": 2,
-      "total_repasses": 2,
-      "valor_repassado": 11741000
-    },
-    {
-      "codigo_ibge": "3305752",
-      "nome": "Tanguá",
-      "uf": "RJ",
-      "total_emendas": 6,
-      "total_repasses": 6,
-      "valor_repassado": 10905750
-    },
-    {
-      "codigo_ibge": "3305802",
-      "nome": "Teresópolis",
-      "uf": "RJ",
-      "total_emendas": 6,
-      "total_repasses": 6,
-      "valor_repassado": 10583746.97
-    },
-    {
-      "codigo_ibge": "3122306",
-      "nome": "Divinópolis",
-      "uf": "MG",
-      "total_emendas": 2,
-      "total_repasses": 2,
-      "valor_repassado": 10519000
-    },
-    {
-      "codigo_ibge": "3542602",
-      "nome": "Registro",
-      "uf": "SP",
-      "total_emendas": 3,
-      "total_repasses": 3,
-      "valor_repassado": 10447500
-    },
-    {
-      "codigo_ibge": "3513009",
-      "nome": "Cotia",
-      "uf": "SP",
-      "total_emendas": 1,
-      "total_repasses": 1,
-      "valor_repassado": 10000000
-    },
-    {
-      "codigo_ibge": "3518305",
-      "nome": "Guararema",
-      "uf": "SP",
-      "total_emendas": 1,
-      "total_repasses": 1,
-      "valor_repassado": 9950000
+      "codigo_ibge": "1501402",
+      "nome": "Belém",
+      "uf": "PA",
+      "total_emendas": 31,
+      "total_repasses": 31,
+      "valor_repassado": 106521446.3
     }
   ],
   "top_parlamentares": [
@@ -307,6 +435,19 @@
       "valor_executado": 481866309.29
     },
     {
+      "parlamentar_id": "BANCADA-AM-RP7",
+      "nome": "Bancada de Amazonas (Emendas Conjuntas)",
+      "partido": "BANCADA-AM",
+      "uf": "AM",
+      "cargo": "Emenda Coletiva de Bancada Estadual (RP7)",
+      "em_exercicio": true,
+      "url_perfil": "https://portaldatransparencia.gov.br/emendas",
+      "total_emendas": 8,
+      "valor_alocado": 491653038,
+      "valor_empenhado": 491653038,
+      "valor_executado": 487922735.8
+    },
+    {
       "parlamentar_id": "BANCADA-MG-RP7",
       "nome": "Bancada de Minas Gerais (Emendas Conjuntas)",
       "partido": "BANCADA-MG",
@@ -318,6 +459,32 @@
       "valor_alocado": 457908323.69,
       "valor_empenhado": 457908323.69,
       "valor_executado": 335591194.47
+    },
+    {
+      "parlamentar_id": "BANCADA-AP-RP7",
+      "nome": "Bancada de Amapá (Emendas Conjuntas)",
+      "partido": "BANCADA-AP",
+      "uf": "AP",
+      "cargo": "Emenda Coletiva de Bancada Estadual (RP7)",
+      "em_exercicio": true,
+      "url_perfil": "https://portaldatransparencia.gov.br/emendas",
+      "total_emendas": 8,
+      "valor_alocado": 432442654.81,
+      "valor_empenhado": 432442654.81,
+      "valor_executado": 409874340.31
+    },
+    {
+      "parlamentar_id": "BANCADA-AL-RP7",
+      "nome": "Bancada de Alagoas (Emendas Conjuntas)",
+      "partido": "BANCADA-AL",
+      "uf": "AL",
+      "cargo": "Emenda Coletiva de Bancada Estadual (RP7)",
+      "em_exercicio": true,
+      "url_perfil": "https://portaldatransparencia.gov.br/emendas",
+      "total_emendas": 8,
+      "valor_alocado": 431851999.66,
+      "valor_empenhado": 431851999.66,
+      "valor_executado": 347778762.16
     },
     {
       "parlamentar_id": "BANCADA-DF-RP7",
@@ -333,6 +500,136 @@
       "valor_executado": 309639404.47
     },
     {
+      "parlamentar_id": "BANCADA-RO-RP7",
+      "nome": "Bancada de Rondônia (Emendas Conjuntas)",
+      "partido": "BANCADA-RO",
+      "uf": "RO",
+      "cargo": "Emenda Coletiva de Bancada Estadual (RP7)",
+      "em_exercicio": true,
+      "url_perfil": "https://portaldatransparencia.gov.br/emendas",
+      "total_emendas": 8,
+      "valor_alocado": 430051742.58,
+      "valor_empenhado": 430051742.58,
+      "valor_executado": 398131575.19
+    },
+    {
+      "parlamentar_id": "BANCADA-ES-RP7",
+      "nome": "Bancada de Espírito Santo (Emendas Conjuntas)",
+      "partido": "BANCADA-ES",
+      "uf": "ES",
+      "cargo": "Emenda Coletiva de Bancada Estadual (RP7)",
+      "em_exercicio": true,
+      "url_perfil": "https://portaldatransparencia.gov.br/emendas",
+      "total_emendas": 8,
+      "valor_alocado": 429796746.42,
+      "valor_empenhado": 429796746.42,
+      "valor_executado": 356097575.62
+    },
+    {
+      "parlamentar_id": "BANCADA-GO-RP7",
+      "nome": "Bancada de Goiás (Emendas Conjuntas)",
+      "partido": "BANCADA-GO",
+      "uf": "GO",
+      "cargo": "Emenda Coletiva de Bancada Estadual (RP7)",
+      "em_exercicio": true,
+      "url_perfil": "https://portaldatransparencia.gov.br/emendas",
+      "total_emendas": 8,
+      "valor_alocado": 429709448.25,
+      "valor_empenhado": 429709448.25,
+      "valor_executado": 298918505.41
+    },
+    {
+      "parlamentar_id": "BANCADA-SC-RP7",
+      "nome": "Bancada de Santa Catarina (Emendas Conjuntas)",
+      "partido": "BANCADA-SC",
+      "uf": "SC",
+      "cargo": "Emenda Coletiva de Bancada Estadual (RP7)",
+      "em_exercicio": true,
+      "url_perfil": "https://portaldatransparencia.gov.br/emendas",
+      "total_emendas": 8,
+      "valor_alocado": 429528834.84,
+      "valor_empenhado": 429528834.84,
+      "valor_executado": 405492695.07
+    },
+    {
+      "parlamentar_id": "BANCADA-BA-RP7",
+      "nome": "Bancada de Bahia (Emendas Conjuntas)",
+      "partido": "BANCADA-BA",
+      "uf": "BA",
+      "cargo": "Emenda Coletiva de Bancada Estadual (RP7)",
+      "em_exercicio": true,
+      "url_perfil": "https://portaldatransparencia.gov.br/emendas",
+      "total_emendas": 8,
+      "valor_alocado": 429472391.47,
+      "valor_empenhado": 429472391.47,
+      "valor_executado": 280709362.69
+    },
+    {
+      "parlamentar_id": "BANCADA-MA-RP7",
+      "nome": "Bancada de Maranhão (Emendas Conjuntas)",
+      "partido": "BANCADA-MA",
+      "uf": "MA",
+      "cargo": "Emenda Coletiva de Bancada Estadual (RP7)",
+      "em_exercicio": true,
+      "url_perfil": "https://portaldatransparencia.gov.br/emendas",
+      "total_emendas": 8,
+      "valor_alocado": 426876427.26,
+      "valor_empenhado": 426876427.26,
+      "valor_executado": 398035850.74
+    },
+    {
+      "parlamentar_id": "BANCADA-PI-RP7",
+      "nome": "Bancada de Piauí (Emendas Conjuntas)",
+      "partido": "BANCADA-PI",
+      "uf": "PI",
+      "cargo": "Emenda Coletiva de Bancada Estadual (RP7)",
+      "em_exercicio": true,
+      "url_perfil": "https://portaldatransparencia.gov.br/emendas",
+      "total_emendas": 8,
+      "valor_alocado": 425525211.59,
+      "valor_empenhado": 425525211.59,
+      "valor_executado": 412067585.71
+    },
+    {
+      "parlamentar_id": "BANCADA-PR-RP7",
+      "nome": "Bancada de Paraná (Emendas Conjuntas)",
+      "partido": "BANCADA-PR",
+      "uf": "PR",
+      "cargo": "Emenda Coletiva de Bancada Estadual (RP7)",
+      "em_exercicio": true,
+      "url_perfil": "https://portaldatransparencia.gov.br/emendas",
+      "total_emendas": 8,
+      "valor_alocado": 421800690.73,
+      "valor_empenhado": 421800690.73,
+      "valor_executado": 40550028
+    },
+    {
+      "parlamentar_id": "BANCADA-SE-RP7",
+      "nome": "Bancada de Sergipe (Emendas Conjuntas)",
+      "partido": "BANCADA-SE",
+      "uf": "SE",
+      "cargo": "Emenda Coletiva de Bancada Estadual (RP7)",
+      "em_exercicio": true,
+      "url_perfil": "https://portaldatransparencia.gov.br/emendas",
+      "total_emendas": 8,
+      "valor_alocado": 304075787.15,
+      "valor_empenhado": 304075787.15,
+      "valor_executado": 244665413.07
+    },
+    {
+      "parlamentar_id": "BANCADA-CE-RP7",
+      "nome": "Bancada de Ceará (Emendas Conjuntas)",
+      "partido": "BANCADA-CE",
+      "uf": "CE",
+      "cargo": "Emenda Coletiva de Bancada Estadual (RP7)",
+      "em_exercicio": true,
+      "url_perfil": "https://portaldatransparencia.gov.br/emendas",
+      "total_emendas": 8,
+      "valor_alocado": 251030134.92,
+      "valor_empenhado": 251030134.92,
+      "valor_executado": 236677645.79
+    },
+    {
       "parlamentar_id": "SEN-SP-6008",
       "nome": "Giordano",
       "partido": "PODE",
@@ -346,6 +643,110 @@
       "valor_executado": 172442856.96
     },
     {
+      "parlamentar_id": "BANCADA-AC-RP7",
+      "nome": "Bancada de Acre (Emendas Conjuntas)",
+      "partido": "BANCADA-AC",
+      "uf": "AC",
+      "cargo": "Emenda Coletiva de Bancada Estadual (RP7)",
+      "em_exercicio": true,
+      "url_perfil": "https://portaldatransparencia.gov.br/emendas",
+      "total_emendas": 8,
+      "valor_alocado": 205095790.63,
+      "valor_empenhado": 205095790.63,
+      "valor_executado": 49227982.34
+    },
+    {
+      "parlamentar_id": "BANCADA-RR-RP7",
+      "nome": "Bancada de Roraima (Emendas Conjuntas)",
+      "partido": "BANCADA-RR",
+      "uf": "RR",
+      "cargo": "Emenda Coletiva de Bancada Estadual (RP7)",
+      "em_exercicio": true,
+      "url_perfil": "https://portaldatransparencia.gov.br/emendas",
+      "total_emendas": 8,
+      "valor_alocado": 172606870.78,
+      "valor_empenhado": 172606870.78,
+      "valor_executado": 40754651.58
+    },
+    {
+      "parlamentar_id": "BANCADA-RN-RP7",
+      "nome": "Bancada de Rio Grande do Norte (Emendas Conjuntas)",
+      "partido": "BANCADA-RN",
+      "uf": "RN",
+      "cargo": "Emenda Coletiva de Bancada Estadual (RP7)",
+      "em_exercicio": true,
+      "url_perfil": "https://portaldatransparencia.gov.br/emendas",
+      "total_emendas": 8,
+      "valor_alocado": 170957214.91,
+      "valor_empenhado": 170957214.91,
+      "valor_executado": 66404777.83
+    },
+    {
+      "parlamentar_id": "BANCADA-PB-RP7",
+      "nome": "Bancada de Paraíba (Emendas Conjuntas)",
+      "partido": "BANCADA-PB",
+      "uf": "PB",
+      "cargo": "Emenda Coletiva de Bancada Estadual (RP7)",
+      "em_exercicio": true,
+      "url_perfil": "https://portaldatransparencia.gov.br/emendas",
+      "total_emendas": 8,
+      "valor_alocado": 155631394.13,
+      "valor_empenhado": 155631394.13,
+      "valor_executado": 78307540.85
+    },
+    {
+      "parlamentar_id": "BANCADA-PE-RP7",
+      "nome": "Bancada de Pernambuco (Emendas Conjuntas)",
+      "partido": "BANCADA-PE",
+      "uf": "PE",
+      "cargo": "Emenda Coletiva de Bancada Estadual (RP7)",
+      "em_exercicio": true,
+      "url_perfil": "https://portaldatransparencia.gov.br/emendas",
+      "total_emendas": 8,
+      "valor_alocado": 141614234.88,
+      "valor_empenhado": 141614234.88,
+      "valor_executado": 94689270.9
+    },
+    {
+      "parlamentar_id": "SEN-AM-4994",
+      "nome": "Eduardo Braga",
+      "partido": "MDB",
+      "uf": "AM",
+      "cargo": "Senador(a) da República (Em exercício)",
+      "em_exercicio": true,
+      "url_perfil": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/4994",
+      "total_emendas": 3,
+      "valor_alocado": 138174252.91,
+      "valor_empenhado": 138174252.91,
+      "valor_executado": 138010190.28
+    },
+    {
+      "parlamentar_id": "SEN-PI-739",
+      "nome": "Ciro Nogueira",
+      "partido": "PP",
+      "uf": "PI",
+      "cargo": "Senador(a) da República (Em exercício)",
+      "em_exercicio": true,
+      "url_perfil": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/739",
+      "total_emendas": 4,
+      "valor_alocado": 137778564.85,
+      "valor_empenhado": 137778564.85,
+      "valor_executado": 137776167.85
+    },
+    {
+      "parlamentar_id": "BANCADA-RS-RP7",
+      "nome": "Bancada de Rio Grande do Sul (Emendas Conjuntas)",
+      "partido": "BANCADA-RS",
+      "uf": "RS",
+      "cargo": "Emenda Coletiva de Bancada Estadual (RP7)",
+      "em_exercicio": true,
+      "url_perfil": "https://portaldatransparencia.gov.br/emendas",
+      "total_emendas": 8,
+      "valor_alocado": 121684253.6,
+      "valor_empenhado": 121684253.6,
+      "valor_executado": 80906020.4
+    },
+    {
       "parlamentar_id": "BANCADA-RJ-RP7",
       "nome": "Bancada de Rio de Janeiro (Emendas Conjuntas)",
       "partido": "BANCADA-RJ",
@@ -357,6 +758,19 @@
       "valor_alocado": 117371795.61,
       "valor_empenhado": 117371795.61,
       "valor_executado": 87845234.71
+    },
+    {
+      "parlamentar_id": "SEN-AP-3830",
+      "nome": "Davi Alcolumbre",
+      "partido": "UNIÃO",
+      "uf": "AP",
+      "cargo": "Senador(a) da República (Em exercício)",
+      "em_exercicio": true,
+      "url_perfil": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/3830",
+      "total_emendas": 7,
+      "valor_alocado": 113749714.44,
+      "valor_empenhado": 113749714.44,
+      "valor_executado": 103259405.44
     },
     {
       "parlamentar_id": "SEN-MT-6295",
@@ -396,324 +810,38 @@
       "valor_alocado": 91708776.97,
       "valor_empenhado": 73157951.44,
       "valor_executado": 41212350.19
-    },
-    {
-      "parlamentar_id": "SEN-SP-5376",
-      "nome": "Mara Gabrilli",
-      "partido": "PSD",
-      "uf": "SP",
-      "cargo": "Senador(a) da República (Em exercício)",
-      "em_exercicio": true,
-      "url_perfil": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5376",
-      "total_emendas": 20,
-      "valor_alocado": 72078239.21,
-      "valor_empenhado": 71426714.19,
-      "valor_executado": 69821048.45
-    },
-    {
-      "parlamentar_id": "SEN-MG-6337",
-      "nome": "Cleitinho",
-      "partido": "REPUBLICANOS",
-      "uf": "MG",
-      "cargo": "Senador(a) da República (Em exercício)",
-      "em_exercicio": true,
-      "url_perfil": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/6337",
-      "total_emendas": 10,
-      "valor_alocado": 59279263,
-      "valor_empenhado": 59279263,
-      "valor_executado": 34969492
-    },
-    {
-      "parlamentar_id": "DEP-SP-204528",
-      "nome": "Adriana Ventura",
-      "partido": "NOVO",
-      "uf": "SP",
-      "cargo": "Deputado(a) Federal (Em exercício)",
-      "em_exercicio": true,
-      "url_perfil": "https://www.camara.leg.br/deputados/204528",
-      "total_emendas": 12,
-      "valor_alocado": 37495970.21,
-      "valor_empenhado": 37395970.21,
-      "valor_executado": 27652991.61
-    },
-    {
-      "parlamentar_id": "DEP-SP-220645",
-      "nome": "Erika Hilton",
-      "partido": "PSOL",
-      "uf": "SP",
-      "cargo": "Deputado(a) Federal (Em exercício)",
-      "em_exercicio": true,
-      "url_perfil": "https://www.camara.leg.br/deputados/220645",
-      "total_emendas": 12,
-      "valor_alocado": 36141637.87,
-      "valor_empenhado": 36141637.87,
-      "valor_executado": 31745469.84
-    },
-    {
-      "parlamentar_id": "DEP-DF-220531",
-      "nome": "Gilvan Maximo",
-      "partido": "REPUBLICANOS",
-      "uf": "DF",
-      "cargo": "Deputado(a) Federal (57ª Legislatura)",
-      "em_exercicio": false,
-      "url_perfil": "https://www.camara.leg.br/deputados/220531",
-      "total_emendas": 4,
-      "valor_alocado": 32875982.16,
-      "valor_empenhado": 32875982.16,
-      "valor_executado": 32175982.16
-    },
-    {
-      "parlamentar_id": "SEN-SP-6009",
-      "nome": "Astronauta Marcos Pontes",
-      "partido": "PL",
-      "uf": "SP",
-      "cargo": "Senador(a) da República (Em exercício)",
-      "em_exercicio": true,
-      "url_perfil": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/6009",
-      "total_emendas": 21,
-      "valor_alocado": 32464042.68,
-      "valor_empenhado": 32464042.68,
-      "valor_executado": 9416532
-    },
-    {
-      "parlamentar_id": "DEP-SP-74696",
-      "nome": "Alberto Mourão",
-      "partido": "MDB",
-      "uf": "SP",
-      "cargo": "Deputado(a) Federal (57ª Legislatura)",
-      "em_exercicio": false,
-      "url_perfil": "https://www.camara.leg.br/deputados/74696",
-      "total_emendas": 3,
-      "valor_alocado": 31441210.15,
-      "valor_empenhado": 31441210.15,
-      "valor_executado": 5891857.51
-    },
-    {
-      "parlamentar_id": "DEP-RJ-74253",
-      "nome": "Julio Lopes",
-      "partido": "PP",
-      "uf": "RJ",
-      "cargo": "Deputado(a) Federal (Em exercício)",
-      "em_exercicio": true,
-      "url_perfil": "https://www.camara.leg.br/deputados/74253",
-      "total_emendas": 15,
-      "valor_alocado": 30326485.07,
-      "valor_empenhado": 30326485.07,
-      "valor_executado": 0
-    },
-    {
-      "parlamentar_id": "DEP-RJ-220616",
-      "nome": "Luciano Vieira",
-      "partido": "PSDB",
-      "uf": "RJ",
-      "cargo": "Deputado(a) Federal (Em exercício)",
-      "em_exercicio": true,
-      "url_perfil": "https://www.camara.leg.br/deputados/220616",
-      "total_emendas": 9,
-      "valor_alocado": 26533149.73,
-      "valor_empenhado": 26533149.73,
-      "valor_executado": 0
-    },
-    {
-      "parlamentar_id": "DEP-MG-160518",
-      "nome": "Weliton Prado",
-      "partido": "PSD",
-      "uf": "MG",
-      "cargo": "Deputado(a) Federal (Em exercício)",
-      "em_exercicio": true,
-      "url_perfil": "https://www.camara.leg.br/deputados/160518",
-      "total_emendas": 4,
-      "valor_alocado": 24919112.08,
-      "valor_empenhado": 24919112.08,
-      "valor_executado": 0
-    },
-    {
-      "parlamentar_id": "DEP-SP-204504",
-      "nome": "Cezinha de Madureira",
-      "partido": "PL",
-      "uf": "SP",
-      "cargo": "Deputado(a) Federal (Em exercício)",
-      "em_exercicio": true,
-      "url_perfil": "https://www.camara.leg.br/deputados/204504",
-      "total_emendas": 3,
-      "valor_alocado": 23365000,
-      "valor_empenhado": 23365000,
-      "valor_executado": 10000000
-    },
-    {
-      "parlamentar_id": "DEP-SP-178983",
-      "nome": "Marcio Alvino",
-      "partido": "PL",
-      "uf": "SP",
-      "cargo": "Deputado(a) Federal (Em exercício)",
-      "em_exercicio": true,
-      "url_perfil": "https://www.camara.leg.br/deputados/178983",
-      "total_emendas": 3,
-      "valor_alocado": 21830000,
-      "valor_empenhado": 21830000,
-      "valor_executado": 0
-    },
-    {
-      "parlamentar_id": "DEP-SP-141518",
-      "nome": "Paulinho da Força",
-      "partido": "SOLIDARIEDADE",
-      "uf": "SP",
-      "cargo": "Deputado(a) Federal (Em exercício)",
-      "em_exercicio": true,
-      "url_perfil": "https://www.camara.leg.br/deputados/141518",
-      "total_emendas": 3,
-      "valor_alocado": 21330000,
-      "valor_empenhado": 21330000,
-      "valor_executado": 0
-    },
-    {
-      "parlamentar_id": "DEP-RJ-220607",
-      "nome": "Max Lemos",
-      "partido": "UNIÃO",
-      "uf": "RJ",
-      "cargo": "Deputado(a) Federal (Em exercício)",
-      "em_exercicio": true,
-      "url_perfil": "https://www.camara.leg.br/deputados/220607",
-      "total_emendas": 12,
-      "valor_alocado": 21317750,
-      "valor_empenhado": 21317750,
-      "valor_executado": 0
-    },
-    {
-      "parlamentar_id": "DEP-MT-204472",
-      "nome": "José Medeiros",
-      "partido": "PL",
-      "uf": "MT",
-      "cargo": "Deputado(a) Federal (Em exercício)",
-      "em_exercicio": true,
-      "url_perfil": "https://www.camara.leg.br/deputados/204472",
-      "total_emendas": 8,
-      "valor_alocado": 19510464.21,
-      "valor_empenhado": 19510464.21,
-      "valor_executado": 0
-    },
-    {
-      "parlamentar_id": "DEP-MT-204449",
-      "nome": "Nelson Barbudo",
-      "partido": "PODE",
-      "uf": "MT",
-      "cargo": "Deputado(a) Federal (Em exercício)",
-      "em_exercicio": true,
-      "url_perfil": "https://www.camara.leg.br/deputados/204449",
-      "total_emendas": 13,
-      "valor_alocado": 18455685,
-      "valor_empenhado": 18455685,
-      "valor_executado": 0
-    },
-    {
-      "parlamentar_id": "DEP-MT-204474",
-      "nome": "Juarez Costa",
-      "partido": "REPUBLICANOS",
-      "uf": "MT",
-      "cargo": "Deputado(a) Federal (Em exercício)",
-      "em_exercicio": true,
-      "url_perfil": "https://www.camara.leg.br/deputados/204474",
-      "total_emendas": 5,
-      "valor_alocado": 17523000,
-      "valor_empenhado": 17523000,
-      "valor_executado": 0
-    },
-    {
-      "parlamentar_id": "SEN-MG-5990",
-      "nome": "Carlos Viana",
-      "partido": "PSD",
-      "uf": "MG",
-      "cargo": "Senador(a) da República (Em exercício)",
-      "em_exercicio": true,
-      "url_perfil": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5990",
-      "total_emendas": 10,
-      "valor_alocado": 16926063,
-      "valor_empenhado": 16926063,
-      "valor_executado": 3915778
-    },
-    {
-      "parlamentar_id": "DEP-SP-73531",
-      "nome": "Ivan Valente",
-      "partido": "PSOL",
-      "uf": "SP",
-      "cargo": "Deputado(a) Federal (57ª Legislatura)",
-      "em_exercicio": false,
-      "url_perfil": "https://www.camara.leg.br/deputados/73531",
-      "total_emendas": 12,
-      "valor_alocado": 16302943.32,
-      "valor_empenhado": 16302943.32,
-      "valor_executado": 15571194.36
-    },
-    {
-      "parlamentar_id": "DEP-MT-198783",
-      "nome": "Emanuel Pinheiro Neto",
-      "partido": "PSD",
-      "uf": "MT",
-      "cargo": "Deputado(a) Federal (Em exercício)",
-      "em_exercicio": true,
-      "url_perfil": "https://www.camara.leg.br/deputados/198783",
-      "total_emendas": 8,
-      "valor_alocado": 12974974.97,
-      "valor_empenhado": 12974974.97,
-      "valor_executado": 0
-    },
-    {
-      "parlamentar_id": "DEP-SP-141456",
-      "nome": "Jilmar Tatto",
-      "partido": "PT",
-      "uf": "SP",
-      "cargo": "Deputado(a) Federal (Em exercício)",
-      "em_exercicio": true,
-      "url_perfil": "https://www.camara.leg.br/deputados/141456",
-      "total_emendas": 3,
-      "valor_alocado": 12905000,
-      "valor_empenhado": 12905000,
-      "valor_executado": 0
-    },
-    {
-      "parlamentar_id": "SEN-RJ-5894",
-      "nome": "Flávio Bolsonaro",
-      "partido": "PL",
-      "uf": "RJ",
-      "cargo": "Senador(a) da República (Em exercício)",
-      "em_exercicio": true,
-      "url_perfil": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5894",
-      "total_emendas": 6,
-      "valor_alocado": 12720000,
-      "valor_empenhado": 12720000,
-      "valor_executado": 2330000
     }
   ],
   "lacunas_por_tipo": [
     {
       "tipo_lacuna": "SEM_FORNECEDOR_FINAL_PUBLICADO",
       "severidade": "atencao",
-      "total": 431
+      "total": 1261
     },
     {
       "tipo_lacuna": "EMPENHO_SEM_EXECUCAO_DECLARADA",
       "severidade": "info",
-      "total": 407
+      "total": 1215
     },
     {
       "tipo_lacuna": "SEM_PAGAMENTOS_PONTA",
       "severidade": "atencao",
-      "total": 242
-    },
-    {
-      "tipo_lacuna": "SEM_CONTRATO_PNCP",
-      "severidade": "atencao",
-      "total": 85
+      "total": 791
     },
     {
       "tipo_lacuna": "SEM_CONTA_EXCLUSIVA",
       "severidade": "lacuna_critica",
-      "total": 65
+      "total": 171
+    },
+    {
+      "tipo_lacuna": "SEM_CONTRATO_PNCP",
+      "severidade": "atencao",
+      "total": 168
     },
     {
       "tipo_lacuna": "CNPJ_SEM_ENRIQUECIMENTO_RFB",
       "severidade": "info",
-      "total": 38
+      "total": 62
     }
   ],
   "glossario": [

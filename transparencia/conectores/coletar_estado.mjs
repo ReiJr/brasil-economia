@@ -1024,6 +1024,14 @@ if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.ar
   const args = process.argv.slice(2);
   const ufArg = args.find((a) => a.startsWith('--uf='))?.split('=')[1];
   const ufsArg = args.find((a) => a.startsWith('--ufs='))?.split('=')[1];
+  const numArg = (prefix, fallback) => {
+    const raw = args.find((a) => a.startsWith(prefix))?.split('=')[1];
+    const n = Number(raw);
+    return Number.isFinite(n) && n > 0 ? n : fallback;
+  };
+  const limiteTgovPorAno = numArg('--limite-tgov=', 40);
+  const maxEmendasCguProfundas = numArg('--max-cgu-docs=', 14);
+  const maxCnpjsBrasilApi = numArg('--max-rfb=', 15);
   const listaUfs = ufsArg
     ? ufsArg.split(',').map((s) => s.trim().toUpperCase()).filter(Boolean)
     : ufArg
@@ -1032,7 +1040,12 @@ if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.ar
 
   (async () => {
     for (const u of listaUfs) {
-      await coletarEstado({ uf: u });
+      await coletarEstado({
+        uf: u,
+        limiteTgovPorAno,
+        maxEmendasCguProfundas,
+        maxCnpjsBrasilApi,
+      });
     }
   })().catch((err) => {
     console.error('Erro no coletor multi-estado:', err);

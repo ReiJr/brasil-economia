@@ -64,7 +64,7 @@ function montarMinutaLai({
 
   if (tipoLacuna === 'SEM_EMPENHO_SIAFI') {
     return [
-      'Ao Serviço de Informação ao Cidadão (Fala.BR) — Secretaria do Tesouro Nacional / Ministério da Gestão (Transferegov)',
+      'Ao Serviço de Informação ao Cidadão (Informa.BR) — Secretaria do Tesouro Nacional / Ministério da Gestão (Transferegov)',
       '',
       'Com fundamento na Lei nº 12.527/2011 (Lei de Acesso à Informação), solicito esclarecimentos sobre a situação de empenho da seguinte emenda parlamentar federal:',
       '',
@@ -126,14 +126,24 @@ export function gerarLacunasELai({
   caminhoDb = path.resolve('transparencia/dados/processed/radar_emendas.sqlite'),
   dirMinutas = path.resolve('transparencia/lai/minutas_geradas'),
   caminhoCanais = path.resolve('transparencia/dados/canais_lai_oficiais.json'),
+  caminhoCatalogoUfs = path.resolve('transparencia/dados/catalogo_ufs_brasil.json'),
 } = {}) {
   const db = new DatabaseSync(caminhoDb);
   const agora = agoraIso();
   const canais = fs.existsSync(caminhoCanais)
     ? JSON.parse(fs.readFileSync(caminhoCanais, 'utf8'))
-    : { federal: { url: 'https://falabr.cgu.gov.br' }, municipios: {} };
+    : { federal: { url: 'https://informabr.cgu.gov.br' }, municipios: {} };
+  const catalogoUfs = fs.existsSync(caminhoCatalogoUfs)
+    ? JSON.parse(fs.readFileSync(caminhoCatalogoUfs, 'utf8'))
+    : {};
+  const esicPorIbgeCapital = new Map();
+  for (const ufInfo of Object.values(catalogoUfs)) {
+    if (ufInfo?.capital_ibge && ufInfo?.esic_capital_url) {
+      esicPorIbgeCapital.set(String(ufInfo.capital_ibge), ufInfo.esic_capital_url);
+    }
+  }
 
-  db.exec('DELETE FROM pedidos_lai; DELETE FROM lacunas_transparencia;');
+  db.exec('BEGIN; DELETE FROM pedidos_lai; DELETE FROM lacunas_transparencia;');
 
   const insLacuna = db.prepare(`
     INSERT INTO lacunas_transparencia
@@ -181,12 +191,13 @@ export function gerarLacunasELai({
 
   for (const rep of repasses) {
     const canalMunInfo = canais.municipios?.[rep.codigo_ibge] || null;
+    const urlEsicResolvida = canalMunInfo?.url_esic || esicPorIbgeCapital.get(String(rep.codigo_ibge)) || null;
     const orgaoMunicipal = `Prefeitura Municipal de ${rep.municipio_nome}`;
-    const canalMunicipal = canalMunInfo?.url_esic
-      ? `e-SIC ${rep.municipio_nome} (${canalMunInfo.url_esic.replace(/^https?:\/\//, '')})`
+    const canalMunicipal = urlEsicResolvida
+      ? `e-SIC ${rep.municipio_nome} (${urlEsicResolvida.replace(/^https?:\/\//, '')})`
       : `e-SIC Municipal de ${rep.municipio_nome} (${rep.municipio_uf}) / Informa.BR`;
     const emailMun = canalMunInfo?.email_ouvidoria || null;
-    const urlMun = canalMunInfo?.url_esic || canais.federal?.url || 'https://informabr.cgu.gov.br';
+    const urlMun = urlEsicResolvida || canais.federal?.url || 'https://informabr.cgu.gov.br';
 
     const ctxComum = {
       orgaoDestino: orgaoMunicipal,
@@ -217,16 +228,16 @@ export function gerarLacunasELai({
         `Emenda de ${rep.parlamentar_nome}${rep.parlamentar_partido ? ` (${rep.parlamentar_partido})` : ''} (${rep.ano_emenda}, ${formatarMoeda(rep.valor_repassado)}) em ${rep.municipio_nome}/${rep.municipio_uf} sem Nota de Empenho emitida no Transferegov.`,
         'A emenda pode estar em análise técnica de impedimentos (LC 210/2024), aguardando liberação financeira pela STN ou com minuta ainda em processamento no SIAFI.',
         'Secretaria do Tesouro Nacional / MGI (Transferegov)',
-        'Fala.BR (falabr.cgu.gov.br)',
+        'Informa.BR (informabr.cgu.gov.br)',
         agora
       );
       lacunasCriadas.push(lacunaId);
       registrarMinuta({
         lacunaId,
         orgaoDestino: 'Secretaria do Tesouro Nacional / MGI (Transferegov)',
-        canal: 'Fala.BR (Governo Federal)',
+        canal: 'Informa.BR (Governo Federal)',
         emailDestino: null,
-        urlCanal: canais.federal?.url || 'https://falabr.cgu.gov.br',
+        urlCanal: canais.federal?.url || 'https://informabr.cgu.gov.br',
         emailParl: rep.parlamentar_email,
         assunto: `Situação de empenho da emenda ${rep.codigo_emenda} — ${rep.parlamentar_nome} (${rep.municipio_nome}/${rep.municipio_uf})`,
         minuta: montarMinutaLai({ ...ctxComum, tipoLacuna: 'SEM_EMPENHO_SIAFI' }),
@@ -403,6 +414,7 @@ export function gerarLacunasELai({
     }
   }
 
+  db.exec('COMMIT;');
   db.close();
 
   garantirDir(dirMinutas);

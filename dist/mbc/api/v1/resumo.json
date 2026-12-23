@@ -1,5 +1,5 @@
 {
-  "gerado_em_utc": "2026-12-22T19:04:16.995Z",
+  "gerado_em_utc": "2026-12-23T03:04:55.506Z",
   "aviso_metodologico": "Portal cívico estritamente consultivo, aberto e apartidário. Exibe apenas dados de fontes oficiais com proveniência rastreável, sem emitir acusações ou juízos partidários.",
   "economia": {
     "periodo_historico": "1989–2026*",
@@ -28,23 +28,23 @@
       2025,
       2024
     ],
-    "total_emendas": 741,
-    "total_parlamentares": 257,
-    "total_municipios": 260,
-    "total_ufs_com_dados": 5,
-    "total_alocado": 3507786779.09,
-    "total_empenhado": 3431083985.49,
-    "total_executado": 1920152286.29,
-    "total_pagamentos_ponta": 604,
-    "total_contratos_pncp": 123,
-    "total_lacunas": 1268,
-    "total_minutas_lai": 823,
+    "total_emendas": 2205,
+    "total_parlamentares": 764,
+    "total_municipios": 729,
+    "total_ufs_com_dados": 27,
+    "total_alocado": 13689517945.73,
+    "total_empenhado": 13612815152.13,
+    "total_executado": 7858588748.15,
+    "total_pagamentos_ponta": 1614,
+    "total_contratos_pncp": 161,
+    "total_lacunas": 3668,
+    "total_minutas_lai": 2391,
     "total_termos_glossario": 12,
     "proveniencia": {
       "fonte_sistema": "RADAR_EMENDAS_SQLITE",
       "fonte_url": "saidas/radar_emendas/dados_radar.js",
-      "coletado_em": "2026-12-21T02:07:07.490Z",
-      "raw_sha256": "de67e3cd36688a3a0ecffd8db1c3a0ed22a74fe7f83f814feb6bebfd70ae42cb"
+      "coletado_em": "2026-12-23T03:04:27.061Z",
+      "raw_sha256": "0625e7ced8709e4a9088b156137f43237f23c717aeaa31dca1aa13d493c69066"
     }
   },
   "congresso": {

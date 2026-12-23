@@ -37,13 +37,54 @@ if (/\b(NaN|Infinity)\b/.test(dadosJs)) {
   ok('Zero NaN ou Infinity em dados_radar.js');
 }
 
-// 3. Carregar dados_radar.js em sandbox VM
+// 3. Carregar dados_radar.js em sandbox VM (+ validar chunks por UF quando modo_chunks_uf=true)
 const ctx = { window: {} };
 vm.createContext(ctx);
 vm.runInContext(dadosJs, ctx);
 const data = ctx.window.RADAR_EMENDAS_DATA;
+const chunksPagamentos = [];
+let totalLacunasChunks = 0;
+
 if (!data || !data.resumo) {
   fail('RADAR_EMENDAS_DATA não carregado corretamente');
+} else if (data.meta?.modo_chunks_uf) {
+  const ufsChunks = Array.isArray(data.ufs_chunks) ? data.ufs_chunks : [];
+  if (ufsChunks.length === 0) {
+    fail('modo_chunks_uf ativo, mas ufs_chunks está vazio');
+  }
+  for (const uf of ufsChunks) {
+    const chunkPath = path.join(dir, 'ufs', `${uf.toLowerCase()}.js`);
+    if (!fs.existsSync(chunkPath)) {
+      fail(`Chunk de UF ausente: ufs/${uf.toLowerCase()}.js`);
+      continue;
+    }
+    const chunkTxt = fs.readFileSync(chunkPath, 'utf8');
+    if (/\b(NaN|Infinity)\b/.test(chunkTxt)) {
+      fail(`Encontrado NaN ou Infinity em ufs/${uf.toLowerCase()}.js`);
+    }
+    if (/\b\d{3}\.\d{3}\.\d{3}-\d{2}\b/.test(chunkTxt)) {
+      fail(`Possível CPF completo não mascarado encontrado em ufs/${uf.toLowerCase()}.js (violação LGPD)`);
+    }
+    let chunkObj = null;
+    const cCtx = {
+      window: {
+        __MBC_RADAR_LOAD_UF__: (_u, obj) => {
+          chunkObj = obj;
+        },
+      },
+    };
+    vm.createContext(cCtx);
+    vm.runInContext(chunkTxt, cCtx);
+    if (!chunkObj || !Array.isArray(chunkObj.pagamentos)) {
+      fail(`Chunk inválido em ufs/${uf.toLowerCase()}.js`);
+    } else {
+      chunksPagamentos.push(...chunkObj.pagamentos);
+      totalLacunasChunks += (chunkObj.lacunas || []).length;
+    }
+  }
+  ok(
+    `RADAR_EMENDAS_DATA carregado em modo chunks (${data.emendas.length} emendas, ${ufsChunks.length} chunks UF, ${chunksPagamentos.length} pagamentos, ${totalLacunasChunks} lacunas)`
+  );
 } else {
   ok(`RADAR_EMENDAS_DATA carregado (${data.emendas.length} emendas, ${data.pagamentos.length} pagamentos, ${data.lacunas.length} lacunas)`);
 }
@@ -54,7 +95,7 @@ const colecoes = [
   ['parlamentares', data?.parlamentares || []],
   ['emendas', data?.emendas || []],
   ['repasses', data?.repasses || []],
-  ['pagamentos', data?.pagamentos || []],
+  ['pagamentos', data?.meta?.modo_chunks_uf ? chunksPagamentos : (data?.pagamentos || [])],
 ];
 let semProv = 0;
 for (const [nome, lista] of colecoes) {

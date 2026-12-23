@@ -1,6 +1,6 @@
 # Mapa Automático de Mudanças & Indexação UX/UI — Portal MBC
 
-- **Gerado em (UTC):** `2026-12-22T19:01:41.439Z`
+- **Gerado em (UTC):** `2026-12-23T02:44:02.807Z`
 - **Score UX/UI & WCAG 2.2 AA:** **100/100** (46/46)
 - **Estudos/Abas de Economia auto-indexados:** **7** (7 pastas em `estudos/`)
 - **Pilares Plug-and-Play auto-descobertos:** **0** (pronto para receber ex.: `saidas/stf_web/`)
@@ -9,12 +9,12 @@
 
 | Frente | Arquivos Alterados | Auto-Indexação Aplicada |
 |---|---:|---|
-| Economia & Estudos | 0 | Home + Busca + `api/v1/economia.json` + `sitemap.xml` + `llms.txt` |
+| Economia & Estudos | 6 | Home + Busca + `api/v1/economia.json` + `sitemap.xml` + `llms.txt` |
 | Novos Pilares (`saidas/*_web`) | 0 | Barra Global + Menu Mobile + Home + Busca + SEO/GEO |
 | Emendas Parlamentares | 0 | Radar + Busca + `api/v1/emendas.json` |
 | Congresso Nacional | 0 | Pulso Cívico + Busca + `api/v1/congresso.json` |
-| Artigos Diários & Social | 0 | Páginas `/artigos/*.html` + RSS + Cards 1080×1350 |
-| Portal UX/UI & Shell | 19 | Auditoria WCAG 2.2 AA + Mobile |
+| Artigos Diários & Social | 3 | Páginas `/artigos/*.html` + RSS + Cards 1080×1350 |
+| Portal UX/UI & Shell | 9 | Auditoria WCAG 2.2 AA + Mobile |
 
 ## 2. Estudos de Economia Auto-Indexados Agora
 

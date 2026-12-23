@@ -225,58 +225,306 @@
 
   const emendaPorCodigo = new Map(DATA.emendas.map((e) => [e.codigo_emenda, e]));
   const parlPorId = new Map(DATA.parlamentares.map((p) => [p.id, p]));
+  const modoChunksUf = Boolean(DATA.meta?.modo_chunks_uf);
+  const ufsCarregadas = new Set();
+  const ufsEmCarga = new Map();
+  const idsPagVistos = new Set();
+  const idsSocioVistos = new Set();
+  const idsContratoVistos = new Set();
+  const idsDocVistos = new Set();
+  const idsAudVistos = new Set();
+  const idsLacVistos = new Set();
+  const idsLaiVistos = new Set();
 
-  // Popular UFs e Anos (multi-estado dinâmico)
+  const pagamentosPorRepasse = new Map();
+  const pagamentosPrivPorRepasse = new Map();
+  const contratosCnpjSet = new Set();
+  const audFedPorEmenda = new Map();
+  const audCguPorEmenda = new Map();
+  const audTcePorIbge = new Map();
+  const audQdPorIbge = new Map();
+  const audPncpPorIbge = new Map();
+
+  function indexarLote({ pagamentos = [], socios = [], contratos = [], documentos = [], auditoria_buscas = [], lacunas = [], pedidos_lai = [] }, jaNoData = false) {
+    for (const p of pagamentos) {
+      if (idsPagVistos.has(p.id)) continue;
+      idsPagVistos.add(p.id);
+      if (!jaNoData) DATA.pagamentos.push(p);
+      if (!pagamentosPorRepasse.has(p.repasse_id)) pagamentosPorRepasse.set(p.repasse_id, []);
+      pagamentosPorRepasse.get(p.repasse_id).push(p);
+      if (ehFornecedorPrivado(p)) {
+        if (!pagamentosPrivPorRepasse.has(p.repasse_id)) pagamentosPrivPorRepasse.set(p.repasse_id, []);
+        pagamentosPrivPorRepasse.get(p.repasse_id).push(p);
+      }
+    }
+    for (const s of socios) {
+      const sk = `${s.cnpj}|${s.nome_socio}`;
+      if (idsSocioVistos.has(sk)) continue;
+      idsSocioVistos.add(sk);
+      if (!jaNoData) DATA.socios.push(s);
+    }
+    for (const c of contratos) {
+      if (idsContratoVistos.has(c.id)) continue;
+      idsContratoVistos.add(c.id);
+      if (!jaNoData) DATA.contratos.push(c);
+      if (c.cnpj_contratado) contratosCnpjSet.add(c.cnpj_contratado);
+    }
+    for (const d of documentos) {
+      if (idsDocVistos.has(d.id)) continue;
+      idsDocVistos.add(d.id);
+      if (!jaNoData) DATA.documentos.push(d);
+    }
+    for (const a of auditoria_buscas) {
+      if (idsAudVistos.has(a.id)) continue;
+      idsAudVistos.add(a.id);
+      if (!jaNoData) DATA.auditoria_buscas.push(a);
+      if (a.codigo_emenda && (a.fonte_sistema === 'TRANSFEREGOV' || a.fonte_sistema === 'CGU_TRANSPARENCIA') && !audFedPorEmenda.has(a.codigo_emenda)) {
+        audFedPorEmenda.set(a.codigo_emenda, a);
+      }
+      if (a.codigo_emenda && a.fonte_sistema === 'CGU_EMENDAS_DOCUMENTOS' && !audCguPorEmenda.has(a.codigo_emenda)) {
+        audCguPorEmenda.set(a.codigo_emenda, a);
+      }
+      if (a.codigo_ibge && a.fonte_sistema === 'TCE_SP' && !audTcePorIbge.has(a.codigo_ibge)) audTcePorIbge.set(a.codigo_ibge, a);
+      if (a.codigo_ibge && a.fonte_sistema === 'QUERIDO_DIARIO' && !audQdPorIbge.has(a.codigo_ibge)) audQdPorIbge.set(a.codigo_ibge, a);
+      if (a.codigo_ibge && a.fonte_sistema === 'PNCP' && !audPncpPorIbge.has(a.codigo_ibge)) audPncpPorIbge.set(a.codigo_ibge, a);
+    }
+    for (const l of lacunas) {
+      if (idsLacVistos.has(l.id)) continue;
+      idsLacVistos.add(l.id);
+      if (!jaNoData) DATA.lacunas.push(l);
+    }
+    for (const m of pedidos_lai) {
+      if (idsLaiVistos.has(m.id)) continue;
+      idsLaiVistos.add(m.id);
+      if (!jaNoData) DATA.pedidos_lai.push(m);
+    }
+  }
+
+  indexarLote(DATA, true);
+
+  const resolversUf = new Map();
+  window.__MBC_RADAR_LOAD_UF__ = function (uf, chunk) {
+    const sigla = String(uf || '').toUpperCase();
+    if (!sigla || !chunk) return;
+    indexarLote(chunk, false);
+    ufsCarregadas.add(sigla);
+    const rList = resolversUf.get(sigla) || [];
+    resolversUf.delete(sigla);
+    rList.forEach((fn) => fn(true));
+  };
+
+  function carregarUfSobDemanda(uf) {
+    const sigla = String(uf || '').toUpperCase();
+    if (!modoChunksUf || !sigla || ufsCarregadas.has(sigla)) return Promise.resolve(true);
+    if (ufsEmCarga.has(sigla)) return ufsEmCarga.get(sigla);
+    const p = new Promise((resolve) => {
+      if (!resolversUf.has(sigla)) resolversUf.set(sigla, []);
+      resolversUf.get(sigla).push(resolve);
+      const sc = document.createElement('script');
+      sc.src = `ufs/${sigla.toLowerCase()}.js`;
+      sc.async = true;
+      sc.onerror = () => {
+        ufsEmCarga.delete(sigla);
+        const rList = resolversUf.get(sigla) || [];
+        resolversUf.delete(sigla);
+        rList.forEach((fn) => fn(false));
+      };
+      document.head.appendChild(sc);
+    }).finally(() => {
+      ufsEmCarga.delete(sigla);
+    });
+    ufsEmCarga.set(sigla, p);
+    return p;
+  }
+
+  async function carregarTodasUfsSobDemanda() {
+    if (!modoChunksUf) return;
+    const pendentes = (DATA.ufs_chunks || ufs).filter((u) => !ufsCarregadas.has(u));
+    for (let i = 0; i < pendentes.length; i += 6) {
+      await Promise.all(pendentes.slice(i, i + 6).map((u) => carregarUfSobDemanda(u)));
+    }
+  }
+
+  // Popular UFs agrupadas por Macro-Região (Lei de Hick) e Anos
   const catUfs = DATA.catalogo_ufs || {};
+  const ORDEM_REGIOES = ['Sudeste', 'Nordeste', 'Sul', 'Centro-Oeste', 'Norte'];
   const ufs = [...new Set(DATA.municipios.map((m) => m.uf))].sort();
-  ufs.forEach((uf) => {
-    const opt = document.createElement('option');
-    opt.value = uf;
-    const nomeUf = catUfs[uf]?.nome || uf;
-    opt.textContent = `${uf} — ${nomeUf}`;
-    elFiltroUf.appendChild(opt);
+  let regiaoAtiva = '';
+  let mostrarTodasUfs = false;
+
+  const ufsPorRegiao = new Map();
+  for (const uf of ufs) {
+    const reg = catUfs[uf]?.regiao || 'Outras';
+    if (!ufsPorRegiao.has(reg)) ufsPorRegiao.set(reg, []);
+    ufsPorRegiao.get(reg).push(uf);
+  }
+  const regioesPresentes = [
+    ...ORDEM_REGIOES.filter((r) => ufsPorRegiao.has(r)),
+    ...[...ufsPorRegiao.keys()].filter((r) => !ORDEM_REGIOES.includes(r)),
+  ];
+  regioesPresentes.forEach((reg) => {
+    const grp = document.createElement('optgroup');
+    grp.label = reg;
+    (ufsPorRegiao.get(reg) || []).forEach((uf) => {
+      const opt = document.createElement('option');
+      opt.value = uf;
+      const nomeUf = catUfs[uf]?.nome || uf;
+      opt.textContent = `${uf} — ${nomeUf}`;
+      grp.appendChild(opt);
+    });
+    elFiltroUf.appendChild(grp);
   });
   // Se houver vários estados completos (>2), começa em "Todos os estados" para visão nacional comparativa
   elFiltroUf.value = ufs.length > 2 ? '' : (ufs.includes('SP') ? 'SP' : '');
 
+  function atualizarContextoUfChip() {
+    const ufAtual = elFiltroUf.value;
+    const baseChips = `
+      <span class="context-chip"><strong>Ano Corrente:</strong> ${esc(anoCorrente)}</span>
+      <span class="context-chip"><strong>Exercícios:</strong> ${esc(exercicios.join(', '))}</span>
+      <span class="context-chip"><strong>Coleta:</strong> ${esc(dataColetaFmt)}</span>
+    `;
+    const ufChip = ufAtual
+      ? `<span class="uf-active-chip">UF ativa: ${esc(ufAtual)} (${esc(catUfs[ufAtual]?.nome || ufAtual)}) <button type="button" class="btn-limpar-uf-top" aria-label="Limpar filtro de estado">×</button></span>`
+      : `<span class="context-chip"><strong>Abrangência:</strong> Brasil (${ufs.length} UFs)</span>`;
+    elChips.innerHTML = baseChips + ufChip;
+    const btnLimpar = elChips.querySelector('.btn-limpar-uf-top');
+    if (btnLimpar) {
+      btnLimpar.addEventListener('click', () => {
+        elFiltroUf.value = '';
+        regiaoAtiva = '';
+        popularFiltrosPorUf();
+        atualizarTudo();
+      });
+    }
+  }
+
   function renderBarraEstados() {
     if (!elBarraEstados) return;
     const ufAtual = elFiltroUf.value;
+    if (ufAtual && catUfs[ufAtual]?.regiao) {
+      regiaoAtiva = catUfs[ufAtual].regiao;
+    }
+
     const resumoPorUf = new Map();
     for (const r of DATA.repasses) {
       const u = r.municipio_uf;
-      if (!resumoPorUf.has(u)) resumoPorUf.set(u, { uf: u, qtd: 0, total: 0 });
+      if (!resumoPorUf.has(u)) resumoPorUf.set(u, { uf: u, regiao: catUfs[u]?.regiao || 'Outras', qtd: 0, total: 0 });
       const it = resumoPorUf.get(u);
       it.qtd += 1;
       it.total += Number(r.valor_repassado || 0);
     }
     const listaUfs = [...resumoPorUf.values()].sort((a, b) => b.total - a.total);
+    const resumoPorReg = new Map();
+    for (const u of listaUfs) {
+      if (!resumoPorReg.has(u.regiao)) resumoPorReg.set(u.regiao, { regiao: u.regiao, ufs: 0, qtd: 0, total: 0 });
+      const rg = resumoPorReg.get(u.regiao);
+      rg.ufs += 1;
+      rg.qtd += u.qtd;
+      rg.total += u.total;
+    }
+
+    let ufsExibidas = listaUfs;
+    let mostrarToggleTodos = false;
+    if (regiaoAtiva) {
+      ufsExibidas = listaUfs.filter((u) => u.regiao === regiaoAtiva);
+    } else if (listaUfs.length > 8 && !mostrarTodasUfs) {
+      ufsExibidas = listaUfs.slice(0, 6);
+      mostrarToggleTodos = true;
+    } else if (listaUfs.length > 8 && mostrarTodasUfs) {
+      mostrarToggleTodos = true;
+    }
+
+    const botoesRegiaoHtml = `
+      <button type="button" class="btn-regiao-chip ${!regiaoAtiva && !ufAtual ? 'active' : ''}" data-regiao="" aria-pressed="${!regiaoAtiva && !ufAtual ? 'true' : 'false'}">
+        Brasil (${listaUfs.length} UFs)
+      </button>
+      ${regioesPresentes
+        .filter((r) => resumoPorReg.has(r))
+        .map((r) => {
+          const rg = resumoPorReg.get(r);
+          const ativo = regiaoAtiva === r;
+          return `<button type="button" class="btn-regiao-chip ${ativo ? 'active' : ''}" data-regiao="${esc(r)}" aria-pressed="${ativo ? 'true' : 'false'}">${esc(r)} (${rg.ufs})</button>`;
+        })
+        .join('')}
+    `;
+
+    const tituloLinha2 = regiaoAtiva
+      ? `Estados da Região ${regiaoAtiva} (${ufsExibidas.length} UFs):`
+      : mostrarTodasUfs
+        ? `Todas as ${listaUfs.length} UFs por volume:`
+        : `Destaques nacionais (Top 6 de ${listaUfs.length} UFs):`;
+
     elBarraEstados.innerHTML = `
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
-        <strong>Cobertura Multi-Estado (${listaUfs.length} UF(s) integradas · ${DATA.repasses.length} emendas · ${DATA.parlamentares.length} parlamentares)</strong>
-        <span class="muted" style="font-size:0.8rem;">Clique em um estado para filtrar instantaneamente</span>
+      <div class="regioes-header">
+        <strong>Cobertura Nacional · ${listaUfs.length} UFs integradas (${DATA.repasses.length.toLocaleString('pt-BR')} emendas · ${DATA.parlamentares.length.toLocaleString('pt-BR')} parlamentares)</strong>
+        <span class="muted" style="font-size:0.8rem;">Filtre por região ou estado sem sobrecarregar a tela</span>
       </div>
-      <div style="display:flex;gap:8px;flex-wrap:wrap;">
-        <button type="button" class="${ufAtual === '' ? 'btn-primary' : 'btn-secondary'} btn-uf-chip" data-uf="">
-          Brasil (${listaUfs.length} UFs · ${DATA.repasses.length})
-        </button>
-        ${listaUfs
+      <div class="regioes-bar" role="group" aria-label="Filtrar por região do Brasil">
+        ${botoesRegiaoHtml}
+      </div>
+      <div class="uf-chips-grid" role="group" aria-label="Estados da região selecionada">
+        <span class="muted" style="font-size:0.78rem;font-weight:600;">${esc(tituloLinha2)}</span>
+        ${
+          ufAtual
+            ? `<button type="button" class="btn-secondary btn-uf-chip" data-uf="" aria-pressed="false">× Voltar para Brasil (${listaUfs.length} UFs)</button>`
+            : ''
+        }
+        ${ufsExibidas
           .map(
             (u) => `
-          <button type="button" class="${ufAtual === u.uf ? 'btn-primary' : 'btn-secondary'} btn-uf-chip" data-uf="${esc(u.uf)}">
+          <button type="button" class="${ufAtual === u.uf ? 'btn-primary' : 'btn-secondary'} btn-uf-chip" data-uf="${esc(u.uf)}" aria-pressed="${ufAtual === u.uf ? 'true' : 'false'}">
             <strong>${esc(u.uf)}</strong> · ${esc(catUfs[u.uf]?.nome || u.uf)} (${u.qtd} · ${esc(fmtCompacto(u.total))})
           </button>`
           )
           .join('')}
+        ${
+          mostrarToggleTodos
+            ? `<button type="button" class="btn-secondary btn-uf-chip btn-toggle-todas-ufs">${mostrarTodasUfs ? 'Recolher lista' : `Ver todas as ${listaUfs.length} UFs ▾`}</button>`
+            : ''
+        }
       </div>
     `;
-    elBarraEstados.querySelectorAll('.btn-uf-chip').forEach((btn) => {
+
+    elBarraEstados.querySelectorAll('.btn-regiao-chip').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const reg = btn.dataset.regiao || '';
+        regiaoAtiva = reg;
+        if (!reg) {
+          mostrarTodasUfs = false;
+          if (elFiltroUf.value) {
+            elFiltroUf.value = '';
+            popularFiltrosPorUf();
+            atualizarTudo();
+            return;
+          }
+        } else if (elFiltroUf.value && catUfs[elFiltroUf.value]?.regiao !== reg) {
+          elFiltroUf.value = '';
+          popularFiltrosPorUf();
+          atualizarTudo();
+          return;
+        }
+        renderBarraEstados();
+      });
+    });
+
+    elBarraEstados.querySelectorAll('.btn-uf-chip[data-uf]').forEach((btn) => {
       btn.addEventListener('click', () => {
         elFiltroUf.value = btn.dataset.uf;
+        if (!btn.dataset.uf) regiaoAtiva = '';
         popularFiltrosPorUf();
         atualizarTudo();
       });
     });
+
+    const btnToggle = elBarraEstados.querySelector('.btn-toggle-todas-ufs');
+    if (btnToggle) {
+      btnToggle.addEventListener('click', () => {
+        mostrarTodasUfs = !mostrarTodasUfs;
+        renderBarraEstados();
+      });
+    }
+    atualizarContextoUfChip();
   }
 
   exercicios
@@ -326,14 +574,96 @@
     });
 
     const repassesUf = DATA.repasses.filter((rep) => !ufAtual || rep.municipio_uf === ufAtual);
+    const repassesLimitados = repassesUf.slice(0, 150);
     elSeletorRepasse.innerHTML = '';
-    repassesUf.forEach((rep) => {
+    repassesLimitados.forEach((rep) => {
       const em = emendaPorCodigo.get(rep.codigo_emenda);
       const opt = document.createElement('option');
       opt.value = rep.id;
       opt.textContent = `[${em?.ano_emenda}] ${rep.municipio_nome} (${rep.municipio_uf}) — ${fmtCompacto(rep.valor_repassado)} · ${em?.parlamentar_nome || ''}${em?.parlamentar_partido ? ` (${em.parlamentar_partido})` : ''}`;
       elSeletorRepasse.appendChild(opt);
     });
+  }
+
+  function garantirOpcaoSeletorRepasse(repasseId) {
+    if (!repasseId) return;
+    const existe = [...elSeletorRepasse.options].some((o) => o.value === repasseId);
+    if (!existe) {
+      const rep = DATA.repasses.find((r) => r.id === repasseId);
+      if (rep) {
+        const em = emendaPorCodigo.get(rep.codigo_emenda);
+        const opt = document.createElement('option');
+        opt.value = rep.id;
+        opt.textContent = `[${em?.ano_emenda}] ${rep.municipio_nome} (${rep.municipio_uf}) — ${fmtCompacto(rep.valor_repassado)} · ${em?.parlamentar_nome || ''}`;
+        elSeletorRepasse.insertBefore(opt, elSeletorRepasse.firstChild);
+      }
+    }
+    elSeletorRepasse.value = repasseId;
+  }
+
+  function construirTextoMinutaLai(minuta, lac, rep, pagAlvo) {
+    if (minuta?.minuta_texto) return minuta.minuta_texto;
+    const orgaoDestino = minuta?.orgao_destino || lac.orgao_responsavel || `Prefeitura Municipal de ${lac.municipio_nome}`;
+    const saudacao = `À Ouvidoria / Serviço de Informação ao Cidadão (e-SIC) — ${orgaoDestino} (${lac.municipio_nome}/${lac.municipio_uf})`;
+    const autorLinha = `- Autor da emenda: ${lac.parlamentar_nome}${lac.parlamentar_partido ? ` (${lac.parlamentar_partido})` : ''} · Ano da emenda: ${lac.ano_emenda}${lac.data_emissao_empenho ? ` · Empenho emitido em: ${lac.data_emissao_empenho}` : ''}`;
+    const numPlano = rep?.numero_plano_trabalho ? ` (Plano Transferegov: ${rep.numero_plano_trabalho})` : '';
+    const valorRep = fmtMoeda(rep?.valor_repassado ?? lac.valor_alocado ?? 0);
+
+    if (lac.tipo_lacuna === 'SEM_CONTA_EXCLUSIVA') {
+      return [
+        saudacao, '',
+        'Com fundamento na Lei nº 12.527/2011 (Lei de Acesso à Informação, art. 8º, § 3º, incisos II e III) e nas regras de rastreabilidade bancária da ADPF 854/STF e da Lei Complementar nº 210/2024, solicito esclarecimentos sobre a conta bancária vinculada à seguinte emenda parlamentar federal:', '',
+        `- Referência da emenda/plano: ${lac.codigo_emenda}${numPlano}`,
+        autorLinha,
+        `- Valor previsto: ${valorRep} · Titular informado: ${rep?.titular_conta || lac.municipio_nome}`, '',
+        'Solicito:',
+        '1. Confirmação se já foi aberta conta bancária específica/exclusiva em banco oficial (Caixa ou Banco do Brasil) para movimentação deste recurso;',
+        '2. Caso a conta já exista, o número da agência/conta pública ou o link do extrato/execução no Portal da Transparência em formato aberto (CSV/JSON);',
+        '3. Situação atual da execução física e financeira dessa emenda.', '',
+        'Observação: trata-se de consulta estritamente informativa para fins de transparência pública. Agradeço a colaboração.',
+      ].join('\n');
+    }
+    if (lac.tipo_lacuna === 'SEM_EMPENHO_SIAFI') {
+      return [
+        'Ao Serviço de Informação ao Cidadão (Informa.BR) — Secretaria do Tesouro Nacional / Ministério da Gestão (Transferegov)', '',
+        'Com fundamento na Lei nº 12.527/2011 (Lei de Acesso à Informação), solicito esclarecimentos sobre a situação de empenho da seguinte emenda parlamentar federal:', '',
+        `- Referência da emenda/plano: ${lac.codigo_emenda}${numPlano}`,
+        autorLinha,
+        `- Município beneficiário: ${lac.municipio_nome}/${lac.municipio_uf} · Valor alocado: ${valorRep}`, '',
+        'Solicito:',
+        '1. Informar se existe impedimento técnico registrado (LC 210/2024) ou pendência de documentação do município que impeça a emissão da Nota de Empenho no SIAFI;',
+        '2. Previsão ou status atualizado da liberação e do respectivo número de empenho.', '',
+        'Observação: consulta estritamente informativa para fins de acompanhamento cívico. Agradeço a atenção.',
+      ].join('\n');
+    }
+    if (lac.tipo_lacuna === 'SEM_CONTRATO_PNCP' && pagAlvo) {
+      return [
+        saudacao, '',
+        'Com fundamento na Lei nº 12.527/2011 (Lei de Acesso à Informação, art. 8º, § 3º, incisos II e III), solicito esclarecimentos e documentos públicos referentes à execução de recurso oriundo de emenda parlamentar federal:', '',
+        `- Referência da emenda/repasse: ${lac.codigo_emenda}`,
+        autorLinha,
+        `- Beneficiário listado: ${pagAlvo.nome_beneficiario_extrato} — CNPJ ${pagAlvo.cnpj_formatado || pagAlvo.cnpj_beneficiario}`,
+        `- Valor registrado até ${pagAlvo.data_referencia || 'a coleta'}: ${fmtMoeda(pagAlvo.valor_pago)}`, '',
+        'Solicito, em formato aberto (CSV/JSON) ou link direto no Portal da Transparência:',
+        '1. Número do processo licitatório, dispensa, inexigibilidade ou credenciamento e do respectivo contrato/ata que amparou os pagamentos ao CNPJ acima;',
+        '2. Caso o contrato já esteja publicado no PNCP, o respectivo número de controle PNCP ou link direto;',
+        '3. Relação dos empenhos, liquidações e ordens de pagamento vinculados a essa despesa, com descrição resumida do objeto/serviço prestado.', '',
+        'Observação: trata-se de pedido estritamente informativo voltado ao acompanhamento cívico da transparência ativa. Agradeço desde já a atenção.',
+      ].join('\n');
+    }
+    return [
+      saudacao, '',
+      'Com fundamento na Lei nº 12.527/2011 (Lei de Acesso à Informação, art. 8º, § 3º, incisos II e III), solicito informações públicas em formato aberto (CSV/JSON) ou link direto no Portal da Transparência municipal referentes à execução da seguinte emenda parlamentar federal:', '',
+      `- Referência da emenda/plano de ação: ${lac.codigo_emenda}${numPlano}`,
+      autorLinha,
+      `- Valor previsto: ${valorRep} · Conta/Titular: ${rep?.titular_conta || lac.municipio_nome}`,
+      rep?.status_execucao ? `- Situação registrada na base federal: ${rep.status_execucao}` : null, '',
+      'Solicito:',
+      '1. Relação das notas de empenho, liquidações e pagamentos realizados com os recursos dessa emenda (data, CNPJ do fornecedor privado contratado, razão social, objeto resumido e valor);',
+      '2. Indicação dos respectivos processos licitatórios, contratos/atas e links no PNCP (quando aplicável);',
+      '3. Caso o recurso ainda esteja em fase de licitação ou aguardando início de execução, confirmação dessa situação e previsão de divulgação em transparência ativa.', '',
+      'Observação: trata-se de consulta estritamente informativa para fins de transparência pública. Agradeço a colaboração.',
+    ].filter((l) => l !== null).join('\n');
   }
 
   function obterRepassesFiltrados() {
@@ -354,7 +684,7 @@
       if (parl && em?.parlamentar_id !== parl) return false;
       if (!busca) return true;
 
-      const pags = DATA.pagamentos.filter((p) => p.repasse_id === rep.id);
+      const pags = pagamentosPorRepasse.get(rep.id) || [];
       const texto = [
         rep.codigo_emenda,
         rep.municipio_nome,
@@ -399,16 +729,29 @@
 
     const pctEmp = totalPrevisto > 0 ? ((totalEmpenhado / totalPrevisto) * 100).toFixed(1) : '0.0';
     const pctExec = totalPrevisto > 0 ? ((totalExecutado / totalPrevisto) * 100).toFixed(1) : '0.0';
-    const lacs = DATA.lacunas.filter((l) => idsRep.has(l.repasse_id));
-    const lacIds = new Set(lacs.map((l) => l.id));
-    const minutas = DATA.pedidos_lai.filter((m) => lacIds.has(m.lacuna_id));
+    let qtdLacunas = 0;
+    let qtdMinutas = 0;
+    if (modoChunksUf && DATA.repasse_stats) {
+      for (const rep of repassesFiltrados) {
+        const st = DATA.repasse_stats[rep.id];
+        if (st) {
+          qtdLacunas += st.l || 0;
+          qtdMinutas += st.m || 0;
+        }
+      }
+    } else {
+      const lacs = DATA.lacunas.filter((l) => idsRep.has(l.repasse_id));
+      const lacIds = new Set(lacs.map((l) => l.id));
+      qtdLacunas = lacs.length;
+      qtdMinutas = DATA.pedidos_lai.filter((m) => lacIds.has(m.lacuna_id)).length;
+    }
 
     const kpis = [
       { lbl: 'Emendas / Planos', val: String(repassesFiltrados.length), sub: `${muns.size} município(s) atendido(s)` },
       { lbl: 'Volume Previsto', val: fmtCompacto(totalPrevisto), sub: fmtMoeda(totalPrevisto) },
       { lbl: 'Empenhado (SIAFI)', val: fmtCompacto(totalEmpenhado), sub: `${pctEmp}% do previsto (${fmtMoeda(totalEmpenhado)})` },
       { lbl: 'Executado Declarado', val: fmtCompacto(totalExecutado), sub: `${pctExec}% em relatórios/extrato` },
-      { lbl: 'Lacunas Detectadas', val: String(lacs.length), sub: `${minutas.length} minuta(s) LAI pronta(s)` },
+      { lbl: 'Lacunas Detectadas', val: String(qtdLacunas), sub: `${qtdMinutas} minuta(s) LAI pronta(s)` },
     ];
 
     elKpi.innerHTML = kpis
@@ -446,6 +789,13 @@
     elFiltroCritLac.value = '';
     elFiltroTipoLac.value = '';
     elFiltroBuscaLac.value = codigoEmenda;
+    const repAlvo = DATA.repasses.find((r) => r.codigo_emenda === codigoEmenda);
+    if (repAlvo?.municipio_uf && modoChunksUf && !ufsCarregadas.has(repAlvo.municipio_uf)) {
+      elListaLacunas.innerHTML = `<div class="card muted">Carregando lacunas e minutas LAI de ${esc(repAlvo.municipio_uf)} sob demanda...</div>`;
+      ativarAba('tab-lai');
+      carregarUfSobDemanda(repAlvo.municipio_uf).then(() => renderLacunas());
+      return;
+    }
     renderLacunas();
     ativarAba('tab-lai');
     document.getElementById('tab-lai')?.scrollIntoView({ behavior: 'smooth' });
@@ -503,6 +853,8 @@
       .map((rep) => {
         const em = emendaPorCodigo.get(rep.codigo_emenda);
         const lacs = DATA.lacunas.filter((l) => l.repasse_id === rep.id);
+        const stRep = DATA.repasse_stats?.[rep.id];
+        const qtdLacRep = lacs.length > 0 ? lacs.length : (stRep?.l || 0);
         const empVal = Number(em?.valor_empenhado || 0);
         const ehMinutaPendente = String(rep.status_execucao || '').includes('Minuta pendente');
         const badgeEmp =
@@ -514,15 +866,18 @@
         const partidoHtml = em?.parlamentar_partido
           ? ` <span class="badge badge-party">${esc(em.parlamentar_partido)}</span>`
           : '';
-        const badgesLacDetalhe = lacs
-          .map((l) => {
-            const cls = l.severidade === 'lacuna_critica' ? 'badge-crit' : l.severidade === 'atencao' ? 'badge-warn' : 'badge-info';
-            return `<span class="badge ${cls}">${esc(ROTULO_CURTO_LACUNA[l.tipo_lacuna] || l.tipo_lacuna)}</span>`;
+        const tiposResumo = lacs.length > 0
+          ? lacs.map((l) => [l.tipo_lacuna, l.severidade])
+          : (stRep?.t || []);
+        const badgesLacDetalhe = tiposResumo
+          .map(([tipoL, sevL]) => {
+            const cls = sevL === 'lacuna_critica' ? 'badge-crit' : sevL === 'atencao' ? 'badge-warn' : 'badge-info';
+            return `<span class="badge ${cls}">${esc(ROTULO_CURTO_LACUNA[tipoL] || tipoL)}</span>`;
           })
           .join(' ');
         const blocoStatusLac =
-          lacs.length > 0
-            ? `<div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:5px;">${badgesLacDetalhe}</div><button type="button" class="btn-secondary btn-ver-lacunas-emenda" style="padding:4px 8px;font-size:0.75rem;" data-emenda="${esc(rep.codigo_emenda)}">Abrir ${lacs.length} lacuna(s) &amp; LAI →</button>`
+          qtdLacRep > 0
+            ? `<div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:5px;">${badgesLacDetalhe}</div><button type="button" class="btn-secondary btn-ver-lacunas-emenda" style="padding:4px 8px;font-size:0.75rem;" data-emenda="${esc(rep.codigo_emenda)}">Abrir ${qtdLacRep} lacuna(s) &amp; LAI →</button>`
             : '<span class="badge badge-ok">Completo</span>';
 
         return `
@@ -558,7 +913,7 @@
 
     elTabelaEmendas.querySelectorAll('.btn-ver-repasse').forEach((btn) => {
       btn.addEventListener('click', () => {
-        elSeletorRepasse.value = btn.dataset.repasse;
+        garantirOpcaoSeletorRepasse(btn.dataset.repasse);
         renderDetalheRepasse(btn.dataset.repasse);
         ativarAba('tab-detalhe');
       });
@@ -688,6 +1043,14 @@
   function renderDetalheRepasse(repasseId) {
     const rep = DATA.repasses.find((x) => x.id === repasseId) || DATA.repasses[0];
     if (!rep) return;
+    if (modoChunksUf && rep.municipio_uf && !ufsCarregadas.has(rep.municipio_uf)) {
+      elCardTrilha.innerHTML = `<div class="muted">Carregando detalhes oficiais, pagamentos (CNPJ), sócios QSA e contratos PNCP de <strong>${esc(rep.municipio_uf)}</strong>...</div>`;
+      elCardLacunasRep.style.display = 'none';
+      elCardDocs.style.display = 'none';
+      elTabelaPag.innerHTML = '<tr><td colspan="5" class="muted">Carregando dados do estado sob demanda...</td></tr>';
+      carregarUfSobDemanda(rep.municipio_uf).then(() => renderDetalheRepasse(rep.id));
+      return;
+    }
     const em = emendaPorCodigo.get(rep.codigo_emenda);
     const parl = em ? parlPorId.get(em.parlamentar_id) : null;
     const pags = DATA.pagamentos.filter((p) => p.repasse_id === rep.id);
@@ -877,7 +1240,7 @@
     const listaComEmpenho = repassesUf.filter((r) => Number(emendaPorCodigo.get(r.codigo_emenda)?.valor_empenhado || 0) > 0);
     const listaComExec = repassesUf.filter((r) => Number(emendaPorCodigo.get(r.codigo_emenda)?.valor_pago || 0) > 0);
     const listaComFornecedorPriv = repassesUf.filter((r) =>
-      DATA.pagamentos.some((p) => p.repasse_id === r.id && ehFornecedorPrivado(p))
+      (pagamentosPrivPorRepasse.get(r.id)?.length || 0) > 0 || (DATA.repasse_stats?.[r.id]?.p || 0) > 0
     );
 
     const etapas = [
@@ -972,11 +1335,27 @@
     });
     elFunil.querySelectorAll('.btn-drawer-rastro').forEach((btn) => {
       btn.addEventListener('click', () => {
-        elSeletorRepasse.value = btn.dataset.repasse;
+        garantirOpcaoSeletorRepasse(btn.dataset.repasse);
         renderDetalheRepasse(btn.dataset.repasse);
         ativarAba('tab-detalhe');
       });
     });
+
+    if (modoChunksUf) {
+      if (uf && !ufsCarregadas.has(uf)) {
+        elListaLacunas.innerHTML = `<div class="card muted">Carregando lacunas e minutas LAI oficiais de <strong>${esc(uf)}</strong> sob demanda...</div>`;
+        carregarUfSobDemanda(uf).then(() => renderLacunas());
+        return;
+      }
+      if (!uf && ufsCarregadas.size === 0) {
+        const ufInicial = ufs.includes('SP') ? 'SP' : ufs[0];
+        if (ufInicial) {
+          elListaLacunas.innerHTML = `<div class="card muted">Carregando amostra inicial de lacunas (${esc(ufInicial)}) sob demanda...</div>`;
+          carregarUfSobDemanda(ufInicial).then(() => renderLacunas());
+          return;
+        }
+      }
+    }
 
     const minutaPorLacuna = new Map(DATA.pedidos_lai.map((p) => [p.lacuna_id, p]));
     const modoAuditoria = document.body.dataset.mode === 'auditoria';
@@ -1002,8 +1381,21 @@
       return true;
     });
 
+    const bannerChunksHtml =
+      modoChunksUf && !uf && ufsCarregadas.size < ufs.length
+        ? `<div class="card notice-soft" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 14px;">
+            <span><strong>Carregamento leve ativo:</strong> ${ufsCarregadas.size} de ${ufs.length} UF(s) carregadas para detalhes de lacunas (${[...ufsCarregadas].sort().join(', ')}). Filtre qualquer estado na Aba 1 ou carregue todos de uma vez.</span>
+            <button type="button" class="btn-primary btn-carregar-todas-ufs">Carregar todas as ${ufs.length} UFs agora</button>
+          </div>`
+        : '';
+
     if (lacunasFiltradas.length === 0) {
-      elListaLacunas.innerHTML = '<div class="card muted">Nenhuma lacuna encontrada para os filtros selecionados.</div>';
+      elListaLacunas.innerHTML = `${bannerChunksHtml}<div class="card muted">Nenhuma lacuna encontrada nas UFs já carregadas para os filtros selecionados.</div>`;
+      elListaLacunas.querySelector('.btn-carregar-todas-ufs')?.addEventListener('click', (ev) => {
+        ev.currentTarget.disabled = true;
+        ev.currentTarget.textContent = 'Carregando 27 UFs...';
+        carregarTodasUfsSobDemanda().then(() => renderLacunas());
+      });
       return;
     }
 
@@ -1024,7 +1416,7 @@
     const repPorId = new Map(DATA.repasses.map((r) => [r.id, r]));
     const pagPorId = new Map(DATA.pagamentos.map((p) => [p.id, p]));
 
-    elListaLacunas.innerHTML = avisoFiltroAtivo + lacunasFiltradas
+    elListaLacunas.innerHTML = bannerChunksHtml + avisoFiltroAtivo + lacunasFiltradas
       .slice(0, 60)
       .map((lac) => {
         const minuta = minutaPorLacuna.get(lac.id);
@@ -1039,14 +1431,14 @@
               : 'badge-info';
         const importancia = IMPORTANCIA_LACUNA[lac.tipo_lacuna] || 'A ausência dessa etapa reduz a visibilidade do uso final do recurso público.';
 
-        // Checklist exato ("tickizinhos") para a VISÃO CIDADÃ — conferindo pelo CNPJ específico do pagamento!
+        // Checklist exato ("tickizinhos") para a VISÃO CIDADÃ — pré-indexado O(1)
         const temEmpenho = Number(em?.valor_empenhado || 0) > 0;
         const temConta = rep ? Boolean(rep.conta_bancaria_exclusiva) : true;
-        const pagsRepPriv = rep ? DATA.pagamentos.filter((p) => p.repasse_id === rep.id && ehFornecedorPrivado(p)) : [];
+        const pagsRepPriv = rep ? (pagamentosPrivPorRepasse.get(rep.id) || []) : [];
         const temFornPriv = pagsRepPriv.length > 0;
         const temContratoPncpExato = pagAlvo
-          ? DATA.contratos.some((c) => c.cnpj_contratado === pagAlvo.cnpj_beneficiario)
-          : pagsRepPriv.some((p) => DATA.contratos.some((c) => c.cnpj_contratado === p.cnpj_beneficiario));
+          ? contratosCnpjSet.has(pagAlvo.cnpj_beneficiario)
+          : pagsRepPriv.some((p) => contratosCnpjSet.has(p.cnpj_beneficiario));
 
         const checklistCidadaoHtml = `
           <div class="citizen-checks" aria-label="Resumo rápido de verificação">
@@ -1058,13 +1450,12 @@
           </div>
         `;
 
-        // Classificação explícita da CAUSA da ausência: Não existe na fonte vs. Limitação/Erro técnico de API vs. Não consultado
-        const auds = DATA.auditoria_buscas || [];
-        const audFed = auds.find((a) => a.codigo_emenda === lac.codigo_emenda && (a.fonte_sistema === 'TRANSFEREGOV' || a.fonte_sistema === 'CGU_TRANSPARENCIA'));
-        const audCguDoc = auds.find((a) => a.codigo_emenda === lac.codigo_emenda && a.fonte_sistema === 'CGU_EMENDAS_DOCUMENTOS');
-        const audTce = auds.find((a) => a.codigo_ibge === lac.codigo_ibge && a.fonte_sistema === 'TCE_SP');
-        const audQd = auds.find((a) => a.codigo_ibge === lac.codigo_ibge && a.fonte_sistema === 'QUERIDO_DIARIO');
-        const audPncp = auds.find((a) => a.codigo_ibge === lac.codigo_ibge && a.fonte_sistema === 'PNCP');
+        // Classificação explícita da CAUSA da ausência (O(1) pré-indexado)
+        const audFed = audFedPorEmenda.get(lac.codigo_emenda);
+        const audCguDoc = audCguPorEmenda.get(lac.codigo_emenda);
+        const audTce = audTcePorIbge.get(lac.codigo_ibge);
+        const audQd = audQdPorIbge.get(lac.codigo_ibge);
+        const audPncp = audPncpPorIbge.get(lac.codigo_ibge);
 
         let badgeOrigemFalta = '';
         let resumoBuscaCidadao = '';
@@ -1093,9 +1484,10 @@
         }
 
         let blocoContatos = '';
+        const textoMinuta = minuta ? construirTextoMinutaLai(minuta, lac, rep, pagAlvo) : '';
         if (minuta) {
           const mailtoAssunto = encodeURIComponent(minuta.assunto || 'Pedido via Lei de Acesso à Informação');
-          const mailtoCorpo = encodeURIComponent(minuta.minuta_texto || '');
+          const mailtoCorpo = encodeURIComponent(textoMinuta);
           const linhaEmailOrgao = minuta.email_destino
             ? `<div class="contact-row"><strong>E-mail oficial (e-SIC / Ouvidoria):</strong> <code>${esc(minuta.email_destino)}</code> <a class="btn-secondary" href="mailto:${esc(minuta.email_destino)}?subject=${mailtoAssunto}&body=${mailtoCorpo}">Abrir e-mail</a></div>`
             : `<div class="contact-row"><span class="muted">Este município centraliza pedidos LAI em formulário web (sem e-mail direto listado).</span></div>`;
@@ -1113,7 +1505,7 @@
             <details style="margin-top:10px;">
               <summary style="cursor:pointer;font-weight:600;color:#1d4ed8;">Ver minuta pronta de pedido LAI e endereços oficiais (${esc(minuta.canal)})</summary>
               ${blocoContatos}
-              <pre class="minuta-pre" id="minuta-${esc(minuta.id)}">${esc(minuta.minuta_texto)}</pre>
+              <pre class="minuta-pre" id="minuta-${esc(minuta.id)}">${esc(textoMinuta)}</pre>
               <button type="button" class="btn-primary btn-copiar" data-target="minuta-${esc(minuta.id)}">Copiar minuta para revisão humana</button>
             </details>
           `
@@ -1195,6 +1587,12 @@
       })
       .join('');
 
+    elListaLacunas.querySelector('.btn-carregar-todas-ufs')?.addEventListener('click', (ev) => {
+      ev.currentTarget.disabled = true;
+      ev.currentTarget.textContent = 'Carregando 27 UFs...';
+      carregarTodasUfsSobDemanda().then(() => renderLacunas());
+    });
+
     elListaLacunas.querySelectorAll('.btn-copiar').forEach((btn) => {
       btn.addEventListener('click', () => {
         const pre = document.getElementById(btn.dataset.target);
@@ -1217,7 +1615,7 @@
 
     elListaLacunas.querySelectorAll('.btn-ir-repasse').forEach((btn) => {
       btn.addEventListener('click', () => {
-        elSeletorRepasse.value = btn.dataset.repasse;
+        garantirOpcaoSeletorRepasse(btn.dataset.repasse);
         renderDetalheRepasse(btn.dataset.repasse);
         ativarAba('tab-detalhe');
       });
@@ -1391,11 +1789,11 @@
   const CENAS_VIDEO = [
     {
       badge: 'Cena 1 de 5 · Abertura',
-      titulo: 'Radar Consultivo de Emendas (Brasil Economia)',
+      titulo: `Radar Consultivo de Emendas (${ufs.length} UFs do Brasil)`,
       chips: [
-        { k: '93 Parlamentares', v: 'Bancada federal completa de SP' },
-        { k: '106 Municípios', v: 'R$ 352,86 mi rastreados em SP' },
-        { k: '100% Fontes Oficiais', v: 'Câmara, Senado, Transferegov, TCE-SP e RFB' },
+        { k: `${DATA.resumo.total_parlamentares} Parlamentares`, v: `57ª Legislatura + ${ufs.length} Bancadas RP7` },
+        { k: `${DATA.resumo.total_municipios} Municípios`, v: `${fmtCompacto(DATA.resumo.total_alocado)} rastreados em ${ufs.length} UFs` },
+        { k: '100% Fontes Oficiais', v: 'Câmara, Senado, Transferegov, CGU, PNCP, TCEs e RFB' },
       ],
       fala: 'Olá! Bem-vinda e bem-vindo ao Radar Consultivo de Emendas. Aqui você acompanha o caminho do dinheiro público com fontes oficiais, sem acusações e sem mistério.',
       srtTempo: '00:00:00,000 --> 00:00:18,000',
@@ -1571,7 +1969,15 @@
   renderCenaVideo(0);
 
   // Exportações (Modo Auditoria)
-  btnExportarJson.addEventListener('click', () => {
+  btnExportarJson.addEventListener('click', async () => {
+    const labelOrig = btnExportarJson.textContent;
+    if (modoChunksUf && ufsCarregadas.size < ufs.length) {
+      btnExportarJson.disabled = true;
+      btnExportarJson.textContent = 'Montando JSON (27 UFs)...';
+      await carregarTodasUfsSobDemanda();
+      btnExportarJson.disabled = false;
+      btnExportarJson.textContent = labelOrig;
+    }
     const blob = new Blob([JSON.stringify(DATA, null, 2)], { type: 'application/json;charset=utf-8' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
@@ -1613,6 +2019,14 @@
 
   function atualizarTudo() {
     paginaAtual = 1;
+    const ufAtual = elFiltroUf.value;
+    if (modoChunksUf && ufAtual && !ufsCarregadas.has(ufAtual)) {
+      carregarUfSobDemanda(ufAtual).then(() => {
+        renderTabelaEmendas();
+        renderLacunas();
+        if (elSeletorRepasse.value) renderDetalheRepasse(elSeletorRepasse.value);
+      });
+    }
     renderBarraEstados();
     renderTabelaEmendas();
     renderBancada();
