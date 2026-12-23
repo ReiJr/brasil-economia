@@ -56,10 +56,10 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Instalar Pillow e verificar FFmpeg (Reels 1080x1920)
+      - name: Instalar Pillow e imageio-ffmpeg (Reels 1080x1920)
         run: |
-          python -m pip install --quiet pillow
-          ffmpeg -version | head -n 1
+          python -m pip install --quiet pillow imageio-ffmpeg
+          python -c "import imageio_ffmpeg; print('FFmpeg pronto:', imageio_ffmpeg.get_ffmpeg_exe())"
 
       - name: (Opcional/Agendado) Coletar Dia Legislativo Federal ao vivo
         if: github.event_name == 'workflow_dispatch' && inputs.coletar_congresso_ao_vivo == 'true'
