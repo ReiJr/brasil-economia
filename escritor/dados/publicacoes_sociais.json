@@ -1,11 +1,31 @@
 {
   "meta": {
-    "atualizado_em_utc": "2026-12-22T20:03:41.407Z",
+    "atualizado_em_utc": "2026-12-23T05:33:15.320Z",
     "versao_schema": "1.0.0",
     "descricao": "Registro auditável e idempotente de publicações do MBC no Facebook e Instagram.",
-    "total_publicacoes": 2
+    "total_publicacoes": 3
   },
   "publicacoes": [
+    {
+      "artigo_id": "artigo_2026-12-23_congresso_pl_plp_pec",
+      "data_artigo": "2026-12-23",
+      "trilha": "congresso",
+      "titulo": "Congresso, Orçamento e Emendas: como as decisões impactam sua cidade e a economia",
+      "url_artigo": "https://brasilconhece.com.br/artigos/artigo_2026-12-23_congresso_pl_plp_pec.html",
+      "slides_urls": [
+        "https://brasilconhece.com.br/artigos/cards/artigo_2026-12-23_congresso_pl_plp_pec/slide_01.jpg",
+        "https://brasilconhece.com.br/artigos/cards/artigo_2026-12-23_congresso_pl_plp_pec/slide_02.jpg",
+        "https://brasilconhece.com.br/artigos/cards/artigo_2026-12-23_congresso_pl_plp_pec/slide_03.jpg",
+        "https://brasilconhece.com.br/artigos/cards/artigo_2026-12-23_congresso_pl_plp_pec/slide_04.jpg"
+      ],
+      "reel_url": "https://mbcbrprodvmuizfuh.blob.core.windows.net/reels/artigo_2026-12-23_congresso_pl_plp_pec.mp4",
+      "fb_post_id": "1471680422700189_122102658399590541",
+      "ig_media_id": "18105133361421384",
+      "fb_video_id": "1890963335425729",
+      "ig_reel_id": "17906418528655276",
+      "ig_username": "brasilconhece",
+      "publicado_em_utc": "2026-12-23T05:33:15.320Z"
+    },
     {
       "artigo_id": "artigo_2026-12-21_economia_bc_juros",
       "data_artigo": "2026-12-21",
