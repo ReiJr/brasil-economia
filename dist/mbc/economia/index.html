@@ -9,113 +9,266 @@
   <link rel="manifest" href="../manifest.webmanifest" />
 </head>
 <body data-mode="cidadao">
-  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
-
-  <div class="app-shell">
-    <!-- ====================================================================
-         SIDEBAR LATERAL FIXA (DESKTOP) / MENU GAVETA (MOBILE)
-         ==================================================================== -->
-    <aside class="sidebar" id="sidebar" aria-label="Navegação principal">
-      <div class="sidebar-brand">
-        <div class="brand-mark" aria-hidden="true">BE</div>
+  <header class="hero">
+    <div class="container">
+      <div class="hero-top">
         <div>
-          <h1 class="brand-title">Brasil Economia</h1>
-          <p class="brand-sub">Dados (1989–2026*) &amp; Simulador (2027–2036)</p>
+          <div class="hero-eyebrow">
+            <span class="hero-dot" aria-hidden="true"></span>
+            <span>Pilar 1 · Economia Brasileira (1989–2026*) · Dados Abertos Oficiais</span>
+          </div>
+          <h1>Economia Brasileira em português claro</h1>
+          <p class="hero-lead">
+            Entenda os <strong>5 nós estruturais</strong> do Brasil em séries oficiais do <strong>BCB</strong>, <strong>IBGE</strong> e <strong>Tesouro Nacional</strong>, teste o <strong>Simulador 2027–2036</strong> e compare sempre as duas escolas econômicas — sem viés partidário.
+          </p>
         </div>
-        <button type="button" class="sidebar-close" id="btn-sidebar-close" aria-label="Fechar menu">&times;</button>
-      </div>
 
-      <div class="sidebar-mode-box">
-        <span class="sidebar-section-lbl">Nível de Leitura</span>
         <div class="mode-switch" id="mode-toggle" role="group" aria-label="Modo de leitura">
-          <button type="button" class="mode-btn active" data-mode="cidadao">
-            Visão Cidadã<small>Direto ao Ponto</small>
-          </button>
-          <button type="button" class="mode-btn" data-mode="aprofundado">
-            Modo Técnico<small>Dados &amp; Modelos</small>
-          </button>
+          <button type="button" class="mode-btn active" data-mode="cidadao">Visão Cidadã</button>
+          <button type="button" class="mode-btn" data-mode="aprofundado">Modo Técnico</button>
         </div>
       </div>
 
-      <nav class="sidebar-nav" role="tablist" aria-label="Seções do Simulador">
-        <span class="sidebar-section-lbl">Explorar por Tema</span>
-
-        <button type="button" class="tab-btn active" role="tab" data-tab="tab-brasil" aria-selected="true">
-          <span class="tab-num">1</span>
-          <span>O Brasil em Números (1989–2026)</span>
-        </button>
-
-        <button type="button" class="tab-btn" role="tab" data-tab="tab-simulador" aria-selected="false">
-          <span class="tab-num">2</span>
-          <span>Simulador Interativo (2027–2036)</span>
-        </button>
-
-        <button type="button" class="tab-btn" role="tab" data-tab="tab-juros" aria-selected="false">
-          <span class="tab-num">3</span>
-          <span>Superávit/Déficit vs. Juros</span>
-        </button>
-
-        <button type="button" class="tab-btn" role="tab" data-tab="tab-estudo06" aria-selected="false">
-          <span class="tab-num">4</span>
-          <span>Produtividade, Poupança &amp; SM</span>
-        </button>
-
-        <button type="button" class="tab-btn" role="tab" data-tab="tab-bc" aria-selected="false">
-          <span class="tab-num">5</span>
-          <span>Banco Central (1989–2026)</span>
-          <span class="tab-pill-new">Novo</span>
-        </button>
-
-        <button type="button" class="tab-btn" role="tab" data-tab="tab-mundo" aria-selected="false">
-          <span class="tab-num">6</span>
-          <span>Brasil vs. Mundo &amp; Pós-Austeridade</span>
-        </button>
-
-        <button type="button" class="tab-btn" role="tab" data-tab="tab-tetos" aria-selected="false">
-          <span class="tab-num">7</span>
-          <span>A Década dos Tetos (2016–2026)</span>
-        </button>
-
-        <button type="button" class="tab-btn" role="tab" data-tab="tab-glossario" aria-selected="false">
-          <span class="tab-num">8</span>
-          <span>Glossário Econômico (46 termos)</span>
-        </button>
-
-        <button type="button" class="tab-btn" role="tab" data-tab="tab-fontes" aria-selected="false">
-          <span class="tab-num">9</span>
-          <span>Metodologia, Fontes e Limitações</span>
-        </button>
-      </nav>
-
-      <div class="sidebar-footer">
-        <div class="sidebar-quick-links">
-          <button type="button" class="btn" id="btn-sb-dados" data-jump-tab="tab-fontes">Baixar Dados</button>
-          <button type="button" class="btn" id="btn-sb-topo">Topo ↑</button>
+      <div class="kpi-strip">
+        <div class="kpi-box">
+          <strong>+1,31% a.a.</strong>
+          <span class="kpi-box-lbl">PIB per capita (1990–2024)</span>
+          <span>PTF recuou para 76,0 (1990=100)</span>
         </div>
-        <p class="sidebar-note">
-          100% offline e aberto · Fontes: IBGE, BCB, Tesouro RTN, BIS, FMI, Banco Mundial e PWT 11.0.
-        </p>
+        <div class="kpi-box">
+          <strong>9,18%</strong>
+          <span class="kpi-box-lbl">Juro real oficial (out/2026*)</span>
+          <span>Taxa básica acima da inflação (BCB)</span>
+        </div>
+        <div class="kpi-box">
+          <strong>83,7% PIB</strong>
+          <span class="kpi-box-lbl">Dívida Bruta — DBGG</span>
+          <span>Juros nominais de 8,99% do PIB</span>
+        </div>
+        <div class="kpi-box">
+          <strong>0,55% PIB</strong>
+          <span class="kpi-box-lbl">Investimento Federal (GND 4)</span>
+          <span>Obras vs. 16,68% FBKF total</span>
+        </div>
+        <div class="kpi-box">
+          <strong>5,1%</strong>
+          <span class="kpi-box-lbl">Desocupação (2026*)</span>
+          <span>Menor da série · Conta própria 25,2%</span>
+        </div>
+        <div class="kpi-box">
+          <strong>7 Estudos</strong>
+          <span class="kpi-box-lbl">Simulador 2036 &amp; Glossário</span>
+          <span>6 cenários + 46 termos sem economês</span>
+        </div>
       </div>
-    </aside>
+    </div>
+  </header>
 
-    <!-- ====================================================================
-         ÁREA DE CONTEÚDO PRINCIPAL
-         ==================================================================== -->
-    <div class="content-area">
-      <!-- Barra Mobile -->
-      <header class="mobile-topbar">
-        <button type="button" class="menu-toggle-btn" id="btn-sidebar-open" aria-label="Abrir menu">
-          &#9776; Menu (9 Abas)
+  <div class="protocol-banner" role="note">
+    <div class="container protocol-inner">
+      <div class="protocol-text">
+        <strong>Protocolo Econômico MBC:</strong> ferramenta estritamente educativa, apartidária e 100% offline. Todo tema apresenta simetria técnica entre visões <strong>Ortodoxa / Novo-Keynesiana</strong> e <strong>Heterodoxa / Pós-Keynesiana</strong> com fontes IBGE, BCB, Tesouro RTN, BIS, FMI e PWT 11.0.
+      </div>
+      <div class="protocol-actions">
+        <button type="button" class="btn btn-sm" id="btn-sb-dados" data-jump-tab="tab-fontes">Baixar Dados (CSV/JSON)</button>
+        <button type="button" class="btn btn-sm" data-jump-tab="tab-glossario">Glossário (46 termos)</button>
+        <button type="button" class="btn btn-sm" id="btn-sb-topo">Topo ↑</button>
+      </div>
+    </div>
+  </div>
+
+  <nav class="tabs-bar" role="tablist" aria-label="Seções de Economia Brasileira">
+    <div class="container tabs-inner">
+      <button type="button" class="tab-btn active" role="tab" data-tab="tab-inicio" aria-selected="true">Resumo dos Temas</button>
+      <button type="button" class="tab-btn" role="tab" data-tab="tab-brasil" aria-selected="false">Brasil em Números</button>
+      <button type="button" class="tab-btn" role="tab" data-tab="tab-simulador" aria-selected="false">Simulador 2027–2036</button>
+      <button type="button" class="tab-btn" role="tab" data-tab="tab-juros" aria-selected="false">Fiscal vs. Juros</button>
+      <button type="button" class="tab-btn" role="tab" data-tab="tab-estudo06" aria-selected="false">Produtividade &amp; SM</button>
+      <button type="button" class="tab-btn" role="tab" data-tab="tab-bc" aria-selected="false">Banco Central <span class="tab-pill-new">Novo</span></button>
+      <button type="button" class="tab-btn" role="tab" data-tab="tab-mundo" aria-selected="false">Brasil vs. Mundo</button>
+      <button type="button" class="tab-btn" role="tab" data-tab="tab-tetos" aria-selected="false">Década dos Tetos</button>
+      <button type="button" class="tab-btn" role="tab" data-tab="tab-glossario" aria-selected="false">Glossário (46)</button>
+      <button type="button" class="tab-btn" role="tab" data-tab="tab-fontes" aria-selected="false">Fontes &amp; Dados</button>
+    </div>
+  </nav>
+
+  <main class="main-wrap" id="conteudo-principal">
+    <!-- ================================================================
+         ABA 0 — PÁGINA INICIAL: RESUMO DOS TEMAS DA ECONOMIA
+         ================================================================ -->
+    <section id="tab-inicio" class="tab-panel active" role="tabpanel">
+      <div class="eco-intro-banner">
+        <div>
+          <span class="eco-kicker-pill">Panorama Guiado · Escolha por onde começar</span>
+          <h2>Entenda a Economia Brasileira em 1 minuto — e mergulhe no tema que faz diferença para você</h2>
+          <p>
+            Reunimos quase 4 décadas de dados oficiais (1989–2026*) em estudos claros e interativos. Leia o resumo executivo abaixo e clique em qualquer tema para abrir os gráficos completos, o simulador até 2036 ou o glossário sem economês.
+          </p>
+        </div>
+        <div class="eco-intro-actions">
+          <button type="button" class="btn btn-primary" data-jump-tab="tab-simulador">Testar Simulador 2027–2036 →</button>
+          <button type="button" class="btn" data-jump-tab="tab-bc">Abrir Banco Central (Novo)</button>
+        </div>
+      </div>
+
+      <div class="eco-overview-grid">
+        <div class="eco-panel-card">
+          <h3>O contraste dos números oficiais hoje (2026*)</h3>
+          <p class="eco-panel-sub">Clique em qualquer indicador para ir direto ao estudo aprofundado correspondente.</p>
+          <div class="eco-mini-bars">
+            <button type="button" class="eco-bar-row" data-jump-tab="tab-juros">
+              <span class="eco-bar-lbl">Juros da Dívida (12m)</span>
+              <span class="eco-bar-track"><span class="eco-bar-fill is-coral" style="width:90%"></span></span>
+              <span class="eco-bar-val">8,99% PIB</span>
+            </button>
+            <button type="button" class="eco-bar-row" data-jump-tab="tab-brasil">
+              <span class="eco-bar-lbl">Obras Federais (GND 4)</span>
+              <span class="eco-bar-track"><span class="eco-bar-fill is-teal" style="width:7%"></span></span>
+              <span class="eco-bar-val">0,55% PIB</span>
+            </button>
+            <button type="button" class="eco-bar-row" data-jump-tab="tab-bc">
+              <span class="eco-bar-lbl">Juro Real Oficial</span>
+              <span class="eco-bar-track"><span class="eco-bar-fill is-amber" style="width:92%"></span></span>
+              <span class="eco-bar-val">9,18% a.a.</span>
+            </button>
+            <button type="button" class="eco-bar-row" data-jump-tab="tab-estudo06">
+              <span class="eco-bar-lbl">Investimento (FBKF)</span>
+              <span class="eco-bar-track"><span class="eco-bar-fill is-emerald" style="width:66%"></span></span>
+              <span class="eco-bar-val">16,68% PIB</span>
+            </button>
+            <button type="button" class="eco-bar-row" data-jump-tab="tab-brasil">
+              <span class="eco-bar-lbl">Desocupação (PNAD)</span>
+              <span class="eco-bar-track"><span class="eco-bar-fill is-indigo" style="width:34%"></span></span>
+              <span class="eco-bar-val">5,1%</span>
+            </button>
+          </div>
+          <p class="eco-panel-foot">Fontes: BCB SGS, Tesouro RTN e IBGE PNAD (série 2026* preliminar acumulada em 12 meses).</p>
+        </div>
+
+        <div class="eco-panel-card">
+          <h3>Os 2 lados do debate econômico (sem torcida)</h3>
+          <p class="eco-panel-sub">No MBC você vê o melhor argumento de cada escola econômica antes de tirar sua conclusão.</p>
+          <div class="eco-lenses-pair">
+            <div class="eco-lens-box is-ort">
+              <strong>Lente Ortodoxa / Novo-Keynesiana</strong>
+              <p>Defende que âncora fiscal crível, controle de gastos obrigatórios e Banco Central firme são a base para derrubar juros longos, atrair investimento privado e controlar a inflação.</p>
+            </div>
+            <div class="eco-lens-box is-het">
+              <strong>Lente Heterodoxa / Pós-Keynesiana</strong>
+              <p>Aponta que juros reais acima de 9% retroalimentam a própria dívida (8,99% PIB) e sufocam obras públicas (GND 4), indústria e crédito produtivo — exigindo coordenação entre fiscal e monetário.</p>
+            </div>
+          </div>
+          <div style="margin-top:auto;padding-top:10px;display:flex;gap:8px;flex-wrap:wrap">
+            <button type="button" class="btn btn-primary btn-sm" data-jump-tab="tab-simulador">Fazer Teste de Perfil (30s) →</button>
+            <button type="button" class="btn btn-sm" data-jump-tab="tab-glossario">Tirar dúvidas no Glossário</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="eco-topics-head">
+        <div>
+          <h3>Explore os Temas da Economia (Resumo Rápido)</h3>
+          <p>Cada cartão resume um estudo ou ferramenta oficial do módulo Economia. Clique para abrir em tela cheia.</p>
+        </div>
+      </div>
+
+      <div class="eco-topics-grid">
+        <button type="button" class="eco-topic-card" data-jump-tab="tab-brasil">
+          <div class="eco-topic-top">
+            <span class="eco-topic-tag">Diagnóstico · 1989–2026*</span>
+            <span class="eco-topic-kpi">+1,31% PIB/pc</span>
+          </div>
+          <h4>1. O Brasil em Números: Os 5 Nós</h4>
+          <p>Por que o país cresce devagar há 35 anos mesmo com desemprego baixo? Veja 4 gráficos essenciais de PIB, indústria, juros, dívida e trabalho.</p>
+          <span class="eco-topic-cta">Abrir diagnóstico e gráficos →</span>
         </button>
-        <strong style="font-family:var(--font-serif);font-size:1rem">Brasil Economia</strong>
-        <button type="button" class="btn btn-sm" data-jump-tab="tab-glossario">Glossário</button>
-      </header>
 
-      <main class="main-wrap">
-        <!-- ================================================================
-             ABA 1 — O BRASIL EM NÚMEROS (1989–2026)
-             ================================================================ -->
-        <section id="tab-brasil" class="tab-panel active" role="tabpanel">
+        <button type="button" class="eco-topic-card is-highlight" data-jump-tab="tab-simulador">
+          <div class="eco-topic-top">
+            <span class="eco-topic-tag">Interativo · 2027–2036</span>
+            <span class="eco-topic-kpi">6 cenários</span>
+          </div>
+          <h4>2. Simulador Macroeconômico &amp; Perfil 30s</h4>
+          <p>Descubra sua visão econômica em 30 segundos, ajuste juros, meta fiscal e obras públicas e compare as duas escolas lado a lado até 2036.</p>
+          <span class="eco-topic-cta">Simular cenários até 2036 →</span>
+        </button>
+
+        <button type="button" class="eco-topic-card is-new" data-jump-tab="tab-bc">
+          <div class="eco-topic-top">
+            <span class="eco-topic-tag">Estudo 07 · Novo</span>
+            <span class="eco-topic-kpi">8 gestões BC</span>
+          </div>
+          <h4>3. Banco Central (1989–2026)</h4>
+          <p>Do fim da hiperinflação à autonomia: scorecard das 8 fases do BC, Regra de Taylor estimada e simulação de 4 modelos monetários até 2036.</p>
+          <span class="eco-topic-cta">Explorar Estudo do BC →</span>
+        </button>
+
+        <button type="button" class="eco-topic-card" data-jump-tab="tab-juros">
+          <div class="eco-topic-top">
+            <span class="eco-topic-tag">Estudo 05 · 16 Países</span>
+            <span class="eco-topic-kpi">9,18% juro real</span>
+          </div>
+          <h4>4. Superávit/Déficit vs. Juros</h4>
+          <p>Por que os juros no Brasil continuam entre os maiores do mundo mesmo quando o resultado primário melhora? Causalidade e comparação global.</p>
+          <span class="eco-topic-cta">Ver Juros vs. Fiscal →</span>
+        </button>
+
+        <button type="button" class="eco-topic-card" data-jump-tab="tab-estudo06">
+          <div class="eco-topic-top">
+            <span class="eco-topic-tag">Estudo 06 · 11 Países</span>
+            <span class="eco-topic-kpi">PTF 76,0</span>
+          </div>
+          <h4>5. Produtividade, Poupança &amp; Salário Mínimo</h4>
+          <p>Como a eficiência da economia limita a renda, de onde vem a poupança nacional e o impacto fiscal/social de 5 regras de salário mínimo até 2036.</p>
+          <span class="eco-topic-cta">Abrir Produtividade &amp; SM →</span>
+        </button>
+
+        <button type="button" class="eco-topic-card" data-jump-tab="tab-mundo">
+          <div class="eco-topic-top">
+            <span class="eco-topic-tag">Estudo 03 · 1985–2025</span>
+            <span class="eco-topic-kpi">14 episódios</span>
+          </div>
+          <h4>6. Brasil vs. Mundo &amp; Pós-Austeridade</h4>
+          <p>O que aconteceu em 14 grandes ajustes fiscais pelo mundo (Suécia, Canadá, Grécia, Irlanda, Brasil): quando destravou e quando derrubou o PIB.</p>
+          <span class="eco-topic-cta">Comparar 14 países →</span>
+        </button>
+
+        <button type="button" class="eco-topic-card" data-jump-tab="tab-tetos">
+          <div class="eco-topic-top">
+            <span class="eco-topic-tag">Estudo 04 · 2016–2026</span>
+            <span class="eco-topic-kpi">EC 95 · LC 200</span>
+          </div>
+          <h4>7. A Década dos Tetos Fiscais</h4>
+          <p>Comparação empírica entre Teto de Gastos (EC 95), PEC da Transição, Arcabouço Fiscal (LC 200) e os riscos de asfixia da EC 143/2026.</p>
+          <span class="eco-topic-cta">Ver Década dos Tetos →</span>
+        </button>
+
+        <button type="button" class="eco-topic-card" data-jump-tab="tab-glossario">
+          <div class="eco-topic-top">
+            <span class="eco-topic-tag">Educação Econômica</span>
+            <span class="eco-topic-kpi">46 termos</span>
+          </div>
+          <h4>8. Glossário sem Economês</h4>
+          <p>Selic, IPCA, DBGG, Spread, PTF, Regra de Taylor, FBKF e GND 4 traduzidos em português claro com exemplos do cotidiano brasileiro.</p>
+          <span class="eco-topic-cta">Consultar Glossário →</span>
+        </button>
+
+        <button type="button" class="eco-topic-card" data-jump-tab="tab-fontes">
+          <div class="eco-topic-top">
+            <span class="eco-topic-tag">Dados Abertos · CSV/JSON</span>
+            <span class="eco-topic-kpi">100% auditável</span>
+          </div>
+          <h4>9. Metodologia, Fontes &amp; Downloads</h4>
+          <p>Baixe todas as séries auditadas em CSV e JSON, confira cada código de série oficial (BCB/IBGE/RTN/FMI) e leia as limitações transparentes.</p>
+          <span class="eco-topic-cta">Acessar Fontes e CSVs →</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         ABA 1 — O BRASIL EM NÚMEROS (1989–2026)
+         ================================================================ -->
+    <section id="tab-brasil" class="tab-panel" role="tabpanel">
           <div class="hero-banner">
             <div>
               <h2>1. O Brasil em Números (1989–2026): Os 5 Nós da Economia</h2>
@@ -1616,11 +1769,11 @@
         </section>
       </main>
 
-      <footer class="site-footer">
-        <strong>Projeto Brasil Economia</strong> · Simulador estático aberto, 100% offline e sem rastreadores · Dados oficiais IBGE, BCB, Tesouro Nacional, BIS, FMI, Banco Mundial e PWT 11.0.
-      </footer>
+  <footer class="site-footer">
+    <div class="container">
+      <strong>Movimento Brasil Conhece (MBC) · Economia Brasileira</strong> · Simulador estático aberto, 100% offline e sem rastreadores · Dados oficiais IBGE, BCB, Tesouro Nacional, BIS, FMI, Banco Mundial e PWT 11.0.
     </div>
-  </div>
+  </footer>
 
   <!-- Tooltip flutuante global para todos os gráficos SVG -->
   <div id="chart-tooltip" class="chart-tooltip" aria-hidden="true"></div>

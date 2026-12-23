@@ -3579,17 +3579,8 @@
     document.getElementById("btn-dl-episodios").addEventListener("click", () => document.getElementById("btn-csv-a3").click());
     document.getElementById("btn-dl-tetos").addEventListener("click", () => document.getElementById("btn-csv-a4").click());
 
-    const sidebar = document.getElementById("sidebar");
-    const backdrop = document.getElementById("sidebar-backdrop");
-    function openDrawer() { sidebar.classList.add("open"); backdrop.classList.add("visible"); }
-    function closeDrawer() { sidebar.classList.remove("open"); backdrop.classList.remove("visible"); }
-
-    document.getElementById("btn-sidebar-open").addEventListener("click", openDrawer);
-    document.getElementById("btn-sidebar-close").addEventListener("click", closeDrawer);
-    backdrop.addEventListener("click", closeDrawer);
     document.getElementById("btn-sb-topo").addEventListener("click", () => {
       window.scrollTo({ top: 0, behavior: "smooth" });
-      closeDrawer();
     });
 
     // Toggle Visão Cidadã <-> Modo Técnico
@@ -3616,17 +3607,16 @@
     });
 
     function switchTab(tabId) {
-      document.querySelectorAll(".sidebar-nav .tab-btn").forEach((b) => {
+      document.querySelectorAll(".tabs-bar .tab-btn").forEach((b) => {
         const on = b.dataset.tab === tabId;
         b.classList.toggle("active", on);
         b.setAttribute("aria-selected", on ? "true" : "false");
       });
       document.querySelectorAll(".tab-panel").forEach((p) => p.classList.toggle("active", p.id === tabId));
-      closeDrawer();
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
-    document.querySelectorAll(".sidebar-nav .tab-btn").forEach((btn) => btn.addEventListener("click", () => switchTab(btn.dataset.tab)));
+    document.querySelectorAll(".tabs-bar .tab-btn").forEach((btn) => btn.addEventListener("click", () => switchTab(btn.dataset.tab)));
     document.querySelectorAll("[data-jump-tab]").forEach((btn) => btn.addEventListener("click", () => switchTab(btn.dataset.jumpTab)));
 
     // Botões inline (?) que saltam direto para o termo filtrado no Glossário!

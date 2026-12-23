@@ -49,10 +49,10 @@ const jsIds = new Set([...appCode.matchAll(/getElementById\(\s*["']([^"']+)["']\
 const missingIds = [...jsIds].filter((id) => !htmlIds.has(id));
 assert(missingIds.length === 0, `Todos os IDs DOM de app.js existem em index.html (${jsIds.size} verificados; faltando: ${missingIds.join(", ") || "nenhum"})`);
 
-// 5. Checar abas da sidebar vinculadas aos painéis
+// 5. Checar abas da navegação vinculadas aos painéis
 const tabButtons = [...html.matchAll(/data-tab="([^"]+)"/g)].map((m) => m[1]);
 const missingTabs = tabButtons.filter((t) => !htmlIds.has(t));
-assert(tabButtons.length === 9 && missingTabs.length === 0, `Todas as ${tabButtons.length} abas da sidebar possuem painel correspondente`);
+assert(tabButtons.length === 10 && missingTabs.length === 0, `Todas as ${tabButtons.length} abas de Economia possuem painel correspondente`);
 
 // 6. Checar contagem de termos do Glossário (46 termos)
 const glossCount = (appCode.match(/termo:\s*"/g) || []).length;

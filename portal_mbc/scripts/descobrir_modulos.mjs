@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const ABAS_UTILITARIAS_ECONOMIA = new Set(['tab-glossario', 'tab-fontes']);
+const ABAS_UTILITARIAS_ECONOMIA = new Set(['tab-inicio', 'tab-glossario', 'tab-fontes']);
 
 const METADADOS_CURADOS_ECONOMIA = {
   'tab-brasil': {

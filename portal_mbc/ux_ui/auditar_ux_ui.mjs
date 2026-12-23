@@ -121,7 +121,7 @@ export function auditarPortalUxUi() {
     throw new Error('Diretório dist/mbc não encontrado. Execute primeiro: node portal_mbc/scripts/build_portal.mjs');
   }
 
-  const paginasCore = ['index.html', 'artigos/index.html', 'boletins/index.html', 'sobre/index.html'];
+  const paginasCore = ['index.html', 'artigos/index.html', 'boletins/index.html', 'quem-somos/index.html', 'sobre/index.html'];
   const relatoriosPaginas = paginasCore.map((rel) => {
     const html = fs.readFileSync(path.join(DIST, rel), 'utf8');
     return auditarPaginaHtml(rel, html);

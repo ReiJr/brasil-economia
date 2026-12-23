@@ -31,8 +31,9 @@
       { id: 'emendas', label: 'Emendas', desc: 'Radar por cidade e LAI', href: urlPara('emendas/index.html') },
       { id: 'congresso', label: 'Congresso', desc: 'Pauta e votos nominais', href: urlPara('congresso/index.html') },
       ...extras,
-      { id: 'artigos', label: 'Artigos', desc: 'Leitura cidadã diária', href: urlPara('artigos/index.html') },
+      { id: 'artigos', label: 'Artigos', desc: 'Leitura cidadã (Seg/Qua/Sex)', href: urlPara('artigos/index.html') },
       { id: 'boletins', label: 'Boletins', desc: 'Os 3 pilares conectados', href: urlPara('boletins/index.html') },
+      { id: 'quem-somos', label: 'Quem Somos', desc: 'Missão, princípios e contato', href: urlPara('quem-somos/index.html') },
       { id: 'sobre', label: 'Protocolo & API', desc: 'Fontes, LGPD e MCP', href: urlPara('sobre/index.html') },
     ];
 

@@ -1,8 +1,8 @@
 {
-  "gerado_em_utc": "2026-12-23T12:00:20.957Z",
+  "gerado_em_utc": "2026-12-23T12:23:15.061Z",
   "score_ux_ui": 100,
-  "total_checks": 46,
-  "checks_aprovados": 46,
+  "total_checks": 55,
+  "checks_aprovados": 55,
   "total_achados": 0,
   "canais_oficiais": {
     "instagram": "https://www.instagram.com/brasilconhece/",
@@ -222,6 +222,66 @@
           "ok": true,
           "categoria": "Segurança & Confiança",
           "detalhe": "2/2 links externos usam rel=\"noopener noreferrer\""
+        },
+        {
+          "id": "zero_cdns_trackers",
+          "ok": true,
+          "categoria": "Privacidade & Performance",
+          "detalhe": "Zero CDNs externos e zero pixels/rastreadores"
+        }
+      ],
+      "achados": []
+    },
+    {
+      "pagina": "quem-somos/index.html",
+      "checks": [
+        {
+          "id": "lang_pt_br",
+          "ok": true,
+          "categoria": "WCAG 3.1.1",
+          "detalhe": "Atributo lang=\"pt-BR\" declarado"
+        },
+        {
+          "id": "viewport_meta",
+          "ok": true,
+          "categoria": "Mobile-First",
+          "detalhe": "Meta viewport responsiva presente"
+        },
+        {
+          "id": "meta_description",
+          "ok": true,
+          "categoria": "SEO & Descoberta",
+          "detalhe": "Meta description informativa presente"
+        },
+        {
+          "id": "h1_unico",
+          "ok": true,
+          "categoria": "WCAG 1.3.1",
+          "detalhe": "Exatamente 1 <h1> na página (encontrado: 1)"
+        },
+        {
+          "id": "landmark_main_id",
+          "ok": true,
+          "categoria": "WCAG 2.4.1",
+          "detalhe": "Landmark <main id=\"conteudo-principal\"> presente para skip-link"
+        },
+        {
+          "id": "landmark_footer",
+          "ok": true,
+          "categoria": "WCAG 1.3.1",
+          "detalhe": "Landmark <footer> presente"
+        },
+        {
+          "id": "search_aria_label",
+          "ok": true,
+          "categoria": "WCAG 4.1.2",
+          "detalhe": "Nenhum campo de busca sem rótulo"
+        },
+        {
+          "id": "links_externos_seguros",
+          "ok": true,
+          "categoria": "Segurança & Confiança",
+          "detalhe": "6/6 links externos usam rel=\"noopener noreferrer\""
         },
         {
           "id": "zero_cdns_trackers",
