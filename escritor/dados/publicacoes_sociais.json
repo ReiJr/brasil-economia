@@ -1,11 +1,31 @@
 {
   "meta": {
-    "atualizado_em_utc": "2026-12-23T11:06:26.664Z",
+    "atualizado_em_utc": "2026-12-25T11:05:55.613Z",
     "versao_schema": "1.0.0",
     "descricao": "Registro auditável e idempotente de publicações do MBC no Facebook e Instagram.",
-    "total_publicacoes": 4
+    "total_publicacoes": 5
   },
   "publicacoes": [
+    {
+      "artigo_id": "artigo_2026-12-25_economia_equipe_lula_iv",
+      "data_artigo": "2026-12-25",
+      "trilha": "economia",
+      "titulo": "Equipe do Trabuco em 2027: o que muda na sua vida se vencer a visão liberal ou a desenvolvimentista?",
+      "url_artigo": "https://brasilconhece.com.br/artigos/artigo_2026-12-25_economia_equipe_lula_iv.html",
+      "slides_urls": [
+        "https://brasilconhece.com.br/artigos/cards/artigo_2026-12-25_economia_equipe_lula_iv/slide_01.jpg",
+        "https://brasilconhece.com.br/artigos/cards/artigo_2026-12-25_economia_equipe_lula_iv/slide_02.jpg",
+        "https://brasilconhece.com.br/artigos/cards/artigo_2026-12-25_economia_equipe_lula_iv/slide_03.jpg",
+        "https://brasilconhece.com.br/artigos/cards/artigo_2026-12-25_economia_equipe_lula_iv/slide_04.jpg"
+      ],
+      "reel_url": "https://mbcbrprodvmuizfuh.blob.core.windows.net/reels/artigo_2026-12-25_economia_equipe_lula_iv.mp4",
+      "fb_post_id": "1471680422700189_122105010915590541",
+      "ig_media_id": "18115121389914946",
+      "fb_video_id": "2235246600362351",
+      "ig_reel_id": "17966040237080983",
+      "ig_username": "brasilconhece",
+      "publicado_em_utc": "2026-12-25T11:05:55.613Z"
+    },
     {
       "artigo_id": "artigo_2026-12-20_protecao_bolso_juros",
       "data_artigo": "2026-12-20",
