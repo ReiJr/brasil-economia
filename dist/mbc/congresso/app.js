@@ -503,6 +503,19 @@
                 : ''
             }
             <div class="badge-row" style="margin-top:10px">
+              ${
+                prop?.identificacao
+                  ? `<a class="btn" href="votacoes/${esc(
+                      String(prop.identificacao)
+                        .normalize('NFD')
+                        .replace(/[\u0300-\u036f]/g, '')
+                        .toLowerCase()
+                        .replace(/[^a-z0-9]+/g, '-')
+                        .replace(/^-+|-+$/g, '')
+                        .slice(0, 72)
+                    )}/index.html">Link direto (página) ↗</a>`
+                  : ''
+              }
               ${prop?.url_oficial ? `<a class="btn" href="${esc(prop.url_oficial)}" target="_blank" rel="noopener noreferrer">Ficha oficial ↗</a>` : ''}
               ${v.url_parecer_plenario ? `<a class="btn" href="${esc(v.url_parecer_plenario)}" target="_blank" rel="noopener noreferrer">Parecer / emenda ↗</a>` : ''}
               ${v.url_oficial ? `<a class="btn" href="${esc(v.url_oficial)}" target="_blank" rel="noopener noreferrer">Registro da votação ↗</a>` : ''}

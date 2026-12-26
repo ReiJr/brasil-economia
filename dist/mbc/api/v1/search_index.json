@@ -1,6 +1,6 @@
 {
-  "gerado_em_utc": "2026-12-26T05:34:02.257Z",
-  "total_itens": 1826,
+  "gerado_em_utc": "2026-12-26T05:57:48.874Z",
+  "total_itens": 1835,
   "itens": [
     {
       "id": "eco:estudo_01",
@@ -8,7 +8,7 @@
       "pilar": "economia",
       "titulo": "O Brasil em Números (1989–2026): Os 5 Nós da Economia",
       "subtitulo": "Diagnóstico macroeconômico oficial sobre PIB, produtividade, indústria, investimento, juros reais e dívida pública.",
-      "url": "economia/index.html?tab=tab-brasil",
+      "url": "economia/estudos/brasil-em-numeros-5-nos/index.html",
       "keywords": "o brasil em numeros (1989–2026): os 5 nos da economia diagnostico macroeconomico oficial sobre pib, produtividade, industria, investimento, juros reais e divida publica. economia simulador brasil"
     },
     {
@@ -17,7 +17,7 @@
       "pilar": "economia",
       "titulo": "Simulador Macroeconômico Interativo v6.1 (2027–2036) & Equipe Lula IV",
       "subtitulo": "Teste de Perfil (30s), Lente Econômica visível (Heterodoxa vs. Ortodoxa), 9 planos (incluindo Agenda Samuel Pessôa e Equipe Plural Lula IV), decomposição de 3 pilares e Monte Carlo.",
-      "url": "economia/index.html?tab=tab-simulador",
+      "url": "economia/estudos/simulador-2027-2036/index.html",
       "keywords": "simulador macroeconomico interativo v6.1 (2027–2036) & equipe lula iv teste de perfil (30s), lente economica visivel (heterodoxa vs. ortodoxa), 9 planos (incluindo agenda samuel pessoa e equipe plural lula iv), decomposicao de 3 pilares e monte carlo. economia simulador brasil"
     },
     {
@@ -26,7 +26,7 @@
       "pilar": "economia",
       "titulo": "Superávit/Déficit vs. Juros: Brasil e 16 Países",
       "subtitulo": "O que explica o excesso de juros no Brasil? Análise de causalidade, projeções locais e comparação internacional.",
-      "url": "economia/index.html?tab=tab-juros",
+      "url": "economia/estudos/superavit-deficit-vs-juros/index.html",
       "keywords": "superavit/deficit vs. juros: brasil e 16 paises o que explica o excesso de juros no brasil? analise de causalidade, projecoes locais e comparacao internacional. economia simulador brasil"
     },
     {
@@ -35,7 +35,7 @@
       "pilar": "economia",
       "titulo": "Produtividade, Poupança e Salário Mínimo",
       "subtitulo": "Growth Accounting em 11 países, decomposição da poupança brasileira e simulações de 5 regras de salário mínimo até 2036.",
-      "url": "economia/index.html?tab=tab-estudo06",
+      "url": "economia/estudos/produtividade-poupanca-salario-minimo/index.html",
       "keywords": "produtividade, poupanca e salario minimo growth accounting em 11 paises, decomposicao da poupanca brasileira e simulacoes de 5 regras de salario minimo ate 2036. economia simulador brasil"
     },
     {
@@ -44,7 +44,7 @@
       "pilar": "economia",
       "titulo": "Banco Central do Brasil (1989–2026): Metas, Regra de Taylor e Futuro",
       "subtitulo": "Scorecard das 8 gestões, Regra de Taylor estimada (2002–2026), anatomia de 5 episódios e simulação de 4 modelos de BC até 2036.",
-      "url": "economia/index.html?tab=tab-bc",
+      "url": "economia/estudos/banco-central-1989-2026/index.html",
       "keywords": "banco central do brasil (1989–2026): metas, regra de taylor e futuro scorecard das 8 gestoes, regra de taylor estimada (2002–2026), anatomia de 5 episodios e simulacao de 4 modelos de bc ate 2036. economia simulador brasil"
     },
     {
@@ -53,7 +53,7 @@
       "pilar": "economia",
       "titulo": "Brasil vs. Mundo & O Pós da Austeridade (14 Episódios)",
       "subtitulo": "Estudo de eventos em 14 ajustes fiscais internacionais (1985–2025): quando o ajuste funcionou e quando derrubou o crescimento.",
-      "url": "economia/index.html?tab=tab-mundo",
+      "url": "economia/estudos/brasil-vs-mundo-pos-austeridade/index.html",
       "keywords": "brasil vs. mundo & o pos da austeridade (14 episodios) estudo de eventos em 14 ajustes fiscais internacionais (1985–2025): quando o ajuste funcionou e quando derrubou o crescimento. economia simulador brasil"
     },
     {
@@ -62,8 +62,17 @@
       "pilar": "economia",
       "titulo": "A Década dos Tetos (2016–2026): EC 95, LC 200 e EC 143",
       "subtitulo": "Comparação empírica entre Teto de Gastos, PEC da Transição, Arcabouço Fiscal e riscos da EC 143/2026.",
-      "url": "economia/index.html?tab=tab-tetos",
+      "url": "economia/estudos/decada-dos-tetos-fiscais/index.html",
       "keywords": "a decada dos tetos (2016–2026): ec 95, lc 200 e ec 143 comparacao empirica entre teto de gastos, pec da transicao, arcabouco fiscal e riscos da ec 143/2026. economia simulador brasil"
+    },
+    {
+      "id": "eco:estudo_08_trabuco",
+      "tipo": "estudo",
+      "pilar": "economia",
+      "titulo": "Estudo 08 — Nova Equipe Econômica do Trabuco (2027–2036)",
+      "subtitulo": "Simulação dual (Liberal-Ortodoxa vs. Desenvolvimentista vs. Equipe Plural) com 1.000 sorteios Monte Carlo.",
+      "url": "economia/estudos/equipe-economica-trabuco-2027-2036/index.html",
+      "keywords": "estudo 08 equipe economica trabuco samuel pessoa felipe salto george santoro laura carvalho lula 4 liberal ortodoxa desenvolvimentista"
     },
     {
       "id": "bol:boletim_fiscal_congresso_economia",
@@ -692,7 +701,7 @@
       "pilar": "emendas",
       "titulo": "São Paulo (SP)",
       "subtitulo": "Região Sudeste · 329 emenda(s) · 120 município(s) · R$ 1.688.229.377",
-      "url": "emendas/index.html?uf=SP",
+      "url": "emendas/uf/sp/index.html",
       "keywords": "sp sao paulo estado sudeste emendas bancada"
     },
     {
@@ -701,7 +710,7 @@
       "pilar": "emendas",
       "titulo": "Amazonas (AM)",
       "subtitulo": "Região Norte · 55 emenda(s) · 23 município(s) · R$ 744.402.432",
-      "url": "emendas/index.html?uf=AM",
+      "url": "emendas/uf/am/index.html",
       "keywords": "am amazonas estado norte emendas bancada"
     },
     {
@@ -710,7 +719,7 @@
       "pilar": "emendas",
       "titulo": "Amapá (AP)",
       "subtitulo": "Região Norte · 60 emenda(s) · 13 município(s) · R$ 714.545.885",
-      "url": "emendas/index.html?uf=AP",
+      "url": "emendas/uf/ap/index.html",
       "keywords": "ap amapa estado norte emendas bancada"
     },
     {
@@ -719,7 +728,7 @@
       "pilar": "emendas",
       "titulo": "Maranhão (MA)",
       "subtitulo": "Região Nordeste · 80 emenda(s) · 25 município(s) · R$ 708.382.073",
-      "url": "emendas/index.html?uf=MA",
+      "url": "emendas/uf/ma/index.html",
       "keywords": "ma maranhao estado nordeste emendas bancada"
     },
     {
@@ -728,7 +737,7 @@
       "pilar": "emendas",
       "titulo": "Minas Gerais (MG)",
       "subtitulo": "Região Sudeste · 128 emenda(s) · 53 município(s) · R$ 705.191.187",
-      "url": "emendas/index.html?uf=MG",
+      "url": "emendas/uf/mg/index.html",
       "keywords": "mg minas gerais estado sudeste emendas bancada"
     },
     {
@@ -737,7 +746,7 @@
       "pilar": "emendas",
       "titulo": "Bahia (BA)",
       "subtitulo": "Região Nordeste · 95 emenda(s) · 20 município(s) · R$ 684.524.411",
-      "url": "emendas/index.html?uf=BA",
+      "url": "emendas/uf/ba/index.html",
       "keywords": "ba bahia estado nordeste emendas bancada"
     },
     {
@@ -746,7 +755,7 @@
       "pilar": "emendas",
       "titulo": "Piauí (PI)",
       "subtitulo": "Região Nordeste · 60 emenda(s) · 24 município(s) · R$ 667.922.680",
-      "url": "emendas/index.html?uf=PI",
+      "url": "emendas/uf/pi/index.html",
       "keywords": "pi piaui estado nordeste emendas bancada"
     },
     {
@@ -755,7 +764,7 @@
       "pilar": "emendas",
       "titulo": "Goiás (GO)",
       "subtitulo": "Região Centro-Oeste · 72 emenda(s) · 21 município(s) · R$ 620.699.247",
-      "url": "emendas/index.html?uf=GO",
+      "url": "emendas/uf/go/index.html",
       "keywords": "go goias estado centro-oeste emendas bancada"
     },
     {
@@ -764,7 +773,7 @@
       "pilar": "emendas",
       "titulo": "Rondônia (RO)",
       "subtitulo": "Região Norte · 60 emenda(s) · 21 município(s) · R$ 607.013.872",
-      "url": "emendas/index.html?uf=RO",
+      "url": "emendas/uf/ro/index.html",
       "keywords": "ro rondonia estado norte emendas bancada"
     },
     {
@@ -773,7 +782,7 @@
       "pilar": "emendas",
       "titulo": "Paraná (PR)",
       "subtitulo": "Região Sul · 96 emenda(s) · 26 município(s) · R$ 592.516.478",
-      "url": "emendas/index.html?uf=PR",
+      "url": "emendas/uf/pr/index.html",
       "keywords": "pr parana estado sul emendas bancada"
     },
     {
@@ -782,7 +791,7 @@
       "pilar": "emendas",
       "titulo": "Alagoas (AL)",
       "subtitulo": "Região Nordeste · 52 emenda(s) · 20 município(s) · R$ 585.269.318",
-      "url": "emendas/index.html?uf=AL",
+      "url": "emendas/uf/al/index.html",
       "keywords": "al alagoas estado nordeste emendas bancada"
     },
     {
@@ -791,7 +800,7 @@
       "pilar": "emendas",
       "titulo": "Santa Catarina (SC)",
       "subtitulo": "Região Sul · 76 emenda(s) · 25 município(s) · R$ 558.597.422",
-      "url": "emendas/index.html?uf=SC",
+      "url": "emendas/uf/sc/index.html",
       "keywords": "sc santa catarina estado sul emendas bancada"
     },
     {
@@ -800,7 +809,7 @@
       "pilar": "emendas",
       "titulo": "Espírito Santo (ES)",
       "subtitulo": "Região Sudeste · 68 emenda(s) · 26 município(s) · R$ 549.102.279",
-      "url": "emendas/index.html?uf=ES",
+      "url": "emendas/uf/es/index.html",
       "keywords": "es espirito santo estado sudeste emendas bancada"
     },
     {
@@ -809,7 +818,7 @@
       "pilar": "emendas",
       "titulo": "Distrito Federal (DF)",
       "subtitulo": "Região Centro-Oeste · 45 emenda(s) · 1 município(s) · R$ 489.532.971",
-      "url": "emendas/index.html?uf=DF",
+      "url": "emendas/uf/df/index.html",
       "keywords": "df distrito federal estado centro-oeste emendas bancada"
     },
     {
@@ -818,7 +827,7 @@
       "pilar": "emendas",
       "titulo": "Ceará (CE)",
       "subtitulo": "Região Nordeste · 68 emenda(s) · 25 município(s) · R$ 486.896.891",
-      "url": "emendas/index.html?uf=CE",
+      "url": "emendas/uf/ce/index.html",
       "keywords": "ce ceara estado nordeste emendas bancada"
     },
     {
@@ -827,7 +836,7 @@
       "pilar": "emendas",
       "titulo": "Sergipe (SE)",
       "subtitulo": "Região Nordeste · 60 emenda(s) · 17 município(s) · R$ 454.086.159",
-      "url": "emendas/index.html?uf=SE",
+      "url": "emendas/uf/se/index.html",
       "keywords": "se sergipe estado nordeste emendas bancada"
     },
     {
@@ -836,7 +845,7 @@
       "pilar": "emendas",
       "titulo": "Pernambuco (PE)",
       "subtitulo": "Região Nordeste · 72 emenda(s) · 22 município(s) · R$ 343.752.039",
-      "url": "emendas/index.html?uf=PE",
+      "url": "emendas/uf/pe/index.html",
       "keywords": "pe pernambuco estado nordeste emendas bancada"
     },
     {
@@ -845,7 +854,7 @@
       "pilar": "emendas",
       "titulo": "Acre (AC)",
       "subtitulo": "Região Norte · 56 emenda(s) · 14 município(s) · R$ 341.834.389",
-      "url": "emendas/index.html?uf=AC",
+      "url": "emendas/uf/ac/index.html",
       "keywords": "ac acre estado norte emendas bancada"
     },
     {
@@ -854,7 +863,7 @@
       "pilar": "emendas",
       "titulo": "Rio de Janeiro (RJ)",
       "subtitulo": "Região Sudeste · 136 emenda(s) · 32 município(s) · R$ 324.004.258",
-      "url": "emendas/index.html?uf=RJ",
+      "url": "emendas/uf/rj/index.html",
       "keywords": "rj rio de janeiro estado sudeste emendas bancada"
     },
     {
@@ -863,7 +872,7 @@
       "pilar": "emendas",
       "titulo": "Roraima (RR)",
       "subtitulo": "Região Norte · 48 emenda(s) · 13 município(s) · R$ 321.386.367",
-      "url": "emendas/index.html?uf=RR",
+      "url": "emendas/uf/rr/index.html",
       "keywords": "rr roraima estado norte emendas bancada"
     },
     {
@@ -872,7 +881,7 @@
       "pilar": "emendas",
       "titulo": "Mato Grosso (MT)",
       "subtitulo": "Região Centro-Oeste · 103 emenda(s) · 54 município(s) · R$ 300.828.986",
-      "url": "emendas/index.html?uf=MT",
+      "url": "emendas/uf/mt/index.html",
       "keywords": "mt mato grosso estado centro-oeste emendas bancada"
     },
     {
@@ -881,7 +890,7 @@
       "pilar": "emendas",
       "titulo": "Pará (PA)",
       "subtitulo": "Região Norte · 62 emenda(s) · 21 município(s) · R$ 261.910.321",
-      "url": "emendas/index.html?uf=PA",
+      "url": "emendas/uf/pa/index.html",
       "keywords": "pa para estado norte emendas bancada"
     },
     {
@@ -890,7 +899,7 @@
       "pilar": "emendas",
       "titulo": "Rio Grande do Norte (RN)",
       "subtitulo": "Região Nordeste · 68 emenda(s) · 24 município(s) · R$ 250.985.873",
-      "url": "emendas/index.html?uf=RN",
+      "url": "emendas/uf/rn/index.html",
       "keywords": "rn rio grande do norte estado nordeste emendas bancada"
     },
     {
@@ -899,7 +908,7 @@
       "pilar": "emendas",
       "titulo": "Paraíba (PB)",
       "subtitulo": "Região Nordeste · 60 emenda(s) · 23 município(s) · R$ 244.465.531",
-      "url": "emendas/index.html?uf=PB",
+      "url": "emendas/uf/pb/index.html",
       "keywords": "pb paraiba estado nordeste emendas bancada"
     },
     {
@@ -908,7 +917,7 @@
       "pilar": "emendas",
       "titulo": "Rio Grande do Sul (RS)",
       "subtitulo": "Região Sul · 100 emenda(s) · 22 município(s) · R$ 233.137.927",
-      "url": "emendas/index.html?uf=RS",
+      "url": "emendas/uf/rs/index.html",
       "keywords": "rs rio grande do sul estado sul emendas bancada"
     },
     {
@@ -917,7 +926,7 @@
       "pilar": "emendas",
       "titulo": "Mato Grosso do Sul (MS)",
       "subtitulo": "Região Centro-Oeste · 48 emenda(s) · 18 município(s) · R$ 133.775.901",
-      "url": "emendas/index.html?uf=MS",
+      "url": "emendas/uf/ms/index.html",
       "keywords": "ms mato grosso do sul estado centro-oeste emendas bancada"
     },
     {
@@ -926,7 +935,7 @@
       "pilar": "emendas",
       "titulo": "Tocantins (TO)",
       "subtitulo": "Região Norte · 48 emenda(s) · 26 município(s) · R$ 76.523.670",
-      "url": "emendas/index.html?uf=TO",
+      "url": "emendas/uf/to/index.html",
       "keywords": "to tocantins estado norte emendas bancada"
     },
     {
@@ -935,7 +944,7 @@
       "pilar": "emendas",
       "titulo": "São Paulo (SP)",
       "subtitulo": "IBGE 3550308 · 156 emenda(s) · R$ 1.284.312.909 previstos/repassados",
-      "url": "emendas/index.html?uf=SP&municipio=3550308",
+      "url": "emendas/cidades/sp-sao-paulo/index.html",
       "keywords": "sao paulo sp 3550308 municipio cidade prefeitura emendas"
     },
     {
@@ -944,7 +953,7 @@
       "pilar": "emendas",
       "titulo": "Manaus (AM)",
       "subtitulo": "IBGE 1302603 · 21 emenda(s) · R$ 634.674.420 previstos/repassados",
-      "url": "emendas/index.html?uf=AM&municipio=1302603",
+      "url": "emendas/cidades/am-manaus/index.html",
       "keywords": "manaus am 1302603 municipio cidade prefeitura emendas"
     },
     {
@@ -953,7 +962,7 @@
       "pilar": "emendas",
       "titulo": "Macapá (AP)",
       "subtitulo": "IBGE 1600303 · 34 emenda(s) · R$ 614.532.203 previstos/repassados",
-      "url": "emendas/index.html?uf=AP&municipio=1600303",
+      "url": "emendas/cidades/ap-macapa/index.html",
       "keywords": "macapa ap 1600303 municipio cidade prefeitura emendas"
     },
     {
@@ -962,7 +971,7 @@
       "pilar": "emendas",
       "titulo": "Teresina (PI)",
       "subtitulo": "IBGE 2211001 · 32 emenda(s) · R$ 607.751.556 previstos/repassados",
-      "url": "emendas/index.html?uf=PI&municipio=2211001",
+      "url": "emendas/cidades/pi-teresina/index.html",
       "keywords": "teresina pi 2211001 municipio cidade prefeitura emendas"
     },
     {
@@ -971,7 +980,7 @@
       "pilar": "emendas",
       "titulo": "Salvador (BA)",
       "subtitulo": "IBGE 2927408 · 68 emenda(s) · R$ 587.747.389 previstos/repassados",
-      "url": "emendas/index.html?uf=BA&municipio=2927408",
+      "url": "emendas/cidades/ba-salvador/index.html",
       "keywords": "salvador ba 2927408 municipio cidade prefeitura emendas"
     },
     {
@@ -980,7 +989,7 @@
       "pilar": "emendas",
       "titulo": "São Luís (MA)",
       "subtitulo": "IBGE 2111300 · 44 emenda(s) · R$ 556.382.622 previstos/repassados",
-      "url": "emendas/index.html?uf=MA&municipio=2111300",
+      "url": "emendas/cidades/ma-sao-luis/index.html",
       "keywords": "sao luis ma 2111300 municipio cidade prefeitura emendas"
     },
     {
@@ -989,7 +998,7 @@
       "pilar": "emendas",
       "titulo": "Goiânia (GO)",
       "subtitulo": "IBGE 5208707 · 37 emenda(s) · R$ 538.754.801 previstos/repassados",
-      "url": "emendas/index.html?uf=GO&municipio=5208707",
+      "url": "emendas/cidades/go-goiania/index.html",
       "keywords": "goiania go 5208707 municipio cidade prefeitura emendas"
     },
     {
@@ -998,7 +1007,7 @@
       "pilar": "emendas",
       "titulo": "Belo Horizonte (MG)",
       "subtitulo": "IBGE 3106200 · 55 emenda(s) · R$ 531.302.577 previstos/repassados",
-      "url": "emendas/index.html?uf=MG&municipio=3106200",
+      "url": "emendas/cidades/mg-belo-horizonte/index.html",
       "keywords": "belo horizonte mg 3106200 municipio cidade prefeitura emendas"
     },
     {
@@ -1007,7 +1016,7 @@
       "pilar": "emendas",
       "titulo": "Curitiba (PR)",
       "subtitulo": "IBGE 4106902 · 64 emenda(s) · R$ 523.674.328 previstos/repassados",
-      "url": "emendas/index.html?uf=PR&municipio=4106902",
+      "url": "emendas/cidades/pr-curitiba/index.html",
       "keywords": "curitiba pr 4106902 municipio cidade prefeitura emendas"
     },
     {
@@ -1016,7 +1025,7 @@
       "pilar": "emendas",
       "titulo": "Porto Velho (RO)",
       "subtitulo": "IBGE 1100205 · 28 emenda(s) · R$ 520.805.148 previstos/repassados",
-      "url": "emendas/index.html?uf=RO&municipio=1100205",
+      "url": "emendas/cidades/ro-porto-velho/index.html",
       "keywords": "porto velho ro 1100205 municipio cidade prefeitura emendas"
     },
     {
@@ -1025,7 +1034,7 @@
       "pilar": "emendas",
       "titulo": "Maceió (AL)",
       "subtitulo": "IBGE 2704302 · 22 emenda(s) · R$ 507.016.696 previstos/repassados",
-      "url": "emendas/index.html?uf=AL&municipio=2704302",
+      "url": "emendas/cidades/al-maceio/index.html",
       "keywords": "maceio al 2704302 municipio cidade prefeitura emendas"
     },
     {
@@ -1034,7 +1043,7 @@
       "pilar": "emendas",
       "titulo": "Brasília (DF)",
       "subtitulo": "IBGE 5300108 · 45 emenda(s) · R$ 489.532.971 previstos/repassados",
-      "url": "emendas/index.html?uf=DF&municipio=5300108",
+      "url": "emendas/cidades/df-brasilia/index.html",
       "keywords": "brasilia df 5300108 municipio cidade prefeitura emendas"
     },
     {
@@ -1043,7 +1052,7 @@
       "pilar": "emendas",
       "titulo": "Florianópolis (SC)",
       "subtitulo": "IBGE 4205407 · 42 emenda(s) · R$ 466.981.819 previstos/repassados",
-      "url": "emendas/index.html?uf=SC&municipio=4205407",
+      "url": "emendas/cidades/sc-florianopolis/index.html",
       "keywords": "florianopolis sc 4205407 municipio cidade prefeitura emendas"
     },
     {
@@ -1052,7 +1061,7 @@
       "pilar": "emendas",
       "titulo": "Vitória (ES)",
       "subtitulo": "IBGE 3205309 · 29 emenda(s) · R$ 449.163.189 previstos/repassados",
-      "url": "emendas/index.html?uf=ES&municipio=3205309",
+      "url": "emendas/cidades/es-vitoria/index.html",
       "keywords": "vitoria es 3205309 municipio cidade prefeitura emendas"
     },
     {
@@ -1061,7 +1070,7 @@
       "pilar": "emendas",
       "titulo": "Aracaju (SE)",
       "subtitulo": "IBGE 2800308 · 34 emenda(s) · R$ 376.520.352 previstos/repassados",
-      "url": "emendas/index.html?uf=SE&municipio=2800308",
+      "url": "emendas/cidades/se-aracaju/index.html",
       "keywords": "aracaju se 2800308 municipio cidade prefeitura emendas"
     },
     {
@@ -1070,7 +1079,7 @@
       "pilar": "emendas",
       "titulo": "Fortaleza (CE)",
       "subtitulo": "IBGE 2304400 · 37 emenda(s) · R$ 349.390.637 previstos/repassados",
-      "url": "emendas/index.html?uf=CE&municipio=2304400",
+      "url": "emendas/cidades/ce-fortaleza/index.html",
       "keywords": "fortaleza ce 2304400 municipio cidade prefeitura emendas"
     },
     {
@@ -1079,7 +1088,7 @@
       "pilar": "emendas",
       "titulo": "Rio Branco (AC)",
       "subtitulo": "IBGE 1200401 · 27 emenda(s) · R$ 246.895.546 previstos/repassados",
-      "url": "emendas/index.html?uf=AC&municipio=1200401",
+      "url": "emendas/cidades/ac-rio-branco/index.html",
       "keywords": "rio branco ac 1200401 municipio cidade prefeitura emendas"
     },
     {
@@ -1088,7 +1097,7 @@
       "pilar": "emendas",
       "titulo": "Recife (PE)",
       "subtitulo": "IBGE 2611606 · 41 emenda(s) · R$ 239.106.744 previstos/repassados",
-      "url": "emendas/index.html?uf=PE&municipio=2611606",
+      "url": "emendas/cidades/pe-recife/index.html",
       "keywords": "recife pe 2611606 municipio cidade prefeitura emendas"
     },
     {
@@ -1097,7 +1106,7 @@
       "pilar": "emendas",
       "titulo": "Boa Vista (RR)",
       "subtitulo": "IBGE 1400100 · 18 emenda(s) · R$ 196.349.494 previstos/repassados",
-      "url": "emendas/index.html?uf=RR&municipio=1400100",
+      "url": "emendas/cidades/rr-boa-vista/index.html",
       "keywords": "boa vista rr 1400100 municipio cidade prefeitura emendas"
     },
     {
@@ -1106,7 +1115,7 @@
       "pilar": "emendas",
       "titulo": "Natal (RN)",
       "subtitulo": "IBGE 2408102 · 36 emenda(s) · R$ 194.583.326 previstos/repassados",
-      "url": "emendas/index.html?uf=RN&municipio=2408102",
+      "url": "emendas/cidades/rn-natal/index.html",
       "keywords": "natal rn 2408102 municipio cidade prefeitura emendas"
     },
     {
@@ -1115,7 +1124,7 @@
       "pilar": "emendas",
       "titulo": "Porto Alegre (RS)",
       "subtitulo": "IBGE 4314902 · 69 emenda(s) · R$ 175.881.791 previstos/repassados",
-      "url": "emendas/index.html?uf=RS&municipio=4314902",
+      "url": "emendas/cidades/rs-porto-alegre/index.html",
       "keywords": "porto alegre rs 4314902 municipio cidade prefeitura emendas"
     },
     {
@@ -1124,7 +1133,7 @@
       "pilar": "emendas",
       "titulo": "João Pessoa (PB)",
       "subtitulo": "IBGE 2507507 · 28 emenda(s) · R$ 175.126.431 previstos/repassados",
-      "url": "emendas/index.html?uf=PB&municipio=2507507",
+      "url": "emendas/cidades/pb-joao-pessoa/index.html",
       "keywords": "joao pessoa pb 2507507 municipio cidade prefeitura emendas"
     },
     {
@@ -1133,7 +1142,7 @@
       "pilar": "emendas",
       "titulo": "Rio de Janeiro (RJ)",
       "subtitulo": "IBGE 3304557 · 60 emenda(s) · R$ 157.554.182 previstos/repassados",
-      "url": "emendas/index.html?uf=RJ&municipio=3304557",
+      "url": "emendas/cidades/rj-rio-de-janeiro/index.html",
       "keywords": "rio de janeiro rj 3304557 municipio cidade prefeitura emendas"
     },
     {
@@ -1142,7 +1151,7 @@
       "pilar": "emendas",
       "titulo": "Cuiabá (MT)",
       "subtitulo": "IBGE 5103403 · 24 emenda(s) · R$ 155.247.237 previstos/repassados",
-      "url": "emendas/index.html?uf=MT&municipio=5103403",
+      "url": "emendas/cidades/mt-cuiaba/index.html",
       "keywords": "cuiaba mt 5103403 municipio cidade prefeitura emendas"
     },
     {
@@ -1151,7 +1160,7 @@
       "pilar": "emendas",
       "titulo": "Belém (PA)",
       "subtitulo": "IBGE 1501402 · 31 emenda(s) · R$ 106.521.446 previstos/repassados",
-      "url": "emendas/index.html?uf=PA&municipio=1501402",
+      "url": "emendas/cidades/pa-belem/index.html",
       "keywords": "belem pa 1501402 municipio cidade prefeitura emendas"
     },
     {
@@ -1160,7 +1169,7 @@
       "pilar": "emendas",
       "titulo": "Campo Grande (MS)",
       "subtitulo": "IBGE 5002704 · 24 emenda(s) · R$ 57.072.871 previstos/repassados",
-      "url": "emendas/index.html?uf=MS&municipio=5002704",
+      "url": "emendas/cidades/ms-campo-grande/index.html",
       "keywords": "campo grande ms 5002704 municipio cidade prefeitura emendas"
     },
     {
@@ -1169,7 +1178,7 @@
       "pilar": "emendas",
       "titulo": "Osasco (SP)",
       "subtitulo": "IBGE 3534401 · 4 emenda(s) · R$ 37.998.641 previstos/repassados",
-      "url": "emendas/index.html?uf=SP&municipio=3534401",
+      "url": "emendas/cidades/sp-osasco/index.html",
       "keywords": "osasco sp 3534401 municipio cidade prefeitura emendas"
     },
     {
@@ -1178,7 +1187,7 @@
       "pilar": "emendas",
       "titulo": "Amapá (AP)",
       "subtitulo": "IBGE 1600105 · 8 emenda(s) · R$ 34.513.433 previstos/repassados",
-      "url": "emendas/index.html?uf=AP&municipio=1600105",
+      "url": "emendas/cidades/ap-amapa/index.html",
       "keywords": "amapa ap 1600105 municipio cidade prefeitura emendas"
     },
     {
@@ -1187,7 +1196,7 @@
       "pilar": "emendas",
       "titulo": "Praia Grande (SP)",
       "subtitulo": "IBGE 3541000 · 4 emenda(s) · R$ 33.567.886 previstos/repassados",
-      "url": "emendas/index.html?uf=SP&municipio=3541000",
+      "url": "emendas/cidades/sp-praia-grande/index.html",
       "keywords": "praia grande sp 3541000 municipio cidade prefeitura emendas"
     },
     {
@@ -1196,7 +1205,7 @@
       "pilar": "emendas",
       "titulo": "Ananindeua (PA)",
       "subtitulo": "IBGE 1500800 · 2 emenda(s) · R$ 32.292.291 previstos/repassados",
-      "url": "emendas/index.html?uf=PA&municipio=1500800",
+      "url": "emendas/cidades/pa-ananindeua/index.html",
       "keywords": "ananindeua pa 1500800 municipio cidade prefeitura emendas"
     },
     {
@@ -1205,7 +1214,7 @@
       "pilar": "emendas",
       "titulo": "Tefé (AM)",
       "subtitulo": "IBGE 1304203 · 4 emenda(s) · R$ 31.287.500 previstos/repassados",
-      "url": "emendas/index.html?uf=AM&municipio=1304203",
+      "url": "emendas/cidades/am-tefe/index.html",
       "keywords": "tefe am 1304203 municipio cidade prefeitura emendas"
     },
     {
@@ -1214,7 +1223,7 @@
       "pilar": "emendas",
       "titulo": "Mairiporã (SP)",
       "subtitulo": "IBGE 3528502 · 6 emenda(s) · R$ 29.774.500 previstos/repassados",
-      "url": "emendas/index.html?uf=SP&municipio=3528502",
+      "url": "emendas/cidades/sp-mairipora/index.html",
       "keywords": "mairipora sp 3528502 municipio cidade prefeitura emendas"
     },
     {
@@ -1223,7 +1232,7 @@
       "pilar": "emendas",
       "titulo": "Dourados (MS)",
       "subtitulo": "IBGE 5003702 · 5 emenda(s) · R$ 27.716.570 previstos/repassados",
-      "url": "emendas/index.html?uf=MS&municipio=5003702",
+      "url": "emendas/cidades/ms-dourados/index.html",
       "keywords": "dourados ms 5003702 municipio cidade prefeitura emendas"
     },
     {
@@ -1232,7 +1241,7 @@
       "pilar": "emendas",
       "titulo": "Uberlândia (MG)",
       "subtitulo": "IBGE 3170206 · 4 emenda(s) · R$ 24.919.112 previstos/repassados",
-      "url": "emendas/index.html?uf=MG&municipio=3170206",
+      "url": "emendas/cidades/mg-uberlandia/index.html",
       "keywords": "uberlandia mg 3170206 municipio cidade prefeitura emendas"
     },
     {
@@ -1241,7 +1250,7 @@
       "pilar": "emendas",
       "titulo": "Lagarto (SE)",
       "subtitulo": "IBGE 2803500 · 4 emenda(s) · R$ 22.810.000 previstos/repassados",
-      "url": "emendas/index.html?uf=SE&municipio=2803500",
+      "url": "emendas/cidades/se-lagarto/index.html",
       "keywords": "lagarto se 2803500 municipio cidade prefeitura emendas"
     },
     {
@@ -1250,7 +1259,7 @@
       "pilar": "emendas",
       "titulo": "Joinville (SC)",
       "subtitulo": "IBGE 4209102 · 4 emenda(s) · R$ 21.378.950 previstos/repassados",
-      "url": "emendas/index.html?uf=SC&municipio=4209102",
+      "url": "emendas/cidades/sc-joinville/index.html",
       "keywords": "joinville sc 4209102 municipio cidade prefeitura emendas"
     },
     {
@@ -1259,7 +1268,7 @@
       "pilar": "emendas",
       "titulo": "Jandaíra (BA)",
       "subtitulo": "IBGE 2917904 · 5 emenda(s) · R$ 20.897.258 previstos/repassados",
-      "url": "emendas/index.html?uf=BA&municipio=2917904",
+      "url": "emendas/cidades/ba-jandaira/index.html",
       "keywords": "jandaira ba 2917904 municipio cidade prefeitura emendas"
     },
     {
@@ -1268,7 +1277,7 @@
       "pilar": "emendas",
       "titulo": "Curuçá (PA)",
       "subtitulo": "IBGE 1502905 · 3 emenda(s) · R$ 20.530.500 previstos/repassados",
-      "url": "emendas/index.html?uf=PA&municipio=1502905",
+      "url": "emendas/cidades/pa-curuca/index.html",
       "keywords": "curuca pa 1502905 municipio cidade prefeitura emendas"
     },
     {
@@ -1277,7 +1286,7 @@
       "pilar": "emendas",
       "titulo": "Morungaba (SP)",
       "subtitulo": "IBGE 3532009 · 3 emenda(s) · R$ 20.456.583 previstos/repassados",
-      "url": "emendas/index.html?uf=SP&municipio=3532009",
+      "url": "emendas/cidades/sp-morungaba/index.html",
       "keywords": "morungaba sp 3532009 municipio cidade prefeitura emendas"
     },
     {
@@ -1286,7 +1295,7 @@
       "pilar": "emendas",
       "titulo": "Terra Alta (PA)",
       "subtitulo": "IBGE 1507961 · 4 emenda(s) · R$ 20.397.500 previstos/repassados",
-      "url": "emendas/index.html?uf=PA&municipio=1507961",
+      "url": "emendas/cidades/pa-terra-alta/index.html",
       "keywords": "terra alta pa 1507961 municipio cidade prefeitura emendas"
     },
     {
@@ -1295,7 +1304,7 @@
       "pilar": "emendas",
       "titulo": "Coari (AM)",
       "subtitulo": "IBGE 1301209 · 2 emenda(s) · R$ 20.303.575 previstos/repassados",
-      "url": "emendas/index.html?uf=AM&municipio=1301209",
+      "url": "emendas/cidades/am-coari/index.html",
       "keywords": "coari am 1301209 municipio cidade prefeitura emendas"
     },
     {
@@ -1304,7 +1313,7 @@
       "pilar": "emendas",
       "titulo": "São João de Meriti (RJ)",
       "subtitulo": "IBGE 3305109 · 5 emenda(s) · R$ 20.284.650 previstos/repassados",
-      "url": "emendas/index.html?uf=RJ&municipio=3305109",
+      "url": "emendas/cidades/rj-sao-joao-de-meriti/index.html",
       "keywords": "sao joao de meriti rj 3305109 municipio cidade prefeitura emendas"
     },
     {
@@ -1313,7 +1322,7 @@
       "pilar": "emendas",
       "titulo": "Bacabal (MA)",
       "subtitulo": "IBGE 2101202 · 2 emenda(s) · R$ 20.149.986 previstos/repassados",
-      "url": "emendas/index.html?uf=MA&municipio=2101202",
+      "url": "emendas/cidades/ma-bacabal/index.html",
       "keywords": "bacabal ma 2101202 municipio cidade prefeitura emendas"
     },
     {
@@ -1322,7 +1331,7 @@
       "pilar": "emendas",
       "titulo": "Palmas (TO)",
       "subtitulo": "IBGE 1721000 · 13 emenda(s) · R$ 19.909.456 previstos/repassados",
-      "url": "emendas/index.html?uf=TO&municipio=1721000",
+      "url": "emendas/cidades/to-palmas/index.html",
       "keywords": "palmas to 1721000 municipio cidade prefeitura emendas"
     },
     {
@@ -1331,7 +1340,7 @@
       "pilar": "emendas",
       "titulo": "Amajari (RR)",
       "subtitulo": "IBGE 1400027 · 4 emenda(s) · R$ 19.855.000 previstos/repassados",
-      "url": "emendas/index.html?uf=RR&municipio=1400027",
+      "url": "emendas/cidades/rr-amajari/index.html",
       "keywords": "amajari rr 1400027 municipio cidade prefeitura emendas"
     },
     {
@@ -1340,7 +1349,7 @@
       "pilar": "emendas",
       "titulo": "Parambu (CE)",
       "subtitulo": "IBGE 2310308 · 2 emenda(s) · R$ 19.626.982 previstos/repassados",
-      "url": "emendas/index.html?uf=CE&municipio=2310308",
+      "url": "emendas/cidades/ce-parambu/index.html",
       "keywords": "parambu ce 2310308 municipio cidade prefeitura emendas"
     },
     {
@@ -1349,7 +1358,7 @@
       "pilar": "emendas",
       "titulo": "Campos dos Goytacazes (RJ)",
       "subtitulo": "IBGE 3301009 · 6 emenda(s) · R$ 19.570.312 previstos/repassados",
-      "url": "emendas/index.html?uf=RJ&municipio=3301009",
+      "url": "emendas/cidades/rj-campos-dos-goytacazes/index.html",
       "keywords": "campos dos goytacazes rj 3301009 municipio cidade prefeitura emendas"
     },
     {
@@ -1358,7 +1367,7 @@
       "pilar": "emendas",
       "titulo": "Piraí (RJ)",
       "subtitulo": "IBGE 3304003 · 6 emenda(s) · R$ 19.059.000 previstos/repassados",
-      "url": "emendas/index.html?uf=RJ&municipio=3304003",
+      "url": "emendas/cidades/rj-pirai/index.html",
       "keywords": "pirai rj 3304003 municipio cidade prefeitura emendas"
     },
     {
@@ -1367,7 +1376,7 @@
       "pilar": "emendas",
       "titulo": "Pacaraima (RR)",
       "subtitulo": "IBGE 1400456 · 5 emenda(s) · R$ 18.903.959 previstos/repassados",
-      "url": "emendas/index.html?uf=RR&municipio=1400456",
+      "url": "emendas/cidades/rr-pacaraima/index.html",
       "keywords": "pacaraima rr 1400456 municipio cidade prefeitura emendas"
     },
     {
@@ -1376,7 +1385,7 @@
       "pilar": "emendas",
       "titulo": "Tarauacá (AC)",
       "subtitulo": "IBGE 1200609 · 6 emenda(s) · R$ 18.780.500 previstos/repassados",
-      "url": "emendas/index.html?uf=AC&municipio=1200609",
+      "url": "emendas/cidades/ac-tarauaca/index.html",
       "keywords": "tarauaca ac 1200609 municipio cidade prefeitura emendas"
     },
     {
@@ -14606,7 +14615,7 @@
       "pilar": "congresso",
       "titulo": "MPV 1343/2026",
       "subtitulo": "Câmara · Altera a Lei nº 13.703, de 8 de agosto de 2018, para criar a obrigatoriedade de cadastramento da operação de transporte ",
-      "url": "congresso/index.html?q=MPV%201343%2F2026",
+      "url": "congresso/votacoes/mpv-1343-2026/index.html",
       "keywords": "mpv 1343/2026 altera a lei nº 13.703, de 8 de agosto de 2018, para criar a obrigatoriedade de cadastramento da operacao de transporte e a geracao do codigo identificador da operacao de transporte - ciot, e para dispor sobre medidas administrativas para o cumprimento da politica nacional de pisos minimos do transporte rodoviario de cargas. trabalho e emprego viacao, transporte e mobilidade congresso votacao"
     },
     {
@@ -14615,7 +14624,7 @@
       "pilar": "congresso",
       "titulo": "MPV 1356/2026",
       "subtitulo": "Câmara · Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 305.000.",
-      "url": "congresso/index.html?q=MPV%201356%2F2026",
+      "url": "congresso/votacoes/mpv-1356-2026/index.html",
       "keywords": "mpv 1356/2026 abre credito extraordinario, em favor do ministerio da integracao e do desenvolvimento regional, no valor de r$ 305.000.000,00, para o fim que especifica. cidades e desenvolvimento urbano financas publicas e orcamento meio ambiente e desenvolvimento sustentavel congresso votacao"
     },
     {
@@ -14624,7 +14633,7 @@
       "pilar": "congresso",
       "titulo": "MPV 1357/2026",
       "subtitulo": "Câmara · Altera o Decreto-Lei nº 1.804, de 3 de setembro de 1980, que dispõe sobre tributação simplificada das remessas postais i",
-      "url": "congresso/index.html?q=MPV%201357%2F2026",
+      "url": "congresso/votacoes/mpv-1357-2026/index.html",
       "keywords": "mpv 1357/2026 altera o decreto-lei nº 1.804, de 3 de setembro de 1980, que dispoe sobre tributacao simplificada das remessas postais internacionais. direito e defesa do consumidor financas publicas e orcamento relacoes internacionais e comercio exterior congresso votacao"
     },
     {
@@ -14633,7 +14642,7 @@
       "pilar": "congresso",
       "titulo": "MPV 1369/2026",
       "subtitulo": "Câmara · Altera a Lei nº15.201, de 9 de setembro de 2025, que institui o Programa de Gerenciamento de Benefícios no âmbito do Ins",
-      "url": "congresso/index.html?q=MPV%201369%2F2026",
+      "url": "congresso/votacoes/mpv-1369-2026/index.html",
       "keywords": "mpv 1369/2026 altera a lei nº15.201, de 9 de setembro de 2025, que institui o programa de gerenciamento de beneficios no ambito do instituto nacional do seguro social e do departamento de pericia medica federal da secretaria de regime geral de previdencia social\ndo ministerio da previdencia social. administracao publica financas publicas e orcamento saude previdencia e assistencia social congresso votacao"
     },
     {
@@ -14642,7 +14651,7 @@
       "pilar": "congresso",
       "titulo": "MPV 1370/2026",
       "subtitulo": "Câmara · Altera a Lei nº 12.871, de 22 de outubro de 2013, a Lei nº 3.268, de 30 de setembro de 1957, a Lei nº 6.932, de 7 de jul",
-      "url": "congresso/index.html?q=MPV%201370%2F2026",
+      "url": "congresso/votacoes/mpv-1370-2026/index.html",
       "keywords": "mpv 1370/2026 altera a lei nº 12.871, de 22 de outubro de 2013, a lei nº 3.268, de 30 de setembro de 1957, a lei nº 6.932, de 7 de julho de 1981, a lei nº 13.959, de 18 de dezembro de 2019, e a lei nº 10.861, de 14 de abril de 2004, para dispor sobre o exame nacional de avaliacao da  formacao medica. educacao saude trabalho e emprego congresso votacao"
     },
     {
@@ -14651,7 +14660,7 @@
       "pilar": "congresso",
       "titulo": "MPV 1375/2026",
       "subtitulo": "Câmara · Amplia o rol de Carreiras e Planos Especiais de Cargos cujos ocupantes fazem jus à indenização de que trata a Lei nº 12.",
-      "url": "congresso/index.html?q=MPV%201375%2F2026",
+      "url": "congresso/votacoes/mpv-1375-2026/index.html",
       "keywords": "mpv 1375/2026 amplia o rol de carreiras e planos especiais de cargos cujos ocupantes fazem jus a indenizacao de que trata a lei nº 12.855, de 2 de setembro de 2013, altera a lei nº 15.367, de 30 de marco de 2026, para admitir que as pessoas de que tratam o art. 6º da emenda constitucional nº 79, de 27 de maio de 2014, e o art. 6º da emenda constitucional nº 98, de 6 de dezembro de 2017, exercam o direito de opcao de que tratam os art. 52 a art. 54 da referida lei, e transforma cargos efetivos vagos. administracao publica defesa e seguranca trabalho e emprego congresso votacao"
     },
     {
@@ -14660,7 +14669,7 @@
       "pilar": "congresso",
       "titulo": "MPV 1393/2026",
       "subtitulo": "Câmara · Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de P",
-      "url": "congresso/index.html?q=MPV%201393%2F2026",
+      "url": "congresso/votacoes/mpv-1393-2026/index.html",
       "keywords": "mpv 1393/2026 altera a lei nº 14.690, de 3 de outubro de 2023, para instituir a modalidade emergencial de renegociacao de dividas de pessoas fisicas inadimplentes - desenrola brasil 3.0 e prever a adocao de medidas de promocao do credito responsavel, altera a medida provisoria nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o programa extraordinario de reequilibrio financeiro de tomadores de credito adimplentes - desenrola adimplentes, e da outras providencias. financas publicas e orcamento direito e defesa do consumidor economia direitos humanos e minorias congresso votacao"
     },
     {
@@ -14669,7 +14678,7 @@
       "pilar": "congresso",
       "titulo": "MSC 112/2026",
       "subtitulo": "Câmara · Acordo sobre a 15ª Reunião da Conferência das Partes da Convenção sobre a Conservação das Espécies Migratórias de Animai",
-      "url": "congresso/index.html?q=MSC%20112%2F2026",
+      "url": "congresso/votacoes/msc-112-2026/index.html",
       "keywords": "msc 112/2026 acordo sobre a 15ª reuniao da conferencia das partes da convencao sobre a conservacao das especies migratorias de animais silvestres, assinado em nairobi, quenia, em 21 de dezembro de 2025 administracao publica meio ambiente e desenvolvimento sustentavel relacoes internacionais e comercio exterior congresso votacao"
     },
     {
@@ -14678,7 +14687,7 @@
       "pilar": "congresso",
       "titulo": "MSC 126/2026",
       "subtitulo": "Câmara · Submete à consideração do Congresso Nacional as emendas ao texto do Acordo constitutivo da Organização Internacional do ",
-      "url": "congresso/index.html?q=MSC%20126%2F2026",
+      "url": "congresso/votacoes/msc-126-2026/index.html",
       "keywords": "msc 126/2026 submete a consideracao do congresso nacional as emendas ao texto do acordo constitutivo da organizacao internacional do acucar (oiacucar), particularmente sobre os artigos 1º, 23, 25, 32, 33 e 34, aprovadas na 59ª sessao do conselho internacional do acucar, em londres, em 26 de novembro de 2021. administracao publica agricultura, pecuaria, pesca e extrativismo relacoes internacionais e comercio exterior congresso votacao"
     },
     {
@@ -14687,7 +14696,7 @@
       "pilar": "congresso",
       "titulo": "MSF 1/2026",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, nos termos do art. 52, inciso III, alínea \"f\", da Constituição Federal, combinad",
-      "url": "congresso/index.html?q=MSF%201%2F2026",
+      "url": "congresso/votacoes/msf-1-2026/index.html",
       "keywords": "msf 1/2026 submete a apreciacao do senado federal, nos termos do art. 52, inciso iii, alinea \"f\", da constituicao federal, combinado com o art. 6º da lei nº 6.385, de 7 de dezembro de 1976, com a redacao dada pelo art. 1º da lei nº 10.411, de 26 de fevereiro de 2002, o nome do senhor otto eduardo fonseca de albuquerque lobo, para exercer o cargo de presidente da comissao de valores mobiliarios – cvm, na vaga decorrente da renuncia de joao pedro barroso do nascimento.  congresso votacao"
     },
     {
@@ -14696,7 +14705,7 @@
       "pilar": "congresso",
       "titulo": "MSF 12/2026",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, nos termos do art. 52, inciso III, alínea \"f\", da Constituição Federal, combinad",
-      "url": "congresso/index.html?q=MSF%2012%2F2026",
+      "url": "congresso/votacoes/msf-12-2026/index.html",
       "keywords": "msf 12/2026 submete a apreciacao do senado federal, nos termos do art. 52, inciso iii, alinea \"f\", da constituicao federal, combinado com o art. 6º da lei complementar nº 80, de 12 de janeiro de 1994, o nome da senhora tarcijany linhares aguiar machado, para exercer o cargo de defensora publica-geral federal na defensoria publica da uniao, na vaga decorrente do termino do mandato do senhor leonardo cardoso de magalhaes.  congresso votacao"
     },
     {
@@ -14705,7 +14714,7 @@
       "pilar": "congresso",
       "titulo": "MSF 14/2026",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, de conformidade com o art. 52, inciso IV, da Constituição Federal, e com o art. ",
-      "url": "congresso/index.html?q=MSF%2014%2F2026",
+      "url": "congresso/votacoes/msf-14-2026/index.html",
       "keywords": "msf 14/2026 submete a apreciacao do senado federal, de conformidade com o art. 52, inciso iv, da constituicao federal, e com o art. 39, combinado com o art. 46, da lei nº 11.440, de 2006, o nome do senhor joao batista do nascimento magalhaes, ministro de segunda classe do quadro especial da carreira de diplomata do ministerio das relacoes exteriores, para exercer o cargo de embaixador do brasil no sultanato de oma.  congresso votacao"
     },
     {
@@ -14714,7 +14723,7 @@
       "pilar": "congresso",
       "titulo": "MSF 15/2026",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, de conformidade com o art. 52, inciso IV, da Constituição Federal, e com o art. ",
-      "url": "congresso/index.html?q=MSF%2015%2F2026",
+      "url": "congresso/votacoes/msf-15-2026/index.html",
       "keywords": "msf 15/2026 submete a apreciacao do senado federal, de conformidade com o art. 52, inciso iv, da constituicao federal, e com o art. 39, combinado com o art. 41, da lei nº 11.440, de 2006, o nome do senhor marcelo paz saraiva camara, ministro de primeira classe da carreira de diplomata do ministerio das relacoes exteriores, para exercer o cargo de embaixador do brasil na republica socialista do vietna.  congresso votacao"
     },
     {
@@ -14723,7 +14732,7 @@
       "pilar": "congresso",
       "titulo": "MSF 16/2026",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, de conformidade com o art. 52, inciso IV, da Constituição Federal, e com o art. ",
-      "url": "congresso/index.html?q=MSF%2016%2F2026",
+      "url": "congresso/votacoes/msf-16-2026/index.html",
       "keywords": "msf 16/2026 submete a apreciacao do senado federal, de conformidade com o art. 52, inciso iv, da constituicao federal, e com o art. 39, combinado com o art. 41, da lei nº 11.440, de 2006, o nome do senhor paulo roberto soares pacheco, ministro de primeira classe da carreira de diplomata do ministerio das relacoes exteriores, para exercer o cargo de embaixador do brasil no japao.  congresso votacao"
     },
     {
@@ -14732,7 +14741,7 @@
       "pilar": "congresso",
       "titulo": "MSF 17/2026",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, de conformidade com o art. 52, inciso IV, da Constituição Federal, e com o art. ",
-      "url": "congresso/index.html?q=MSF%2017%2F2026",
+      "url": "congresso/votacoes/msf-17-2026/index.html",
       "keywords": "msf 17/2026 submete a apreciacao do senado federal, de conformidade com o art. 52, inciso iv, da constituicao federal, e com o art. 39, combinado com o art. 46, da lei nº 11.440, de 2006, o nome do senhor olyntho vieira, ministro de segunda classe do quadro especial da carreira de diplomata do ministerio das relacoes exteriores, para exercer o cargo de embaixador do brasil em belize.  congresso votacao"
     },
     {
@@ -14741,7 +14750,7 @@
       "pilar": "congresso",
       "titulo": "MSF 18/2026",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, de conformidade com o art. 52, inciso IV, da Constituição Federal, e com o art. ",
-      "url": "congresso/index.html?q=MSF%2018%2F2026",
+      "url": "congresso/votacoes/msf-18-2026/index.html",
       "keywords": "msf 18/2026 submete a apreciacao do senado federal, de conformidade com o art. 52, inciso iv, da constituicao federal, e com o art. 39, combinado com o art. 46, da lei nº 11.440, de 2006, o nome do senhor ricardo andre vieira diniz, ministro de segunda classe do quadro especial da carreira de diplomata do ministerio das relacoes exteriores, para exercer o cargo de embaixador do brasil na comunidade das bahamas.  congresso votacao"
     },
     {
@@ -14750,7 +14759,7 @@
       "pilar": "congresso",
       "titulo": "MSF 19/2026",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, de conformidade com o art. 52, inciso IV, da Constituição Federal, e com o art. ",
-      "url": "congresso/index.html?q=MSF%2019%2F2026",
+      "url": "congresso/votacoes/msf-19-2026/index.html",
       "keywords": "msf 19/2026 submete a apreciacao do senado federal, de conformidade com o art. 52, inciso iv, da constituicao federal, e com o art. 39, combinado com o art. 41, da lei nº 11.440, de 2006, o nome do senhor fabio vaz pitaluga, ministro de primeira classe da carreira de diplomata do ministerio das relacoes exteriores, para exercer o cargo de embaixador do brasil na republica da albania.  congresso votacao"
     },
     {
@@ -14759,7 +14768,7 @@
       "pilar": "congresso",
       "titulo": "MSF 2/2026",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, nos termos do art. 52, inciso III, alínea \"f\", da Constituição Federal, combinad",
-      "url": "congresso/index.html?q=MSF%202%2F2026",
+      "url": "congresso/votacoes/msf-2-2026/index.html",
       "keywords": "msf 2/2026 submete a apreciacao do senado federal, nos termos do art. 52, inciso iii, alinea \"f\", da constituicao federal, combinado com o art. 6º da lei nº 6.385, de 7 de dezembro de 1976, com a redacao dada pelo art. 1º da lei nº 10.411, de 26 de fevereiro de 2002, o nome do senhor igor muniz, para exercer o cargo de diretor da comissao de valores mobiliarios – cvm, na vaga decorrente do termino do mandato de daniel walter maeda bernardo.  congresso votacao"
     },
     {
@@ -14768,7 +14777,7 @@
       "pilar": "congresso",
       "titulo": "MSF 25/2026",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, em conformidade com o art. 52, inciso IV, da Constituição Federal, e com o art. ",
-      "url": "congresso/index.html?q=MSF%2025%2F2026",
+      "url": "congresso/votacoes/msf-25-2026/index.html",
       "keywords": "msf 25/2026 submete a apreciacao do senado federal, em conformidade com o art. 52, inciso iv, da constituicao federal, e com o art. 39, combinado com o art. 41/46, da lei nº 11.440, de 2006, o nome do senhor ricardo de souza monteiro, ministro de primeira classe da carreira de diplomata do ministerio das relacoes exteriores, para exercer o cargo de delegado permanente do brasil junto a organizacao das nacoes unidas e demais organismos internacionais, em genebra, confederacao suica.  congresso votacao"
     },
     {
@@ -14777,7 +14786,7 @@
       "pilar": "congresso",
       "titulo": "MSF 3/2026",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, de conformidade com o art. 52, inciso IV, da Constituição Federal, e com o art. ",
-      "url": "congresso/index.html?q=MSF%203%2F2026",
+      "url": "congresso/votacoes/msf-3-2026/index.html",
       "keywords": "msf 3/2026 submete a apreciacao do senado federal, de conformidade com o art. 52, inciso iv, da constituicao federal, e com o art. 39, combinado com o art. 41, da lei nº 11.440, de 2006, o nome do senhor  alexandre pena ghisleni, ministro de primeira classe da carreira de diplomata do ministerio das relacoes exteriores, para exercer o cargo de embaixador do brasil na comunidade da australia e, cumulativamente, no estado independente da papua nova guine, nas ilhas salomao, na republica de fiji, na republica de nauru e na republica de vanuatu.  congresso votacao"
     },
     {
@@ -14786,7 +14795,7 @@
       "pilar": "congresso",
       "titulo": "MSF 7/2026",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, nos termos do art. 52, inciso III, alínea “a”, e o art. 101, parágrafo único, da",
-      "url": "congresso/index.html?q=MSF%207%2F2026",
+      "url": "congresso/votacoes/msf-7-2026/index.html",
       "keywords": "msf 7/2026 submete a apreciacao do senado federal, nos termos do art. 52, inciso iii, alinea “a”, e o art. 101, paragrafo unico, da constituicao, o nome do senhor jorge rodrigo araujo messias, para exercer o cargo de ministro do supremo tribunal federal, na vaga decorrente da aposentadoria do ministro luis roberto barroso.  congresso votacao"
     },
     {
@@ -14795,7 +14804,7 @@
       "pilar": "congresso",
       "titulo": "MSF 8/2026",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, de conformidade com o art. 52, inciso III, alínea “a”, e do art. 111-A, inciso I",
-      "url": "congresso/index.html?q=MSF%208%2F2026",
+      "url": "congresso/votacoes/msf-8-2026/index.html",
       "keywords": "msf 8/2026 submete a apreciacao do senado federal, de conformidade com o art. 52, inciso iii, alinea “a”, e do art. 111-a, inciso ii, da constituicao, o nome da senhora margareth rodrigues costa, juiza do tribunal regional do trabalho da 5ª regiao, para exercer o cargo de ministra do tribunal superior do trabalho, na vaga decorrente da aposentadoria do ministro aloysio silva correa da veiga.  congresso votacao"
     },
     {
@@ -14804,7 +14813,7 @@
       "pilar": "congresso",
       "titulo": "OFS 1/2026",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, nos termos do art. 103-B, inciso III, da Constituição Federal, a indicação da Se",
-      "url": "congresso/index.html?q=OFS%201%2F2026",
+      "url": "congresso/votacoes/ofs-1-2026/index.html",
       "keywords": "ofs 1/2026 submete a apreciacao do senado federal, nos termos do art. 103-b, inciso iii, da constituicao federal, a indicacao da senhora katia magalhaes arruda, ministra do tribunal superior do trabalho, para compor o conselho nacional de justica - cnj, na vaga destinada ao tribunal superior do trabalho.  congresso votacao"
     },
     {
@@ -14813,7 +14822,7 @@
       "pilar": "congresso",
       "titulo": "OFS 2/2026",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, nos termos do art. 103-B, inciso VIII, da Constituição Federal, a indicação do S",
-      "url": "congresso/index.html?q=OFS%202%2F2026",
+      "url": "congresso/votacoes/ofs-2-2026/index.html",
       "keywords": "ofs 2/2026 submete a apreciacao do senado federal, nos termos do art. 103-b, inciso viii, da constituicao federal, a indicacao do senhor paulo regis machado botelho, desembargador do tribunal regional do trabalho da 7ª regiao, para compor o conselho nacional de justica - cnj.  congresso votacao"
     },
     {
@@ -14822,7 +14831,7 @@
       "pilar": "congresso",
       "titulo": "OFS 3/2026",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, nos termos do art. 103-B, inciso IX, da Constituição Federal, a indicação da Sen",
-      "url": "congresso/index.html?q=OFS%203%2F2026",
+      "url": "congresso/votacoes/ofs-3-2026/index.html",
       "keywords": "ofs 3/2026 submete a apreciacao do senado federal, nos termos do art. 103-b, inciso ix, da constituicao federal, a indicacao da senhora noemia aparecida garcia porto, juiza titular da 3ª vara do trabalho de taguatinga/df, para compor o conselho nacional de justica - cnj.  congresso votacao"
     },
     {
@@ -14831,7 +14840,7 @@
       "pilar": "congresso",
       "titulo": "OFS 4/2026",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, nos termos do art. 103-B, inciso II e §2º, da Constituição Federal, a indicação ",
-      "url": "congresso/index.html?q=OFS%204%2F2026",
+      "url": "congresso/votacoes/ofs-4-2026/index.html",
       "keywords": "ofs 4/2026 submete a apreciacao do senado federal, nos termos do art. 103-b, inciso ii e §2º, da constituicao federal, a indicacao do senhor benedito goncalves, ministro do superior tribunal de justica, para compor o conselho nacional de justica - cnj, no cargo de corregedor nacional de justica, no bienio 2026/2028.  congresso votacao"
     },
     {
@@ -14840,7 +14849,7 @@
       "pilar": "congresso",
       "titulo": "PDL 249/2026",
       "subtitulo": "Senado · Escolhe o Senhor Odair José da Cunha para o cargo de Ministro do Tribunal de Contas da União, nos termos do inciso II do",
-      "url": "congresso/index.html?q=PDL%20249%2F2026",
+      "url": "congresso/votacoes/pdl-249-2026/index.html",
       "keywords": "pdl 249/2026 escolhe o senhor odair jose da cunha para o cargo de ministro do tribunal de contas da uniao, nos termos do inciso ii do § 2° do art. 73 da constituicao federal e do inciso ii do art. 105 da lei n° 8.443, de 16 de julho de 1992.  congresso votacao"
     },
     {
@@ -14849,7 +14858,7 @@
       "pilar": "congresso",
       "titulo": "PDL 274/2026",
       "subtitulo": "Câmara · Aprova o texto do Acordo sobre o Reconhecimento Mútuo de Medidas de Proteção às Mulheres em Situações de Violência de Gê",
-      "url": "congresso/index.html?q=PDL%20274%2F2026",
+      "url": "congresso/votacoes/pdl-274-2026/index.html",
       "keywords": "pdl 274/2026 aprova o texto do acordo sobre o reconhecimento mutuo de medidas de protecao as mulheres em situacoes de violencia de genero entre os estados partes do mercosul e estados associados, assinado na cidade de assuncao, republica do paraguai, em 20 de julho de 2022 direitos humanos e minorias relacoes internacionais e comercio exterior congresso votacao"
     },
     {
@@ -14858,7 +14867,7 @@
       "pilar": "congresso",
       "titulo": "PDL 41/2026",
       "subtitulo": "Câmara · Aprova o texto do Acordo Provisório de Comércio entre o Mercado Comum do Sul (MERCOSUL) e seus Estados-Partes, de um lad",
-      "url": "congresso/index.html?q=PDL%2041%2F2026",
+      "url": "congresso/votacoes/pdl-41-2026/index.html",
       "keywords": "pdl 41/2026 aprova o texto do acordo provisorio de comercio entre o mercado comum do sul (mercosul) e seus estados-partes, de um lado, e a uniao europeia (ue), de outro, assinado em assuncao, paraguai, em 17 de janeiro de 2026. economia homenagens e datas comemorativas relacoes internacionais e comercio exterior congresso votacao"
     },
     {
@@ -14867,7 +14876,7 @@
       "pilar": "congresso",
       "titulo": "PDL 570/2026",
       "subtitulo": "Câmara · Aprova o texto do Acordo de Livre Comércio entre o Mercado Comum do Sul (MERCOSUL) e os Estados da Associação Europeia d",
-      "url": "congresso/index.html?q=PDL%20570%2F2026",
+      "url": "congresso/votacoes/pdl-570-2026/index.html",
       "keywords": "pdl 570/2026 aprova o texto do acordo de livre comercio entre o mercado comum do sul (mercosul) e os estados da associacao europeia de livre comercio (efta), assinado no rio de janeiro, em 16 de setembro de 2025. economia relacoes internacionais e comercio exterior congresso votacao"
     },
     {
@@ -14876,7 +14885,7 @@
       "pilar": "congresso",
       "titulo": "PDL 571/2026",
       "subtitulo": "Câmara · Aprova o texto do Acordo de Livre Comércio entre o Mercado Comum do Sul (MERCOSUL) e a República de Singapura, assinado ",
-      "url": "congresso/index.html?q=PDL%20571%2F2026",
+      "url": "congresso/votacoes/pdl-571-2026/index.html",
       "keywords": "pdl 571/2026 aprova o texto do acordo de livre comercio entre o mercado comum do sul (mercosul) e a republica de singapura, assinado no rio de janeiro, em 7 de dezembro de 2023. economia relacoes internacionais e comercio exterior congresso votacao"
     },
     {
@@ -14885,7 +14894,7 @@
       "pilar": "congresso",
       "titulo": "PDL 995/2026",
       "subtitulo": "Câmara · Escolhe o Senhor Rodrigo Otávio Soares Pacheco para o cargo de Ministro do Tribunal de Contas da União, nos termos do in",
-      "url": "congresso/index.html?q=PDL%20995%2F2026",
+      "url": "congresso/votacoes/pdl-995-2026/index.html",
       "keywords": "pdl 995/2026 escolhe o senhor rodrigo otavio soares pacheco para o cargo de ministro do tribunal de contas da uniao, nos termos do inciso ii do § 2º do art. 73 da constituicao federal, do inciso ii do art. 105 da lei nº 8.443, de 16 de julho de 1992, e do art. 2º do decreto legislativo nº 6, de 1993. administracao publica financas publicas e orcamento congresso votacao"
     },
     {
@@ -14894,7 +14903,7 @@
       "pilar": "congresso",
       "titulo": "PDL 995/2026",
       "subtitulo": "Senado · Escolhe o Senhor Rodrigo Otavio Soares Pacheco para o cargo de Ministro do Tribunal de Contas da União, nos termos do in",
-      "url": "congresso/index.html?q=PDL%20995%2F2026",
+      "url": "congresso/votacoes/pdl-995-2026/index.html",
       "keywords": "pdl 995/2026 escolhe o senhor rodrigo otavio soares pacheco para o cargo de ministro do tribunal de contas da uniao, nos termos do inciso ii do § 2º do art. 73 da constituicao federal, do inciso ii do art. 105 da lei nº 8.443, de 16 de julho de 1992, e do art. 2º do decreto legislativo nº 6, de 1993.  congresso votacao"
     },
     {
@@ -14903,7 +14912,7 @@
       "pilar": "congresso",
       "titulo": "PEC 26/2026",
       "subtitulo": "Senado · Altera a Constituição Federal para dispor sobre transparência remuneratória; o incidente de conformidade no âmbito do Co",
-      "url": "congresso/index.html?q=PEC%2026%2F2026",
+      "url": "congresso/votacoes/pec-26-2026/index.html",
       "keywords": "pec 26/2026 altera a constituicao federal para dispor sobre transparencia remuneratoria; o incidente de conformidade no ambito do conselho nacional de justica, a camara de conciliacao previa para precatorios de elevado valor; a instituicao pela uniao de contribuicao de intervencao no dominio economico sobre servicos digitais prestados por agentes economicos de grande porte; programa permanente de aperfeicoamento da gestao de beneficios; a criacao pela uniao de fundo de investimentos estruturantes; a instituicao do conselho federal de governanca fiscal; mecanismo de contencao de despesas acionado quando constatado o crescimento da divida publica; a explicitacao dos criterios para a concessao de beneficios da seguridade social nas vias administrativa e judicial; e da outras providencias.  congresso votacao"
     },
     {
@@ -14912,7 +14921,7 @@
       "pilar": "congresso",
       "titulo": "PEC 7/2026",
       "subtitulo": "Câmara · Altera a Constituição Federal para garantir recursos mínimos para o financiamento do Sistema Único de Assistência Social",
-      "url": "congresso/index.html?q=PEC%207%2F2026",
+      "url": "congresso/votacoes/pec-7-2026/index.html",
       "keywords": "pec 7/2026 altera a constituicao federal para garantir recursos minimos para o financiamento do sistema unico de assistencia social (suas) previdencia e assistencia social congresso votacao"
     },
     {
@@ -14939,7 +14948,7 @@
       "pilar": "congresso",
       "titulo": "PL 1381/2026",
       "subtitulo": "Câmara · Institui o Dia Nacional do Ceará e do Cearense e da Cearense.",
-      "url": "congresso/index.html?q=PL%201381%2F2026",
+      "url": "congresso/votacoes/pl-1381-2026/index.html",
       "keywords": "pl 1381/2026 institui o dia nacional do ceara e do cearense e da cearense. homenagens e datas comemorativas congresso votacao"
     },
     {
@@ -14948,7 +14957,7 @@
       "pilar": "congresso",
       "titulo": "PL 2366/2026",
       "subtitulo": "Câmara · Esta Lei dispõe sobre procedimentos de investigação digital e interação entre órgãos públicos e empresas privadas na rep",
-      "url": "congresso/index.html?q=PL%202366%2F2026",
+      "url": "congresso/votacoes/pl-2366-2026/index.html",
       "keywords": "pl 2366/2026 esta lei dispoe sobre procedimentos de investigacao digital e interacao entre orgaos publicos e empresas privadas na repressao a crimes administracao publica ciencia, tecnologia e inovacao comunicacoes direito penal e processual penal direitos humanos e minorias congresso votacao"
     },
     {
@@ -14957,7 +14966,7 @@
       "pilar": "congresso",
       "titulo": "PL 3083/2026",
       "subtitulo": "Câmara · Regulamenta os programas instituídos ou administrados por fornecedores de bens e serviços visando à retenção de clientes",
-      "url": "congresso/index.html?q=PL%203083%2F2026",
+      "url": "congresso/votacoes/pl-3083-2026/index.html",
       "keywords": "pl 3083/2026 regulamenta os programas instituidos ou administrados por fornecedores de bens e servicos visando a retencao de clientes, denominados programas de fidelidade, e estabelece regras sobre liquidez, transferencia, comercializacao e circulacao economica de pontos, milhas ou equivalentes. industria, comercio e servicos direito e defesa do consumidor congresso votacao"
     },
     {
@@ -14966,7 +14975,7 @@
       "pilar": "congresso",
       "titulo": "PL 3540/2026",
       "subtitulo": "Câmara · Altera a Lei nº 7.689, de 15 de dezembro de 1988, e a Lei nº 8.981, de 20 de janeiro de 1995, para fixar alíquota de Con",
-      "url": "congresso/index.html?q=PL%203540%2F2026",
+      "url": "congresso/votacoes/pl-3540-2026/index.html",
       "keywords": "pl 3540/2026 altera a lei nº 7.689, de 15 de dezembro de 1988, e a lei nº 8.981, de 20 de janeiro de 1995, para fixar aliquota de contribuicao social sobre lucro liquido – csll das sociedades resseguradoras locais e para afastar o limite de compensacao de prejuizos fiscais e bases de calculo negativas relativas as atividades de resseguro e retrocessao. economia financas publicas e orcamento industria, comercio e servicos congresso votacao"
     },
     {
@@ -14975,7 +14984,7 @@
       "pilar": "congresso",
       "titulo": "PL 3710/2026",
       "subtitulo": "Câmara · Cria a Rota Turística da Fé Jardim da Imaculada, no Município de Cidade Ocidental, Estado de Goiás.",
-      "url": "congresso/index.html?q=PL%203710%2F2026",
+      "url": "congresso/votacoes/pl-3710-2026/index.html",
       "keywords": "pl 3710/2026 cria a rota turistica da fe jardim da imaculada, no municipio de cidade ocidental, estado de goias. turismo arte, cultura e religiao homenagens e datas comemorativas cidades e desenvolvimento urbano congresso votacao"
     },
     {
@@ -14984,7 +14993,7 @@
       "pilar": "congresso",
       "titulo": "PL 4921/2026",
       "subtitulo": "Câmara · Dispõe sobre a transformação de cargos vagos no quadro permanente do Tribunal Regional do Trabalho da 18 Região, sem aum",
-      "url": "congresso/index.html?q=PL%204921%2F2026",
+      "url": "congresso/votacoes/pl-4921-2026/index.html",
       "keywords": "pl 4921/2026 dispoe sobre a transformacao de cargos vagos no quadro permanente do tribunal regional do trabalho da 18 regiao, sem aumento de despesas. administracao publica direito e justica financas publicas e orcamento trabalho e emprego congresso votacao"
     },
     {
@@ -14993,7 +15002,7 @@
       "pilar": "congresso",
       "titulo": "PL 4951/2026",
       "subtitulo": "Câmara · Cria a Universidade Federal da Fronteira Norte.",
-      "url": "congresso/index.html?q=PL%204951%2F2026",
+      "url": "congresso/votacoes/pl-4951-2026/index.html",
       "keywords": "pl 4951/2026 cria a universidade federal da fronteira norte. educacao administracao publica financas publicas e orcamento congresso votacao"
     },
     {
@@ -15002,7 +15011,7 @@
       "pilar": "congresso",
       "titulo": "PL 4952/2026",
       "subtitulo": "Câmara · Transforma os Centros Federais de Educação Tecnológica de Minas Gerais e do Rio de Janeiro, respectivamente, na Universi",
-      "url": "congresso/index.html?q=PL%204952%2F2026",
+      "url": "congresso/votacoes/pl-4952-2026/index.html",
       "keywords": "pl 4952/2026 transforma os centros federais de educacao tecnologica de minas gerais e do rio de janeiro, respectivamente, na universidade federal de ciencia e inovacao de minas gerais e na universidade federal de ciencia e inovacao do rio de janeiro, e altera a lei nº 11.892, de 29 de dezembro de 2008 educacao ciencia, tecnologia e inovacao administracao publica congresso votacao"
     },
     {
@@ -15011,7 +15020,7 @@
       "pilar": "congresso",
       "titulo": "PL 5086/2026",
       "subtitulo": "Câmara · Dispõe sobre o regime jurídico específico das associações civis sem fins lucrativos de utilidade pública que instituam s",
-      "url": "congresso/index.html?q=PL%205086%2F2026",
+      "url": "congresso/votacoes/pl-5086-2026/index.html",
       "keywords": "pl 5086/2026 dispoe sobre o regime juridico especifico das associacoes civis sem fins lucrativos de utilidade publica que instituam sistemas de beneficencia e assistencia mutua de interesse social. direito civil e processual civil previdencia e assistencia social saude trabalho e emprego congresso votacao"
     },
     {
@@ -15029,7 +15038,7 @@
       "pilar": "congresso",
       "titulo": "PL 5555/2026",
       "subtitulo": "Câmara · Altera a redação do inciso VII, do art. 6º, da Lei nº 10.826, de 2003, autorizando o porte de arma para os Oficiais de J",
-      "url": "congresso/index.html?q=PL%205555%2F2026",
+      "url": "congresso/votacoes/pl-5555-2026/index.html",
       "keywords": "pl 5555/2026 altera a redacao do inciso vii, do art. 6º, da lei nº 10.826, de 2003, autorizando o porte de arma para os oficiais de justica. defesa e seguranca congresso votacao"
     },
     {
@@ -15038,7 +15047,7 @@
       "pilar": "congresso",
       "titulo": "PL 5649/2026",
       "subtitulo": "Câmara · Autoriza a concessão de apoio financeiro aos produtores independentes de cana-de-açúcar da Região Nordeste no exercício ",
-      "url": "congresso/index.html?q=PL%205649%2F2026",
+      "url": "congresso/votacoes/pl-5649-2026/index.html",
       "keywords": "pl 5649/2026 autoriza a concessao de apoio financeiro aos produtores independentes de cana-de-acucar da regiao nordeste no exercicio de 2026 e a destinacao de recursos para linhas de financiamento reembolsavel destinadas a renovacao de frota e altera as leis nºs 9.818, de 23 de agosto de 1999, 11.540, de 12 de novembro de 2007, e 14.947, de 2 de agosto de 2024. financas publicas e orcamento economia congresso votacao"
     },
     {
@@ -15047,7 +15056,7 @@
       "pilar": "congresso",
       "titulo": "PL 5808/2026",
       "subtitulo": "Câmara · Altera o Anexo III da Lei nº 10.356, de 27 de dezembro de 2001, que dispõe sobre o Quadro de Pessoal e o Plano de Carrei",
-      "url": "congresso/index.html?q=PL%205808%2F2026",
+      "url": "congresso/votacoes/pl-5808-2026/index.html",
       "keywords": "pl 5808/2026 altera o anexo iii da lei nº 10.356, de 27 de dezembro de 2001, que dispoe sobre o quadro de pessoal e o plano de carreira do tribunal de contas da uniao e da outras providencias. administracao publica financas publicas e orcamento congresso votacao"
     },
     {
@@ -15056,7 +15065,7 @@
       "pilar": "congresso",
       "titulo": "PL 5833/2026",
       "subtitulo": "Câmara · Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para dispor sobre a sina",
-      "url": "congresso/index.html?q=PL%205833%2F2026",
+      "url": "congresso/votacoes/pl-5833-2026/index.html",
       "keywords": "pl 5833/2026 altera a lei nº 9.503, de 23 de setembro de 1997, que institui o codigo de transito brasileiro, para dispor sobre a sinalizacao vertical da travessia de pedestre. cidades e desenvolvimento urbano congresso votacao"
     },
     {
@@ -15065,7 +15074,7 @@
       "pilar": "congresso",
       "titulo": "PL 6059/2026",
       "subtitulo": "Câmara · Dispõe sobre medidas de prevenção e segurança para a prática de atividades físicas em academias de ginástica, centros de",
-      "url": "congresso/index.html?q=PL%206059%2F2026",
+      "url": "congresso/votacoes/pl-6059-2026/index.html",
       "keywords": "pl 6059/2026 dispoe sobre medidas de prevencao e seguranca para a pratica de atividades fisicas em academias de ginastica, centros de treinamento fisico e estabelecimentos similares. saude esporte e lazer congresso votacao"
     },
     {
@@ -15074,7 +15083,7 @@
       "pilar": "congresso",
       "titulo": "PL 6124/2026",
       "subtitulo": "Câmara · Altera a Lei nº 9.503, de 1997, que institui o Código de Trânsito Brasileiro, para permitir a circulação de tratores e m",
-      "url": "congresso/index.html?q=PL%206124%2F2026",
+      "url": "congresso/votacoes/pl-6124-2026/index.html",
       "keywords": "pl 6124/2026 altera a lei nº 9.503, de 1997, que institui o codigo de transito brasileiro, para permitir a circulacao de tratores e maquinas agricolas, sob condicoes especificas. agricultura, pecuaria, pesca e extrativismo cidades e desenvolvimento urbano congresso votacao"
     },
     {
@@ -15083,7 +15092,7 @@
       "pilar": "congresso",
       "titulo": "PL 6147/2026",
       "subtitulo": "Câmara · Altera o Decreto-Lei n.º 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir o uso de capacete de motociclista ",
-      "url": "congresso/index.html?q=PL%206147%2F2026",
+      "url": "congresso/votacoes/pl-6147-2026/index.html",
       "keywords": "pl 6147/2026 altera o decreto-lei n.º 2.848, de 7 de dezembro de 1940 (codigo penal), para incluir o uso de capacete de motociclista que dificulte a identificacao do agente como causa especial de aumento de pena no crime de roubo. direito penal e processual penal defesa e seguranca congresso votacao"
     },
     {
@@ -15092,7 +15101,7 @@
       "pilar": "congresso",
       "titulo": "PL 6155/2026",
       "subtitulo": "Senado · Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia di",
-      "url": "congresso/index.html?q=PL%206155%2F2026",
+      "url": "congresso/votacoes/pl-6155-2026/index.html",
       "keywords": "pl 6155/2026 institui a contribuicao de intervencao no dominio economico devida por agentes economicos de grande porte da economia digital que realizam servicos digitais de exploracao da atencao digital, intermediacao digital de bens, servicos ou conteudos ou exploracao economica de dados (cide-digital), com fundamento no art. 149, caput e § 5º, da constituicao federal, dispoe sobre o tratamento das diferencas temporarias oriundas de perdas relativas aos creditos inadimplidos, a que se refere o art. 6º da lei nº 14.467, de 16 de novembro de 2022; e altera a legislacao tributaria.  congresso votacao"
     },
     {
@@ -15101,7 +15110,7 @@
       "pilar": "congresso",
       "titulo": "PLP 11/2026",
       "subtitulo": "Senado · Altera o art. 4º, §8º, inciso V, da Lei Complementar nº 224, de 26 de dezembro de 2025.",
-      "url": "congresso/index.html?q=PLP%2011%2F2026",
+      "url": "congresso/votacoes/plp-11-2026/index.html",
       "keywords": "plp 11/2026 altera o art. 4º, §8º, inciso v, da lei complementar nº 224, de 26 de dezembro de 2025.  congresso votacao"
     },
     {
@@ -15110,7 +15119,7 @@
       "pilar": "congresso",
       "titulo": "PLP 114/2026",
       "subtitulo": "Senado · Dispõe sobre regras para renúncias de receita com o objetivo de mitigar os impactos econômicos causados pelo choque no m",
-      "url": "congresso/index.html?q=PLP%20114%2F2026",
+      "url": "congresso/votacoes/plp-114-2026/index.html",
       "keywords": "plp 114/2026 dispoe sobre regras para renuncias de receita com o objetivo de mitigar os impactos economicos causados pelo choque no mercado internacional de energia decorrente do conflito no oriente medio e excepcionaliza os beneficios tributarios destinados a politica nacional de minerais criticos e estrategicos, ao programa de desenvolvimento da industria de fertilizantes e a realizacao da copa do mundo feminina, e da outras providencias.  congresso votacao"
     },
     {
@@ -15119,7 +15128,7 @@
       "pilar": "congresso",
       "titulo": "PLP 14/2026",
       "subtitulo": "Câmara · Dispõe sobre a redução de alíquotas da Contribuição para o PIS/Pasep e da Cofins incidentes sobre a indústria química e ",
-      "url": "congresso/index.html?q=PLP%2014%2F2026",
+      "url": "congresso/votacoes/plp-14-2026/index.html",
       "keywords": "plp 14/2026 dispoe sobre a reducao de aliquotas da contribuicao para o pis/pasep e da cofins incidentes sobre a industria quimica e petroquimica, e altera a lei nº 11.196, de 21 de novembro de 2005, e a lei nº 10.865, de 30 de abril de 2004. economia energia, recursos hidricos e minerais financas publicas e orcamento industria, comercio e servicos congresso votacao"
     },
     {
@@ -15128,7 +15137,7 @@
       "pilar": "congresso",
       "titulo": "PLP 14/2026",
       "subtitulo": "Senado · Dispõe sobre a redução de alíquotas da Contribuição para o PIS/Pasep e da Cofins incidentes sobre a indústria química e ",
-      "url": "congresso/index.html?q=PLP%2014%2F2026",
+      "url": "congresso/votacoes/plp-14-2026/index.html",
       "keywords": "plp 14/2026 dispoe sobre a reducao de aliquotas da contribuicao para o pis/pasep e da cofins incidentes sobre a industria quimica e petroquimica, e altera as leis nºs 11.196, de 21 de novembro de 2005, e 10.865, de 30 de abril de 2004.  congresso votacao"
     },
     {
@@ -15137,7 +15146,7 @@
       "pilar": "congresso",
       "titulo": "PLP 186/2026",
       "subtitulo": "Senado · Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para atualizar o limite de receita bruta anual e o número d",
-      "url": "congresso/index.html?q=PLP%20186%2F2026",
+      "url": "congresso/votacoes/plp-186-2026/index.html",
       "keywords": "plp 186/2026 altera a lei complementar nº 123, de 14 de dezembro de 2006, para atualizar o limite de receita bruta anual e o numero de empregados do microempreendedor individual (mei), conceder remissao de creditos de titularidade da uniao de sua responsabilidade e dispor sobre a aplicacao da medida.  congresso votacao"
     },
     {
@@ -15146,7 +15155,7 @@
       "pilar": "congresso",
       "titulo": "PLP 299/2026",
       "subtitulo": "Senado · Altera a Lei Complementar nº 200, de 30 de agosto de 2023, para conferir ao Poder Executivo federal novos instrumentos d",
-      "url": "congresso/index.html?q=PLP%20299%2F2026",
+      "url": "congresso/votacoes/plp-299-2026/index.html",
       "keywords": "plp 299/2026 altera a lei complementar nº 200, de 30 de agosto de 2023, para conferir ao poder executivo federal novos instrumentos de gestao com vistas a garantir a estabilidade macroeconomica do pais e criar as condicoes adequadas ao crescimento socioeconomico; e da outras providencias.  congresso votacao"
     },
     {
@@ -15155,7 +15164,7 @@
       "pilar": "congresso",
       "titulo": "PLP 321/2026",
       "subtitulo": "Senado · Dispõe sobre o tratamento tributário das receitas de empresas decorrentes de Parcerias para o Desenvolvimento Produtivo ",
-      "url": "congresso/index.html?q=PLP%20321%2F2026",
+      "url": "congresso/votacoes/plp-321-2026/index.html",
       "keywords": "plp 321/2026 dispoe sobre o tratamento tributario das receitas de empresas decorrentes de parcerias para o desenvolvimento produtivo (pdp) no ambito do sistema unico de saude e dos recursos de fomento cultural; altera a lei complementar n° 214, de 16 de janeiro de 2025, para modificar o regime aplicavel ao transporte aereo brasileiro e ao credito presumido de imposto sobre bens e servicos (ibs) e contribuicao social sobre bens e servicos (cbs) nas aquisicoes de residuos solidos de coletores incentivados e instituir diferimento dos tributos no fornecimento de residuos solidos e de servicos por eles realizados; dispoe sobre a cbs nas operacoes das entidades beneficiarias da copa do mundo feminina fifa 2027; exclui incentivos a cultura e ao esporte da reducao prevista no art. 4º da lei complementar nº 224, de 26 de dezembro de 2025; e da outras providencias.  congresso votacao"
     },
     {
@@ -15164,7 +15173,7 @@
       "pilar": "congresso",
       "titulo": "PLP 342/2026",
       "subtitulo": "Senado · Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para estender o diferimento do Imposto sobre Bens e Serviços",
-      "url": "congresso/index.html?q=PLP%20342%2F2026",
+      "url": "congresso/votacoes/plp-342-2026/index.html",
       "keywords": "plp 342/2026 altera a lei complementar nº 214, de 16 de janeiro de 2025, para estender o diferimento do imposto sobre bens e servicos (ibs) e da contribuicao social sobre bens e servicos (cbs) as operacoes com produtos agropecuarios, aquicolas, pesqueiros, florestais e extrativistas vegetais in natura realizadas entre contribuintes sujeitos ao regime regular e para assegurar a manutencao dos creditos do fornecedor nas operacoes com diferimento.  congresso votacao"
     },
     {
@@ -15173,7 +15182,7 @@
       "pilar": "congresso",
       "titulo": "PLP 45/2026",
       "subtitulo": "Senado · Altera o art. 51 da Lei Complementar nº 214, de 16 de janeiro de 2025, acrescentando ao seu §2º o inciso III, a fim de r",
-      "url": "congresso/index.html?q=PLP%2045%2F2026",
+      "url": "congresso/votacoes/plp-45-2026/index.html",
       "keywords": "plp 45/2026 altera o art. 51 da lei complementar nº 214, de 16 de janeiro de 2025, acrescentando ao seu §2º o inciso iii, a fim de resguardar o direito pleno de imunidade das instituicoes filantropicas (com atuacao na educacao, saude e assistencia social, inclusive as organizacoes assistenciais e beneficentes das entidades religiosas) e evitar que haja substancial aumento de carga tributaria para o segmento, na implementacao da reforma da tributacao.  congresso votacao"
     },
     {
@@ -15182,7 +15191,7 @@
       "pilar": "congresso",
       "titulo": "PLP 55/2026",
       "subtitulo": "Senado · Estabelece condições à concessão de isenção do Imposto sobre Serviços de Qualquer Natureza (ISS) para fatos geradores re",
-      "url": "congresso/index.html?q=PLP%2055%2F2026",
+      "url": "congresso/votacoes/plp-55-2026/index.html",
       "keywords": "plp 55/2026 estabelece condicoes a concessao de isencao do imposto sobre servicos de qualquer natureza (iss) para fatos geradores relacionados a organizacao ou a realizacao da copa do mundo feminina da fifa 2027.  congresso votacao"
     },
     {
@@ -15191,7 +15200,7 @@
       "pilar": "congresso",
       "titulo": "PLP 74/2026",
       "subtitulo": "Senado · Altera a Lei Complementar nº 229, de 30 de março de 2026, para incluir o regime especial de tributação para serviços de ",
-      "url": "congresso/index.html?q=PLP%2074%2F2026",
+      "url": "congresso/votacoes/plp-74-2026/index.html",
       "keywords": "plp 74/2026 altera a lei complementar nº 229, de 30 de marco de 2026, para incluir o regime especial de tributacao para servicos de datacenter, o programa federal de financiamento de acoes de apoio as pessoas com cancer e as pessoas com deficiencia, bem como a desoneracao do imposto sobre a renda das pessoas juridicas (irpj) e da contribuicao social sobre o lucro liquido (csll) das sociedades resseguradoras locais entre as excecoes as regras aplicaveis a concessao de beneficios tributarios e altera a lei complementar nº 101, de 4 de maio de 2000 (lei de responsabilidade fiscal).  congresso votacao"
     },
     {
@@ -15200,7 +15209,7 @@
       "pilar": "congresso",
       "titulo": "PLP 77/2026",
       "subtitulo": "Senado · Dispõe sobre regras relativas a benefícios tributários e despesas obrigatórias no exercício de 2026.",
-      "url": "congresso/index.html?q=PLP%2077%2F2026",
+      "url": "congresso/votacoes/plp-77-2026/index.html",
       "keywords": "plp 77/2026 dispoe sobre regras relativas a beneficios tributarios e despesas obrigatorias no exercicio de 2026.  congresso votacao"
     },
     {
@@ -15209,7 +15218,7 @@
       "pilar": "congresso",
       "titulo": "PLP 80/2026",
       "subtitulo": "Câmara · Altera a Lei nº 14.301, de 7 de janeiro de 2022, para prorrogar o prazo de vigência da não incidência do Adicional ao Fr",
-      "url": "congresso/index.html?q=PLP%2080%2F2026",
+      "url": "congresso/votacoes/plp-80-2026/index.html",
       "keywords": "plp 80/2026 altera a lei nº 14.301, de 7 de janeiro de 2022, para prorrogar o prazo de vigencia da nao incidencia do adicional ao frete para renovacao da marinha mercante (afrmm) prevista no art. 17 da lei nº 9.432, de 8 de janeiro de 1997, nas navegacoes de cabotagem, interior fluvial e lacustre, desde que a origem ou o destino seja porto localizado na regiao norte ou nordeste do pais. economia financas publicas e orcamento industria, comercio e servicos viacao, transporte e mobilidade congresso votacao"
     },
     {
@@ -15218,7 +15227,7 @@
       "pilar": "congresso",
       "titulo": "PLP 80/2026",
       "subtitulo": "Senado · Altera a Lei nº 14.301, de 7 de janeiro de 2022, para prorrogar o prazo de vigência da não incidência do Adicional ao Fr",
-      "url": "congresso/index.html?q=PLP%2080%2F2026",
+      "url": "congresso/votacoes/plp-80-2026/index.html",
       "keywords": "plp 80/2026 altera a lei nº 14.301, de 7 de janeiro de 2022, para prorrogar o prazo de vigencia da nao incidencia do adicional ao frete para a renovacao da marinha mercante (afrmm) nas navegacoes de cabotagem, interior fluvial e lacustre, desde que a origem ou o destino seja porto localizado na regiao norte ou nordeste do pais.  congresso votacao"
     },
     {
@@ -15263,7 +15272,7 @@
       "pilar": "congresso",
       "titulo": "PRC 22/2026",
       "subtitulo": "Câmara · Altera o Regimento Interno da Câmara dos Deputados para criar a Secretaria de Monitoramento e Fiscalização das Decisões ",
-      "url": "congresso/index.html?q=PRC%2022%2F2026",
+      "url": "congresso/votacoes/prc-22-2026/index.html",
       "keywords": "prc 22/2026 altera o regimento interno da camara dos deputados para criar a secretaria de monitoramento e fiscalizacao das decisoes do sistema interamericano de direitos humanos.  congresso votacao"
     },
     {
@@ -15272,7 +15281,7 @@
       "pilar": "congresso",
       "titulo": "PRC 33/2026",
       "subtitulo": "Câmara · Altera a Resolução n. 14, de 10 de abril de 2012, que instituiu a Comissão Permanente de Disciplina.",
-      "url": "congresso/index.html?q=PRC%2033%2F2026",
+      "url": "congresso/votacoes/prc-33-2026/index.html",
       "keywords": "prc 33/2026 altera a resolucao n. 14, de 10 de abril de 2012, que instituiu a comissao permanente de disciplina.  congresso votacao"
     },
     {
@@ -15281,7 +15290,7 @@
       "pilar": "congresso",
       "titulo": "PRC 63/2026",
       "subtitulo": "Câmara · Altera o Regimento Interno da Câmara dos Deputados para dispor sobre o procedimento de elaboração e apreciação da redaçã",
-      "url": "congresso/index.html?q=PRC%2063%2F2026",
+      "url": "congresso/votacoes/prc-63-2026/index.html",
       "keywords": "prc 63/2026 altera o regimento interno da camara dos deputados para dispor sobre o procedimento de elaboracao e apreciacao da redacao final e da redacao do vencido das proposicoes. processo legislativo e atuacao parlamentar congresso votacao"
     },
     {
@@ -15335,7 +15344,7 @@
       "pilar": "congresso",
       "titulo": "MPV 1317/2025",
       "subtitulo": "Câmara · Altera a Lei nº 13.709, de 14 de agosto de 2018, para tratar da Agência Nacional de Proteção de Dados, a Lei nº 10.871, ",
-      "url": "congresso/index.html?q=MPV%201317%2F2025",
+      "url": "congresso/votacoes/mpv-1317-2025/index.html",
       "keywords": "mpv 1317/2025 altera a lei nº 13.709, de 14 de agosto de 2018, para tratar da agencia nacional de protecao de dados, a lei nº 10.871, de 20 de maio de 2004, para criar a carreira de regulacao e fiscalizacao de protecao de dados, transforma cargos no ambito do poder executivo federal, e da outras providencias. administracao publica defesa e seguranca direitos humanos e minorias congresso votacao"
     },
     {
@@ -15344,7 +15353,7 @@
       "pilar": "congresso",
       "titulo": "MSF 46/2025",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, de conformidade com o art. 52, inciso IV, da Constituição Federal, e com o art. ",
-      "url": "congresso/index.html?q=MSF%2046%2F2025",
+      "url": "congresso/votacoes/msf-46-2025/index.html",
       "keywords": "msf 46/2025 submete a apreciacao do senado federal, de conformidade com o art. 52, inciso iv, da constituicao federal, e com o art. 39, combinado com o art. 46, da lei nº 11.440, de 2006, o nome do senhor manuel adalberto carlos montenegro lopes da cruz, ministro de segunda classe do quadro especial da carreira de diplomata do ministerio das relacoes exteriores, para exercer o cargo de embaixador do brasil na jamaica.  congresso votacao"
     },
     {
@@ -15353,7 +15362,7 @@
       "pilar": "congresso",
       "titulo": "MSF 47/2025",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, de conformidade com o art. 52, inciso IV, da Constituição Federal, e com o art. ",
-      "url": "congresso/index.html?q=MSF%2047%2F2025",
+      "url": "congresso/votacoes/msf-47-2025/index.html",
       "keywords": "msf 47/2025 submete a apreciacao do senado federal, de conformidade com o art. 52, inciso iv, da constituicao federal, e com o art. 39, combinado com o art. 46, da lei nº 11.440, de 2006, o nome do senhor luis ivaldo villafane gomes santos, ministro de segunda classe do quadro especial da carreira de diplomata do ministerio das relacoes exteriores, para exercer o cargo de embaixador do brasil na republica togolesa.  congresso votacao"
     },
     {
@@ -15362,7 +15371,7 @@
       "pilar": "congresso",
       "titulo": "MSF 55/2025",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, de conformidade com o art. 52, inciso IV, da Constituição Federal, e com o art. ",
-      "url": "congresso/index.html?q=MSF%2055%2F2025",
+      "url": "congresso/votacoes/msf-55-2025/index.html",
       "keywords": "msf 55/2025 submete a apreciacao do senado federal, de conformidade com o art. 52, inciso iv, da constituicao federal, e com o art. 39, combinado com o art. 41, da lei nº 11.440, de 29 de dezembro de 2006, o nome da senhora marcia donner abreu, ministra de primeira classe da carreira de diplomata do ministerio das relacoes exteriores, para exercer o cargo de embaixadora do brasil em barbados e, cumulativamente, em antigua e barbuda e na federacao de sao cristovao e nevis.  congresso votacao"
     },
     {
@@ -15371,7 +15380,7 @@
       "pilar": "congresso",
       "titulo": "MSF 56/2025",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, de conformidade com o art. 52, inciso IV, da Constituição Federal, e com o art. ",
-      "url": "congresso/index.html?q=MSF%2056%2F2025",
+      "url": "congresso/votacoes/msf-56-2025/index.html",
       "keywords": "msf 56/2025 submete a apreciacao do senado federal, de conformidade com o art. 52, inciso iv, da constituicao federal, e com o art. 39, combinado com o art. 46, da lei nº 11.440, de 29 de dezembro de 2006, o nome do senhor pedro de castro da cunha e menezes, ministro de segunda classe do quadro especial da carreira de diplomata do ministerio das relacoes exteriores, para exercer o cargo de embaixador do brasil na republica da namibia.  congresso votacao"
     },
     {
@@ -15380,7 +15389,7 @@
       "pilar": "congresso",
       "titulo": "MSF 57/2025",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, de conformidade com o art. 52, inciso IV, da Constituição Federal, e com o art. ",
-      "url": "congresso/index.html?q=MSF%2057%2F2025",
+      "url": "congresso/votacoes/msf-57-2025/index.html",
       "keywords": "msf 57/2025 submete a apreciacao do senado federal, de conformidade com o art. 52, inciso iv, da constituicao federal, e com o art. 39, combinado com o art. 41, da lei nº 11.440, de 29 de dezembro de 2006, o nome do senhor eduardo botelho barbosa, ministro de primeira classe do quadro especial da carreira de diplomata do ministerio das relacoes exteriores, para exercer o cargo de embaixador do brasil na republica arabe da siria.  congresso votacao"
     },
     {
@@ -15389,7 +15398,7 @@
       "pilar": "congresso",
       "titulo": "MSF 61/2025",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, de conformidade com o art. 52, inciso IV, da Constituição Federal, e com o art. ",
-      "url": "congresso/index.html?q=MSF%2061%2F2025",
+      "url": "congresso/votacoes/msf-61-2025/index.html",
       "keywords": "msf 61/2025 submete a apreciacao do senado federal, de conformidade com o art. 52, inciso iv, da constituicao federal, e com o art. 39, combinado com o art. 41, da lei nº 11.440, de 2006, o nome do senhor haroldo de macedo ribeiro, ministro de primeira classe da carreira de diplomata do ministerio das relacoes exteriores, para exercer o cargo de embaixador do brasil na republica da finlandia.  congresso votacao"
     },
     {
@@ -15398,7 +15407,7 @@
       "pilar": "congresso",
       "titulo": "MSF 62/2025",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, de conformidade com o art. 52, inciso IV, da Constituição Federal, e com o art. ",
-      "url": "congresso/index.html?q=MSF%2062%2F2025",
+      "url": "congresso/votacoes/msf-62-2025/index.html",
       "keywords": "msf 62/2025 submete a apreciacao do senado federal, de conformidade com o art. 52, inciso iv, da constituicao federal, e com o art. 39, combinado com o art. 41, da lei nº 11.440, de 2006, o nome do senhor joao de mendonca lima neto, ministro de primeira classe do quadro especial da carreira de diplomata do ministerio das relacoes exteriores, para exercer o cargo de embaixador do brasil na republica do congo e, cumulativamente, na republica centro-africana.  congresso votacao"
     },
     {
@@ -15407,7 +15416,7 @@
       "pilar": "congresso",
       "titulo": "MSF 63/2025",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, de conformidade com o art. 52, inciso IV, da Constituição Federal, e com o art. ",
-      "url": "congresso/index.html?q=MSF%2063%2F2025",
+      "url": "congresso/votacoes/msf-63-2025/index.html",
       "keywords": "msf 63/2025 submete a apreciacao do senado federal, de conformidade com o art. 52, inciso iv, da constituicao federal, e com o art. 39, combinado com o art. 41, da lei nº 11.440, de 2006, o nome do senhor andre odenbreit carvalho, ministro de primeira classe da carreira de diplomata do ministerio das relacoes exteriores, para exercer o cargo de embaixador do brasil no reino da tailandia e, cumulativamente, na republica democratica popular do laos.  congresso votacao"
     },
     {
@@ -15416,7 +15425,7 @@
       "pilar": "congresso",
       "titulo": "MSF 64/2025",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, de conformidade com o art. 52, inciso IV, da Constituição Federal, e com o art. ",
-      "url": "congresso/index.html?q=MSF%2064%2F2025",
+      "url": "congresso/votacoes/msf-64-2025/index.html",
       "keywords": "msf 64/2025 submete a apreciacao do senado federal, de conformidade com o art. 52, inciso iv, da constituicao federal, e com o art. 39, combinado com o art. 41, da lei nº 11.440, de 2006, o nome do senhor fernando meirelles de azevedo pimentel, ministro de primeira classe da carreira de diplomata do ministerio das relacoes exteriores, para exercer o cargo de embaixador do brasil na republica da coreia.  congresso votacao"
     },
     {
@@ -15425,7 +15434,7 @@
       "pilar": "congresso",
       "titulo": "MSF 65/2025",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, de conformidade com o art. 52, inciso IV, da Constituição Federal, e com o art. ",
-      "url": "congresso/index.html?q=MSF%2065%2F2025",
+      "url": "congresso/votacoes/msf-65-2025/index.html",
       "keywords": "msf 65/2025 submete a apreciacao do senado federal, de conformidade com o art. 52, inciso iv, da constituicao federal, e com o art. 39, combinado com o art. 41, da lei nº 11.440, de 2006, o nome do senhor luiz cesar gasser, ministro de primeira classe da carreira de diplomata do ministerio das relacoes exteriores, para exercer o cargo de embaixador do brasil na republica da polonia.  congresso votacao"
     },
     {
@@ -15434,7 +15443,7 @@
       "pilar": "congresso",
       "titulo": "MSF 68/2025",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, de conformidade com o art. 52, inciso IV, da Constituição Federal, e com o art. ",
-      "url": "congresso/index.html?q=MSF%2068%2F2025",
+      "url": "congresso/votacoes/msf-68-2025/index.html",
       "keywords": "msf 68/2025 submete a apreciacao do senado federal, de conformidade com o art. 52, inciso iv, da constituicao federal, e com o art. 39, combinado com o art. 41, da lei nº 11.440, de 2006, o nome do senhor laudemar goncalves de aguiar neto, ministro de primeira classe do quadro especial da carreira de diplomata do ministerio das relacoes exteriores, para exercer o cargo de embaixador do brasil na republica helenica.  congresso votacao"
     },
     {
@@ -15443,7 +15452,7 @@
       "pilar": "congresso",
       "titulo": "MSF 69/2025",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, de conformidade com o art. 52, inciso IV, da Constituição Federal, e com o art. ",
-      "url": "congresso/index.html?q=MSF%2069%2F2025",
+      "url": "congresso/votacoes/msf-69-2025/index.html",
       "keywords": "msf 69/2025 submete a apreciacao do senado federal, de conformidade com o art. 52, inciso iv, da constituicao federal, e com o art. 39, combinado com o art. 41, da lei nº 11.440, de 2006, o nome do senhor alfredo cesar martinho leoni, ministro de primeira classe do quadro especial da carreira de diplomata do ministerio das relacoes exteriores, para exercer o cargo de embaixador do brasil na republica do iraque.  congresso votacao"
     },
     {
@@ -15452,7 +15461,7 @@
       "pilar": "congresso",
       "titulo": "MSF 70/2025",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, de conformidade com o art. 52, inciso IV, da Constituição Federal, e com o art. ",
-      "url": "congresso/index.html?q=MSF%2070%2F2025",
+      "url": "congresso/votacoes/msf-70-2025/index.html",
       "keywords": "msf 70/2025 submete a apreciacao do senado federal, de conformidade com o art. 52, inciso iv, da constituicao federal, e com o art. 39, combinado com o art. 41, da lei nº 11.440, de 2006, o nome do senhor claudio raja gabaglia lins, ministro de primeira classe do quadro especial da carreira de diplomata do ministerio das relacoes exteriores, para exercer o cargo de embaixador do brasil na republica democratica federal do nepal.  congresso votacao"
     },
     {
@@ -15461,7 +15470,7 @@
       "pilar": "congresso",
       "titulo": "MSF 80/2025",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, de conformidade com o art. 52, inciso IV, da Constituição Federal, e com o art. ",
-      "url": "congresso/index.html?q=MSF%2080%2F2025",
+      "url": "congresso/votacoes/msf-80-2025/index.html",
       "keywords": "msf 80/2025 submete a apreciacao do senado federal, de conformidade com o art. 52, inciso iv, da constituicao federal, e com o art. 39, combinado com o art. 41, da lei nº 11.440, de 2006, o nome do senhor jorge geraldo kadri, ministro de primeira classe do quadro especial da carreira de diplomata do ministerio das relacoes exteriores, para exercer o cargo de embaixador do brasil na republica democratica socialista do sri lanka e, cumulativamente, na republica das maldivas.  congresso votacao"
     },
     {
@@ -15470,7 +15479,7 @@
       "pilar": "congresso",
       "titulo": "MSF 83/2025",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, de conformidade com o art. 52, inciso IV, da Constituição Federal, e com o art. ",
-      "url": "congresso/index.html?q=MSF%2083%2F2025",
+      "url": "congresso/votacoes/msf-83-2025/index.html",
       "keywords": "msf 83/2025 submete a apreciacao do senado federal, de conformidade com o art. 52, inciso iv, da constituicao federal, e com o art. 39, combinado com o art. 41, da lei nº 11.440, de 2006, o nome do senhor pedro murilo ortega terra, ministro de primeira classe da carreira de diplomata do ministerio das relacoes exteriores, para exercer o cargo de embaixador do brasil na nova zelandia e, cumulativamente, no estado independente da samoa, no reino de tonga, na republica de kiribati e em tuvalu.  congresso votacao"
     },
     {
@@ -15479,7 +15488,7 @@
       "pilar": "congresso",
       "titulo": "MSF 84/2025",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, de conformidade com o art. 52, inciso IV, da Constituição Federal, e com o art. ",
-      "url": "congresso/index.html?q=MSF%2084%2F2025",
+      "url": "congresso/votacoes/msf-84-2025/index.html",
       "keywords": "msf 84/2025 submete a apreciacao do senado federal, de conformidade com o art. 52, inciso iv, da constituicao federal, e com o art. 39, combinado com o art. 41, da lei nº 11.440, de 2006, o nome do senhor joao alfredo dos anjos junior, ministro de primeira classe da carreira de diplomata do ministerio das relacoes exteriores, para exercer o cargo de embaixador do brasil na republica do quenia e, cumulativamente, na republica do uganda, na republica do burundi e na republica federal da somalia.  congresso votacao"
     },
     {
@@ -15488,7 +15497,7 @@
       "pilar": "congresso",
       "titulo": "MSF 85/2025",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, de conformidade com o art. 52, inciso IV, da Constituição Federal, e com o art. ",
-      "url": "congresso/index.html?q=MSF%2085%2F2025",
+      "url": "congresso/votacoes/msf-85-2025/index.html",
       "keywords": "msf 85/2025 submete a apreciacao do senado federal, de conformidade com o art. 52, inciso iv, da constituicao federal, e com o art. 39, combinado com o art. 46, da lei nº 11.440, de 2006, o nome do senhor ricardo primo portugal, ministro de segunda classe do quadro especial da carreira de diplomata do ministerio das relacoes exteriores, para exercer o cargo de embaixador do brasil na republica popular democratica da coreia.  congresso votacao"
     },
     {
@@ -15497,7 +15506,7 @@
       "pilar": "congresso",
       "titulo": "OFS 16/2025",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, nos termos do art. 130-A, inciso II, da Constituição Federal, a indicação do Sen",
-      "url": "congresso/index.html?q=OFS%2016%2F2025",
+      "url": "congresso/votacoes/ofs-16-2025/index.html",
       "keywords": "ofs 16/2025 submete a apreciacao do senado federal, nos termos do art. 130-a, inciso ii, da constituicao federal, a indicacao do senhor marcio barra lima, para compor o conselho nacional do ministerio publico - cnmp, na vaga destinada ao ministerio publico federal.  congresso votacao"
     },
     {
@@ -15506,7 +15515,7 @@
       "pilar": "congresso",
       "titulo": "OFS 17/2025",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, nos termos do art. 103-B, inciso VII, da Constituição Federal, a indicação do Se",
-      "url": "congresso/index.html?q=OFS%2017%2F2025",
+      "url": "congresso/votacoes/ofs-17-2025/index.html",
       "keywords": "ofs 17/2025 submete a apreciacao do senado federal, nos termos do art. 103-b, inciso vii, da constituicao federal, a indicacao do senhor ilan presser, juiz federal do tribunal regional federal da 1ª regiao, para compor o conselho nacional de justica - cnj, no bienio 2026/2028.  congresso votacao"
     },
     {
@@ -15515,7 +15524,7 @@
       "pilar": "congresso",
       "titulo": "OFS 18/2025",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, nos termos do art. 103-B, inciso VI, da Constituição Federal, a indicação da Sen",
-      "url": "congresso/index.html?q=OFS%2018%2F2025",
+      "url": "congresso/votacoes/ofs-18-2025/index.html",
       "keywords": "ofs 18/2025 submete a apreciacao do senado federal, nos termos do art. 103-b, inciso vi, da constituicao federal, a indicacao da senhora andrea cunha esmeraldo, desembargadora federal do tribunal regional federal da 2ª regiao, para compor o conselho nacional de justica - cnj, na vaga destinada ao superior tribunal de justica.  congresso votacao"
     },
     {
@@ -15524,7 +15533,7 @@
       "pilar": "congresso",
       "titulo": "OFS 19/2025",
       "subtitulo": "Senado · Submete à apreciação do Senado Federal, nos termos do art. 130-A, inciso IV, da Constituição Federal, a indicação do Sen",
-      "url": "congresso/index.html?q=OFS%2019%2F2025",
+      "url": "congresso/votacoes/ofs-19-2025/index.html",
       "keywords": "ofs 19/2025 submete a apreciacao do senado federal, nos termos do art. 130-a, inciso iv, da constituicao federal, a indicacao do senhor carl olav smith, para compor o conselho nacional do ministerio publico - cnmp, na vaga destinada ao superior tribunal de justica.  congresso votacao"
     },
     {
@@ -15533,7 +15542,7 @@
       "pilar": "congresso",
       "titulo": "PEC 1/2025",
       "subtitulo": "Senado · Altera a Constituição Federal para garantir que os recursos transferidos pela União ao Fundo Constitucional do Distrito ",
-      "url": "congresso/index.html?q=PEC%201%2F2025",
+      "url": "congresso/votacoes/pec-1-2025/index.html",
       "keywords": "pec 1/2025 altera a constituicao federal para garantir que os recursos transferidos pela uniao ao fundo constitucional do distrito federal (fcdf) sejam corrigidos anualmente pela variacao da receita corrente liquida (rcl) da uniao.  congresso votacao"
     },
     {
@@ -15542,7 +15551,7 @@
       "pilar": "congresso",
       "titulo": "PEC 18/2025",
       "subtitulo": "Senado · Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art.76 do Ato das Disposi",
-      "url": "congresso/index.html?q=PEC%2018%2F2025",
+      "url": "congresso/votacoes/pec-18-2025/index.html",
       "keywords": "pec 18/2025 altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-b, 130-a e 144 da constituicao federal e o art.76 do ato das disposicoes constitucionais transitorias; acrescenta os arts. 144-a e 144-b a constituicao federal e os arts. 139, 140 e 141 ao ato das disposicoes constitucionais transitorias; e da outras providencias.  congresso votacao"
     },
     {
@@ -15551,7 +15560,7 @@
       "pilar": "congresso",
       "titulo": "PEC 22/2025",
       "subtitulo": "Senado · Acrescenta o art. 139 ao Ato das Disposições Constitucionais Transitórias (ADCT), para instituir a Política Nacional de ",
-      "url": "congresso/index.html?q=PEC%2022%2F2025",
+      "url": "congresso/votacoes/pec-22-2025/index.html",
       "keywords": "pec 22/2025 acrescenta o art. 139 ao ato das disposicoes constitucionais transitorias (adct), para instituir a politica nacional de apoio a atividade de transporte rodoviario profissional.  congresso votacao"
     },
     {
@@ -15560,7 +15569,7 @@
       "pilar": "congresso",
       "titulo": "PL 1842/2025",
       "subtitulo": "Câmara · Reconhece o futebol praticado no Brasil como manifestação da cultura nacional e patrimônio cultural imaterial do povo br",
-      "url": "congresso/index.html?q=PL%201842%2F2025",
+      "url": "congresso/votacoes/pl-1842-2025/index.html",
       "keywords": "pl 1842/2025 reconhece o futebol praticado no brasil como manifestacao da cultura nacional e patrimonio cultural imaterial do povo brasileiro. arte, cultura e religiao esporte e lazer homenagens e datas comemorativas congresso votacao"
     },
     {
@@ -15569,7 +15578,7 @@
       "pilar": "congresso",
       "titulo": "PL 2213/2025",
       "subtitulo": "Câmara · Altera a Lei nº 13.999, de 18 de maio de 2020, para autorizar a utilização de recursos não comprometidos do Fundo Garant",
-      "url": "congresso/index.html?q=PL%202213%2F2025",
+      "url": "congresso/votacoes/pl-2213-2025/index.html",
       "keywords": "pl 2213/2025 altera a lei nº 13.999, de 18 de maio de 2020, para autorizar a utilizacao de recursos nao comprometidos do fundo garantidor de operacoes (fgo) para a cobertura de operacoes contratadas no ambito do programa nacional de fortalecimento da agricultura familiar (pronaf). agricultura, pecuaria, pesca e extrativismo economia financas publicas e orcamento congresso votacao"
     },
     {
@@ -15587,7 +15596,7 @@
       "pilar": "congresso",
       "titulo": "PL 3158/2025",
       "subtitulo": "Câmara · Torna insuscetíveis de fiança os crimes relacionados à pedofilia.",
-      "url": "congresso/index.html?q=PL%203158%2F2025",
+      "url": "congresso/votacoes/pl-3158-2025/index.html",
       "keywords": "pl 3158/2025 torna insuscetiveis de fianca os crimes relacionados a pedofilia. direito penal e processual penal direitos humanos e minorias congresso votacao"
     },
     {
@@ -15605,7 +15614,7 @@
       "pilar": "congresso",
       "titulo": "PL 3652/2025",
       "subtitulo": "Câmara · Inclui teste vocacional como instrumento não avaliativo nas edições do 3o ano do ensino médio do Saeb e do Enem, para ap",
-      "url": "congresso/index.html?q=PL%203652%2F2025",
+      "url": "congresso/votacoes/pl-3652-2025/index.html",
       "keywords": "pl 3652/2025 inclui teste vocacional como instrumento nao avaliativo nas edicoes do 3o ano do ensino medio do saeb e do enem, para apoio a tomada de decisao dos jovens brasileiros. educacao trabalho e emprego congresso votacao"
     },
     {
@@ -15614,7 +15623,7 @@
       "pilar": "congresso",
       "titulo": "PL 3998/2025",
       "subtitulo": "Câmara · Altera a Lei nº 9.394, de 20 de dezembro de 1996, para permitir que despesas com programas suplementares de saúde visual",
-      "url": "congresso/index.html?q=PL%203998%2F2025",
+      "url": "congresso/votacoes/pl-3998-2025/index.html",
       "keywords": "pl 3998/2025 altera a lei nº 9.394, de 20 de dezembro de 1996, para permitir que despesas com programas suplementares de saude visual, com terapias multidisciplinares para alunos neurodivergentes e com atendimento especializado a alunos com deficiencia auditiva, todos da educacao basica publica, sejam consideradas como de manutencao e desenvolvimento do ensino. direitos humanos e minorias educacao saude congresso votacao"
     },
     {
@@ -15632,7 +15641,7 @@
       "pilar": "congresso",
       "titulo": "PL 4578/2025",
       "subtitulo": "Câmara · Dispõe sobre as diretrizes para o desenvolvimento do futebol feminino na República Federativa do Brasil e dá outras prov",
-      "url": "congresso/index.html?q=PL%204578%2F2025",
+      "url": "congresso/votacoes/pl-4578-2025/index.html",
       "keywords": "pl 4578/2025 dispoe sobre as diretrizes para o desenvolvimento do futebol feminino na republica federativa do brasil e da outras providencias. direitos humanos e minorias esporte e lazer trabalho e emprego congresso votacao"
     },
     {
@@ -15641,7 +15650,7 @@
       "pilar": "congresso",
       "titulo": "PL 4675/2025",
       "subtitulo": "Senado · Altera a Lei nº 12.529, de 30 de novembro de 2011, a fim de dispor sobre os processos administrativos para designação de",
-      "url": "congresso/index.html?q=PL%204675%2F2025",
+      "url": "congresso/votacoes/pl-4675-2025/index.html",
       "keywords": "pl 4675/2025 altera a lei nº 12.529, de 30 de novembro de 2011, a fim de dispor sobre os processos administrativos para designacao de agentes economicos de relevancia sistemica em mercados digitais e para estabelecimento de obrigacoes especiais a esses agentes e de criar a superintendencia especial de relevancia sistemica, livre concorrencia e defesa do consumidor em mercados digitais no ambito do conselho administrativo de defesa economica (cade).  congresso votacao"
     },
     {
@@ -15650,7 +15659,7 @@
       "pilar": "congresso",
       "titulo": "PL 4913/2025",
       "subtitulo": "Câmara · Torna obrigatória a emissão de atestado médico para acompanhante responsável legal de crianças menores de 12 (doze) anos",
-      "url": "congresso/index.html?q=PL%204913%2F2025",
+      "url": "congresso/votacoes/pl-4913-2025/index.html",
       "keywords": "pl 4913/2025 torna obrigatoria a emissao de atestado medico para acompanhante responsavel legal de criancas menores de 12 (doze) anos, pelo periodo em que for recomendado o repouso da crianca e da outras providencias. direitos humanos e minorias saude trabalho e emprego congresso votacao"
     },
     {
@@ -15659,7 +15668,7 @@
       "pilar": "congresso",
       "titulo": "PL 5239/2025",
       "subtitulo": "Câmara · Dispõe sobre a viabilização da primeira consulta ginecológica a partir dos 10 anos de idade no âmbito do Sistema Único d",
-      "url": "congresso/index.html?q=PL%205239%2F2025",
+      "url": "congresso/votacoes/pl-5239-2025/index.html",
       "keywords": "pl 5239/2025 dispoe sobre a viabilizacao da primeira consulta ginecologica a partir dos 10 anos de idade no ambito do sistema unico de saude – sus, visando a promocao da saude reprodutiva e preventiva de meninas. direitos humanos e minorias saude congresso votacao"
     },
     {
@@ -15668,7 +15677,7 @@
       "pilar": "congresso",
       "titulo": "PL 5294/2025",
       "subtitulo": "Câmara · Institui a Política Nacional de Tecnologia e Inovação Social, define suas diretrizes e objetivos, estabelece atribuições",
-      "url": "congresso/index.html?q=PL%205294%2F2025",
+      "url": "congresso/votacoes/pl-5294-2025/index.html",
       "keywords": "pl 5294/2025 institui a politica nacional de tecnologia e inovacao social, define suas diretrizes e objetivos, estabelece atribuicoes para instituicoes de ciencia e tecnologia, cria o comite tecnico de avaliacao de conformidade, disciplina mecanismos de compras publicas e o regime de propriedade intelectual, e da outras providencias. agricultura, pecuaria, pesca e extrativismo ciencia, tecnologia e inovacao previdencia e assistencia social congresso votacao"
     },
     {
@@ -15677,7 +15686,7 @@
       "pilar": "congresso",
       "titulo": "PL 5319/2025",
       "subtitulo": "Câmara · Aperfeiçoa a legislação sanitária e de defesa do consumidor para coibir fraudes, adulterações e irregularidades na comer",
-      "url": "congresso/index.html?q=PL%205319%2F2025",
+      "url": "congresso/votacoes/pl-5319-2025/index.html",
       "keywords": "pl 5319/2025 aperfeicoa a legislacao sanitaria e de defesa do consumidor para coibir fraudes, adulteracoes e irregularidades na comercializacao de suplementos alimentares e da outras providencias. direito e defesa do consumidor industria, comercio e servicos saude congresso votacao"
     },
     {
@@ -15686,7 +15695,7 @@
       "pilar": "congresso",
       "titulo": "PL 5582/2025",
       "subtitulo": "Câmara · Altera a Lei nº 12.850, de 2 de agosto de 2013, o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, o Decre",
-      "url": "congresso/index.html?q=PL%205582%2F2025",
+      "url": "congresso/votacoes/pl-5582-2025/index.html",
       "keywords": "pl 5582/2025 altera a lei nº 12.850, de 2 de agosto de 2013, o decreto-lei nº 2.848, de 7 de dezembro de 1940 – codigo penal, o decreto-lei nº 3.689, de 3 de outubro de 1941 – codigo de processo penal, a lei nº 8.072, de 25 de julho de 1990, a lei nº 7.960, de 21 de dezembro de 1989, e a lei nº 7.210, de 11 de julho de 1984, para dispor sobre o combate as organizacoes criminosas no pais. administracao publica defesa e seguranca direito penal e processual penal congresso votacao"
     },
     {
@@ -15704,7 +15713,7 @@
       "pilar": "congresso",
       "titulo": "PL 5961/2025",
       "subtitulo": "Câmara · Autoriza a criação do Fundo de Crédito à Exportação (FCE), e altera a Lei nº 5.662, de 21 de junho de 1971, para autoriz",
-      "url": "congresso/index.html?q=PL%205961%2F2025",
+      "url": "congresso/votacoes/pl-5961-2025/index.html",
       "keywords": "pl 5961/2025 autoriza a criacao do fundo de credito a exportacao (fce), e altera a lei nº 5.662, de 21 de junho de 1971, para autorizar a constituicao de subsidiarias e controladas pelo banco nacional de desenvolvimento economico e social (bndes), e a lei nº 12.712, de 30 de agosto de 2012, para adequar normas operacionais de garantia para operacoes de seguro de credito a exportacao economia financas publicas e orcamento industria, comercio e servicos relacoes internacionais e comercio exterior congresso votacao"
     },
     {
@@ -15713,7 +15722,7 @@
       "pilar": "congresso",
       "titulo": "PL 6000/2025",
       "subtitulo": "Câmara · Veda e sanciona como propaganda enganosa publicidade que estimule o uso livre de suplemento alimentar baseada em sugestã",
-      "url": "congresso/index.html?q=PL%206000%2F2025",
+      "url": "congresso/votacoes/pl-6000-2025/index.html",
       "keywords": "pl 6000/2025 veda e sanciona como propaganda enganosa publicidade que estimule o uso livre de suplemento alimentar baseada em sugestao de beneficio e seguranca nao comprovados ou ocultacao de risco; altera a lei n° 8.078, de 11 de setembro de 1990, para tornar corresponsavel pelos respectivos crimes quem patrocina a oferta de produtos de modo enganoso ou prejudicial a saude e majorar a pena para os casos de propaganda restrita; altera a lei n° 9.294, de 15 de julho de 1996, para considerar as redes sociais como meios de divulgacao publicitaria dos medicamentos a que se refere e criar vedacao a publicidade que estimule o uso livre de medicamentos e outras substancias nefrotoxicas; e altera a lei n° 9.782, de 26 de janeiro de 1999, para atribuir competencia a agencia nacional de vigilancia sanitaria para classificar produtos quanto a sua nefrotoxidade, e da outras providencias. direito e defesa do consumidor industria, comercio e servicos saude congresso votacao"
     },
     {
@@ -15722,7 +15731,7 @@
       "pilar": "congresso",
       "titulo": "PL 6132/2025",
       "subtitulo": "Câmara · Cria a Universidade Federal Indígena.",
-      "url": "congresso/index.html?q=PL%206132%2F2025",
+      "url": "congresso/votacoes/pl-6132-2025/index.html",
       "keywords": "pl 6132/2025 cria a universidade federal indigena. administracao publica direitos humanos e minorias educacao congresso votacao"
     },
     {
@@ -15731,7 +15740,7 @@
       "pilar": "congresso",
       "titulo": "PL 6133/2025",
       "subtitulo": "Câmara · Cria a Universidade Federal do Esporte.",
-      "url": "congresso/index.html?q=PL%206133%2F2025",
+      "url": "congresso/votacoes/pl-6133-2025/index.html",
       "keywords": "pl 6133/2025 cria a universidade federal do esporte. administracao publica direitos humanos e minorias educacao esporte e lazer congresso votacao"
     },
     {
@@ -15740,7 +15749,7 @@
       "pilar": "congresso",
       "titulo": "PL 6140/2025",
       "subtitulo": "Câmara · Acrescenta dispositivo à Lei nº 10.714, de 13 de agosto de 2003, para tornar obrigatória a divulgação do serviço Ligue 1",
-      "url": "congresso/index.html?q=PL%206140%2F2025",
+      "url": "congresso/votacoes/pl-6140-2025/index.html",
       "keywords": "pl 6140/2025 acrescenta dispositivo a lei nº 10.714, de 13 de agosto de 2003, para tornar obrigatoria a divulgacao do servico ligue 180 em noticias e informacoes relativas a violencia contra a mulher veiculadas em qualquer meio de comunicacao. comunicacoes direitos humanos e minorias congresso votacao"
     },
     {
@@ -15749,7 +15758,7 @@
       "pilar": "congresso",
       "titulo": "PL 657/2025",
       "subtitulo": "Câmara · Altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a exi",
-      "url": "congresso/index.html?q=PL%20657%2F2025",
+      "url": "congresso/votacoes/pl-657-2025/index.html",
       "keywords": "pl 657/2025 altera a lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educacao nacional (ldb), para dispensar a existencia de diagnostico clinico ou apresentacao de laudo medico para educacao especial. direitos humanos e minorias educacao saude congresso votacao"
     },
     {
@@ -15758,7 +15767,7 @@
       "pilar": "congresso",
       "titulo": "PLP 109/2025",
       "subtitulo": "Senado · Dispõe sobre o acesso da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) às informações fiscais dos ag",
-      "url": "congresso/index.html?q=PLP%20109%2F2025",
+      "url": "congresso/votacoes/plp-109-2025/index.html",
       "keywords": "plp 109/2025 dispoe sobre o acesso da agencia nacional do petroleo, gas natural e biocombustiveis (anp) as informacoes fiscais dos agentes regulados para fins de fiscalizacao e regulacao do setor, nos termos do § 1º do art. 145 da constituicao federal.  congresso votacao"
     },
     {
@@ -15767,7 +15776,7 @@
       "pilar": "congresso",
       "titulo": "PLP 230/2025",
       "subtitulo": "Câmara · Altera a Lei Complementar nº 101, de 4 de maio de 2000, para vedar a limitação de empenho e movimentação financeira das ",
-      "url": "congresso/index.html?q=PLP%20230%2F2025",
+      "url": "congresso/votacoes/plp-230-2025/index.html",
       "keywords": "plp 230/2025 altera a lei complementar nº 101, de 4 de maio de 2000, para vedar a limitacao de empenho e movimentacao financeira das despesas relativas ao fundo de universalizacao dos servicos de telecomunicacoes, e a lei nº 9.998, de 17 de agosto de 2000, para os fins que especifica. administracao publica comunicacoes financas publicas e orcamento congresso votacao"
     },
     {
@@ -15776,7 +15785,7 @@
       "pilar": "congresso",
       "titulo": "PLP 230/2025",
       "subtitulo": "Senado · Altera a Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), para vedar a limitação de empen",
-      "url": "congresso/index.html?q=PLP%20230%2F2025",
+      "url": "congresso/votacoes/plp-230-2025/index.html",
       "keywords": "plp 230/2025 altera a lei complementar nº 101, de 4 de maio de 2000 (lei de responsabilidade fiscal), para vedar a limitacao de empenho e movimentacao financeira das despesas relativas ao fundo de universalizacao dos servicos de telecomunicacoes (fust), e a lei nº 9.998, de 17 de agosto de 2000, para os fins que especifica.  congresso votacao"
     },
     {
@@ -15785,7 +15794,7 @@
       "pilar": "congresso",
       "titulo": "PLP 73/2025",
       "subtitulo": "Senado · Altera o art. 9º da Lei Complementar nº 101, de 4 de maio de 2000, para ressalvar despesas das agências reguladoras fede",
-      "url": "congresso/index.html?q=PLP%2073%2F2025",
+      "url": "congresso/votacoes/plp-73-2025/index.html",
       "keywords": "plp 73/2025 altera o art. 9º da lei complementar nº 101, de 4 de maio de 2000, para ressalvar despesas das agencias reguladoras federais da limitacao de empenho e movimentacao financeira.  congresso votacao"
     },
     {
@@ -15794,7 +15803,7 @@
       "pilar": "congresso",
       "titulo": "PRC 71/2025",
       "subtitulo": "Câmara · Cria a Bancada Cristã da Câmara dos Deputados e dá outras providências",
-      "url": "congresso/index.html?q=PRC%2071%2F2025",
+      "url": "congresso/votacoes/prc-71-2025/index.html",
       "keywords": "prc 71/2025 cria a bancada crista da camara dos deputados e da outras providencias processo legislativo e atuacao parlamentar congresso votacao"
     },
     {
@@ -15803,7 +15812,7 @@
       "pilar": "congresso",
       "titulo": "PRC 80/2025",
       "subtitulo": "Câmara · Altera o Regimento Interno da Câmara dos Deputados, para permitir que os membros efetivos da Mesa Diretora possam fazer ",
-      "url": "congresso/index.html?q=PRC%2080%2F2025",
+      "url": "congresso/votacoes/prc-80-2025/index.html",
       "keywords": "prc 80/2025 altera o regimento interno da camara dos deputados, para permitir que os membros efetivos da mesa diretora possam fazer parte de lideranca e de comissoes permanentes e temporarias. processo legislativo e atuacao parlamentar congresso votacao"
     },
     {
@@ -15812,7 +15821,7 @@
       "pilar": "congresso",
       "titulo": "PDL 717/2024",
       "subtitulo": "Câmara · Susta o art. 2º do Decreto nº 1.775, de 8 de janeiro de 1996, que “dispõe sobre o procedimento administrativo de demarca",
-      "url": "congresso/index.html?q=PDL%20717%2F2024",
+      "url": "congresso/votacoes/pdl-717-2024/index.html",
       "keywords": "pdl 717/2024 susta o art. 2º do decreto nº 1.775, de 8 de janeiro de 1996, que “dispoe sobre o procedimento administrativo de demarcacao das terras indigenas e da outras providencias”, o decreto nº 12.289, de 4 de dezembro de 2024, que “homologa a demarcacao administrativa da terra indigena toldo imbu, localizada no municipio de abelardo luz, estado de santa catarina”, e o decreto  nº 12.290, de 4 de dezembro de 2024, que “homologa a demarcacao administrativa da terra indigena morro dos cavalos, localizada no municipio de palhoca, estado de santa catarina”. administracao publica cidades e desenvolvimento urbano estrutura fundiaria congresso votacao"
     },
     {
@@ -15821,7 +15830,7 @@
       "pilar": "congresso",
       "titulo": "PDL 720/2024",
       "subtitulo": "Câmara · Aprova o texto da Convenção nº 187 da Organização Internacional do Trabalho (OIT) sobre o Marco Promocional para a Segur",
-      "url": "congresso/index.html?q=PDL%20720%2F2024",
+      "url": "congresso/votacoes/pdl-720-2024/index.html",
       "keywords": "pdl 720/2024 aprova o texto da convencao nº 187 da organizacao internacional do trabalho (oit) sobre o marco promocional para a seguranca e a saude no trabalho (sst), adotada durante a 95ª conferencia internacional do trabalho, em maio de 2006. relacoes internacionais e comercio exterior saude trabalho e emprego congresso votacao"
     },
     {
@@ -15830,7 +15839,7 @@
       "pilar": "congresso",
       "titulo": "PL 1445/2024",
       "subtitulo": "Câmara · Dispõe sobre a adoção de protocolo pelas instituições de ensino, públicas e privadas, em casos de preconceito, intolerân",
-      "url": "congresso/index.html?q=PL%201445%2F2024",
+      "url": "congresso/votacoes/pl-1445-2024/index.html",
       "keywords": "pl 1445/2024 dispoe sobre a adocao de protocolo pelas instituicoes de ensino, publicas e privadas, em casos de preconceito, intolerancia, injuria,bullying ou discriminacao racial. direito e justica direitos humanos e minorias educacao congresso votacao"
     },
     {
@@ -15839,7 +15848,7 @@
       "pilar": "congresso",
       "titulo": "PL 1974/2024",
       "subtitulo": "Câmara · Institui a Política Nacional de Prevenção e Combate ao racismo nas Escolas.",
-      "url": "congresso/index.html?q=PL%201974%2F2024",
+      "url": "congresso/votacoes/pl-1974-2024/index.html",
       "keywords": "pl 1974/2024 institui a politica nacional de prevencao e combate ao racismo nas escolas. direito penal e processual penal direitos humanos e minorias educacao congresso votacao"
     },
     {
@@ -15848,7 +15857,7 @@
       "pilar": "congresso",
       "titulo": "PL 25/2024",
       "subtitulo": "Câmara · Altera a Lei nº 9.503, de 23 de setembro de 1997 - Código de Trânsito Brasileiro, para estabelecer a cassação do Documen",
-      "url": "congresso/index.html?q=PL%2025%2F2024",
+      "url": "congresso/votacoes/pl-25-2024/index.html",
       "keywords": "pl 25/2024 altera a lei nº 9.503, de 23 de setembro de 1997 - codigo de transito brasileiro, para estabelecer a cassacao do documento de habilitacao do infrator que abandonar animal na rua, e da outras providencias. meio ambiente e desenvolvimento sustentavel viacao, transporte e mobilidade congresso votacao"
     },
     {
@@ -15857,7 +15866,7 @@
       "pilar": "congresso",
       "titulo": "PL 2616/2024",
       "subtitulo": "Câmara · Altera o art. 127 da Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para dispor sobre a perda dos dias re",
-      "url": "congresso/index.html?q=PL%202616%2F2024",
+      "url": "congresso/votacoes/pl-2616-2024/index.html",
       "keywords": "pl 2616/2024 altera o art. 127 da lei nº 7.210, de 11 de julho de 1984 – lei de execucao penal, para dispor sobre a perda dos dias remidos. direito penal e processual penal direitos humanos e minorias congresso votacao"
     },
     {
@@ -15866,7 +15875,7 @@
       "pilar": "congresso",
       "titulo": "PL 2841/2024",
       "subtitulo": "Câmara · Institui o Programa Nacional de Fomento às Escolas Resilientes e dá outras providências.",
-      "url": "congresso/index.html?q=PL%202841%2F2024",
+      "url": "congresso/votacoes/pl-2841-2024/index.html",
       "keywords": "pl 2841/2024 institui o programa nacional de fomento as escolas resilientes e da outras providencias. cidades e desenvolvimento urbano defesa e seguranca educacao meio ambiente e desenvolvimento sustentavel congresso votacao"
     },
     {
@@ -15875,7 +15884,7 @@
       "pilar": "congresso",
       "titulo": "PL 3453/2024",
       "subtitulo": "Câmara · Altera a Lei nº 8.935, de 18 de novembro de 1994, que regulamenta os serviços notariais e de registro, para incluir a re",
-      "url": "congresso/index.html?q=PL%203453%2F2024",
+      "url": "congresso/votacoes/pl-3453-2024/index.html",
       "keywords": "pl 3453/2024 altera a lei nº 8.935, de 18 de novembro de 1994, que regulamenta os servicos notariais e de registro, para incluir a responsabilidade administrativa dos notarios e registradores. direito civil e processual civil congresso votacao"
     },
     {
@@ -15884,7 +15893,7 @@
       "pilar": "congresso",
       "titulo": "PL 36/2024",
       "subtitulo": "Câmara · Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para proibir, temporariamente, o acesso à rede m",
-      "url": "congresso/index.html?q=PL%2036%2F2024",
+      "url": "congresso/votacoes/pl-36-2024/index.html",
       "keywords": "pl 36/2024 altera o decreto-lei nº 2.848, de 7 de dezembro de 1940 (codigo penal), para proibir, temporariamente, o acesso a rede mundial de computadores por individuos condenados pela pratica de crimes com a utilizacao dessa ferramenta, e da outras providencias. direito penal e processual penal congresso votacao"
     },
     {
@@ -15893,7 +15902,7 @@
       "pilar": "congresso",
       "titulo": "PL 429/2024",
       "subtitulo": "Câmara · Dispõe sobre as custas devidas à União, na Justiça Federal de primeiro e segundo graus, e dá outras providências.\r\n\r\nNOV",
-      "url": "congresso/index.html?q=PL%20429%2F2024",
+      "url": "congresso/votacoes/pl-429-2024/index.html",
       "keywords": "pl 429/2024 dispoe sobre as custas devidas a uniao, na justica federal de primeiro e segundo graus, e da outras providencias.\r\n\r\nnova ementa: dispoe sobre as custas judiciais no ambito da justica federal; cria o fundo especial da justica federal (fejufe); e revoga a lei nº 9.289, de 4 de julho de 1996. administracao publica congresso votacao"
     },
     {
@@ -15902,7 +15911,7 @@
       "pilar": "congresso",
       "titulo": "PL 4397/2024",
       "subtitulo": "Câmara · Veda a disposição em convenção condominial de cláusula que restrinja, de qualquer forma, a locação de imóveis comerciais",
-      "url": "congresso/index.html?q=PL%204397%2F2024",
+      "url": "congresso/votacoes/pl-4397-2024/index.html",
       "keywords": "pl 4397/2024 veda a disposicao em convencao condominial de clausula que restrinja, de qualquer forma, a locacao de imoveis comerciais para agremiacoes partidarias. direito civil e processual civil politica, partidos e eleicoes congresso votacao"
     },
     {
@@ -15911,7 +15920,7 @@
       "pilar": "congresso",
       "titulo": "PL 539/2024",
       "subtitulo": "Câmara · Altera a Lei nº 7.565, de 19 de dezembro de 1986, que institui o Código Brasileiro de Aeronáutica, para estabelecer hipó",
-      "url": "congresso/index.html?q=PL%20539%2F2024",
+      "url": "congresso/votacoes/pl-539-2024/index.html",
       "keywords": "pl 539/2024 altera a lei nº 7.565, de 19 de dezembro de 1986, que institui o codigo brasileiro de aeronautica, para estabelecer hipoteses de autorizacao da realizacao de servicos aereos de transporte domestico por empresas sul-americanas na amazonia legal viacao, transporte e mobilidade congresso votacao"
     },
     {
@@ -15920,7 +15929,7 @@
       "pilar": "congresso",
       "titulo": "PL 805/2024",
       "subtitulo": "Câmara · Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para coibir a obsolescência programad",
-      "url": "congresso/index.html?q=PL%20805%2F2024",
+      "url": "congresso/votacoes/pl-805-2024/index.html",
       "keywords": "pl 805/2024 altera a lei nº 8.078, de 11 de setembro de 1990 (codigo de defesa do consumidor), para coibir a obsolescencia programada e regular o direito ao reparo direito e defesa do consumidor industria, comercio e servicos congresso votacao"
     },
     {
@@ -15929,7 +15938,7 @@
       "pilar": "congresso",
       "titulo": "PLP 6/2024",
       "subtitulo": "Senado · Dispõe sobre normas gerais aplicáveis ao desmembramento de Municípios, nos termos do § 4º do art. 18 da Constituição Fed",
-      "url": "congresso/index.html?q=PLP%206%2F2024",
+      "url": "congresso/votacoes/plp-6-2024/index.html",
       "keywords": "plp 6/2024 dispoe sobre normas gerais aplicaveis ao desmembramento de municipios, nos termos do § 4º do art. 18 da constituicao federal.  congresso votacao"
     },
     {
@@ -15938,7 +15947,7 @@
       "pilar": "congresso",
       "titulo": "PL 1435/2023",
       "subtitulo": "Câmara · Dispõe sobre a obrigatoriedade da afixação de cartazes ilustrativos sobre o método pré-hospitalar denominado Manobra de ",
-      "url": "congresso/index.html?q=PL%201435%2F2023",
+      "url": "congresso/votacoes/pl-1435-2023/index.html",
       "keywords": "pl 1435/2023 dispoe sobre a obrigatoriedade da afixacao de cartazes ilustrativos sobre o metodo pre-hospitalar denominado manobra de heimlich nas instituicoes de ensino e para outros nos estabelecimentos.\r\n\r\nnova ementa: institui a campanha nacional permanente recrutando anjos; obriga os estabelecimentos a afixar cartazes sobre manobras para desobstrucao das vias respiratorias; e altera a lei nº 8.069, de 13 de julho de 1990 (estatuto da crianca e do adolescente). defesa e seguranca saude congresso votacao"
     },
     {
@@ -15947,7 +15956,7 @@
       "pilar": "congresso",
       "titulo": "PL 1799/2023",
       "subtitulo": "Câmara · Institui campanha para avaliação completa e periódica da saúde da mulher por profissional de saúde e para a promoção da ",
-      "url": "congresso/index.html?q=PL%201799%2F2023",
+      "url": "congresso/votacoes/pl-1799-2023/index.html",
       "keywords": "pl 1799/2023 institui campanha para avaliacao completa e periodica da saude da mulher por profissional de saude e para a promocao da conscientizacao acerca da importancia da prevencao de doencas. saude congresso votacao"
     },
     {
@@ -15956,7 +15965,7 @@
       "pilar": "congresso",
       "titulo": "PL 1828/2023",
       "subtitulo": "Câmara · Autoriza a instalação, em todo o território nacional, de câmeras de reconhecimento facial nas estações ferroviárias e ro",
-      "url": "congresso/index.html?q=PL%201828%2F2023",
+      "url": "congresso/votacoes/pl-1828-2023/index.html",
       "keywords": "pl 1828/2023 autoriza a instalacao, em todo o territorio nacional, de cameras de reconhecimento facial nas estacoes ferroviarias e rodoviarias, no interior dos vagoes das composicoes, em vias publicas e reparticoes publicas; e da outras providencias. administracao publica defesa e seguranca viacao, transporte e mobilidade congresso votacao"
     },
     {
@@ -15974,7 +15983,7 @@
       "pilar": "congresso",
       "titulo": "PL 2720/2023",
       "subtitulo": "Senado · Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam respondendo a investi",
-      "url": "congresso/index.html?q=PL%202720%2F2023",
+      "url": "congresso/votacoes/pl-2720-2023/index.html",
       "keywords": "pl 2720/2023 tipifica crimes de discriminacao contra pessoas expostas politicamente, contra pessoas que estejam respondendo a investigacao preliminar, a termo circunstanciado, a inquerito ou a qualquer outro procedimento investigatorio de infracao penal, civil ou administrativa ou contra pessoas que figurem como parte re de processo judicial em curso; altera a lei nº 13.506, de 13 de novembro de 2017, para prescrever os procedimentos a serem adotados pelas instituicoes financeiras nos casos de negativa de abertura ou manutencao de conta ou de recusa na concessao de credito; e da outras providencias.  congresso votacao"
     },
     {
@@ -15983,7 +15992,7 @@
       "pilar": "congresso",
       "titulo": "PL 3025/2023",
       "subtitulo": "Câmara · Dispõe sobre normas de controle de origem, compra, venda e transporte de ouro no território nacional e altera a Lei nº 7",
-      "url": "congresso/index.html?q=PL%203025%2F2023",
+      "url": "congresso/votacoes/pl-3025-2023/index.html",
       "keywords": "pl 3025/2023 dispoe sobre normas de controle de origem, compra, venda e transporte de ouro no territorio nacional e altera a lei nº 7.766, de 11 de maio de 1989. economia energia, recursos hidricos e minerais congresso votacao"
     },
     {
@@ -15992,7 +16001,7 @@
       "pilar": "congresso",
       "titulo": "PL 4133/2023",
       "subtitulo": "Câmara · Dispõe sobre diretrizes para a formulação da política industrial, tecnológica e de comércio exterior brasileira.",
-      "url": "congresso/index.html?q=PL%204133%2F2023",
+      "url": "congresso/votacoes/pl-4133-2023/index.html",
       "keywords": "pl 4133/2023 dispoe sobre diretrizes para a formulacao da politica industrial, tecnologica e de comercio exterior brasileira. ciencia, tecnologia e inovacao economia industria, comercio e servicos meio ambiente e desenvolvimento sustentavel relacoes internacionais e comercio exterior congresso votacao"
     },
     {
@@ -16001,7 +16010,7 @@
       "pilar": "congresso",
       "titulo": "PL 4225/2023",
       "subtitulo": "Câmara · Dispõe sobre os direitos das pessoas com Transtorno do Déficit de Atenção com Hiperatividade (TDAH), institui o dia da c",
-      "url": "congresso/index.html?q=PL%204225%2F2023",
+      "url": "congresso/votacoes/pl-4225-2023/index.html",
       "keywords": "pl 4225/2023 dispoe sobre os direitos das pessoas com transtorno do deficit de atencao com hiperatividade (tdah), institui o dia da conscientizacao das pessoas com tdah e altera a lei 14.420, de 20 de julho de 2022. direitos humanos e minorias educacao homenagens e datas comemorativas saude congresso votacao"
     },
     {
@@ -16010,7 +16019,7 @@
       "pilar": "congresso",
       "titulo": "PL 4820/2023",
       "subtitulo": "Câmara · Institui PENSÃO ESPECIAL destinada ao portador da doença EPIDERMÓLISE BOLHOSA.",
-      "url": "congresso/index.html?q=PL%204820%2F2023",
+      "url": "congresso/votacoes/pl-4820-2023/index.html",
       "keywords": "pl 4820/2023 institui pensao especial destinada ao portador da doenca epidermolise bolhosa. direitos humanos e minorias previdencia e assistencia social saude congresso votacao"
     },
     {
@@ -16019,7 +16028,7 @@
       "pilar": "congresso",
       "titulo": "PL 4898/2023",
       "subtitulo": "Câmara · Dispõe sobre a criação do PROGRAMA INFÂNCIA SEM RACISMO, no ensino fundamental das escolas públicas e privadas e dá outr",
-      "url": "congresso/index.html?q=PL%204898%2F2023",
+      "url": "congresso/votacoes/pl-4898-2023/index.html",
       "keywords": "pl 4898/2023 dispoe sobre a criacao do programa infancia sem racismo, no ensino fundamental das escolas publicas e privadas e da outras providencias. direitos humanos e minorias educacao congresso votacao"
     },
     {
@@ -16028,7 +16037,7 @@
       "pilar": "congresso",
       "titulo": "PL 5673/2023",
       "subtitulo": "Câmara · Institui a Política Nacional de Saúde Integral da Mulher.",
-      "url": "congresso/index.html?q=PL%205673%2F2023",
+      "url": "congresso/votacoes/pl-5673-2023/index.html",
       "keywords": "pl 5673/2023 institui a politica nacional de saude integral da mulher. direitos humanos e minorias saude congresso votacao"
     },
     {
@@ -16046,7 +16055,7 @@
       "pilar": "congresso",
       "titulo": "PL 5967/2023",
       "subtitulo": "Câmara · Acrescenta os parágrafos 1º a 5º ao art. 24 do Decreto-Lei nº 667, de 2 de julho de 1969, para assegurar aos policiais m",
-      "url": "congresso/index.html?q=PL%205967%2F2023",
+      "url": "congresso/votacoes/pl-5967-2023/index.html",
       "keywords": "pl 5967/2023 acrescenta os paragrafos 1º a 5º ao art. 24 do decreto-lei nº 667, de 2 de julho de 1969, para assegurar aos policiais militares e bombeiros militares a carga horaria de 144 horas mensais, bem como a remuneracao extraordinaria no trabalho realizado que extrapole a carga horaria vigente, remuneracao em dobro nos feriados e da outras providencias. administracao publica defesa e seguranca trabalho e emprego congresso votacao"
     },
     {
@@ -16064,7 +16073,7 @@
       "pilar": "congresso",
       "titulo": "PL 896/2023",
       "subtitulo": "Senado · Altera a Lei nº 7.716, de 5 de janeiro de 1989, para incluir os crimes praticados em razão de misoginia.",
-      "url": "congresso/index.html?q=PL%20896%2F2023",
+      "url": "congresso/votacoes/pl-896-2023/index.html",
       "keywords": "pl 896/2023 altera a lei nº 7.716, de 5 de janeiro de 1989, para incluir os crimes praticados em razao de misoginia.  congresso votacao"
     },
     {
@@ -16073,7 +16082,7 @@
       "pilar": "congresso",
       "titulo": "PL 1922/2022",
       "subtitulo": "Câmara · Altera a Lei n.º 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para garantir o acesso à água potável e ao ",
-      "url": "congresso/index.html?q=PL%201922%2F2022",
+      "url": "congresso/votacoes/pl-1922-2022/index.html",
       "keywords": "pl 1922/2022 altera a lei n.º 11.445, de 5 de janeiro de 2007 (lei de saneamento basico), para garantir o acesso a agua potavel e ao esgotamento sanitario como direitos humanos, e da outras providencias. cidades e desenvolvimento urbano direitos humanos e minorias saude congresso votacao"
     },
     {
@@ -16091,7 +16100,7 @@
       "pilar": "congresso",
       "titulo": "PL 580/2022",
       "subtitulo": "Câmara · Altera a Lei 12.305, de\n2010, que Institui a\nPolítica Nacional de\nResíduos Sólidos, a fim\nde dispor sobre\npenalidade par",
-      "url": "congresso/index.html?q=PL%20580%2F2022",
+      "url": "congresso/votacoes/pl-580-2022/index.html",
       "keywords": "pl 580/2022 altera a lei 12.305, de\n2010, que institui a\npolitica nacional de\nresiduos solidos, a fim\nde dispor sobre\npenalidade para quem\njoga lixo em via ou\nqualquer tipo de\nlogradouro. administracao publica meio ambiente e desenvolvimento sustentavel congresso votacao"
     },
     {
@@ -16100,7 +16109,7 @@
       "pilar": "congresso",
       "titulo": "PLP 124/2022 (Substitutivo-CD)",
       "subtitulo": "Senado · Altera a Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), a fim de estabelecer normas gerais sobre s",
-      "url": "congresso/index.html?q=PLP%20124%2F2022%20(Substitutivo-CD)",
+      "url": "congresso/votacoes/plp-124-2022-substitutivo-cd/index.html",
       "keywords": "plp 124/2022 (substitutivo-cd) altera a lei nº 5.172, de 25 de outubro de 1966 (codigo tributario nacional), a fim de estabelecer normas gerais sobre solucao de controversias, consensualidade e processo administrativo em materia tributaria e aduaneira; e altera a lei nº 9.430, de 27 de dezembro de 1996.  congresso votacao"
     },
     {
@@ -16109,7 +16118,7 @@
       "pilar": "congresso",
       "titulo": "PLP 128/2022",
       "subtitulo": "Senado · Altera a Lei Complementar nº 79, de 7 de janeiro de 1994, para destinar recursos do Fundo Penitenciário Nacional (Funpen",
-      "url": "congresso/index.html?q=PLP%20128%2F2022",
+      "url": "congresso/votacoes/plp-128-2022/index.html",
       "keywords": "plp 128/2022 altera a lei complementar nº 79, de 7 de janeiro de 1994, para destinar recursos do fundo penitenciario nacional (funpen) a formacao, ao aperfeicoamento, a especializacao e a capacitacao continuada dos servidores do sistema penitenciario nacional e dos policiais penais.  congresso votacao"
     },
     {
@@ -16118,7 +16127,7 @@
       "pilar": "congresso",
       "titulo": "PLP 150/2022",
       "subtitulo": "Senado · Institui a Política Nacional de Bioeconomia; e altera as Leis nºs 10.177, de 12 de janeiro de 2001, 12.187, de 29 de dez",
-      "url": "congresso/index.html?q=PLP%20150%2F2022",
+      "url": "congresso/votacoes/plp-150-2022/index.html",
       "keywords": "plp 150/2022 institui a politica nacional de bioeconomia; e altera as leis nºs 10.177, de 12 de janeiro de 2001, 12.187, de 29 de dezembro de 2009; e 14.133, de 1º de abril de 2021 (lei de licitacoes e contratos administrativos), e as leis complementares nºs 124, de 3 de janeiro de 2007, 125, de 3 de janeiro de 2007, e 129, de 8 de janeiro de 2009.  congresso votacao"
     },
     {
@@ -16136,7 +16145,7 @@
       "pilar": "congresso",
       "titulo": "PEC 14/2021",
       "subtitulo": "Senado · Altera os arts. 40, 198 e 201 da Constituição Federal, para estabelecer o direito à aposentadoria diferenciada aos agent",
-      "url": "congresso/index.html?q=PEC%2014%2F2021",
+      "url": "congresso/votacoes/pec-14-2021/index.html",
       "keywords": "pec 14/2021 altera os arts. 40, 198 e 201 da constituicao federal, para estabelecer o direito a aposentadoria diferenciada aos agentes comunitarios de saude e aos agentes de combate as endemias, bem como para determinar a regularizacao do vinculo funcional desses agentes; e da outras providencias.  congresso votacao"
     },
     {
@@ -16145,7 +16154,7 @@
       "pilar": "congresso",
       "titulo": "PL 1932/2021",
       "subtitulo": "Câmara · Altera a Lei nº 8.080, de 19 de setembro de 1990, para determinar que o abastecimento de medicamentos e de produtos para",
-      "url": "congresso/index.html?q=PL%201932%2F2021",
+      "url": "congresso/votacoes/pl-1932-2021/index.html",
       "keywords": "pl 1932/2021 altera a lei nº 8.080, de 19 de setembro de 1990, para determinar que o abastecimento de medicamentos e de produtos para a saude nos entes da federacao sera controlado por meio de sistema integrado de acompanhamento em tempo real do consumo e do estoque. saude congresso votacao"
     },
     {
@@ -16154,7 +16163,7 @@
       "pilar": "congresso",
       "titulo": "PL 4412/2021",
       "subtitulo": "Câmara · Institui a Semana Nacional da Empresa Júnior.",
-      "url": "congresso/index.html?q=PL%204412%2F2021",
+      "url": "congresso/votacoes/pl-4412-2021/index.html",
       "keywords": "pl 4412/2021 institui a semana nacional da empresa junior. educacao homenagens e datas comemorativas industria, comercio e servicos congresso votacao"
     },
     {
@@ -16163,7 +16172,7 @@
       "pilar": "congresso",
       "titulo": "PLP 18/2021",
       "subtitulo": "Senado · Altera a Lei Complementar nº 141, de 13 de janeiro de 2012, para permitir que o serviço de atendimento pré-hospitalar do",
-      "url": "congresso/index.html?q=PLP%2018%2F2021",
+      "url": "congresso/votacoes/plp-18-2021/index.html",
       "keywords": "plp 18/2021 altera a lei complementar nº 141, de 13 de janeiro de 2012, para permitir que o servico de atendimento pre-hospitalar dos corpos de bombeiros militares dos estados e do distrito federal perceba emendas parlamentares destinadas as acoes e servicos publicos de saude.  congresso votacao"
     },
     {
@@ -16172,7 +16181,7 @@
       "pilar": "congresso",
       "titulo": "PL 2994/2020",
       "subtitulo": "Câmara · Altera a Lei nº 11.771, de 17 de setembro de 2008, para dispor sobre o Turismo Colaborativo.",
-      "url": "congresso/index.html?q=PL%202994%2F2020",
+      "url": "congresso/votacoes/pl-2994-2020/index.html",
       "keywords": "pl 2994/2020 altera a lei nº 11.771, de 17 de setembro de 2008, para dispor sobre o turismo colaborativo. industria, comercio e servicos trabalho e emprego turismo congresso votacao"
     },
     {
@@ -16181,7 +16190,7 @@
       "pilar": "congresso",
       "titulo": "PL 4103/2020",
       "subtitulo": "Câmara · Proíbe a distribuição de animais em sorteios e afins.",
-      "url": "congresso/index.html?q=PL%204103%2F2020",
+      "url": "congresso/votacoes/pl-4103-2020/index.html",
       "keywords": "pl 4103/2020 proibe a distribuicao de animais em sorteios e afins. direito penal e processual penal meio ambiente e desenvolvimento sustentavel congresso votacao"
     },
     {
@@ -16190,7 +16199,7 @@
       "pilar": "congresso",
       "titulo": "PL 4529/2020",
       "subtitulo": "Câmara · Estabelece mecanismos de proteção ao Patrimônio Científico Brasileiro de Origem Espacial",
-      "url": "congresso/index.html?q=PL%204529%2F2020",
+      "url": "congresso/votacoes/pl-4529-2020/index.html",
       "keywords": "pl 4529/2020 estabelece mecanismos de protecao ao patrimonio cientifico brasileiro de origem espacial defesa e seguranca direito civil e processual civil meio ambiente e desenvolvimento sustentavel congresso votacao"
     },
     {
@@ -16199,7 +16208,7 @@
       "pilar": "congresso",
       "titulo": "PL 5215/2020",
       "subtitulo": "Câmara · Dispõe sobre prevenção e repressão ao desaparecimento forçado de pessoas e sobre medidas de atenção às vítimas, altera o",
-      "url": "congresso/index.html?q=PL%205215%2F2020",
+      "url": "congresso/votacoes/pl-5215-2020/index.html",
       "keywords": "pl 5215/2020 dispoe sobre prevencao e repressao ao desaparecimento forcado de pessoas e sobre medidas de atencao as vitimas, altera o decreto-lei nº 3.689, de 3 de outubro de 1941 (codigo de processo penal), o decreto-lei nº 2.848, de 7 de dezembro de 1940 (codigo penal) e a lei nº 8.072, de 25 de julho de 1990 (lei dos crimes hediondos). defesa e seguranca direito penal e processual penal direitos humanos e minorias homenagens e datas comemorativas congresso votacao"
     },
     {
@@ -16226,7 +16235,7 @@
       "pilar": "congresso",
       "titulo": "PEC 221/2019",
       "subtitulo": "Senado · Altera o art. 7º da Constituição Federal para reduzir a duração máxima semanal do trabalho e prever 2 (dois) dias de rep",
-      "url": "congresso/index.html?q=PEC%20221%2F2019",
+      "url": "congresso/votacoes/pec-221-2019/index.html",
       "keywords": "pec 221/2019 altera o art. 7º da constituicao federal para reduzir a duracao maxima semanal do trabalho e prever 2 (dois) dias de repouso semanal remunerado, sem qualquer reducao salarial; e da outras providencias.  congresso votacao"
     },
     {
@@ -16235,7 +16244,7 @@
       "pilar": "congresso",
       "titulo": "PL 2119/2019",
       "subtitulo": "Câmara · Fica criado o Título de \"Cidade Amiga do Idoso\", a ser conferido às cidades que se destacarem na adoção de políticas e i",
-      "url": "congresso/index.html?q=PL%202119%2F2019",
+      "url": "congresso/votacoes/pl-2119-2019/index.html",
       "keywords": "pl 2119/2019 fica criado o titulo de \"cidade amiga do idoso\", a ser conferido as cidades que se destacarem na adocao de politicas e iniciativas que visam assegurar um tratamento mais digno as pessoas idosas. administracao publica direitos humanos e minorias congresso votacao"
     },
     {
@@ -16253,7 +16262,7 @@
       "pilar": "congresso",
       "titulo": "PL 6461/2019",
       "subtitulo": "Câmara · Institui o Estatuto do Aprendiz e dá outras providências.",
-      "url": "congresso/index.html?q=PL%206461%2F2019",
+      "url": "congresso/votacoes/pl-6461-2019/index.html",
       "keywords": "pl 6461/2019 institui o estatuto do aprendiz e da outras providencias. trabalho e emprego congresso votacao"
     },
     {
@@ -16262,7 +16271,7 @@
       "pilar": "congresso",
       "titulo": "PL 6461/2019",
       "subtitulo": "Senado · Institui o Estatuto do Aprendiz; e altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º",
-      "url": "congresso/index.html?q=PL%206461%2F2019",
+      "url": "congresso/votacoes/pl-6461-2019/index.html",
       "keywords": "pl 6461/2019 institui o estatuto do aprendiz; e altera a consolidacao das leis do trabalho, aprovada pelo decreto-lei nº 5.452, de 1º de maio de 1943 (clt), e as leis nºs 6.019, de 3 de janeiro de 1974, e 14.601, de 19 de junho de 2023.  congresso votacao"
     },
     {
@@ -16280,7 +16289,7 @@
       "pilar": "congresso",
       "titulo": "PDC 1290/2013",
       "subtitulo": "Câmara · Aprova o texto do Protocolo de Montevidéu sobre Compromisso com a Democracia no MERCOSUL (Ushuaia II), assinado em 19 de",
-      "url": "congresso/index.html?q=PDC%201290%2F2013",
+      "url": "congresso/votacoes/pdc-1290-2013/index.html",
       "keywords": "pdc 1290/2013 aprova o texto do protocolo de montevideu sobre compromisso com a democracia no mercosul (ushuaia ii), assinado em 19 de dezembro de 2011. relacoes internacionais e comercio exterior congresso votacao"
     },
     {
@@ -16435,6 +16444,78 @@
       "subtitulo": "Transparência · Canais oficiais da Câmara dos Deputados e do Senado Federal para qualquer cidadão solicitar documentos, pareceres, atas ",
       "url": "congresso/index.html?tab=tab-glossario&q=e-SIC%20%2F%20LAI%20no%20Congresso",
       "keywords": "e-sic / lai no congresso transparencia canais oficiais da camara dos deputados e do senado federal para qualquer cidadao solicitar documentos, pareceres, atas e dados abertos pela lei nº 12.527/2011. congresso legislativo"
+    },
+    {
+      "id": "amb:mito-01-agua-banho",
+      "tipo": "meio_ambiente",
+      "pilar": "meio_ambiente",
+      "titulo": "Distorção de Escala: Se cada cidadão tomar banho de 5 minutos e fechar a torneira, a crise hídrica está resolvida.",
+      "subtitulo": "Meio Ambiente (Água & Saneamento) · Economizar em casa ajuda sua conta e cria cultura de cuidado, mas o abastecimento urbano soma 23.8% da retirada total de",
+      "url": "meio_ambiente/mitos/agua-banho/index.html",
+      "keywords": "meio ambiente agua & saneamento distorcao de escala “se cada cidadao tomar banho de 5 minutos e fechar a torneira, a crise hidrica esta resolvida.” economizar em casa ajuda sua conta e cria cultura de cuidado, mas o abastecimento urbano soma 23.8% da retirada total de agua no brasil — e quase 39.5% dessa agua tratada se perde nos vazamentos da rede antes de chegar a torneira."
+    },
+    {
+      "id": "amb:mito-02-rios-esgoto",
+      "tipo": "meio_ambiente",
+      "pilar": "meio_ambiente",
+      "titulo": "Mito: Rios urbanos poluídos são culpa principalmente da falta de educação ambiental dos moradores.",
+      "subtitulo": "Meio Ambiente (Água & Saneamento) · Quase metade de todo o esgoto gerado no Brasil (47,8%) não recebe tratamento adequado — apenas 52.2% é tratado segundo o",
+      "url": "meio_ambiente/mitos/rios-esgoto/index.html",
+      "keywords": "meio ambiente agua & saneamento mito “rios urbanos poluidos sao culpa principalmente da falta de educacao ambiental dos moradores.” quase metade de todo o esgoto gerado no brasil (47,8%) nao recebe tratamento adequado — apenas 52.2% e tratado segundo o sinisa/snis. isso e um deficit historico de infraestrutura publica e regulacao, nao de comportamento individual."
+    },
+    {
+      "id": "amb:mito-03-emissoes-pegada",
+      "tipo": "meio_ambiente",
+      "pilar": "meio_ambiente",
+      "titulo": "Mito: As emissões climáticas do Brasil vêm sobretudo do carro, do ar-condicionado e da rotina doméstica.",
+      "subtitulo": "Meio Ambiente (Clima & Emissões) · No Brasil, 46% das emissões brutas de gases de efeito estufa vêm de desmatamento/uso da terra e 28% da agropecuária — ju",
+      "url": "meio_ambiente/mitos/emissoes-pegada/index.html",
+      "keywords": "meio ambiente clima & emissoes mito “as emissoes climaticas do brasil vem sobretudo do carro, do ar-condicionado e da rotina domestica.” no brasil, 46% das emissoes brutas de gases de efeito estufa vem de desmatamento/uso da terra e 28% da agropecuaria — juntos somam 74%, frente a 18% de todo o setor de energia (seeg 12)."
+    },
+    {
+      "id": "amb:mito-04-desmatamento-estado",
+      "tipo": "meio_ambiente",
+      "pilar": "meio_ambiente",
+      "titulo": "Mito: Desmatamento é grande demais; não importa o que o Estado faça, nada muda na prática.",
+      "subtitulo": "Meio Ambiente (Clima & Emissões) · Os satélites do INPE (PRODES) comprovam que política pública funciona: a Amazônia caiu para 5.796 km² em 2025 (-11,08% a",
+      "url": "meio_ambiente/mitos/desmatamento-estado/index.html",
+      "keywords": "meio ambiente clima & emissoes mito “desmatamento e grande demais; nao importa o que o estado faca, nada muda na pratica.” os satelites do inpe (prodes) comprovam que politica publica funciona: a amazonia caiu para 5.796 km² em 2025 (-11,08% apos -28,09% em 2024). mas o cerrado ainda perdeu 7.235 km² no mesmo ano."
+    },
+    {
+      "id": "amb:mito-05-reciclagem-plastico",
+      "tipo": "meio_ambiente",
+      "pilar": "meio_ambiente",
+      "titulo": "Mito: O Brasil recicla pouco porque a população tem preguiça de separar o lixo em casa.",
+      "subtitulo": "Meio Ambiente (Lixo & Reciclagem) · Apenas 8.7% dos resíduos secos chegam à reciclagem no Brasil — e 65% desse volume é salvo por catadores informais, não p",
+      "url": "meio_ambiente/mitos/reciclagem-plastico/index.html",
+      "keywords": "meio ambiente lixo & reciclagem mito “o brasil recicla pouco porque a populacao tem preguica de separar o lixo em casa.” apenas 8.7% dos residuos secos chegam a reciclagem no brasil — e 65% desse volume e salvo por catadores informais, nao por logistica reversa das grandes fabricantes nem por coleta seletiva publica. alem disso, 40.3% do lixo ainda vai para ~3.000 lixoes."
+    },
+    {
+      "id": "amb:mito-06-multas-ibama",
+      "tipo": "meio_ambiente",
+      "pilar": "meio_ambiente",
+      "titulo": "Mito: Quando uma grande infração ambiental é flagrada pelo IBAMA, a multa é cobrada e paga rapidamente.",
+      "subtitulo": "Meio Ambiente (Fiscalização & Estado) · Mesmo batendo recorde de arrecadação em 2024 (R$ 729 milhões), o IBAMA arrecadou só 18.3% do valor aplicado no ano. Entr",
+      "url": "meio_ambiente/mitos/multas-ibama/index.html",
+      "keywords": "meio ambiente fiscalizacao & estado mito “quando uma grande infracao ambiental e flagrada pelo ibama, a multa e cobrada e paga rapidamente.” mesmo batendo recorde de arrecadacao em 2024 (r$ 729 milhoes), o ibama arrecadou so 18.3% do valor aplicado no ano. entre 2020 e 2024, r$ 1,65 bilhao em multas prescreveu — mais do que foi pago."
+    },
+    {
+      "id": "amb:mito-07-orcamento-economia",
+      "tipo": "meio_ambiente",
+      "pilar": "meio_ambiente",
+      "titulo": "Mito: Proteger o meio ambiente custa caro demais para o Estado e trava o crescimento econômico do Brasil.",
+      "subtitulo": "Meio Ambiente (Fiscalização & Estado) · O gasto federal na Função 18 (Gestão Ambiental) historicamente fica abaixo de 0,3% do PIB — uma fração mínima do orçamen",
+      "url": "meio_ambiente/mitos/orcamento-economia/index.html",
+      "keywords": "meio ambiente fiscalizacao & estado mito “proteger o meio ambiente custa caro demais para o estado e trava o crescimento economico do brasil.” o gasto federal na funcao 18 (gestao ambiental) historicamente fica abaixo de 0,3% do pib — uma fracao minima do orcamento. ja a degradacao ambiental gera prejuizos bilionarios em secas, enchentes, saude publica e barreiras comerciais."
+    },
+    {
+      "id": "amb:mito-08-poder-cidadao",
+      "tipo": "meio_ambiente",
+      "pilar": "meio_ambiente",
+      "titulo": "Verdade Estrutural: Se empresas e Estado têm peso muito maior, então o cidadão comum não pode fazer nada.",
+      "subtitulo": "Meio Ambiente (Cidadania & Cobrança) · O cidadão sozinho não resolve a crise fechando a torneira, mas como titular do direito constitucional ao meio ambiente e",
+      "url": "meio_ambiente/mitos/poder-cidadao/index.html",
+      "keywords": "meio ambiente cidadania & cobranca verdade estrutural “se empresas e estado tem peso muito maior, entao o cidadao comum nao pode fazer nada.” o cidadao sozinho nao resolve a crise fechando a torneira, mas como titular do direito constitucional ao meio ambiente equilibrado (art. 225 cf/88) tem ferramentas reais para cobrar empresas, prefeituras, orgaos federais e parlamentares."
     }
   ]
 }
