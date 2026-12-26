@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em": "2026-12-23T03:04:27.061Z",
+    "gerado_em": "2026-12-26T11:16:04.078Z",
     "ano_corrente": 2026,
     "exercicios_coletados": [
       2026,
@@ -10,8 +10,8 @@
     "versao_schema": "1.2.0",
     "modo_chunks_uf": true,
     "aviso_metodologico": "Ferramenta estritamente consultiva. Exibe fatos públicos verificáveis com fonte oficial e identifica lacunas de transparência ativa sem emitir juízo de valor ou acusações.",
-    "gerado_em_utc": "2026-12-26T05:57:48.874Z",
-    "raw_sha256": "0625e7ced8709e4a9088b156137f43237f23c717aeaa31dca1aa13d493c69066"
+    "gerado_em_utc": "2026-12-26T11:28:04.627Z",
+    "raw_sha256": "69f4680722c7a430d37320f07335cf445097ce040259fb6ccb8a165d1aae7ebb"
   },
   "resumo": {
     "total_emendas": 2205,
@@ -190,6 +190,40 @@
       "total_municipios": 26,
       "total_emendas": 48,
       "valor_repassado": 76523670.34
+    }
+  ],
+  "tipos_emenda": [
+    {
+      "slug": "pix",
+      "rotulo": "Pix · RP6",
+      "nome": "Transferência Especial (Emenda Pix)",
+      "total_emendas": 1269,
+      "valor_alocado": 4009613658.76,
+      "valor_empenhado": 4009613658.76
+    },
+    {
+      "slug": "finalidade",
+      "rotulo": "Finalidade · RP6",
+      "nome": "Individual — Finalidade Definida",
+      "total_emendas": 750,
+      "valor_alocado": 1551525144.28,
+      "valor_empenhado": 1532222793.73
+    },
+    {
+      "slug": "bancada",
+      "rotulo": "Bancada · RP7",
+      "nome": "Emenda de Bancada Estadual",
+      "total_emendas": 183,
+      "valor_alocado": 8127632142.69,
+      "valor_empenhado": 8070231699.64
+    },
+    {
+      "slug": "saude",
+      "rotulo": "Saúde · SUS",
+      "nome": "Fundo a Fundo — Saúde (SUS)",
+      "total_emendas": 3,
+      "valor_alocado": 747000,
+      "valor_empenhado": 747000
     }
   ],
   "partidos": [

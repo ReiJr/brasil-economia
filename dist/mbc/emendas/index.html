@@ -82,6 +82,8 @@
 
         <div class="panorama-grid-2" id="painel-panorama-emendas" aria-label="Panorama visual das emendas no recorte atual"></div>
 
+        <div class="card tipo-emenda-bar" id="barra-tipos-emenda" role="region" aria-label="Resumo e filtro por modalidade de emenda"></div>
+
         <div class="filters-bar">
           <label class="grow">
             Busca rápida (cidade, parlamentar, partido, CNPJ, empresa ou área)
@@ -91,6 +93,23 @@
             Estado (UF)
             <select id="filtro-uf">
               <option value="">Todos os estados</option>
+            </select>
+          </label>
+          <label>
+            Tipo de Emenda
+            <select id="filtro-tipo-emenda">
+              <option value="">Todas as modalidades</option>
+              <option value="pix">Pix · RP6 (Transferência Especial)</option>
+              <option value="finalidade">Finalidade · RP6 (Individual c/ Projeto)</option>
+              <option value="bancada">Bancada · RP7 (Coletiva Estadual)</option>
+              <option value="saude">Saúde · SUS (Fundo a Fundo)</option>
+              <option value="comissao">Comissão · RP8 (Coletiva)</option>
+            </select>
+          </label>
+          <label>
+            Área / Função
+            <select id="filtro-area">
+              <option value="">Todas as áreas</option>
             </select>
           </label>
           <label>
@@ -292,6 +311,17 @@
               <option value="SEM_CONTRATO_PNCP">Sem contrato localizado no PNCP</option>
               <option value="SEM_CONTA_EXCLUSIVA">Sem conta bancária exclusiva</option>
               <option value="CNPJ_SEM_ENRIQUECIMENTO_RFB">CNPJ pendente de consulta RFB</option>
+            </select>
+          </label>
+          <label>
+            Modalidade da Emenda
+            <select id="filtro-tipo-emenda-lacuna">
+              <option value="">Todas as modalidades</option>
+              <option value="pix">Pix · RP6 (Transferência Especial)</option>
+              <option value="finalidade">Finalidade · RP6 (Individual)</option>
+              <option value="bancada">Bancada · RP7 (Bancada Estadual)</option>
+              <option value="saude">Saúde · SUS (Fundo a Fundo)</option>
+              <option value="comissao">Comissão · RP8 (Comissão)</option>
             </select>
           </label>
           <label class="grow">

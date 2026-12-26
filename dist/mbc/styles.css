@@ -1624,3 +1624,34 @@ summary:focus-visible {
     font-size: 0.76rem;
   }
 }
+
+/* Chips sutis de modalidade de emenda no Pilar 2 da Home (WCAG 2.2 AA >= 6.9:1) */
+.pillar-mod-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 12px;
+}
+
+.mod-home-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 9px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-decoration: none;
+  border: 1px solid #cbd5e1;
+  background: #f1f5f9;
+  color: #334155;
+  transition: filter 0.15s ease;
+}
+
+.mod-home-chip:hover {
+  filter: brightness(0.96);
+}
+
+.mod-home-pix { background: #eef2ff; color: #3730a3; border-color: #c7d2fe; }
+.mod-home-finalidade { background: #ecfeff; color: #155e75; border-color: #a5f3fc; }
+.mod-home-bancada { background: #faf5ff; color: #6b21a8; border-color: #e9d5ff; }
+.mod-home-saude { background: #f0fdfa; color: #115e59; border-color: #99f6e4; }

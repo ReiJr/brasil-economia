@@ -85,6 +85,17 @@
     setText('eme-kpi-lacunas', fmtNum(eme.total_lacunas));
     setText('eme-kpi-lai', fmtNum(eme.total_minutas_lai));
 
+    const elTiposHome = document.getElementById('eme-tipos-chips');
+    if (elTiposHome) {
+      const tipos = (DATA.emendas?.tipos_emenda || []).filter((t) => t.total_emendas > 0).slice(0, 4);
+      elTiposHome.innerHTML = tipos
+        .map(
+          (t) =>
+            `<a class="mod-home-chip mod-home-${escapeHtml(t.slug)}" href="emendas/tipos/${encodeURIComponent(t.slug)}/index.html" title="${escapeHtml(t.nome)}">${escapeHtml(t.rotulo)} · ${escapeHtml(fmtMoedaCurta(t.valor_alocado))} ↗</a>`
+        )
+        .join('');
+    }
+
     setText('cong-kpi-votacoes', fmtNum(cong.total_votacoes));
     setText('cong-kpi-votos', fmtNum(cong.total_votos_individuais));
     setText('cong-kpi-pauta', fmtNum(cong.total_pauta_itens));

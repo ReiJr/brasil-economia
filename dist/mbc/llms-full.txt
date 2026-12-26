@@ -10,7 +10,7 @@
 
 ## Páginas Principais
 - [Portal Inicial MBC](https://brasilconhece.com.br/): Busca global unificada e visão dos 4 pilares
-- [Diretório Completo de Páginas & Links Diretos](https://brasilconhece.com.br/diretorio/index.html): 311 páginas estáticas dedicadas (8 estudos de Economia, 27 UFs, principais municípios, proposições/votações do Congresso, Top 60 parlamentares e 8 Mitos de Meio Ambiente)
+- [Diretório Completo de Páginas & Links Diretos](https://brasilconhece.com.br/diretorio/index.html): 342 páginas estáticas dedicadas (8 estudos de Economia, 27 UFs, principais municípios, proposições/votações do Congresso, Top 60 parlamentares e 8 Mitos de Meio Ambiente)
 - [Economia Brasileira & Simulador v6.2 (1989–2036)](https://brasilconhece.com.br/economia/index.html): 8 estudos (incl. Equipe Trabuco 2027 e Banco Central), Teste de Perfil, Lente Econômica, Big Numbers e gráficos editoriais
 - [Radar Consultivo de Emendas & Transparência](https://brasilconhece.com.br/emendas/index.html): Consulta por cidade, UF, parlamentar, partido e minutas LAI
 - [Dia Legislativo Federal — Congresso Hoje](https://brasilconhece.com.br/congresso/index.html): Pauta do plenário, votações nominais e cruzamento Votos × Emendas
@@ -53,6 +53,16 @@
 - [Mito: Quando uma grande infração ambiental é flagrada pelo IBAMA, a multa é co](https://brasilconhece.com.br/meio_ambiente/mitos/multas-ibama/): Fiscalização & Estado
 - [Mito: Proteger o meio ambiente custa caro demais para o Estado e trava o cresc](https://brasilconhece.com.br/meio_ambiente/mitos/orcamento-economia/): Fiscalização & Estado
 - [Verdade Estrutural: Se empresas e Estado têm peso muito maior, então o cidadão comum não pod](https://brasilconhece.com.br/meio_ambiente/mitos/poder-cidadao/): Cidadania & Cobrança
+- [Emendas em Saúde](https://brasilconhece.com.br/emendas/areas/saude/): 257 emendas · R$ 5,52 bi · 27 UFs
+- [Emendas em Transferência Especial](https://brasilconhece.com.br/emendas/areas/transferencia-especial/): 1.049 emendas · R$ 3,12 bi · 26 UFs
+- [Emendas em Urbanismo](https://brasilconhece.com.br/emendas/areas/urbanismo/): 141 emendas · R$ 1,48 bi · 19 UFs
+- [Emendas em Educação](https://brasilconhece.com.br/emendas/areas/educacao/): 153 emendas · R$ 1,03 bi · 26 UFs
+- [Emendas em Segurança Pública](https://brasilconhece.com.br/emendas/areas/seguranca-publica/): 79 emendas · R$ 689,30 mi · 23 UFs
+- [Emendas em Encargos Especiais](https://brasilconhece.com.br/emendas/areas/encargos-especiais/): 44 emendas · R$ 603,55 mi · 15 UFs
+- [Emenda de Bancada Estadual (RP7) (Bancada · RP7)](https://brasilconhece.com.br/emendas/tipos/bancada/): 183 emendas · R$ 8,13 bi
+- [Transferência Especial ("Emenda Pix") (Pix · RP6)](https://brasilconhece.com.br/emendas/tipos/pix/): 1.269 emendas · R$ 4,01 bi
+- [Emenda Individual — Finalidade Definida (Finalidade · RP6)](https://brasilconhece.com.br/emendas/tipos/finalidade/): 750 emendas · R$ 1,55 bi
+- [Fundo a Fundo — Saúde (SUS) (Saúde · SUS)](https://brasilconhece.com.br/emendas/tipos/saude/): 3 emendas · R$ 747,0 mil
 
 ## API Aberta, MCP Server & Base Completa para IA
 - [Base Completa em Texto para LLMs (llms-full.txt)](https://brasilconhece.com.br/llms-full.txt)

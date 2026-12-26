@@ -36,6 +36,94 @@ export function slugify(str) {
     .slice(0, 72);
 }
 
+const MAPA_AREAS_CANON = {
+  saude: 'Saúde',
+  educacao: 'Educação',
+  'seguranca publica': 'Segurança Pública',
+  'assistencia social': 'Assistência Social',
+  'transferencia especial': 'Transferência Especial',
+  urbanismo: 'Urbanismo',
+  agricultura: 'Agricultura',
+  'encargos especiais': 'Encargos Especiais',
+  'comercio e servicos': 'Comércio e Serviços',
+  'desporto e lazer': 'Desporto e Lazer',
+  transporte: 'Transporte',
+  'direitos da cidadania': 'Direitos da Cidadania',
+  'ciencia e tecnologia': 'Ciência e Tecnologia',
+  'defesa nacional': 'Defesa Nacional',
+  'organizacao agraria': 'Organização Agrária',
+  cultura: 'Cultura',
+  saneamento: 'Saneamento',
+  'gestao ambiental': 'Gestão Ambiental',
+  habitacao: 'Habitação',
+  comunicacoes: 'Comunicações',
+  trabalho: 'Trabalho',
+  industria: 'Indústria',
+  energia: 'Energia',
+  'area nao detalhada': 'Área Não Detalhada',
+  administracao: 'Administração',
+  'previdencia social': 'Previdência Social',
+  'essencial a justica': 'Essencial à Justiça',
+  'relacoes exteriores': 'Relações Exteriores',
+};
+
+export function normalizarAreaEmenda(raw) {
+  const s = String(raw || 'Transferência Especial').trim();
+  const first = s.split(',')[0].split('/')[0].trim().replace(/^\d+\s*-\s*/, '').trim();
+  if (!first) return 'Outras Áreas';
+  const key = first
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .trim();
+  return MAPA_AREAS_CANON[key] || first.charAt(0).toUpperCase() + first.slice(1);
+}
+
+export const MODALIDADES_EMENDA_SSG = {
+  pix: {
+    slug: 'pix',
+    rotulo: 'Pix · RP6',
+    nome: 'Transferência Especial ("Emenda Pix")',
+    explicacao: 'Repasse individual direto à conta exclusiva do município ou estado, sem convênio prévio, exigindo plano de ação e rastreabilidade bancária (ADPF 854/STF e LC 210/2024).',
+  },
+  finalidade: {
+    slug: 'finalidade',
+    rotulo: 'Finalidade · RP6',
+    nome: 'Emenda Individual — Finalidade Definida',
+    explicacao: 'Emenda individual vinculada a obra, projeto, convênio ou ação específica pré-aprovada em ministério, com prestação de contas dedicada.',
+  },
+  bancada: {
+    slug: 'bancada',
+    rotulo: 'Bancada · RP7',
+    nome: 'Emenda de Bancada Estadual (RP7)',
+    explicacao: 'Emenda coletiva escolhida em consenso pelos deputados e senadores de cada estado para projetos estruturantes; pela Constituição (Art. 166-A), não pode tramitar como Emenda Pix.',
+  },
+  saude: {
+    slug: 'saude',
+    rotulo: 'Saúde · SUS',
+    nome: 'Fundo a Fundo — Saúde (SUS)',
+    explicacao: 'Recurso transferido diretamente do Fundo Nacional de Saúde ao Fundo Municipal ou Estadual de Saúde para custeio e investimento em ações e serviços do SUS.',
+  },
+  comissao: {
+    slug: 'comissao',
+    rotulo: 'Comissão · RP8',
+    nome: 'Emenda de Comissão (RP8)',
+    explicacao: 'Emenda coletiva proposta por comissão temática permanente da Câmara dos Deputados ou do Senado Federal.',
+  },
+};
+
+function obterSlugModalidadeSsg(em) {
+  if (!em) return 'finalidade';
+  if (em.tipo_emenda_slug && MODALIDADES_EMENDA_SSG[em.tipo_emenda_slug]) return em.tipo_emenda_slug;
+  const t = String(em.tipo_emenda || '').toLowerCase();
+  if (t.includes('bancada') || t.includes('rp7')) return 'bancada';
+  if (t.includes('comiss') || t.includes('rp8')) return 'comissao';
+  if (t.includes('fundo a fundo') || (t.includes('saúde') && !t.includes('finalidade') && !t.includes('especial'))) return 'saude';
+  if (t.includes('finalidade definida')) return 'finalidade';
+  if (t.includes('especia') || t.includes('pix')) return 'pix';
+  return 'finalidade';
+}
+
 function escHtml(s) {
   return String(s ?? '')
     .replace(/&/g, '&amp;')
@@ -480,7 +568,7 @@ function gerarPaginasEconomia({ distDir, sim, dataIso }) {
 // ============================================================================
 // 2. EMENDAS — 27 UFs + TOP 50 MUNICÍPIOS
 // ============================================================================
-function gerarPaginasEmendas({ distDir, contrato, municipiosTodos, parlamentaresTodos, dataIso }) {
+function gerarPaginasEmendas({ distDir, contrato, radar, municipiosTodos, parlamentaresTodos, dataIso }) {
   const geradas = [];
   const ufs = contrato.emendas?.ufs || [];
   const municipios = municipiosTodos?.length ? municipiosTodos : (contrato.emendas?.top_municipios || []);
@@ -692,6 +780,330 @@ function gerarPaginasEmendas({ distDir, contrato, municipiosTodos, parlamentares
       urlRel: `emendas/cidades/${cSlug}/`,
       urlAbs: `${SITE_BASE}/emendas/cidades/${cSlug}/`,
       priority: '0.7',
+      changefreq: 'weekly',
+    });
+  }
+
+  // 2c. Páginas Dedicadas por Área / Função de Governo (/emendas/areas/<slug>/index.html)
+  // e 2d. Páginas Dedicadas por Tipo / Modalidade de Emenda (/emendas/tipos/<slug>/index.html)
+  const emendaByCod = new Map((radar?.data?.emendas || []).map((e) => [e.codigo_emenda, e]));
+  const areaAgg = new Map();
+  const tipoAgg = new Map();
+
+  for (const r of radar?.data?.repasses || []) {
+    const em = emendaByCod.get(r.codigo_emenda);
+    const val = Number(r.valor_repassado || 0);
+    const emp = Number(em?.valor_empenhado || 0);
+    const exec = Number(em?.valor_pago || 0);
+    const ufSigla = String(r.municipio_uf || '').toUpperCase();
+    const munNome = r.municipio_nome || '';
+    const modSlug = obterSlugModalidadeSsg(em);
+
+    // Agregar por Área
+    const areaLabel = normalizarAreaEmenda(em?.funcao_governo);
+    const areaSlug = slugify(areaLabel);
+    if (areaSlug) {
+      if (!areaAgg.has(areaSlug)) {
+        areaAgg.set(areaSlug, {
+          slug: areaSlug,
+          label: areaLabel,
+          qtd: 0,
+          valor: 0,
+          empenhado: 0,
+          executado: 0,
+          ufs: new Map(),
+          muns: new Map(),
+          tipos: new Map(),
+        });
+      }
+      const a = areaAgg.get(areaSlug);
+      a.qtd += 1;
+      a.valor += val;
+      a.empenhado += emp;
+      a.executado += exec;
+      if (ufSigla) {
+        if (!a.ufs.has(ufSigla)) a.ufs.set(ufSigla, { uf: ufSigla, qtd: 0, valor: 0 });
+        const au = a.ufs.get(ufSigla);
+        au.qtd += 1;
+        au.valor += val;
+      }
+      if (munNome && ufSigla) {
+        const mk = `${ufSigla}:${munNome}`;
+        if (!a.muns.has(mk)) a.muns.set(mk, { nome: munNome, uf: ufSigla, qtd: 0, valor: 0 });
+        const am = a.muns.get(mk);
+        am.qtd += 1;
+        am.valor += val;
+      }
+      if (!a.tipos.has(modSlug)) a.tipos.set(modSlug, { slug: modSlug, qtd: 0, valor: 0 });
+      const at = a.tipos.get(modSlug);
+      at.qtd += 1;
+      at.valor += val;
+    }
+
+    // Agregar por Tipo / Modalidade
+    if (!tipoAgg.has(modSlug)) {
+      tipoAgg.set(modSlug, {
+        slug: modSlug,
+        qtd: 0,
+        valor: 0,
+        empenhado: 0,
+        executado: 0,
+        ufs: new Map(),
+        areas: new Map(),
+      });
+    }
+    const tp = tipoAgg.get(modSlug);
+    tp.qtd += 1;
+    tp.valor += val;
+    tp.empenhado += emp;
+    tp.executado += exec;
+    if (ufSigla) {
+      if (!tp.ufs.has(ufSigla)) tp.ufs.set(ufSigla, { uf: ufSigla, qtd: 0, valor: 0 });
+      const tu = tp.ufs.get(ufSigla);
+      tu.qtd += 1;
+      tu.valor += val;
+    }
+    if (areaSlug) {
+      if (!tp.areas.has(areaSlug)) tp.areas.set(areaSlug, { slug: areaSlug, label: areaLabel, qtd: 0, valor: 0 });
+      const ta = tp.areas.get(areaSlug);
+      ta.qtd += 1;
+      ta.valor += val;
+    }
+  }
+
+  const areasLista = [...areaAgg.values()].sort((a, b) => b.valor - a.valor);
+  for (let idxArea = 0; idxArea < areasLista.length; idxArea++) {
+    const a = areasLista[idxArea];
+    const rel = `emendas/areas/${a.slug}/index.html`;
+    const pctEmp = a.valor > 0 ? Math.min(100, (a.empenhado / a.valor) * 100).toFixed(1).replace('.', ',') : '0,0';
+    const topUfsArea = [...a.ufs.values()].sort((x, y) => y.valor - x.valor).slice(0, 12);
+    const topMunsArea = [...a.muns.values()].sort((x, y) => y.valor - x.valor).slice(0, 12);
+    const tiposArea = [...a.tipos.values()].sort((x, y) => y.valor - x.valor);
+
+    const ufRows = topUfsArea
+      .map((u) => {
+        const ufLow = u.uf.toLowerCase();
+        const nomeUf = NOMES_UF[u.uf] || u.uf;
+        return `<tr>
+          <td><a href="../../uf/${ufLow}/index.html"><strong>${escHtml(nomeUf)} (${escHtml(u.uf)})</strong></a></td>
+          <td class="num">${fmtNum(u.qtd)}</td>
+          <td class="num"><strong>${fmtMoeda(u.valor)}</strong></td>
+          <td><a href="../../index.html?uf=${escHtml(u.uf)}&amp;area=${escHtml(a.slug)}">Filtrar no Radar →</a></td>
+        </tr>`;
+      })
+      .join('');
+
+    const munRows = topMunsArea
+      .map((m) => {
+        const cSlug = `${m.uf.toLowerCase()}-${slugify(m.nome)}`;
+        const nomeCell = cidsGeradasSet.has(cSlug)
+          ? `<a href="../../cidades/${cSlug}/index.html"><strong>${escHtml(m.nome)} (${escHtml(m.uf)})</strong></a>`
+          : `<a href="../../index.html?uf=${escHtml(m.uf)}&amp;area=${escHtml(a.slug)}&amp;municipio=${encodeURIComponent(m.nome)}"><strong>${escHtml(m.nome)} (${escHtml(m.uf)})</strong></a>`;
+        return `<tr>
+          <td>${nomeCell}</td>
+          <td class="num">${fmtNum(m.qtd)}</td>
+          <td class="num"><strong>${fmtMoeda(m.valor)}</strong></td>
+          <td><a href="../../index.html?uf=${escHtml(m.uf)}&amp;area=${escHtml(a.slug)}&amp;municipio=${encodeURIComponent(m.nome)}">Ver emendas →</a></td>
+        </tr>`;
+      })
+      .join('');
+
+    const tiposChips = tiposArea
+      .map((t) => {
+        const meta = MODALIDADES_EMENDA_SSG[t.slug] || { rotulo: t.slug };
+        return `<a class="ssg-pill is-emerald" href="../../tipos/${escHtml(t.slug)}/index.html">${escHtml(meta.rotulo)} · ${fmtNum(t.qtd)} emendas · ${fmtMoeda(t.valor)}</a>`;
+      })
+      .join('');
+
+    const linkCross =
+      a.slug === 'gestao-ambiental' || a.slug === 'saneamento'
+        ? { href: '../../../meio_ambiente/index.html', label: 'Explorar Pilar Meio Ambiente →' }
+        : a.slug === 'saude' || a.slug === 'educacao'
+          ? { href: '../../../congresso/index.html?tab=tab-votacoes&tema=saude_educacao', label: 'Ver Votações de Saúde & Educação no Congresso →' }
+          : a.slug === 'seguranca-publica'
+            ? { href: '../../../congresso/index.html?tab=tab-votacoes&tema=seguranca_justica', label: 'Ver Votações de Segurança no Congresso →' }
+            : { href: '../../../congresso/index.html?tab=tab-votacoes&tema=economia_fiscal', label: 'Ver Votações Orçamentárias no Congresso →' };
+
+    const titulo = `Emendas Parlamentares em ${a.label} — Brasil (2024–2026)`;
+    const lead = `Acompanhe ${fmtNum(a.qtd)} emendas federais destinadas a ${a.label} totalizando ${fmtMoeda(a.valor)} em ${fmtNum(a.ufs.size)} estados e ${fmtNum(a.muns.size)} municípios, com fontes oficiais CGU, SIAFI e Transferegov.`;
+
+    const bodyHtml = `
+      <div class="ssg-note">
+        <strong>Protocolo Consultivo de Não-Acusação:</strong> os números abaixo consolidam registros públicos oficiais (Transferegov, CGU e SIAFI, 2024–2026) na função de governo <strong>${escHtml(a.label)}</strong>, sem juízo de valor.
+      </div>
+      <section class="ssg-card">
+        <h2>Distribuição por Tipo de Emenda em ${escHtml(a.label)}</h2>
+        <div class="ssg-pill-row">${tiposChips}</div>
+      </section>
+      <div class="ssg-grid-2">
+        <section class="ssg-card">
+          <h2>Principais Estados em ${escHtml(a.label)}</h2>
+          <div class="ssg-table-wrap">
+            <table class="ssg-table">
+              <thead><tr><th>Estado</th><th class="num">Emendas</th><th class="num">Volume</th><th>Radar</th></tr></thead>
+              <tbody>${ufRows}</tbody>
+            </table>
+          </div>
+        </section>
+        <section class="ssg-card">
+          <h2>Principais Municípios em ${escHtml(a.label)}</h2>
+          <div class="ssg-table-wrap">
+            <table class="ssg-table">
+              <thead><tr><th>Município</th><th class="num">Emendas</th><th class="num">Volume</th><th>Radar</th></tr></thead>
+              <tbody>${munRows}</tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+      <section class="ssg-card">
+        <h2>Próximo Passo &amp; Cruzamento entre Pilares</h2>
+        <div class="ssg-pill-row">
+          <a class="btn btn-primary" href="../../index.html?area=${escHtml(a.slug)}">Abrir todas as emendas de ${escHtml(a.label)} no Radar →</a>
+          <a class="btn btn-secondary" href="${escHtml(linkCross.href)}">${escHtml(linkCross.label)}</a>
+          <a class="btn btn-secondary" href="../../index.html">Ver todas as 27 UFs e Áreas</a>
+        </div>
+      </section>
+    `;
+
+    const html = renderLayoutSsg({
+      titulo,
+      descricao: lead,
+      urlRel: rel,
+      depth: 3,
+      moduloId: 'emendas',
+      eyebrow: `Pilar 2 · Emendas por Área · ${a.label}`,
+      h1: titulo,
+      lead,
+      breadcrumbs: [{ name: 'Emendas', href: 'emendas/index.html', url: 'emendas/index.html' }],
+      kpis: [
+        { valor: fmtMoeda(a.valor), rotulo: `Volume em ${a.label}`, sub: 'Exercícios 2024–2026 (CGU / Transferegov)' },
+        { valor: fmtNum(a.qtd), rotulo: 'Emendas na Área', sub: `${pctEmp}% empenhado no SIAFI` },
+        { valor: `${fmtNum(a.ufs.size)} UFs · ${fmtNum(a.muns.size)} cidades`, rotulo: 'Alcance Territorial', sub: 'Municípios com código IBGE' },
+      ],
+      ctaPrimary: { href: `../../index.html?area=${a.slug}`, label: `Abrir Radar Filtrado em ${a.label} →` },
+      ctaSecondary: { href: linkCross.href, label: linkCross.label.replace(' →', '') },
+      bodyHtml,
+      jsonLdNodes: [
+        {
+          '@type': 'Dataset',
+          name: titulo,
+          description: lead,
+          dateModified: dataIso,
+          inLanguage: 'pt-BR',
+          isAccessibleForFree: true,
+          creator: { '@type': 'Organization', name: 'Movimento Brasil Conhece (MBC)' },
+        },
+      ],
+      dataIso,
+    });
+
+    gravarHtml(distDir, rel, html);
+    geradas.push({
+      pilar: 'emendas',
+      categoria: 'Emendas por Área / Função',
+      titulo: `Emendas em ${a.label}`,
+      subtitulo: `${fmtNum(a.qtd)} emendas · ${fmtMoeda(a.valor)} · ${a.ufs.size} UFs`,
+      urlRel: `emendas/areas/${a.slug}/`,
+      urlAbs: `${SITE_BASE}/emendas/areas/${a.slug}/`,
+      priority: idxArea < 6 ? '0.85' : '0.75',
+      changefreq: 'weekly',
+    });
+  }
+
+  // 2d. Páginas Dedicadas por Modalidade / Tipo de Emenda (/emendas/tipos/<slug>/index.html)
+  const tiposLista = [...tipoAgg.values()].sort((a, b) => b.valor - a.valor);
+  for (const tp of tiposLista) {
+    const meta = MODALIDADES_EMENDA_SSG[tp.slug] || { slug: tp.slug, rotulo: tp.slug, nome: tp.slug, explicacao: '' };
+    const rel = `emendas/tipos/${tp.slug}/index.html`;
+    const pctEmp = tp.valor > 0 ? Math.min(100, (tp.empenhado / tp.valor) * 100).toFixed(1).replace('.', ',') : '0,0';
+    const topUfsTipo = [...tp.ufs.values()].sort((x, y) => y.valor - x.valor).slice(0, 12);
+    const topAreasTipo = [...tp.areas.values()].sort((x, y) => y.valor - x.valor).slice(0, 10);
+
+    const ufRows = topUfsTipo
+      .map((u) => {
+        const nomeUf = NOMES_UF[u.uf] || u.uf;
+        return `<tr>
+          <td><a href="../../uf/${u.uf.toLowerCase()}/index.html"><strong>${escHtml(nomeUf)} (${escHtml(u.uf)})</strong></a></td>
+          <td class="num">${fmtNum(u.qtd)}</td>
+          <td class="num"><strong>${fmtMoeda(u.valor)}</strong></td>
+          <td><a href="../../index.html?uf=${escHtml(u.uf)}&amp;tipo=${escHtml(tp.slug)}">Ver no Radar →</a></td>
+        </tr>`;
+      })
+      .join('');
+
+    const areasChips = topAreasTipo
+      .map(
+        (ar) =>
+          `<a class="ssg-pill is-blue" href="../../areas/${escHtml(ar.slug)}/index.html">${escHtml(ar.label)} · ${fmtNum(ar.qtd)} (${fmtMoeda(ar.valor)})</a>`
+      )
+      .join('');
+
+    const titulo = `${meta.nome} (${meta.rotulo}) — Emendas 2024–2026`;
+    const lead = `${meta.explicacao} Acompanhe ${fmtNum(tp.qtd)} emendas nesta modalidade somando ${fmtMoeda(tp.valor)} em ${fmtNum(tp.ufs.size)} estados brasileiros.`;
+
+    const bodyHtml = `
+      <div class="ssg-note">
+        <strong>Base Legal &amp; Transparência:</strong> ${escHtml(meta.explicacao)} Os valores refletem registros oficiais do Transferegov, CGU e SIAFI (2024–2026).
+      </div>
+      <section class="ssg-card">
+        <h2>Principais Áreas Atendidas em ${escHtml(meta.rotulo)}</h2>
+        <div class="ssg-pill-row">${areasChips}</div>
+      </section>
+      <section class="ssg-card">
+        <h2>Principais Estados nesta Modalidade (${escHtml(meta.rotulo)})</h2>
+        <div class="ssg-table-wrap">
+          <table class="ssg-table">
+            <thead><tr><th>Estado</th><th class="num">Emendas</th><th class="num">Volume</th><th>Radar Interativo</th></tr></thead>
+            <tbody>${ufRows}</tbody>
+          </table>
+        </div>
+        <div class="ssg-pill-row" style="margin-top:14px">
+          <a class="btn btn-primary" href="../../index.html?tipo=${escHtml(tp.slug)}">Abrir todas as emendas (${escHtml(meta.rotulo)}) no Radar →</a>
+          <a class="btn btn-secondary" href="../../index.html">Comparar todas as modalidades</a>
+        </div>
+      </section>
+    `;
+
+    const html = renderLayoutSsg({
+      titulo,
+      descricao: lead,
+      urlRel: rel,
+      depth: 3,
+      moduloId: 'emendas',
+      eyebrow: `Pilar 2 · Modalidade de Emenda · ${meta.rotulo}`,
+      h1: titulo,
+      lead,
+      breadcrumbs: [{ name: 'Emendas', href: 'emendas/index.html', url: 'emendas/index.html' }],
+      kpis: [
+        { valor: fmtMoeda(tp.valor), rotulo: `Volume (${meta.rotulo})`, sub: 'Exercícios 2024–2026' },
+        { valor: fmtNum(tp.qtd), rotulo: 'Emendas Rastreadas', sub: `${pctEmp}% empenhado no SIAFI` },
+        { valor: `${fmtNum(tp.ufs.size)} UFs`, rotulo: 'Cobertura Nacional', sub: `${fmtNum(tp.areas.size)} áreas de governo` },
+      ],
+      ctaPrimary: { href: `../../index.html?tipo=${tp.slug}`, label: `Filtrar ${meta.rotulo} no Radar →` },
+      ctaSecondary: { href: '../../index.html', label: 'Voltar ao Radar de Emendas' },
+      bodyHtml,
+      jsonLdNodes: [
+        {
+          '@type': 'Dataset',
+          name: titulo,
+          description: lead,
+          dateModified: dataIso,
+          inLanguage: 'pt-BR',
+          isAccessibleForFree: true,
+        },
+      ],
+      dataIso,
+    });
+
+    gravarHtml(distDir, rel, html);
+    geradas.push({
+      pilar: 'emendas',
+      categoria: 'Modalidades / Tipos de Emenda',
+      titulo: `${meta.nome} (${meta.rotulo})`,
+      subtitulo: `${fmtNum(tp.qtd)} emendas · ${fmtMoeda(tp.valor)}`,
+      urlRel: `emendas/tipos/${tp.slug}/`,
+      urlAbs: `${SITE_BASE}/emendas/tipos/${tp.slug}/`,
+      priority: '0.85',
       changefreq: 'weekly',
     });
   }
@@ -1169,11 +1581,11 @@ function gerarPaginaDiretorio({ distDir, todasPaginas, artigos, dataIso }) {
   gravarHtml(distDir, 'diretorio/index.html', html);
 }
 
-export function gerarTodasPaginasSsg({ distDir, sim, cong, meioAmb, contrato, municipiosTodos, parlamentaresTodos, geradoEm }) {
+export function gerarTodasPaginasSsg({ distDir, sim, radar, cong, meioAmb, contrato, municipiosTodos, parlamentaresTodos, geradoEm }) {
   const dataIso = (geradoEm || new Date().toISOString()).slice(0, 10);
 
   const pagEco = gerarPaginasEconomia({ distDir, sim, dataIso });
-  const { geradas: pagEme } = gerarPaginasEmendas({ distDir, contrato, municipiosTodos, parlamentaresTodos, dataIso });
+  const { geradas: pagEme } = gerarPaginasEmendas({ distDir, contrato, radar, municipiosTodos, parlamentaresTodos, dataIso });
   const { geradas: pagCong, propSlugMap } = gerarPaginasCongresso({ distDir, cong, meioAmb, dataIso });
   const { geradas: pagAmb, mitoSlugMap } = gerarPaginasMeioAmbiente({ distDir, meioAmb, propSlugMap, dataIso });
 

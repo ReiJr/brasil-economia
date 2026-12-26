@@ -391,6 +391,8 @@ body[data-mode="auditoria"] .mode-btn.active {
   padding: 4px 6px;
   cursor: pointer;
   text-align: left;
+  text-decoration: none;
+  color: inherit;
   font-family: inherit;
   transition: background 0.12s ease, border-color 0.12s ease;
 }
@@ -398,6 +400,23 @@ body[data-mode="auditoria"] .mode-btn.active {
 .hbar-row:hover {
   background: var(--surface-soft);
   border-color: var(--border);
+  text-decoration: none;
+}
+
+.hbar-row:hover .hbar-lbl {
+  color: var(--primary);
+}
+
+.hbar-arrow {
+  display: inline-block;
+  margin-left: 4px;
+  font-size: 0.76rem;
+  color: var(--primary);
+  opacity: 0.75;
+}
+
+.hbar-row:hover .hbar-arrow {
+  opacity: 1;
 }
 
 .hbar-row.is-active {
@@ -1474,4 +1493,143 @@ table tbody tr:hover {
   max-height: 150px;
   overflow-y: auto;
   padding-right: 4px;
+}
+
+/* Modalidades de Emenda — Paleta WCAG 2.2 AA (>= 6.9:1, sem cores de alerta/juízo) */
+.badge-mod-pix {
+  background: #eef2ff;
+  color: #3730a3;
+  border: 1px solid #c7d2fe;
+}
+
+.badge-mod-finalidade {
+  background: #ecfeff;
+  color: #155e75;
+  border: 1px solid #a5f3fc;
+}
+
+.badge-mod-bancada {
+  background: #faf5ff;
+  color: #6b21a8;
+  border: 1px solid #e9d5ff;
+}
+
+.badge-mod-saude {
+  background: #f0fdfa;
+  color: #115e59;
+  border: 1px solid #99f6e4;
+}
+
+.badge-mod-comissao {
+  background: #f1f5f9;
+  color: #334155;
+  border: 1px solid #cbd5e1;
+}
+
+.tipo-emenda-bar {
+  padding: 12px 14px;
+  margin-bottom: 14px;
+}
+
+.tipo-emenda-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.tipo-emenda-pills {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.btn-tipo-chip {
+  min-height: 36px;
+  padding: 6px 11px;
+  border-radius: 999px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #1e293b;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: background 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-tipo-chip:hover {
+  background: #f8fafc;
+}
+
+.btn-tipo-chip.active {
+  box-shadow: 0 0 0 2px #0f172a;
+  font-weight: 700;
+}
+
+.btn-tipo-chip.btn-tipo-all.active {
+  background: #0f172a;
+  border-color: #0f172a;
+  color: #ffffff;
+  box-shadow: none;
+}
+
+.btn-tipo-chip.badge-mod-pix.active { background: #e0e7ff; border-color: #3730a3; }
+.btn-tipo-chip.badge-mod-finalidade.active { background: #cffafe; border-color: #155e75; }
+.btn-tipo-chip.badge-mod-bancada.active { background: #f3e8ff; border-color: #6b21a8; }
+.btn-tipo-chip.badge-mod-saude.active { background: #ccfbf1; border-color: #115e59; }
+.btn-tipo-chip.badge-mod-comissao.active { background: #e2e8f0; border-color: #334155; }
+
+.cell-badges-row {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+  margin: 3px 0 2px;
+}
+
+.mod-explain-box {
+  margin-top: 8px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.parl-mix-line {
+  font-size: 0.74rem;
+  color: #475569;
+  margin-top: 4px;
+}
+
+.parl-mix-bar {
+  display: flex;
+  height: 4px;
+  width: 100%;
+  max-width: 150px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: #e2e8f0;
+  margin-top: 4px;
+}
+
+.parl-mix-seg-pix { background: #3730a3; }
+.parl-mix-seg-finalidade { background: #155e75; }
+.parl-mix-seg-bancada { background: #6b21a8; }
+.parl-mix-seg-saude { background: #115e59; }
+.parl-mix-seg-comissao { background: #475569; }
+
+@media (max-width: 920px) {
+  .btn-tipo-chip {
+    min-height: 40px;
+  }
 }

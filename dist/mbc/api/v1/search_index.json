@@ -1,6 +1,6 @@
 {
-  "gerado_em_utc": "2026-12-26T05:57:48.874Z",
-  "total_itens": 1835,
+  "gerado_em_utc": "2026-12-26T11:28:04.627Z",
+  "total_itens": 1866,
   "itens": [
     {
       "id": "eco:estudo_01",
@@ -14590,6 +14590,285 @@
       "subtitulo": "Filtrar emendas e bancada federal por partido no Radar de Emendas",
       "url": "emendas/index.html?partido=UNI%C3%83O",
       "keywords": "partido uniao bancada emendas"
+    },
+    {
+      "id": "area:saude",
+      "tipo": "area_emenda",
+      "pilar": "emendas",
+      "titulo": "Emendas em Saúde",
+      "subtitulo": "Área / Função · 257 emenda(s) · R$ 5.522.155.334 — página dedicada por área",
+      "url": "emendas/areas/saude/index.html",
+      "keywords": "emendas area funcao saude saude verba recurso federal"
+    },
+    {
+      "id": "area:transferencia-especial",
+      "tipo": "area_emenda",
+      "pilar": "emendas",
+      "titulo": "Emendas em Transferência Especial",
+      "subtitulo": "Área / Função · 1049 emenda(s) · R$ 3.122.317.512 — página dedicada por área",
+      "url": "emendas/areas/transferencia-especial/index.html",
+      "keywords": "emendas area funcao transferencia especial transferencia-especial verba recurso federal"
+    },
+    {
+      "id": "area:urbanismo",
+      "tipo": "area_emenda",
+      "pilar": "emendas",
+      "titulo": "Emendas em Urbanismo",
+      "subtitulo": "Área / Função · 141 emenda(s) · R$ 1.481.584.661 — página dedicada por área",
+      "url": "emendas/areas/urbanismo/index.html",
+      "keywords": "emendas area funcao urbanismo urbanismo verba recurso federal"
+    },
+    {
+      "id": "area:educacao",
+      "tipo": "area_emenda",
+      "pilar": "emendas",
+      "titulo": "Emendas em Educação",
+      "subtitulo": "Área / Função · 153 emenda(s) · R$ 1.025.800.853 — página dedicada por área",
+      "url": "emendas/areas/educacao/index.html",
+      "keywords": "emendas area funcao educacao educacao verba recurso federal"
+    },
+    {
+      "id": "area:seguranca-publica",
+      "tipo": "area_emenda",
+      "pilar": "emendas",
+      "titulo": "Emendas em Segurança Pública",
+      "subtitulo": "Área / Função · 79 emenda(s) · R$ 689.296.250 — página dedicada por área",
+      "url": "emendas/areas/seguranca-publica/index.html",
+      "keywords": "emendas area funcao seguranca publica seguranca-publica verba recurso federal"
+    },
+    {
+      "id": "area:encargos-especiais",
+      "tipo": "area_emenda",
+      "pilar": "emendas",
+      "titulo": "Emendas em Encargos Especiais",
+      "subtitulo": "Área / Função · 44 emenda(s) · R$ 603.554.370 — página dedicada por área",
+      "url": "emendas/areas/encargos-especiais/index.html",
+      "keywords": "emendas area funcao encargos especiais encargos-especiais verba recurso federal"
+    },
+    {
+      "id": "area:agricultura",
+      "tipo": "area_emenda",
+      "pilar": "emendas",
+      "titulo": "Emendas em Agricultura",
+      "subtitulo": "Área / Função · 33 emenda(s) · R$ 514.099.447 — página dedicada por área",
+      "url": "emendas/areas/agricultura/index.html",
+      "keywords": "emendas area funcao agricultura agricultura verba recurso federal"
+    },
+    {
+      "id": "area:assistencia-social",
+      "tipo": "area_emenda",
+      "pilar": "emendas",
+      "titulo": "Emendas em Assistência Social",
+      "subtitulo": "Área / Função · 80 emenda(s) · R$ 163.300.316 — página dedicada por área",
+      "url": "emendas/areas/assistencia-social/index.html",
+      "keywords": "emendas area funcao assistencia social assistencia-social verba recurso federal"
+    },
+    {
+      "id": "area:comercio-e-servicos",
+      "tipo": "area_emenda",
+      "pilar": "emendas",
+      "titulo": "Emendas em Comércio e Serviços",
+      "subtitulo": "Área / Função · 11 emenda(s) · R$ 119.839.687 — página dedicada por área",
+      "url": "emendas/areas/comercio-e-servicos/index.html",
+      "keywords": "emendas area funcao comercio e servicos comercio-e-servicos verba recurso federal"
+    },
+    {
+      "id": "area:desporto-e-lazer",
+      "tipo": "area_emenda",
+      "pilar": "emendas",
+      "titulo": "Emendas em Desporto e Lazer",
+      "subtitulo": "Área / Função · 60 emenda(s) · R$ 104.078.938 — página dedicada por área",
+      "url": "emendas/areas/desporto-e-lazer/index.html",
+      "keywords": "emendas area funcao desporto e lazer desporto-e-lazer verba recurso federal"
+    },
+    {
+      "id": "area:defesa-nacional",
+      "tipo": "area_emenda",
+      "pilar": "emendas",
+      "titulo": "Emendas em Defesa Nacional",
+      "subtitulo": "Área / Função · 70 emenda(s) · R$ 77.848.689 — página dedicada por área",
+      "url": "emendas/areas/defesa-nacional/index.html",
+      "keywords": "emendas area funcao defesa nacional defesa-nacional verba recurso federal"
+    },
+    {
+      "id": "area:transporte",
+      "tipo": "area_emenda",
+      "pilar": "emendas",
+      "titulo": "Emendas em Transporte",
+      "subtitulo": "Área / Função · 13 emenda(s) · R$ 70.194.156 — página dedicada por área",
+      "url": "emendas/areas/transporte/index.html",
+      "keywords": "emendas area funcao transporte transporte verba recurso federal"
+    },
+    {
+      "id": "area:direitos-da-cidadania",
+      "tipo": "area_emenda",
+      "pilar": "emendas",
+      "titulo": "Emendas em Direitos da Cidadania",
+      "subtitulo": "Área / Função · 76 emenda(s) · R$ 42.627.408 — página dedicada por área",
+      "url": "emendas/areas/direitos-da-cidadania/index.html",
+      "keywords": "emendas area funcao direitos da cidadania direitos-da-cidadania verba recurso federal"
+    },
+    {
+      "id": "area:ciencia-e-tecnologia",
+      "tipo": "area_emenda",
+      "pilar": "emendas",
+      "titulo": "Emendas em Ciência e Tecnologia",
+      "subtitulo": "Área / Função · 16 emenda(s) · R$ 39.057.149 — página dedicada por área",
+      "url": "emendas/areas/ciencia-e-tecnologia/index.html",
+      "keywords": "emendas area funcao ciencia e tecnologia ciencia-e-tecnologia verba recurso federal"
+    },
+    {
+      "id": "area:organizacao-agraria",
+      "tipo": "area_emenda",
+      "pilar": "emendas",
+      "titulo": "Emendas em Organização Agrária",
+      "subtitulo": "Área / Função · 27 emenda(s) · R$ 35.304.078 — página dedicada por área",
+      "url": "emendas/areas/organizacao-agraria/index.html",
+      "keywords": "emendas area funcao organizacao agraria organizacao-agraria verba recurso federal"
+    },
+    {
+      "id": "area:area-nao-detalhada",
+      "tipo": "area_emenda",
+      "pilar": "emendas",
+      "titulo": "Emendas em Área Não Detalhada",
+      "subtitulo": "Área / Função · 10 emenda(s) · R$ 20.998.533 — página dedicada por área",
+      "url": "emendas/areas/area-nao-detalhada/index.html",
+      "keywords": "emendas area funcao area nao detalhada area-nao-detalhada verba recurso federal"
+    },
+    {
+      "id": "area:cultura",
+      "tipo": "area_emenda",
+      "pilar": "emendas",
+      "titulo": "Emendas em Cultura",
+      "subtitulo": "Área / Função · 30 emenda(s) · R$ 17.020.945 — página dedicada por área",
+      "url": "emendas/areas/cultura/index.html",
+      "keywords": "emendas area funcao cultura cultura verba recurso federal"
+    },
+    {
+      "id": "area:gestao-ambiental",
+      "tipo": "area_emenda",
+      "pilar": "emendas",
+      "titulo": "Emendas em Gestão Ambiental",
+      "subtitulo": "Área / Função · 23 emenda(s) · R$ 15.234.128 — página dedicada por área",
+      "url": "emendas/areas/gestao-ambiental/index.html",
+      "keywords": "emendas area funcao gestao ambiental gestao-ambiental verba recurso federal"
+    },
+    {
+      "id": "area:saneamento",
+      "tipo": "area_emenda",
+      "pilar": "emendas",
+      "titulo": "Emendas em Saneamento",
+      "subtitulo": "Área / Função · 2 emenda(s) · R$ 10.100.000 — página dedicada por área",
+      "url": "emendas/areas/saneamento/index.html",
+      "keywords": "emendas area funcao saneamento saneamento verba recurso federal"
+    },
+    {
+      "id": "area:trabalho",
+      "tipo": "area_emenda",
+      "pilar": "emendas",
+      "titulo": "Emendas em Trabalho",
+      "subtitulo": "Área / Função · 13 emenda(s) · R$ 6.993.982 — página dedicada por área",
+      "url": "emendas/areas/trabalho/index.html",
+      "keywords": "emendas area funcao trabalho trabalho verba recurso federal"
+    },
+    {
+      "id": "area:essencial-a-justica",
+      "tipo": "area_emenda",
+      "pilar": "emendas",
+      "titulo": "Emendas em Essencial à Justiça",
+      "subtitulo": "Área / Função · 8 emenda(s) · R$ 3.165.478 — página dedicada por área",
+      "url": "emendas/areas/essencial-a-justica/index.html",
+      "keywords": "emendas area funcao essencial a justica essencial-a-justica verba recurso federal"
+    },
+    {
+      "id": "area:habitacao",
+      "tipo": "area_emenda",
+      "pilar": "emendas",
+      "titulo": "Emendas em Habitação",
+      "subtitulo": "Área / Função · 1 emenda(s) · R$ 1.492.500 — página dedicada por área",
+      "url": "emendas/areas/habitacao/index.html",
+      "keywords": "emendas area funcao habitacao habitacao verba recurso federal"
+    },
+    {
+      "id": "area:comunicacoes",
+      "tipo": "area_emenda",
+      "pilar": "emendas",
+      "titulo": "Emendas em Comunicações",
+      "subtitulo": "Área / Função · 4 emenda(s) · R$ 1.299.589 — página dedicada por área",
+      "url": "emendas/areas/comunicacoes/index.html",
+      "keywords": "emendas area funcao comunicacoes comunicacoes verba recurso federal"
+    },
+    {
+      "id": "area:administracao",
+      "tipo": "area_emenda",
+      "pilar": "emendas",
+      "titulo": "Emendas em Administração",
+      "subtitulo": "Área / Função · 2 emenda(s) · R$ 1.000.000 — página dedicada por área",
+      "url": "emendas/areas/administracao/index.html",
+      "keywords": "emendas area funcao administracao administracao verba recurso federal"
+    },
+    {
+      "id": "area:industria",
+      "tipo": "area_emenda",
+      "pilar": "emendas",
+      "titulo": "Emendas em Indústria",
+      "subtitulo": "Área / Função · 1 emenda(s) · R$ 486.711 — página dedicada por área",
+      "url": "emendas/areas/industria/index.html",
+      "keywords": "emendas area funcao industria industria verba recurso federal"
+    },
+    {
+      "id": "area:energia",
+      "tipo": "area_emenda",
+      "pilar": "emendas",
+      "titulo": "Emendas em Energia",
+      "subtitulo": "Área / Função · 1 emenda(s) · R$ 367.232 — página dedicada por área",
+      "url": "emendas/areas/energia/index.html",
+      "keywords": "emendas area funcao energia energia verba recurso federal"
+    },
+    {
+      "id": "area:relacoes-exteriores",
+      "tipo": "area_emenda",
+      "pilar": "emendas",
+      "titulo": "Emendas em Relações Exteriores",
+      "subtitulo": "Área / Função · 1 emenda(s) · R$ 300.000 — página dedicada por área",
+      "url": "emendas/areas/relacoes-exteriores/index.html",
+      "keywords": "emendas area funcao relacoes exteriores relacoes-exteriores verba recurso federal"
+    },
+    {
+      "id": "tipo_emenda:pix",
+      "tipo": "tipo_emenda",
+      "pilar": "emendas",
+      "titulo": "Transferência Especial (\"Emenda Pix\") (Pix · RP6)",
+      "subtitulo": "Tipo de Emenda · 1269 emenda(s) · R$ 4.009.613.659 — página dedicada",
+      "url": "emendas/tipos/pix/index.html",
+      "keywords": "tipo modalidade emenda pix pix · rp6 transferencia especial (\"emenda pix\") rp6 rp7 rp8 pix bancada finalidade sus"
+    },
+    {
+      "id": "tipo_emenda:finalidade",
+      "tipo": "tipo_emenda",
+      "pilar": "emendas",
+      "titulo": "Emenda Individual — Finalidade Definida (Finalidade · RP6)",
+      "subtitulo": "Tipo de Emenda · 750 emenda(s) · R$ 1.551.525.144 — página dedicada",
+      "url": "emendas/tipos/finalidade/index.html",
+      "keywords": "tipo modalidade emenda finalidade finalidade · rp6 emenda individual — finalidade definida rp6 rp7 rp8 pix bancada finalidade sus"
+    },
+    {
+      "id": "tipo_emenda:bancada",
+      "tipo": "tipo_emenda",
+      "pilar": "emendas",
+      "titulo": "Emenda de Bancada Estadual (RP7) (Bancada · RP7)",
+      "subtitulo": "Tipo de Emenda · 183 emenda(s) · R$ 8.127.632.143 — página dedicada",
+      "url": "emendas/tipos/bancada/index.html",
+      "keywords": "tipo modalidade emenda bancada bancada · rp7 emenda de bancada estadual (rp7) rp6 rp7 rp8 pix bancada finalidade sus"
+    },
+    {
+      "id": "tipo_emenda:saude",
+      "tipo": "tipo_emenda",
+      "pilar": "emendas",
+      "titulo": "Fundo a Fundo — Saúde (SUS) (Saúde · SUS)",
+      "subtitulo": "Tipo de Emenda · 3 emenda(s) · R$ 747.000 — página dedicada",
+      "url": "emendas/tipos/saude/index.html",
+      "keywords": "tipo modalidade emenda saude saude · sus fundo a fundo — saude (sus) rp6 rp7 rp8 pix bancada finalidade sus"
     },
     {
       "id": "cong:dia_legislativo",

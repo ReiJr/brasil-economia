@@ -124,7 +124,10 @@
   const elKpi = document.getElementById('kpi-grid');
   const elPanorama = document.getElementById('painel-panorama-emendas');
   const elBarraEstados = document.getElementById('barra-estados-uf');
+  const elBarraTipos = document.getElementById('barra-tipos-emenda');
   const elFiltroUf = document.getElementById('filtro-uf');
+  const elFiltroTipoEmenda = document.getElementById('filtro-tipo-emenda');
+  const elFiltroArea = document.getElementById('filtro-area');
   const elFiltroAno = document.getElementById('filtro-ano');
   const elFiltroPartido = document.getElementById('filtro-partido');
   const elFiltroMun = document.getElementById('filtro-municipio');
@@ -152,6 +155,7 @@
   const elFunil = document.getElementById('funil-empenho');
   const elFiltroCritLac = document.getElementById('filtro-criticidade-lacuna');
   const elFiltroTipoLac = document.getElementById('filtro-tipo-lacuna');
+  const elFiltroTipoEmendaLac = document.getElementById('filtro-tipo-emenda-lacuna');
   const elFiltroBuscaLac = document.getElementById('filtro-busca-lacuna');
   const elListaLacunas = document.getElementById('lista-lacunas');
 
@@ -669,8 +673,246 @@
     ].filter((l) => l !== null).join('\n');
   }
 
+  const MODALIDADES_EMENDA = {
+    pix: {
+      slug: 'pix',
+      rotulo: 'Pix · RP6',
+      curto: 'Pix',
+      nome: 'Transferência Especial ("Emenda Pix")',
+      cls: 'badge-mod-pix',
+      explicacao: 'Repasse individual direto à conta exclusiva do município/estado, sem convênio prévio (exige plano de ação e conta exclusiva pela ADPF 854/STF e LC 210/2024).',
+    },
+    finalidade: {
+      slug: 'finalidade',
+      rotulo: 'Finalidade · RP6',
+      curto: 'Finalidade',
+      nome: 'Individual — Finalidade Definida',
+      cls: 'badge-mod-finalidade',
+      explicacao: 'Emenda individual vinculada a projeto, obra, convênio ou ação específica pré-aprovada em ministério, com prestação de contas dedicada.',
+    },
+    bancada: {
+      slug: 'bancada',
+      rotulo: 'Bancada · RP7',
+      curto: 'Bancada',
+      nome: 'Emenda de Bancada Estadual (RP7)',
+      cls: 'badge-mod-bancada',
+      explicacao: 'Emenda coletiva escolhida em consenso pelos deputados e senadores do estado; pela Constituição (Art. 166-A), não pode tramitar como "Emenda Pix".',
+    },
+    saude: {
+      slug: 'saude',
+      rotulo: 'Saúde · SUS',
+      curto: 'SUS',
+      nome: 'Fundo a Fundo — Saúde (SUS)',
+      cls: 'badge-mod-saude',
+      explicacao: 'Recurso transferido diretamente do Fundo Nacional de Saúde ao Fundo Municipal ou Estadual de Saúde para ações e serviços do SUS.',
+    },
+    comissao: {
+      slug: 'comissao',
+      rotulo: 'Comissão · RP8',
+      curto: 'Comissão',
+      nome: 'Emenda de Comissão (RP8)',
+      cls: 'badge-mod-comissao',
+      explicacao: 'Emenda coletiva proposta por comissão temática permanente da Câmara dos Deputados ou do Senado Federal.',
+    },
+  };
+  const ORDEM_MODALIDADES = ['pix', 'finalidade', 'bancada', 'saude', 'comissao'];
+
+  function obterSlugModalidade(em) {
+    if (!em) return 'finalidade';
+    if (em.tipo_emenda_slug && MODALIDADES_EMENDA[em.tipo_emenda_slug]) return em.tipo_emenda_slug;
+    const t = String(em.tipo_emenda || '').toLowerCase();
+    if (t.includes('bancada') || t.includes('rp7')) return 'bancada';
+    if (t.includes('comiss') || t.includes('rp8')) return 'comissao';
+    if (t.includes('fundo a fundo') || (t.includes('saúde') && !t.includes('finalidade') && !t.includes('especial'))) return 'saude';
+    if (t.includes('finalidade definida')) return 'finalidade';
+    if (t.includes('especia') || t.includes('pix')) return 'pix';
+    return 'finalidade';
+  }
+
+  function obterModalidade(em) {
+    return MODALIDADES_EMENDA[obterSlugModalidade(em)] || MODALIDADES_EMENDA.finalidade;
+  }
+
+  function badgeModalidadeHtml(em) {
+    const mod = obterModalidade(em);
+    return `<span class="badge ${mod.cls}" title="${esc(`${mod.nome}: ${mod.explicacao}`)}">${esc(mod.rotulo)}</span>`;
+  }
+
+  const slugifyRadar = (str) =>
+    String(str || '')
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-+|-+$/g, '')
+      .slice(0, 72);
+
+  const MAPA_AREAS_CANON = {
+    saude: 'Saúde',
+    educacao: 'Educação',
+    'seguranca publica': 'Segurança Pública',
+    'assistencia social': 'Assistência Social',
+    'transferencia especial': 'Transferência Especial',
+    urbanismo: 'Urbanismo',
+    agricultura: 'Agricultura',
+    'encargos especiais': 'Encargos Especiais',
+    'comercio e servicos': 'Comércio e Serviços',
+    'desporto e lazer': 'Desporto e Lazer',
+    transporte: 'Transporte',
+    'direitos da cidadania': 'Direitos da Cidadania',
+    'ciencia e tecnologia': 'Ciência e Tecnologia',
+    'defesa nacional': 'Defesa Nacional',
+    'organizacao agraria': 'Organização Agrária',
+    cultura: 'Cultura',
+    saneamento: 'Saneamento',
+    'gestao ambiental': 'Gestão Ambiental',
+    habitacao: 'Habitação',
+    comunicacoes: 'Comunicações',
+    trabalho: 'Trabalho',
+    industria: 'Indústria',
+    energia: 'Energia',
+    'area nao detalhada': 'Área Não Detalhada',
+    administracao: 'Administração',
+    'previdencia social': 'Previdência Social',
+    'essencial a justica': 'Essencial à Justiça',
+    'relacoes exteriores': 'Relações Exteriores',
+  };
+
+  function normalizarAreaEmenda(raw) {
+    const s = String(raw || 'Transferência Especial').trim();
+    const first = s.split(',')[0].split('/')[0].trim().replace(/^\d+\s*-\s*/, '').trim();
+    if (!first) return 'Outras Áreas';
+    const key = first
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase()
+      .trim();
+    return MAPA_AREAS_CANON[key] || first.charAt(0).toUpperCase() + first.slice(1);
+  }
+
+  function obterAreaInfo(em) {
+    const label = normalizarAreaEmenda(em?.funcao_governo);
+    return { label, slug: slugifyRadar(label) };
+  }
+
+  // Pré-computar conjunto de Top 50 cidades SSG para links diretos seguros (zero 404)
+  const top50CidsSlugSet = (() => {
+    const porMun = new Map();
+    for (const r of DATA.repasses || []) {
+      const k = r.codigo_ibge;
+      if (!porMun.has(k)) porMun.set(k, { nome: r.municipio_nome, uf: r.municipio_uf, val: 0 });
+      porMun.get(k).val += Number(r.valor_repassado || 0);
+    }
+    const top = [...porMun.values()].sort((a, b) => b.val - a.val).slice(0, 50);
+    return new Set(top.map((m) => `${String(m.uf || '').toLowerCase()}-${slugifyRadar(m.nome)}`));
+  })();
+
+  function popularFiltroAreas() {
+    if (!elFiltroArea) return;
+    const prev = elFiltroArea.value;
+    const mapa = new Map();
+    for (const rep of DATA.repasses || []) {
+      const em = emendaPorCodigo.get(rep.codigo_emenda);
+      const info = obterAreaInfo(em);
+      if (!mapa.has(info.slug)) mapa.set(info.slug, { slug: info.slug, label: info.label, qtd: 0, val: 0 });
+      const it = mapa.get(info.slug);
+      it.qtd += 1;
+      it.val += Number(rep.valor_repassado || 0);
+    }
+    const lista = [...mapa.values()].sort((a, b) => b.val - a.val);
+    elFiltroArea.innerHTML = '<option value="">Todas as áreas</option>';
+    for (const a of lista) {
+      const opt = document.createElement('option');
+      opt.value = a.slug;
+      opt.textContent = `${a.label} (${a.qtd})`;
+      elFiltroArea.appendChild(opt);
+    }
+    if (prev && lista.some((a) => a.slug === prev)) elFiltroArea.value = prev;
+  }
+
+  function renderBarraTiposEmenda() {
+    if (!elBarraTipos) return;
+    const uf = elFiltroUf.value;
+    const ano = elFiltroAno.value;
+    const areaAtiva = elFiltroArea?.value || '';
+    const partido = elFiltroPartido.value;
+    const mun = elFiltroMun.value;
+    const parl = elFiltroParl.value;
+    const tipoAtivo = elFiltroTipoEmenda?.value || '';
+
+    const resumo = new Map();
+    let totalBase = 0;
+    let valorBase = 0;
+    for (const rep of DATA.repasses) {
+      const em = emendaPorCodigo.get(rep.codigo_emenda);
+      if (uf && rep.municipio_uf !== uf) continue;
+      if (areaAtiva && obterAreaInfo(em).slug !== areaAtiva) continue;
+      if (ano && String(em?.ano_emenda) !== ano) continue;
+      if (partido && em?.parlamentar_partido !== partido) continue;
+      if (mun && rep.codigo_ibge !== mun) continue;
+      if (parl && em?.parlamentar_id !== parl) continue;
+      const slug = obterSlugModalidade(em);
+      const val = Number(rep.valor_repassado || 0);
+      totalBase += 1;
+      valorBase += val;
+      if (!resumo.has(slug)) resumo.set(slug, { slug, qtd: 0, total: 0 });
+      const it = resumo.get(slug);
+      it.qtd += 1;
+      it.total += val;
+    }
+
+    const presentes = ORDEM_MODALIDADES.filter((s) => resumo.has(s)).map((s) => ({
+      ...MODALIDADES_EMENDA[s],
+      ...resumo.get(s),
+    }));
+    const ativaObj = tipoAtivo ? MODALIDADES_EMENDA[tipoAtivo] : null;
+    const linkTipoDedicado =
+      ativaObj && resumo.has(ativaObj.slug)
+        ? `<a class="btn-tipo-chip" href="tipos/${esc(ativaObj.slug)}/index.html" style="text-decoration:none;border-color:#0b4f3a;color:#0b4f3a;font-weight:700;">Página dedicada (${esc(ativaObj.rotulo)}) ↗</a>`
+        : '';
+
+    elBarraTipos.innerHTML = `
+      <div class="tipo-emenda-head">
+        <strong>Modalidade da Emenda (Art. 166 / 166-A CF)</strong>
+        <span class="muted" style="font-size:0.79rem;">${
+          ativaObj
+            ? `${esc(ativaObj.nome)}: ${esc(ativaObj.explicacao)}`
+            : 'Clique em uma modalidade para comparar Emenda Pix, Finalidade Definida, Bancada RP7 e SUS'
+        }</span>
+      </div>
+      <div class="tipo-emenda-pills" role="group" aria-label="Filtrar por tipo de emenda">
+        <button type="button" class="btn-tipo-chip btn-tipo-all ${!tipoAtivo ? 'active' : ''}" data-tipo="" aria-pressed="${!tipoAtivo ? 'true' : 'false'}">
+          Todas (${totalBase.toLocaleString('pt-BR')} · ${esc(fmtCompacto(valorBase))})
+        </button>
+        ${presentes
+          .map(
+            (m) => `
+          <button type="button" class="btn-tipo-chip ${m.cls} ${tipoAtivo === m.slug ? 'active' : ''}" data-tipo="${esc(m.slug)}" aria-pressed="${tipoAtivo === m.slug ? 'true' : 'false'}" title="${esc(m.explicacao)}">
+            <strong>${esc(m.rotulo)}</strong>
+            <span>${m.qtd.toLocaleString('pt-BR')} · ${esc(fmtCompacto(m.total))}</span>
+          </button>`
+          )
+          .join('')}
+        ${linkTipoDedicado}
+      </div>
+    `;
+
+    elBarraTipos.querySelectorAll('button.btn-tipo-chip').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const val = btn.dataset.tipo || '';
+        if (elFiltroTipoEmenda) elFiltroTipoEmenda.value = val;
+        if (elFiltroTipoEmendaLac) elFiltroTipoEmendaLac.value = val;
+        paginaAtual = 1;
+        renderTabelaEmendas();
+        renderLacunas();
+      });
+    });
+  }
+
   function obterRepassesFiltrados() {
     const uf = elFiltroUf.value;
+    const tipoMod = elFiltroTipoEmenda?.value || '';
+    const areaSlug = elFiltroArea?.value || '';
     const ano = elFiltroAno.value;
     const partido = elFiltroPartido.value;
     const mun = elFiltroMun.value;
@@ -680,7 +922,9 @@
 
     const filtrados = DATA.repasses.filter((rep) => {
       const em = emendaPorCodigo.get(rep.codigo_emenda);
-      if (uf && rep.municipio_uf !== uf) return false;
+      if (uf && rep.municipio_uf !== uf) continue;
+      if (tipoMod && obterSlugModalidade(em) !== tipoMod) return false;
+      if (areaSlug && obterAreaInfo(em).slug !== areaSlug) return false;
       if (ano && String(em?.ano_emenda) !== ano) return false;
       if (partido && em?.parlamentar_partido !== partido) return false;
       if (mun && rep.codigo_ibge !== mun) return false;
@@ -688,6 +932,8 @@
       if (!busca) return true;
 
       const pags = pagamentosPorRepasse.get(rep.id) || [];
+      const mod = obterModalidade(em);
+      const areaInfo = obterAreaInfo(em);
       const texto = [
         rep.codigo_emenda,
         rep.municipio_nome,
@@ -697,6 +943,10 @@
         em?.parlamentar_nome,
         em?.parlamentar_partido,
         em?.funcao_governo,
+        areaInfo.label,
+        em?.tipo_emenda,
+        mod.rotulo,
+        mod.nome,
         ...pags.flatMap((p) => [p.nome_beneficiario_extrato, p.nome_fantasia, p.cnpj_formatado, p.cnpj_beneficiario]),
       ]
         .join(' ')
@@ -776,7 +1026,7 @@
     if (!elPanorama) return;
     const ufAtual = elFiltroUf.value;
     const anoAtual = elFiltroAno.value;
-    const buscaAtual = elFiltroBusca.value.trim().toLowerCase();
+    const areaAtual = elFiltroArea?.value || '';
 
     // 1. Top 6 Estados (quando Brasil inteiro) ou Top 6 Municípios (quando 1 UF selecionada)
     const mapaDest = new Map();
@@ -792,16 +1042,15 @@
       const destLabel = ufAtual
         ? rep.municipio_nome
         : `${rep.municipio_uf} · ${catUfs[rep.municipio_uf]?.nome || rep.municipio_uf}`;
-      if (!mapaDest.has(destKey)) mapaDest.set(destKey, { key: destKey, label: destLabel, total: 0, qtd: 0 });
+      if (!mapaDest.has(destKey)) mapaDest.set(destKey, { key: destKey, label: destLabel, uf: rep.municipio_uf, total: 0, qtd: 0 });
       const dIt = mapaDest.get(destKey);
       dIt.total += val;
       dIt.qtd += 1;
 
-      // Área / Função de Governo
-      const areaRaw = String(em?.funcao_governo || 'Transferência Especial').trim();
-      const areaNorm = areaRaw.split('/')[0].trim() || 'Outras Áreas';
-      if (!mapaAreas.has(areaNorm)) mapaAreas.set(areaNorm, { label: areaNorm, total: 0, qtd: 0 });
-      const aIt = mapaAreas.get(areaNorm);
+      // Área / Função de Governo (normalizada e unificada)
+      const areaInfo = obterAreaInfo(em);
+      if (!mapaAreas.has(areaInfo.slug)) mapaAreas.set(areaInfo.slug, { slug: areaInfo.slug, label: areaInfo.label, total: 0, qtd: 0 });
+      const aIt = mapaAreas.get(areaInfo.slug);
       aIt.total += val;
       aIt.qtd += 1;
 
@@ -831,7 +1080,7 @@
     elPanorama.innerHTML = `
       <div class="panorama-card">
         <h3>${ufAtual ? `Execução & Principais Cidades em ${esc(catUfs[ufAtual]?.nome || ufAtual)}` : 'Execução Orçamentária & Top Estados (27 UFs)'}</h3>
-        <p class="panorama-sub">${ufAtual ? 'Clique em qualquer município abaixo para filtrar diretamente na tabela.' : 'Clique em qualquer estado abaixo para abrir o recorte detalhado.'}</p>
+        <p class="panorama-sub">${ufAtual ? 'Clique em uma cidade para abrir sua página dedicada ou filtrar direto na tabela.' : 'Clique em qualquer estado abaixo para abrir a página dedicada da UF ↗'}</p>
 
         <div class="exec-bar-group">
           <div class="exec-bar-item">
@@ -856,9 +1105,27 @@
               ? topDest
                   .map((d) => {
                     const w = Math.max(5, Math.round((d.total / maxDest) * 100));
-                    const ativo = ufAtual ? elFiltroMun.value === d.key : false;
+                    if (!ufAtual) {
+                      const ufHref = `uf/${esc(String(d.key || '').toLowerCase())}/index.html`;
+                      return `
+                        <a class="hbar-row" href="${ufHref}" title="Abrir página dedicada de ${esc(d.label)}: ${esc(fmtMoeda(d.total))} (${d.qtd} emendas)">
+                          <span class="hbar-lbl">${esc(d.label)} <span class="hbar-arrow" aria-hidden="true">↗</span></span>
+                          <div class="hbar-track"><div class="hbar-fill" style="width:${w}%"></div></div>
+                          <span class="hbar-val">${esc(fmtCompacto(d.total))} (${d.qtd})</span>
+                        </a>`;
+                    }
+                    const cSlug = `${String(d.uf || ufAtual).toLowerCase()}-${slugifyRadar(d.label)}`;
+                    if (top50CidsSlugSet.has(cSlug)) {
+                      return `
+                        <a class="hbar-row" href="cidades/${esc(cSlug)}/index.html" title="Abrir página dedicada de ${esc(d.label)}: ${esc(fmtMoeda(d.total))} (${d.qtd} emendas)">
+                          <span class="hbar-lbl">${esc(d.label)} <span class="hbar-arrow" aria-hidden="true">↗</span></span>
+                          <div class="hbar-track"><div class="hbar-fill" style="width:${w}%"></div></div>
+                          <span class="hbar-val">${esc(fmtCompacto(d.total))} (${d.qtd})</span>
+                        </a>`;
+                    }
+                    const ativo = elFiltroMun.value === d.key;
                     return `
-                      <button type="button" class="hbar-row btn-pan-dest ${ativo ? 'is-active' : ''}" data-dest="${esc(d.key)}" data-modo="${ufAtual ? 'mun' : 'uf'}" title="${esc(d.label)}: ${esc(fmtMoeda(d.total))} (${d.qtd} emendas)">
+                      <button type="button" class="hbar-row btn-pan-dest ${ativo ? 'is-active' : ''}" data-dest="${esc(d.key)}" data-modo="mun" title="${esc(d.label)}: ${esc(fmtMoeda(d.total))} (${d.qtd} emendas)">
                         <span class="hbar-lbl">${esc(d.label)}</span>
                         <div class="hbar-track"><div class="hbar-fill" style="width:${w}%"></div></div>
                         <span class="hbar-val">${esc(fmtCompacto(d.total))} (${d.qtd})</span>
@@ -872,7 +1139,7 @@
 
       <div class="panorama-card">
         <h3>Para onde vai o recurso (por Área) &amp; Exercícios</h3>
-        <p class="panorama-sub">Clique em uma área ou em um ano (2024–2026) para filtrar a lista em 1 clique.</p>
+        <p class="panorama-sub">Clique em uma área para abrir sua página dedicada ↗ ou filtre por ano (2024–2026) abaixo.</p>
 
         <div class="hbar-list">
           ${
@@ -880,13 +1147,13 @@
               ? topAreas
                   .map((a, idx) => {
                     const w = Math.max(5, Math.round((a.total / maxArea) * 100));
-                    const ativo = buscaAtual === a.label.toLowerCase();
+                    const ativo = areaAtual === a.slug;
                     return `
-                      <button type="button" class="hbar-row btn-pan-area ${ativo ? 'is-active' : ''}" data-area="${esc(a.label)}" title="${esc(a.label)}: ${esc(fmtMoeda(a.total))} (${a.qtd} emendas)">
-                        <span class="hbar-lbl">${esc(a.label)}</span>
+                      <a class="hbar-row ${ativo ? 'is-active' : ''}" href="areas/${esc(a.slug)}/index.html" title="Abrir página dedicada de ${esc(a.label)}: ${esc(fmtMoeda(a.total))} (${a.qtd} emendas)">
+                        <span class="hbar-lbl">${esc(a.label)} <span class="hbar-arrow" aria-hidden="true">↗</span></span>
                         <div class="hbar-track"><div class="hbar-fill ${areaCores[idx % areaCores.length]}" style="width:${w}%"></div></div>
                         <span class="hbar-val">${esc(fmtCompacto(a.total))} (${a.qtd})</span>
-                      </button>`;
+                      </a>`;
                   })
                   .join('')
               : '<span class="muted" style="font-size:0.84rem;">Sem áreas para exibir com os filtros atuais.</span>'
@@ -909,24 +1176,8 @@
 
     elPanorama.querySelectorAll('.btn-pan-dest').forEach((btn) => {
       btn.addEventListener('click', () => {
-        const modo = btn.dataset.modo;
         const val = btn.dataset.dest;
-        if (modo === 'uf') {
-          elFiltroUf.value = val;
-          popularFiltrosPorUf();
-          atualizarTudo();
-        } else {
-          elFiltroMun.value = elFiltroMun.value === val ? '' : val;
-          paginaAtual = 1;
-          renderTabelaEmendas();
-        }
-      });
-    });
-
-    elPanorama.querySelectorAll('.btn-pan-area').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const area = btn.dataset.area || '';
-        elFiltroBusca.value = elFiltroBusca.value.trim().toLowerCase() === area.toLowerCase() ? '' : area;
+        elFiltroMun.value = elFiltroMun.value === val ? '' : val;
         paginaAtual = 1;
         renderTabelaEmendas();
       });
@@ -950,6 +1201,7 @@
     }
     // Limpa filtros residuais para evitar conflito (ex.: partido PSOL ou município antigo)
     elFiltroAno.value = '';
+    if (elFiltroArea) elFiltroArea.value = '';
     elFiltroPartido.value = '';
     elFiltroMun.value = '';
     elFiltroBusca.value = '';
@@ -977,6 +1229,7 @@
   }
 
   function renderTabelaEmendas() {
+    renderBarraTiposEmenda();
     ultimasLinhasFiltradas = obterRepassesFiltrados();
     renderKpis(ultimasLinhasFiltradas);
 
@@ -987,7 +1240,7 @@
 
     elTituloTab.textContent = `Emendas e Repasses Rastreados (${ultimasLinhasFiltradas.length} registro(s))`;
     const temFiltroAtivo = Boolean(
-      elFiltroUf.value || elFiltroAno.value || elFiltroPartido.value || elFiltroMun.value || elFiltroParl.value || elFiltroBusca.value.trim()
+      elFiltroUf.value || elFiltroTipoEmenda?.value || elFiltroArea?.value || elFiltroAno.value || elFiltroPartido.value || elFiltroMun.value || elFiltroParl.value || elFiltroBusca.value.trim()
     );
     elPaginacao.innerHTML = `
       ${temFiltroAtivo ? '<button type="button" class="btn-secondary btn-limpar-filtros-visao" style="font-size:0.78rem;padding:5px 10px;">× Limpar filtros</button>' : ''}
@@ -997,6 +1250,9 @@
     `;
     elPaginacao.querySelector('.btn-limpar-filtros-visao')?.addEventListener('click', () => {
       elFiltroUf.value = '';
+      if (elFiltroTipoEmenda) elFiltroTipoEmenda.value = '';
+      if (elFiltroTipoEmendaLac) elFiltroTipoEmendaLac.value = '';
+      if (elFiltroArea) elFiltroArea.value = '';
       elFiltroAno.value = '';
       elFiltroPartido.value = '';
       elFiltroMun.value = '';
@@ -1086,7 +1342,11 @@
           <tr>
             <td>
               <div class="cell-primary">${esc(rep.codigo_emenda)}</div>
-              <div class="cell-meta">${esc(em?.ano_emenda || '')}${em?.funcao_governo ? ` · ${esc(em.funcao_governo)}` : ''}</div>
+              <div class="cell-badges-row">
+                <span class="badge badge-info">${esc(em?.ano_emenda || '')}</span>
+                ${badgeModalidadeHtml(em)}
+              </div>
+              ${em?.funcao_governo ? `<div class="cell-meta">${esc(em.funcao_governo)}</div>` : ''}
             </td>
             <td>
               <div class="cell-primary">${esc(em?.parlamentar_nome || '—')}${partidoHtml}</div>
@@ -1137,12 +1397,14 @@
     const statsPorParl = new Map();
     for (const em of DATA.emendas) {
       if (!statsPorParl.has(em.parlamentar_id)) {
-        statsPorParl.set(em.parlamentar_id, { qtd: 0, previsto: 0, empenhado: 0 });
+        statsPorParl.set(em.parlamentar_id, { qtd: 0, previsto: 0, empenhado: 0, tipos: {} });
       }
       const st = statsPorParl.get(em.parlamentar_id);
       st.qtd += 1;
       st.previsto += Number(em.valor_alocado || 0);
       st.empenhado += Number(em.valor_empenhado || 0);
+      const slug = obterSlugModalidade(em);
+      st.tipos[slug] = (st.tipos[slug] || 0) + 1;
     }
 
     const lista = DATA.parlamentares.filter((p) => {
@@ -1230,7 +1492,7 @@
 
     elTabelaBancada.innerHTML = lista
       .map((p) => {
-        const st = statsPorParl.get(p.id) || { qtd: 0, previsto: 0, empenhado: 0 };
+        const st = statsPorParl.get(p.id) || { qtd: 0, previsto: 0, empenhado: 0, tipos: {} };
         const perfilLink = p.url_perfil
           ? `<a href="${esc(p.url_perfil)}" target="_blank" rel="noopener noreferrer">Perfil oficial</a>`
           : '<span class="muted">—</span>';
@@ -1238,12 +1500,23 @@
           p.em_exercicio !== 1
             ? ' <span class="badge badge-info" title="Parlamentar licenciado ou fora de exercício atual na 57ª Legislatura">Licenciado / 57ª Leg.</span>'
             : '';
+        const mixPartes = ORDEM_MODALIDADES
+          .filter((s) => (st.tipos?.[s] || 0) > 0)
+          .map((s) => ({ slug: s, n: st.tipos[s], curto: MODALIDADES_EMENDA[s].curto }));
+        const mixTexto = mixPartes.map((x) => `${x.n} ${x.curto}`).join(' · ');
+        const mixBarHtml =
+          st.qtd > 0 && mixPartes.length > 0
+            ? `<div class="parl-mix-line">${esc(mixTexto)}</div>
+               <div class="parl-mix-bar" role="img" aria-label="Composição por tipo: ${esc(mixTexto)}">
+                 ${mixPartes.map((x) => `<span class="parl-mix-seg-${esc(x.slug)}" style="width:${((x.n / st.qtd) * 100).toFixed(1)}%"></span>`).join('')}
+               </div>`
+            : '';
         return `
           <tr>
             <td><strong>${esc(p.nome)}</strong>${badgeLic}</td>
             <td><span class="badge badge-party">${esc(p.partido || 'S/P')}</span> <span class="muted">${esc(p.uf || '')}</span></td>
             <td>${esc(p.cargo)}</td>
-            <td>${st.qtd > 0 ? `<span class="badge badge-ok">${st.qtd} emenda(s)</span>` : '<span class="muted">0 neste recorte</span>'}</td>
+            <td>${st.qtd > 0 ? `<span class="badge badge-ok">${st.qtd} emenda(s)</span>${mixBarHtml}` : '<span class="muted">0 neste recorte</span>'}</td>
             <td>
               <strong>${esc(fmtCompacto(st.previsto))}</strong><br/>
               <span class="muted">Empenhado: ${esc(fmtCompacto(st.empenhado))}</span>
@@ -1300,8 +1573,13 @@
     const minutaPorLac = new Map(DATA.pedidos_lai.map((p) => [p.lacuna_id, p]));
     const qtdMinutasRep = lacsRep.filter((l) => minutaPorLac.has(l.id)).length;
 
+    const modRep = obterModalidade(em);
     elCardTrilha.innerHTML = `
-      <h3>${esc(rep.municipio_nome)} (${esc(rep.municipio_uf)}) — ${esc(fmtMoeda(rep.valor_repassado))} <span class="badge badge-info">Ano ${esc(em?.ano_emenda)}</span></h3>
+      <h3>${esc(rep.municipio_nome)} (${esc(rep.municipio_uf)}) — ${esc(fmtMoeda(rep.valor_repassado))} <span class="badge badge-info">Ano ${esc(em?.ano_emenda)}</span> ${badgeModalidadeHtml(em)}</h3>
+      <div class="mod-explain-box ${modRep.cls}">
+        <strong>Como funciona (${esc(modRep.nome)}):</strong>
+        <span>${esc(modRep.explicacao)}</span>
+      </div>
       <p class="muted">
         Autor: <strong>${esc(em?.parlamentar_nome)}</strong>
         ${em?.parlamentar_partido ? `<span class="badge badge-party">${esc(em.parlamentar_partido)}</span>` : ''}
@@ -1592,12 +1870,14 @@
 
     const minutaPorLacuna = new Map(DATA.pedidos_lai.map((p) => [p.lacuna_id, p]));
     const modoAuditoria = document.body.dataset.mode === 'auditoria';
+    const tipoModLac = elFiltroTipoEmendaLac?.value || '';
     let ocultasTecnicas = 0;
 
     const lacunasFiltradas = DATA.lacunas.filter((l) => {
       if (uf && l.municipio_uf !== uf) return false;
       if (crit && l.severidade !== crit) return false;
       if (tipo && l.tipo_lacuna !== tipo) return false;
+      if (tipoModLac && obterSlugModalidade(emendaPorCodigo.get(l.codigo_emenda)) !== tipoModLac) return false;
       // No Modo Cidadão (sem filtro explícito por info/técnica), oculta pendências internas de baixa severidade (CNPJ pendente RFB)
       if (!modoAuditoria && !crit && !tipo && l.tipo_lacuna === 'CNPJ_SEM_ENRIQUECIMENTO_RFB') {
         ocultasTecnicas += 1;
@@ -1639,10 +1919,10 @@
     };
 
     const avisoFiltroAtivo =
-      busca || crit || tipo || ocultasTecnicas > 0
+      busca || crit || tipo || tipoModLac || ocultasTecnicas > 0
         ? `<div class="card notice-soft" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 14px;">
-            <span>Exibindo <strong>${lacunasFiltradas.length}</strong> lacuna(s)${busca ? ` para <code>${esc(elFiltroBuscaLac.value.trim())}</code>` : ''}${ocultasTecnicas > 0 ? ` · <em>${ocultasTecnicas} pendência(s) técnica(s) interna(s) (CNPJ/RFB) oculta(s) no Modo Cidadão — ative Auditoria para ver</em>` : ''}.</span>
-            ${busca || crit || tipo ? '<button type="button" class="btn-secondary" id="btn-limpar-filtro-lacuna">Mostrar todas as lacunas</button>' : ''}
+            <span>Exibindo <strong>${lacunasFiltradas.length}</strong> lacuna(s)${tipoModLac ? ` · modalidade <strong>${esc(MODALIDADES_EMENDA[tipoModLac]?.rotulo || tipoModLac)}</strong>` : ''}${busca ? ` para <code>${esc(elFiltroBuscaLac.value.trim())}</code>` : ''}${ocultasTecnicas > 0 ? ` · <em>${ocultasTecnicas} pendência(s) técnica(s) interna(s) (CNPJ/RFB) oculta(s) no Modo Cidadão — ative Auditoria para ver</em>` : ''}.</span>
+            ${busca || crit || tipo || tipoModLac ? '<button type="button" class="btn-secondary" id="btn-limpar-filtro-lacuna">Mostrar todas as lacunas</button>' : ''}
           </div>`
         : '';
 
@@ -1805,6 +2085,7 @@
               <span><strong>Autor:</strong> ${esc(lac.parlamentar_nome || 'Não informado')}</span>
               ${lac.parlamentar_partido ? `<span class="badge badge-party">${esc(lac.parlamentar_partido)}</span>` : ''}
               <span class="badge badge-info">Emenda ${esc(lac.ano_emenda || 's/d')}</span>
+              ${badgeModalidadeHtml(em)}
               ${lac.data_emissao_empenho ? `<span class="muted">Empenho: ${esc(lac.data_emissao_empenho)}</span>` : ''}
               ${lac.parlamentar_url ? `<a href="${esc(lac.parlamentar_url)}" target="_blank" rel="noopener noreferrer">Perfil oficial</a>` : ''}
             </div>
@@ -1842,6 +2123,7 @@
     document.getElementById('btn-limpar-filtro-lacuna')?.addEventListener('click', () => {
       elFiltroCritLac.value = '';
       elFiltroTipoLac.value = '';
+      if (elFiltroTipoEmendaLac) elFiltroTipoEmendaLac.value = '';
       elFiltroBuscaLac.value = '';
       renderLacunas();
     });
@@ -2222,14 +2504,17 @@
   });
 
   btnExportarCsv.addEventListener('click', () => {
-    const cab = ['codigo_emenda', 'ano', 'autor', 'partido', 'uf', 'municipio', 'ibge', 'valor_previsto', 'valor_empenhado', 'valor_executado', 'fonte_url'];
+    const cab = ['codigo_emenda', 'ano', 'modalidade', 'tipo_emenda_oficial', 'autor', 'partido', 'uf', 'municipio', 'ibge', 'valor_previsto', 'valor_empenhado', 'valor_executado', 'fonte_url'];
     const linhas = [cab.join(';')];
     for (const rep of ultimasLinhasFiltradas) {
       const em = emendaPorCodigo.get(rep.codigo_emenda);
+      const mod = obterModalidade(em);
       linhas.push(
         [
           rep.codigo_emenda,
           em?.ano_emenda || '',
+          `"${mod.rotulo}"`,
+          `"${String(em?.tipo_emenda || '').replace(/"/g, '""')}"`,
           `"${String(em?.parlamentar_nome || '').replace(/"/g, '""')}"`,
           em?.parlamentar_partido || '',
           rep.municipio_uf,
@@ -2274,7 +2559,13 @@
     popularFiltrosPorUf();
     atualizarTudo();
   });
-  [elFiltroAno, elFiltroPartido, elFiltroMun, elFiltroParl, elFiltroOrdem].forEach((el) =>
+  elFiltroTipoEmenda?.addEventListener('change', () => {
+    if (elFiltroTipoEmendaLac) elFiltroTipoEmendaLac.value = elFiltroTipoEmenda.value;
+    paginaAtual = 1;
+    renderTabelaEmendas();
+    renderLacunas();
+  });
+  [elFiltroArea, elFiltroAno, elFiltroPartido, elFiltroMun, elFiltroParl, elFiltroOrdem].filter(Boolean).forEach((el) =>
     el.addEventListener('change', () => {
       paginaAtual = 1;
       renderTabelaEmendas();
@@ -2290,6 +2581,7 @@
   elSeletorRepasse.addEventListener('change', () => renderDetalheRepasse(elSeletorRepasse.value));
   elFiltroCritLac.addEventListener('change', renderLacunas);
   elFiltroTipoLac.addEventListener('change', renderLacunas);
+  elFiltroTipoEmendaLac?.addEventListener('change', renderLacunas);
   elFiltroBuscaLac.addEventListener('input', renderLacunas);
   elFiltroSecMun.addEventListener('change', renderSecretarias);
   elFiltroGloss.addEventListener('input', renderGlossario);
@@ -2300,12 +2592,26 @@
       const q = (params.get('q') || '').trim();
       const tab = (params.get('tab') || '').trim();
       const uf = (params.get('uf') || '').trim().toUpperCase();
+      const tipo = (params.get('tipo') || '').trim().toLowerCase();
+      const area = (params.get('area') || '').trim();
       let alterou = false;
 
       if (uf && elFiltroUf && [...elFiltroUf.options].some((o) => o.value === uf)) {
         elFiltroUf.value = uf;
         popularFiltrosPorUf();
         alterou = true;
+      }
+      if (tipo && MODALIDADES_EMENDA[tipo]) {
+        if (elFiltroTipoEmenda) elFiltroTipoEmenda.value = tipo;
+        if (elFiltroTipoEmendaLac) elFiltroTipoEmendaLac.value = tipo;
+        alterou = true;
+      }
+      if (area && elFiltroArea) {
+        const areaSlug = slugifyRadar(area);
+        if ([...elFiltroArea.options].some((o) => o.value === areaSlug)) {
+          elFiltroArea.value = areaSlug;
+          alterou = true;
+        }
       }
       if (q) {
         if (tab === 'tab-bancada' && elBancBusca) {
@@ -2332,6 +2638,7 @@
   }
 
   popularFiltrosPorUf();
+  popularFiltroAreas();
   popularSecretarias();
   renderSecretarias();
   renderGlossario();

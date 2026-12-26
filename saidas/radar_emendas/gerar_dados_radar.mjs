@@ -118,6 +118,53 @@ export function gerarDadosRadar({
       verificacaoPartidos = [];
     }
   }
+  const classificarTipoEmenda = (tipoRaw) => {
+    const t = String(tipoRaw || '').toLowerCase();
+    if (t.includes('bancada') || t.includes('rp7')) {
+      return { slug: 'bancada', rotulo: 'Bancada · RP7', nome: 'Emenda de Bancada Estadual' };
+    }
+    if (t.includes('comiss') || t.includes('rp8')) {
+      return { slug: 'comissao', rotulo: 'Comissão · RP8', nome: 'Emenda de Comissão' };
+    }
+    if (t.includes('fundo a fundo') || (t.includes('saúde') && !t.includes('finalidade') && !t.includes('especial'))) {
+      return { slug: 'saude', rotulo: 'Saúde · SUS', nome: 'Fundo a Fundo — Saúde (SUS)' };
+    }
+    if (t.includes('finalidade definida')) {
+      return { slug: 'finalidade', rotulo: 'Finalidade · RP6', nome: 'Individual — Finalidade Definida' };
+    }
+    if (t.includes('especia') || t.includes('pix')) {
+      return { slug: 'pix', rotulo: 'Pix · RP6', nome: 'Transferência Especial (Emenda Pix)' };
+    }
+    return { slug: 'finalidade', rotulo: 'Individual · RP6', nome: 'Emenda Individual' };
+  };
+
+  const tiposEmendaMap = new Map();
+  for (const e of emendas) {
+    const mod = classificarTipoEmenda(e.tipo_emenda);
+    e.tipo_emenda_slug = mod.slug;
+    if (!tiposEmendaMap.has(mod.slug)) {
+      tiposEmendaMap.set(mod.slug, {
+        slug: mod.slug,
+        rotulo: mod.rotulo,
+        nome: mod.nome,
+        total_emendas: 0,
+        valor_alocado: 0,
+        valor_empenhado: 0,
+      });
+    }
+    const it = tiposEmendaMap.get(mod.slug);
+    it.total_emendas += 1;
+    it.valor_alocado += Number(e.valor_alocado || 0);
+    it.valor_empenhado += Number(e.valor_empenhado || 0);
+  }
+  const tiposEmendaResumo = [...tiposEmendaMap.values()]
+    .map((t) => ({
+      ...t,
+      valor_alocado: Math.round(t.valor_alocado * 100) / 100,
+      valor_empenhado: Math.round(t.valor_empenhado * 100) / 100,
+    }))
+    .sort((a, b) => b.total_emendas - a.total_emendas);
+
   const totalAlocado = emendas.reduce((acc, e) => acc + Number(e.valor_alocado || 0), 0);
   const totalEmpenhado = emendas.reduce((acc, e) => acc + Number(e.valor_empenhado || 0), 0);
   const totalExecutado = emendas.reduce((acc, e) => acc + Number(e.valor_pago || 0), 0);
@@ -259,6 +306,7 @@ export function gerarDadosRadar({
       total_minutas_lai: pedidosLai.length,
     },
     ufs_chunks: ufsUnicas,
+    tipos_emenda: tiposEmendaResumo,
     repasse_stats: repasseStats,
     lacunas_por_tipo: lacunasPorTipo,
     municipios,

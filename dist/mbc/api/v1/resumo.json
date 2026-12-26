@@ -1,5 +1,5 @@
 {
-  "gerado_em_utc": "2026-12-26T05:57:48.874Z",
+  "gerado_em_utc": "2026-12-26T11:28:04.627Z",
   "aviso_metodologico": "Portal cívico estritamente consultivo, aberto e apartidário. Exibe apenas dados de fontes oficiais com proveniência rastreável, sem emitir acusações ou juízos partidários.",
   "economia": {
     "periodo_historico": "1989–2026*",
@@ -43,8 +43,8 @@
     "proveniencia": {
       "fonte_sistema": "RADAR_EMENDAS_SQLITE",
       "fonte_url": "saidas/radar_emendas/dados_radar.js",
-      "coletado_em": "2026-12-23T03:04:27.061Z",
-      "raw_sha256": "0625e7ced8709e4a9088b156137f43237f23c717aeaa31dca1aa13d493c69066"
+      "coletado_em": "2026-12-26T11:16:04.078Z",
+      "raw_sha256": "69f4680722c7a430d37320f07335cf445097ce040259fb6ccb8a165d1aae7ebb"
     }
   },
   "congresso": {

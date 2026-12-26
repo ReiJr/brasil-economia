@@ -418,29 +418,44 @@ export function gerarPacoteSeoGeo({ distDir, contrato, geradoEm, ssg = null }) {
     });
   }
 
-  // 2. Gerar robots.txt (permitindo Google Search, Gemini/Google-Extended, ChatGPT, Claude e Perplexity)
+  // 2. Gerar robots.txt (padrão RFC 9309 com Disallow vazio + Allow explícito para Google Search, Gemini, ChatGPT, Claude e Perplexity)
   const robotsTxt = [
     '# Movimento Brasil Conhece (MBC) — Dados públicos abertos e auditáveis',
-    '# Indexação explicitamente permitida para buscadores e assistentes de IA (Google, Gemini, ChatGPT, Claude, Perplexity).',
+    '# Indexação e grounding explicitamente permitidos para buscadores e assistentes de IA (Google, Gemini, ChatGPT, Claude, Perplexity).',
     'User-agent: *',
+    'Disallow:',
     'Allow: /',
     '',
     'User-agent: Googlebot',
+    'Disallow:',
     'Allow: /',
     '',
     'User-agent: Google-Extended',
+    'Disallow:',
+    'Allow: /',
+    '',
+    'User-agent: Google-CloudVertexBot',
+    'Disallow:',
+    'Allow: /',
+    '',
+    'User-agent: GoogleOther',
+    'Disallow:',
     'Allow: /',
     '',
     'User-agent: OAI-SearchBot',
+    'Disallow:',
     'Allow: /',
     '',
     'User-agent: GPTBot',
+    'Disallow:',
     'Allow: /',
     '',
     'User-agent: ClaudeBot',
+    'Disallow:',
     'Allow: /',
     '',
     'User-agent: PerplexityBot',
+    'Disallow:',
     'Allow: /',
     '',
     `Sitemap: ${SITE_BASE}/sitemap.xml`,
@@ -572,7 +587,13 @@ export function gerarPacoteSeoGeo({ distDir, contrato, geradoEm, ssg = null }) {
       ? [
           '## Páginas Estáticas Diretas em Destaque (SSG — 4 Pilares)',
           ...ssg.paginas
-            .filter((p) => p.pilar === 'economia' || p.pilar === 'meio_ambiente')
+            .filter(
+              (p) =>
+                p.pilar === 'economia' ||
+                p.pilar === 'meio_ambiente' ||
+                p.categoria === 'Modalidades / Tipos de Emenda' ||
+                (p.categoria === 'Emendas por Área / Função' && p.priority === '0.85')
+            )
             .map((p) => `- [${p.titulo}](${p.urlAbs}): ${p.subtitulo}`),
           '',
         ]

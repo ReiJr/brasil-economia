@@ -264,6 +264,8 @@
 
     if (activeModule === 'emendas') {
       const uf = params.get('uf');
+      const tipo = params.get('tipo');
+      const area = params.get('area');
       const municipio = params.get('municipio');
       const parlamentar = params.get('parlamentar');
       const partido = params.get('partido');
@@ -271,6 +273,13 @@
 
       if (uf) {
         selecionarOpcao(document.getElementById('filtro-uf'), uf);
+      }
+      if (tipo) {
+        selecionarOpcao(document.getElementById('filtro-tipo-emenda'), tipo);
+        selecionarOpcao(document.getElementById('filtro-tipo-emenda-lacuna'), tipo);
+      }
+      if (area) {
+        selecionarOpcao(document.getElementById('filtro-area'), area);
       }
       if (ano) {
         selecionarOpcao(document.getElementById('filtro-ano'), ano);

@@ -1,24 +1,39 @@
 # Movimento Brasil Conhece (MBC) — Dados públicos abertos e auditáveis
-# Indexação explicitamente permitida para buscadores e assistentes de IA (Google, Gemini, ChatGPT, Claude, Perplexity).
+# Indexação e grounding explicitamente permitidos para buscadores e assistentes de IA (Google, Gemini, ChatGPT, Claude, Perplexity).
 User-agent: *
+Disallow:
 Allow: /
 
 User-agent: Googlebot
+Disallow:
 Allow: /
 
 User-agent: Google-Extended
+Disallow:
+Allow: /
+
+User-agent: Google-CloudVertexBot
+Disallow:
+Allow: /
+
+User-agent: GoogleOther
+Disallow:
 Allow: /
 
 User-agent: OAI-SearchBot
+Disallow:
 Allow: /
 
 User-agent: GPTBot
+Disallow:
 Allow: /
 
 User-agent: ClaudeBot
+Disallow:
 Allow: /
 
 User-agent: PerplexityBot
+Disallow:
 Allow: /
 
 Sitemap: https://brasilconhece.com.br/sitemap.xml

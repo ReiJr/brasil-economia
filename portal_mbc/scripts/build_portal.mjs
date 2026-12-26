@@ -4,7 +4,7 @@ import vm from 'node:vm';
 import crypto from 'node:crypto';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { gerarPacoteSeoGeo } from './gerar_seo_geo.mjs';
-import { gerarTodasPaginasSsg, slugify } from './gerar_paginas_ssg.mjs';
+import { gerarTodasPaginasSsg, slugify, normalizarAreaEmenda, MODALIDADES_EMENDA_SSG } from './gerar_paginas_ssg.mjs';
 import { descobrirEstudosEconomia, descobrirPilaresExternos } from './descobrir_modulos.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -494,6 +494,7 @@ function construirContratoApi({ sim, radar, cong, meioAmb, boletins, artigos, ge
     },
     resumo: radar.data.resumo,
     ufs: ufsResumo,
+    tipos_emenda: radar.data.tipos_emenda || [],
     partidos: partidosLista,
     top_municipios: municipiosResumo.slice(0, 25),
     top_parlamentares: parlamentaresResumo.slice(0, 30),
@@ -701,6 +702,47 @@ function construirContratoApi({ sim, radar, cong, meioAmb, boletins, artigos, ge
       subtitulo: 'Filtrar emendas e bancada federal por partido no Radar de Emendas',
       url: `emendas/index.html?partido=${encodeURIComponent(partido)}`,
       keywords: normalizarTexto(`partido ${partido} bancada emendas`),
+    });
+  }
+
+  // Indexar Áreas / Funções de Governo das Emendas (página SSG dedicada)
+  const areaBuscaMap = new Map();
+  for (const r of radar.data.repasses || []) {
+    const em = emendaByCod.get(r.codigo_emenda);
+    const label = normalizarAreaEmenda(em?.funcao_governo);
+    const slug = slugify(label);
+    if (!slug) continue;
+    if (!areaBuscaMap.has(slug)) areaBuscaMap.set(slug, { slug, label, qtd: 0, valor: 0 });
+    const it = areaBuscaMap.get(slug);
+    it.qtd += 1;
+    it.valor += Number(r.valor_repassado || 0);
+  }
+  for (const a of [...areaBuscaMap.values()].sort((x, y) => y.valor - x.valor)) {
+    const valFmt = a.valor.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
+    searchItems.push({
+      id: `area:${a.slug}`,
+      tipo: 'area_emenda',
+      pilar: 'emendas',
+      titulo: `Emendas em ${a.label}`,
+      subtitulo: `Área / Função · ${a.qtd} emenda(s) · ${valFmt} — página dedicada por área`,
+      url: `emendas/areas/${a.slug}/index.html`,
+      keywords: normalizarTexto(`emendas area funcao ${a.label} ${a.slug} verba recurso federal`),
+    });
+  }
+
+  // Indexar Modalidades / Tipos de Emenda (página SSG dedicada)
+  for (const t of radar.data.tipos_emenda || []) {
+    if (!t.slug || !t.total_emendas) continue;
+    const meta = MODALIDADES_EMENDA_SSG[t.slug] || t;
+    const valFmt = Number(t.valor_alocado || 0).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
+    searchItems.push({
+      id: `tipo_emenda:${t.slug}`,
+      tipo: 'tipo_emenda',
+      pilar: 'emendas',
+      titulo: `${meta.nome || t.nome} (${meta.rotulo || t.rotulo})`,
+      subtitulo: `Tipo de Emenda · ${t.total_emendas} emenda(s) · ${valFmt} — página dedicada`,
+      url: `emendas/tipos/${t.slug}/index.html`,
+      keywords: normalizarTexto(`tipo modalidade emenda ${t.slug} ${meta.rotulo || ''} ${meta.nome || ''} rp6 rp7 rp8 pix bancada finalidade sus`),
     });
   }
 
@@ -1033,6 +1075,7 @@ export function buildPortalMbc() {
       meta: contrato.emendas.meta,
       resumo: contrato.emendas.resumo,
       ufs: contrato.emendas.ufs,
+      tipos_emenda: contrato.emendas.tipos_emenda || [],
       top_municipios: contrato.emendas.top_municipios.slice(0, 10),
       top_parlamentares: contrato.emendas.top_parlamentares.slice(0, 10),
       lacunas_por_tipo: contrato.emendas.lacunas_por_tipo,
@@ -1103,6 +1146,7 @@ export function buildPortalMbc() {
   const ssg = gerarTodasPaginasSsg({
     distDir: PATHS.distDir,
     sim,
+    radar,
     cong,
     meioAmb,
     contrato,
