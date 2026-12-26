@@ -386,7 +386,8 @@
       <span class="context-chip"><strong>Coleta:</strong> ${esc(dataColetaFmt)}</span>
     `;
     const ufChip = ufAtual
-      ? `<span class="uf-active-chip">UF ativa: ${esc(ufAtual)} (${esc(catUfs[ufAtual]?.nome || ufAtual)}) <button type="button" class="btn-limpar-uf-top" aria-label="Limpar filtro de estado">×</button></span>`
+      ? `<span class="uf-active-chip">UF ativa: ${esc(ufAtual)} (${esc(catUfs[ufAtual]?.nome || ufAtual)}) <button type="button" class="btn-limpar-uf-top" aria-label="Limpar filtro de estado">×</button></span>
+         <a class="context-chip" href="uf/${esc(ufAtual.toLowerCase())}/index.html" style="text-decoration:none;font-weight:700;color:#0b4f3a;border-color:#9fc9b8;background:#eef7f2;">Página dedicada de ${esc(ufAtual)} ↗</a>`
       : `<span class="context-chip"><strong>Abrangência:</strong> Brasil (${ufs.length} UFs)</span>`;
     elChips.innerHTML = baseChips + ufChip;
     const btnLimpar = elChips.querySelector('.btn-limpar-uf-top');
@@ -468,7 +469,8 @@
         <span class="muted" style="font-size:0.78rem;font-weight:600;">${esc(tituloLinha2)}</span>
         ${
           ufAtual
-            ? `<button type="button" class="btn-secondary btn-uf-chip" data-uf="" aria-pressed="false">× Voltar para Brasil (${listaUfs.length} UFs)</button>`
+            ? `<button type="button" class="btn-secondary btn-uf-chip" data-uf="" aria-pressed="false">× Voltar para Brasil (${listaUfs.length} UFs)</button>
+               <a class="btn-secondary btn-uf-chip" href="uf/${esc(ufAtual.toLowerCase())}/index.html" style="text-decoration:none;border-color:#0b4f3a;color:#0b4f3a;font-weight:700;">Página dedicada de ${esc(ufAtual)} (compartilhar) ↗</a>`
             : ''
         }
         ${ufsExibidas

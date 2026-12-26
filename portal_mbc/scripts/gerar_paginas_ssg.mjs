@@ -480,13 +480,13 @@ function gerarPaginasEconomia({ distDir, sim, dataIso }) {
 // ============================================================================
 // 2. EMENDAS — 27 UFs + TOP 50 MUNICÍPIOS
 // ============================================================================
-function gerarPaginasEmendas({ distDir, contrato, dataIso }) {
+function gerarPaginasEmendas({ distDir, contrato, municipiosTodos, parlamentaresTodos, dataIso }) {
   const geradas = [];
   const ufs = contrato.emendas?.ufs || [];
-  const municipios = contrato.emendas?.top_municipios || [];
-  const parlamentares = contrato.emendas?.top_parlamentares || [];
+  const municipios = municipiosTodos?.length ? municipiosTodos : (contrato.emendas?.top_municipios || []);
+  const parlamentares = parlamentaresTodos?.length ? parlamentaresTodos : (contrato.emendas?.top_parlamentares || []);
 
-  // Mapa rápido de municípios por UF (todos os 729 disponíveis em contrato.emendas ou top)
+  // Mapa rápido de municípios por UF (todos os 729 disponíveis)
   const munPorUf = new Map();
   for (const m of municipios) {
     if (!munPorUf.has(m.uf)) munPorUf.set(m.uf, []);
@@ -512,8 +512,12 @@ function gerarPaginasEmendas({ distDir, contrato, dataIso }) {
     const ufNome = NOMES_UF[ufSigla] || ufSigla;
     const rel = `emendas/uf/${ufSlug}/index.html`;
 
-    const cidsUf = (munPorUf.get(ufSigla) || []).slice(0, 20);
-    const parlsUf = (parlPorUf.get(ufSigla) || []).slice(0, 12);
+    const cidsUf = (munPorUf.get(ufSigla) || [])
+      .filter((m) => Number(m.total_emendas || 0) > 0 || Number(m.valor_repassado || 0) > 0)
+      .slice(0, 15);
+    const parlsUfLista = parlPorUf.get(ufSigla) || [];
+    const parlsComValor = parlsUfLista.filter((p) => Number(p.valor_alocado || 0) > 0);
+    const parlsUf = (parlsComValor.length ? parlsComValor : parlsUfLista).slice(0, 12);
 
     const cidRows = cidsUf.length
       ? cidsUf
@@ -733,7 +737,7 @@ function gerarPaginasCongresso({ distDir, cong, meioAmb, dataIso }) {
     return b.maxVotos - a.maxVotos || b.votacoes.length - a.votacoes.length;
   });
 
-  const selecionadas = todasProps.slice(0, 80);
+  const selecionadas = todasProps;
   const propSlugMap = new Map();
 
   for (const pr of selecionadas) {
@@ -1165,11 +1169,11 @@ function gerarPaginaDiretorio({ distDir, todasPaginas, artigos, dataIso }) {
   gravarHtml(distDir, 'diretorio/index.html', html);
 }
 
-export function gerarTodasPaginasSsg({ distDir, sim, cong, meioAmb, contrato, geradoEm }) {
+export function gerarTodasPaginasSsg({ distDir, sim, cong, meioAmb, contrato, municipiosTodos, parlamentaresTodos, geradoEm }) {
   const dataIso = (geradoEm || new Date().toISOString()).slice(0, 10);
 
   const pagEco = gerarPaginasEconomia({ distDir, sim, dataIso });
-  const { geradas: pagEme } = gerarPaginasEmendas({ distDir, contrato, dataIso });
+  const { geradas: pagEme } = gerarPaginasEmendas({ distDir, contrato, municipiosTodos, parlamentaresTodos, dataIso });
   const { geradas: pagCong, propSlugMap } = gerarPaginasCongresso({ distDir, cong, meioAmb, dataIso });
   const { geradas: pagAmb, mitoSlugMap } = gerarPaginasMeioAmbiente({ distDir, meioAmb, propSlugMap, dataIso });
 

@@ -4,7 +4,7 @@ import vm from 'node:vm';
 import crypto from 'node:crypto';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { gerarPacoteSeoGeo } from './gerar_seo_geo.mjs';
-import { gerarTodasPaginasSsg } from './gerar_paginas_ssg.mjs';
+import { gerarTodasPaginasSsg, slugify } from './gerar_paginas_ssg.mjs';
 import { descobrirEstudosEconomia, descobrirPilaresExternos } from './descobrir_modulos.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -198,7 +198,7 @@ function carregarArtigosDiarios() {
   };
 }
 
-function construirContratoApi({ sim, radar, cong, boletins, artigos, geradoEm, descobertaEco, pilaresExtras }) {
+function construirContratoApi({ sim, radar, cong, meioAmb, boletins, artigos, geradoEm, descobertaEco, pilaresExtras }) {
   const simKpis = sim.data.aba1?.kpis || {};
   const serieAnual = (sim.data.aba1?.serie_anual || []).map((p) => ({
     periodo: p.periodo,
@@ -549,20 +549,41 @@ function construirContratoApi({ sim, radar, cong, boletins, artigos, geradoEm, d
         ],
       };
 
-  // Construir Índice de Busca Global (cross-vertical) com deep-links reais
+  // Construir Índice de Busca Global (cross-vertical) com links diretos para páginas SSG
   const searchItems = [];
+  const ecoTabToSsgSlug = {
+    'tab-brasil': 'brasil-em-numeros-5-nos',
+    'tab-simulador': 'simulador-2027-2036',
+    'tab-juros': 'superavit-deficit-vs-juros',
+    'tab-estudo06': 'produtividade-poupanca-salario-minimo',
+    'tab-bc': 'banco-central-1989-2026',
+    'tab-mundo': 'brasil-vs-mundo-pos-austeridade',
+    'tab-tetos': 'decada-dos-tetos-fiscais',
+  };
 
   for (const est of estudosEconomia) {
+    const tabMatch = String(est.url || '').match(/tab=([a-z0-9_-]+)/i);
+    const ssgSlug = tabMatch ? ecoTabToSsgSlug[tabMatch[1]] : null;
     searchItems.push({
       id: `eco:${est.id}`,
       tipo: 'estudo',
       pilar: 'economia',
       titulo: est.titulo,
       subtitulo: est.resumo,
-      url: est.url,
+      url: ssgSlug ? `economia/estudos/${ssgSlug}/index.html` : est.url,
       keywords: normalizarTexto(`${est.titulo} ${est.resumo} economia simulador brasil`),
     });
   }
+
+  searchItems.push({
+    id: 'eco:estudo_08_trabuco',
+    tipo: 'estudo',
+    pilar: 'economia',
+    titulo: 'Estudo 08 — Nova Equipe Econômica do Trabuco (2027–2036)',
+    subtitulo: 'Simulação dual (Liberal-Ortodoxa vs. Desenvolvimentista vs. Equipe Plural) com 1.000 sorteios Monte Carlo.',
+    url: 'economia/estudos/equipe-economica-trabuco-2027-2036/index.html',
+    keywords: normalizarTexto('estudo 08 equipe economica trabuco samuel pessoa felipe salto george santoro laura carvalho lula 4 liberal ortodoxa desenvolvimentista'),
+  });
 
   for (const bol of boletins.boletins || []) {
     searchItems.push({
@@ -619,26 +640,36 @@ function construirContratoApi({ sim, radar, cong, boletins, artigos, geradoEm, d
     const nomeUf = infoUf.nome || u.uf;
     const regiaoUf = infoUf.regiao || 'Brasil';
     const valFmt = u.valor_repassado.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
+    const ufUrl = u.uf && u.uf.length === 2
+      ? `emendas/uf/${u.uf.toLowerCase()}/index.html`
+      : `emendas/index.html?uf=${encodeURIComponent(u.uf)}`;
     searchItems.push({
       id: `uf:${u.uf}`,
       tipo: 'uf',
       pilar: 'emendas',
       titulo: `${nomeUf} (${u.uf})`,
       subtitulo: `Região ${regiaoUf} · ${u.total_emendas} emenda(s) · ${u.total_municipios} município(s) · ${valFmt}`,
-      url: `emendas/index.html?uf=${encodeURIComponent(u.uf)}`,
+      url: ufUrl,
       keywords: normalizarTexto(`${u.uf} ${nomeUf} estado ${regiaoUf} emendas bancada`),
     });
   }
 
+  const top50CidsSet = new Set(
+    municipiosResumo.slice(0, 50).map((m) => `${String(m.uf || '').toLowerCase()}-${slugify(m.nome)}`)
+  );
   for (const m of municipiosResumo) {
     const valFmt = m.valor_repassado.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
+    const cSlug = `${String(m.uf || '').toLowerCase()}-${slugify(m.nome)}`;
+    const cidUrl = top50CidsSet.has(cSlug)
+      ? `emendas/cidades/${cSlug}/index.html`
+      : `emendas/index.html?uf=${encodeURIComponent(m.uf)}&municipio=${encodeURIComponent(m.codigo_ibge)}`;
     searchItems.push({
       id: `mun:${m.codigo_ibge}`,
       tipo: 'municipio',
       pilar: 'emendas',
       titulo: `${m.nome} (${m.uf})`,
       subtitulo: `IBGE ${m.codigo_ibge} · ${m.total_emendas} emenda(s) · ${valFmt} previstos/repassados`,
-      url: `emendas/index.html?uf=${encodeURIComponent(m.uf)}&municipio=${encodeURIComponent(m.codigo_ibge)}`,
+      url: cidUrl,
       keywords: normalizarTexto(`${m.nome} ${m.uf} ${m.codigo_ibge} municipio cidade prefeitura emendas`),
     });
   }
@@ -698,14 +729,21 @@ function construirContratoApi({ sim, radar, cong, boletins, artigos, geradoEm, d
   }
 
   if (cong) {
+    const propComVotacaoSet = new Set(
+      (cong.data.votacoes || []).map((v) => v.proposicao?.identificacao).filter(Boolean)
+    );
     for (const pr of cong.data.proposicoes || []) {
+      const pSlug = pr.identificacao ? slugify(pr.identificacao) : '';
+      const propUrl = pSlug && propComVotacaoSet.has(pr.identificacao)
+        ? `congresso/votacoes/${pSlug}/index.html`
+        : `congresso/index.html?q=${encodeURIComponent(pr.identificacao)}`;
       searchItems.push({
         id: `prop:${pr.proposicao_id}`,
         tipo: 'proposicao',
         pilar: 'congresso',
         titulo: pr.identificacao,
         subtitulo: `${pr.casa === 'camara' ? 'Câmara' : 'Senado'} · ${String(pr.ementa || '').slice(0, 120)}`,
-        url: `congresso/index.html?q=${encodeURIComponent(pr.identificacao)}`,
+        url: propUrl,
         keywords: normalizarTexto(`${pr.identificacao} ${pr.ementa} ${(pr.temas || []).join(' ')} congresso votacao`),
       });
     }
@@ -718,6 +756,22 @@ function construirContratoApi({ sim, radar, cong, boletins, artigos, geradoEm, d
         subtitulo: `${g.categoria} · ${g.o_que_e.slice(0, 120)}`,
         url: `congresso/index.html?tab=tab-glossario&q=${encodeURIComponent(g.termo.split('(')[0].trim())}`,
         keywords: normalizarTexto(`${g.termo} ${g.categoria} ${g.o_que_e} congresso legislativo`),
+      });
+    }
+  }
+
+  if (meioAmb?.mitos_verdades) {
+    for (const m of meioAmb.mitos_verdades) {
+      const mSlug = slugify(String(m.id || '').replace(/^mito-\d+-/, ''));
+      if (!mSlug) continue;
+      searchItems.push({
+        id: `amb:${m.id}`,
+        tipo: 'meio_ambiente',
+        pilar: 'meio_ambiente',
+        titulo: `${m.veredito_label}: ${String(m.mito_comum || '').replace(/[“”"]/g, '')}`,
+        subtitulo: `Meio Ambiente (${m.eixo_label}) · ${String(m.verdade_curta || '').slice(0, 120)}`,
+        url: `meio_ambiente/mitos/${mSlug}/index.html`,
+        keywords: normalizarTexto(`meio ambiente ${m.eixo_label} ${m.veredito_label} ${m.mito_comum} ${m.verdade_curta}`),
       });
     }
   }
@@ -867,6 +921,10 @@ function construirContratoApi({ sim, radar, cong, boletins, artigos, geradoEm, d
     searchIndex,
     openapi,
     pilares_extras: resumo.pilares_extras,
+    ssgRaw: {
+      municipiosTodos: municipiosResumo,
+      parlamentaresTodos: parlamentaresResumo,
+    },
   };
 }
 
@@ -924,6 +982,7 @@ export function buildPortalMbc() {
     sim,
     radar,
     cong,
+    meioAmb,
     boletins,
     artigos,
     geradoEm,
@@ -1041,7 +1100,16 @@ export function buildPortalMbc() {
   }
 
   // 6a. Gerar páginas estáticas SSG individuais para todos os 4 pilares + Diretório Geral (Fase 1)
-  const ssg = gerarTodasPaginasSsg({ distDir: PATHS.distDir, sim, cong, meioAmb, contrato, geradoEm });
+  const ssg = gerarTodasPaginasSsg({
+    distDir: PATHS.distDir,
+    sim,
+    cong,
+    meioAmb,
+    contrato,
+    municipiosTodos: contrato.ssgRaw.municipiosTodos,
+    parlamentaresTodos: contrato.ssgRaw.parlamentaresTodos,
+    geradoEm,
+  });
 
   // 6b. Gerar pacote SEO + GEO/IA (robots.txt, sitemap.xml, feed.xml, llms.txt, llms-full.txt e páginas estáticas por artigo)
   const seoGeo = gerarPacoteSeoGeo({ distDir: PATHS.distDir, contrato, geradoEm, ssg });
