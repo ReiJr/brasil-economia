@@ -1,0 +1,1214 @@
+/**
+ * Gerador SSG (Static Site Generation) — Fase 1 do Portal Movimento Brasil Conhece (MBC)
+ *
+ * Gera páginas HTML estáticas individuais, leves, acessíveis (WCAG 2.2 AA) e otimizadas
+ * para SEO (Google) e GEO/IA (Gemini, ChatGPT, Claude, Perplexity) cobrindo TODOS os 4 pilares:
+ *   1. Economia: 8 páginas de estudos (/economia/estudos/<slug>/index.html)
+ *   2. Emendas: 27 UFs (/emendas/uf/<uf>/index.html) + Top 50 Municípios (/emendas/cidades/<uf>-<slug>/index.html)
+ *   3. Congresso: Proposições & Votações (/congresso/votacoes/<slug>/index.html) + Top 60 Parlamentares (/congresso/parlamentares/<slug>/index.html)
+ *   4. Meio Ambiente: 8 Mitos & Verdades com ClaimReview (/meio_ambiente/mitos/<slug>/index.html)
+ *   5. Diretório Geral (/diretorio/index.html) conectando todas as URLs em 1 salto para crawlers e cidadãos.
+ *
+ * Zero dependências externas (Node.js 24 nativo).
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+
+const SITE_BASE = 'https://brasilconhece.com.br';
+
+const NOMES_UF = {
+  AC: 'Acre', AL: 'Alagoas', AM: 'Amazonas', AP: 'Amapá', BA: 'Bahia',
+  CE: 'Ceará', DF: 'Distrito Federal', ES: 'Espírito Santo', GO: 'Goiás',
+  MA: 'Maranhão', MG: 'Minas Gerais', MS: 'Mato Grosso do Sul', MT: 'Mato Grosso',
+  PA: 'Pará', PB: 'Paraíba', PE: 'Pernambuco', PI: 'Piauí', PR: 'Paraná',
+  RJ: 'Rio de Janeiro', RN: 'Rio Grande do Norte', RO: 'Rondônia', RR: 'Roraima',
+  RS: 'Rio Grande do Sul', SC: 'Santa Catarina', SE: 'Sergipe', SP: 'São Paulo',
+  TO: 'Tocantins',
+};
+
+export function slugify(str) {
+  return String(str || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .slice(0, 72);
+}
+
+function escHtml(s) {
+  return String(s ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function fmtPtTexto(str) {
+  return String(str || '').replace(/(\d+)\.(\d+)(%|\s*(?:bilh|milh|p\.p\.|km))/gi, '$1,$2$3');
+}
+
+function fmtNum(n) {
+  return Number(n || 0).toLocaleString('pt-BR');
+}
+
+function fmtMoeda(v) {
+  const n = Number(v || 0);
+  if (n >= 1e9) return `R$ ${(n / 1e9).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} bi`;
+  if (n >= 1e6) return `R$ ${(n / 1e6).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} mi`;
+  if (n >= 1e3) return `R$ ${(n / 1e3).toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} mil`;
+  return `R$ ${Math.round(n).toLocaleString('pt-BR')}`;
+}
+
+function fmtValorInd(ind) {
+  if (!ind) return '—';
+  const val = Number(ind.valor);
+  const u = String(ind.unidade || '');
+  if (u.includes('R$ bilhões')) return `R$ ${val.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} bi`;
+  if (u.includes('km²')) return `${val.toLocaleString('pt-BR', { maximumFractionDigits: 0 })} km²`;
+  if (u.startsWith('%')) {
+    const dec = Number.isInteger(val) ? 0 : 1;
+    return `${val.toLocaleString('pt-BR', { minimumFractionDigits: dec, maximumFractionDigits: dec })}%`;
+  }
+  return `${val.toLocaleString('pt-BR')} ${u}`;
+}
+
+function gravarHtml(distDir, relFile, html) {
+  const full = path.join(distDir, relFile);
+  fs.mkdirSync(path.dirname(full), { recursive: true });
+  fs.writeFileSync(full, html, 'utf8');
+}
+
+function renderLayoutSsg({
+  titulo,
+  descricao,
+  urlRel,
+  depth,
+  moduloId,
+  eyebrow,
+  h1,
+  lead,
+  breadcrumbs,
+  kpis = [],
+  ctaPrimary = null,
+  ctaSecondary = null,
+  bodyHtml = '',
+  jsonLdNodes = [],
+  dataIso,
+}) {
+  const rootPrefix = '../'.repeat(depth);
+  const dirUrl = urlRel.replace(/\/index\.html$/, '/');
+  const urlCanon = `${SITE_BASE}/${dirUrl}`;
+
+  const bcItems = [
+    { name: 'Início', url: `${SITE_BASE}/` },
+    ...breadcrumbs.map((b) => ({ name: b.name, url: b.url.startsWith('http') ? b.url : `${SITE_BASE}/${b.url}` })),
+    { name: h1, url: urlCanon },
+  ];
+
+  const graph = [
+    ...jsonLdNodes,
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: bcItems.map((it, idx) => ({
+        '@type': 'ListItem',
+        position: idx + 1,
+        name: it.name,
+        item: it.url,
+      })),
+    },
+  ];
+
+  const kpisHtml = kpis.length
+    ? `<div class="ssg-kpi-grid" aria-label="Números oficiais em destaque">
+        ${kpis
+          .map(
+            (k) => `
+          <div class="ssg-kpi-card${k.tone ? ` is-${k.tone}` : ''}">
+            <strong>${escHtml(k.valor)}</strong>
+            <span class="ssg-kpi-lbl">${escHtml(k.rotulo)}</span>
+            ${k.sub ? `<small>${escHtml(k.sub)}</small>` : ''}
+          </div>`
+          )
+          .join('')}
+      </div>`
+    : '';
+
+  const ctasHtml =
+    ctaPrimary || ctaSecondary
+      ? `<div class="ssg-hero-actions">
+          ${ctaPrimary ? `<a class="btn btn-primary" href="${escHtml(ctaPrimary.href)}">${escHtml(ctaPrimary.label)}</a>` : ''}
+          ${ctaSecondary ? `<a class="btn ssg-btn-ghost" href="${escHtml(ctaSecondary.href)}">${escHtml(ctaSecondary.label)}</a>` : ''}
+        </div>`
+      : '';
+
+  const bcHtml = breadcrumbs
+    .map((b) => `<a href="${escHtml(rootPrefix + b.href)}">${escHtml(b.name)}</a> <span aria-hidden="true">›</span> `)
+    .join('');
+
+  return `<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b4f3a" />
+  <title>${escHtml(titulo)} — Movimento Brasil Conhece (MBC)</title>
+  <meta name="description" content="${escHtml(descricao.slice(0, 160))}" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="canonical" href="${escHtml(urlCanon)}" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Movimento Brasil Conhece (MBC)" />
+  <meta property="og:title" content="${escHtml(titulo)}" />
+  <meta property="og:description" content="${escHtml(descricao.slice(0, 200))}" />
+  <meta property="og:url" content="${escHtml(urlCanon)}" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="${escHtml(titulo)}" />
+  <meta name="twitter:description" content="${escHtml(descricao.slice(0, 200))}" />
+  <link rel="icon" type="image/svg+xml" href="${rootPrefix}assets/icon.svg" />
+  <link rel="manifest" href="${rootPrefix}manifest.webmanifest" />
+  <link rel="stylesheet" href="${rootPrefix}styles.css" />
+  <link rel="stylesheet" href="${rootPrefix}mbc-shell.css" />
+  <style>
+    .ssg-hero{background:radial-gradient(circle at 86% 16%,rgba(229,169,40,.2),transparent 44%),linear-gradient(135deg,#073829 0%,#0b4f3a 58%,#0d3a4b 100%);color:#fff;padding:30px 0 34px;border-bottom:3px solid #e5a928}
+    .ssg-bc{font-size:.82rem;color:#cfe8dc;margin-bottom:10px}
+    .ssg-bc a{color:#f3faf7;text-decoration:none}
+    .ssg-bc a:hover{text-decoration:underline}
+    .ssg-eyebrow{display:inline-flex;align-items:center;gap:8px;padding:4px 12px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);font-size:.78rem;font-weight:700;color:#eaf7f1;margin-bottom:10px}
+    .ssg-hero h1{font-family:Georgia,Cambria,"Times New Roman",serif;font-size:clamp(1.5rem,2.8vw,2.2rem);line-height:1.18;margin:0 0 10px;max-width:34ch}
+    .ssg-lead{color:#e0f2ea;max-width:74ch;margin:0;font-size:.98rem;line-height:1.56}
+    .ssg-hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+    .ssg-btn-ghost{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.32);color:#fff}
+    .ssg-btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff}
+    .ssg-kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:20px}
+    .ssg-kpi-card{background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:13px 15px}
+    .ssg-kpi-card strong{display:block;font-size:1.38rem;line-height:1.15;color:#fff;font-variant-numeric:tabular-nums}
+    .ssg-kpi-lbl{display:block;font-size:.8rem;font-weight:600;color:#f3faf7;margin-top:4px}
+    .ssg-kpi-card small{display:block;font-size:.74rem;color:#cfe8dc;margin-top:2px;line-height:1.32}
+    .ssg-main{padding:26px 0 54px}
+    .ssg-grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+    .ssg-grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+    .ssg-card{background:#fff;border:1px solid #dce4df;border-radius:14px;padding:20px;box-shadow:0 2px 8px rgba(16,32,41,.05);margin-bottom:16px}
+    .ssg-card h2{font-family:Georgia,Cambria,"Times New Roman",serif;font-size:1.22rem;margin:0 0 10px;color:#102029}
+    .ssg-card h3{font-size:.98rem;margin:0 0 6px;color:#102029}
+    .ssg-card p{margin:0 0 10px;color:#334752;line-height:1.6}
+    .ssg-card p:last-child{margin-bottom:0}
+    .ssg-list{margin:0;padding-left:19px;color:#334752;line-height:1.6}
+    .ssg-list li{margin-bottom:6px}
+    .ssg-table-wrap{overflow-x:auto}
+    .ssg-table{width:100%;border-collapse:collapse;font-size:.89rem}
+    .ssg-table th,.ssg-table td{padding:9px 11px;border-bottom:1px solid #e3ebe6;text-align:left}
+    .ssg-table th{background:#eef3f0;color:#102029;font-weight:700}
+    .ssg-table td.num,.ssg-table th.num{text-align:right;font-variant-numeric:tabular-nums}
+    .ssg-note{background:#fbf9f3;border:1px solid #e7dec8;border-left:4px solid #e5a928;border-radius:10px;padding:12px 15px;font-size:.86rem;color:#334752;margin-bottom:16px}
+    .ssg-pill-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+    .ssg-pill{display:inline-flex;align-items:center;padding:4px 10px;border-radius:999px;font-size:.78rem;font-weight:700;background:#eef3f0;color:#102029;text-decoration:none}
+    .ssg-pill:hover{background:#dceae3}
+    .ssg-pill.is-emerald{background:#e4f3ec;color:#0b4f3a}
+    .ssg-pill.is-amber{background:#fdf4df;color:#8c5a04}
+    .ssg-pill.is-red{background:#fde8e6;color:#a31f16}
+    .ssg-pill.is-blue{background:#e8f1fa;color:#15538a}
+    .ssg-bar{display:flex;height:14px;border-radius:999px;overflow:hidden;background:#e6ece9;margin:10px 0 8px}
+    .ssg-bar-sim{background:#12805c}
+    .ssg-bar-nao{background:#c83e3b}
+    .ssg-bar-out{background:#94a3b8}
+    .ssg-dir-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+    .ssg-dir-link{display:block;padding:10px 12px;border:1px solid #dce4df;border-radius:10px;background:#fafcfb;text-decoration:none;color:#102029;transition:border-color .14s ease,background .14s ease}
+    .ssg-dir-link:hover{border-color:#0b4f3a;background:#eef6f2}
+    .ssg-dir-link strong{display:block;font-size:.9rem;line-height:1.3}
+    .ssg-dir-link span{display:block;font-size:.77rem;color:#586c77;margin-top:2px}
+    .ssg-footer-meta{margin-top:18px;font-size:.8rem;color:#586c77}
+  </style>
+  <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph })}</script>
+</head>
+<body>
+  <header class="ssg-hero">
+    <div class="container">
+      <nav class="ssg-bc" aria-label="Navegação estrutural">
+        <a href="${rootPrefix}index.html">Início</a> <span aria-hidden="true">›</span> ${bcHtml}<span aria-current="page">${escHtml(h1)}</span>
+      </nav>
+      <div class="ssg-eyebrow">${escHtml(eyebrow)}</div>
+      <h1>${escHtml(h1)}</h1>
+      <p class="ssg-lead">${escHtml(lead)}</p>
+      ${ctasHtml}
+      ${kpisHtml}
+    </div>
+  </header>
+
+  <main class="ssg-main" id="conteudo-principal">
+    <div class="container">
+      ${bodyHtml}
+      <p class="ssg-footer-meta">Atualizado em ${escHtml(dataIso)} · <a href="${rootPrefix}diretorio/index.html">Ver diretório completo de páginas do Portal MBC</a> · <a href="${rootPrefix}quem-somos/index.html">Quem Somos</a></p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Movimento Brasil Conhece (MBC)</strong> · Portal cívico aberto, apartidário e auditável.
+        <p style="margin:4px 0 0;font-size:.82rem;color:#586c77">Código aberto (MIT) · Conteúdo CC BY 4.0 · Zero rastreadores · Zero CDNs externos.</p>
+      </div>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;font-size:.86rem;font-weight:600">
+        <a href="${rootPrefix}index.html">Início</a>
+        <a href="${rootPrefix}economia/index.html">Economia</a>
+        <a href="${rootPrefix}emendas/index.html">Emendas</a>
+        <a href="${rootPrefix}congresso/index.html">Congresso</a>
+        <a href="${rootPrefix}meio_ambiente/index.html">Meio Ambiente</a>
+        <a href="${rootPrefix}diretorio/index.html">Diretório Completo</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="${rootPrefix}mbc-nav-manifest.js"></script>
+  <script src="${rootPrefix}mbc-shell.js" data-mbc-module="${escHtml(moduloId)}" data-mbc-root="${rootPrefix}"></script>
+</body>
+</html>`;
+}
+
+// ============================================================================
+// 1. ECONOMIA — 8 PÁGINAS DE ESTUDOS (/economia/estudos/<slug>/index.html)
+// ============================================================================
+function gerarPaginasEconomia({ distDir, sim, dataIso }) {
+  const k = sim.data?.aba1?.kpis || {};
+  const estudosDef = [
+    {
+      slug: 'brasil-em-numeros-5-nos',
+      titulo: 'O Brasil em Números (1989–2026*): Os 5 Nós da Economia',
+      eyebrow: 'Pilar 1 · Economia Brasileira · Diagnóstico 1989–2026*',
+      lead: 'Por que o Brasil cresce devagar há 35 anos mesmo com desemprego no menor nível histórico (5,1%)? Veja os 5 nós estruturais em séries oficiais do IBGE, BCB e Tesouro Nacional.',
+      tabLink: '../../index.html?tab=tab-brasil',
+      ctaLabel: 'Abrir Gráficos Interativos no Módulo Economia →',
+      kpis: [
+        { valor: '+1,31% a.a.', rotulo: 'PIB per capita (1990–2024)', sub: 'PTF recuou para 76,0 (1990=100)' },
+        { valor: `${k.juro_real_2026_out_pct ?? '9,18'}%`, rotulo: 'Juro Real Oficial (2026*)', sub: 'Conta de juros: 8,99% do PIB' },
+        { valor: `${k.dbgg_2026_out_pct ?? '83,7'}% PIB`, rotulo: 'Dívida Bruta (DBGG)', sub: 'Primário quase zerado (-0,27%)' },
+        { valor: '0,55% PIB', rotulo: 'Obras Federais (GND 4)', sub: 'Metade do nível de 2010 (1,15%)' },
+      ],
+      ortodoxa: 'Destaca que a rigidez das despesas obrigatórias (91% do orçamento), a baixa poupança e a queda de produtividade mantêm o juro neutro alto e travam o investimento privado.',
+      heterodoxa: 'Aponta que juros reais próximos de 9% alimentam a própria conta da dívida (8,99% do PIB) e que décadas de cortes em obras públicas (GND 4) enfraqueceram a indústria e o crescimento.',
+      fontes: 'IBGE Contas Nacionais & PNAD Contínua, BCB SGS (433, 4390, 5760, 13762), Tesouro Nacional (RTN), Penn World Table 11.0.',
+    },
+    {
+      slug: 'simulador-2027-2036',
+      titulo: 'Simulador Macroeconômico 2027–2036 (v6.2 · 9 Cenários)',
+      eyebrow: 'Pilar 1 · Economia Brasileira · Simulador Interativo v6.2',
+      lead: 'Compare 9 caminhos econômicos para o Brasil de 2027 a 2036 sob duas escolas rivais lado a lado (Ortodoxa NK vs. Heterodoxa SFC) e descubra seu perfil econômico em 30 segundos.',
+      tabLink: '../../index.html?tab=tab-simulador',
+      ctaLabel: 'Testar o Simulador Interativo (2027–2036) →',
+      kpis: [
+        { valor: '9 cenários', rotulo: '6 Clássicos + 3 Equipe 2027', sub: 'Motor dual v6.2 com simetria plena' },
+        { valor: '+10,3% a +13,5%', rotulo: 'PIB no Pacto Híbrido (6)', sub: 'Desliga gatilho EC 143 em 2032' },
+        { valor: '1.000 sorteios', rotulo: 'Análise Monte Carlo', sub: 'Intervalos P5–P95 no Modo Técnico' },
+        { valor: '0,51% PIB', rotulo: 'Piso Histórico de Custeio', sub: 'Monitorado pelo Termômetro da Máquina' },
+      ],
+      ortodoxa: 'Credibilidade fiscal e controle de renúncias derrubam o prêmio de risco e o juro neutro, abrindo espaço para a Reforma Tributária e o setor privado puxarem o PIB.',
+      heterodoxa: 'Obras estruturantes (GND 4) e queda do spread bancário puxam investimento privado complementar (crowding-in), preservam serviços e evitam estagnação sob austeridade.',
+      fontes: 'Motor semi-estrutural aberto Brasil Economia v6.2 calibrado ao baseline oficial de out/2026 (BCB, IBGE, RTN).',
+    },
+    {
+      slug: 'superavit-deficit-vs-juros',
+      titulo: 'Estudo 05 — Superávit/Déficit vs. Juros e o Resíduo Brasil',
+      eyebrow: 'Pilar 1 · Estudo 05 · 16 Países (1995–2025)',
+      lead: 'Se o governo fizer superávit, os juros caem automaticamente? Testamos essa hipótese em 27 anos do Brasil e em 16 economias avançadas e emergentes.',
+      tabLink: '../../index.html?tab=tab-juros',
+      ctaLabel: 'Explorar Gráficos de Fiscal vs. Juros →',
+      kpis: [
+        { valor: '+5,66% a.a.', rotulo: 'Juro Real Médio Brasil (2000–24)', sub: 'Contra +0,84% nos 15 países pares' },
+        { valor: '+3,3 a +4,1 p.p.', rotulo: 'Resíduo Brasil nos Juros', sub: 'Excesso não explicado só por fiscal/DBGG' },
+        { valor: '15 anos', rotulo: 'Era de Superávit (1999–2013)', sub: 'Média +2,91% PIB com juro real de 9,03%' },
+        { valor: '+0,55 p.p.', rotulo: 'Efeito Bumerangue na Conta de Juros', sub: 'A cada +1 p.p. no juro real ex-ante' },
+      ],
+      ortodoxa: 'Lembra que países com dívida mais estável, poupança doméstica maior e instituições previsíveis pagam juros estruturalmente menores, e que déficits persistentes pioram o prêmio de risco.',
+      heterodoxa: 'Ressalta que 80% a 91% do excesso de juro brasileiro vem de fatores institucionais/monetários (LFTs, spread, indexação) e que o juro alto retroalimenta a própria dívida.',
+      fontes: 'BIS Policy Rates, FMI WEO/Fiscal Monitor, BCB SGS (5793, 5760, 13762), Tesouro RTN, Focus/Swap 360d.',
+    },
+    {
+      slug: 'produtividade-poupanca-salario-minimo',
+      titulo: 'Estudo 06 — Produtividade (PTF), Poupança e Salário Mínimo',
+      eyebrow: 'Pilar 1 · Estudo 06 · 11 Países & 5 Regras de SM',
+      lead: 'Como a eficiência da economia limita a renda média, de onde vem a poupança nacional e o impacto fiscal e social de 5 regras de reajuste do Salário Mínimo até 2036.',
+      tabLink: '../../index.html?tab=tab-estudo06',
+      ctaLabel: 'Abrir Estudo de Produtividade & Salário Mínimo →',
+      kpis: [
+        { valor: '76,0', rotulo: 'PTF do Brasil (1990=100)', sub: 'Recuo de -24% em mais de 3 décadas' },
+        { valor: '16,68% PIB', rotulo: 'Taxa de Investimento (FBKF)', sub: 'Quase metade de Coreia (31,9%) e China (37,8%)' },
+        { valor: '5 regras', rotulo: 'Simulador de Salário Mínimo', sub: 'Impacto no INSS, BPC e renda da base' },
+        { valor: '11 países', rotulo: 'Comparativo Internacional', sub: 'Penn World Table 11.0 & Banco Mundial' },
+      ],
+      ortodoxa: 'Aponta que o ganho real sustentável de salários exige produtividade (PTF), educação básica, simplificação tributária e regras fiscais que não comprimam investimentos.',
+      heterodoxa: 'Mostra que o Salário Mínimo é pilar central de redução da pobreza e demanda interna, defendendo combiná-lo com reindustrialização e tributação progressiva.',
+      fontes: 'Penn World Table 11.0, World Bank WDI, IBGE Contas Nacionais e PNAD, Tesouro Nacional / IFI.',
+    },
+    {
+      slug: 'banco-central-1989-2026',
+      titulo: 'Estudo 07 — Banco Central do Brasil (1989–2026): 8 Gestões e 4 Modelos',
+      eyebrow: 'Pilar 1 · Estudo 07 · Política Monetária',
+      lead: 'Do fim da hiperinflação à autonomia formal: scorecard das 8 gestões do Banco Central, Regra de Taylor estimada e simulação de 4 modelos monetários até 2036.',
+      tabLink: '../../index.html?tab=tab-bc',
+      ctaLabel: 'Explorar Estudo do Banco Central →',
+      kpis: [
+        { valor: '8 gestões', rotulo: 'Scorecard Histórico (1989–2026)', sub: 'Inflação, Selic, Juro Real e PIB' },
+        { valor: '3,0% a.a.', rotulo: 'Centro da Meta de Inflação', sub: 'IPCA 2026* em 4,63% (12m)' },
+        { valor: '4 modelos', rotulo: 'Simulação Monetária 2027–2036', sub: 'Do ortodoxo rígido ao desenvolvimentista' },
+        { valor: '20,88 p.p.', rotulo: 'Spread Bancário Médio', sub: 'Um dos maiores entraves ao crédito' },
+      ],
+      ortodoxa: 'Defende autonomia do BCB e firmeza no Princípio de Taylor para ancorar expectativas de inflação — mostrando que violá-lo pode disparar IPCA e corroer a renda dos mais pobres.',
+      heterodoxa: 'Questiona se a meta de 3,0% é apertada demais para uma economia emergente sujeita a choques de alimentos e energia, defendendo mandato dual com emprego e coordenação fiscal.',
+      fontes: 'BCB SGS (Selic, IPCA, Focus, Spread), Relatórios de Inflação, IBGE SIDRA.',
+    },
+    {
+      slug: 'brasil-vs-mundo-pos-austeridade',
+      titulo: 'Estudo 03 — Brasil vs. Mundo: 14 Episódios de Pós-Austeridade (1985–2025)',
+      eyebrow: 'Pilar 1 · Estudo 03 · Evidência Empírica Global',
+      lead: 'O que aconteceu em 14 grandes ajustes fiscais pelo mundo (Suécia, Canadá, Irlanda, Grécia, Reino Unido, Brasil): quando a austeridade destravou o PIB e quando produziu uma década perdida.',
+      tabLink: '../../index.html?tab=tab-mundo',
+      ctaLabel: 'Comparar os 14 Episódios Internacionais →',
+      kpis: [
+        { valor: '14 casos', rotulo: 'Episódios Auditados (1985–2025)', sub: 'Suécia, Canadá, Irlanda, Grécia, UK, Brasil' },
+        { valor: '3 fatores', rotulo: 'Chave dos Casos de Sucesso', sub: 'Queda forte de juros, câmbio e reformas' },
+        { valor: '2015–2019', rotulo: 'Lição do Caso Brasileiro', sub: 'Corte em obras sem queda rápida de spread' },
+        { valor: '100% aberto', rotulo: 'Séries Baixáveis em CSV', sub: 'FMI WEO, OCDE e BIS' },
+      ],
+      ortodoxa: 'Destaca Suécia (1993), Canadá (1994) e Irlanda (1987), onde ajustes focados em gasto corrente derrubaram juros pela metade e abriram forte ciclo de crescimento privado.',
+      heterodoxa: 'Lembra Grécia (2010), Reino Unido (2010–16) e Brasil (2015–19), onde cortar investimento público em economia fraca destruiu capacidade produtiva e elevou a própria razão dívida/PIB.',
+      fontes: 'FMI World Economic Outlook, BIS, OCDE, Banco Mundial e IBGE.',
+    },
+    {
+      slug: 'decada-dos-tetos-fiscais',
+      titulo: 'Estudo 04 — A Década dos Tetos Fiscais (2016–2026): EC 95, LC 200 e EC 143',
+      eyebrow: 'Pilar 1 · Estudo 04 · Regimes Fiscais',
+      lead: 'Comparação empírica entre Teto de Gastos (EC 95), PEC da Transição, Arcabouço Fiscal (LC 200) e os gatilhos de compressão do custeio na EC 143/2026.',
+      tabLink: '../../index.html?tab=tab-tetos',
+      ctaLabel: 'Ver Linha do Tempo dos Regimes Fiscais →',
+      kpis: [
+        { valor: '91,0%', rotulo: 'Despesas Obrigatórias (2026*)', sub: 'Sobram apenas 8,97% discricionárias' },
+        { valor: '0,51% PIB', rotulo: 'Piso Histórico de Custeio (2021)', sub: 'Limite de risco de paralisia operacional' },
+        { valor: '0,33% PIB', rotulo: 'Risco sob Gatilho EC 143 Travado', sub: 'Se Congresso barrar corte de renúncias' },
+        { valor: '4 regimes', rotulo: 'EC 95 · Transição · LC 200 · EC 143', sub: 'Série oficial RTN 2015–2026*' },
+      ],
+      ortodoxa: 'Argumenta que regras fiscais rígidas são indispensáveis para forçar o Congresso a enfrentar despesas obrigatórias e privilégios tributários de ~4%–5% do PIB.',
+      heterodoxa: 'Mostra que tetos rígidos sem proteger investimentos (GND 4) e sem endereçar a conta de juros provocam shutdown administrativo e cortam serviços essenciais.',
+      fontes: 'Tesouro Nacional (RTN), IFI Senado Federal, Legislação Constitucional (EC 95/2016, LC 200/2023, EC 143/2026).',
+    },
+    {
+      slug: 'equipe-economica-trabuco-2027-2036',
+      titulo: 'Estudo 08 — Nova Equipe Econômica do Trabuco (2027–2036): Liberal vs. Desenvolvimentista',
+      eyebrow: 'Pilar 1 · Estudo 08 · v6.2 · 1.000 Sorteios Monte Carlo',
+      lead: 'Com Luiz Carlos Trabuco na Fazenda, Samuel Pessôa na SPE, Felipe Salto no Tesouro, George Santoro na Executiva e Laura Carvalho na SRE, simulamos 10 anos sob as duas escolas econômicas.',
+      tabLink: '../../index.html?tab=tab-simulador&page=equipe',
+      ctaLabel: 'Abrir Página Interativa da Equipe Trabuco 2027 →',
+      kpis: [
+        { valor: '+4,9% a +10,0%', rotulo: 'Renda dos 40% na Equipe Plural (L3)', sub: 'Único cenário 2027 positivo nas 2 escolas' },
+        { valor: '+8,7% vs. -3,1%', rotulo: 'Renda na Linha Liberal Pura (L1)', sub: 'Divisão simétrica: NK otimista vs. SFC cético' },
+        { valor: '-5,3% a -7,2%', rotulo: 'Perda se Travar no Congresso (L2)', sub: 'Asfixia de serviços em 100% dos sorteios' },
+        { valor: '+6,3% a +10,9%', rotulo: 'PIB em 2036 na Convergência (L3)', sub: 'DBGG cai 38 a 93 p.p. frente à Inércia' },
+      ],
+      ortodoxa: 'Na lente Novo-Keynesiana (NK), a agenda liberal completa (L1) derruba a dívida para 83,8%, corta o juro real para 2,3% e eleva a renda dos 40% em +8,7% — alertando que obras extras sem corte de renúncias elevam a dívida (+10,8 p.p. em L3 vs. L1).',
+      heterodoxa: 'Na lente Pós-Keynesiana (SFC — Lei de Kaldor-Verdoorn), austeridade severa com obras travadas em 0,60% reduz o retorno das reformas de oferta (PIB +0,5%) e derruba a renda da base (-3,1%) — que só vira positiva (+4,9%) com o eixo de obras e spread da Equipe Plural (L3).',
+      fontes: 'Estudo 08 Brasil Economia v6.2 (simular_agenda_ortodoxa_lula_iv.py, SEED = 202508, 1.000 sorteios Monte Carlo, baseline out/2026).',
+    },
+  ];
+
+  const geradas = [];
+  for (const est of estudosDef) {
+    const rel = `economia/estudos/${est.slug}/index.html`;
+    const bodyHtml = `
+      <div class="ssg-grid-2">
+        <article class="ssg-card">
+          <h2>Lente Ortodoxa / Novo-Keynesiana</h2>
+          <p>${escHtml(est.ortodoxa)}</p>
+        </article>
+        <article class="ssg-card">
+          <h2>Lente Heterodoxa / Pós-Keynesiana</h2>
+          <p>${escHtml(est.heterodoxa)}</p>
+        </article>
+      </div>
+      <section class="ssg-card">
+        <h2>Fontes Oficiais &amp; Próximo Passo</h2>
+        <p>${escHtml(est.fontes)}</p>
+        <div class="ssg-pill-row">
+          <a class="btn btn-primary" href="${escHtml(est.tabLink)}">${escHtml(est.ctaLabel)}</a>
+          <a class="btn btn-secondary" href="../../index.html?tab=tab-glossario">Consultar Glossário (46 termos)</a>
+          <a class="btn btn-secondary" href="../../../congresso/index.html?tab=tab-votacoes&amp;tema=economia_fiscal">Ver Votações Econômicas no Congresso →</a>
+        </div>
+      </section>
+    `;
+
+    const html = renderLayoutSsg({
+      titulo: est.titulo,
+      descricao: est.lead,
+      urlRel: rel,
+      depth: 3,
+      moduloId: 'economia',
+      eyebrow: est.eyebrow,
+      h1: est.titulo,
+      lead: est.lead,
+      breadcrumbs: [{ name: 'Economia', href: 'economia/index.html', url: 'economia/index.html' }],
+      kpis: est.kpis,
+      ctaPrimary: { href: est.tabLink, label: est.ctaLabel },
+      ctaSecondary: { href: '../../index.html', label: 'Voltar para Economia' },
+      bodyHtml,
+      jsonLdNodes: [
+        {
+          '@type': 'Article',
+          headline: est.titulo,
+          description: est.lead,
+          dateModified: dataIso,
+          inLanguage: 'pt-BR',
+          isAccessibleForFree: true,
+          author: { '@type': 'Organization', name: 'Movimento Brasil Conhece (MBC)', url: `${SITE_BASE}/` },
+        },
+      ],
+      dataIso,
+    });
+
+    gravarHtml(distDir, rel, html);
+    geradas.push({
+      pilar: 'economia',
+      categoria: 'Estudos Econômicos',
+      titulo: est.titulo,
+      subtitulo: est.lead.slice(0, 110),
+      urlRel: `economia/estudos/${est.slug}/`,
+      urlAbs: `${SITE_BASE}/economia/estudos/${est.slug}/`,
+      priority: '0.8',
+      changefreq: 'weekly',
+    });
+  }
+  return geradas;
+}
+
+// ============================================================================
+// 2. EMENDAS — 27 UFs + TOP 50 MUNICÍPIOS
+// ============================================================================
+function gerarPaginasEmendas({ distDir, contrato, dataIso }) {
+  const geradas = [];
+  const ufs = contrato.emendas?.ufs || [];
+  const municipios = contrato.emendas?.top_municipios || [];
+  const parlamentares = contrato.emendas?.top_parlamentares || [];
+
+  // Mapa rápido de municípios por UF (todos os 729 disponíveis em contrato.emendas ou top)
+  const munPorUf = new Map();
+  for (const m of municipios) {
+    if (!munPorUf.has(m.uf)) munPorUf.set(m.uf, []);
+    munPorUf.get(m.uf).push(m);
+  }
+  const parlPorUf = new Map();
+  for (const p of parlamentares) {
+    if (!parlPorUf.has(p.uf)) parlPorUf.set(p.uf, []);
+    parlPorUf.get(p.uf).push(p);
+  }
+
+  // Pré-computar conjunto de cidades Top 50 para evitar qualquer link 404 nas páginas de UF
+  const top50 = municipios.slice(0, 50);
+  const cidsGeradasSet = new Set(
+    top50.map((m) => `${String(m.uf || '').toLowerCase()}-${slugify(m.nome)}`).filter(Boolean)
+  );
+
+  // 2a. Todas as 27 UFs (/emendas/uf/<uf>/index.html)
+  for (const u of ufs) {
+    const ufSigla = String(u.uf || '').toUpperCase();
+    if (!ufSigla || ufSigla.length !== 2) continue;
+    const ufSlug = ufSigla.toLowerCase();
+    const ufNome = NOMES_UF[ufSigla] || ufSigla;
+    const rel = `emendas/uf/${ufSlug}/index.html`;
+
+    const cidsUf = (munPorUf.get(ufSigla) || []).slice(0, 20);
+    const parlsUf = (parlPorUf.get(ufSigla) || []).slice(0, 12);
+
+    const cidRows = cidsUf.length
+      ? cidsUf
+          .map((m) => {
+            const cSlug = `${ufSlug}-${slugify(m.nome)}`;
+            const nomeCell = cidsGeradasSet.has(cSlug)
+              ? `<a href="../../cidades/${cSlug}/index.html"><strong>${escHtml(m.nome)}</strong></a>`
+              : `<a href="../../index.html?uf=${ufSigla}&amp;municipio=${encodeURIComponent(m.nome)}"><strong>${escHtml(m.nome)}</strong></a>`;
+            return `<tr>
+              <td>${nomeCell}</td>
+              <td class="num">${fmtNum(m.total_emendas)}</td>
+              <td class="num"><strong>${fmtMoeda(m.valor_repassado)}</strong></td>
+              <td><a href="../../index.html?uf=${ufSigla}&amp;municipio=${encodeURIComponent(m.nome)}">Abrir no Radar →</a></td>
+            </tr>`;
+          })
+          .join('')
+      : `<tr><td colspan="4">Explore os municípios de ${escHtml(ufNome)} diretamente no Radar interativo.</td></tr>`;
+
+    const parlChips = parlsUf.length
+      ? `<div class="ssg-pill-row">${parlsUf
+          .map(
+            (p) =>
+              `<a class="ssg-pill is-blue" href="../../index.html?uf=${ufSigla}&amp;parlamentar=${encodeURIComponent(p.nome)}">${escHtml(p.nome)} (${escHtml(p.partido)}) · ${fmtMoeda(p.valor_alocado)}</a>`
+          )
+          .join('')}</div>`
+      : `<p>Consulte toda a bancada de ${escHtml(ufNome)} diretamente no módulo Radar de Emendas.</p>`;
+
+    const bodyHtml = `
+      <div class="ssg-note">
+        <strong>Protocolo Consultivo de Não-Acusação:</strong> os números abaixo refletem exclusivamente registros públicos oficiais (Transferegov, CGU e SIAFI, 2024–2026) sem emissão de juízo de valor ou acusação.
+      </div>
+      <section class="ssg-card">
+        <h2>Principais Municípios Rastreados em ${escHtml(ufNome)} (${ufSigla})</h2>
+        <div class="ssg-table-wrap">
+          <table class="ssg-table">
+            <thead><tr><th>Município</th><th class="num">Emendas</th><th class="num">Volume Repassado</th><th>Radar Interativo</th></tr></thead>
+            <tbody>${cidRows}</tbody>
+          </table>
+        </div>
+      </section>
+      <section class="ssg-card">
+        <h2>Parlamentares &amp; Bancada em Destaque (${ufSigla})</h2>
+        ${parlChips}
+        <div class="ssg-pill-row" style="margin-top:14px">
+          <a class="btn btn-primary" href="../../index.html?uf=${ufSigla}">Explorar todas as emendas de ${escHtml(ufNome)} →</a>
+          <a class="btn btn-secondary" href="../../../congresso/index.html?tab=tab-parlamentares&amp;uf=${ufSigla}">Ver votos da bancada de ${ufSigla} no Congresso →</a>
+        </div>
+      </section>
+    `;
+
+    const titulo = `Emendas Parlamentares em ${ufNome} (${ufSigla}) — 2024–2026`;
+    const lead = `Acompanhe ${fmtNum(u.total_emendas)} emendas parlamentares totalizando ${fmtMoeda(u.valor_repassado)} em ${fmtNum(u.total_municipios)} municípios de ${ufNome} (${ufSigla}), com fontes oficiais CGU e Transferegov.`;
+
+    const html = renderLayoutSsg({
+      titulo,
+      descricao: lead,
+      urlRel: rel,
+      depth: 3,
+      moduloId: 'emendas',
+      eyebrow: `Pilar 2 · Radar de Emendas · ${ufNome} (${ufSigla})`,
+      h1: titulo,
+      lead,
+      breadcrumbs: [{ name: 'Emendas', href: 'emendas/index.html', url: 'emendas/index.html' }],
+      kpis: [
+        { valor: fmtMoeda(u.valor_repassado), rotulo: `Volume Rastreado (${ufSigla})`, sub: 'Exercícios 2024–2026 (CGU / Transferegov)' },
+        { valor: fmtNum(u.total_emendas), rotulo: 'Emendas no Estado', sub: 'Individuais, Pix e Bancada' },
+        { valor: fmtNum(u.total_municipios), rotulo: 'Municípios Atendidos', sub: 'Com código IBGE auditado' },
+      ],
+      ctaPrimary: { href: `../../index.html?uf=${ufSigla}`, label: `Abrir Radar Filtrado para ${ufSigla} →` },
+      ctaSecondary: { href: `../../../congresso/index.html?tab=tab-parlamentares&uf=${ufSigla}`, label: `Bancada de ${ufSigla} no Congresso` },
+      bodyHtml,
+      jsonLdNodes: [
+        {
+          '@type': 'Dataset',
+          name: titulo,
+          description: lead,
+          dateModified: dataIso,
+          inLanguage: 'pt-BR',
+          isAccessibleForFree: true,
+          creator: { '@type': 'Organization', name: 'Movimento Brasil Conhece (MBC)' },
+        },
+      ],
+      dataIso,
+    });
+
+    gravarHtml(distDir, rel, html);
+    geradas.push({
+      pilar: 'emendas',
+      categoria: 'Estados (27 UFs)',
+      titulo: `${ufNome} (${ufSigla})`,
+      subtitulo: `${fmtNum(u.total_emendas)} emendas · ${fmtMoeda(u.valor_repassado)}`,
+      urlRel: `emendas/uf/${ufSlug}/`,
+      urlAbs: `${SITE_BASE}/emendas/uf/${ufSlug}/`,
+      priority: '0.8',
+      changefreq: 'weekly',
+    });
+  }
+
+  // 2b. Top 50 Municípios (/emendas/cidades/<uf>-<slug>/index.html)
+  const cidsEmitidas = new Set();
+  for (const m of top50) {
+    const ufSigla = String(m.uf || '').toUpperCase();
+    const ufSlug = ufSigla.toLowerCase();
+    const ufNome = NOMES_UF[ufSigla] || ufSigla;
+    const cSlug = `${ufSlug}-${slugify(m.nome)}`;
+    if (!cSlug || cidsEmitidas.has(cSlug)) continue;
+    cidsEmitidas.add(cSlug);
+
+    const rel = `emendas/cidades/${cSlug}/index.html`;
+    const titulo = `Emendas Parlamentares para ${m.nome} (${ufSigla})`;
+    const lead = `Consulte ${fmtNum(m.total_emendas)} emendas federais (${fmtMoeda(m.valor_repassado)} previstos/repassados) destinadas a ${m.nome} — ${ufNome} (IBGE ${m.codigo_ibge}), com rastreamento de execução e minutas LAI.`;
+
+    const bodyHtml = `
+      <div class="ssg-note">
+        <strong>Ferramenta estritamente consultiva:</strong> os valores representam registros oficiais do Transferegov e Portal da Transparência (CGU). Lacunas indicam ausência de transparência ativa e não constituem acusação.
+      </div>
+      <section class="ssg-card">
+        <h2>Como fiscalizar os recursos federais em ${escHtml(m.nome)} (${ufSigla})</h2>
+        <ul class="ssg-list">
+          <li><strong>Inspecione cada plano e empenho:</strong> clique no botão acima para abrir a lista completa de emendas de ${escHtml(m.nome)}, autor parlamentar, conta bancária pública e execução declarada.</li>
+          <li><strong>Use a Lei de Acesso à Informação (LAI):</strong> se uma obra ou pagamento ainda não aparecer detalhado na ponta, o Radar do MBC oferece minutas prontas para revisão e envio gratuito no Fala.BR ou e-SIC municipal.</li>
+          <li><strong>Cruze com o Congresso Nacional:</strong> acompanhe como deputados e senadores de ${escHtml(ufNome)} votam nas pautas que definem o orçamento federal.</li>
+        </ul>
+        <div class="ssg-pill-row" style="margin-top:14px">
+          <a class="btn btn-primary" href="../../index.html?uf=${ufSigla}&amp;municipio=${encodeURIComponent(m.nome)}">Inspecionar Emendas de ${escHtml(m.nome)} →</a>
+          <a class="btn btn-secondary" href="../../uf/${ufSlug}/index.html">Ver todas as emendas de ${escHtml(ufNome)}</a>
+          <a class="btn btn-secondary" href="../../../congresso/index.html?tab=tab-parlamentares&amp;uf=${ufSigla}">Deputados e Senadores de ${ufSigla} →</a>
+        </div>
+      </section>
+    `;
+
+    const html = renderLayoutSsg({
+      titulo,
+      descricao: lead,
+      urlRel: rel,
+      depth: 3,
+      moduloId: 'emendas',
+      eyebrow: `Pilar 2 · Município Auditado · IBGE ${m.codigo_ibge}`,
+      h1: titulo,
+      lead,
+      breadcrumbs: [
+        { name: 'Emendas', href: 'emendas/index.html', url: 'emendas/index.html' },
+        { name: `${ufNome} (${ufSigla})`, href: `emendas/uf/${ufSlug}/index.html`, url: `emendas/uf/${ufSlug}/` },
+      ],
+      kpis: [
+        { valor: fmtMoeda(m.valor_repassado), rotulo: 'Volume Rastreado', sub: 'Transferegov + CGU (2024–2026)' },
+        { valor: fmtNum(m.total_emendas), rotulo: 'Emendas Federais', sub: `${fmtNum(m.total_repasses)} plano(s)/repasse(s)` },
+        { valor: String(m.codigo_ibge || '—'), rotulo: 'Código Oficial IBGE', sub: `${m.nome} / ${ufSigla}` },
+      ],
+      ctaPrimary: { href: `../../index.html?uf=${ufSigla}&municipio=${encodeURIComponent(m.nome)}`, label: `Abrir ${m.nome} no Radar de Emendas →` },
+      ctaSecondary: { href: `../../uf/${ufSlug}/index.html`, label: `Ver Estado (${ufSigla})` },
+      bodyHtml,
+      jsonLdNodes: [
+        {
+          '@type': 'Dataset',
+          name: titulo,
+          description: lead,
+          dateModified: dataIso,
+          inLanguage: 'pt-BR',
+          isAccessibleForFree: true,
+        },
+      ],
+      dataIso,
+    });
+
+    gravarHtml(distDir, rel, html);
+    geradas.push({
+      pilar: 'emendas',
+      categoria: `Principais Municípios (Top ${top50.length})`,
+      titulo: `${m.nome} (${ufSigla})`,
+      subtitulo: `${fmtNum(m.total_emendas)} emendas · ${fmtMoeda(m.valor_repassado)}`,
+      urlRel: `emendas/cidades/${cSlug}/`,
+      urlAbs: `${SITE_BASE}/emendas/cidades/${cSlug}/`,
+      priority: '0.7',
+      changefreq: 'weekly',
+    });
+  }
+
+  return { geradas, cidsGeradasSet };
+}
+
+// ============================================================================
+// 3. CONGRESSO — PROPOSIÇÕES/VOTAÇÕES + TOP 60 PARLAMENTARES
+// ============================================================================
+function gerarPaginasCongresso({ distDir, cong, meioAmb, dataIso }) {
+  const geradas = [];
+  if (!cong?.data) return { geradas, propSlugMap: new Map() };
+
+  // Agrupar votações por proposição (priorizando todas as ambientais + maiores votações nominais)
+  const propMap = new Map();
+  for (const v of cong.data.votacoes || []) {
+    const idf = v.proposicao?.identificacao;
+    if (!idf) continue;
+    if (!propMap.has(idf)) {
+      propMap.set(idf, {
+        identificacao: idf,
+        casa: v.casa,
+        ementa: v.proposicao?.ementa || v.descricao_oficial || '',
+        situacao: v.proposicao?.situacao || '',
+        url_oficial: v.proposicao?.url_oficial || v.fonte_url || '',
+        temas: v.temas_cidadaos || [],
+        votacoes: [],
+        maxVotos: 0,
+      });
+    }
+    const g = propMap.get(idf);
+    g.votacoes.push(v);
+    const tot = Number(v.total_votos_nominais || (v.placar_sim || 0) + (v.placar_nao || 0));
+    if (tot > g.maxVotos) g.maxVotos = tot;
+  }
+
+  const ambSet = new Set((meioAmb?.pautas_congresso || []).map((p) => p.identificacao));
+  const todasProps = [...propMap.values()].sort((a, b) => {
+    const aAmb = ambSet.has(a.identificacao) ? 1 : 0;
+    const bAmb = ambSet.has(b.identificacao) ? 1 : 0;
+    if (aAmb !== bAmb) return bAmb - aAmb;
+    return b.maxVotos - a.maxVotos || b.votacoes.length - a.votacoes.length;
+  });
+
+  const selecionadas = todasProps.slice(0, 80);
+  const propSlugMap = new Map();
+
+  for (const pr of selecionadas) {
+    const slug = slugify(pr.identificacao);
+    if (!slug) continue;
+    propSlugMap.set(pr.identificacao, slug);
+    const rel = `congresso/votacoes/${slug}/index.html`;
+    const casaLabel = pr.casa === 'senado' ? 'Senado Federal' : 'Câmara dos Deputados';
+    const principal =
+      pr.votacoes.find((v) => v.tipo_votacao === 'nominal') || pr.votacoes[0];
+    const simV = Number(principal?.placar_sim || 0);
+    const naoV = Number(principal?.placar_nao || 0);
+    const absV = Number(principal?.placar_abstencao || 0);
+    const obstrV = Number(principal?.placar_obstrucao || 0);
+    const totalPainel = Math.max(1, simV + naoV + absV + obstrV);
+    const ehAmb = ambSet.has(pr.identificacao);
+
+    const votRows = pr.votacoes
+      .map((v) => {
+        const placar =
+          v.tipo_votacao === 'nominal'
+            ? `Sim ${fmtNum(v.placar_sim)} × ${fmtNum(v.placar_nao)} Não`
+            : 'Votação Simbólica';
+        return `<tr>
+          <td>${escHtml(v.data_dia || '—')}</td>
+          <td>${escHtml(v.explicacao_cidada?.etapa || v.descricao_oficial?.slice(0, 90) || 'Votação')}</td>
+          <td><strong>${escHtml(v.resultado_texto || '—')}</strong></td>
+          <td class="num">${escHtml(placar)}</td>
+        </tr>`;
+      })
+      .join('');
+
+    const barraPlacar =
+      principal?.tipo_votacao === 'nominal' && simV + naoV > 0
+        ? `
+        <div class="ssg-card">
+          <h2>Placar da Votação Nominal (${escHtml(principal.data_dia || '')})</h2>
+          <div class="ssg-bar" role="img" aria-label="Placar: ${simV} Sim contra ${naoV} Não">
+            <div class="ssg-bar-sim" style="width:${((simV / totalPainel) * 100).toFixed(1)}%"></div>
+            <div class="ssg-bar-nao" style="width:${((naoV / totalPainel) * 100).toFixed(1)}%"></div>
+            <div class="ssg-bar-out" style="width:${(((absV + obstrV) / totalPainel) * 100).toFixed(1)}%"></div>
+          </div>
+          <p><strong>Sim (a favor):</strong> ${fmtNum(simV)} · <strong>Não (contra):</strong> ${fmtNum(naoV)} · <strong>Abstenção:</strong> ${fmtNum(absV)} · <strong>Obstrução:</strong> ${fmtNum(obstrV)}</p>
+          <p>${escHtml(principal.explicacao_cidada?.efeito_pratico || '')}</p>
+        </div>`
+        : '';
+
+    const temasChips = (pr.temas || [])
+      .map((t) => `<a class="ssg-pill is-emerald" href="../../index.html?tab=tab-votacoes&amp;tema=${encodeURIComponent(t.id)}">${escHtml(t.label)}</a>`)
+      .join('');
+
+    const bodyHtml = `
+      ${barraPlacar}
+      <section class="ssg-card">
+        <h2>Deliberações Auditadas de ${escHtml(pr.identificacao)}</h2>
+        <div class="ssg-table-wrap">
+          <table class="ssg-table">
+            <thead><tr><th>Data</th><th>Etapa / Deliberação</th><th>Resultado</th><th class="num">Placar</th></tr></thead>
+            <tbody>${votRows}</tbody>
+          </table>
+        </div>
+        ${temasChips ? `<div class="ssg-pill-row" style="margin-top:12px">${temasChips}</div>` : ''}
+        <div class="ssg-pill-row" style="margin-top:14px">
+          <a class="btn btn-primary" href="../../index.html?tab=tab-votacoes&amp;q=${encodeURIComponent(pr.identificacao)}">Ver votos nominais individuais no Congresso MBC →</a>
+          ${pr.url_oficial ? `<a class="btn btn-secondary" href="${escHtml(pr.url_oficial)}" target="_blank" rel="noopener noreferrer">Ficha oficial (${escHtml(casaLabel)})</a>` : ''}
+          ${ehAmb ? `<a class="btn btn-secondary" href="../../../meio_ambiente/index.html?tab=tab-congresso">Ver no Pilar Meio Ambiente →</a>` : ''}
+        </div>
+      </section>
+    `;
+
+    const titulo = `${pr.identificacao} — Como Votou o Congresso (${casaLabel})`;
+    const lead = `${pr.ementa} Confira o placar oficial, a situação atual (${pr.situacao || 'em tramitação'}) e os votos nominais auditados no Portal MBC.`;
+
+    const html = renderLayoutSsg({
+      titulo,
+      descricao: lead,
+      urlRel: rel,
+      depth: 3,
+      moduloId: 'congresso',
+      eyebrow: `Pilar 3 · Congresso Nacional · ${casaLabel}${ehAmb ? ' · Pauta Ambiental' : ''}`,
+      h1: `${pr.identificacao} — Votação no Congresso`,
+      lead,
+      breadcrumbs: [{ name: 'Congresso', href: 'congresso/index.html', url: 'congresso/index.html' }],
+      kpis: [
+        { valor: principal?.resultado_texto || 'Auditada', rotulo: 'Resultado Principal', sub: principal?.data_dia || '2026' },
+        { valor: principal?.tipo_votacao === 'nominal' ? `${fmtNum(simV)} × ${fmtNum(naoV)}` : 'Simbólica', rotulo: 'Placar (Sim × Não)', sub: principal?.tipo_votacao === 'nominal' ? `${fmtNum(totalPainel)} votos no painel` : 'Sem painel nominal individual' },
+        { valor: String(pr.votacoes.length), rotulo: 'Votações Auditadas', sub: pr.situacao || casaLabel },
+      ],
+      ctaPrimary: { href: `../../index.html?tab=tab-votacoes&q=${encodeURIComponent(pr.identificacao)}`, label: `Ver Painel de Votos de ${pr.identificacao} →` },
+      ctaSecondary: ehAmb
+        ? { href: '../../../meio_ambiente/index.html?tab=tab-congresso', label: 'Voltar para Meio Ambiente' }
+        : { href: '../../index.html?tab=tab-votacoes', label: 'Todas as Votações' },
+      bodyHtml,
+      jsonLdNodes: [
+        {
+          '@type': 'Article',
+          headline: titulo,
+          description: lead,
+          dateModified: dataIso,
+          inLanguage: 'pt-BR',
+          isAccessibleForFree: true,
+        },
+      ],
+      dataIso,
+    });
+
+    gravarHtml(distDir, rel, html);
+    geradas.push({
+      pilar: 'congresso',
+      categoria: 'Proposições & Votações',
+      titulo: `${pr.identificacao} (${casaLabel})`,
+      subtitulo: pr.ementa.slice(0, 95),
+      urlRel: `congresso/votacoes/${slug}/`,
+      urlAbs: `${SITE_BASE}/congresso/votacoes/${slug}/`,
+      priority: ehAmb ? '0.8' : '0.7',
+      changefreq: 'monthly',
+    });
+  }
+
+  // 3b. Top 60 Parlamentares (/congresso/parlamentares/<slug>/index.html)
+  const parlsSorted = [...(cong.data.parlamentares || [])]
+    .sort((a, b) => Number(b.valor_emendas_alocado || 0) - Number(a.valor_emendas_alocado || 0) || Number(b.qtd_votacoes_nominais || 0) - Number(a.qtd_votacoes_nominais || 0))
+    .slice(0, 60);
+
+  const parlSlugs = new Set();
+  for (const p of parlsSorted) {
+    const slug = slugify(`${p.nome}-${p.uf || 'br'}`);
+    if (!slug || parlSlugs.has(slug)) continue;
+    parlSlugs.add(slug);
+
+    const rel = `congresso/parlamentares/${slug}/index.html`;
+    const cargo = p.casa === 'senado' ? 'Senador(a) da República' : 'Deputado(a) Federal';
+    const ultimos = (p.ultimos_votos || []).slice(0, 10);
+
+    const votosRows = ultimos.length
+      ? ultimos
+          .map(
+            (v) => `<tr>
+              <td>${escHtml(v.data_dia || '—')}</td>
+              <td><strong>${escHtml(v.proposicao || 'Votação')}</strong></td>
+              <td>${escHtml(v.voto || '—')}</td>
+              <td>${v.proposicao ? `<a href="../../index.html?tab=tab-votacoes&amp;q=${encodeURIComponent(v.proposicao)}">Ver votação →</a>` : '—'}</td>
+            </tr>`
+          )
+          .join('')
+      : `<tr><td colspan="4">Consulte o histórico nominal completo no módulo Congresso.</td></tr>`;
+
+    const bodyHtml = `
+      <div class="ssg-note">
+        <strong>Protocolo de Não-Acusação MBC:</strong> o cruzamento entre votos nominais e emendas parlamentares apresenta apenas fatos públicos oficiais sem inferir causalidade nem emitir juízo de valor.
+      </div>
+      <section class="ssg-card">
+        <h2>Últimos Votos Nominais Auditados de ${escHtml(p.nome)}</h2>
+        <div class="ssg-table-wrap">
+          <table class="ssg-table">
+            <thead><tr><th>Data</th><th>Matéria</th><th>Voto</th><th>Detalhes</th></tr></thead>
+            <tbody>${votosRows}</tbody>
+          </table>
+        </div>
+        <div class="ssg-pill-row" style="margin-top:14px">
+          <a class="btn btn-primary" href="../../index.html?tab=tab-parlamentares&amp;q=${encodeURIComponent(p.nome)}">Ver Perfil Completo no Congresso MBC →</a>
+          <a class="btn btn-secondary" href="../../../emendas/index.html?parlamentar=${encodeURIComponent(p.nome)}">Ver Emendas no Radar →</a>
+          ${p.url_perfil ? `<a class="btn btn-secondary" href="${escHtml(p.url_perfil)}" target="_blank" rel="noopener noreferrer">Perfil Oficial (${p.casa === 'senado' ? 'Senado' : 'Câmara'})</a>` : ''}
+        </div>
+      </section>
+    `;
+
+    const titulo = `${p.nome} (${p.partido || 'S/P'}-${p.uf || 'BR'}) — Votos e Emendas`;
+    const lead = `Ficha pública apartidária de ${p.nome}, ${cargo} (${p.partido || 'S/P'}-${p.uf || 'BR'}): ${fmtNum(p.qtd_votacoes_nominais)} votos nominais auditados e ${fmtNum(p.total_emendas)} emendas parlamentares (${fmtMoeda(p.valor_emendas_alocado)}).`;
+
+    const html = renderLayoutSsg({
+      titulo,
+      descricao: lead,
+      urlRel: rel,
+      depth: 3,
+      moduloId: 'congresso',
+      eyebrow: `Pilar 3 · ${cargo} · ${p.partido || 'S/P'} / ${p.uf || 'BR'}`,
+      h1: `${p.nome} (${p.partido || 'S/P'}-${p.uf || 'BR'})`,
+      lead,
+      breadcrumbs: [{ name: 'Congresso', href: 'congresso/index.html', url: 'congresso/index.html' }],
+      kpis: [
+        { valor: fmtNum(p.qtd_votacoes_nominais), rotulo: 'Votos Nominais Auditados', sub: 'Câmara / Senado (API oficial)' },
+        { valor: fmtNum(p.total_emendas), rotulo: 'Emendas Rastreadas', sub: 'Transferegov + CGU (2024–2026)' },
+        { valor: fmtMoeda(p.valor_emendas_alocado), rotulo: 'Volume Alocado em Emendas', sub: `${p.uf || 'Brasil'}` },
+      ],
+      ctaPrimary: { href: `../../index.html?tab=tab-parlamentares&q=${encodeURIComponent(p.nome)}`, label: `Abrir Votos de ${p.nome} →` },
+      ctaSecondary: { href: `../../../emendas/index.html?parlamentar=${encodeURIComponent(p.nome)}`, label: 'Ver Emendas no Radar' },
+      bodyHtml,
+      jsonLdNodes: [
+        {
+          '@type': 'Person',
+          name: p.nome,
+          jobTitle: cargo,
+          affiliation: { '@type': 'Organization', name: p.partido || 'Congresso Nacional' },
+          sameAs: p.url_perfil ? [p.url_perfil] : undefined,
+        },
+      ],
+      dataIso,
+    });
+
+    gravarHtml(distDir, rel, html);
+    geradas.push({
+      pilar: 'congresso',
+      categoria: 'Parlamentares (Top 60)',
+      titulo: `${p.nome} (${p.partido || 'S/P'}-${p.uf || 'BR'})`,
+      subtitulo: `${fmtNum(p.qtd_votacoes_nominais)} votos · ${fmtMoeda(p.valor_emendas_alocado)} em emendas`,
+      urlRel: `congresso/parlamentares/${slug}/`,
+      urlAbs: `${SITE_BASE}/congresso/parlamentares/${slug}/`,
+      priority: '0.7',
+      changefreq: 'weekly',
+    });
+  }
+
+  return { geradas, propSlugMap };
+}
+
+// ============================================================================
+// 4. MEIO AMBIENTE — 8 PÁGINAS DE MITOS & VERDADES (com Schema.org ClaimReview)
+// ============================================================================
+function gerarPaginasMeioAmbiente({ distDir, meioAmb, propSlugMap, dataIso }) {
+  const geradas = [];
+  if (!meioAmb?.mitos_verdades) return { geradas, mitoSlugMap: new Map() };
+
+  const indMap = new Map((meioAmb.indicadores || []).map((i) => [i.indicador_id, i]));
+  const mitoSlugMap = new Map();
+
+  for (const m of meioAmb.mitos_verdades) {
+    const slug = slugify(m.id.replace(/^mito-\d+-/, ''));
+    mitoSlugMap.set(m.id, slug);
+    const rel = `meio_ambiente/mitos/${slug}/index.html`;
+
+    const kpis = (m.indicador_ids || [])
+      .slice(0, 3)
+      .map((id) => indMap.get(id))
+      .filter(Boolean)
+      .map((ind) => ({
+        valor: fmtValorInd(ind),
+        rotulo: ind.titulo,
+        sub: `${ind.fonte_sistema} (${ind.periodo})`,
+      }));
+
+    const passosHtml = (m.como_cobrar || []).map((s) => `<li>${escHtml(fmtPtTexto(s))}</li>`).join('');
+    const fontesHtml = (m.proveniencia || [])
+      .map((p) => `<a class="ssg-pill" href="${escHtml(p.fonte_url)}" target="_blank" rel="noopener noreferrer">${escHtml(p.fonte_sistema)} (${escHtml(p.periodo)}) ↗</a>`)
+      .join('');
+
+    const pautasRel = (meioAmb.pautas_congresso || []).slice(0, 4);
+    const pautasHtml = pautasRel
+      .map((p) => {
+        const pSlug = propSlugMap.get(p.identificacao);
+        const href = pSlug
+          ? `../../../congresso/votacoes/${pSlug}/index.html`
+          : `../../../congresso/index.html?tab=tab-votacoes&q=${encodeURIComponent(p.identificacao)}`;
+        return `<a class="ssg-pill is-blue" href="${escHtml(href)}">${escHtml(p.identificacao)} (${p.qtd_votacoes} vot.) →</a>`;
+      })
+      .join('');
+
+    const linkExtraPilar =
+      m.id === 'mito-07-orcamento-economia'
+        ? { href: '../../../economia/index.html?tab=tab-brasil', label: 'Ver Orçamento & Obras em Economia →' }
+        : m.eixo === 'agua_saneamento'
+          ? { href: '../../../emendas/index.html?q=saneamento', label: 'Ver Emendas de Saneamento →' }
+          : { href: '../../../congresso/index.html?tab=tab-votacoes&tema=meio_ambiente_agro', label: 'Ver Votações Ambientais no Congresso →' };
+
+    const bodyHtml = `
+      <section class="ssg-card">
+        <h2>O que os dados oficiais comprovam (${escHtml(m.veredito_label)})</h2>
+        <p><strong>Resumo direto:</strong> ${escHtml(fmtPtTexto(m.verdade_curta))}</p>
+        <p><strong>Escala Individual × Grandes Vetores:</strong> ${escHtml(fmtPtTexto(m.escala_individual_vs_vetores))}</p>
+      </section>
+
+      <div class="ssg-grid-3">
+        <article class="ssg-card">
+          <h3>Responsabilidade de Empresas &amp; Setores</h3>
+          <p>${escHtml(fmtPtTexto(m.papel_empresas))}</p>
+        </article>
+        <article class="ssg-card">
+          <h3>Dever Constitucional do Estado</h3>
+          <p>${escHtml(fmtPtTexto(m.papel_estado))}</p>
+        </article>
+        <article class="ssg-card">
+          <h3>Contraponto Equilibrado</h3>
+          <p>${escHtml(fmtPtTexto(m.contraponto_equilibrado))}</p>
+        </article>
+      </div>
+
+      <section class="ssg-card">
+        <h2>Como cobrar na prática (Direito Cidadão — Art. 225 CF/88)</h2>
+        <ul class="ssg-list">${passosHtml}</ul>
+        <div class="ssg-pill-row" style="margin-top:14px">
+          <a class="btn btn-primary" href="../../index.html?tab=tab-cobrar">Copiar Minuta LAI Ambiental →</a>
+          <a class="btn btn-secondary" href="${escHtml(linkExtraPilar.href)}">${escHtml(linkExtraPilar.label)}</a>
+        </div>
+      </section>
+
+      <section class="ssg-card">
+        <h2>Pautas Relacionadas no Congresso &amp; Fontes Primárias</h2>
+        <div class="ssg-pill-row">${pautasHtml}</div>
+        <div class="ssg-pill-row" style="margin-top:10px">${fontesHtml}</div>
+      </section>
+    `;
+
+    const tituloLimpo = m.mito_comum.replace(/[“”"]/g, '');
+    const titulo = `${m.veredito_label}: ${tituloLimpo}`;
+    const lead = fmtPtTexto(m.verdade_curta);
+
+    const html = renderLayoutSsg({
+      titulo,
+      descricao: lead,
+      urlRel: rel,
+      depth: 3,
+      moduloId: 'meio_ambiente',
+      eyebrow: `Pilar 4 · Meio Ambiente · ${m.eixo_label} · ${m.veredito_label}`,
+      h1: m.mito_comum,
+      lead,
+      breadcrumbs: [{ name: 'Meio Ambiente', href: 'meio_ambiente/index.html', url: 'meio_ambiente/index.html' }],
+      kpis,
+      ctaPrimary: { href: '../../index.html?tab=tab-cobrar', label: 'Como Cobrar & Minutas LAI →' },
+      ctaSecondary: { href: '../../index.html?tab=tab-escala', label: 'Ver Gráficos de Escala Real' },
+      bodyHtml,
+      jsonLdNodes: [
+        {
+          '@type': 'ClaimReview',
+          url: `${SITE_BASE}/meio_ambiente/mitos/${slug}/`,
+          claimReviewed: tituloLimpo,
+          datePublished: dataIso,
+          inLanguage: 'pt-BR',
+          author: { '@type': 'Organization', name: 'Movimento Brasil Conhece (MBC)', url: `${SITE_BASE}/` },
+          reviewRating: {
+            '@type': 'Rating',
+            alternateName: m.veredito_label,
+          },
+        },
+      ],
+      dataIso,
+    });
+
+    gravarHtml(distDir, rel, html);
+    geradas.push({
+      pilar: 'meio_ambiente',
+      categoria: 'Meio Ambiente — Mitos & Verdades',
+      titulo: `${m.veredito_label}: ${tituloLimpo.slice(0, 72)}`,
+      subtitulo: m.eixo_label,
+      urlRel: `meio_ambiente/mitos/${slug}/`,
+      urlAbs: `${SITE_BASE}/meio_ambiente/mitos/${slug}/`,
+      priority: '0.85',
+      changefreq: 'weekly',
+    });
+  }
+
+  return { geradas, mitoSlugMap };
+}
+
+// ============================================================================
+// 5. DIRETÓRIO GERAL (/diretorio/index.html)
+// ============================================================================
+function gerarPaginaDiretorio({ distDir, todasPaginas, artigos, dataIso }) {
+  const porCategoria = new Map();
+  for (const p of todasPaginas) {
+    if (!porCategoria.has(p.categoria)) porCategoria.set(p.categoria, []);
+    porCategoria.get(p.categoria).push(p);
+  }
+
+  const secoesHtml = [...porCategoria.entries()]
+    .map(
+      ([cat, lista]) => `
+      <section class="ssg-card">
+        <h2>${escHtml(cat)} (${lista.length})</h2>
+        <div class="ssg-dir-grid">
+          ${lista
+            .map(
+              (p) => `
+            <a class="ssg-dir-link" href="../${escHtml(p.urlRel)}index.html">
+              <strong>${escHtml(p.titulo)}</strong>
+              <span>${escHtml(p.subtitulo)}</span>
+            </a>`
+            )
+            .join('')}
+        </div>
+      </section>`
+    )
+    .join('');
+
+  const artigosHtml = (artigos || []).length
+    ? `<section class="ssg-card">
+        <h2>Artigos Cidadãos Multimídia (${artigos.length})</h2>
+        <div class="ssg-dir-grid">
+          ${artigos
+            .map(
+              (a) => `
+            <a class="ssg-dir-link" href="../artigos/${encodeURIComponent(a.id)}.html">
+              <strong>${escHtml(a.titulo)}</strong>
+              <span>${escHtml(a.data || '')} · ${escHtml(a.trilha_label || a.trilha || '')}</span>
+            </a>`
+            )
+            .join('')}
+        </div>
+      </section>`
+    : '';
+
+  const html = renderLayoutSsg({
+    titulo: 'Diretório Completo de Páginas & Links Diretos',
+    descricao: `Acesse diretamente todas as ${todasPaginas.length} páginas estáticas do Portal Movimento Brasil Conhece (MBC): Estudos Econômicos, 27 Estados, Principais Municípios, Votações do Congresso, Parlamentares e Mitos de Meio Ambiente.`,
+    urlRel: 'diretorio/index.html',
+    depth: 1,
+    moduloId: 'inicio',
+    eyebrow: 'Mapa Completo do Portal · SEO & Links Diretos',
+    h1: 'Diretório Completo de Páginas do Portal MBC',
+    lead: `Todas as ${todasPaginas.length + (artigos?.length || 0)} páginas individuais pré-renderizadas dos 4 pilares em um só lugar — prontas para compartilhar direto ou indexar no Google e Gemini.`,
+    breadcrumbs: [],
+    kpis: [
+      { valor: fmtNum(todasPaginas.length + (artigos?.length || 0)), rotulo: 'Páginas Estáticas Dedicadas', sub: 'URL limpa, HTML completo e Schema.org' },
+      { valor: '4 pilares', rotulo: 'Economia · Emendas · Congresso · Meio Ambiente', sub: '100% interligados' },
+      { valor: '27 UFs + Cidades', rotulo: 'Cobertura Territorial', sub: 'Com acesso direto ao Radar de Emendas' },
+    ],
+    ctaPrimary: { href: '../index.html', label: 'Voltar para a Busca Global →' },
+    bodyHtml: `${secoesHtml}${artigosHtml}`,
+    jsonLdNodes: [
+      {
+        '@type': 'CollectionPage',
+        name: 'Diretório Completo — Movimento Brasil Conhece (MBC)',
+        dateModified: dataIso,
+        inLanguage: 'pt-BR',
+      },
+    ],
+    dataIso,
+  });
+
+  gravarHtml(distDir, 'diretorio/index.html', html);
+}
+
+export function gerarTodasPaginasSsg({ distDir, sim, cong, meioAmb, contrato, geradoEm }) {
+  const dataIso = (geradoEm || new Date().toISOString()).slice(0, 10);
+
+  const pagEco = gerarPaginasEconomia({ distDir, sim, dataIso });
+  const { geradas: pagEme } = gerarPaginasEmendas({ distDir, contrato, dataIso });
+  const { geradas: pagCong, propSlugMap } = gerarPaginasCongresso({ distDir, cong, meioAmb, dataIso });
+  const { geradas: pagAmb, mitoSlugMap } = gerarPaginasMeioAmbiente({ distDir, meioAmb, propSlugMap, dataIso });
+
+  const todasPaginas = [...pagEco, ...pagAmb, ...pagCong, ...pagEme];
+  gerarPaginaDiretorio({
+    distDir,
+    todasPaginas,
+    artigos: contrato.artigos?.artigos || [],
+    dataIso,
+  });
+
+  // Incluir o próprio diretório na lista de URLs para o sitemap
+  const urlsSitemap = [
+    {
+      url: `${SITE_BASE}/diretorio/index.html`,
+      lastmod: dataIso,
+      changefreq: 'daily',
+      priority: '0.85',
+    },
+    ...todasPaginas.map((p) => ({
+      url: p.urlAbs,
+      lastmod: dataIso,
+      changefreq: p.changefreq,
+      priority: p.priority,
+    })),
+  ];
+
+  return {
+    totalPaginasSsg: todasPaginas.length + 1,
+    porPilar: {
+      economia: pagEco.length,
+      emendas: pagEme.length,
+      congresso: pagCong.length,
+      meio_ambiente: pagAmb.length,
+      diretorio: 1,
+    },
+    paginas: todasPaginas,
+    urlsSitemap,
+    propSlugMap: Object.fromEntries(propSlugMap),
+    mitoSlugMap: Object.fromEntries(mitoSlugMap),
+  };
+}

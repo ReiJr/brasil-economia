@@ -4,6 +4,7 @@ import vm from 'node:vm';
 import crypto from 'node:crypto';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { gerarPacoteSeoGeo } from './gerar_seo_geo.mjs';
+import { gerarTodasPaginasSsg } from './gerar_paginas_ssg.mjs';
 import { descobrirEstudosEconomia, descobrirPilaresExternos } from './descobrir_modulos.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -900,11 +901,21 @@ function injetarShellMbc(htmlPath, moduloId) {
   fs.writeFileSync(htmlPath, html, 'utf8');
 }
 
+function carregarDadosMeioAmbiente() {
+  const jsPath = path.join(PATHS.saidasDir, 'meio_ambiente_web', 'dados_meio_ambiente.js');
+  if (!fs.existsSync(jsPath)) return null;
+  const ctx = { window: {} };
+  vm.createContext(ctx);
+  vm.runInContext(fs.readFileSync(jsPath, 'utf8'), ctx);
+  return ctx.window.MEIO_AMBIENTE_MBC_DATA || null;
+}
+
 export function buildPortalMbc() {
   const geradoEm = new Date().toISOString();
   const sim = carregarDadosSimulador();
   const radar = carregarDadosRadar();
   const cong = carregarDadosCongresso();
+  const meioAmb = carregarDadosMeioAmbiente();
   const boletins = carregarBoletins();
   const artigos = carregarArtigosDiarios();
   const descobertaEco = descobrirEstudosEconomia(PATHS.simuladorDir, PATHS.estudosDir);
@@ -1029,8 +1040,11 @@ export function buildPortalMbc() {
       .filter((d) => d.isDirectory()).length;
   }
 
-  // 6. Gerar pacote SEO + GEO/IA (robots.txt, sitemap.xml, feed.xml, llms.txt, llms-full.txt e páginas estáticas por artigo)
-  const seoGeo = gerarPacoteSeoGeo({ distDir: PATHS.distDir, contrato, geradoEm });
+  // 6a. Gerar páginas estáticas SSG individuais para todos os 4 pilares + Diretório Geral (Fase 1)
+  const ssg = gerarTodasPaginasSsg({ distDir: PATHS.distDir, sim, cong, meioAmb, contrato, geradoEm });
+
+  // 6b. Gerar pacote SEO + GEO/IA (robots.txt, sitemap.xml, feed.xml, llms.txt, llms-full.txt e páginas estáticas por artigo)
+  const seoGeo = gerarPacoteSeoGeo({ distDir: PATHS.distDir, contrato, geradoEm, ssg });
 
   // 7. Garantir .nojekyll na raiz do build
   fs.writeFileSync(path.join(PATHS.distDir, '.nojekyll'), '', 'utf8');
@@ -1051,6 +1065,8 @@ export function buildPortalMbc() {
     totalCardsArtigos,
     totalUrlsSitemap: seoGeo.totalUrlsSitemap,
     totalPaginasArtigosEstaticas: seoGeo.totalPaginasArtigosEstaticas,
+    totalPaginasSsg: ssg.totalPaginasSsg,
+    paginasSsgPorPilar: ssg.porPilar,
     totalEstudosEconomiaDescobertos: descobertaEco.estudos.length,
     pilaresExtrasDescobertos: pilaresExtras.map((p) => p.id),
   };

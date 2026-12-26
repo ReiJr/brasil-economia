@@ -9,8 +9,9 @@
 - **Congresso Nacional:** 196 votações auditadas | 12.075 votos nominais | 656 parlamentares | 644 cruzados com Emendas
 
 ## Páginas Principais
-- [Portal Inicial MBC](https://brasilconhece.com.br/): Busca global unificada e visão dos 3 pilares
-- [Economia Brasileira & Simulador v6 (1989–2036)](https://brasilconhece.com.br/economia/index.html): 7 estudos (incl. Banco Central), Teste de Perfil, Lente Econômica, KPIs limpos e gráficos editoriais
+- [Portal Inicial MBC](https://brasilconhece.com.br/): Busca global unificada e visão dos 4 pilares
+- [Diretório Completo de Páginas & Links Diretos](https://brasilconhece.com.br/diretorio/index.html): 209 páginas estáticas dedicadas (8 estudos de Economia, 27 UFs, principais municípios, proposições/votações do Congresso, Top 60 parlamentares e 8 Mitos de Meio Ambiente)
+- [Economia Brasileira & Simulador v6.2 (1989–2036)](https://brasilconhece.com.br/economia/index.html): 8 estudos (incl. Equipe Trabuco 2027 e Banco Central), Teste de Perfil, Lente Econômica, Big Numbers e gráficos editoriais
 - [Radar Consultivo de Emendas & Transparência](https://brasilconhece.com.br/emendas/index.html): Consulta por cidade, UF, parlamentar, partido e minutas LAI
 - [Dia Legislativo Federal — Congresso Hoje](https://brasilconhece.com.br/congresso/index.html): Pauta do plenário, votações nominais e cruzamento Votos × Emendas
 - [Meio Ambiente: Mitos, Verdades e Seu Direito de Cobrar](https://brasilconhece.com.br/meio_ambiente/index.html): Muito além do banho curto: dados oficiais (ANA, SEEG, INPE, SINISA, ABREMA e IBAMA) mostram a escala real entre ações individuais, grandes vetores empresariais e o dever constitucional do Estado — com minutas LAI prontas.
@@ -34,6 +35,24 @@
 - [Guia prático de cidadania: como acompanhar e cobrar seus eleitos com fatos (19/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-19_cidadania_cobrar_eleitos.html): Aprenda em 3 passos a consultar como seu deputado ou senador votou, verificar emendas da sua cidade e usar a Lei de Acesso à Informação (LAI).
 - [Entenda como o Congresso votou projetos e emendas entre novembro e dezembro de 2026 (18/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-18_congresso_pl_plp_pec.html): Veja o que foi votado, como o orçamento federal é impactado e o que isso significa para o Brasil
 - [Natal — Solidariedade, Paz Social e Reflexão sobre o Ano (17/12/2026)](https://brasilconhece.com.br/artigos/artigo_data_civica_2026-12-17.html): Contexto histórico, importância institucional e reflexão cidadã sobre Natal.
+
+## Páginas Estáticas Diretas em Destaque (SSG — 4 Pilares)
+- [O Brasil em Números (1989–2026*): Os 5 Nós da Economia](https://brasilconhece.com.br/economia/estudos/brasil-em-numeros-5-nos/): Por que o Brasil cresce devagar há 35 anos mesmo com desemprego no menor nível histórico (5,1%)? Veja os 5 nós
+- [Simulador Macroeconômico 2027–2036 (v6.2 · 9 Cenários)](https://brasilconhece.com.br/economia/estudos/simulador-2027-2036/): Compare 9 caminhos econômicos para o Brasil de 2027 a 2036 sob duas escolas rivais lado a lado (Ortodoxa NK vs
+- [Estudo 05 — Superávit/Déficit vs. Juros e o Resíduo Brasil](https://brasilconhece.com.br/economia/estudos/superavit-deficit-vs-juros/): Se o governo fizer superávit, os juros caem automaticamente? Testamos essa hipótese em 27 anos do Brasil e em 
+- [Estudo 06 — Produtividade (PTF), Poupança e Salário Mínimo](https://brasilconhece.com.br/economia/estudos/produtividade-poupanca-salario-minimo/): Como a eficiência da economia limita a renda média, de onde vem a poupança nacional e o impacto fiscal e socia
+- [Estudo 07 — Banco Central do Brasil (1989–2026): 8 Gestões e 4 Modelos](https://brasilconhece.com.br/economia/estudos/banco-central-1989-2026/): Do fim da hiperinflação à autonomia formal: scorecard das 8 gestões do Banco Central, Regra de Taylor estimada
+- [Estudo 03 — Brasil vs. Mundo: 14 Episódios de Pós-Austeridade (1985–2025)](https://brasilconhece.com.br/economia/estudos/brasil-vs-mundo-pos-austeridade/): O que aconteceu em 14 grandes ajustes fiscais pelo mundo (Suécia, Canadá, Irlanda, Grécia, Reino Unido, Brasil
+- [Estudo 04 — A Década dos Tetos Fiscais (2016–2026): EC 95, LC 200 e EC 143](https://brasilconhece.com.br/economia/estudos/decada-dos-tetos-fiscais/): Comparação empírica entre Teto de Gastos (EC 95), PEC da Transição, Arcabouço Fiscal (LC 200) e os gatilhos de
+- [Estudo 08 — Nova Equipe Econômica do Trabuco (2027–2036): Liberal vs. Desenvolvimentista](https://brasilconhece.com.br/economia/estudos/equipe-economica-trabuco-2027-2036/): Com Luiz Carlos Trabuco na Fazenda, Samuel Pessôa na SPE, Felipe Salto no Tesouro, George Santoro na Executiva
+- [Distorção de Escala: Se cada cidadão tomar banho de 5 minutos e fechar a torneira, a crise hí](https://brasilconhece.com.br/meio_ambiente/mitos/agua-banho/): Água & Saneamento
+- [Mito: Rios urbanos poluídos são culpa principalmente da falta de educação ambi](https://brasilconhece.com.br/meio_ambiente/mitos/rios-esgoto/): Água & Saneamento
+- [Mito: As emissões climáticas do Brasil vêm sobretudo do carro, do ar-condicion](https://brasilconhece.com.br/meio_ambiente/mitos/emissoes-pegada/): Clima & Emissões
+- [Mito: Desmatamento é grande demais; não importa o que o Estado faça, nada muda](https://brasilconhece.com.br/meio_ambiente/mitos/desmatamento-estado/): Clima & Emissões
+- [Mito: O Brasil recicla pouco porque a população tem preguiça de separar o lixo](https://brasilconhece.com.br/meio_ambiente/mitos/reciclagem-plastico/): Lixo & Reciclagem
+- [Mito: Quando uma grande infração ambiental é flagrada pelo IBAMA, a multa é co](https://brasilconhece.com.br/meio_ambiente/mitos/multas-ibama/): Fiscalização & Estado
+- [Mito: Proteger o meio ambiente custa caro demais para o Estado e trava o cresc](https://brasilconhece.com.br/meio_ambiente/mitos/orcamento-economia/): Fiscalização & Estado
+- [Verdade Estrutural: Se empresas e Estado têm peso muito maior, então o cidadão comum não pod](https://brasilconhece.com.br/meio_ambiente/mitos/poder-cidadao/): Cidadania & Cobrança
 
 ## API Aberta, MCP Server & Base Completa para IA
 - [Base Completa em Texto para LLMs (llms-full.txt)](https://brasilconhece.com.br/llms-full.txt)

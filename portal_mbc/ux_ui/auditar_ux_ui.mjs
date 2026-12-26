@@ -122,6 +122,17 @@ export function auditarPortalUxUi() {
   }
 
   const paginasCore = ['index.html', 'artigos/index.html', 'boletins/index.html', 'quem-somos/index.html', 'sobre/index.html'];
+  for (const ssgSample of [
+    'diretorio/index.html',
+    'economia/estudos/equipe-economica-trabuco-2027-2036/index.html',
+    'emendas/uf/sp/index.html',
+    'congresso/votacoes/msc-112-2026/index.html',
+    'meio_ambiente/mitos/agua-banho/index.html',
+  ]) {
+    if (fs.existsSync(path.join(DIST, ssgSample)) && !paginasCore.includes(ssgSample)) {
+      paginasCore.push(ssgSample);
+    }
+  }
   const catalogPath = path.join(DIST, 'api', 'v1', 'catalog.json');
   if (fs.existsSync(catalogPath)) {
     try {

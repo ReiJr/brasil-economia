@@ -80,6 +80,16 @@
     };
   }
 
+  function slugifyStr(str) {
+    return String(str || '')
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-+|-+$/g, '')
+      .slice(0, 72);
+  }
+
   function isModoAuditoria() {
     return document.body.classList.contains('mode-auditoria');
   }
@@ -249,6 +259,7 @@
             <div class="mito-footer">
               <span><strong>Fontes:</strong> ${fontesLinks}</span>
               <div class="mito-footer-actions">
+                <a class="btn btn-secondary btn-sm" href="mitos/${escapeHtml(slugifyStr(m.id.replace(/^mito-\d+-/, '')))}/index.html">Link direto</a>
                 <a class="btn btn-secondary btn-sm" href="${escapeHtml(linkPilar.href)}">${escapeHtml(linkPilar.label)}</a>
                 <button type="button" class="btn btn-primary btn-sm btn-ir-lai" data-eixo-lai="${escapeHtml(m.eixo)}">Ver Minuta LAI →</button>
               </div>
@@ -466,6 +477,7 @@
     lista.innerHTML = pautas
       .map((p) => {
         const linkDireto = `../congresso/index.html?tab=tab-votacoes&q=${encodeURIComponent(p.identificacao || '')}`;
+        const linkPaginaSsg = `../congresso/votacoes/${escapeHtml(slugifyStr(p.identificacao || ''))}/index.html`;
         return `
         <article class="card">
           <div class="mito-head">
@@ -480,6 +492,7 @@
           </p>
           <div class="lai-actions">
             <a class="btn btn-primary" href="${escapeHtml(linkDireto)}">Ver votos de ${escapeHtml(p.identificacao)} no Congresso →</a>
+            <a class="btn btn-secondary" href="${linkPaginaSsg}">Página direta (${escapeHtml(p.identificacao)})</a>
             <a class="btn btn-secondary" href="${escapeHtml(p.url_oficial)}" target="_blank" rel="noopener noreferrer">Ficha oficial (${escapeHtml(p.fonte_sistema)})</a>
           </div>
         </article>

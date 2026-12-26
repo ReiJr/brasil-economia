@@ -397,7 +397,7 @@ function renderArtigoEstaticoHtml(artigo, todosArtigos) {
 `;
 }
 
-export function gerarPacoteSeoGeo({ distDir, contrato, geradoEm }) {
+export function gerarPacoteSeoGeo({ distDir, contrato, geradoEm, ssg = null }) {
   const dataHoje = (geradoEm || new Date().toISOString()).slice(0, 10);
   const artigos = contrato.artigos?.artigos || [];
   const boletins = contrato.boletins?.boletins || [];
@@ -478,6 +478,7 @@ export function gerarPacoteSeoGeo({ distDir, contrato, geradoEm }) {
       changefreq: 'monthly',
       priority: '0.8',
     })),
+    ...(ssg?.urlsSitemap || []),
   ];
 
   const sitemapXml = [
@@ -545,8 +546,9 @@ export function gerarPacoteSeoGeo({ distDir, contrato, geradoEm }) {
     `- **Congresso Nacional:** ${fmtNum(resumo.congresso?.total_votacoes)} votações auditadas | ${fmtNum(resumo.congresso?.total_votos_individuais)} votos nominais | ${fmtNum(resumo.congresso?.total_parlamentares)} parlamentares | ${fmtNum(resumo.congresso?.total_vinculados_emendas)} cruzados com Emendas`,
     '',
     '## Páginas Principais',
-    `- [Portal Inicial MBC](${SITE_BASE}/): Busca global unificada e visão dos 3 pilares`,
-    `- [Economia Brasileira & Simulador v6 (1989–2036)](${SITE_BASE}/economia/index.html): 7 estudos (incl. Banco Central), Teste de Perfil, Lente Econômica, KPIs limpos e gráficos editoriais`,
+    `- [Portal Inicial MBC](${SITE_BASE}/): Busca global unificada e visão dos 4 pilares`,
+    `- [Diretório Completo de Páginas & Links Diretos](${SITE_BASE}/diretorio/index.html): ${ssg?.totalPaginasSsg || 0} páginas estáticas dedicadas (8 estudos de Economia, 27 UFs, principais municípios, proposições/votações do Congresso, Top 60 parlamentares e 8 Mitos de Meio Ambiente)`,
+    `- [Economia Brasileira & Simulador v6.2 (1989–2036)](${SITE_BASE}/economia/index.html): 8 estudos (incl. Equipe Trabuco 2027 e Banco Central), Teste de Perfil, Lente Econômica, Big Numbers e gráficos editoriais`,
     `- [Radar Consultivo de Emendas & Transparência](${SITE_BASE}/emendas/index.html): Consulta por cidade, UF, parlamentar, partido e minutas LAI`,
     `- [Dia Legislativo Federal — Congresso Hoje](${SITE_BASE}/congresso/index.html): Pauta do plenário, votações nominais e cruzamento Votos × Emendas`,
     ...(contrato.pilares_extras || []).map(
@@ -566,6 +568,15 @@ export function gerarPacoteSeoGeo({ distDir, contrato, geradoEm }) {
     '## Artigos Cidadãos Recentes (HTML estático indexável)',
     ...artigos.map((a) => `- [${a.titulo} (${fmtDataBr(a.data)})](${SITE_BASE}/artigos/${encodeURIComponent(a.id)}.html): ${a.subtitulo}`),
     '',
+    ...(ssg?.paginas?.length
+      ? [
+          '## Páginas Estáticas Diretas em Destaque (SSG — 4 Pilares)',
+          ...ssg.paginas
+            .filter((p) => p.pilar === 'economia' || p.pilar === 'meio_ambiente')
+            .map((p) => `- [${p.titulo}](${p.urlAbs}): ${p.subtitulo}`),
+          '',
+        ]
+      : []),
     '## API Aberta, MCP Server & Base Completa para IA',
     `- [Base Completa em Texto para LLMs (llms-full.txt)](${SITE_BASE}/llms-full.txt)`,
     `- [Feed RSS 2.0](${SITE_BASE}/feed.xml)`,
