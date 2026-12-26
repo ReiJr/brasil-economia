@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b4f3a" />
+  <meta name="description" content="Entenda o El Niño de forma simples com vídeo explicativo narrado: o que é, como muda chuvas e calor em cada região do Brasil (INPE, INMET e CEMADEN) e o que cobrar do poder público." />
+  <title>El Niño em Português Claro (com Vídeo) — Meio Ambiente · MBC</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="../mbc-shell.css" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+</head>
+<body class="mode-cidadao">
+  <header class="hero">
+    <div class="container">
+      <div class="hero-top">
+        <div>
+          <div class="hero-eyebrow">
+            <span class="hero-dot" aria-hidden="true"></span>
+            <span>Pilar 4 · Especial com Vídeo · INPE / INMET / CEMADEN</span>
+          </div>
+          <h1>El Niño em português claro: o que é e o que cobrar</h1>
+          <p class="hero-lead" id="elnino-subtitulo">
+            Entenda em 2 minutos por que o aquecimento do Oceano Pacífico muda chuvas e calor no Brasil — e por que o poder público não pode usar o El Niño como desculpa para falta de prevenção.
+          </p>
+        </div>
+
+        <div class="mode-switch" role="group" aria-label="Modo de leitura">
+          <button type="button" class="mode-btn active" data-mode="cidadao" aria-pressed="true">Modo Cidadão</button>
+          <button type="button" class="mode-btn" data-mode="auditoria" aria-pressed="false">Modo Auditoria</button>
+        </div>
+      </div>
+
+      <div class="kpi-strip">
+        <div class="kpi-box">
+          <strong>+1,5°C a +2,5°C</strong>
+          <span>Aquecimento no Oceano Pacífico Equatorial que dispara o El Niño</span>
+        </div>
+        <div class="kpi-box">
+          <strong>3 a 6 meses</strong>
+          <span>Antecedência com que satélites (INPE/INMET) avisam o poder público</span>
+        </div>
+        <div class="kpi-box">
+          <strong>3 frentes no Brasil</strong>
+          <span>Seca no N/NE · Ondas de calor no SE/CO · Chuvas extremas no Sul</span>
+        </div>
+      </div>
+
+      <div class="subnav-pills">
+        <a class="subnav-pill" href="index.html">← Voltar a Mitos &amp; Verdades</a>
+        <a class="subnav-pill active" href="el-nino.html">El Niño (com Vídeo)</a>
+        <a class="subnav-pill" href="plantio-sp.html">Plano de Plantio · São Paulo</a>
+        <a class="subnav-pill" href="boletim-plantio-sp.html">Boletim: Como Cobrar Plantio</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="protocol-banner">
+    <div class="container">
+      <strong>Fontes Oficiais Verificadas:</strong> INPE/CPTEC, INMET, CEMADEN e ANA — linguagem simples, sem partidarismo e links primários. <span class="auditoria-only" id="elnino-audit-meta"></span>
+    </div>
+  </div>
+
+  <main class="main-content" id="conteudo-principal">
+    <div class="container">
+      <nav class="quick-toc" aria-label="Atalhos desta página">
+        <span class="quick-toc-lbl">Ir direto para:</span>
+        <a href="#sec-video-elnino">Vídeo narrado</a>
+        <a href="#sec-resumo-elnino">Resumo em 30s</a>
+        <a href="#sec-fases-elnino">El Niño × La Niña</a>
+        <a href="#sec-regioes-elnino">Impacto por região</a>
+        <a href="#sec-cobrar-elnino">O que cobrar</a>
+      </nav>
+
+      <!-- VÍDEO EXPLICATIVO -->
+      <section id="sec-video-elnino" class="card" aria-label="Vídeo explicativo sobre o El Niño" style="margin-bottom:22px">
+        <div id="player-el-nino"></div>
+      </section>
+
+      <!-- RESUMO EM 3 PONTOS -->
+      <section id="sec-resumo-elnino" class="card" style="margin-bottom:22px">
+        <h2>Resumo em 30 segundos (sem termos complicados)</h2>
+        <div id="elnino-resumo-3" class="cards-grid-3" style="margin-top:14px"></div>
+      </section>
+
+      <!-- EL NIÑO vs NEUTRO vs LA NIÑA -->
+      <section id="sec-fases-elnino" class="card" style="margin-bottom:22px">
+        <h2>El Niño, Fase Neutra ou La Niña: qual é a diferença?</h2>
+        <p class="card-sub">Os três nomes descrevem a temperatura da superfície do Oceano Pacífico na linha do Equador — que funciona como um grande "termostato" das chuvas no Brasil.</p>
+        <div id="elnino-fases" class="cards-grid-3" style="margin-top:14px"></div>
+      </section>
+
+      <!-- IMPACTOS POR REGIÃO DO BRASIL -->
+      <section id="sec-regioes-elnino" class="card" style="margin-bottom:22px">
+        <h2>O que o El Niño faz em cada região do Brasil</h2>
+        <p class="card-sub">Síntese oficial do monitoramento conjunto INPE, INMET e CEMADEN.</p>
+        <div id="elnino-regioes" class="cards-grid-2" style="margin-top:14px"></div>
+      </section>
+
+      <!-- MITO VS VERDADE DO EL NIÑO -->
+      <section class="mito-card veredito-MITO" style="margin-bottom:22px">
+        <div class="mito-head">
+          <span class="pill pill-mito">Mito Comum</span>
+          <span class="pill">Fenômeno Natural × Dever do Estado</span>
+        </div>
+        <h2 class="mito-quote" id="elnino-mito"></h2>
+        <p class="mito-verdade" id="elnino-verdade"></p>
+        <details class="mito-details" style="margin-top:12px">
+          <summary><span>Ver contraponto equilibrado (o que a ciência pondera)</span><span class="details-hint">Expandir ▾</span></summary>
+          <div class="mito-details-body">
+            <p id="elnino-contraponto" style="margin:0"></p>
+          </div>
+        </details>
+      </section>
+
+      <!-- COMO COBRAR ADAPTAÇÃO -->
+      <section id="sec-cobrar-elnino" class="card" style="margin-bottom:22px">
+        <h2>O que cobrar antes da próxima onda de calor ou tempestade</h2>
+        <p class="card-sub">O El Niño é previsível com meses de antecedência. Veja o que exigir de cada nível de governo — e confira como o plantio de árvores protege a cidade contra calor e enchentes.</p>
+        <div id="elnino-cobrar" class="cards-grid-3" style="margin-top:14px"></div>
+        <div class="lai-actions" style="margin-top:18px">
+          <a class="btn btn-primary" href="plantio-sp.html">Ver Plano de Plantio (São Paulo) →</a>
+          <a class="btn btn-secondary" href="boletim-plantio-sp.html">Abrir Boletim: Como Cobrar Plantio (com Vídeo)</a>
+          <a class="btn btn-secondary" href="index.html?tab=tab-cobrar">Ver todas as Minutas LAI Ambientais</a>
+        </div>
+      </section>
+
+      <div class="auditoria-only audit-meta-box" id="elnino-sha-box"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Movimento Brasil Conhece (MBC) — Especial El Niño</strong>
+        <p>Dados oficiais INPE · INMET · CEMADEN · ANA · Código MIT · Conteúdo CC BY 4.0 · Zero CDNs externos.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Meio Ambiente</a>
+        <a href="plantio-sp.html">Plano de Plantio SP</a>
+        <a href="boletim-plantio-sp.html">Boletim Como Cobrar</a>
+        <a href="../index.html">Portal MBC</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="dados_meio_ambiente.js"></script>
+  <script src="video-player.js"></script>
+  <script>
+    (function () {
+      const DATA = window.MEIO_AMBIENTE_MBC_DATA;
+      const d = DATA && DATA.el_nino;
+      if (!d) return;
+
+      const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+      document.getElementById('elnino-subtitulo').textContent = d.subtitulo;
+      document.getElementById('elnino-audit-meta').textContent =
+        `Proveniência: ${d.proveniencia.fonte_sistema} · SHA-256 ${d.proveniencia.raw_sha256.slice(0, 14)}…`;
+
+      window.montarPlayerExplicativoMbc('player-el-nino', d.video);
+
+      document.getElementById('elnino-resumo-3').innerHTML = (d.resumo_3_pontos || [])
+        .map((txt, i) => `<article class="vetor-box contraponto"><h4>Ponto ${i + 1}</h4><p>${esc(txt)}</p></article>`)
+        .join('');
+
+      document.getElementById('elnino-fases').innerHTML = (d.comparativo_fases || [])
+        .map((f) => {
+          const cls = f.badge === 'quente' ? 'pill-mito' : f.badge === 'frio' ? 'pill-blue' : 'pill-verdade';
+          return `
+            <article class="vetor-box">
+              <span class="pill ${cls}" style="margin-bottom:8px">${esc(f.fase)}</span>
+              <h4>${esc(f.oceano)}</h4>
+              <p>${esc(f.efeito_brasil)}</p>
+            </article>`;
+        })
+        .join('');
+
+      document.getElementById('elnino-regioes').innerHTML = (d.impactos_regionais || [])
+        .map(
+          (r) => `
+          <article class="vetor-box estado">
+            <h4>${esc(r.regiao)}</h4>
+            <p style="margin-bottom:6px"><strong>${esc(r.efeito_principal)}</strong></p>
+            <p>${esc(r.consequencias_praticas)}</p>
+          </article>`
+        )
+        .join('');
+
+      document.getElementById('elnino-mito').textContent = d.mito_vs_verdade.mito;
+      document.getElementById('elnino-verdade').innerHTML = `<strong>Verdade com dados oficiais:</strong> ${esc(d.mito_vs_verdade.verdade)}`;
+      document.getElementById('elnino-contraponto').textContent = d.mito_vs_verdade.contraponto_equilibrado;
+
+      document.getElementById('elnino-cobrar').innerHTML = (d.como_cobrar_adaptacao || [])
+        .map((c) => `<article class="cobrar-box"><h4>${esc(c.nivel)}</h4><p style="margin:0;font-size:0.9rem">${esc(c.acao)}</p></article>`)
+        .join('');
+
+      document.getElementById('elnino-sha-box').innerHTML =
+        `<strong>Auditoria Agente 2:</strong> Fonte oficial <a href="${esc(d.proveniencia.fonte_url)}" target="_blank" rel="noopener noreferrer">${esc(d.proveniencia.fonte_sistema)}</a> · Coletado em ${esc(d.proveniencia.coletado_em)} · SHA-256: ${esc(d.proveniencia.raw_sha256)}`;
+
+      document.querySelectorAll('.mode-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const modo = btn.dataset.mode;
+          document.body.classList.toggle('mode-cidadao', modo === 'cidadao');
+          document.body.classList.toggle('mode-auditoria', modo === 'auditoria');
+          document.querySelectorAll('.mode-btn').forEach((b) => {
+            const ativo = b.dataset.mode === modo;
+            b.classList.toggle('active', ativo);
+            b.setAttribute('aria-pressed', String(ativo));
+          });
+        });
+      });
+    })();
+  </script>
+  <script src="../mbc-nav-manifest.js"></script>
+  <script src="../mbc-shell.js" data-mbc-module="meio_ambiente" data-mbc-root="../"></script>
+</body>
+</html>

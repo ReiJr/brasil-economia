@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b4f3a" />
+  <meta name="description" content="Boletim Cidadão MBC com vídeo explicativo: passo a passo para cobrar planos de plantio de árvores na Cidade de São Paulo, no Estado (SEMIL) e no Governo Federal (PLANAVEG) com 3 minutas LAI prontas." />
+  <title>Boletim: Como Cobrar Plano de Plantio (SP · Estado · União) — MBC</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="mode-cidadao">
+  <header class="hero">
+    <div class="container">
+      <div class="hero-top">
+        <div>
+          <div class="hero-eyebrow">
+            <span class="hero-dot" aria-hidden="true"></span>
+            <span id="bol-numero">Boletim Ambiental #01 · São Paulo · Com Vídeo</span>
+          </div>
+          <h1>Como cobrar um plano de plantio: Cidade, Estado e União</h1>
+          <p class="hero-lead" id="bol-subtitulo">
+            Guia prático de bolso com vídeo narrado, mapa de responsabilidades e 3 minutas prontas de Lei de Acesso à Informação (LAI) para cobrar Prefeitura de SP, Governo do Estado e Governo Federal.
+          </p>
+        </div>
+
+        <div class="mode-switch" role="group" aria-label="Modo de leitura">
+          <button type="button" class="mode-btn active" data-mode="cidadao" aria-pressed="true">Modo Cidadão</button>
+          <button type="button" class="mode-btn" data-mode="auditoria" aria-pressed="false">Modo Auditoria</button>
+        </div>
+      </div>
+
+      <div class="subnav-pills">
+        <a class="subnav-pill" href="index.html">← Mitos &amp; Verdades</a>
+        <a class="subnav-pill" href="el-nino.html">El Niño (com Vídeo)</a>
+        <a class="subnav-pill" href="plantio-sp.html">Leis &amp; Diagnóstico · São Paulo</a>
+        <a class="subnav-pill active" href="boletim-plantio-sp.html">Boletim: Como Cobrar Plantio</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="protocol-banner">
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <span><strong>Boletim Cidadão Verificado:</strong> pronto para compartilhar no grupo do bairro ou da escola.</span>
+      <div class="lai-actions">
+        <button type="button" class="btn btn-primary" id="btn-copiar-wpp">Copiar Boletim p/ WhatsApp</button>
+        <button type="button" class="btn btn-secondary" id="btn-imprimir-boletim">Imprimir / Salvar PDF</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="main-content" id="conteudo-principal">
+    <div class="container">
+      <div id="bol-live" class="sr-only" role="status" aria-live="polite"></div>
+
+      <nav class="quick-toc" aria-label="Atalhos deste boletim">
+        <span class="quick-toc-lbl">Ir direto para:</span>
+        <a href="#sec-video-bol">Vídeo narrado</a>
+        <a href="#sec-passos-bol">5 passos práticos</a>
+        <a href="#sec-matriz-bol">Cidade × Estado × União</a>
+        <a href="#sec-minutas-bol">3 Minutas LAI prontas</a>
+      </nav>
+
+      <!-- VÍDEO-BOLETIM EXPLICATIVO -->
+      <section id="sec-video-bol" class="card" aria-label="Vídeo explicativo de como cobrar plano de plantio" style="margin-bottom:22px">
+        <div id="player-boletim-sp"></div>
+      </section>
+
+      <!-- ROTEIRO EM 5 PASSOS -->
+      <section id="sec-passos-bol" class="card" style="margin-bottom:22px">
+        <h2>Passo a passo em 5 minutos (Cidade de São Paulo)</h2>
+        <p class="card-sub">Qualquer morador pode executar este roteiro gratuitamente, sem advogado e com força de lei.</p>
+        <div id="bol-passos" class="cards-stack" style="margin-top:14px"></div>
+      </section>
+
+      <!-- QUEM COBRAR EM CADA ESFERA -->
+      <section id="sec-matriz-bol" class="card" style="margin-bottom:22px">
+        <h2>Quem cobrar em cada nível? (Cidade × Estado × Governo Federal)</h2>
+        <p class="card-sub">Evite cair no “jogo de empurra”: saiba exatamente o que cabe à Prefeitura, ao Estado e à União.</p>
+        <div id="bol-matriz" class="cards-grid-3" style="margin-top:14px"></div>
+      </section>
+
+      <!-- 3 MINUTAS LAI PRONTAS -->
+      <section id="sec-minutas-bol" class="card" style="margin-bottom:22px">
+        <h2>3 Minutas Prontas de Pedido LAI (Copie em 1 Clique)</h2>
+        <p class="card-sub">
+          Revise o texto, preencha o nome do seu bairro ou distrito se quiser e protocole gratuitamente no canal oficial (Lei nº 12.527/2011).
+          <span class="auditoria-only"> · Status técnico: <code>rascunho_pendente_revisao</code> (revisão humana obrigatória).</span>
+        </p>
+        <div id="bol-minutas" class="cards-stack" style="margin-top:14px"></div>
+      </section>
+
+      <!-- NOTA DE NÃO-ACUSAÇÃO + AUDITORIA -->
+      <section class="vetor-box contraponto" style="margin-bottom:18px">
+        <h4>Nota de Transparência e Não-Acusação (Protocolo Ambiental MBC)</h4>
+        <p id="bol-nota"></p>
+      </section>
+
+      <div class="auditoria-only audit-meta-box" id="bol-sha-box"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Movimento Brasil Conhece (MBC) — Boletim Ambiental #01</strong>
+        <p>Art. 225 CF/88 · Lei nº 12.527/2011 (LAI) · Lei SP nº 17.794/2022 · Decreto nº 61.859/2022 · Zero CDNs.</p>
+      </div>
+      <div class="footer-links">
+        <a href="plantio-sp.html">Leis &amp; Diagnóstico SP</a>
+        <a href="el-nino.html">El Niño (Vídeo)</a>
+        <a href="index.html">Meio Ambiente</a>
+        <a href="../boletins/index.html">Todos os Boletins MBC</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="dados_meio_ambiente.js"></script>
+  <script src="video-player.js"></script>
+  <script>
+    (function () {
+      const DATA = window.MEIO_AMBIENTE_MBC_DATA;
+      const b = DATA && DATA.boletim_plantio_sp;
+      if (!b) return;
+
+      const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+      const anunciar = (msg) => {
+        const el = document.getElementById('bol-live');
+        if (el) el.textContent = msg;
+      };
+
+      document.getElementById('bol-numero').textContent = `${b.numero} · Com Vídeo Explicativo`;
+      document.getElementById('bol-subtitulo').textContent = b.subtitulo;
+      document.getElementById('bol-nota').textContent = b.nota_nao_acusacao;
+
+      window.montarPlayerExplicativoMbc('player-boletim-sp', b.video);
+
+      document.getElementById('bol-passos').innerHTML = (b.passos_praticos_sp || [])
+        .map(
+          (p) => `
+          <article class="step-card">
+            <div class="step-num" aria-hidden="true">${esc(p.passo)}</div>
+            <div style="flex:1">
+              <h3 class="card-title" style="margin-bottom:4px">${esc(p.titulo)}</h3>
+              <p class="card-sub" style="margin-bottom:10px">${esc(p.detalhe)}</p>
+              <a class="btn btn-secondary" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${esc(p.url_label)} ↗</a>
+            </div>
+          </article>`
+        )
+        .join('');
+
+      document.getElementById('bol-matriz').innerHTML = (b.matriz_esferas || [])
+        .map(
+          (m) => `
+          <article class="vetor-box estado">
+            <h4>${esc(m.esfera)}</h4>
+            <p style="margin-bottom:8px">${esc(m.o_que_responde)}</p>
+            <p style="font-size:0.83rem;margin-bottom:4px"><strong>Órgãos:</strong> ${esc(m.orgaos)}</p>
+            <p style="font-size:0.83rem"><strong>Canais:</strong> ${esc(m.canais)}</p>
+          </article>`
+        )
+        .join('');
+
+      document.getElementById('bol-minutas').innerHTML = (b.minutas_lai || [])
+        .map(
+          (m) => `
+          <article class="lai-card">
+            <div class="mito-head">
+              <span class="pill pill-verdade">${esc(m.orgao_destino)}</span>
+              <span class="pill">Canal: ${esc(m.canal)}</span>
+              <span class="pill auditoria-only">Status: ${esc(m.status)}</span>
+            </div>
+            <h3 class="card-title">${esc(m.assunto)}</h3>
+            <p style="margin:0 0 10px;font-size:0.84rem;color:var(--muted)"><strong>Base legal:</strong> ${esc(m.base_legal)}</p>
+            <div class="lai-actions" style="margin-bottom:10px">
+              <button type="button" class="btn btn-primary btn-copiar" data-target="pre-${esc(m.id)}">Copiar minuta LAI</button>
+              <a class="btn btn-secondary" href="${esc(m.url_canal)}" target="_blank" rel="noopener noreferrer">Abrir ${esc(m.canal)} ↗</a>
+            </div>
+            <details class="lai-details">
+              <summary><span>Ler texto completo da minuta antes de enviar</span><span class="details-hint">Abrir minuta ▾</span></summary>
+              <pre class="lai-pre" id="pre-${esc(m.id)}">${esc(m.minuta_texto)}</pre>
+            </details>
+          </article>`
+        )
+        .join('');
+
+      document.querySelectorAll('.btn-copiar').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          const pre = document.getElementById(btn.dataset.target);
+          if (!pre) return;
+          try {
+            await navigator.clipboard.writeText(pre.textContent);
+            const old = btn.textContent;
+            btn.textContent = 'Minuta copiada!';
+            anunciar('Minuta LAI copiada.');
+            setTimeout(() => { btn.textContent = old; }, 2200);
+          } catch {
+            anunciar('Selecione e copie o texto da minuta.');
+          }
+        });
+      });
+
+      const btnWpp = document.getElementById('btn-copiar-wpp');
+      btnWpp.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(b.resumo_whatsapp);
+          btnWpp.textContent = 'Resumo copiado p/ WhatsApp!';
+          anunciar('Resumo do boletim copiado para WhatsApp.');
+          setTimeout(() => { btnWpp.textContent = 'Copiar Boletim p/ WhatsApp'; }, 2400);
+        } catch {
+          anunciar('Não foi possível copiar automaticamente.');
+        }
+      });
+
+      document.getElementById('btn-imprimir-boletim').addEventListener('click', () => window.print());
+
+      document.getElementById('bol-sha-box').innerHTML =
+        `<strong>Auditoria Agente 2:</strong> Fonte oficial <a href="${esc(b.proveniencia.fonte_url)}" target="_blank" rel="noopener noreferrer">${esc(b.proveniencia.fonte_sistema)}</a> · Coletado em ${esc(b.proveniencia.coletado_em)} · SHA-256: ${esc(b.proveniencia.raw_sha256)}`;
+
+      document.querySelectorAll('.mode-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const modo = btn.dataset.mode;
+          document.body.classList.toggle('mode-cidadao', modo === 'cidadao');
+          document.body.classList.toggle('mode-auditoria', modo === 'auditoria');
+          document.querySelectorAll('.mode-btn').forEach((b) => {
+            const ativo = b.dataset.mode === modo;
+            b.classList.toggle('active', ativo);
+            b.setAttribute('aria-pressed', String(ativo));
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

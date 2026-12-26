@@ -770,6 +770,40 @@ function construirContratoApi({ sim, radar, cong, meioAmb, boletins, artigos, ge
     });
   }
 
+  if (meioAmb?.el_nino) {
+    searchItems.push({
+      id: 'amb:el_nino',
+      tipo: 'especial_ambiente',
+      pilar: 'meio_ambiente',
+      titulo: 'El Niño em Português Claro (com Vídeo Explicativo)',
+      subtitulo: meioAmb.el_nino.subtitulo,
+      url: 'meio_ambiente/el-nino.html',
+      keywords: normalizarTexto('el nino la nina clima inpe inmet cemaden seca norte nordeste chuvas sul ondas de calor video explicativo'),
+    });
+  }
+  if (meioAmb?.plantio_sp) {
+    searchItems.push({
+      id: 'amb:plantio_sp',
+      tipo: 'especial_ambiente',
+      pilar: 'meio_ambiente',
+      titulo: 'Plano de Plantio · MVP São Paulo (Leis, PMAU, PlanClima & Vídeo)',
+      subtitulo: meioAmb.plantio_sp.subtitulo,
+      url: 'meio_ambiente/plantio-sp.html',
+      keywords: normalizarTexto('plano de plantio arborizacao urbana sao paulo pmau lei 17794 decreto 61859 planclima svma geosampa tcm sp refloresta sp planaveg arvores ilhas de calor'),
+    });
+  }
+  if (meioAmb?.boletim_plantio_sp) {
+    searchItems.push({
+      id: 'amb:boletim_plantio_sp',
+      tipo: 'boletim_ambiente',
+      pilar: 'meio_ambiente',
+      titulo: 'Boletim: Como Cobrar Plano de Plantio (São Paulo · Estado · União)',
+      subtitulo: meioAmb.boletim_plantio_sp.subtitulo,
+      url: 'meio_ambiente/boletim-plantio-sp.html',
+      keywords: normalizarTexto('boletim como cobrar plano de plantio sao paulo sp156 esic cades tcm semil sic sp falabr lai arvores video'),
+    });
+  }
+
   if (cong) {
     const propComVotacaoSet = new Set(
       (cong.data.votacoes || []).map((v) => v.proposicao?.identificacao).filter(Boolean)
@@ -1100,7 +1134,7 @@ export function buildPortalMbc() {
   fs.writeFileSync(path.join(PATHS.distDir, 'mbc-nav-manifest.js'), navManifestJs, 'utf8');
 
   // 4. Copiar módulos intactos para dist/mbc/economia e dist/mbc/emendas
-  const extensoesWeb = new Set(['.html', '.css', '.js', '.json', '.svg', '.png', '.jpg', '.webp', '.srt', '.mp4', '.nojekyll']);
+  const extensoesWeb = new Set(['.html', '.css', '.js', '.json', '.svg', '.png', '.jpg', '.webp', '.srt', '.mp3', '.mp4', '.nojekyll']);
   const filtroModulo = (name, _src, isDir) => {
     if (isDir) return name !== 'node_modules' && name !== '__pycache__';
     if (name.startsWith('validar_') || name.startsWith('gerar_')) return false;
@@ -1124,12 +1158,18 @@ export function buildPortalMbc() {
     injetarShellMbc(path.join(congDist, 'index.html'), 'congresso');
   }
 
-  // 5a. Copiar e integrar automaticamente quaisquer pilares plug-and-play descobertos (ex.: saidas/stf_web)
+  // 5a. Copiar e integrar automaticamente quaisquer pilares plug-and-play descobertos (ex.: saidas/meio_ambiente_web)
   for (const px of pilaresExtras) {
     const pxDist = path.join(PATHS.distDir, px.id);
     fs.rmSync(pxDist, { recursive: true, force: true });
     copiarDiretorio(px.caminho_origem, pxDist, filtroModulo);
-    injetarShellMbc(path.join(pxDist, 'index.html'), px.id);
+    const htmlRaiz = fs
+      .readdirSync(pxDist, { withFileTypes: true })
+      .filter((e) => e.isFile() && e.name.endsWith('.html'))
+      .map((e) => path.join(pxDist, e.name));
+    for (const hPath of htmlRaiz) {
+      injetarShellMbc(hPath, px.id);
+    }
   }
 
   // 5b. Copiar cards editoriais (carrosséis 1080x1350 JPEG) para dist/mbc/artigos/cards/

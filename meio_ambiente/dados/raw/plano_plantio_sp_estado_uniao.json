@@ -1,0 +1,33 @@
+{
+  "metadados": {
+    "fonte_id": "SP_SVMA_SEMIL_PLANAVEG",
+    "fonte_sistema": "SVMA_SP_SEMIL_PLANAVEG",
+    "orgao_publicador": "Prefeitura de São Paulo (SVMA/GeoSampa) · TCM-SP · SEMIL-SP · MMA (PLANAVEG)",
+    "titulo_base": "Arcabouço Legal, Cobertura Vegetal e Metas de Plantio — MVP Cidade de São Paulo, Estado de SP e União",
+    "periodo_referencia": "2020–2028 (Leis e Planos Vigentes)",
+    "fonte_url": "https://www.prefeitura.sp.gov.br/cidade/secretarias/meio_ambiente/arborizacao_urbana/",
+    "coletado_em": "2026-12-26T19:42:22.734Z",
+    "modo_coleta": "snapshot_oficial_auditado"
+  },
+  "dados": {
+    "sp_cobertura_vegetal_total_pct": 48.18,
+    "sp_cobertura_vegetal_total_km2": 735.99,
+    "sp_zona_rural_territorio_pct": 31.78,
+    "sp_zona_rural_cobertura_pct": 79.37,
+    "sp_zona_urbana_territorio_pct": 68.22,
+    "sp_zona_urbana_cobertura_pct": 33.65,
+    "planaveg_meta_brasil_2030_mi_ha": 12,
+    "planaveg_apps_rl_privadas_mi_ha": 9,
+    "planaveg_areas_publicas_mi_ha": 2,
+    "planaveg_saf_pastagens_mi_ha": 1,
+    "fontes_oficiais_urls": {
+      "geosampa": "https://geosampa.prefeitura.sp.gov.br/",
+      "sp156": "https://sp156.prefeitura.sp.gov.br/",
+      "esic_sp": "https://esic.prefeitura.sp.gov.br/",
+      "tcm_sp": "https://portal.tcm.sp.gov.br/",
+      "semil_refloresta": "https://semil.sp.gov.br/",
+      "planaveg_mma": "https://www.gov.br/mma/pt-br"
+    },
+    "coletado_em": "2026-12-26T19:42:22.734Z"
+  }
+}

@@ -471,12 +471,22 @@ export function gerarPacoteSeoGeo({ distDir, contrato, geradoEm, ssg = null }) {
     { url: `${SITE_BASE}/economia/index.html`, lastmod: dataHoje, changefreq: 'weekly', priority: '0.9' },
     { url: `${SITE_BASE}/emendas/index.html`, lastmod: dataHoje, changefreq: 'daily', priority: '0.9' },
     { url: `${SITE_BASE}/congresso/index.html`, lastmod: dataHoje, changefreq: 'daily', priority: '0.9' },
-    ...(contrato.pilares_extras || []).map((px) => ({
-      url: `${SITE_BASE}/${px.url}`,
-      lastmod: dataHoje,
-      changefreq: 'daily',
-      priority: '0.9',
-    })),
+    ...(contrato.pilares_extras || []).flatMap((px) => {
+      const pxDir = path.join(distDir, px.id);
+      const htmls = fs.existsSync(pxDir)
+        ? fs
+            .readdirSync(pxDir, { withFileTypes: true })
+            .filter((e) => e.isFile() && e.name.endsWith('.html'))
+            .map((e) => `${px.id}/${e.name}`)
+            .sort()
+        : [px.url];
+      return htmls.map((rel) => ({
+        url: `${SITE_BASE}/${rel}`,
+        lastmod: dataHoje,
+        changefreq: 'daily',
+        priority: rel.endsWith('/index.html') ? '0.9' : '0.85',
+      }));
+    }),
     { url: `${SITE_BASE}/artigos/index.html`, lastmod: dataHoje, changefreq: 'daily', priority: '0.9' },
     { url: `${SITE_BASE}/boletins/index.html`, lastmod: dataHoje, changefreq: 'daily', priority: '0.8' },
     { url: `${SITE_BASE}/quem-somos/index.html`, lastmod: dataHoje, changefreq: 'weekly', priority: '0.9' },

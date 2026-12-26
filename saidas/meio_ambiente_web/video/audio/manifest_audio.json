@@ -1,0 +1,324 @@
+{
+  "_meta": {
+    "voz": "pt-BR-ThalitaMultilingualNeural",
+    "formato": "audio/mpeg",
+    "gerador": "meio_ambiente/videos/gerar_audios_neurais.py"
+  },
+  "videos": {
+    "el_nino_mbc": {
+      "duracao_total_seg": 84.3,
+      "cenas": [
+        {
+          "id": "cena-1",
+          "audio_rel": "video/audio/el_nino_mbc/cena_01.mp3",
+          "duracao_seg": 17.86,
+          "bytes": 92736,
+          "cues": [
+            {
+              "ini": 0.0,
+              "fim": 5.88,
+              "texto": "Você já ouviu falar que o calor extremo ou a chuva fora de hora são culpa do El Niño?"
+            },
+            {
+              "ini": 5.88,
+              "fim": 17.86,
+              "texto": "Em linguagem simples, o El Niño acontece quando as águas do Oceano Pacífico, perto da linha do Equador, ficam mais quentes que o normal e mudam os ventos do planeta inteiro."
+            }
+          ]
+        },
+        {
+          "id": "cena-2",
+          "audio_rel": "video/audio/el_nino_mbc/cena_02.mp3",
+          "duracao_seg": 17.79,
+          "bytes": 96768,
+          "cues": [
+            {
+              "ini": 0.0,
+              "fim": 5.95,
+              "texto": "No Brasil, segundo o INPE, o INMET e o CEMADEN, o El Niño não age igual em todo lugar."
+            },
+            {
+              "ini": 5.95,
+              "fim": 17.79,
+              "texto": "Ele traz seca severa e risco de queimadas no Norte e no Nordeste, excesso de chuvas e enchentes no Sul, e ondas de calor cada vez mais fortes no Sudeste e no Centro-Oeste."
+            }
+          ]
+        },
+        {
+          "id": "cena-3",
+          "audio_rel": "video/audio/el_nino_mbc/cena_03.mp3",
+          "duracao_seg": 17.38,
+          "bytes": 90288,
+          "cues": [
+            {
+              "ini": 0.0,
+              "fim": 3.96,
+              "texto": "O El Niño sempre existiu e volta a cada dois a sete anos."
+            },
+            {
+              "ini": 3.96,
+              "fim": 13.07,
+              "texto": "A diferença hoje é que ele acontece em cima de um planeta já aquecido pelas emissões de gases de efeito estufa e pelo desmatamento."
+            },
+            {
+              "ini": 13.07,
+              "fim": 17.38,
+              "texto": "É como somar um dia quente em cima de uma febre que já existe."
+            }
+          ]
+        },
+        {
+          "id": "cena-4",
+          "audio_rel": "video/audio/el_nino_mbc/cena_04.mp3",
+          "duracao_seg": 15.59,
+          "bytes": 85536,
+          "cues": [
+            {
+              "ini": 0.0,
+              "fim": 7.62,
+              "texto": "Nenhum prefeito controla o Oceano Pacífico, mas o El Niño é avisado com meses de antecedência pelos satélites."
+            },
+            {
+              "ini": 7.62,
+              "fim": 15.59,
+              "texto": "Quando faltam árvores nas periferias, drenagem urbana e planos de Defesa Civil, o prejuízo vira tragédia anunciada."
+            }
+          ]
+        },
+        {
+          "id": "cena-5",
+          "audio_rel": "video/audio/el_nino_mbc/cena_05.mp3",
+          "duracao_seg": 15.72,
+          "bytes": 87840,
+          "cues": [
+            {
+              "ini": 0.0,
+              "fim": 10.25,
+              "texto": "Conhecer o El Niño serve para sair do susto e ir para a cobrança: exija planos de adaptação, alertas antecipados e plantio de árvores na sua cidade."
+            },
+            {
+              "ini": 10.25,
+              "fim": 15.72,
+              "texto": "Acesse o guia de plantio e as minutas prontas aqui no Movimento Brasil Conhece."
+            }
+          ]
+        }
+      ]
+    },
+    "plantio_sp_mbc": {
+      "duracao_total_seg": 95.2,
+      "cenas": [
+        {
+          "id": "sp-1",
+          "audio_rel": "video/audio/plantio_sp_mbc/cena_01.mp3",
+          "duracao_seg": 19.86,
+          "bytes": 100800,
+          "cues": [
+            {
+              "ini": 0.0,
+              "fim": 14.46,
+              "texto": "Você sabia que São Paulo aparece com quase quarenta e oito por cento de área verde no mapa oficial, mas na zona urbana onde a maioria das pessoas vive esse índice cai para trinta e três vírgula seis por cento?"
+            },
+            {
+              "ini": 14.46,
+              "fim": 19.86,
+              "texto": "Nas periferias, a falta de árvores transforma ruas inteiras em ilhas de calor."
+            }
+          ]
+        },
+        {
+          "id": "sp-2",
+          "audio_rel": "video/audio/plantio_sp_mbc/cena_02.mp3",
+          "duracao_seg": 22.69,
+          "bytes": 115776,
+          "cues": [
+            {
+              "ini": 0.0,
+              "fim": 4.29,
+              "texto": "A boa notícia é que você não precisa inventar uma lei do zero."
+            },
+            {
+              "ini": 4.29,
+              "fim": 22.69,
+              "texto": "São Paulo já tem o Plano Municipal de Arborização Urbana, a Lei dezessete mil setecentos e noventa e quatro de dois mil e vinte e dois, o Decreto sessenta e um mil oitocentos e cinquenta e nove e o PlanClima, que obrigam priorizar árvores nas áreas mais vulneráveis."
+            }
+          ]
+        },
+        {
+          "id": "sp-3",
+          "audio_rel": "video/audio/plantio_sp_mbc/cena_03.mp3",
+          "duracao_seg": 18.48,
+          "bytes": 104688,
+          "cues": [
+            {
+              "ini": 0.0,
+              "fim": 2.01,
+              "texto": "Então o que falta na prática?"
+            },
+            {
+              "ini": 2.01,
+              "fim": 12.01,
+              "texto": "Falta publicar mês a mês, por subprefeitura, quantas árvores foram plantadas, quantas foram cortadas e quantas sobreviveram depois de dois anos."
+            },
+            {
+              "ini": 12.01,
+              "fim": 18.48,
+              "texto": "E falta sair do plantio só sob demanda no SP156 para atacar direto os bairros com mais calor."
+            }
+          ]
+        },
+        {
+          "id": "sp-4",
+          "audio_rel": "video/audio/plantio_sp_mbc/cena_04.mp3",
+          "duracao_seg": 19.86,
+          "bytes": 114048,
+          "cues": [
+            {
+              "ini": 0.0,
+              "fim": 8.19,
+              "texto": "Para cobrar certo, divida em três níveis: a Prefeitura de São Paulo cuida das calçadas, praças, parques locais e TCAs."
+            },
+            {
+              "ini": 8.19,
+              "fim": 12.29,
+              "texto": "O Estado, pela SEMIL, toca o Refloresta-SP e os mananciais."
+            },
+            {
+              "ini": 12.29,
+              "fim": 19.86,
+              "texto": "E o Governo Federal coordena o PLANAVEG de doze milhões de hectares e o financiamento climático para cidades."
+            }
+          ]
+        },
+        {
+          "id": "sp-5",
+          "audio_rel": "video/audio/plantio_sp_mbc/cena_05.mp3",
+          "duracao_seg": 14.34,
+          "bytes": 77760,
+          "cues": [
+            {
+              "ini": 0.0,
+              "fim": 1.66,
+              "texto": "Quer cobrar agora mesmo?"
+            },
+            {
+              "ini": 1.66,
+              "fim": 14.34,
+              "texto": "Abra o nosso Boletim Como Cobrar o Plano de Plantio aqui no portal, copie as minutas prontas de Lei de Acesso à Informação para São Paulo, Estado e União e compartilhe com seu bairro."
+            }
+          ]
+        }
+      ]
+    },
+    "boletim_cobrar_plantio_sp_mbc": {
+      "duracao_total_seg": 75.3,
+      "cenas": [
+        {
+          "id": "bol-1",
+          "audio_rel": "video/audio/boletim_cobrar_plantio_sp_mbc/cena_01.mp3",
+          "duracao_seg": 12.48,
+          "bytes": 69696,
+          "cues": [
+            {
+              "ini": 0.0,
+              "fim": 3.88,
+              "texto": "Quer cobrar mais árvores no seu bairro com força de lei?"
+            },
+            {
+              "ini": 3.88,
+              "fim": 12.48,
+              "texto": "O primeiro passo em São Paulo leva dois minutos: abra o mapa oficial GeoSampa e confira a cobertura vegetal do seu distrito."
+            }
+          ]
+        },
+        {
+          "id": "bol-2",
+          "audio_rel": "video/audio/boletim_cobrar_plantio_sp_mbc/cena_02.mp3",
+          "duracao_seg": 14.21,
+          "bytes": 86976,
+          "cues": [
+            {
+              "ini": 0.0,
+              "fim": 7.69,
+              "texto": "Segundo passo: abra o pedido de plantio de árvore na calçada ou praça pelo SP156 e anote o número do protocolo."
+            },
+            {
+              "ini": 7.69,
+              "fim": 14.21,
+              "texto": "Sem protocolo, a cobrança fica só na reclamação; com protocolo, o prazo passa a ser auditável."
+            }
+          ]
+        },
+        {
+          "id": "bol-3",
+          "audio_rel": "video/audio/boletim_cobrar_plantio_sp_mbc/cena_03.mp3",
+          "duracao_seg": 17.45,
+          "bytes": 94752,
+          "cues": [
+            {
+              "ini": 0.0,
+              "fim": 7.09,
+              "texto": "Terceiro passo: copie a nossa minuta pronta e envie gratuitamente no e-SIC da Prefeitura de São Paulo."
+            },
+            {
+              "ini": 7.09,
+              "fim": 15.09,
+              "texto": "Pergunte quantas mudas foram plantadas, quantas árvores foram cortadas e quantas sobreviveram na sua subprefeitura."
+            },
+            {
+              "ini": 15.09,
+              "fim": 17.45,
+              "texto": "A lei dá vinte dias para resposta."
+            }
+          ]
+        },
+        {
+          "id": "bol-4",
+          "audio_rel": "video/audio/boletim_cobrar_plantio_sp_mbc/cena_04.mp3",
+          "duracao_seg": 16.0,
+          "bytes": 93024,
+          "cues": [
+            {
+              "ini": 0.0,
+              "fim": 0.91,
+              "texto": "Quarto passo:"
+            },
+            {
+              "ini": 0.91,
+              "fim": 3.84,
+              "texto": "se a resposta não vier ou faltar execução,"
+            },
+            {
+              "ini": 3.84,
+              "fim": 7.26,
+              "texto": "leve o protocolo ao conselho CADES da sua região,"
+            },
+            {
+              "ini": 7.26,
+              "fim": 16.0,
+              "texto": "à Sala do Clima do Tribunal de Contas do Município e acione também o Estado via SIC-SP e o Governo Federal via Fala ponto BR."
+            }
+          ]
+        },
+        {
+          "id": "bol-5",
+          "audio_rel": "video/audio/boletim_cobrar_plantio_sp_mbc/cena_05.mp3",
+          "duracao_seg": 15.17,
+          "bytes": 81792,
+          "cues": [
+            {
+              "ini": 0.0,
+              "fim": 11.43,
+              "texto": "Um pedido isolado já faz diferença, mas dez vizinhos cobrando juntos com base na Lei dezessete mil setecentos e noventa e quatro mudam a prioridade da subprefeitura."
+            },
+            {
+              "ini": 11.43,
+              "fim": 15.17,
+              "texto": "Compartilhe este boletim agora no grupo do seu bairro."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

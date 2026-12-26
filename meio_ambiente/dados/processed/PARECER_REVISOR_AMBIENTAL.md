@@ -1,17 +1,19 @@
 # Parecer Crítico do Agente 2 — Revisor Ambiental (MBC)
 
-- **Gerado em (UTC):** `2026-12-26T05:18:59.840Z`
-- **Veredito:** **APROVADO** (8/8 critérios aprovados)
+- **Gerado em (UTC):** `2026-12-26T19:47:38.177Z`
+- **Veredito:** **APROVADO** (10/10 critérios aprovados)
 - **Erros bloqueantes:** 0
 
 ## 1. Checklist de Auditoria Determinística
 
-- ✅ **[Proveniência SHA-256]** 6/6 arquivos brutos em raw/ íntegros com hash SHA-256 verificado
-- ✅ **[Proveniência Oficial]** 15/15 indicadores oficiais com proveniência completa
-- ✅ **[Proveniência Oficial]** 4/4 lacunas ambientais com proveniência oficial completa
+- ✅ **[Proveniência SHA-256]** 8/8 arquivos brutos em raw/ íntegros com hash SHA-256 verificado
+- ✅ **[Proveniência Oficial]** 18/18 indicadores oficiais com proveniência completa
+- ✅ **[Proveniência Oficial]** 7/7 lacunas ambientais (incluindo SP, Estado e União) com proveniência oficial completa
+- ✅ **[MVP São Paulo & El Niño]** 8/8 marcos legais (SP, Estado e União) e 2 dossiês temáticos (El Niño + Plantio SP) com proveniência SHA-256
 - ✅ **[Fidelidade Numérica]** 4/4 comparativos percentuais somam 100% (±0,5 p.p.) sem NaN/Infinity
-- ✅ **[Human-in-the-Loop (LAI)]** 4/4 minutas LAI ambientais em status rascunho_pendente_revisao
+- ✅ **[Human-in-the-Loop (LAI)]** 7/7 minutas LAI ambientais em status rascunho_pendente_revisao
 - ✅ **[Escala, Simetria & Proveniência]** 8/8 cards Mito vs. Verdade validados contra indicadores SQLite, steelmanning e ações cívicas
+- ✅ **[Conteúdo Multimídia & Acessibilidade]** 3 roteiros de vídeo explicativo (El Niño, Plano de Plantio SP e Boletim Como Cobrar) com >= 5 cenas, legendas e transcrição auditados
 - ✅ **[Regra de Não-Acusação]** Zero termos difamatórios, acusatórios criminais diretos ou partidários nos conteúdos
 - ✅ **[LGPD]** Zero CPFs completos ou dados pessoais privados na base e nos conteúdos
 

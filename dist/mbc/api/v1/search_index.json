@@ -1,6 +1,6 @@
 {
-  "gerado_em_utc": "2026-12-26T11:37:24.741Z",
-  "total_itens": 1866,
+  "gerado_em_utc": "2026-12-26T19:47:38.392Z",
+  "total_itens": 1869,
   "itens": [
     {
       "id": "eco:estudo_01",
@@ -14886,7 +14886,34 @@
       "titulo": "Meio Ambiente: Mitos, Verdades e Seu Direito de Cobrar",
       "subtitulo": "Pilar 4 · Meio Ambiente & Responsabilidade Estrutural · Muito além do banho curto: dados oficiais (ANA, SEEG, INPE, SINISA, ABREMA e IBAMA) mostram a escala real entre ações individuais, grandes vetores empresariais e o dever constitucional do Estado — com minutas LAI prontas.",
       "url": "meio_ambiente/index.html",
-      "keywords": "meio_ambiente meio ambiente meio ambiente: mitos, verdades e seu direito de cobrar muito alem do banho curto: dados oficiais (ana, seeg, inpe, sinisa, abrema e ibama) mostram a escala real entre acoes individuais, grandes vetores empresariais e o dever constitucional do estado — com minutas lai prontas. meio ambiente mitos e verdades agua saneamento esgoto desmatamento amazonia cerrado clima emissoes reciclagem lixo lixoes logistica reversa ibama multas ambientais artigo 225 lai ambiental empresas estado"
+      "keywords": "meio_ambiente meio ambiente meio ambiente: mitos, verdades e seu direito de cobrar muito alem do banho curto: dados oficiais (ana, seeg, inpe, sinisa, abrema e ibama) mostram a escala real entre acoes individuais, grandes vetores empresariais e o dever constitucional do estado — com minutas lai prontas. meio ambiente mitos e verdades el nino la nina ondas de calor plano de plantio arborizacao urbana sao paulo pmau lei 17794 planclima refloresta sp planaveg agua saneamento esgoto desmatamento amazonia cerrado clima emissoes reciclagem lixo lixoes logistica reversa ibama multas ambientais artigo 225 lai ambiental empresas estado"
+    },
+    {
+      "id": "amb:el_nino",
+      "tipo": "especial_ambiente",
+      "pilar": "meio_ambiente",
+      "titulo": "El Niño em Português Claro (com Vídeo Explicativo)",
+      "subtitulo": "Entenda em 2 minutos sem termos complicados: por que o aquecimento do Oceano Pacífico muda chuvas e calor na sua cidade — e por que o Estado não pode usar o El Niño como desculpa para falta de preparo.",
+      "url": "meio_ambiente/el-nino.html",
+      "keywords": "el nino la nina clima inpe inmet cemaden seca norte nordeste chuvas sul ondas de calor video explicativo"
+    },
+    {
+      "id": "amb:plantio_sp",
+      "tipo": "especial_ambiente",
+      "pilar": "meio_ambiente",
+      "titulo": "Plano de Plantio · MVP São Paulo (Leis, PMAU, PlanClima & Vídeo)",
+      "subtitulo": "Levantamento auditado das leis, decretos e planos que já existem em São Paulo — mostrando o que falta na prática, o que é possível fazer agora e como cobrar em cada esfera de governo.",
+      "url": "meio_ambiente/plantio-sp.html",
+      "keywords": "plano de plantio arborizacao urbana sao paulo pmau lei 17794 decreto 61859 planclima svma geosampa tcm sp refloresta sp planaveg arvores ilhas de calor"
+    },
+    {
+      "id": "amb:boletim_plantio_sp",
+      "tipo": "boletim_ambiente",
+      "pilar": "meio_ambiente",
+      "titulo": "Boletim: Como Cobrar Plano de Plantio (São Paulo · Estado · União)",
+      "subtitulo": "Guia prático de bolso com vídeo, mapa de competências e 3 minutas prontas de Lei de Acesso à Informação (LAI) para cobrar Prefeitura de SP, Governo Estadual e Governo Federal com base legal.",
+      "url": "meio_ambiente/boletim-plantio-sp.html",
+      "keywords": "boletim como cobrar plano de plantio sao paulo sp156 esic cades tcm semil sic sp falabr lai arvores video"
     },
     {
       "id": "prop:camara_prop:2610975",

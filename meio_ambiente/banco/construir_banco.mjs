@@ -178,6 +178,8 @@ export function construirBancoAmbiental() {
   const inpe = carregarRawAuditado(manifesto, 'INPE_PRODES_MAPBIOMAS');
   const abrema = carregarRawAuditado(manifesto, 'ABREMA_PNRS');
   const ibama = carregarRawAuditado(manifesto, 'IBAMA_SIOP_FISCALIZACAO');
+  const elNino = carregarRawAuditado(manifesto, 'INPE_INMET_CEMADEN_EL_NINO');
+  const plantioSp = carregarRawAuditado(manifesto, 'SP_SVMA_SEMIL_PLANAVEG');
 
   // 2. Inserir indicadores oficiais normalizados
   const indicadores = [
@@ -360,6 +362,42 @@ export function construirBancoAmbiental() {
       resumo: 'O orçamento federal de Gestão Ambiental historicamente fica abaixo de 0,3% do PIB, com verbas discricionárias de fiscalização vulneráveis a cortes.',
       nota: 'SIOP / Painel do Orçamento Federal. A cobrança cidadã do orçamento no Congresso define a capacidade real do Estado.',
       raw: ibama,
+    },
+    {
+      id: 'IND-SP-COBERTURA-TOTAL',
+      eixo: 'clima_emissoes',
+      titulo: 'Cobertura vegetal total do Município de São Paulo (SVMA/GeoSampa)',
+      valor: 48.18,
+      unidade: '% do território municipal',
+      periodo: 'Mapeamento LiDAR SVMA (pub. 2020)',
+      vetor: 'estado',
+      resumo: 'São Paulo tem 48,18% (735,99 km²) de cobertura vegetal no total, mas o número esconde forte concentração na Zona Rural/mananciais (79,37%) frente à Zona Urbana (33,65%).',
+      nota: 'Relatório Final do Mapeamento Digital da Cobertura Vegetal do Município de São Paulo (SVMA/GeoSampa).',
+      raw: plantioSp,
+    },
+    {
+      id: 'IND-SP-COBERTURA-URBANA',
+      eixo: 'clima_emissoes',
+      titulo: 'Cobertura vegetal na Zona Urbana consolidada de São Paulo',
+      valor: 33.65,
+      unidade: '% da Zona Urbana (68,22% da cidade)',
+      periodo: 'Mapeamento LiDAR SVMA (pub. 2020)',
+      vetor: 'estado',
+      resumo: 'Onde vive a maioria da população paulistana, a cobertura cai para 33,65% — com severa desigualdade entre bairros arborizados e periferias que viram ilhas de calor.',
+      nota: 'SVMA / GeoSampa. Estudos USP e TCM-SP associam o déficit arbóreo periférico a temperaturas superficiais bem mais altas.',
+      raw: plantioSp,
+    },
+    {
+      id: 'IND-PLANAVEG-META-2030',
+      eixo: 'clima_emissoes',
+      titulo: 'Meta nacional de restauração de vegetação nativa (PLANAVEG / Acordo de Paris)',
+      valor: 12.0,
+      unidade: 'milhões de hectares até 2030',
+      periodo: 'Ciclo 2025–2028 (meta 2030)',
+      vetor: 'estado',
+      resumo: 'O Governo Federal comprometeu-se via Decreto nº 8.972/2017 e PLANAVEG 2025–2028 a restaurar 12 milhões de hectares (9 mi ha privados, 2 mi ha públicos e 1 mi ha em SAF/pastagens).',
+      nota: 'CONAVEG / MMA — PLANAVEG 2025–2028.',
+      raw: plantioSp,
     },
   ];
 
@@ -549,6 +587,54 @@ export function construirBancoAmbiental() {
       assunto: 'Pedido LAI — Transparência ativa de Autorizações de Supressão Vegetal (ASV) e Outorgas de Uso de Água',
       minuta: `Prezados(as),\n\nCom base na Lei nº 12.527/2011 (LAI) e na Lei nº 12.651/2012 (Código Florestal), solicito:\n1. Link público e base em formato aberto (CSV/GeoJSON) das Autorizações de Supressão Vegetal (ASV) emitidas no último ano, permitindo cruzar áreas autorizadas com alertas públicos de satélite (PRODES/MapBiomas);\n2. Relação pública das outorgas de direito de uso de recursos hídricos de grande porte (irrigação e indústria) vigentes na bacia hidrográfica local e seus respectivos relatórios de fiscalização.\n\nAtenciosamente.`,
     },
+    {
+      id: 'LAC-SP-05-ARBORIZACAO-PMAU',
+      eixo: 'clima_emissoes',
+      vetor_cobrado: 'estado',
+      severidade: 'lacuna_critica',
+      titulo: 'Desigualdade arbórea em São Paulo e falta de saldo líquido aberto por Subprefeitura (PMAU/PlanClima)',
+      descricao: 'Apesar de o PMAU, a Lei nº 17.794/2022 e o PlanClima SP preverem expansão arbórea prioritária nas periferias, faltam painéis mensais abertos por distrito mostrando mudas plantadas × árvores suprimidas × taxa de sobrevivência após 24 meses.',
+      base_legal: 'Lei Municipal SP nº 17.794/2022; Decreto SP nº 61.859/2022; Lei nº 16.050/2014 (PDE); Lei nº 12.527/2011 (LAI)',
+      hipoteses: 'A execução é dividida entre SVMA e 32 Subprefeituras, com gargalos operacionais no atendimento do SP156 e grande volume de demandas reativas de poda/remoção.',
+      orgao: 'Prefeitura de São Paulo — SVMA e Subprefeituras',
+      canal: 'e-SIC Prefeitura de São Paulo / SP156',
+      url_canal: 'https://esic.prefeitura.sp.gov.br/',
+      raw: plantioSp,
+      assunto: 'Pedido LAI (SP) — Balanço líquido de plantio × remoção de árvores, TCAs e metas do PMAU por Subprefeitura',
+      minuta: `Prezados(as) da Secretaria Municipal do Verde e do Meio Ambiente (SVMA) e da Subprefeitura,\n\nCom fundamento na Lei nº 12.527/2011 (LAI), na Lei Municipal nº 17.794/2022, no Decreto nº 61.859/2022 e no Plano Municipal de Arborização Urbana (PMAU), solicito em formato aberto (CSV/planilha), discriminado por Distrito e Subprefeitura nos últimos 24 meses:\n1. Total de mudas efetivamente plantadas em vias públicas, praças e parques versus total de árvores suprimidas/removidas (saldo líquido de arborização);\n2. Taxa de pegamento/sobrevivência das mudas plantadas após 12 e 24 meses e empresas/contratos responsáveis pela manutenção;\n3. Estoque de compensações ambientais firmadas em Termos de Compromisso Ambiental (TCAs) pendentes de plantio e critério de alocação prioritária nos distritos com menor cobertura vegetal no GeoSampa;\n4. Tempo médio de atendimento dos pedidos de plantio e manejo abertos pelo portal SP156.\n\nAgradeço pela transparência ativa.`,
+    },
+    {
+      id: 'LAC-SP-06-REFLORESTA-ESTADUAL',
+      eixo: 'clima_emissoes',
+      vetor_cobrado: 'estado',
+      severidade: 'atencao',
+      titulo: 'Transparência territorial do Refloresta-SP e Programa Nascentes na Região Metropolitana',
+      descricao: 'O Estado de São Paulo coordena restauração de bacias, mananciais e parques via SEMIL (Refloresta-SP e Programa Nascentes), mas o cidadão da capital precisa de acompanhamento aberto por bacia e município.',
+      base_legal: 'Art. 225 CF/88; Lei nº 12.527/2011 (LAI); Política Estadual de Mudanças Climáticas (SP)',
+      hipoteses: 'Parte das áreas restauradas depende de adesão voluntária de propriedades privadas, editais de PSA e conversão de multas ambientais em processos administrativos.',
+      orgao: 'Governo do Estado de São Paulo — SEMIL (Secretaria de Meio Ambiente, Infraestrutura e Logística)',
+      canal: 'SIC.SP (Serviço de Informação ao Cidadão Estadual)',
+      url_canal: 'https://www.sic.sp.gov.br/',
+      raw: plantioSp,
+      assunto: 'Pedido LAI Estadual — Hectares restaurados, mudas plantadas e recursos do Refloresta-SP e Programa Nascentes',
+      minuta: `Prezados(as) da SEMIL-SP,\n\nCom base na Lei nº 12.527/2011 (LAI), solicito informações públicas e em formato aberto sobre a execução do Programa Refloresta-SP e do Programa Nascentes no último biênio:\n1. Total de hectares em processo efetivo de restauração e número de mudas nativas plantadas por município e por bacia hidrográfica, com destaque para os mananciais da Região Metropolitana de São Paulo (Guarapiranga, Billings e Cantareira);\n2. Valor executado de conversão de multas ambientais e Pagamento por Serviços Ambientais (PSA) frente à meta estadual prevista;\n3. Link público ou camada georreferenciada para acompanhamento cidadão das áreas em restauração.\n\nAtenciosamente.`,
+    },
+    {
+      id: 'LAC-FED-07-PLANAVEG-UNIAO',
+      eixo: 'clima_emissoes',
+      vetor_cobrado: 'estado',
+      severidade: 'atencao',
+      titulo: 'Acompanhamento público da meta federal de 12 milhões de hectares (PLANAVEG 2025–2028) e apoio a cidades',
+      descricao: 'O PLANAVEG 2025–2028 reafirma a meta de 12 milhões de hectares restaurados até 2030, exigindo transparência de execução anual e repasses federais para arborização e adaptação climática nos municípios.',
+      base_legal: 'Decreto Federal nº 8.972/2017 (Proveg); PLANAVEG 2025–2028; Art. 225 CF/88; Lei nº 12.527/2011 (LAI)',
+      hipoteses: 'A implementação depende de articulação entre União, estados, municípios, crédito rural e fundos climáticos (Fundo Clima/FNMA).',
+      orgao: 'Ministério do Meio Ambiente e Mudança do Clima (MMA) / CONAVEG',
+      canal: 'Fala.BR (Governo Federal)',
+      url_canal: 'https://falabr.cgu.gov.br/',
+      raw: plantioSp,
+      assunto: 'Pedido LAI Federal — Execução anual do PLANAVEG 2025–2028 e linhas federais para planos municipais de arborização',
+      minuta: `Prezados(as) do Ministério do Meio Ambiente e Mudança do Clima (MMA),\n\nNos termos da Lei nº 12.527/2011 (LAI) e do Decreto nº 8.972/2017 (PLANAVEG), solicito informações públicas em formato aberto:\n1. Balanço mais recente de hectares efetivamente em restauração monitorados no âmbito do PLANAVEG 2025–2028, discriminado por bioma e categoria (APP/RL privada, áreas públicas e sistemas agroflorestais) frente à meta de 12 milhões de hectares até 2030;\n2. Relação de editais, convênios e linhas do Fundo Clima, FNMA ou PAC abertos a municípios para financiamento de planos municipais de arborização urbana e adaptação a ilhas de calor e eventos de El Niño.\n\nAgradeço antecipadamente.`,
+    },
   ];
 
   const insLac = db.prepare(`
@@ -616,6 +702,145 @@ export function construirBancoAmbiental() {
     );
   }
 
+  // 5b. Inserir marcos legais de plantio (MVP São Paulo + Estado SP + União)
+  const marcosLegais = [
+    {
+      id: 'MARCO-SP-PMAU',
+      esfera: 'municipio_sp',
+      tipo: 'Plano Municipal (Lei nº 14.186/2006 + SVMA)',
+      identificacao: 'PMAU — Plano Municipal de Arborização Urbana de São Paulo',
+      orgao: 'SVMA (Secretaria Municipal do Verde e do Meio Ambiente)',
+      garante: 'Instrumento mestre de planejamento, plantio, conservação e manejo arbóreo estruturado em 5 eixos (Conhecer, Envolver, Plantar, Cuidar e Integrar), com diretriz explícita de priorizar distritos periféricos com menor cobertura de copa.',
+      falta: 'Execução territorial desigual: o plantio cotidiano ainda depende muito de pedidos pontuais no SP156 em vez de mutirões contínuos nas ilhas de calor periféricas, sem painel mensal público de saldo líquido por distrito.',
+      cobra: 'Cobrar no e-SIC SP e nos Conselhos Regionais de Meio Ambiente (CADES) o cronograma de plantio por distrito deficitário no GeoSampa.',
+    },
+    {
+      id: 'MARCO-SP-LEI-17794',
+      esfera: 'municipio_sp',
+      tipo: 'Lei Municipal',
+      identificacao: 'Lei Municipal nº 17.794/2022 (Arborização e Manejo Arbóreo)',
+      orgao: 'Prefeitura de São Paulo / SVMA / Subprefeituras',
+      garante: 'Modernizou as regras de poda, remoção, transplante e compensação ambiental (substituindo a Lei 10.365/1987), tornando obrigatório seguir o PMAU e priorizar espécies nativas do município.',
+      falta: 'Fiscalização transparente das compensações ambientais (TCAs) e garantia contratual de sobrevivência das mudas plantadas após supressões para obras.',
+      cobra: 'Exigir via LAI a lista de TCAs cumpridos × pendentes e conferir se compensações de obras privadas chegam aos bairros mais quentes.',
+    },
+    {
+      id: 'MARCO-SP-DEC-61859',
+      esfera: 'municipio_sp',
+      tipo: 'Decreto Municipal (Ordem Administrativa)',
+      identificacao: 'Decreto Municipal nº 61.859/2022',
+      orgao: '32 Subprefeituras & SVMA',
+      garante: 'Regulamenta a Lei nº 17.794/2022, definindo competências operacionais das Subprefeituras para recebimento de comunicações, autorizações de manejo, podas e plantios em áreas públicas e privadas.',
+      falta: 'Lentidão e desigualdade de resposta entre as 32 Subprefeituras nos chamados do SP156, tanto para plantio em calçadas quanto para manejo preventivo antes de temporais.',
+      cobra: 'Abrir protocolo formal no SP156 (plantio ou manejo), anotar o número e escalar à Ouvidoria Geral do Município ou CADES se o prazo vencer.',
+    },
+    {
+      id: 'MARCO-SP-PLANCLIMA',
+      esfera: 'municipio_sp',
+      tipo: 'Plano Climático Municipal',
+      identificacao: 'PlanClima SP (Plano de Ação Climática 2020–2050)',
+      orgao: 'Prefeitura de São Paulo / Comitê de Mudança do Clima',
+      garante: 'Estabelece metas municipais de adaptação a ondas de calor e chuvas extremas, prevendo expansão de infraestrutura verde, bosques urbanos, jardins de chuva e corredores ecológicos nas áreas vulneráveis.',
+      falta: 'Ritmo de execução do Orçamento Climático abaixo da urgência térmica registrada nas periferias e baixa integração entre obras viárias/asfalto e metas de arborização.',
+      cobra: 'Acompanhar o Orçamento Climático na Câmara Municipal de SP e nas auditorias da Sala do Clima do TCM-SP.',
+    },
+    {
+      id: 'MARCO-SP-PDE',
+      esfera: 'municipio_sp',
+      tipo: 'Lei Municipal (Plano Diretor)',
+      identificacao: 'Plano Diretor Estratégico — Lei nº 16.050/2014 (rev. Lei nº 17.975/2023)',
+      orgao: 'Prefeitura / SMUL / Câmara Municipal de SP',
+      garante: 'Cria a Quota Ambiental para novas edificações, prevê parques municipais, Fundurb e integração entre drenagem sustentável e cobertura vegetal.',
+      falta: 'Descompasso entre adensamento imobiliário com impermeabilização do solo e efetiva entrega de parques e áreas verdes previstas no mapa do PDE.',
+      cobra: 'Cobrar dos vereadores de São Paulo a destinação de recursos do Fundurb e da LOA municipal para parques e corredores verdes previstos no PDE.',
+    },
+    {
+      id: 'MARCO-SP-TCM',
+      esfera: 'municipio_sp',
+      tipo: 'Controle Externo Municipal',
+      identificacao: 'TCM-SP & Sala do Clima (Auditoria de Arborização e Orçamento)',
+      orgao: 'Tribunal de Contas do Município de São Paulo (TCM-SP)',
+      garante: 'Fiscaliza contratos de plantio/poda, execução de TCAs e cumprimento do PlanClima SP e do Orçamento Climático pela Prefeitura.',
+      falta: 'Maior apropriação cidadã dos relatórios técnicos do TCM-SP e acompanhamento sistemático das recomendações expedidas às Subprefeituras.',
+      cobra: 'Protocolar representações ou consultar relatórios públicos na Ouvidoria e na Sala do Clima do TCM-SP, além do GAEMA (Ministério Público de SP).',
+    },
+    {
+      id: 'MARCO-EST-REFLORESTA',
+      esfera: 'estado_sp',
+      tipo: 'Programa Estadual (SEMIL)',
+      identificacao: 'Refloresta-SP & Programa Nascentes (Governo do Estado de SP)',
+      orgao: 'SEMIL — Secretaria de Meio Ambiente, Infraestrutura e Logística de SP',
+      garante: 'Coordena restauração de florestas nativas, proteção de mananciais (Guarapiranga, Billings, Cantareira), Pagamento por Serviços Ambientais (PSA) e conversão de multas ambientais em plantio.',
+      falta: 'Dados abertos de fácil leitura por bacia e município mostrando quantas mudas sobreviveram e quanto de multas foi efetivamente convertido em restauração.',
+      cobra: 'Protocolar pedido no SIC.SP para a SEMIL e cobrar deputados estaduais (ALESP) por verbas de mananciais e parques estaduais.',
+    },
+    {
+      id: 'MARCO-FED-PLANAVEG',
+      esfera: 'uniao',
+      tipo: 'Decreto Federal & Plano Nacional',
+      identificacao: 'Decreto nº 8.972/2017 (Proveg) & PLANAVEG 2025–2028',
+      orgao: 'Ministério do Meio Ambiente e Mudança do Clima (MMA) / CONAVEG',
+      garante: 'Estabelece a Política Nacional de Recuperação da Vegetação Nativa com meta de restaurar 12 milhões de hectares até 2030 (9 mi ha privados, 2 mi ha públicos e 1 mi ha em SAF/pastagens), articulando Fundo Clima, FNMA e apoio técnico.',
+      falta: 'Chegada mais ágil de financiamento federal (Fundo Clima / PAC Cidades Verdes) para planos municipais de arborização urbana e adaptação climática nas periferias.',
+      cobra: 'Enviar pedido via Fala.BR ao MMA e cobrar deputados federais e senadores no módulo Congresso do MBC por emendas e orçamento para arborização e adaptação.',
+    },
+  ];
+
+  const insMarco = db.prepare(`
+    INSERT INTO marcos_legais_plantio (
+      marco_id, esfera, tipo_ato, identificacao, orgao_responsavel,
+      resumo_o_que_garante, o_que_falta_pratica, como_cidadao_cobra,
+      fonte_sistema, fonte_url, coletado_em, raw_sha256
+    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+  `);
+
+  for (const m of marcosLegais) {
+    insMarco.run(
+      m.id,
+      m.esfera,
+      m.tipo,
+      m.identificacao,
+      m.orgao,
+      m.garante,
+      m.falta,
+      m.cobra,
+      plantioSp.entry.fonte_sistema,
+      plantioSp.entry.fonte_url,
+      plantioSp.entry.coletado_em,
+      plantioSp.entry.raw_sha256
+    );
+  }
+
+  // 5c. Inserir dossiês temáticos (El Niño + Plano de Plantio SP)
+  const insDossie = db.prepare(`
+    INSERT INTO dossies_tematicos (
+      dossie_id, titulo, subtitulo, payload_json,
+      fonte_sistema, fonte_url, coletado_em, raw_sha256
+    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+  `);
+
+  insDossie.run(
+    'el_nino',
+    'El Niño em Português Claro: o que é, como afeta o Brasil e o que cobrar do Estado',
+    'Explicação simples com dados do INPE, INMET e CEMADEN — separando fenômeno natural, agravamento climático e dever de adaptação pública.',
+    JSON.stringify(elNino.dados),
+    elNino.entry.fonte_sistema,
+    elNino.entry.fonte_url,
+    elNino.entry.coletado_em,
+    elNino.entry.raw_sha256
+  );
+
+  insDossie.run(
+    'plantio_sp',
+    'MVP Plano de Plantio — Cidade de São Paulo (e como cobrar Município, Estado e União)',
+    'Leis, decretos, PMAU, PlanClima SP, GeoSampa, TCM-SP, Refloresta-SP e PLANAVEG reunidos para o cidadão saber o que existe, o que falta e como cobrar.',
+    JSON.stringify(plantioSp.dados),
+    plantioSp.entry.fonte_sistema,
+    plantioSp.entry.fonte_url,
+    plantioSp.entry.coletado_em,
+    plantioSp.entry.raw_sha256
+  );
+
   // 6. Cruzamento determinístico com congresso.sqlite
   const totalPautasCongresso = cruzarPautasCongresso(db, agora);
 
@@ -624,6 +849,8 @@ export function construirBancoAmbiental() {
     fontes_oficiais: manifesto.arquivos.length,
     indicadores_ambientais: indicadores.length,
     comparativos_escala: comparativos.length,
+    marcos_legais_plantio: marcosLegais.length,
+    dossies_tematicos: 2,
     lacunas_ambientais: lacunas.length,
     minutas_lai: lacunas.length,
     pautas_congresso_ambiente: totalPautasCongresso,

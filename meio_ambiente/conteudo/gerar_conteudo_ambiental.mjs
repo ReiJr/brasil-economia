@@ -61,7 +61,13 @@ export function gerarConteudoAmbiental() {
   const minutasLai = db.prepare('SELECT * FROM pedidos_lai_ambiental ORDER BY id').all();
   const pautasCongresso = db.prepare('SELECT * FROM pautas_congresso_ambiente ORDER BY qtd_votacoes DESC, ano DESC LIMIT 20').all();
   const auditoriaBuscas = db.prepare('SELECT * FROM auditoria_buscas ORDER BY id').all();
+  const marcosLegais = db.prepare('SELECT * FROM marcos_legais_plantio ORDER BY esfera, marco_id').all();
+  const dossiesRows = db.prepare('SELECT * FROM dossies_tematicos').all();
   db.close();
+
+  const dossieMap = new Map(dossiesRows.map((d) => [d.dossie_id, { ...d, dados: JSON.parse(d.payload_json) }]));
+  const dElNino = dossieMap.get('el_nino');
+  const dPlantioSp = dossieMap.get('plantio_sp');
 
   const indMap = new Map(indicadores.map((i) => [i.indicador_id, i]));
   const v = (id) => indMap.get(id)?.valor;
@@ -387,8 +393,399 @@ export function gerarConteudoAmbiental() {
     },
   ];
 
+  const elNinoConteudo = {
+    titulo: 'El Niño em Português Claro: o que é, como muda o clima no Brasil e o que cobrar',
+    subtitulo:
+      'Entenda em 2 minutos sem termos complicados: por que o aquecimento do Oceano Pacífico muda chuvas e calor na sua cidade — e por que o Estado não pode usar o El Niño como desculpa para falta de preparo.',
+    resumo_3_pontos: [
+      'O que é: o aquecimento anormal das águas do Oceano Pacífico perto da linha do Equador, que muda ventos e nuvens de chuva no mundo inteiro.',
+      'Como afeta o Brasil: seca forte e risco de incêndios no Norte e Nordeste; chuvas extremas e enchentes no Sul; ondas de calor e temporais irregulares no Sudeste e Centro-Oeste.',
+      'O que cobrar: o El Niño é natural, mas hoje vem amplificado pelo aquecimento global. O poder público tem o dever de manter alertas (CEMADEN/Defesa Civil), drenagem urbana, árvores contra ilhas de calor e proteção hídrica.',
+    ],
+    comparativo_fases: [
+      {
+        fase: 'El Niño',
+        oceano: 'Águas do Pacífico Equatorial mais QUENTES que o normal',
+        efeito_brasil: 'Seca severa no Norte/Nordeste · Chuvas muito acima da média no Sul · Ondas de calor no Centro-Sul',
+        badge: 'quente',
+      },
+      {
+        fase: 'Fase Neutra',
+        oceano: 'Temperatura do Pacífico próxima da média histórica',
+        efeito_brasil: 'Regime de chuvas e temperaturas mais próximo do padrão sazonal habitual de cada região',
+        badge: 'neutro',
+      },
+      {
+        fase: 'La Niña',
+        oceano: 'Águas do Pacífico Equatorial mais FRIAS que o normal',
+        efeito_brasil: 'Tendência inversa: mais chuvas no Norte e Nordeste e maior risco de estiagem na Região Sul',
+        badge: 'frio',
+      },
+    ],
+    impactos_regionais: dElNino?.dados?.impactos_regionais || [],
+    mito_vs_verdade: {
+      mito: '“Se houve enchente ou onda de calor recorde, a culpa é só do El Niño — ninguém tem o que fazer.”',
+      veredito: 'MITO',
+      verdade:
+        'O El Niño é um gatilho natural previsível com meses de antecedência por INPE, INMET e CEMADEN. O tamanho da tragédia depende das escolhas humanas: emissões globais que deixam o planeta mais quente, desmatamento que seca o ar, falta de drenagem urbana e cidades sem árvores que viram fornos de asfalto.',
+      contraponto_equilibrado:
+        'Nenhum governo controla a temperatura do Oceano Pacífico nem impede uma chuva extrema de acontecer. Porém, governos e empresas respondem sim pela prevenção: emitir alertas antecipados, evitar ocupação em áreas de risco, investir em drenagem, ampliar arborização urbana e proteger nascentes reduz drasticamente mortes e prejuízos.',
+    },
+    como_cobrar_adaptacao: [
+      {
+        nivel: 'Na sua Cidade (Prefeitura)',
+        acao: 'Cobrar Plano de Contingência da Defesa Civil, drenagem preventiva, limpeza de córregos e um Plano Municipal de Arborização para reduzir ilhas de calor.',
+      },
+      {
+        nivel: 'No seu Estado (Governo Estadual)',
+        acao: 'Cobrar proteção de mananciais, combate a incêndios florestais (Corpo de Bombeiros/brigadas) e integração com os alertas do CEMADEN.',
+      },
+      {
+        nivel: 'No Brasil (Governo Federal & Congresso)',
+        acao: 'Cobrar orçamento contínuo para INPE, INMET, CEMADEN, Defesa Civil Nacional, controle do desmatamento e financiamento de adaptação climática para cidades.',
+      },
+    ],
+    video: {
+      id: 'el_nino_mbc',
+      titulo: 'Vídeo Explicativo: O que é o El Niño em 90 segundos',
+      subtitulo: 'Narração em português do Brasil + diagramas animados + legendas sincronizadas',
+      duracao_estimada_seg: 90,
+      mp4_rel: 'video/el_nino_explicativo_ptbr.mp4',
+      srt_rel: 'video/el_nino_ptbr.srt',
+      cenas: [
+        {
+          id: 'cena-1',
+          inicio_seg: 0,
+          fim_seg: 18,
+          visual: 'oceano',
+          kicker: '1/5 · O QUE É?',
+          titulo: 'O aquecimento do Pacífico que muda o tempo no Brasil',
+          destaque: 'Oceano Pacífico Equatorial mais quente = novos ventos e novas rotas de chuva',
+          narracao:
+            'Você já ouviu falar que o calor extremo ou a chuva fora de hora são culpa do El Niño? Em linguagem simples, o El Niño acontece quando as águas do Oceano Pacífico, perto da linha do Equador, ficam mais quentes que o normal e mudam os ventos do planeta inteiro.',
+        },
+        {
+          id: 'cena-2',
+          inicio_seg: 18,
+          fim_seg: 37,
+          visual: 'mapa_regioes',
+          kicker: '2/5 · EFEITO NO BRASIL',
+          titulo: 'Um mesmo fenômeno, efeitos opostos pelo país',
+          destaque: 'Norte e Nordeste: seca · Sul: chuvas extremas · Sudeste e Centro-Oeste: ondas de calor',
+          narracao:
+            'No Brasil, segundo o INPE, o INMET e o CEMADEN, o El Niño não age igual em todo lugar. Ele traz seca severa e risco de queimadas no Norte e no Nordeste, excesso de chuvas e enchentes no Sul, e ondas de calor cada vez mais fortes no Sudeste e no Centro-Oeste.',
+        },
+        {
+          id: 'cena-3',
+          inicio_seg: 37,
+          fim_seg: 56,
+          visual: 'termometro',
+          kicker: '3/5 · NATURAL + AQUECIMENTO GLOBAL',
+          titulo: 'El Niño é natural, mas hoje entra em um planeta já aquecido',
+          destaque: 'Fenômeno natural + emissões globais + desmatamento = extremos mais severos',
+          narracao:
+            'O El Niño sempre existiu e volta a cada dois a sete anos. A diferença hoje é que ele acontece em cima de um planeta já aquecido pelas emissões de gases de efeito estufa e pelo desmatamento. É como somar um dia quente em cima de uma febre que já existe.',
+        },
+        {
+          id: 'cena-4',
+          inicio_seg: 56,
+          fim_seg: 74,
+          visual: 'cidade_calor',
+          kicker: '4/5 · SEM DESCULPA PARA OMISSÃO',
+          titulo: 'Previsível com meses de antecedência exige preparo público',
+          destaque: 'Cidades sem árvores e sem drenagem sofrem muito mais',
+          narracao:
+            'Nenhum prefeito controla o Oceano Pacífico, mas o El Niño é avisado com meses de antecedência pelos satélites. Quando faltam árvores nas periferias, drenagem urbana e planos de Defesa Civil, o prejuízo vira tragédia anunciada.',
+        },
+        {
+          id: 'cena-5',
+          inicio_seg: 74,
+          fim_seg: 90,
+          visual: 'acao',
+          kicker: '5/5 · O QUE COBRAR AGORA',
+          titulo: 'Cobrar adaptação e árvores na sua cidade é seu direito',
+          destaque: 'Veja o Guia do Plano de Plantio de São Paulo e baixe as minutas LAI no MBC',
+          narracao:
+            'Conhecer o El Niño serve para sair do susto e ir para a cobrança: exija planos de adaptação, alertas antecipados e plantio de árvores na sua cidade. Acesse o guia de plantio e as minutas prontas aqui no Movimento Brasil Conhece.',
+        },
+      ],
+    },
+    proveniencia: {
+      fonte_sistema: dElNino?.fonte_sistema || 'PAINEL_EL_NINO_GOVBR',
+      fonte_url: dElNino?.fonte_url || 'https://www.gov.br/cemaden/pt-br',
+      coletado_em: dElNino?.coletado_em || new Date().toISOString(),
+      raw_sha256: dElNino?.raw_sha256 || '',
+    },
+  };
+
+  const plantioSpConteudo = {
+    titulo: 'Plano de Plantio de São Paulo: o que a lei já garante e como cobrar',
+    subtitulo:
+      'Levantamento auditado das leis, decretos e planos que já existem em São Paulo — mostrando o que falta na prática, o que é possível fazer agora e como cobrar em cada esfera de governo.',
+    kpis_sp: {
+      cobertura_total_pct: dPlantioSp?.dados?.sp_cobertura_vegetal_total_pct ?? 48.18,
+      cobertura_total_km2: dPlantioSp?.dados?.sp_cobertura_vegetal_total_km2 ?? 735.99,
+      zona_rural_pct: dPlantioSp?.dados?.sp_zona_rural_cobertura_pct ?? 79.37,
+      zona_urbana_pct: dPlantioSp?.dados?.sp_zona_urbana_cobertura_pct ?? 33.65,
+      planaveg_meta_mi_ha: dPlantioSp?.dados?.planaveg_meta_brasil_2030_mi_ha ?? 12.0,
+    },
+    comparativo_sp_cobertura: {
+      titulo: 'O número que engana em São Paulo: cobertura total × Zona Urbana (SVMA / LiDAR)',
+      subtitulo: 'Mapeamento Digital da Cobertura Vegetal do Município de São Paulo (SVMA/GeoSampa).',
+      unidade: '%',
+      itens: [
+        { label: 'Zona Rural / Mananciais (31,8% da área)', valor: 79.37, categoria: 'individual' },
+        { label: 'Média Total do Município (735,99 km²)', valor: 48.18, categoria: 'misto' },
+        { label: 'Zona Urbana Consolidada (68,2% da área)', valor: 33.65, categoria: 'estado' },
+      ],
+      conclusao_escala:
+        'Quase metade da cidade parece verde na média geral só por causa das reservas no extremo Sul e Norte. Onde a população realmente mora (Zona Urbana), a cobertura despenca para 33,65% — com bairros periféricos virando ilhas de calor.',
+    },
+    marcos_legais: marcosLegais,
+    diagnostico_3_colunas: {
+      o_que_ja_existe: [
+        'PMAU (Plano Municipal de Arborização Urbana — SVMA) com 5 eixos (Conhecer, Envolver, Plantar, Cuidar e Integrar) e foco explícito em reduzir desigualdade nas periferias.',
+        'Lei Municipal nº 17.794/2022 + Decreto nº 61.859/2022 modernizando manejo, supressão, compensação ambiental (TCAs) e exigindo espécies nativas.',
+        'PlanClima SP (2020–2050) + Plano Diretor (Lei 16.050/2014, rev. Lei 17.975/2023) com Quota Ambiental, jardins de chuva e bosques urbanos.',
+        'GeoSampa (mapa oficial aberto da cobertura vegetal), SP156 (canal de pedidos), TCM-SP (Sala do Clima), Refloresta-SP (Estado) e PLANAVEG 2025–2028 (União — 12 mi ha até 2030).',
+      ],
+      o_que_falta_na_pratica: [
+        'Saldo líquido transparente por distrito: falta painel mensal aberto mostrando quantas mudas foram plantadas × quantas árvores foram suprimidas × quantas sobreviveram após 24 meses.',
+        'Planejamento territorial ativo: muitos plantios seguem lógica reativa (só onde moradores abrem chamado no SP156) em vez de priorizar automaticamente os bairros mais quentes da periferia.',
+        'Agilidade e fiscalização de contratos: demora no atendimento do SP156 entre as 32 Subprefeituras e necessidade de maior transparência no cumprimento dos Termos de Compromisso Ambiental (TCAs).',
+        'Execução efetiva do Orçamento Climático e integração entre obras de asfalto/recapeamento e ampliação de canteiros permeáveis.',
+      ],
+      o_que_e_possivel_fazer_ja: [
+        'Cruzar o mapa de ilhas de calor e cobertura vegetal do GeoSampa para fixar cotas obrigatórias de plantio e bosques urbanos nos distritos periféricos mais quentes.',
+        'Condicionar pagamento integral de contratos de plantio à sobrevivência comprovada da muda após 12 e 24 meses (evitando “plantio só para foto”).',
+        'Direcionar compensações ambientais (TCAs) de grandes empreendimentos prioritariamente para Subprefeituras com déficit arbóreo.',
+        'Publicar mensalmente dados abertos (CSV/GeoJSON) por Subprefeitura com protocolos do SP156, mudas plantadas, remoções e custos.',
+      ],
+    },
+    contraponto_equilibrado:
+      'Plantar árvores em uma metrópole densa como São Paulo traz desafios reais: calçadas estreitas, fiação aérea, tubulações subterrâneas de água/gás e necessidade de manutenção preventiva contra quedas em temporais. Por isso, o pedido cidadão responsável exige espécie nativa adequada à calçada, manejo técnico (Lei 17.794/2022) e orçamento dedicado — não plantio improvisado.',
+    video: {
+      id: 'plantio_sp_mbc',
+      titulo: 'Vídeo Explicativo: Plano de Plantio de São Paulo — o que a lei já garante e o que falta',
+      subtitulo: 'Cidade de São Paulo · Estado (SEMIL) · Governo Federal (PLANAVEG)',
+      duracao_estimada_seg: 95,
+      mp4_rel: 'video/plantio_sp_explicativo_ptbr.mp4',
+      srt_rel: 'video/plantio_sp_ptbr.srt',
+      cenas: [
+        {
+          id: 'sp-1',
+          inicio_seg: 0,
+          fim_seg: 19,
+          visual: 'ilhas_calor',
+          kicker: '1/5 · O MAPA REAL DE SÃO PAULO',
+          titulo: '48% de verde na média, mas só 33,6% na Zona Urbana',
+          destaque: 'Periferias viram ilhas de calor enquanto áreas de manancial puxam a média',
+          narracao:
+            'Você sabia que São Paulo aparece com quase quarenta e oito por cento de área verde no mapa oficial, mas na zona urbana onde a maioria das pessoas vive esse índice cai para trinta e três vírgula seis por cento? Nas periferias, a falta de árvores transforma ruas inteiras em ilhas de calor.',
+        },
+        {
+          id: 'sp-2',
+          inicio_seg: 19,
+          fim_seg: 39,
+          visual: 'leis_sp',
+          kicker: '2/5 · A LEI JÁ EXISTE',
+          titulo: 'Não falta papel: SP tem PMAU, Lei 17.794 e PlanClima',
+          destaque: 'PMAU · Lei 17.794/2022 · Decreto 61.859/2022 · PlanClima SP · Plano Diretor',
+          narracao:
+            'A boa notícia é que você não precisa inventar uma lei do zero. São Paulo já tem o Plano Municipal de Arborização Urbana, a Lei dezessete mil setecentos e noventa e quatro de dois mil e vinte e dois, o Decreto sessenta e um mil oitocentos e cinquenta e nove e o PlanClima, que obrigam priorizar árvores nas áreas mais vulneráveis.',
+        },
+        {
+          id: 'sp-3',
+          inicio_seg: 39,
+          fim_seg: 58,
+          visual: 'o_que_falta',
+          kicker: '3/5 · ONDE ESTÁ O GARGALO',
+          titulo: 'Falta saldo líquido aberto e prioridade nos bairros mais quentes',
+          destaque: 'Quantas mudas sobreviveram? Onde estão os TCAs? Quanto demora o SP156?',
+          narracao:
+            'Então o que falta na prática? Falta publicar mês a mês, por subprefeitura, quantas árvores foram plantadas, quantas foram cortadas e quantas sobreviveram depois de dois anos. E falta sair do plantio só sob demanda no SP156 para atacar direto os bairros com mais calor.',
+        },
+        {
+          id: 'sp-4',
+          inicio_seg: 58,
+          fim_seg: 77,
+          visual: 'tres_esferas',
+          kicker: '4/5 · QUEM FAZ O QUÊ?',
+          titulo: 'Município, Estado e União têm papéis claros',
+          destaque: 'Prefeitura: calçadas e praças · Estado: Refloresta-SP · União: PLANAVEG (12 mi ha)',
+          narracao:
+            'Para cobrar certo, divida em três níveis: a Prefeitura de São Paulo cuida das calçadas, praças, parques locais e TCAs. O Estado, pela SEMIL, toca o Refloresta-SP e os mananciais. E o Governo Federal coordena o PLANAVEG de doze milhões de hectares e o financiamento climático para cidades.',
+        },
+        {
+          id: 'sp-5',
+          inicio_seg: 77,
+          fim_seg: 95,
+          visual: 'acao',
+          kicker: '5/5 · HORA DE COBRAR',
+          titulo: 'Use o Boletim Prático e as 3 minutas LAI prontas',
+          destaque: 'GeoSampa → SP156 → e-SIC SP → CADES / TCM-SP → Estado e União',
+          narracao:
+            'Quer cobrar agora mesmo? Abra o nosso Boletim Como Cobrar o Plano de Plantio aqui no portal, copie as minutas prontas de Lei de Acesso à Informação para São Paulo, Estado e União e compartilhe com seu bairro.',
+        },
+      ],
+    },
+    proveniencia: {
+      fonte_sistema: dPlantioSp?.fonte_sistema || 'SVMA_SP_SEMIL_PLANAVEG',
+      fonte_url: dPlantioSp?.fonte_url || 'https://www.prefeitura.sp.gov.br/cidade/secretarias/meio_ambiente/arborizacao_urbana/',
+      coletado_em: dPlantioSp?.coletado_em || new Date().toISOString(),
+      raw_sha256: dPlantioSp?.raw_sha256 || '',
+    },
+  };
+
+  const minutasPlantioIds = new Set([
+    'LAI-LAC-SP-05-ARBORIZACAO-PMAU',
+    'LAI-LAC-SP-06-REFLORESTA-ESTADUAL',
+    'LAI-LAC-FED-07-PLANAVEG-UNIAO',
+  ]);
+  const minutasPlantio = minutasLai.filter((m) => minutasPlantioIds.has(m.id));
+
+  const boletimPlantioSp = {
+    id: 'boletim_como_cobrar_plantio_sp',
+    numero: 'Boletim Ambiental #01 · São Paulo',
+    titulo: 'Como Cobrar um Plano de Plantio de Árvores: Passo a Passo Cidadão (São Paulo · Estado · União)',
+    subtitulo:
+      'Guia prático de bolso com vídeo, mapa de competências e 3 minutas prontas de Lei de Acesso à Informação (LAI) para cobrar Prefeitura de SP, Governo Estadual e Governo Federal com base legal.',
+    resumo_whatsapp: `🌳 *Boletim MBC — Como Cobrar Plantio de Árvores (São Paulo)*\n\nNa Zona Urbana de SP, a cobertura vegetal cai para 33,65% (SVMA/GeoSampa) e periferias viram ilhas de calor — mas as leis JÁ existem (PMAU, Lei 17.794/2022, Decreto 61.859/2022, PlanClima SP, Refloresta-SP e PLANAVEG).\n\n✅ 5 passos práticos (GeoSampa → SP156 → e-SIC SP → CADES/TCM-SP → Estado/União)\n✅ 3 minutas LAI prontas para copiar\n✅ Vídeo explicativo narrado\n\nAcesse grátis: brasilconhece.com.br/meio_ambiente/boletim-plantio-sp.html`,
+    passos_praticos_sp: [
+      {
+        passo: 1,
+        titulo: 'Verifique seu bairro no GeoSampa (2 minutos)',
+        detalhe: 'Abra o portal oficial GeoSampa da Prefeitura de SP, ative as camadas "Meio Ambiente → Cobertura Vegetal" e "Mapeamento Arbóreo" para ver o déficit real do seu distrito.',
+        url: 'https://geosampa.prefeitura.sp.gov.br/',
+        url_label: 'Abrir GeoSampa Oficial',
+      },
+      {
+        passo: 2,
+        titulo: 'Protocole pedido de plantio na calçada/praça via SP156',
+        detalhe: 'Pelo portal ou app SP156, solicite plantio de árvore em passeio público ou praça. Guarde sempre o número do protocolo e a data — isso gera prova oficial se houver demora.',
+        url: 'https://sp156.prefeitura.sp.gov.br/',
+        url_label: 'Abrir Portal SP156',
+      },
+      {
+        passo: 3,
+        titulo: 'Envie a Minuta LAI nº 1 no e-SIC Prefeitura de SP',
+        detalhe: 'Cobre da SVMA e da sua Subprefeitura o saldo líquido (plantadas × removidas), taxa de sobrevivência após 24 meses e o destino das compensações ambientais (TCAs). Prazo legal de resposta: 20 dias.',
+        url: 'https://esic.prefeitura.sp.gov.br/',
+        url_label: 'Abrir e-SIC São Paulo',
+      },
+      {
+        passo: 4,
+        titulo: 'Acione CADES, Sala do Clima do TCM-SP, Vereadores e MP-SP',
+        detalhe: 'Leve o protocolo SP156 e a resposta (ou silêncio) do e-SIC ao Conselho Regional de Meio Ambiente da sua Subprefeitura (CADES), à Sala do Clima do TCM-SP ou ao Ministério Público de SP (GAEMA).',
+        url: 'https://portal.tcm.sp.gov.br/',
+        url_label: 'Portal TCM-SP / Sala do Clima',
+      },
+      {
+        passo: 5,
+        titulo: 'Cobre Estado (SEMIL) e Governo Federal (MMA / Congresso)',
+        detalhe: 'Use as Minutas LAI nº 2 (SIC.SP — Refloresta-SP/mananciais) e nº 3 (Fala.BR — PLANAVEG 2025–2028 e recursos federais para arborização urbana) e acompanhe os votos no Congresso MBC.',
+        url: 'https://falabr.cgu.gov.br/',
+        url_label: 'Abrir Fala.BR Federal',
+      },
+    ],
+    matriz_esferas: [
+      {
+        esfera: 'Cidade (Prefeitura de São Paulo)',
+        o_que_responde: 'Arborização de calçadas, praças, parques municipais, manejo/poda, compensações de obras (TCAs) e metas do PMAU e PlanClima SP.',
+        orgaos: 'SVMA · 32 Subprefeituras · CADES · Câmara Municipal · TCM-SP',
+        canais: 'SP156 · e-SIC SP · Ouvidoria Geral · Sala do Clima TCM-SP',
+      },
+      {
+        esfera: 'Estado (Governo de São Paulo)',
+        o_que_responde: 'Proteção de mananciais (Guarapiranga, Billings, Cantareira), parques estaduais, restauração de bacias, PSA e conversão de multas (Refloresta-SP / Nascentes).',
+        orgaos: 'SEMIL · Fundação Florestal · CETESB · ALESP · MP-SP (GAEMA)',
+        canais: 'SIC.SP · Ouvidoria SEMIL · MP-SP',
+      },
+      {
+        esfera: 'União (Governo Federal & Congresso)',
+        o_que_responde: 'Meta nacional de 12 milhões de hectares (PLANAVEG 2025–2028), Fundo Clima, FNMA, PAC Cidades Verdes, IBAMA/INPE e leis nacionais de adaptação.',
+        orgaos: 'MMA · CONAVEG · IBAMA · Câmara dos Deputados · Senado Federal · MPF',
+        canais: 'Fala.BR · Pilar Congresso MBC · Radar de Emendas MBC',
+      },
+    ],
+    minutas_lai: minutasPlantio,
+    video: {
+      id: 'boletim_cobrar_plantio_sp_mbc',
+      titulo: 'Vídeo-Boletim: Como Cobrar Plantio de Árvores em 5 Passos (SP · Estado · União)',
+      subtitulo: 'Roteiro cidadão direto ao ponto — sem juridiquês, com base legal e canais oficiais',
+      duracao_estimada_seg: 85,
+      mp4_rel: 'video/boletim_cobrar_plantio_sp_ptbr.mp4',
+      srt_rel: 'video/boletim_cobrar_plantio_sp_ptbr.srt',
+      cenas: [
+        {
+          id: 'bol-1',
+          inicio_seg: 0,
+          fim_seg: 16,
+          visual: 'abertura_boletim',
+          kicker: 'BOLETIM MBC · PASSO 1',
+          titulo: 'Veja o déficit verde da sua rua no GeoSampa',
+          destaque: 'Antes de cobrar, pegue o dado oficial do seu distrito em 2 minutos',
+          narracao:
+            'Quer cobrar mais árvores no seu bairro com força de lei? O primeiro passo em São Paulo leva dois minutos: abra o mapa oficial GeoSampa e confira a cobertura vegetal do seu distrito.',
+        },
+        {
+          id: 'bol-2',
+          inicio_seg: 16,
+          fim_seg: 33,
+          visual: 'sp156',
+          kicker: 'PASSO 2 · REGISTRO FORMAL',
+          titulo: 'Abra pedido no SP156 e guarde o protocolo',
+          destaque: 'Pedido sem protocolo some; protocolo vira prova administrativa',
+          narracao:
+            'Segundo passo: abra o pedido de plantio de árvore na calçada ou praça pelo SP156 e anote o número do protocolo. Sem protocolo, a cobrança fica só na reclamação; com protocolo, o prazo passa a ser auditável.',
+        },
+        {
+          id: 'bol-3',
+          inicio_seg: 33,
+          fim_seg: 51,
+          visual: 'lai_copiar',
+          kicker: 'PASSO 3 · LEI DE ACESSO À INFORMAÇÃO',
+          titulo: 'Cobre saldo líquido e TCAs no e-SIC São Paulo',
+          destaque: 'Prazo legal de 20 dias (Lei 12.527/2011) · Minuta pronta neste boletim',
+          narracao:
+            'Terceiro passo: copie a nossa minuta pronta e envie gratuitamente no e-SIC da Prefeitura de São Paulo. Pergunte quantas mudas foram plantadas, quantas árvores foram cortadas e quantas sobreviveram na sua subprefeitura. A lei dá vinte dias para resposta.',
+        },
+        {
+          id: 'bol-4',
+          inicio_seg: 51,
+          fim_seg: 69,
+          visual: 'controle_social',
+          kicker: 'PASSO 4 · CONTROLE & ESCALADA',
+          titulo: 'Leve para o CADES, TCM-SP, Vereadores e Estado/União',
+          destaque: 'Município (CADES/TCM) · Estado (SIC.SP/SEMIL) · União (Fala.BR/PLANAVEG)',
+          narracao:
+            'Quarto passo: se a resposta não vier ou faltar execução, leve o protocolo ao conselho CADES da sua região, à Sala do Clima do Tribunal de Contas do Município e acione também o Estado via SIC-SP e o Governo Federal via Fala ponto BR.',
+        },
+        {
+          id: 'bol-5',
+          inicio_seg: 69,
+          fim_seg: 85,
+          visual: 'compartilhar',
+          kicker: 'PASSO 5 · AÇÃO COLETIVA',
+          titulo: 'Uma pessoa incomoda; um bairro informado transforma',
+          destaque: 'Copie o resumo de WhatsApp e envie no grupo da sua rua ou escola',
+          narracao:
+            'Um pedido isolado já faz diferença, mas dez vizinhos cobrando juntos com base na Lei dezessete mil setecentos e noventa e quatro mudam a prioridade da subprefeitura. Compartilhe este boletim agora no grupo do seu bairro.',
+        },
+      ],
+    },
+    nota_nao_acusacao:
+      'Boletim consultivo, educativo e apartidário do Movimento Brasil Conhece (MBC). Todas as minutas LAI nascem em status rascunho_pendente_revisao para revisão humana antes do protocolo oficial. Não constitui acusação contra gestores, servidores ou empresas específicas.',
+    proveniencia: {
+      fonte_sistema: dPlantioSp?.fonte_sistema || 'SVMA_SP_SEMIL_PLANAVEG',
+      fonte_url: dPlantioSp?.fonte_url || 'https://www.prefeitura.sp.gov.br/cidade/secretarias/meio_ambiente/arborizacao_urbana/',
+      coletado_em: dPlantioSp?.coletado_em || new Date().toISOString(),
+      raw_sha256: dPlantioSp?.raw_sha256 || '',
+    },
+  };
+
   const payload = {
-    versao_schema: '1.0.0',
+    versao_schema: '1.1.0',
     gerado_em_utc: new Date().toISOString(),
     protocolo: 'meio_ambiente/PROTOCOLO_AMBIENTAL.md',
     resumo: {
@@ -396,10 +793,12 @@ export function gerarConteudoAmbiental() {
       total_indicadores: indicadores.length,
       total_mitos_verdades: mitosVerdades.length,
       total_comparativos: comparativos.length,
+      total_marcos_legais_plantio: marcosLegais.length,
       total_lacunas: lacunas.length,
       total_minutas_lai: minutasLai.length,
       total_pautas_congresso: pautasCongresso.length,
       total_termos_glossario: glossario.length,
+      total_videos_explicativos: 3,
       kpis_destaque: {
         agua_irrigacao_pct: v('IND-AGUA-IRRIGACAO'),
         agua_perdas_rede_pct: v('IND-AGUA-PERDAS-REDE'),
@@ -409,12 +808,16 @@ export function gerarConteudoAmbiental() {
         lixoes_inadequado_pct: v('IND-RSU-LIXOES'),
         ibama_prescricao_bi: v('IND-IBAMA-PRESCRICAO'),
         ibama_efetivo_pct: v('IND-IBAMA-EFETIVO'),
+        sp_cobertura_urbana_pct: v('IND-SP-COBERTURA-URBANA'),
       },
     },
     fontes_oficiais: fontes,
     indicadores,
     comparativos,
     mitos_verdades: mitosVerdades,
+    el_nino: elNinoConteudo,
+    plantio_sp: plantioSpConteudo,
+    boletim_plantio_sp: boletimPlantioSp,
     guia_cobranca: guiaCobranca,
     lacunas,
     minutas_lai: minutasLai,
@@ -426,6 +829,20 @@ export function gerarConteudoAmbiental() {
   fs.mkdirSync(PROCESSED_DIR, { recursive: true });
   fs.writeFileSync(CONTEUDO_PATH, JSON.stringify(payload, null, 2) + '\n', 'utf8');
   return payload;
+}
+
+function fmtTempoSrt(seg) {
+  const sTotal = Math.max(0, Math.floor(seg));
+  const h = String(Math.floor(sTotal / 3600)).padStart(2, '0');
+  const m = String(Math.floor((sTotal % 3600) / 60)).padStart(2, '0');
+  const s = String(sTotal % 60).padStart(2, '0');
+  return `${h}:${m}:${s},000`;
+}
+
+function gerarArquivoSrt(videoObj) {
+  return (videoObj?.cenas || [])
+    .map((c, idx) => `${idx + 1}\n${fmtTempoSrt(c.inicio_seg)} --> ${fmtTempoSrt(c.fim_seg)}\n${c.narracao}\n`)
+    .join('\n');
 }
 
 export function publicarBundleWeb() {
@@ -447,7 +864,17 @@ export function publicarBundleWeb() {
     ressalvas_metodologicas: parecer.ressalvas_metodologicas,
   };
 
-  fs.mkdirSync(path.dirname(WEB_OUT_JS), { recursive: true });
+  const webDir = path.dirname(WEB_OUT_JS);
+  const videoDir = path.join(webDir, 'video');
+  fs.mkdirSync(videoDir, { recursive: true });
+
+  // Exportar arquivos de legenda .srt determinísticos para os 3 vídeos explicativos
+  for (const vid of [conteudo.el_nino?.video, conteudo.plantio_sp?.video, conteudo.boletim_plantio_sp?.video]) {
+    if (vid?.srt_rel) {
+      fs.writeFileSync(path.join(webDir, vid.srt_rel), gerarArquivoSrt(vid), 'utf8');
+    }
+  }
+
   const js = `/* Gerado automaticamente pelo pipeline determinístico do Pilar Meio Ambiente (MBC) — Aprovado pelo Agente 2 */\nwindow.MEIO_AMBIENTE_MBC_DATA = ${JSON.stringify(conteudo, null, 2)};\n`;
   fs.writeFileSync(WEB_OUT_JS, js, 'utf8');
   return { arquivo: WEB_OUT_JS, bytes: Buffer.byteLength(js, 'utf8'), veredito_agente2: parecer.veredito };

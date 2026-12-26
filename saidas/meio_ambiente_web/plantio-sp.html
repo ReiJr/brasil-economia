@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b4f3a" />
+  <meta name="description" content="Plano de Plantio de Árvores em São Paulo: leis, decretos, PMAU, PlanClima SP, GeoSampa, TCM-SP, Refloresta-SP e PLANAVEG. Veja o que já existe, o que falta e como cobrar." />
+  <title>Plano de Plantio · São Paulo (com Vídeo) — Meio Ambiente · MBC</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="mode-cidadao">
+  <header class="hero">
+    <div class="container">
+      <div class="hero-top">
+        <div>
+          <div class="hero-eyebrow">
+            <span class="hero-dot" aria-hidden="true"></span>
+            <span>Pilar 4 · Guia Cidade de São Paulo · Município, Estado &amp; União</span>
+          </div>
+          <h1>Plano de Plantio de São Paulo: o que a lei já garante e o que falta</h1>
+          <p class="hero-lead" id="sp-subtitulo">
+            Levantamento auditado das leis, decretos e planos de arborização de São Paulo (PMAU, Lei nº 17.794/2022, Decreto nº 61.859/2022, PlanClima SP), integrados ao Estado (Refloresta-SP) e à União (PLANAVEG).
+          </p>
+        </div>
+
+        <div class="mode-switch" role="group" aria-label="Modo de leitura">
+          <button type="button" class="mode-btn active" data-mode="cidadao" aria-pressed="true">Modo Cidadão</button>
+          <button type="button" class="mode-btn" data-mode="auditoria" aria-pressed="false">Modo Auditoria</button>
+        </div>
+      </div>
+
+      <div class="kpi-strip">
+        <div class="kpi-box">
+          <strong id="sp-kpi-total">—</strong>
+          <span>Cobertura vegetal total de SP (puxada por mananciais rurais)</span>
+        </div>
+        <div class="kpi-box">
+          <strong id="sp-kpi-urbana">—</strong>
+          <span>Cobertura real na Zona Urbana consolidada (SVMA / LiDAR)</span>
+        </div>
+        <div class="kpi-box">
+          <strong id="sp-kpi-rural">—</strong>
+          <span>Cobertura na Zona Rural / áreas de proteção (31,8% da cidade)</span>
+        </div>
+        <div class="kpi-box">
+          <strong id="sp-kpi-marcos">—</strong>
+          <span>Leis, decretos, planos e controles mapeados (SP · Estado · União)</span>
+        </div>
+        <div class="kpi-box">
+          <strong id="sp-kpi-planaveg">—</strong>
+          <span>Meta nacional PLANAVEG 2025–2028 até 2030</span>
+        </div>
+      </div>
+
+      <div class="subnav-pills">
+        <a class="subnav-pill" href="index.html">← Voltar a Mitos &amp; Verdades</a>
+        <a class="subnav-pill" href="el-nino.html">El Niño (com Vídeo)</a>
+        <a class="subnav-pill active" href="plantio-sp.html">Plano de Plantio · São Paulo</a>
+        <a class="subnav-pill" href="boletim-plantio-sp.html">Boletim: Como Cobrar Plantio →</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="protocol-banner">
+    <div class="container">
+      <strong>Fontes Oficiais Verificadas:</strong> SVMA/GeoSampa, TCM-SP, SEMIL e Ministério do Meio Ambiente — conteúdo aberto, apartidário e auditável.
+      <span class="auditoria-only"> · Proveniência SHA-256 conferida pelo Agente 2 (protocolo de não-acusação).</span>
+    </div>
+  </div>
+
+  <main class="main-content" id="conteudo-principal">
+    <div class="container">
+      <nav class="quick-toc" aria-label="Atalhos desta página">
+        <span class="quick-toc-lbl">Ir direto para:</span>
+        <a href="#sec-video-sp">Vídeo narrado</a>
+        <a href="#sec-grafico-sp">Cobertura Real (33,65%)</a>
+        <a href="#sec-raiox-sp">Já existe × Falta</a>
+        <a href="#sec-leis-sp">Leis &amp; Planos</a>
+        <a href="#sec-cobrar-sp">Como cobrar</a>
+      </nav>
+
+      <!-- VÍDEO EXPLICATIVO -->
+      <section id="sec-video-sp" class="card" aria-label="Vídeo explicativo sobre o Plano de Plantio de São Paulo" style="margin-bottom:22px">
+        <div id="player-plantio-sp"></div>
+      </section>
+
+      <!-- GRÁFICO SVG: O NÚMERO QUE ENGANA EM SÃO PAULO -->
+      <section id="sec-grafico-sp" class="card" style="margin-bottom:22px">
+        <h2 id="sp-chart-title">O número que engana em São Paulo: cobertura total × Zona Urbana</h2>
+        <p class="card-sub" id="sp-chart-sub"></p>
+        <div id="sp-chart-svg" class="chart-svg-wrap"></div>
+        <p class="chart-conclusao" id="sp-chart-conclusao"></p>
+      </section>
+
+      <!-- DIAGNÓSTICO EM 3 COLUNAS: JÁ EXISTE | FALTA | POSSÍVEL FAZER JÁ -->
+      <section id="sec-raiox-sp" class="card" style="margin-bottom:22px">
+        <h2>Raio-X do Plano de Plantio em São Paulo</h2>
+        <p class="card-sub">Separação objetiva entre o que já está garantido em lei, onde a execução trava hoje e o que é viável exigir imediatamente.</p>
+        <div class="cards-grid-3" style="margin-top:14px">
+          <article class="cobrar-box">
+            <h4>1. O que JÁ existe (Leis &amp; Planos)</h4>
+            <ul id="sp-lista-existe"></ul>
+          </article>
+          <article class="vetor-box" style="background:var(--red-soft);border-color:#f2b8b5">
+            <h4>2. O que FALTA na prática</h4>
+            <ul id="sp-lista-falta" style="margin:0;padding-left:18px;font-size:0.9rem;color:var(--ink)"></ul>
+          </article>
+          <article class="vetor-box estado">
+            <h4>3. O que É POSSÍVEL fazer já</h4>
+            <ul id="sp-lista-possivel" style="margin:0;padding-left:18px;font-size:0.9rem;color:var(--ink)"></ul>
+          </article>
+        </div>
+
+        <details class="mito-details" style="margin-top:14px">
+          <summary><span>Ver contraponto técnico equilibrado (desafios reais de arborizar uma metrópole)</span><span class="details-hint">Expandir ▾</span></summary>
+          <div class="mito-details-body">
+            <p id="sp-contraponto" style="margin:0"></p>
+          </div>
+        </details>
+      </section>
+
+      <!-- MARCOS LEGAIS & ADMINISTRATIVOS (FILTRÁVEL POR ESFERA) -->
+      <section id="sec-leis-sp" class="card" style="margin-bottom:22px">
+        <div class="section-head">
+          <div>
+            <h2>Leis, Decretos, Planos &amp; Órgãos de Controle (Cidade · Estado · União)</h2>
+            <p class="card-sub">Filtre por esfera de governo e clique em qualquer norma para ver o que ela garante, o que falta e como cobrar.</p>
+          </div>
+          <div class="chips-row" id="filtros-esfera" role="group" aria-label="Filtrar marcos legais por esfera">
+            <button type="button" class="chip active" data-esfera="todos">Todas as esferas</button>
+            <button type="button" class="chip" data-esfera="municipio_sp">Cidade de São Paulo</button>
+            <button type="button" class="chip" data-esfera="estado_sp">Estado de SP</button>
+            <button type="button" class="chip" data-esfera="uniao">Governo Federal</button>
+          </div>
+        </div>
+        <div class="results-toolbar">
+          <p class="results-meta" id="sp-contagem-marcos" style="margin:0"></p>
+          <button type="button" class="btn btn-secondary btn-sm" id="btn-toggle-marcos" aria-pressed="false">Expandir todas as normas</button>
+        </div>
+        <div id="lista-marcos-legais" class="cards-stack"></div>
+      </section>
+
+      <!-- CTA PARA O BOLETIM PRÁTICO DE COBRANÇA -->
+      <section id="sec-cobrar-sp" class="cobrar-box" style="padding:20px;margin-bottom:18px">
+        <h2 style="margin:0 0 8px;font-size:1.35rem">Pronto para sair do diagnóstico e cobrar na prática?</h2>
+        <p style="margin:0 0 14px;font-size:0.95rem">
+          Preparamos o <strong>Boletim Cidadão Como Cobrar o Plano de Plantio</strong> (com vídeo explicativo narrado, roteiro em 5 passos, 3 minutas LAI prontas para São Paulo, Estado e União e botão de compartilhamento no WhatsApp).
+        </p>
+        <div class="lai-actions">
+          <a class="btn btn-primary" href="boletim-plantio-sp.html">Abrir Boletim: Como Cobrar Plantio (com Vídeo) →</a>
+          <a class="btn btn-secondary" href="el-nino.html">Ver Especial El Niño (com Vídeo)</a>
+        </div>
+      </section>
+
+      <div class="auditoria-only audit-meta-box" id="sp-sha-box"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Movimento Brasil Conhece (MBC) — Plano de Plantio (São Paulo)</strong>
+        <p>SVMA/GeoSampa · Lei 17.794/2022 · Decreto 61.859/2022 · TCM-SP · SEMIL · MMA PLANAVEG · Zero CDNs.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Meio Ambiente</a>
+        <a href="boletim-plantio-sp.html">Boletim Como Cobrar</a>
+        <a href="el-nino.html">El Niño</a>
+        <a href="../index.html">Portal MBC</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="dados_meio_ambiente.js"></script>
+  <script src="video-player.js"></script>
+  <script>
+    (function () {
+      const DATA = window.MEIO_AMBIENTE_MBC_DATA;
+      const sp = DATA && DATA.plantio_sp;
+      if (!sp) return;
+
+      const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+      const fmtPct = (v) => `${Number(v || 0).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}%`;
+
+      document.getElementById('sp-subtitulo').textContent = sp.subtitulo;
+      document.getElementById('sp-kpi-total').textContent = fmtPct(sp.kpis_sp.cobertura_total_pct);
+      document.getElementById('sp-kpi-urbana').textContent = fmtPct(sp.kpis_sp.zona_urbana_pct);
+      document.getElementById('sp-kpi-rural').textContent = fmtPct(sp.kpis_sp.zona_rural_pct);
+      document.getElementById('sp-kpi-marcos').textContent = String((sp.marcos_legais || []).length);
+      document.getElementById('sp-kpi-planaveg').textContent = `${sp.kpis_sp.planaveg_meta_mi_ha} mi ha`;
+
+      window.montarPlayerExplicativoMbc('player-plantio-sp', sp.video);
+
+      // Gráfico SVG de cobertura vegetal SP
+      const comp = sp.comparativo_sp_cobertura;
+      document.getElementById('sp-chart-title').textContent = comp.titulo;
+      document.getElementById('sp-chart-sub').textContent = comp.subtitulo;
+      document.getElementById('sp-chart-conclusao').innerHTML = `<strong>Por que isso importa:</strong> ${esc(comp.conclusao_escala)}`;
+
+      const barH = 30, gap = 16, labelW = 265, chartW = 260, totalW = labelW + chartW + 80;
+      const totalH = comp.itens.length * (barH + gap) + 12;
+      const cor = (c) => (c === 'estado' ? '#a31f16' : c === 'misto' ? '#8c5a04' : '#0b4f3a');
+      document.getElementById('sp-chart-svg').innerHTML = `
+        <svg viewBox="0 0 ${totalW} ${totalH}" width="100%" role="img" aria-label="${esc(comp.titulo)}">
+          ${comp.itens
+            .map((it, i) => {
+              const y = i * (barH + gap) + 6;
+              const w = Math.max(8, Math.round((it.valor / 100) * chartW));
+              return `<g>
+                <text x="${labelW - 10}" y="${y + 19}" text-anchor="end" font-size="12.5" fill="#102029" font-family="Inter, Segoe UI, sans-serif">${esc(it.label)}</text>
+                <rect x="${labelW}" y="${y + 3}" width="${chartW}" height="${barH - 6}" rx="6" fill="#eef3f0"/>
+                <rect x="${labelW}" y="${y + 3}" width="${w}" height="${barH - 6}" rx="6" fill="${cor(it.categoria)}"/>
+                <text x="${labelW + chartW + 10}" y="${y + 19}" font-size="13" font-weight="700" fill="#102029" font-family="Inter, Segoe UI, sans-serif">${fmtPct(it.valor)}</text>
+              </g>`;
+            })
+            .join('')}
+        </svg>`;
+
+      document.getElementById('sp-lista-existe').innerHTML = sp.diagnostico_3_colunas.o_que_ja_existe.map((x) => `<li>${esc(x)}</li>`).join('');
+      document.getElementById('sp-lista-falta').innerHTML = sp.diagnostico_3_colunas.o_que_falta_na_pratica.map((x) => `<li>${esc(x)}</li>`).join('');
+      document.getElementById('sp-lista-possivel').innerHTML = sp.diagnostico_3_colunas.o_que_e_possivel_fazer_ja.map((x) => `<li>${esc(x)}</li>`).join('');
+      document.getElementById('sp-contraponto').textContent = sp.contraponto_equilibrado;
+
+      const esferaLabel = { municipio_sp: 'Cidade de São Paulo', estado_sp: 'Estado de SP', uniao: 'Governo Federal' };
+      const esferaCls = { municipio_sp: 'pill-verdade', estado_sp: 'pill-blue', uniao: 'pill-meia' };
+
+      let marcosExpandidos = false;
+      function renderMarcos(filtro) {
+        const lista = (sp.marcos_legais || []).filter((m) => filtro === 'todos' || m.esfera === filtro);
+        const cont = document.getElementById('sp-contagem-marcos');
+        if (cont) cont.textContent = `Exibindo ${lista.length} de ${(sp.marcos_legais || []).length} normas e órgãos mapeados.`;
+        document.getElementById('lista-marcos-legais').innerHTML = lista
+          .map(
+            (m) => `
+            <article class="lai-card">
+              <div class="mito-head">
+                <span class="pill ${esferaCls[m.esfera] || ''}">${esc(esferaLabel[m.esfera] || m.esfera)}</span>
+                <span class="pill">${esc(m.tipo_ato)}</span>
+              </div>
+              <h3 class="card-title">${esc(m.identificacao)}</h3>
+              <p style="margin:0 0 8px;font-size:0.86rem;color:var(--ink-soft)"><strong>O que garante:</strong> ${esc(m.resumo_o_que_garante)}</p>
+              <details class="mito-details" ${marcosExpandidos ? 'open' : ''}>
+                <summary><span>Ver o que falta na prática e como cobrar (${esc(m.orgao_responsavel)})</span><span class="details-hint">Detalhes ▾</span></summary>
+                <div class="mito-details-body">
+                  <div class="cards-grid-2" style="margin-bottom:0">
+                    <div class="vetor-box" style="background:var(--red-soft);border-color:#f2b8b5">
+                      <h4>O que falta na prática</h4>
+                      <p>${esc(m.o_que_falta_pratica)}</p>
+                    </div>
+                    <div class="cobrar-box">
+                      <h4>Como cobrar</h4>
+                      <p style="margin:0;font-size:0.89rem">${esc(m.como_cidadao_cobra)}</p>
+                    </div>
+                  </div>
+                </div>
+              </details>
+            </article>`
+          )
+          .join('');
+      }
+
+      let esferaAtiva = 'todos';
+      document.querySelectorAll('#filtros-esfera .chip').forEach((chip) => {
+        chip.addEventListener('click', () => {
+          esferaAtiva = chip.dataset.esfera;
+          document.querySelectorAll('#filtros-esfera .chip').forEach((c) => c.classList.toggle('active', c === chip));
+          renderMarcos(esferaAtiva);
+        });
+      });
+
+      const btnToggleMarcos = document.getElementById('btn-toggle-marcos');
+      btnToggleMarcos?.addEventListener('click', () => {
+        marcosExpandidos = !marcosExpandidos;
+        btnToggleMarcos.setAttribute('aria-pressed', String(marcosExpandidos));
+        btnToggleMarcos.textContent = marcosExpandidos ? 'Recolher detalhes das normas' : 'Expandir todas as normas';
+        renderMarcos(esferaAtiva);
+      });
+
+      renderMarcos('todos');
+
+      document.getElementById('sp-sha-box').innerHTML =
+        `<strong>Auditoria Agente 2:</strong> Fonte oficial <a href="${esc(sp.proveniencia.fonte_url)}" target="_blank" rel="noopener noreferrer">${esc(sp.proveniencia.fonte_sistema)}</a> · Coletado em ${esc(sp.proveniencia.coletado_em)} · SHA-256: ${esc(sp.proveniencia.raw_sha256)}`;
+
+      document.querySelectorAll('.mode-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const modo = btn.dataset.mode;
+          document.body.classList.toggle('mode-cidadao', modo === 'cidadao');
+          document.body.classList.toggle('mode-auditoria', modo === 'auditoria');
+          document.querySelectorAll('.mode-btn').forEach((b) => {
+            const ativo = b.dataset.mode === modo;
+            b.classList.toggle('active', ativo);
+            b.setAttribute('aria-pressed', String(ativo));
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

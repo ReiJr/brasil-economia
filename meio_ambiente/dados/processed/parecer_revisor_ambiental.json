@@ -1,18 +1,18 @@
 {
   "agente": "Agente 2 — Revisor de Dados, Anti-Viés e Não-Acusação (Meio Ambiente)",
-  "gerado_em_utc": "2026-12-26T05:18:59.840Z",
+  "gerado_em_utc": "2026-12-26T19:47:38.177Z",
   "veredito": "APROVADO",
   "aprovado": true,
-  "total_checks": 8,
-  "checks_aprovados": 8,
+  "total_checks": 10,
+  "checks_aprovados": 10,
   "total_erros": 0,
   "resumo_base": {
-    "fontes_oficiais": 6,
-    "indicadores_ambientais": 15,
+    "fontes_oficiais": 8,
+    "indicadores_ambientais": 18,
     "comparativos_escala": 4,
     "cards_mitos_verdades": 8,
-    "lacunas_ambientais": 4,
-    "minutas_lai": 4,
+    "lacunas_ambientais": 7,
+    "minutas_lai": 7,
     "pautas_congresso_ambiente": 17
   },
   "advogado_do_diabo": {
@@ -25,19 +25,25 @@
       "id": "integridade_raw_sha256",
       "ok": true,
       "categoria": "Proveniência SHA-256",
-      "detalhe": "6/6 arquivos brutos em raw/ íntegros com hash SHA-256 verificado"
+      "detalhe": "8/8 arquivos brutos em raw/ íntegros com hash SHA-256 verificado"
     },
     {
       "id": "proveniencia_indicadores",
       "ok": true,
       "categoria": "Proveniência Oficial",
-      "detalhe": "15/15 indicadores oficiais com proveniência completa"
+      "detalhe": "18/18 indicadores oficiais com proveniência completa"
     },
     {
       "id": "proveniencia_lacunas",
       "ok": true,
       "categoria": "Proveniência Oficial",
-      "detalhe": "4/4 lacunas ambientais com proveniência oficial completa"
+      "detalhe": "7/7 lacunas ambientais (incluindo SP, Estado e União) com proveniência oficial completa"
+    },
+    {
+      "id": "marcos_legais_plantio_auditados",
+      "ok": true,
+      "categoria": "MVP São Paulo & El Niño",
+      "detalhe": "8/8 marcos legais (SP, Estado e União) e 2 dossiês temáticos (El Niño + Plantio SP) com proveniência SHA-256"
     },
     {
       "id": "consistencia_matematica_comparativos",
@@ -49,13 +55,19 @@
       "id": "lai_human_in_the_loop",
       "ok": true,
       "categoria": "Human-in-the-Loop (LAI)",
-      "detalhe": "4/4 minutas LAI ambientais em status rascunho_pendente_revisao"
+      "detalhe": "7/7 minutas LAI ambientais em status rascunho_pendente_revisao"
     },
     {
       "id": "cards_mitos_verdades_auditados",
       "ok": true,
       "categoria": "Escala, Simetria & Proveniência",
       "detalhe": "8/8 cards Mito vs. Verdade validados contra indicadores SQLite, steelmanning e ações cívicas"
+    },
+    {
+      "id": "videos_explicativos_estruturados",
+      "ok": true,
+      "categoria": "Conteúdo Multimídia & Acessibilidade",
+      "detalhe": "3 roteiros de vídeo explicativo (El Niño, Plano de Plantio SP e Boletim Como Cobrar) com >= 5 cenas, legendas e transcrição auditados"
     },
     {
       "id": "regra_nao_acusacao",

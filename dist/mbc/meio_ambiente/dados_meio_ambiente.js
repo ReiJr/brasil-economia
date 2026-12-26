@@ -1,17 +1,19 @@
 /* Gerado automaticamente pelo pipeline determinístico do Pilar Meio Ambiente (MBC) — Aprovado pelo Agente 2 */
 window.MEIO_AMBIENTE_MBC_DATA = {
-  "versao_schema": "1.0.0",
-  "gerado_em_utc": "2026-12-26T05:18:59.681Z",
+  "versao_schema": "1.1.0",
+  "gerado_em_utc": "2026-12-26T19:42:23.041Z",
   "protocolo": "meio_ambiente/PROTOCOLO_AMBIENTAL.md",
   "resumo": {
-    "total_fontes_oficiais": 6,
-    "total_indicadores": 15,
+    "total_fontes_oficiais": 8,
+    "total_indicadores": 18,
     "total_mitos_verdades": 8,
     "total_comparativos": 4,
-    "total_lacunas": 4,
-    "total_minutas_lai": 4,
+    "total_marcos_legais_plantio": 8,
+    "total_lacunas": 7,
+    "total_minutas_lai": 7,
     "total_pautas_congresso": 17,
     "total_termos_glossario": 14,
+    "total_videos_explicativos": 3,
     "kpis_destaque": {
       "agua_irrigacao_pct": 50.5,
       "agua_perdas_rede_pct": 39.5,
@@ -20,7 +22,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "reciclagem_secos_pct": 8.7,
       "lixoes_inadequado_pct": 40.3,
       "ibama_prescricao_bi": 1.65,
-      "ibama_efetivo_pct": 52
+      "ibama_efetivo_pct": 52,
+      "sp_cobertura_urbana_pct": 33.65
     }
   },
   "fontes_oficiais": [
@@ -32,8 +35,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "periodo_referencia": "Ano-base 2024 (Panorama 2025)",
       "fonte_url": "https://www.abrema.org.br/panorama/",
       "arquivo_raw": "abrema_residuos_solidos.json",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "0761a73cfa92901e23272d11230b08b545e6885477830ae2172052980b9d2ee1"
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "dba055f8353d8167b16d411a8171e9b6804986faa1da1b72e249f5ca322b6c5e"
     },
     {
       "fonte_id": "ANA_CONJUNTURA",
@@ -43,8 +46,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "periodo_referencia": "2024–2025 (Consolidado)",
       "fonte_url": "https://www.gov.br/ana/pt-br/assuntos/gestao-das-aguas/panorama-das-aguas/conjuntura-dos-recursos-hidricos",
       "arquivo_raw": "ana_conjuntura_recursos_hidricos.json",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "b03d48b9614e0cd107e6b7401427b04d29a65b28e07f3005788ef0c4ce077f31"
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "60e209622417830188a8a8ee3fbc50263e354691f2e00430f8fdc0168e48952c"
     },
     {
       "fonte_id": "IBAMA_SIOP_FISCALIZACAO",
@@ -54,8 +57,19 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "periodo_referencia": "2020–2024",
       "fonte_url": "https://dadosabertos.ibama.gov.br/",
       "arquivo_raw": "ibama_multas_fiscalizacao_orcamento.json",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "c211183793c4dda7616766ecf724858a0e0798e5c09909b4bbc907c5d497f6b7"
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "545d3008728c43702a13f757a1da8bb731d152d9c03183d5eda6d29b8e0d7674"
+    },
+    {
+      "fonte_id": "INPE_INMET_CEMADEN_EL_NINO",
+      "fonte_sistema": "PAINEL_EL_NINO_GOVBR",
+      "orgao_publicador": "INPE/CPTEC · INMET · CEMADEN · ANA (Painel El Niño Federal)",
+      "titulo_base": "Monitoramento Integrado do El Niño, Impactos Regionais no Brasil e Diretrizes de Adaptação",
+      "periodo_referencia": "Ciclos Recentes (2023–2026)",
+      "fonte_url": "https://www.gov.br/cemaden/pt-br",
+      "arquivo_raw": "el_nino_inpe_inmet_cemaden.json",
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "3e1b222fd3765bf836b4d6b6520a2c4dae582ab8e59b601b86d009e3fef2fa31"
     },
     {
       "fonte_id": "INPE_PRODES_MAPBIOMAS",
@@ -65,8 +79,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "periodo_referencia": "2024–2025",
       "fonte_url": "https://terrabrasilis.dpi.inpe.br/",
       "arquivo_raw": "inpe_prodes_mapbiomas_desmatamento.json",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "7ea41ddf75d65a02cfae26ad6cf12ad6fda08aef34485983eba13388a09c5fed"
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "8adf3786b141bfcca50a61875a0019cecb1e87784366bae4bab67d4e04f01ad2"
     },
     {
       "fonte_id": "SEEG_OBSERVATORIO_CLIMA",
@@ -76,8 +90,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "periodo_referencia": "Ano-base 2023 (Publicado 2024)",
       "fonte_url": "https://seeg.eco.br/",
       "arquivo_raw": "seeg_emissoes_gee_brasil.json",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "a08dcb60e4ee34f48bb5102116200f186127167c9f6991b7ff89a4fb8fb80a42"
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "31ddce02e743301b1e16682ebb7a2c9a276bfec10c955ce707f388ec662c8fa2"
     },
     {
       "fonte_id": "SINISA_SNIS",
@@ -87,8 +101,19 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "periodo_referencia": "2023–2024 (Consolidado)",
       "fonte_url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa",
       "arquivo_raw": "sinisa_snis_saneamento.json",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "c95d59b892aa9abc0da239fea61a4ccd2dddbb240982d30a3f0f25aea463818a"
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "9bcfb9c2321712907eae79c1a77ed43e5edbdc7ab6430c82f2e5bb8844a715b6"
+    },
+    {
+      "fonte_id": "SP_SVMA_SEMIL_PLANAVEG",
+      "fonte_sistema": "SVMA_SP_SEMIL_PLANAVEG",
+      "orgao_publicador": "Prefeitura de São Paulo (SVMA/GeoSampa) · TCM-SP · SEMIL-SP · MMA (PLANAVEG)",
+      "titulo_base": "Arcabouço Legal, Cobertura Vegetal e Metas de Plantio — MVP Cidade de São Paulo, Estado de SP e União",
+      "periodo_referencia": "2020–2028 (Leis e Planos Vigentes)",
+      "fonte_url": "https://www.prefeitura.sp.gov.br/cidade/secretarias/meio_ambiente/arborizacao_urbana/",
+      "arquivo_raw": "plano_plantio_sp_estado_uniao.json",
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "6f51aba8b68eb6b159a9fe750ad861558c9ce5cb014b815760ef9cd3233da810"
     }
   ],
   "indicadores": [
@@ -105,8 +130,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "fonte_id": "ANA_CONJUNTURA",
       "fonte_sistema": "ANA_CONJUNTURA",
       "fonte_url": "https://www.gov.br/ana/pt-br/assuntos/gestao-das-aguas/panorama-das-aguas/conjuntura-dos-recursos-hidricos",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "b03d48b9614e0cd107e6b7401427b04d29a65b28e07f3005788ef0c4ce077f31"
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "60e209622417830188a8a8ee3fbc50263e354691f2e00430f8fdc0168e48952c"
     },
     {
       "indicador_id": "IND-AGUA-PERDAS-REDE",
@@ -121,8 +146,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "fonte_id": "SINISA_SNIS",
       "fonte_sistema": "SINISA_SNIS",
       "fonte_url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "c95d59b892aa9abc0da239fea61a4ccd2dddbb240982d30a3f0f25aea463818a"
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "9bcfb9c2321712907eae79c1a77ed43e5edbdc7ab6430c82f2e5bb8844a715b6"
     },
     {
       "indicador_id": "IND-AGUA-URBANO",
@@ -137,8 +162,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "fonte_id": "ANA_CONJUNTURA",
       "fonte_sistema": "ANA_CONJUNTURA",
       "fonte_url": "https://www.gov.br/ana/pt-br/assuntos/gestao-das-aguas/panorama-das-aguas/conjuntura-dos-recursos-hidricos",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "b03d48b9614e0cd107e6b7401427b04d29a65b28e07f3005788ef0c4ce077f31"
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "60e209622417830188a8a8ee3fbc50263e354691f2e00430f8fdc0168e48952c"
     },
     {
       "indicador_id": "IND-ESGOTO-TRATADO",
@@ -153,8 +178,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "fonte_id": "SINISA_SNIS",
       "fonte_sistema": "SINISA_SNIS",
       "fonte_url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "c95d59b892aa9abc0da239fea61a4ccd2dddbb240982d30a3f0f25aea463818a"
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "9bcfb9c2321712907eae79c1a77ed43e5edbdc7ab6430c82f2e5bb8844a715b6"
     },
     {
       "indicador_id": "IND-DESMAT-AMAZONIA-2025",
@@ -169,8 +194,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "fonte_id": "INPE_PRODES_MAPBIOMAS",
       "fonte_sistema": "INPE_PRODES_MAPBIOMAS",
       "fonte_url": "https://terrabrasilis.dpi.inpe.br/",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "7ea41ddf75d65a02cfae26ad6cf12ad6fda08aef34485983eba13388a09c5fed"
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "8adf3786b141bfcca50a61875a0019cecb1e87784366bae4bab67d4e04f01ad2"
     },
     {
       "indicador_id": "IND-DESMAT-CERRADO-2025",
@@ -185,8 +210,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "fonte_id": "INPE_PRODES_MAPBIOMAS",
       "fonte_sistema": "INPE_PRODES_MAPBIOMAS",
       "fonte_url": "https://terrabrasilis.dpi.inpe.br/",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "7ea41ddf75d65a02cfae26ad6cf12ad6fda08aef34485983eba13388a09c5fed"
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "8adf3786b141bfcca50a61875a0019cecb1e87784366bae4bab67d4e04f01ad2"
     },
     {
       "indicador_id": "IND-GEE-AGROPECUARIA",
@@ -201,8 +226,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "fonte_id": "SEEG_OBSERVATORIO_CLIMA",
       "fonte_sistema": "SEEG_OC_MCTI",
       "fonte_url": "https://seeg.eco.br/",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "a08dcb60e4ee34f48bb5102116200f186127167c9f6991b7ff89a4fb8fb80a42"
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "31ddce02e743301b1e16682ebb7a2c9a276bfec10c955ce707f388ec662c8fa2"
     },
     {
       "indicador_id": "IND-GEE-ENERGIA",
@@ -217,8 +242,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "fonte_id": "SEEG_OBSERVATORIO_CLIMA",
       "fonte_sistema": "SEEG_OC_MCTI",
       "fonte_url": "https://seeg.eco.br/",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "a08dcb60e4ee34f48bb5102116200f186127167c9f6991b7ff89a4fb8fb80a42"
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "31ddce02e743301b1e16682ebb7a2c9a276bfec10c955ce707f388ec662c8fa2"
     },
     {
       "indicador_id": "IND-GEE-USO-TERRA",
@@ -233,8 +258,56 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "fonte_id": "SEEG_OBSERVATORIO_CLIMA",
       "fonte_sistema": "SEEG_OC_MCTI",
       "fonte_url": "https://seeg.eco.br/",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "a08dcb60e4ee34f48bb5102116200f186127167c9f6991b7ff89a4fb8fb80a42"
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "31ddce02e743301b1e16682ebb7a2c9a276bfec10c955ce707f388ec662c8fa2"
+    },
+    {
+      "indicador_id": "IND-PLANAVEG-META-2030",
+      "eixo": "clima_emissoes",
+      "titulo": "Meta nacional de restauração de vegetação nativa (PLANAVEG / Acordo de Paris)",
+      "valor": 12,
+      "unidade": "milhões de hectares até 2030",
+      "periodo": "Ciclo 2025–2028 (meta 2030)",
+      "vetor_responsavel": "estado",
+      "resumo_cidadao": "O Governo Federal comprometeu-se via Decreto nº 8.972/2017 e PLANAVEG 2025–2028 a restaurar 12 milhões de hectares (9 mi ha privados, 2 mi ha públicos e 1 mi ha em SAF/pastagens).",
+      "nota_metodologica": "CONAVEG / MMA — PLANAVEG 2025–2028.",
+      "fonte_id": "SP_SVMA_SEMIL_PLANAVEG",
+      "fonte_sistema": "SVMA_SP_SEMIL_PLANAVEG",
+      "fonte_url": "https://www.prefeitura.sp.gov.br/cidade/secretarias/meio_ambiente/arborizacao_urbana/",
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "6f51aba8b68eb6b159a9fe750ad861558c9ce5cb014b815760ef9cd3233da810"
+    },
+    {
+      "indicador_id": "IND-SP-COBERTURA-TOTAL",
+      "eixo": "clima_emissoes",
+      "titulo": "Cobertura vegetal total do Município de São Paulo (SVMA/GeoSampa)",
+      "valor": 48.18,
+      "unidade": "% do território municipal",
+      "periodo": "Mapeamento LiDAR SVMA (pub. 2020)",
+      "vetor_responsavel": "estado",
+      "resumo_cidadao": "São Paulo tem 48,18% (735,99 km²) de cobertura vegetal no total, mas o número esconde forte concentração na Zona Rural/mananciais (79,37%) frente à Zona Urbana (33,65%).",
+      "nota_metodologica": "Relatório Final do Mapeamento Digital da Cobertura Vegetal do Município de São Paulo (SVMA/GeoSampa).",
+      "fonte_id": "SP_SVMA_SEMIL_PLANAVEG",
+      "fonte_sistema": "SVMA_SP_SEMIL_PLANAVEG",
+      "fonte_url": "https://www.prefeitura.sp.gov.br/cidade/secretarias/meio_ambiente/arborizacao_urbana/",
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "6f51aba8b68eb6b159a9fe750ad861558c9ce5cb014b815760ef9cd3233da810"
+    },
+    {
+      "indicador_id": "IND-SP-COBERTURA-URBANA",
+      "eixo": "clima_emissoes",
+      "titulo": "Cobertura vegetal na Zona Urbana consolidada de São Paulo",
+      "valor": 33.65,
+      "unidade": "% da Zona Urbana (68,22% da cidade)",
+      "periodo": "Mapeamento LiDAR SVMA (pub. 2020)",
+      "vetor_responsavel": "estado",
+      "resumo_cidadao": "Onde vive a maioria da população paulistana, a cobertura cai para 33,65% — com severa desigualdade entre bairros arborizados e periferias que viram ilhas de calor.",
+      "nota_metodologica": "SVMA / GeoSampa. Estudos USP e TCM-SP associam o déficit arbóreo periférico a temperaturas superficiais bem mais altas.",
+      "fonte_id": "SP_SVMA_SEMIL_PLANAVEG",
+      "fonte_sistema": "SVMA_SP_SEMIL_PLANAVEG",
+      "fonte_url": "https://www.prefeitura.sp.gov.br/cidade/secretarias/meio_ambiente/arborizacao_urbana/",
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "6f51aba8b68eb6b159a9fe750ad861558c9ce5cb014b815760ef9cd3233da810"
     },
     {
       "indicador_id": "IND-IBAMA-ARRECADACAO-2024",
@@ -249,8 +322,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "fonte_id": "IBAMA_SIOP_FISCALIZACAO",
       "fonte_sistema": "IBAMA_DADOS_ABERTOS_SIOP",
       "fonte_url": "https://dadosabertos.ibama.gov.br/",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "c211183793c4dda7616766ecf724858a0e0798e5c09909b4bbc907c5d497f6b7"
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "545d3008728c43702a13f757a1da8bb731d152d9c03183d5eda6d29b8e0d7674"
     },
     {
       "indicador_id": "IND-IBAMA-EFETIVO",
@@ -265,8 +338,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "fonte_id": "IBAMA_SIOP_FISCALIZACAO",
       "fonte_sistema": "IBAMA_DADOS_ABERTOS_SIOP",
       "fonte_url": "https://dadosabertos.ibama.gov.br/",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "c211183793c4dda7616766ecf724858a0e0798e5c09909b4bbc907c5d497f6b7"
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "545d3008728c43702a13f757a1da8bb731d152d9c03183d5eda6d29b8e0d7674"
     },
     {
       "indicador_id": "IND-IBAMA-PRESCRICAO",
@@ -281,8 +354,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "fonte_id": "IBAMA_SIOP_FISCALIZACAO",
       "fonte_sistema": "IBAMA_DADOS_ABERTOS_SIOP",
       "fonte_url": "https://dadosabertos.ibama.gov.br/",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "c211183793c4dda7616766ecf724858a0e0798e5c09909b4bbc907c5d497f6b7"
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "545d3008728c43702a13f757a1da8bb731d152d9c03183d5eda6d29b8e0d7674"
     },
     {
       "indicador_id": "IND-ORCAMENTO-AMBIENTAL",
@@ -297,8 +370,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "fonte_id": "IBAMA_SIOP_FISCALIZACAO",
       "fonte_sistema": "IBAMA_DADOS_ABERTOS_SIOP",
       "fonte_url": "https://dadosabertos.ibama.gov.br/",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "c211183793c4dda7616766ecf724858a0e0798e5c09909b4bbc907c5d497f6b7"
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "545d3008728c43702a13f757a1da8bb731d152d9c03183d5eda6d29b8e0d7674"
     },
     {
       "indicador_id": "IND-RSU-LIXOES",
@@ -313,8 +386,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "fonte_id": "ABREMA_PNRS",
       "fonte_sistema": "ABREMA_SNIS_RSU",
       "fonte_url": "https://www.abrema.org.br/panorama/",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "0761a73cfa92901e23272d11230b08b545e6885477830ae2172052980b9d2ee1"
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "dba055f8353d8167b16d411a8171e9b6804986faa1da1b72e249f5ca322b6c5e"
     },
     {
       "indicador_id": "IND-RSU-RECICLAGEM",
@@ -329,8 +402,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "fonte_id": "ABREMA_PNRS",
       "fonte_sistema": "ABREMA_SNIS_RSU",
       "fonte_url": "https://www.abrema.org.br/panorama/",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "0761a73cfa92901e23272d11230b08b545e6885477830ae2172052980b9d2ee1"
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "dba055f8353d8167b16d411a8171e9b6804986faa1da1b72e249f5ca322b6c5e"
     }
   ],
   "comparativos": [
@@ -345,8 +418,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "conclusao_escala": "Setores produtivos respondem por ~74,6% da retirada direta; nos 23,8% urbanos, ainda se perdem ~39,5% na rede antes da torneira.",
       "fonte_sistema": "ANA_CONJUNTURA",
       "fonte_url": "https://www.gov.br/ana/pt-br/assuntos/gestao-das-aguas/panorama-das-aguas/conjuntura-dos-recursos-hidricos",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "b03d48b9614e0cd107e6b7401427b04d29a65b28e07f3005788ef0c4ce077f31",
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "60e209622417830188a8a8ee3fbc50263e354691f2e00430f8fdc0168e48952c",
       "itens": [
         {
           "label": "Irrigação (Agro)",
@@ -396,8 +469,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "conclusao_escala": "74% das emissões brutas brasileiras vêm de desmatamento e agropecuária — exigindo fiscalização estatal e rastreabilidade empresarial.",
       "fonte_sistema": "SEEG_OC_MCTI",
       "fonte_url": "https://seeg.eco.br/",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "a08dcb60e4ee34f48bb5102116200f186127167c9f6991b7ff89a4fb8fb80a42",
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "31ddce02e743301b1e16682ebb7a2c9a276bfec10c955ce707f388ec662c8fa2",
       "itens": [
         {
           "label": "Desmatamento / Uso da Terra",
@@ -437,8 +510,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "conclusao_escala": "Com ~48% dos cargos do IBAMA vagos, R$ 1,65 bilhão em multas prescreveu entre 2020 e 2024 — premiando a morosidade quando o cidadão não cobra o Estado.",
       "fonte_sistema": "IBAMA_DADOS_ABERTOS_SIOP",
       "fonte_url": "https://dadosabertos.ibama.gov.br/",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "c211183793c4dda7616766ecf724858a0e0798e5c09909b4bbc907c5d497f6b7",
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "545d3008728c43702a13f757a1da8bb731d152d9c03183d5eda6d29b8e0d7674",
       "itens": [
         {
           "label": "Em aberto / disputa / dívida ativa",
@@ -473,8 +546,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "conclusao_escala": "Mesmo com prazo legal vencido em agosto/2024, 40,3% do lixo vai para destinação inadequada e apenas 8,7% dos secos vão à reciclagem (65% via catadores).",
       "fonte_sistema": "ABREMA_SNIS_RSU",
       "fonte_url": "https://www.abrema.org.br/panorama/",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "0761a73cfa92901e23272d11230b08b545e6885477830ae2172052980b9d2ee1",
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "dba055f8353d8167b16d411a8171e9b6804986faa1da1b72e249f5ca322b6c5e",
       "itens": [
         {
           "label": "Aterros sanitários adequados",
@@ -518,15 +591,15 @@ window.MEIO_AMBIENTE_MBC_DATA = {
           "fonte_sistema": "ANA_CONJUNTURA",
           "fonte_url": "https://www.gov.br/ana/pt-br/assuntos/gestao-das-aguas/panorama-das-aguas/conjuntura-dos-recursos-hidricos",
           "periodo": "2024–2025",
-          "coletado_em": "2026-12-26T05:18:59.280Z",
-          "raw_sha256": "b03d48b9614e0cd107e6b7401427b04d29a65b28e07f3005788ef0c4ce077f31"
+          "coletado_em": "2026-12-26T19:42:22.734Z",
+          "raw_sha256": "60e209622417830188a8a8ee3fbc50263e354691f2e00430f8fdc0168e48952c"
         },
         {
           "fonte_sistema": "SINISA_SNIS",
           "fonte_url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa",
           "periodo": "2023–2024",
-          "coletado_em": "2026-12-26T05:18:59.280Z",
-          "raw_sha256": "c95d59b892aa9abc0da239fea61a4ccd2dddbb240982d30a3f0f25aea463818a"
+          "coletado_em": "2026-12-26T19:42:22.734Z",
+          "raw_sha256": "9bcfb9c2321712907eae79c1a77ed43e5edbdc7ab6430c82f2e5bb8844a715b6"
         }
       ]
     },
@@ -557,8 +630,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
           "fonte_sistema": "SINISA_SNIS",
           "fonte_url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa",
           "periodo": "2023–2024",
-          "coletado_em": "2026-12-26T05:18:59.280Z",
-          "raw_sha256": "c95d59b892aa9abc0da239fea61a4ccd2dddbb240982d30a3f0f25aea463818a"
+          "coletado_em": "2026-12-26T19:42:22.734Z",
+          "raw_sha256": "9bcfb9c2321712907eae79c1a77ed43e5edbdc7ab6430c82f2e5bb8844a715b6"
         }
       ]
     },
@@ -590,8 +663,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
           "fonte_sistema": "SEEG_OC_MCTI",
           "fonte_url": "https://seeg.eco.br/",
           "periodo": "Ano-base 2023 (SEEG 12)",
-          "coletado_em": "2026-12-26T05:18:59.280Z",
-          "raw_sha256": "a08dcb60e4ee34f48bb5102116200f186127167c9f6991b7ff89a4fb8fb80a42"
+          "coletado_em": "2026-12-26T19:42:22.734Z",
+          "raw_sha256": "31ddce02e743301b1e16682ebb7a2c9a276bfec10c955ce707f388ec662c8fa2"
         }
       ]
     },
@@ -622,8 +695,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
           "fonte_sistema": "INPE_PRODES_MAPBIOMAS",
           "fonte_url": "https://terrabrasilis.dpi.inpe.br/",
           "periodo": "2025",
-          "coletado_em": "2026-12-26T05:18:59.280Z",
-          "raw_sha256": "7ea41ddf75d65a02cfae26ad6cf12ad6fda08aef34485983eba13388a09c5fed"
+          "coletado_em": "2026-12-26T19:42:22.734Z",
+          "raw_sha256": "8adf3786b141bfcca50a61875a0019cecb1e87784366bae4bab67d4e04f01ad2"
         }
       ]
     },
@@ -654,8 +727,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
           "fonte_sistema": "ABREMA_SNIS_RSU",
           "fonte_url": "https://www.abrema.org.br/panorama/",
           "periodo": "Ano-base 2024 (Panorama 2025)",
-          "coletado_em": "2026-12-26T05:18:59.280Z",
-          "raw_sha256": "0761a73cfa92901e23272d11230b08b545e6885477830ae2172052980b9d2ee1"
+          "coletado_em": "2026-12-26T19:42:22.734Z",
+          "raw_sha256": "dba055f8353d8167b16d411a8171e9b6804986faa1da1b72e249f5ca322b6c5e"
         }
       ]
     },
@@ -687,8 +760,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
           "fonte_sistema": "IBAMA_DADOS_ABERTOS_SIOP",
           "fonte_url": "https://dadosabertos.ibama.gov.br/",
           "periodo": "2024",
-          "coletado_em": "2026-12-26T05:18:59.280Z",
-          "raw_sha256": "c211183793c4dda7616766ecf724858a0e0798e5c09909b4bbc907c5d497f6b7"
+          "coletado_em": "2026-12-26T19:42:22.734Z",
+          "raw_sha256": "545d3008728c43702a13f757a1da8bb731d152d9c03183d5eda6d29b8e0d7674"
         }
       ]
     },
@@ -720,22 +793,22 @@ window.MEIO_AMBIENTE_MBC_DATA = {
           "fonte_sistema": "IBAMA_DADOS_ABERTOS_SIOP",
           "fonte_url": "https://dadosabertos.ibama.gov.br/",
           "periodo": "Série recente (SIOP)",
-          "coletado_em": "2026-12-26T05:18:59.280Z",
-          "raw_sha256": "c211183793c4dda7616766ecf724858a0e0798e5c09909b4bbc907c5d497f6b7"
+          "coletado_em": "2026-12-26T19:42:22.734Z",
+          "raw_sha256": "545d3008728c43702a13f757a1da8bb731d152d9c03183d5eda6d29b8e0d7674"
         },
         {
           "fonte_sistema": "INPE_PRODES_MAPBIOMAS",
           "fonte_url": "https://terrabrasilis.dpi.inpe.br/",
           "periodo": "2025",
-          "coletado_em": "2026-12-26T05:18:59.280Z",
-          "raw_sha256": "7ea41ddf75d65a02cfae26ad6cf12ad6fda08aef34485983eba13388a09c5fed"
+          "coletado_em": "2026-12-26T19:42:22.734Z",
+          "raw_sha256": "8adf3786b141bfcca50a61875a0019cecb1e87784366bae4bab67d4e04f01ad2"
         },
         {
           "fonte_sistema": "SINISA_SNIS",
           "fonte_url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa",
           "periodo": "2023–2024",
-          "coletado_em": "2026-12-26T05:18:59.280Z",
-          "raw_sha256": "c95d59b892aa9abc0da239fea61a4ccd2dddbb240982d30a3f0f25aea463818a"
+          "coletado_em": "2026-12-26T19:42:22.734Z",
+          "raw_sha256": "9bcfb9c2321712907eae79c1a77ed43e5edbdc7ab6430c82f2e5bb8844a715b6"
         }
       ]
     },
@@ -768,33 +841,577 @@ window.MEIO_AMBIENTE_MBC_DATA = {
           "fonte_sistema": "ANA_CONJUNTURA",
           "fonte_url": "https://www.gov.br/ana/pt-br/assuntos/gestao-das-aguas/panorama-das-aguas/conjuntura-dos-recursos-hidricos",
           "periodo": "2024–2025",
-          "coletado_em": "2026-12-26T05:18:59.280Z",
-          "raw_sha256": "b03d48b9614e0cd107e6b7401427b04d29a65b28e07f3005788ef0c4ce077f31"
+          "coletado_em": "2026-12-26T19:42:22.734Z",
+          "raw_sha256": "60e209622417830188a8a8ee3fbc50263e354691f2e00430f8fdc0168e48952c"
         },
         {
           "fonte_sistema": "SEEG_OC_MCTI",
           "fonte_url": "https://seeg.eco.br/",
           "periodo": "Ano-base 2023 (SEEG 12)",
-          "coletado_em": "2026-12-26T05:18:59.280Z",
-          "raw_sha256": "a08dcb60e4ee34f48bb5102116200f186127167c9f6991b7ff89a4fb8fb80a42"
+          "coletado_em": "2026-12-26T19:42:22.734Z",
+          "raw_sha256": "31ddce02e743301b1e16682ebb7a2c9a276bfec10c955ce707f388ec662c8fa2"
         },
         {
           "fonte_sistema": "ABREMA_SNIS_RSU",
           "fonte_url": "https://www.abrema.org.br/panorama/",
           "periodo": "Ano-base 2024 (Panorama 2025)",
-          "coletado_em": "2026-12-26T05:18:59.280Z",
-          "raw_sha256": "0761a73cfa92901e23272d11230b08b545e6885477830ae2172052980b9d2ee1"
+          "coletado_em": "2026-12-26T19:42:22.734Z",
+          "raw_sha256": "dba055f8353d8167b16d411a8171e9b6804986faa1da1b72e249f5ca322b6c5e"
         },
         {
           "fonte_sistema": "IBAMA_DADOS_ABERTOS_SIOP",
           "fonte_url": "https://dadosabertos.ibama.gov.br/",
           "periodo": "2020–2024",
-          "coletado_em": "2026-12-26T05:18:59.280Z",
-          "raw_sha256": "c211183793c4dda7616766ecf724858a0e0798e5c09909b4bbc907c5d497f6b7"
+          "coletado_em": "2026-12-26T19:42:22.734Z",
+          "raw_sha256": "545d3008728c43702a13f757a1da8bb731d152d9c03183d5eda6d29b8e0d7674"
         }
       ]
     }
   ],
+  "el_nino": {
+    "titulo": "El Niño em Português Claro: o que é, como muda o clima no Brasil e o que cobrar",
+    "subtitulo": "Entenda em 2 minutos sem termos complicados: por que o aquecimento do Oceano Pacífico muda chuvas e calor na sua cidade — e por que o Estado não pode usar o El Niño como desculpa para falta de preparo.",
+    "resumo_3_pontos": [
+      "O que é: o aquecimento anormal das águas do Oceano Pacífico perto da linha do Equador, que muda ventos e nuvens de chuva no mundo inteiro.",
+      "Como afeta o Brasil: seca forte e risco de incêndios no Norte e Nordeste; chuvas extremas e enchentes no Sul; ondas de calor e temporais irregulares no Sudeste e Centro-Oeste.",
+      "O que cobrar: o El Niño é natural, mas hoje vem amplificado pelo aquecimento global. O poder público tem o dever de manter alertas (CEMADEN/Defesa Civil), drenagem urbana, árvores contra ilhas de calor e proteção hídrica."
+    ],
+    "comparativo_fases": [
+      {
+        "fase": "El Niño",
+        "oceano": "Águas do Pacífico Equatorial mais QUENTES que o normal",
+        "efeito_brasil": "Seca severa no Norte/Nordeste · Chuvas muito acima da média no Sul · Ondas de calor no Centro-Sul",
+        "badge": "quente"
+      },
+      {
+        "fase": "Fase Neutra",
+        "oceano": "Temperatura do Pacífico próxima da média histórica",
+        "efeito_brasil": "Regime de chuvas e temperaturas mais próximo do padrão sazonal habitual de cada região",
+        "badge": "neutro"
+      },
+      {
+        "fase": "La Niña",
+        "oceano": "Águas do Pacífico Equatorial mais FRIAS que o normal",
+        "efeito_brasil": "Tendência inversa: mais chuvas no Norte e Nordeste e maior risco de estiagem na Região Sul",
+        "badge": "frio"
+      }
+    ],
+    "impactos_regionais": [
+      {
+        "regiao": "Norte (Amazônia)",
+        "efeito_principal": "Seca severa e chuvas muito abaixo da média",
+        "consequencias_praticas": "Queda histórica no nível dos rios (isolamento e abastecimento), estresse hídrico e disparo no risco de incêndios florestais."
+      },
+      {
+        "regiao": "Nordeste",
+        "efeito_principal": "Estiagem prolongada e déficit hídrico",
+        "consequencias_praticas": "Perda de agricultura de sequeiro, pressão sobre reservatórios e maior vulnerabilidade em municípios semiáridos."
+      },
+      {
+        "regiao": "Sul",
+        "efeito_principal": "Excesso de chuvas e tempestades extremas",
+        "consequencias_praticas": "Volumes de chuva muito acima da média, cheias de rios, alagamentos urbanos e deslizamentos em encostas."
+      },
+      {
+        "regiao": "Sudeste e Centro-Oeste",
+        "efeito_principal": "Ondas de calor extremas e chuvas irregulares",
+        "consequencias_praticas": "Recordes de temperatura, agravamento de ilhas de calor nas cidades, maior consumo de energia e tempestades concentradas."
+      }
+    ],
+    "mito_vs_verdade": {
+      "mito": "“Se houve enchente ou onda de calor recorde, a culpa é só do El Niño — ninguém tem o que fazer.”",
+      "veredito": "MITO",
+      "verdade": "O El Niño é um gatilho natural previsível com meses de antecedência por INPE, INMET e CEMADEN. O tamanho da tragédia depende das escolhas humanas: emissões globais que deixam o planeta mais quente, desmatamento que seca o ar, falta de drenagem urbana e cidades sem árvores que viram fornos de asfalto.",
+      "contraponto_equilibrado": "Nenhum governo controla a temperatura do Oceano Pacífico nem impede uma chuva extrema de acontecer. Porém, governos e empresas respondem sim pela prevenção: emitir alertas antecipados, evitar ocupação em áreas de risco, investir em drenagem, ampliar arborização urbana e proteger nascentes reduz drasticamente mortes e prejuízos."
+    },
+    "como_cobrar_adaptacao": [
+      {
+        "nivel": "Na sua Cidade (Prefeitura)",
+        "acao": "Cobrar Plano de Contingência da Defesa Civil, drenagem preventiva, limpeza de córregos e um Plano Municipal de Arborização para reduzir ilhas de calor."
+      },
+      {
+        "nivel": "No seu Estado (Governo Estadual)",
+        "acao": "Cobrar proteção de mananciais, combate a incêndios florestais (Corpo de Bombeiros/brigadas) e integração com os alertas do CEMADEN."
+      },
+      {
+        "nivel": "No Brasil (Governo Federal & Congresso)",
+        "acao": "Cobrar orçamento contínuo para INPE, INMET, CEMADEN, Defesa Civil Nacional, controle do desmatamento e financiamento de adaptação climática para cidades."
+      }
+    ],
+    "video": {
+      "id": "el_nino_mbc",
+      "titulo": "Vídeo Explicativo: O que é o El Niño em 90 segundos",
+      "subtitulo": "Narração em português do Brasil + diagramas animados + legendas sincronizadas",
+      "duracao_estimada_seg": 90,
+      "mp4_rel": "video/el_nino_explicativo_ptbr.mp4",
+      "srt_rel": "video/el_nino_ptbr.srt",
+      "cenas": [
+        {
+          "id": "cena-1",
+          "inicio_seg": 0,
+          "fim_seg": 18,
+          "visual": "oceano",
+          "kicker": "1/5 · O QUE É?",
+          "titulo": "O aquecimento do Pacífico que muda o tempo no Brasil",
+          "destaque": "Oceano Pacífico Equatorial mais quente = novos ventos e novas rotas de chuva",
+          "narracao": "Você já ouviu falar que o calor extremo ou a chuva fora de hora são culpa do El Niño? Em linguagem simples, o El Niño acontece quando as águas do Oceano Pacífico, perto da linha do Equador, ficam mais quentes que o normal e mudam os ventos do planeta inteiro."
+        },
+        {
+          "id": "cena-2",
+          "inicio_seg": 18,
+          "fim_seg": 37,
+          "visual": "mapa_regioes",
+          "kicker": "2/5 · EFEITO NO BRASIL",
+          "titulo": "Um mesmo fenômeno, efeitos opostos pelo país",
+          "destaque": "Norte e Nordeste: seca · Sul: chuvas extremas · Sudeste e Centro-Oeste: ondas de calor",
+          "narracao": "No Brasil, segundo o INPE, o INMET e o CEMADEN, o El Niño não age igual em todo lugar. Ele traz seca severa e risco de queimadas no Norte e no Nordeste, excesso de chuvas e enchentes no Sul, e ondas de calor cada vez mais fortes no Sudeste e no Centro-Oeste."
+        },
+        {
+          "id": "cena-3",
+          "inicio_seg": 37,
+          "fim_seg": 56,
+          "visual": "termometro",
+          "kicker": "3/5 · NATURAL + AQUECIMENTO GLOBAL",
+          "titulo": "El Niño é natural, mas hoje entra em um planeta já aquecido",
+          "destaque": "Fenômeno natural + emissões globais + desmatamento = extremos mais severos",
+          "narracao": "O El Niño sempre existiu e volta a cada dois a sete anos. A diferença hoje é que ele acontece em cima de um planeta já aquecido pelas emissões de gases de efeito estufa e pelo desmatamento. É como somar um dia quente em cima de uma febre que já existe."
+        },
+        {
+          "id": "cena-4",
+          "inicio_seg": 56,
+          "fim_seg": 74,
+          "visual": "cidade_calor",
+          "kicker": "4/5 · SEM DESCULPA PARA OMISSÃO",
+          "titulo": "Previsível com meses de antecedência exige preparo público",
+          "destaque": "Cidades sem árvores e sem drenagem sofrem muito mais",
+          "narracao": "Nenhum prefeito controla o Oceano Pacífico, mas o El Niño é avisado com meses de antecedência pelos satélites. Quando faltam árvores nas periferias, drenagem urbana e planos de Defesa Civil, o prejuízo vira tragédia anunciada."
+        },
+        {
+          "id": "cena-5",
+          "inicio_seg": 74,
+          "fim_seg": 90,
+          "visual": "acao",
+          "kicker": "5/5 · O QUE COBRAR AGORA",
+          "titulo": "Cobrar adaptação e árvores na sua cidade é seu direito",
+          "destaque": "Veja o Guia do Plano de Plantio de São Paulo e baixe as minutas LAI no MBC",
+          "narracao": "Conhecer o El Niño serve para sair do susto e ir para a cobrança: exija planos de adaptação, alertas antecipados e plantio de árvores na sua cidade. Acesse o guia de plantio e as minutas prontas aqui no Movimento Brasil Conhece."
+        }
+      ]
+    },
+    "proveniencia": {
+      "fonte_sistema": "PAINEL_EL_NINO_GOVBR",
+      "fonte_url": "https://www.gov.br/cemaden/pt-br",
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "3e1b222fd3765bf836b4d6b6520a2c4dae582ab8e59b601b86d009e3fef2fa31"
+    }
+  },
+  "plantio_sp": {
+    "titulo": "Plano de Plantio de São Paulo: o que a lei já garante e como cobrar",
+    "subtitulo": "Levantamento auditado das leis, decretos e planos que já existem em São Paulo — mostrando o que falta na prática, o que é possível fazer agora e como cobrar em cada esfera de governo.",
+    "kpis_sp": {
+      "cobertura_total_pct": 48.18,
+      "cobertura_total_km2": 735.99,
+      "zona_rural_pct": 79.37,
+      "zona_urbana_pct": 33.65,
+      "planaveg_meta_mi_ha": 12
+    },
+    "comparativo_sp_cobertura": {
+      "titulo": "O número que engana em São Paulo: cobertura total × Zona Urbana (SVMA / LiDAR)",
+      "subtitulo": "Mapeamento Digital da Cobertura Vegetal do Município de São Paulo (SVMA/GeoSampa).",
+      "unidade": "%",
+      "itens": [
+        {
+          "label": "Zona Rural / Mananciais (31,8% da área)",
+          "valor": 79.37,
+          "categoria": "individual"
+        },
+        {
+          "label": "Média Total do Município (735,99 km²)",
+          "valor": 48.18,
+          "categoria": "misto"
+        },
+        {
+          "label": "Zona Urbana Consolidada (68,2% da área)",
+          "valor": 33.65,
+          "categoria": "estado"
+        }
+      ],
+      "conclusao_escala": "Quase metade da cidade parece verde na média geral só por causa das reservas no extremo Sul e Norte. Onde a população realmente mora (Zona Urbana), a cobertura despenca para 33,65% — com bairros periféricos virando ilhas de calor."
+    },
+    "marcos_legais": [
+      {
+        "marco_id": "MARCO-EST-REFLORESTA",
+        "esfera": "estado_sp",
+        "tipo_ato": "Programa Estadual (SEMIL)",
+        "identificacao": "Refloresta-SP & Programa Nascentes (Governo do Estado de SP)",
+        "orgao_responsavel": "SEMIL — Secretaria de Meio Ambiente, Infraestrutura e Logística de SP",
+        "resumo_o_que_garante": "Coordena restauração de florestas nativas, proteção de mananciais (Guarapiranga, Billings, Cantareira), Pagamento por Serviços Ambientais (PSA) e conversão de multas ambientais em plantio.",
+        "o_que_falta_pratica": "Dados abertos de fácil leitura por bacia e município mostrando quantas mudas sobreviveram e quanto de multas foi efetivamente convertido em restauração.",
+        "como_cidadao_cobra": "Protocolar pedido no SIC.SP para a SEMIL e cobrar deputados estaduais (ALESP) por verbas de mananciais e parques estaduais.",
+        "fonte_sistema": "SVMA_SP_SEMIL_PLANAVEG",
+        "fonte_url": "https://www.prefeitura.sp.gov.br/cidade/secretarias/meio_ambiente/arborizacao_urbana/",
+        "coletado_em": "2026-12-26T19:42:22.734Z",
+        "raw_sha256": "6f51aba8b68eb6b159a9fe750ad861558c9ce5cb014b815760ef9cd3233da810"
+      },
+      {
+        "marco_id": "MARCO-SP-DEC-61859",
+        "esfera": "municipio_sp",
+        "tipo_ato": "Decreto Municipal (Ordem Administrativa)",
+        "identificacao": "Decreto Municipal nº 61.859/2022",
+        "orgao_responsavel": "32 Subprefeituras & SVMA",
+        "resumo_o_que_garante": "Regulamenta a Lei nº 17.794/2022, definindo competências operacionais das Subprefeituras para recebimento de comunicações, autorizações de manejo, podas e plantios em áreas públicas e privadas.",
+        "o_que_falta_pratica": "Lentidão e desigualdade de resposta entre as 32 Subprefeituras nos chamados do SP156, tanto para plantio em calçadas quanto para manejo preventivo antes de temporais.",
+        "como_cidadao_cobra": "Abrir protocolo formal no SP156 (plantio ou manejo), anotar o número e escalar à Ouvidoria Geral do Município ou CADES se o prazo vencer.",
+        "fonte_sistema": "SVMA_SP_SEMIL_PLANAVEG",
+        "fonte_url": "https://www.prefeitura.sp.gov.br/cidade/secretarias/meio_ambiente/arborizacao_urbana/",
+        "coletado_em": "2026-12-26T19:42:22.734Z",
+        "raw_sha256": "6f51aba8b68eb6b159a9fe750ad861558c9ce5cb014b815760ef9cd3233da810"
+      },
+      {
+        "marco_id": "MARCO-SP-LEI-17794",
+        "esfera": "municipio_sp",
+        "tipo_ato": "Lei Municipal",
+        "identificacao": "Lei Municipal nº 17.794/2022 (Arborização e Manejo Arbóreo)",
+        "orgao_responsavel": "Prefeitura de São Paulo / SVMA / Subprefeituras",
+        "resumo_o_que_garante": "Modernizou as regras de poda, remoção, transplante e compensação ambiental (substituindo a Lei 10.365/1987), tornando obrigatório seguir o PMAU e priorizar espécies nativas do município.",
+        "o_que_falta_pratica": "Fiscalização transparente das compensações ambientais (TCAs) e garantia contratual de sobrevivência das mudas plantadas após supressões para obras.",
+        "como_cidadao_cobra": "Exigir via LAI a lista de TCAs cumpridos × pendentes e conferir se compensações de obras privadas chegam aos bairros mais quentes.",
+        "fonte_sistema": "SVMA_SP_SEMIL_PLANAVEG",
+        "fonte_url": "https://www.prefeitura.sp.gov.br/cidade/secretarias/meio_ambiente/arborizacao_urbana/",
+        "coletado_em": "2026-12-26T19:42:22.734Z",
+        "raw_sha256": "6f51aba8b68eb6b159a9fe750ad861558c9ce5cb014b815760ef9cd3233da810"
+      },
+      {
+        "marco_id": "MARCO-SP-PDE",
+        "esfera": "municipio_sp",
+        "tipo_ato": "Lei Municipal (Plano Diretor)",
+        "identificacao": "Plano Diretor Estratégico — Lei nº 16.050/2014 (rev. Lei nº 17.975/2023)",
+        "orgao_responsavel": "Prefeitura / SMUL / Câmara Municipal de SP",
+        "resumo_o_que_garante": "Cria a Quota Ambiental para novas edificações, prevê parques municipais, Fundurb e integração entre drenagem sustentável e cobertura vegetal.",
+        "o_que_falta_pratica": "Descompasso entre adensamento imobiliário com impermeabilização do solo e efetiva entrega de parques e áreas verdes previstas no mapa do PDE.",
+        "como_cidadao_cobra": "Cobrar dos vereadores de São Paulo a destinação de recursos do Fundurb e da LOA municipal para parques e corredores verdes previstos no PDE.",
+        "fonte_sistema": "SVMA_SP_SEMIL_PLANAVEG",
+        "fonte_url": "https://www.prefeitura.sp.gov.br/cidade/secretarias/meio_ambiente/arborizacao_urbana/",
+        "coletado_em": "2026-12-26T19:42:22.734Z",
+        "raw_sha256": "6f51aba8b68eb6b159a9fe750ad861558c9ce5cb014b815760ef9cd3233da810"
+      },
+      {
+        "marco_id": "MARCO-SP-PLANCLIMA",
+        "esfera": "municipio_sp",
+        "tipo_ato": "Plano Climático Municipal",
+        "identificacao": "PlanClima SP (Plano de Ação Climática 2020–2050)",
+        "orgao_responsavel": "Prefeitura de São Paulo / Comitê de Mudança do Clima",
+        "resumo_o_que_garante": "Estabelece metas municipais de adaptação a ondas de calor e chuvas extremas, prevendo expansão de infraestrutura verde, bosques urbanos, jardins de chuva e corredores ecológicos nas áreas vulneráveis.",
+        "o_que_falta_pratica": "Ritmo de execução do Orçamento Climático abaixo da urgência térmica registrada nas periferias e baixa integração entre obras viárias/asfalto e metas de arborização.",
+        "como_cidadao_cobra": "Acompanhar o Orçamento Climático na Câmara Municipal de SP e nas auditorias da Sala do Clima do TCM-SP.",
+        "fonte_sistema": "SVMA_SP_SEMIL_PLANAVEG",
+        "fonte_url": "https://www.prefeitura.sp.gov.br/cidade/secretarias/meio_ambiente/arborizacao_urbana/",
+        "coletado_em": "2026-12-26T19:42:22.734Z",
+        "raw_sha256": "6f51aba8b68eb6b159a9fe750ad861558c9ce5cb014b815760ef9cd3233da810"
+      },
+      {
+        "marco_id": "MARCO-SP-PMAU",
+        "esfera": "municipio_sp",
+        "tipo_ato": "Plano Municipal (Lei nº 14.186/2006 + SVMA)",
+        "identificacao": "PMAU — Plano Municipal de Arborização Urbana de São Paulo",
+        "orgao_responsavel": "SVMA (Secretaria Municipal do Verde e do Meio Ambiente)",
+        "resumo_o_que_garante": "Instrumento mestre de planejamento, plantio, conservação e manejo arbóreo estruturado em 5 eixos (Conhecer, Envolver, Plantar, Cuidar e Integrar), com diretriz explícita de priorizar distritos periféricos com menor cobertura de copa.",
+        "o_que_falta_pratica": "Execução territorial desigual: o plantio cotidiano ainda depende muito de pedidos pontuais no SP156 em vez de mutirões contínuos nas ilhas de calor periféricas, sem painel mensal público de saldo líquido por distrito.",
+        "como_cidadao_cobra": "Cobrar no e-SIC SP e nos Conselhos Regionais de Meio Ambiente (CADES) o cronograma de plantio por distrito deficitário no GeoSampa.",
+        "fonte_sistema": "SVMA_SP_SEMIL_PLANAVEG",
+        "fonte_url": "https://www.prefeitura.sp.gov.br/cidade/secretarias/meio_ambiente/arborizacao_urbana/",
+        "coletado_em": "2026-12-26T19:42:22.734Z",
+        "raw_sha256": "6f51aba8b68eb6b159a9fe750ad861558c9ce5cb014b815760ef9cd3233da810"
+      },
+      {
+        "marco_id": "MARCO-SP-TCM",
+        "esfera": "municipio_sp",
+        "tipo_ato": "Controle Externo Municipal",
+        "identificacao": "TCM-SP & Sala do Clima (Auditoria de Arborização e Orçamento)",
+        "orgao_responsavel": "Tribunal de Contas do Município de São Paulo (TCM-SP)",
+        "resumo_o_que_garante": "Fiscaliza contratos de plantio/poda, execução de TCAs e cumprimento do PlanClima SP e do Orçamento Climático pela Prefeitura.",
+        "o_que_falta_pratica": "Maior apropriação cidadã dos relatórios técnicos do TCM-SP e acompanhamento sistemático das recomendações expedidas às Subprefeituras.",
+        "como_cidadao_cobra": "Protocolar representações ou consultar relatórios públicos na Ouvidoria e na Sala do Clima do TCM-SP, além do GAEMA (Ministério Público de SP).",
+        "fonte_sistema": "SVMA_SP_SEMIL_PLANAVEG",
+        "fonte_url": "https://www.prefeitura.sp.gov.br/cidade/secretarias/meio_ambiente/arborizacao_urbana/",
+        "coletado_em": "2026-12-26T19:42:22.734Z",
+        "raw_sha256": "6f51aba8b68eb6b159a9fe750ad861558c9ce5cb014b815760ef9cd3233da810"
+      },
+      {
+        "marco_id": "MARCO-FED-PLANAVEG",
+        "esfera": "uniao",
+        "tipo_ato": "Decreto Federal & Plano Nacional",
+        "identificacao": "Decreto nº 8.972/2017 (Proveg) & PLANAVEG 2025–2028",
+        "orgao_responsavel": "Ministério do Meio Ambiente e Mudança do Clima (MMA) / CONAVEG",
+        "resumo_o_que_garante": "Estabelece a Política Nacional de Recuperação da Vegetação Nativa com meta de restaurar 12 milhões de hectares até 2030 (9 mi ha privados, 2 mi ha públicos e 1 mi ha em SAF/pastagens), articulando Fundo Clima, FNMA e apoio técnico.",
+        "o_que_falta_pratica": "Chegada mais ágil de financiamento federal (Fundo Clima / PAC Cidades Verdes) para planos municipais de arborização urbana e adaptação climática nas periferias.",
+        "como_cidadao_cobra": "Enviar pedido via Fala.BR ao MMA e cobrar deputados federais e senadores no módulo Congresso do MBC por emendas e orçamento para arborização e adaptação.",
+        "fonte_sistema": "SVMA_SP_SEMIL_PLANAVEG",
+        "fonte_url": "https://www.prefeitura.sp.gov.br/cidade/secretarias/meio_ambiente/arborizacao_urbana/",
+        "coletado_em": "2026-12-26T19:42:22.734Z",
+        "raw_sha256": "6f51aba8b68eb6b159a9fe750ad861558c9ce5cb014b815760ef9cd3233da810"
+      }
+    ],
+    "diagnostico_3_colunas": {
+      "o_que_ja_existe": [
+        "PMAU (Plano Municipal de Arborização Urbana — SVMA) com 5 eixos (Conhecer, Envolver, Plantar, Cuidar e Integrar) e foco explícito em reduzir desigualdade nas periferias.",
+        "Lei Municipal nº 17.794/2022 + Decreto nº 61.859/2022 modernizando manejo, supressão, compensação ambiental (TCAs) e exigindo espécies nativas.",
+        "PlanClima SP (2020–2050) + Plano Diretor (Lei 16.050/2014, rev. Lei 17.975/2023) com Quota Ambiental, jardins de chuva e bosques urbanos.",
+        "GeoSampa (mapa oficial aberto da cobertura vegetal), SP156 (canal de pedidos), TCM-SP (Sala do Clima), Refloresta-SP (Estado) e PLANAVEG 2025–2028 (União — 12 mi ha até 2030)."
+      ],
+      "o_que_falta_na_pratica": [
+        "Saldo líquido transparente por distrito: falta painel mensal aberto mostrando quantas mudas foram plantadas × quantas árvores foram suprimidas × quantas sobreviveram após 24 meses.",
+        "Planejamento territorial ativo: muitos plantios seguem lógica reativa (só onde moradores abrem chamado no SP156) em vez de priorizar automaticamente os bairros mais quentes da periferia.",
+        "Agilidade e fiscalização de contratos: demora no atendimento do SP156 entre as 32 Subprefeituras e necessidade de maior transparência no cumprimento dos Termos de Compromisso Ambiental (TCAs).",
+        "Execução efetiva do Orçamento Climático e integração entre obras de asfalto/recapeamento e ampliação de canteiros permeáveis."
+      ],
+      "o_que_e_possivel_fazer_ja": [
+        "Cruzar o mapa de ilhas de calor e cobertura vegetal do GeoSampa para fixar cotas obrigatórias de plantio e bosques urbanos nos distritos periféricos mais quentes.",
+        "Condicionar pagamento integral de contratos de plantio à sobrevivência comprovada da muda após 12 e 24 meses (evitando “plantio só para foto”).",
+        "Direcionar compensações ambientais (TCAs) de grandes empreendimentos prioritariamente para Subprefeituras com déficit arbóreo.",
+        "Publicar mensalmente dados abertos (CSV/GeoJSON) por Subprefeitura com protocolos do SP156, mudas plantadas, remoções e custos."
+      ]
+    },
+    "contraponto_equilibrado": "Plantar árvores em uma metrópole densa como São Paulo traz desafios reais: calçadas estreitas, fiação aérea, tubulações subterrâneas de água/gás e necessidade de manutenção preventiva contra quedas em temporais. Por isso, o pedido cidadão responsável exige espécie nativa adequada à calçada, manejo técnico (Lei 17.794/2022) e orçamento dedicado — não plantio improvisado.",
+    "video": {
+      "id": "plantio_sp_mbc",
+      "titulo": "Vídeo Explicativo: Plano de Plantio de São Paulo — o que a lei já garante e o que falta",
+      "subtitulo": "Cidade de São Paulo · Estado (SEMIL) · Governo Federal (PLANAVEG)",
+      "duracao_estimada_seg": 95,
+      "mp4_rel": "video/plantio_sp_explicativo_ptbr.mp4",
+      "srt_rel": "video/plantio_sp_ptbr.srt",
+      "cenas": [
+        {
+          "id": "sp-1",
+          "inicio_seg": 0,
+          "fim_seg": 19,
+          "visual": "ilhas_calor",
+          "kicker": "1/5 · O MAPA REAL DE SÃO PAULO",
+          "titulo": "48% de verde na média, mas só 33,6% na Zona Urbana",
+          "destaque": "Periferias viram ilhas de calor enquanto áreas de manancial puxam a média",
+          "narracao": "Você sabia que São Paulo aparece com quase quarenta e oito por cento de área verde no mapa oficial, mas na zona urbana onde a maioria das pessoas vive esse índice cai para trinta e três vírgula seis por cento? Nas periferias, a falta de árvores transforma ruas inteiras em ilhas de calor."
+        },
+        {
+          "id": "sp-2",
+          "inicio_seg": 19,
+          "fim_seg": 39,
+          "visual": "leis_sp",
+          "kicker": "2/5 · A LEI JÁ EXISTE",
+          "titulo": "Não falta papel: SP tem PMAU, Lei 17.794 e PlanClima",
+          "destaque": "PMAU · Lei 17.794/2022 · Decreto 61.859/2022 · PlanClima SP · Plano Diretor",
+          "narracao": "A boa notícia é que você não precisa inventar uma lei do zero. São Paulo já tem o Plano Municipal de Arborização Urbana, a Lei dezessete mil setecentos e noventa e quatro de dois mil e vinte e dois, o Decreto sessenta e um mil oitocentos e cinquenta e nove e o PlanClima, que obrigam priorizar árvores nas áreas mais vulneráveis."
+        },
+        {
+          "id": "sp-3",
+          "inicio_seg": 39,
+          "fim_seg": 58,
+          "visual": "o_que_falta",
+          "kicker": "3/5 · ONDE ESTÁ O GARGALO",
+          "titulo": "Falta saldo líquido aberto e prioridade nos bairros mais quentes",
+          "destaque": "Quantas mudas sobreviveram? Onde estão os TCAs? Quanto demora o SP156?",
+          "narracao": "Então o que falta na prática? Falta publicar mês a mês, por subprefeitura, quantas árvores foram plantadas, quantas foram cortadas e quantas sobreviveram depois de dois anos. E falta sair do plantio só sob demanda no SP156 para atacar direto os bairros com mais calor."
+        },
+        {
+          "id": "sp-4",
+          "inicio_seg": 58,
+          "fim_seg": 77,
+          "visual": "tres_esferas",
+          "kicker": "4/5 · QUEM FAZ O QUÊ?",
+          "titulo": "Município, Estado e União têm papéis claros",
+          "destaque": "Prefeitura: calçadas e praças · Estado: Refloresta-SP · União: PLANAVEG (12 mi ha)",
+          "narracao": "Para cobrar certo, divida em três níveis: a Prefeitura de São Paulo cuida das calçadas, praças, parques locais e TCAs. O Estado, pela SEMIL, toca o Refloresta-SP e os mananciais. E o Governo Federal coordena o PLANAVEG de doze milhões de hectares e o financiamento climático para cidades."
+        },
+        {
+          "id": "sp-5",
+          "inicio_seg": 77,
+          "fim_seg": 95,
+          "visual": "acao",
+          "kicker": "5/5 · HORA DE COBRAR",
+          "titulo": "Use o Boletim Prático e as 3 minutas LAI prontas",
+          "destaque": "GeoSampa → SP156 → e-SIC SP → CADES / TCM-SP → Estado e União",
+          "narracao": "Quer cobrar agora mesmo? Abra o nosso Boletim Como Cobrar o Plano de Plantio aqui no portal, copie as minutas prontas de Lei de Acesso à Informação para São Paulo, Estado e União e compartilhe com seu bairro."
+        }
+      ]
+    },
+    "proveniencia": {
+      "fonte_sistema": "SVMA_SP_SEMIL_PLANAVEG",
+      "fonte_url": "https://www.prefeitura.sp.gov.br/cidade/secretarias/meio_ambiente/arborizacao_urbana/",
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "6f51aba8b68eb6b159a9fe750ad861558c9ce5cb014b815760ef9cd3233da810"
+    }
+  },
+  "boletim_plantio_sp": {
+    "id": "boletim_como_cobrar_plantio_sp",
+    "numero": "Boletim Ambiental #01 · São Paulo",
+    "titulo": "Como Cobrar um Plano de Plantio de Árvores: Passo a Passo Cidadão (São Paulo · Estado · União)",
+    "subtitulo": "Guia prático de bolso com vídeo, mapa de competências e 3 minutas prontas de Lei de Acesso à Informação (LAI) para cobrar Prefeitura de SP, Governo Estadual e Governo Federal com base legal.",
+    "resumo_whatsapp": "🌳 *Boletim MBC — Como Cobrar Plantio de Árvores (São Paulo)*\n\nNa Zona Urbana de SP, a cobertura vegetal cai para 33,65% (SVMA/GeoSampa) e periferias viram ilhas de calor — mas as leis JÁ existem (PMAU, Lei 17.794/2022, Decreto 61.859/2022, PlanClima SP, Refloresta-SP e PLANAVEG).\n\n✅ 5 passos práticos (GeoSampa → SP156 → e-SIC SP → CADES/TCM-SP → Estado/União)\n✅ 3 minutas LAI prontas para copiar\n✅ Vídeo explicativo narrado\n\nAcesse grátis: brasilconhece.com.br/meio_ambiente/boletim-plantio-sp.html",
+    "passos_praticos_sp": [
+      {
+        "passo": 1,
+        "titulo": "Verifique seu bairro no GeoSampa (2 minutos)",
+        "detalhe": "Abra o portal oficial GeoSampa da Prefeitura de SP, ative as camadas \"Meio Ambiente → Cobertura Vegetal\" e \"Mapeamento Arbóreo\" para ver o déficit real do seu distrito.",
+        "url": "https://geosampa.prefeitura.sp.gov.br/",
+        "url_label": "Abrir GeoSampa Oficial"
+      },
+      {
+        "passo": 2,
+        "titulo": "Protocole pedido de plantio na calçada/praça via SP156",
+        "detalhe": "Pelo portal ou app SP156, solicite plantio de árvore em passeio público ou praça. Guarde sempre o número do protocolo e a data — isso gera prova oficial se houver demora.",
+        "url": "https://sp156.prefeitura.sp.gov.br/",
+        "url_label": "Abrir Portal SP156"
+      },
+      {
+        "passo": 3,
+        "titulo": "Envie a Minuta LAI nº 1 no e-SIC Prefeitura de SP",
+        "detalhe": "Cobre da SVMA e da sua Subprefeitura o saldo líquido (plantadas × removidas), taxa de sobrevivência após 24 meses e o destino das compensações ambientais (TCAs). Prazo legal de resposta: 20 dias.",
+        "url": "https://esic.prefeitura.sp.gov.br/",
+        "url_label": "Abrir e-SIC São Paulo"
+      },
+      {
+        "passo": 4,
+        "titulo": "Acione CADES, Sala do Clima do TCM-SP, Vereadores e MP-SP",
+        "detalhe": "Leve o protocolo SP156 e a resposta (ou silêncio) do e-SIC ao Conselho Regional de Meio Ambiente da sua Subprefeitura (CADES), à Sala do Clima do TCM-SP ou ao Ministério Público de SP (GAEMA).",
+        "url": "https://portal.tcm.sp.gov.br/",
+        "url_label": "Portal TCM-SP / Sala do Clima"
+      },
+      {
+        "passo": 5,
+        "titulo": "Cobre Estado (SEMIL) e Governo Federal (MMA / Congresso)",
+        "detalhe": "Use as Minutas LAI nº 2 (SIC.SP — Refloresta-SP/mananciais) e nº 3 (Fala.BR — PLANAVEG 2025–2028 e recursos federais para arborização urbana) e acompanhe os votos no Congresso MBC.",
+        "url": "https://falabr.cgu.gov.br/",
+        "url_label": "Abrir Fala.BR Federal"
+      }
+    ],
+    "matriz_esferas": [
+      {
+        "esfera": "Cidade (Prefeitura de São Paulo)",
+        "o_que_responde": "Arborização de calçadas, praças, parques municipais, manejo/poda, compensações de obras (TCAs) e metas do PMAU e PlanClima SP.",
+        "orgaos": "SVMA · 32 Subprefeituras · CADES · Câmara Municipal · TCM-SP",
+        "canais": "SP156 · e-SIC SP · Ouvidoria Geral · Sala do Clima TCM-SP"
+      },
+      {
+        "esfera": "Estado (Governo de São Paulo)",
+        "o_que_responde": "Proteção de mananciais (Guarapiranga, Billings, Cantareira), parques estaduais, restauração de bacias, PSA e conversão de multas (Refloresta-SP / Nascentes).",
+        "orgaos": "SEMIL · Fundação Florestal · CETESB · ALESP · MP-SP (GAEMA)",
+        "canais": "SIC.SP · Ouvidoria SEMIL · MP-SP"
+      },
+      {
+        "esfera": "União (Governo Federal & Congresso)",
+        "o_que_responde": "Meta nacional de 12 milhões de hectares (PLANAVEG 2025–2028), Fundo Clima, FNMA, PAC Cidades Verdes, IBAMA/INPE e leis nacionais de adaptação.",
+        "orgaos": "MMA · CONAVEG · IBAMA · Câmara dos Deputados · Senado Federal · MPF",
+        "canais": "Fala.BR · Pilar Congresso MBC · Radar de Emendas MBC"
+      }
+    ],
+    "minutas_lai": [
+      {
+        "id": "LAI-LAC-FED-07-PLANAVEG-UNIAO",
+        "lacuna_id": "LAC-FED-07-PLANAVEG-UNIAO",
+        "orgao_destino": "Ministério do Meio Ambiente e Mudança do Clima (MMA) / CONAVEG",
+        "canal": "Fala.BR (Governo Federal)",
+        "url_canal": "https://falabr.cgu.gov.br/",
+        "base_legal": "Decreto Federal nº 8.972/2017 (Proveg); PLANAVEG 2025–2028; Art. 225 CF/88; Lei nº 12.527/2011 (LAI)",
+        "assunto": "Pedido LAI Federal — Execução anual do PLANAVEG 2025–2028 e linhas federais para planos municipais de arborização",
+        "minuta_texto": "Prezados(as) do Ministério do Meio Ambiente e Mudança do Clima (MMA),\n\nNos termos da Lei nº 12.527/2011 (LAI) e do Decreto nº 8.972/2017 (PLANAVEG), solicito informações públicas em formato aberto:\n1. Balanço mais recente de hectares efetivamente em restauração monitorados no âmbito do PLANAVEG 2025–2028, discriminado por bioma e categoria (APP/RL privada, áreas públicas e sistemas agroflorestais) frente à meta de 12 milhões de hectares até 2030;\n2. Relação de editais, convênios e linhas do Fundo Clima, FNMA ou PAC abertos a municípios para financiamento de planos municipais de arborização urbana e adaptação a ilhas de calor e eventos de El Niño.\n\nAgradeço antecipadamente.",
+        "status": "rascunho_pendente_revisao",
+        "criado_em": "2026-12-26T19:42:22.741Z",
+        "atualizado_em": "2026-12-26T19:42:22.741Z"
+      },
+      {
+        "id": "LAI-LAC-SP-05-ARBORIZACAO-PMAU",
+        "lacuna_id": "LAC-SP-05-ARBORIZACAO-PMAU",
+        "orgao_destino": "Prefeitura de São Paulo — SVMA e Subprefeituras",
+        "canal": "e-SIC Prefeitura de São Paulo / SP156",
+        "url_canal": "https://esic.prefeitura.sp.gov.br/",
+        "base_legal": "Lei Municipal SP nº 17.794/2022; Decreto SP nº 61.859/2022; Lei nº 16.050/2014 (PDE); Lei nº 12.527/2011 (LAI)",
+        "assunto": "Pedido LAI (SP) — Balanço líquido de plantio × remoção de árvores, TCAs e metas do PMAU por Subprefeitura",
+        "minuta_texto": "Prezados(as) da Secretaria Municipal do Verde e do Meio Ambiente (SVMA) e da Subprefeitura,\n\nCom fundamento na Lei nº 12.527/2011 (LAI), na Lei Municipal nº 17.794/2022, no Decreto nº 61.859/2022 e no Plano Municipal de Arborização Urbana (PMAU), solicito em formato aberto (CSV/planilha), discriminado por Distrito e Subprefeitura nos últimos 24 meses:\n1. Total de mudas efetivamente plantadas em vias públicas, praças e parques versus total de árvores suprimidas/removidas (saldo líquido de arborização);\n2. Taxa de pegamento/sobrevivência das mudas plantadas após 12 e 24 meses e empresas/contratos responsáveis pela manutenção;\n3. Estoque de compensações ambientais firmadas em Termos de Compromisso Ambiental (TCAs) pendentes de plantio e critério de alocação prioritária nos distritos com menor cobertura vegetal no GeoSampa;\n4. Tempo médio de atendimento dos pedidos de plantio e manejo abertos pelo portal SP156.\n\nAgradeço pela transparência ativa.",
+        "status": "rascunho_pendente_revisao",
+        "criado_em": "2026-12-26T19:42:22.741Z",
+        "atualizado_em": "2026-12-26T19:42:22.741Z"
+      },
+      {
+        "id": "LAI-LAC-SP-06-REFLORESTA-ESTADUAL",
+        "lacuna_id": "LAC-SP-06-REFLORESTA-ESTADUAL",
+        "orgao_destino": "Governo do Estado de São Paulo — SEMIL (Secretaria de Meio Ambiente, Infraestrutura e Logística)",
+        "canal": "SIC.SP (Serviço de Informação ao Cidadão Estadual)",
+        "url_canal": "https://www.sic.sp.gov.br/",
+        "base_legal": "Art. 225 CF/88; Lei nº 12.527/2011 (LAI); Política Estadual de Mudanças Climáticas (SP)",
+        "assunto": "Pedido LAI Estadual — Hectares restaurados, mudas plantadas e recursos do Refloresta-SP e Programa Nascentes",
+        "minuta_texto": "Prezados(as) da SEMIL-SP,\n\nCom base na Lei nº 12.527/2011 (LAI), solicito informações públicas e em formato aberto sobre a execução do Programa Refloresta-SP e do Programa Nascentes no último biênio:\n1. Total de hectares em processo efetivo de restauração e número de mudas nativas plantadas por município e por bacia hidrográfica, com destaque para os mananciais da Região Metropolitana de São Paulo (Guarapiranga, Billings e Cantareira);\n2. Valor executado de conversão de multas ambientais e Pagamento por Serviços Ambientais (PSA) frente à meta estadual prevista;\n3. Link público ou camada georreferenciada para acompanhamento cidadão das áreas em restauração.\n\nAtenciosamente.",
+        "status": "rascunho_pendente_revisao",
+        "criado_em": "2026-12-26T19:42:22.741Z",
+        "atualizado_em": "2026-12-26T19:42:22.741Z"
+      }
+    ],
+    "video": {
+      "id": "boletim_cobrar_plantio_sp_mbc",
+      "titulo": "Vídeo-Boletim: Como Cobrar Plantio de Árvores em 5 Passos (SP · Estado · União)",
+      "subtitulo": "Roteiro cidadão direto ao ponto — sem juridiquês, com base legal e canais oficiais",
+      "duracao_estimada_seg": 85,
+      "mp4_rel": "video/boletim_cobrar_plantio_sp_ptbr.mp4",
+      "srt_rel": "video/boletim_cobrar_plantio_sp_ptbr.srt",
+      "cenas": [
+        {
+          "id": "bol-1",
+          "inicio_seg": 0,
+          "fim_seg": 16,
+          "visual": "abertura_boletim",
+          "kicker": "BOLETIM MBC · PASSO 1",
+          "titulo": "Veja o déficit verde da sua rua no GeoSampa",
+          "destaque": "Antes de cobrar, pegue o dado oficial do seu distrito em 2 minutos",
+          "narracao": "Quer cobrar mais árvores no seu bairro com força de lei? O primeiro passo em São Paulo leva dois minutos: abra o mapa oficial GeoSampa e confira a cobertura vegetal do seu distrito."
+        },
+        {
+          "id": "bol-2",
+          "inicio_seg": 16,
+          "fim_seg": 33,
+          "visual": "sp156",
+          "kicker": "PASSO 2 · REGISTRO FORMAL",
+          "titulo": "Abra pedido no SP156 e guarde o protocolo",
+          "destaque": "Pedido sem protocolo some; protocolo vira prova administrativa",
+          "narracao": "Segundo passo: abra o pedido de plantio de árvore na calçada ou praça pelo SP156 e anote o número do protocolo. Sem protocolo, a cobrança fica só na reclamação; com protocolo, o prazo passa a ser auditável."
+        },
+        {
+          "id": "bol-3",
+          "inicio_seg": 33,
+          "fim_seg": 51,
+          "visual": "lai_copiar",
+          "kicker": "PASSO 3 · LEI DE ACESSO À INFORMAÇÃO",
+          "titulo": "Cobre saldo líquido e TCAs no e-SIC São Paulo",
+          "destaque": "Prazo legal de 20 dias (Lei 12.527/2011) · Minuta pronta neste boletim",
+          "narracao": "Terceiro passo: copie a nossa minuta pronta e envie gratuitamente no e-SIC da Prefeitura de São Paulo. Pergunte quantas mudas foram plantadas, quantas árvores foram cortadas e quantas sobreviveram na sua subprefeitura. A lei dá vinte dias para resposta."
+        },
+        {
+          "id": "bol-4",
+          "inicio_seg": 51,
+          "fim_seg": 69,
+          "visual": "controle_social",
+          "kicker": "PASSO 4 · CONTROLE & ESCALADA",
+          "titulo": "Leve para o CADES, TCM-SP, Vereadores e Estado/União",
+          "destaque": "Município (CADES/TCM) · Estado (SIC.SP/SEMIL) · União (Fala.BR/PLANAVEG)",
+          "narracao": "Quarto passo: se a resposta não vier ou faltar execução, leve o protocolo ao conselho CADES da sua região, à Sala do Clima do Tribunal de Contas do Município e acione também o Estado via SIC-SP e o Governo Federal via Fala ponto BR."
+        },
+        {
+          "id": "bol-5",
+          "inicio_seg": 69,
+          "fim_seg": 85,
+          "visual": "compartilhar",
+          "kicker": "PASSO 5 · AÇÃO COLETIVA",
+          "titulo": "Uma pessoa incomoda; um bairro informado transforma",
+          "destaque": "Copie o resumo de WhatsApp e envie no grupo da sua rua ou escola",
+          "narracao": "Um pedido isolado já faz diferença, mas dez vizinhos cobrando juntos com base na Lei dezessete mil setecentos e noventa e quatro mudam a prioridade da subprefeitura. Compartilhe este boletim agora no grupo do seu bairro."
+        }
+      ]
+    },
+    "nota_nao_acusacao": "Boletim consultivo, educativo e apartidário do Movimento Brasil Conhece (MBC). Todas as minutas LAI nascem em status rascunho_pendente_revisao para revisão humana antes do protocolo oficial. Não constitui acusação contra gestores, servidores ou empresas específicas.",
+    "proveniencia": {
+      "fonte_sistema": "SVMA_SP_SEMIL_PLANAVEG",
+      "fonte_url": "https://www.prefeitura.sp.gov.br/cidade/secretarias/meio_ambiente/arborizacao_urbana/",
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "6f51aba8b68eb6b159a9fe750ad861558c9ce5cb014b815760ef9cd3233da810"
+    }
+  },
   "guia_cobranca": [
     {
       "id": "rota-empresas",
@@ -896,8 +1513,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "url_canal": "https://falabr.cgu.gov.br/",
       "fonte_sistema": "SINISA_SNIS",
       "fonte_url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "c95d59b892aa9abc0da239fea61a4ccd2dddbb240982d30a3f0f25aea463818a"
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "9bcfb9c2321712907eae79c1a77ed43e5edbdc7ab6430c82f2e5bb8844a715b6"
     },
     {
       "id": "LAC-AMB-02-LOGISTICA-REVERSA-LIXOES",
@@ -913,8 +1530,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "url_canal": "https://falabr.cgu.gov.br/",
       "fonte_sistema": "ABREMA_SNIS_RSU",
       "fonte_url": "https://www.abrema.org.br/panorama/",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "0761a73cfa92901e23272d11230b08b545e6885477830ae2172052980b9d2ee1"
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "dba055f8353d8167b16d411a8171e9b6804986faa1da1b72e249f5ca322b6c5e"
     },
     {
       "id": "LAC-AMB-03-MULTAS-PRESCRICAO-IBAMA",
@@ -930,8 +1547,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "url_canal": "https://falabr.cgu.gov.br/",
       "fonte_sistema": "IBAMA_DADOS_ABERTOS_SIOP",
       "fonte_url": "https://dadosabertos.ibama.gov.br/",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "c211183793c4dda7616766ecf724858a0e0798e5c09909b4bbc907c5d497f6b7"
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "545d3008728c43702a13f757a1da8bb731d152d9c03183d5eda6d29b8e0d7674"
     },
     {
       "id": "LAC-AMB-04-OUTORGAS-AGUA-DESMATAMENTO",
@@ -947,8 +1564,59 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "url_canal": "https://www.mpf.mp.br/mpfservicos",
       "fonte_sistema": "INPE_PRODES_MAPBIOMAS",
       "fonte_url": "https://terrabrasilis.dpi.inpe.br/",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "7ea41ddf75d65a02cfae26ad6cf12ad6fda08aef34485983eba13388a09c5fed"
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "8adf3786b141bfcca50a61875a0019cecb1e87784366bae4bab67d4e04f01ad2"
+    },
+    {
+      "id": "LAC-FED-07-PLANAVEG-UNIAO",
+      "eixo": "clima_emissoes",
+      "vetor_cobrado": "estado",
+      "severidade": "atencao",
+      "titulo": "Acompanhamento público da meta federal de 12 milhões de hectares (PLANAVEG 2025–2028) e apoio a cidades",
+      "descricao_objetiva": "O PLANAVEG 2025–2028 reafirma a meta de 12 milhões de hectares restaurados até 2030, exigindo transparência de execução anual e repasses federais para arborização e adaptação climática nos municípios.",
+      "base_legal": "Decreto Federal nº 8.972/2017 (Proveg); PLANAVEG 2025–2028; Art. 225 CF/88; Lei nº 12.527/2011 (LAI)",
+      "hipoteses_contexto": "A implementação depende de articulação entre União, estados, municípios, crédito rural e fundos climáticos (Fundo Clima/FNMA).",
+      "orgao_responsavel": "Ministério do Meio Ambiente e Mudança do Clima (MMA) / CONAVEG",
+      "canal_cobranca": "Fala.BR (Governo Federal)",
+      "url_canal": "https://falabr.cgu.gov.br/",
+      "fonte_sistema": "SVMA_SP_SEMIL_PLANAVEG",
+      "fonte_url": "https://www.prefeitura.sp.gov.br/cidade/secretarias/meio_ambiente/arborizacao_urbana/",
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "6f51aba8b68eb6b159a9fe750ad861558c9ce5cb014b815760ef9cd3233da810"
+    },
+    {
+      "id": "LAC-SP-05-ARBORIZACAO-PMAU",
+      "eixo": "clima_emissoes",
+      "vetor_cobrado": "estado",
+      "severidade": "lacuna_critica",
+      "titulo": "Desigualdade arbórea em São Paulo e falta de saldo líquido aberto por Subprefeitura (PMAU/PlanClima)",
+      "descricao_objetiva": "Apesar de o PMAU, a Lei nº 17.794/2022 e o PlanClima SP preverem expansão arbórea prioritária nas periferias, faltam painéis mensais abertos por distrito mostrando mudas plantadas × árvores suprimidas × taxa de sobrevivência após 24 meses.",
+      "base_legal": "Lei Municipal SP nº 17.794/2022; Decreto SP nº 61.859/2022; Lei nº 16.050/2014 (PDE); Lei nº 12.527/2011 (LAI)",
+      "hipoteses_contexto": "A execução é dividida entre SVMA e 32 Subprefeituras, com gargalos operacionais no atendimento do SP156 e grande volume de demandas reativas de poda/remoção.",
+      "orgao_responsavel": "Prefeitura de São Paulo — SVMA e Subprefeituras",
+      "canal_cobranca": "e-SIC Prefeitura de São Paulo / SP156",
+      "url_canal": "https://esic.prefeitura.sp.gov.br/",
+      "fonte_sistema": "SVMA_SP_SEMIL_PLANAVEG",
+      "fonte_url": "https://www.prefeitura.sp.gov.br/cidade/secretarias/meio_ambiente/arborizacao_urbana/",
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "6f51aba8b68eb6b159a9fe750ad861558c9ce5cb014b815760ef9cd3233da810"
+    },
+    {
+      "id": "LAC-SP-06-REFLORESTA-ESTADUAL",
+      "eixo": "clima_emissoes",
+      "vetor_cobrado": "estado",
+      "severidade": "atencao",
+      "titulo": "Transparência territorial do Refloresta-SP e Programa Nascentes na Região Metropolitana",
+      "descricao_objetiva": "O Estado de São Paulo coordena restauração de bacias, mananciais e parques via SEMIL (Refloresta-SP e Programa Nascentes), mas o cidadão da capital precisa de acompanhamento aberto por bacia e município.",
+      "base_legal": "Art. 225 CF/88; Lei nº 12.527/2011 (LAI); Política Estadual de Mudanças Climáticas (SP)",
+      "hipoteses_contexto": "Parte das áreas restauradas depende de adesão voluntária de propriedades privadas, editais de PSA e conversão de multas ambientais em processos administrativos.",
+      "orgao_responsavel": "Governo do Estado de São Paulo — SEMIL (Secretaria de Meio Ambiente, Infraestrutura e Logística)",
+      "canal_cobranca": "SIC.SP (Serviço de Informação ao Cidadão Estadual)",
+      "url_canal": "https://www.sic.sp.gov.br/",
+      "fonte_sistema": "SVMA_SP_SEMIL_PLANAVEG",
+      "fonte_url": "https://www.prefeitura.sp.gov.br/cidade/secretarias/meio_ambiente/arborizacao_urbana/",
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "6f51aba8b68eb6b159a9fe750ad861558c9ce5cb014b815760ef9cd3233da810"
     }
   ],
   "minutas_lai": [
@@ -962,8 +1630,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "assunto": "Pedido de Acesso à Informação — Metas de redução de perdas de água e tratamento de esgoto (Lei nº 14.026/2020)",
       "minuta_texto": "Prezados(as),\n\nCom fundamento na Lei nº 12.527/2011 (Lei de Acesso à Informação) e na Lei nº 14.026/2020 (Marco Legal do Saneamento), solicito informações públicas e em formato aberto sobre:\n1. O índice atual de perdas na distribuição de água tratada e o percentual de esgoto coletado e efetivamente tratado no município no último ano-base consolidado;\n2. O cronograma de investimentos e metas anuais firmadas junto à prestadora/concessionária para atingir o limite de 25% de perdas e 90% de esgoto tratado até 2033;\n3. Eventuais penalidades ou termos de ajuste aplicados em caso de descumprimento de metas contratuais.\n\nAgradeço antecipadamente pela transparência ativa.",
       "status": "rascunho_pendente_revisao",
-      "criado_em": "2026-12-26T05:18:59.290Z",
-      "atualizado_em": "2026-12-26T05:18:59.290Z"
+      "criado_em": "2026-12-26T19:42:22.741Z",
+      "atualizado_em": "2026-12-26T19:42:22.741Z"
     },
     {
       "id": "LAI-LAC-AMB-02-LOGISTICA-REVERSA-LIXOES",
@@ -975,8 +1643,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "assunto": "Pedido LAI — Fiscalização de Logística Reversa de Embalagens (PNRS) e encerramento de lixões",
       "minuta_texto": "Prezados(as),\n\nCom base na Lei nº 12.527/2011 (LAI) e na Lei nº 12.305/2010 (Política Nacional de Resíduos Sólidos), solicito acesso aos seguintes dados públicos:\n1. Relatório mais recente de cumprimento das metas obrigatórias de logística reversa de embalagens em geral pelos fabricantes, importadores, distribuidores e comerciantes (art. 33 da PNRS);\n2. Lista pública de municípios sob sua jurisdição que ainda operam lixões ou aterros controlados após o prazo de agosto/2024 e o plano/consórcio vigente para encerramento;\n3. Contratos ou repasses de remuneração por serviços ambientais prestados por cooperativas de catadores.\n\nAtenciosamente.",
       "status": "rascunho_pendente_revisao",
-      "criado_em": "2026-12-26T05:18:59.290Z",
-      "atualizado_em": "2026-12-26T05:18:59.290Z"
+      "criado_em": "2026-12-26T19:42:22.741Z",
+      "atualizado_em": "2026-12-26T19:42:22.741Z"
     },
     {
       "id": "LAI-LAC-AMB-03-MULTAS-PRESCRICAO-IBAMA",
@@ -988,8 +1656,8 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "assunto": "Pedido LAI — Estoque de processos sancionadores em risco de prescrição e efetivo de fiscalização do IBAMA",
       "minuta_texto": "Prezados(as),\n\nNos termos da Lei nº 12.527/2011 (LAI), solicito informações públicas agregadas (em formato aberto CSV/JSON, sem dados pessoais protegidos pela LGPD):\n1. Quantidade e valor total de autos de infração ambiental atualmente aguardando julgamento de 1ª e 2ª instância com prazo de prescrição inferior a 12 meses;\n2. Taxa de arrecadação efetiva de multas ambientais no último exercício encerrado, discriminada por bioma;\n3. Número atual de analistas ambientais em exercício efetivo na fiscalização e no julgamento administrativo frente aos cargos vagos previstos em lei.\n\nAgradeço pela atenção e transparência.",
       "status": "rascunho_pendente_revisao",
-      "criado_em": "2026-12-26T05:18:59.290Z",
-      "atualizado_em": "2026-12-26T05:18:59.290Z"
+      "criado_em": "2026-12-26T19:42:22.741Z",
+      "atualizado_em": "2026-12-26T19:42:22.741Z"
     },
     {
       "id": "LAI-LAC-AMB-04-OUTORGAS-AGUA-DESMATAMENTO",
@@ -1001,8 +1669,47 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "assunto": "Pedido LAI — Transparência ativa de Autorizações de Supressão Vegetal (ASV) e Outorgas de Uso de Água",
       "minuta_texto": "Prezados(as),\n\nCom base na Lei nº 12.527/2011 (LAI) e na Lei nº 12.651/2012 (Código Florestal), solicito:\n1. Link público e base em formato aberto (CSV/GeoJSON) das Autorizações de Supressão Vegetal (ASV) emitidas no último ano, permitindo cruzar áreas autorizadas com alertas públicos de satélite (PRODES/MapBiomas);\n2. Relação pública das outorgas de direito de uso de recursos hídricos de grande porte (irrigação e indústria) vigentes na bacia hidrográfica local e seus respectivos relatórios de fiscalização.\n\nAtenciosamente.",
       "status": "rascunho_pendente_revisao",
-      "criado_em": "2026-12-26T05:18:59.290Z",
-      "atualizado_em": "2026-12-26T05:18:59.290Z"
+      "criado_em": "2026-12-26T19:42:22.741Z",
+      "atualizado_em": "2026-12-26T19:42:22.741Z"
+    },
+    {
+      "id": "LAI-LAC-FED-07-PLANAVEG-UNIAO",
+      "lacuna_id": "LAC-FED-07-PLANAVEG-UNIAO",
+      "orgao_destino": "Ministério do Meio Ambiente e Mudança do Clima (MMA) / CONAVEG",
+      "canal": "Fala.BR (Governo Federal)",
+      "url_canal": "https://falabr.cgu.gov.br/",
+      "base_legal": "Decreto Federal nº 8.972/2017 (Proveg); PLANAVEG 2025–2028; Art. 225 CF/88; Lei nº 12.527/2011 (LAI)",
+      "assunto": "Pedido LAI Federal — Execução anual do PLANAVEG 2025–2028 e linhas federais para planos municipais de arborização",
+      "minuta_texto": "Prezados(as) do Ministério do Meio Ambiente e Mudança do Clima (MMA),\n\nNos termos da Lei nº 12.527/2011 (LAI) e do Decreto nº 8.972/2017 (PLANAVEG), solicito informações públicas em formato aberto:\n1. Balanço mais recente de hectares efetivamente em restauração monitorados no âmbito do PLANAVEG 2025–2028, discriminado por bioma e categoria (APP/RL privada, áreas públicas e sistemas agroflorestais) frente à meta de 12 milhões de hectares até 2030;\n2. Relação de editais, convênios e linhas do Fundo Clima, FNMA ou PAC abertos a municípios para financiamento de planos municipais de arborização urbana e adaptação a ilhas de calor e eventos de El Niño.\n\nAgradeço antecipadamente.",
+      "status": "rascunho_pendente_revisao",
+      "criado_em": "2026-12-26T19:42:22.741Z",
+      "atualizado_em": "2026-12-26T19:42:22.741Z"
+    },
+    {
+      "id": "LAI-LAC-SP-05-ARBORIZACAO-PMAU",
+      "lacuna_id": "LAC-SP-05-ARBORIZACAO-PMAU",
+      "orgao_destino": "Prefeitura de São Paulo — SVMA e Subprefeituras",
+      "canal": "e-SIC Prefeitura de São Paulo / SP156",
+      "url_canal": "https://esic.prefeitura.sp.gov.br/",
+      "base_legal": "Lei Municipal SP nº 17.794/2022; Decreto SP nº 61.859/2022; Lei nº 16.050/2014 (PDE); Lei nº 12.527/2011 (LAI)",
+      "assunto": "Pedido LAI (SP) — Balanço líquido de plantio × remoção de árvores, TCAs e metas do PMAU por Subprefeitura",
+      "minuta_texto": "Prezados(as) da Secretaria Municipal do Verde e do Meio Ambiente (SVMA) e da Subprefeitura,\n\nCom fundamento na Lei nº 12.527/2011 (LAI), na Lei Municipal nº 17.794/2022, no Decreto nº 61.859/2022 e no Plano Municipal de Arborização Urbana (PMAU), solicito em formato aberto (CSV/planilha), discriminado por Distrito e Subprefeitura nos últimos 24 meses:\n1. Total de mudas efetivamente plantadas em vias públicas, praças e parques versus total de árvores suprimidas/removidas (saldo líquido de arborização);\n2. Taxa de pegamento/sobrevivência das mudas plantadas após 12 e 24 meses e empresas/contratos responsáveis pela manutenção;\n3. Estoque de compensações ambientais firmadas em Termos de Compromisso Ambiental (TCAs) pendentes de plantio e critério de alocação prioritária nos distritos com menor cobertura vegetal no GeoSampa;\n4. Tempo médio de atendimento dos pedidos de plantio e manejo abertos pelo portal SP156.\n\nAgradeço pela transparência ativa.",
+      "status": "rascunho_pendente_revisao",
+      "criado_em": "2026-12-26T19:42:22.741Z",
+      "atualizado_em": "2026-12-26T19:42:22.741Z"
+    },
+    {
+      "id": "LAI-LAC-SP-06-REFLORESTA-ESTADUAL",
+      "lacuna_id": "LAC-SP-06-REFLORESTA-ESTADUAL",
+      "orgao_destino": "Governo do Estado de São Paulo — SEMIL (Secretaria de Meio Ambiente, Infraestrutura e Logística)",
+      "canal": "SIC.SP (Serviço de Informação ao Cidadão Estadual)",
+      "url_canal": "https://www.sic.sp.gov.br/",
+      "base_legal": "Art. 225 CF/88; Lei nº 12.527/2011 (LAI); Política Estadual de Mudanças Climáticas (SP)",
+      "assunto": "Pedido LAI Estadual — Hectares restaurados, mudas plantadas e recursos do Refloresta-SP e Programa Nascentes",
+      "minuta_texto": "Prezados(as) da SEMIL-SP,\n\nCom base na Lei nº 12.527/2011 (LAI), solicito informações públicas e em formato aberto sobre a execução do Programa Refloresta-SP e do Programa Nascentes no último biênio:\n1. Total de hectares em processo efetivo de restauração e número de mudas nativas plantadas por município e por bacia hidrográfica, com destaque para os mananciais da Região Metropolitana de São Paulo (Guarapiranga, Billings e Cantareira);\n2. Valor executado de conversão de multas ambientais e Pagamento por Serviços Ambientais (PSA) frente à meta estadual prevista;\n3. Link público ou camada georreferenciada para acompanhamento cidadão das áreas em restauração.\n\nAtenciosamente.",
+      "status": "rascunho_pendente_revisao",
+      "criado_em": "2026-12-26T19:42:22.741Z",
+      "atualizado_em": "2026-12-26T19:42:22.741Z"
     }
   ],
   "pautas_congresso": [
@@ -1389,9 +2096,9 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "fonte_sistema": "ABREMA_SNIS_RSU",
       "status_busca": "SNAPSHOT_OFICIAL_AUDITADO",
       "qtd_registros": 1,
-      "detalhe": "Snapshot oficial verificado com SHA-256 0761a73cfa92901e... (Ano-base 2024 (Panorama 2025)).",
+      "detalhe": "Snapshot oficial verificado com SHA-256 dba055f8353d8167... (Ano-base 2024 (Panorama 2025)).",
       "fonte_url": "https://www.abrema.org.br/panorama/",
-      "verificado_em": "2026-12-26T05:18:59.290Z"
+      "verificado_em": "2026-12-26T19:42:22.741Z"
     },
     {
       "id": "AUD-ANA_CONJUNTURA",
@@ -1399,9 +2106,9 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "fonte_sistema": "ANA_CONJUNTURA",
       "status_busca": "SNAPSHOT_OFICIAL_AUDITADO",
       "qtd_registros": 1,
-      "detalhe": "Snapshot oficial verificado com SHA-256 b03d48b9614e0cd1... (2024–2025 (Consolidado)).",
+      "detalhe": "Snapshot oficial verificado com SHA-256 60e2096224178301... (2024–2025 (Consolidado)).",
       "fonte_url": "https://www.gov.br/ana/pt-br/assuntos/gestao-das-aguas/panorama-das-aguas/conjuntura-dos-recursos-hidricos",
-      "verificado_em": "2026-12-26T05:18:59.290Z"
+      "verificado_em": "2026-12-26T19:42:22.741Z"
     },
     {
       "id": "AUD-CONG-AMB",
@@ -1411,7 +2118,7 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "qtd_registros": 17,
       "detalhe": "Cruzamento determinístico com congresso.sqlite: 17 proposição(ões) ligadas a meio ambiente, clima, água, saneamento ou energia localizadas.",
       "fonte_url": "https://dadosabertos.camara.leg.br/",
-      "verificado_em": "2026-12-26T05:18:59.290Z"
+      "verificado_em": "2026-12-26T19:42:22.741Z"
     },
     {
       "id": "AUD-IBAMA_SIOP_FISCALIZACAO",
@@ -1419,9 +2126,19 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "fonte_sistema": "IBAMA_DADOS_ABERTOS_SIOP",
       "status_busca": "SNAPSHOT_OFICIAL_AUDITADO",
       "qtd_registros": 1,
-      "detalhe": "Snapshot oficial verificado com SHA-256 c211183793c4dda7... (2020–2024).",
+      "detalhe": "Snapshot oficial verificado com SHA-256 545d3008728c4370... (2020–2024).",
       "fonte_url": "https://dadosabertos.ibama.gov.br/",
-      "verificado_em": "2026-12-26T05:18:59.290Z"
+      "verificado_em": "2026-12-26T19:42:22.741Z"
+    },
+    {
+      "id": "AUD-INPE_INMET_CEMADEN_EL_NINO",
+      "eixo": "INPE_INMET_CEMADEN_EL_NINO",
+      "fonte_sistema": "PAINEL_EL_NINO_GOVBR",
+      "status_busca": "SNAPSHOT_OFICIAL_AUDITADO",
+      "qtd_registros": 1,
+      "detalhe": "Snapshot oficial verificado com SHA-256 3e1b222fd3765bf8... (Ciclos Recentes (2023–2026)).",
+      "fonte_url": "https://www.gov.br/cemaden/pt-br",
+      "verificado_em": "2026-12-26T19:42:22.741Z"
     },
     {
       "id": "AUD-INPE_PRODES_MAPBIOMAS",
@@ -1429,9 +2146,9 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "fonte_sistema": "INPE_PRODES_MAPBIOMAS",
       "status_busca": "SNAPSHOT_OFICIAL_AUDITADO",
       "qtd_registros": 1,
-      "detalhe": "Snapshot oficial verificado com SHA-256 7ea41ddf75d65a02... (2024–2025).",
+      "detalhe": "Snapshot oficial verificado com SHA-256 8adf3786b141bfcc... (2024–2025).",
       "fonte_url": "https://terrabrasilis.dpi.inpe.br/",
-      "verificado_em": "2026-12-26T05:18:59.290Z"
+      "verificado_em": "2026-12-26T19:42:22.741Z"
     },
     {
       "id": "AUD-SEEG_OBSERVATORIO_CLIMA",
@@ -1439,9 +2156,9 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "fonte_sistema": "SEEG_OC_MCTI",
       "status_busca": "SNAPSHOT_OFICIAL_AUDITADO",
       "qtd_registros": 1,
-      "detalhe": "Snapshot oficial verificado com SHA-256 a08dcb60e4ee34f4... (Ano-base 2023 (Publicado 2024)).",
+      "detalhe": "Snapshot oficial verificado com SHA-256 31ddce02e743301b... (Ano-base 2023 (Publicado 2024)).",
       "fonte_url": "https://seeg.eco.br/",
-      "verificado_em": "2026-12-26T05:18:59.290Z"
+      "verificado_em": "2026-12-26T19:42:22.741Z"
     },
     {
       "id": "AUD-SINISA_SNIS",
@@ -1449,16 +2166,26 @@ window.MEIO_AMBIENTE_MBC_DATA = {
       "fonte_sistema": "SINISA_SNIS",
       "status_busca": "SNAPSHOT_OFICIAL_AUDITADO",
       "qtd_registros": 1,
-      "detalhe": "Snapshot oficial verificado com SHA-256 c95d59b892aa9abc... (2023–2024 (Consolidado)).",
+      "detalhe": "Snapshot oficial verificado com SHA-256 9bcfb9c232171290... (2023–2024 (Consolidado)).",
       "fonte_url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa",
-      "verificado_em": "2026-12-26T05:18:59.290Z"
+      "verificado_em": "2026-12-26T19:42:22.741Z"
+    },
+    {
+      "id": "AUD-SP_SVMA_SEMIL_PLANAVEG",
+      "eixo": "SP_SVMA_SEMIL_PLANAVEG",
+      "fonte_sistema": "SVMA_SP_SEMIL_PLANAVEG",
+      "status_busca": "SNAPSHOT_OFICIAL_AUDITADO",
+      "qtd_registros": 1,
+      "detalhe": "Snapshot oficial verificado com SHA-256 6f51aba8b68eb6b1... (2020–2028 (Leis e Planos Vigentes)).",
+      "fonte_url": "https://www.prefeitura.sp.gov.br/cidade/secretarias/meio_ambiente/arborizacao_urbana/",
+      "verificado_em": "2026-12-26T19:42:22.741Z"
     }
   ],
   "parecer_agente2": {
     "veredito": "APROVADO",
-    "gerado_em_utc": "2026-12-26T05:18:59.695Z",
-    "checks_aprovados": 8,
-    "total_checks": 8,
+    "gerado_em_utc": "2026-12-26T19:42:23.055Z",
+    "checks_aprovados": 10,
+    "total_checks": 10,
     "advogado_do_diabo": {
       "objecao_economico_produtiva": "Críticos do aumento abrupto de exigências ambientais argumentam que custos regulatórios, rastreabilidade de cadeias e metas rápidas de saneamento/logística reversa exigem capital, infraestrutura e segurança jurídica, podendo pressionar pequenos produtores e tarifas locais se não houver crédito verde, assistência técnica e transição bem desenhada.",
       "objecao_socioambiental": "Pesquisadores climáticos e órgãos de controle apontam que o custo da inação já é maior do que o custo da prevenção: desmatamento no Cerrado e na Amazônia altera o regime de chuvas que sustenta a própria agricultura e a geração hidrelétrica, a falta de saneamento sobrecarrega o SUS e a prescrição de R$ 1,65 bilhão em multas estimula a impunidade estrutural.",

@@ -164,6 +164,78 @@ function criarSnapshotsOficiais(coletadoEm) {
         coletado_em: coletadoEm,
       },
     },
+    {
+      arquivo: 'el_nino_inpe_inmet_cemaden.json',
+      fonte_id: 'INPE_INMET_CEMADEN_EL_NINO',
+      fonte_sistema: 'PAINEL_EL_NINO_GOVBR',
+      orgao_publicador: 'INPE/CPTEC · INMET · CEMADEN · ANA (Painel El Niño Federal)',
+      titulo_base: 'Monitoramento Integrado do El Niño, Impactos Regionais no Brasil e Diretrizes de Adaptação',
+      periodo_referencia: 'Ciclos Recentes (2023–2026)',
+      fonte_url: 'https://www.gov.br/cemaden/pt-br',
+      dados: {
+        definicao_simples: 'Aquecimento anormal das águas superficiais do Oceano Pacífico Equatorial que altera ventos e circulação atmosférica global, mudando o regime de chuvas e temperaturas em todo o Brasil.',
+        frequencia_media_anos: 'Ocorre de forma irregular em média a cada 2 a 7 anos, alternando com fases Neutras e La Niña (resfriamento do Pacífico).',
+        impactos_regionais: [
+          {
+            regiao: 'Norte (Amazônia)',
+            efeito_principal: 'Seca severa e chuvas muito abaixo da média',
+            consequencias_praticas: 'Queda histórica no nível dos rios (isolamento e abastecimento), estresse hídrico e disparo no risco de incêndios florestais.',
+          },
+          {
+            regiao: 'Nordeste',
+            efeito_principal: 'Estiagem prolongada e déficit hídrico',
+            consequencias_praticas: 'Perda de agricultura de sequeiro, pressão sobre reservatórios e maior vulnerabilidade em municípios semiáridos.',
+          },
+          {
+            regiao: 'Sul',
+            efeito_principal: 'Excesso de chuvas e tempestades extremas',
+            consequencias_praticas: 'Volumes de chuva muito acima da média, cheias de rios, alagamentos urbanos e deslizamentos em encostas.',
+          },
+          {
+            regiao: 'Sudeste e Centro-Oeste',
+            efeito_principal: 'Ondas de calor extremas e chuvas irregulares',
+            consequencias_praticas: 'Recordes de temperatura, agravamento de ilhas de calor nas cidades, maior consumo de energia e tempestades concentradas.',
+          },
+        ],
+        sinergia_aquecimento_global: 'O El Niño é um fenômeno natural, mas hoje acontece sobre um planeta já mais quente pelas emissões humanas de gases de efeito estufa — amplificando recordes de calor, secas e tempestades.',
+        fontes_complementares: [
+          'https://portal.inmet.gov.br/',
+          'https://www.cptec.inpe.br/',
+          'https://www.gov.br/ana/pt-br',
+        ],
+        coletado_em: coletadoEm,
+      },
+    },
+    {
+      arquivo: 'plano_plantio_sp_estado_uniao.json',
+      fonte_id: 'SP_SVMA_SEMIL_PLANAVEG',
+      fonte_sistema: 'SVMA_SP_SEMIL_PLANAVEG',
+      orgao_publicador: 'Prefeitura de São Paulo (SVMA/GeoSampa) · TCM-SP · SEMIL-SP · MMA (PLANAVEG)',
+      titulo_base: 'Arcabouço Legal, Cobertura Vegetal e Metas de Plantio — MVP Cidade de São Paulo, Estado de SP e União',
+      periodo_referencia: '2020–2028 (Leis e Planos Vigentes)',
+      fonte_url: 'https://www.prefeitura.sp.gov.br/cidade/secretarias/meio_ambiente/arborizacao_urbana/',
+      dados: {
+        sp_cobertura_vegetal_total_pct: 48.18,
+        sp_cobertura_vegetal_total_km2: 735.99,
+        sp_zona_rural_territorio_pct: 31.78,
+        sp_zona_rural_cobertura_pct: 79.37,
+        sp_zona_urbana_territorio_pct: 68.22,
+        sp_zona_urbana_cobertura_pct: 33.65,
+        planaveg_meta_brasil_2030_mi_ha: 12.0,
+        planaveg_apps_rl_privadas_mi_ha: 9.0,
+        planaveg_areas_publicas_mi_ha: 2.0,
+        planaveg_saf_pastagens_mi_ha: 1.0,
+        fontes_oficiais_urls: {
+          geosampa: 'https://geosampa.prefeitura.sp.gov.br/',
+          sp156: 'https://sp156.prefeitura.sp.gov.br/',
+          esic_sp: 'https://esic.prefeitura.sp.gov.br/',
+          tcm_sp: 'https://portal.tcm.sp.gov.br/',
+          semil_refloresta: 'https://semil.sp.gov.br/',
+          planaveg_mma: 'https://www.gov.br/mma/pt-br',
+        },
+        coletado_em: coletadoEm,
+      },
+    },
   ];
 }
 

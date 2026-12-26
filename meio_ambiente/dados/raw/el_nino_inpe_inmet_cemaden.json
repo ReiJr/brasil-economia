@@ -1,0 +1,45 @@
+{
+  "metadados": {
+    "fonte_id": "INPE_INMET_CEMADEN_EL_NINO",
+    "fonte_sistema": "PAINEL_EL_NINO_GOVBR",
+    "orgao_publicador": "INPE/CPTEC · INMET · CEMADEN · ANA (Painel El Niño Federal)",
+    "titulo_base": "Monitoramento Integrado do El Niño, Impactos Regionais no Brasil e Diretrizes de Adaptação",
+    "periodo_referencia": "Ciclos Recentes (2023–2026)",
+    "fonte_url": "https://www.gov.br/cemaden/pt-br",
+    "coletado_em": "2026-12-26T19:42:22.734Z",
+    "modo_coleta": "snapshot_oficial_auditado"
+  },
+  "dados": {
+    "definicao_simples": "Aquecimento anormal das águas superficiais do Oceano Pacífico Equatorial que altera ventos e circulação atmosférica global, mudando o regime de chuvas e temperaturas em todo o Brasil.",
+    "frequencia_media_anos": "Ocorre de forma irregular em média a cada 2 a 7 anos, alternando com fases Neutras e La Niña (resfriamento do Pacífico).",
+    "impactos_regionais": [
+      {
+        "regiao": "Norte (Amazônia)",
+        "efeito_principal": "Seca severa e chuvas muito abaixo da média",
+        "consequencias_praticas": "Queda histórica no nível dos rios (isolamento e abastecimento), estresse hídrico e disparo no risco de incêndios florestais."
+      },
+      {
+        "regiao": "Nordeste",
+        "efeito_principal": "Estiagem prolongada e déficit hídrico",
+        "consequencias_praticas": "Perda de agricultura de sequeiro, pressão sobre reservatórios e maior vulnerabilidade em municípios semiáridos."
+      },
+      {
+        "regiao": "Sul",
+        "efeito_principal": "Excesso de chuvas e tempestades extremas",
+        "consequencias_praticas": "Volumes de chuva muito acima da média, cheias de rios, alagamentos urbanos e deslizamentos em encostas."
+      },
+      {
+        "regiao": "Sudeste e Centro-Oeste",
+        "efeito_principal": "Ondas de calor extremas e chuvas irregulares",
+        "consequencias_praticas": "Recordes de temperatura, agravamento de ilhas de calor nas cidades, maior consumo de energia e tempestades concentradas."
+      }
+    ],
+    "sinergia_aquecimento_global": "O El Niño é um fenômeno natural, mas hoje acontece sobre um planeta já mais quente pelas emissões humanas de gases de efeito estufa — amplificando recordes de calor, secas e tempestades.",
+    "fontes_complementares": [
+      "https://portal.inmet.gov.br/",
+      "https://www.cptec.inpe.br/",
+      "https://www.gov.br/ana/pt-br"
+    ],
+    "coletado_em": "2026-12-26T19:42:22.734Z"
+  }
+}

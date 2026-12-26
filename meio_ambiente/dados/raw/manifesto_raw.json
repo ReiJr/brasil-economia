@@ -1,7 +1,7 @@
 {
   "versao_protocolo": "1.0.0",
-  "gerado_em_utc": "2026-12-26T05:18:59.280Z",
-  "total_arquivos": 6,
+  "gerado_em_utc": "2026-12-26T19:42:22.734Z",
+  "total_arquivos": 8,
   "arquivos": [
     {
       "fonte_id": "ANA_CONJUNTURA",
@@ -11,8 +11,8 @@
       "periodo_referencia": "2024–2025 (Consolidado)",
       "fonte_url": "https://www.gov.br/ana/pt-br/assuntos/gestao-das-aguas/panorama-das-aguas/conjuntura-dos-recursos-hidricos",
       "arquivo": "ana_conjuntura_recursos_hidricos.json",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "b03d48b9614e0cd107e6b7401427b04d29a65b28e07f3005788ef0c4ce077f31",
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "60e209622417830188a8a8ee3fbc50263e354691f2e00430f8fdc0168e48952c",
       "bytes": 1631
     },
     {
@@ -23,8 +23,8 @@
       "periodo_referencia": "2023–2024 (Consolidado)",
       "fonte_url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa",
       "arquivo": "sinisa_snis_saneamento.json",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "c95d59b892aa9abc0da239fea61a4ccd2dddbb240982d30a3f0f25aea463818a",
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "9bcfb9c2321712907eae79c1a77ed43e5edbdc7ab6430c82f2e5bb8844a715b6",
       "bytes": 951
     },
     {
@@ -35,8 +35,8 @@
       "periodo_referencia": "Ano-base 2023 (Publicado 2024)",
       "fonte_url": "https://seeg.eco.br/",
       "arquivo": "seeg_emissoes_gee_brasil.json",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "a08dcb60e4ee34f48bb5102116200f186127167c9f6991b7ff89a4fb8fb80a42",
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "31ddce02e743301b1e16682ebb7a2c9a276bfec10c955ce707f388ec662c8fa2",
       "bytes": 1455
     },
     {
@@ -47,8 +47,8 @@
       "periodo_referencia": "2024–2025",
       "fonte_url": "https://terrabrasilis.dpi.inpe.br/",
       "arquivo": "inpe_prodes_mapbiomas_desmatamento.json",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "7ea41ddf75d65a02cfae26ad6cf12ad6fda08aef34485983eba13388a09c5fed",
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "8adf3786b141bfcca50a61875a0019cecb1e87784366bae4bab67d4e04f01ad2",
       "bytes": 1071
     },
     {
@@ -59,8 +59,8 @@
       "periodo_referencia": "Ano-base 2024 (Panorama 2025)",
       "fonte_url": "https://www.abrema.org.br/panorama/",
       "arquivo": "abrema_residuos_solidos.json",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "0761a73cfa92901e23272d11230b08b545e6885477830ae2172052980b9d2ee1",
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "dba055f8353d8167b16d411a8171e9b6804986faa1da1b72e249f5ca322b6c5e",
       "bytes": 1049
     },
     {
@@ -71,9 +71,33 @@
       "periodo_referencia": "2020–2024",
       "fonte_url": "https://dadosabertos.ibama.gov.br/",
       "arquivo": "ibama_multas_fiscalizacao_orcamento.json",
-      "coletado_em": "2026-12-26T05:18:59.280Z",
-      "raw_sha256": "c211183793c4dda7616766ecf724858a0e0798e5c09909b4bbc907c5d497f6b7",
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "545d3008728c43702a13f757a1da8bb731d152d9c03183d5eda6d29b8e0d7674",
       "bytes": 1153
+    },
+    {
+      "fonte_id": "INPE_INMET_CEMADEN_EL_NINO",
+      "fonte_sistema": "PAINEL_EL_NINO_GOVBR",
+      "orgao_publicador": "INPE/CPTEC · INMET · CEMADEN · ANA (Painel El Niño Federal)",
+      "titulo_base": "Monitoramento Integrado do El Niño, Impactos Regionais no Brasil e Diretrizes de Adaptação",
+      "periodo_referencia": "Ciclos Recentes (2023–2026)",
+      "fonte_url": "https://www.gov.br/cemaden/pt-br",
+      "arquivo": "el_nino_inpe_inmet_cemaden.json",
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "3e1b222fd3765bf836b4d6b6520a2c4dae582ab8e59b601b86d009e3fef2fa31",
+      "bytes": 2496
+    },
+    {
+      "fonte_id": "SP_SVMA_SEMIL_PLANAVEG",
+      "fonte_sistema": "SVMA_SP_SEMIL_PLANAVEG",
+      "orgao_publicador": "Prefeitura de São Paulo (SVMA/GeoSampa) · TCM-SP · SEMIL-SP · MMA (PLANAVEG)",
+      "titulo_base": "Arcabouço Legal, Cobertura Vegetal e Metas de Plantio — MVP Cidade de São Paulo, Estado de SP e União",
+      "periodo_referencia": "2020–2028 (Leis e Planos Vigentes)",
+      "fonte_url": "https://www.prefeitura.sp.gov.br/cidade/secretarias/meio_ambiente/arborizacao_urbana/",
+      "arquivo": "plano_plantio_sp_estado_uniao.json",
+      "coletado_em": "2026-12-26T19:42:22.734Z",
+      "raw_sha256": "6f51aba8b68eb6b159a9fe750ad861558c9ce5cb014b815760ef9cd3233da810",
+      "bytes": 1470
     }
   ]
 }

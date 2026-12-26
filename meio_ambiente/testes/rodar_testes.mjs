@@ -75,6 +75,14 @@ test('Agente 3 publicou dados_meio_ambiente.js válido em sandbox VM com 8 cards
   assert.ok(d && d.resumo, 'MEIO_AMBIENTE_MBC_DATA ausente');
   assert.equal(d.mitos_verdades.length, 8, 'esperados 8 cards Mito vs. Verdade');
   assert.equal(d.parecer_agente2?.veredito, 'APROVADO', 'parecer do Agente 2 deve constar como APROVADO');
+  assert.ok(d.el_nino?.video?.cenas?.length >= 5, 'El Niño deve conter roteiro de vídeo com >= 5 cenas');
+  assert.ok(d.plantio_sp?.marcos_legais?.length >= 8, 'MVP Plantio SP deve conter >= 8 marcos legais (SP, Estado e União)');
+  assert.ok(d.plantio_sp?.video?.cenas?.length >= 5, 'MVP Plantio SP deve conter roteiro de vídeo com >= 5 cenas');
+  assert.ok(d.boletim_plantio_sp?.minutas_lai?.length === 3, 'Boletim Plantio SP deve conter 3 minutas LAI (SP, Estado e União)');
+  assert.ok(d.boletim_plantio_sp?.video?.cenas?.length >= 5, 'Boletim Plantio SP deve conter roteiro de vídeo com >= 5 cenas');
+  for (const srt of ['el_nino_ptbr.srt', 'plantio_sp_ptbr.srt', 'boletim_cobrar_plantio_sp_ptbr.srt']) {
+    assert.ok(fs.existsSync(path.join(ROOT, 'saidas', 'meio_ambiente_web', 'video', srt)), `SRT ausente: ${srt}`);
+  }
   for (const card of d.mitos_verdades) {
     assert.ok(card.papel_empresas.length > 30, `card ${card.id} sem papel_empresas`);
     assert.ok(card.papel_estado.length > 30, `card ${card.id} sem papel_estado`);

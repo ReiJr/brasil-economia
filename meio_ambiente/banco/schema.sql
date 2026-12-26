@@ -111,8 +111,35 @@ CREATE TABLE IF NOT EXISTS auditoria_buscas (
     verificado_em TEXT NOT NULL
 );
 
+CREATE TABLE IF NOT EXISTS marcos_legais_plantio (
+    marco_id TEXT PRIMARY KEY,
+    esfera TEXT NOT NULL CHECK (esfera IN ('municipio_sp', 'estado_sp', 'uniao')),
+    tipo_ato TEXT NOT NULL,
+    identificacao TEXT NOT NULL,
+    orgao_responsavel TEXT NOT NULL,
+    resumo_o_que_garante TEXT NOT NULL,
+    o_que_falta_pratica TEXT NOT NULL,
+    como_cidadao_cobra TEXT NOT NULL,
+    fonte_sistema TEXT NOT NULL,
+    fonte_url TEXT NOT NULL,
+    coletado_em TEXT NOT NULL,
+    raw_sha256 TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS dossies_tematicos (
+    dossie_id TEXT PRIMARY KEY,
+    titulo TEXT NOT NULL,
+    subtitulo TEXT NOT NULL,
+    payload_json TEXT NOT NULL,
+    fonte_sistema TEXT NOT NULL,
+    fonte_url TEXT NOT NULL,
+    coletado_em TEXT NOT NULL,
+    raw_sha256 TEXT NOT NULL
+);
+
 CREATE INDEX IF NOT EXISTS idx_ind_eixo ON indicadores_ambientais(eixo);
 CREATE INDEX IF NOT EXISTS idx_ind_vetor ON indicadores_ambientais(vetor_responsavel);
 CREATE INDEX IF NOT EXISTS idx_comp_eixo ON comparativos_escala(eixo);
 CREATE INDEX IF NOT EXISTS idx_lac_eixo ON lacunas_ambientais(eixo);
 CREATE INDEX IF NOT EXISTS idx_cong_amb_ano ON pautas_congresso_ambiente(ano);
+CREATE INDEX IF NOT EXISTS idx_marcos_esfera ON marcos_legais_plantio(esfera);

@@ -6,7 +6,7 @@
     "titulo_base": "Sistema Nacional de Informações em Saneamento Básico (Água e Esgoto)",
     "periodo_referencia": "2023–2024 (Consolidado)",
     "fonte_url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa",
-    "coletado_em": "2026-12-26T05:18:59.280Z",
+    "coletado_em": "2026-12-26T19:42:22.734Z",
     "modo_coleta": "snapshot_oficial_auditado"
   },
   "dados": {
@@ -18,6 +18,6 @@
     "esgoto_sem_tratamento_sobre_gerado_pct": 47.8,
     "meta_legal_esgoto_2033_pct": 90,
     "marco_legal": "Lei nº 14.026/2020 (Novo Marco Legal do Saneamento Básico)",
-    "coletado_em": "2026-12-26T05:18:59.280Z"
+    "coletado_em": "2026-12-26T19:42:22.734Z"
   }
 }

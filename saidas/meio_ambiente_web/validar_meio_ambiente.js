@@ -10,7 +10,20 @@ let falhas = 0;
 function ok(msg) { console.log(`OK   : ${msg}`); }
 function fail(msg) { console.error(`FALHA: ${msg}`); falhas += 1; }
 
-const obrigatorios = ['index.html', 'styles.css', 'app.js', 'dados_meio_ambiente.js', 'modulo.mbc.json'];
+const obrigatorios = [
+  'index.html',
+  'el-nino.html',
+  'plantio-sp.html',
+  'boletim-plantio-sp.html',
+  'styles.css',
+  'app.js',
+  'video-player.js',
+  'dados_meio_ambiente.js',
+  'modulo.mbc.json',
+  'video/el_nino_ptbr.srt',
+  'video/plantio_sp_ptbr.srt',
+  'video/boletim_cobrar_plantio_sp_ptbr.srt',
+];
 for (const arq of obrigatorios) {
   if (!fs.existsSync(path.join(__dirname, arq))) {
     fail(`Arquivo obrigatório ausente em saidas/meio_ambiente_web: ${arq}`);
@@ -18,13 +31,13 @@ for (const arq of obrigatorios) {
 }
 
 // 1. Zero CDNs externos e zero rastreadores
-for (const arq of ['index.html', 'styles.css']) {
+for (const arq of ['index.html', 'el-nino.html', 'plantio-sp.html', 'boletim-plantio-sp.html', 'styles.css']) {
   const txt = fs.readFileSync(path.join(__dirname, arq), 'utf8');
   if (/https?:\/\/.*(cdn|googleapis|unpkg|jsdelivr|cloudflare|googletagmanager|analytics)/i.test(txt)) {
     fail(`CDN externo ou rastreador encontrado em ${arq}`);
   }
 }
-ok('Zero CDNs externos e zero rastreadores em saidas/meio_ambiente_web');
+ok('Zero CDNs externos e zero rastreadores nas 4 páginas de saidas/meio_ambiente_web');
 
 // 2. Validar modulo.mbc.json
 try {
@@ -84,10 +97,13 @@ const ausentes = [...idsRef].filter((id) => !html.includes(`id="${id}"`));
 if (ausentes.length > 0) fail(`IDs DOM ausentes em index.html: ${ausentes.join(', ')}`);
 else ok(`Todos os ${idsRef.size} IDs DOM referenciados em app.js existem em index.html`);
 
-if ((html.match(/<h1\b/gi) || []).length !== 1) fail('index.html deve ter exatamente 1 <h1>');
-if (!/<main\b[^>]*id=["']conteudo-principal["']/i.test(html)) fail('index.html deve conter <main id="conteudo-principal">');
-if (!/<footer\b/i.test(html)) fail('index.html deve conter <footer>');
-ok('Estrutura semântica WCAG 2.2 AA verificada (<h1> único, <main id="conteudo-principal">, <footer>)');
+for (const pag of ['index.html', 'el-nino.html', 'plantio-sp.html', 'boletim-plantio-sp.html']) {
+  const h = fs.readFileSync(path.join(__dirname, pag), 'utf8');
+  if ((h.match(/<h1\b/gi) || []).length !== 1) fail(`${pag} deve ter exatamente 1 <h1>`);
+  if (!/<main\b[^>]*id=["']conteudo-principal["']/i.test(h)) fail(`${pag} deve conter <main id="conteudo-principal">`);
+  if (!/<footer\b/i.test(h)) fail(`${pag} deve conter <footer>`);
+}
+ok('Estrutura semântica WCAG 2.2 AA verificada nas 4 páginas (<h1> único, <main id="conteudo-principal">, <footer>)');
 
 if (falhas > 0) {
   console.error(`\nVALIDAÇÃO DO MEIO AMBIENTE FALHOU com ${falhas} erro(s).`);

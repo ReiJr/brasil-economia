@@ -1,7 +1,7 @@
 # Relatório de Auditoria UX/UI & Acessibilidade — Portal MBC
 
-- **Gerado em (UTC):** `2026-12-26T11:37:26.187Z`
-- **Score UX/UI Determinístico:** **100/100** (109/109 critérios aprovados)
+- **Gerado em (UTC):** `2026-12-26T19:47:39.387Z`
+- **Score UX/UI Determinístico:** **100/100** (136/136 critérios aprovados)
 - **Achados abertos:** 0
 
 ## 1. Matriz de Contraste WCAG 2.2 AA
@@ -39,7 +39,10 @@
 - **`emendas/uf/sp/index.html`**: 9/9 critérios aprovados ✅
 - **`congresso/votacoes/msc-112-2026/index.html`**: 9/9 critérios aprovados ✅
 - **`meio_ambiente/mitos/agua-banho/index.html`**: 9/9 critérios aprovados ✅
+- **`meio_ambiente/boletim-plantio-sp.html`**: 9/9 critérios aprovados ✅
+- **`meio_ambiente/el-nino.html`**: 9/9 critérios aprovados ✅
 - **`meio_ambiente/index.html`**: 9/9 critérios aprovados ✅
+- **`meio_ambiente/plantio-sp.html`**: 9/9 critérios aprovados ✅
 
 ## 4. Achados Priorizados
 

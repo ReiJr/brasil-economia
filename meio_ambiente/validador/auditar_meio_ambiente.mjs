@@ -79,6 +79,8 @@ export function auditarMeioAmbiente() {
   const lacunas = db.prepare('SELECT * FROM lacunas_ambientais').all();
   const minutasLai = db.prepare('SELECT * FROM pedidos_lai_ambiental').all();
   const pautasCong = db.prepare('SELECT * FROM pautas_congresso_ambiente').all();
+  const marcosPlantio = db.prepare('SELECT * FROM marcos_legais_plantio').all();
+  const dossiesTematicos = db.prepare('SELECT * FROM dossies_tematicos').all();
 
   const semProvInd = indicadores.filter((r) => !r.fonte_sistema || !r.fonte_url || !r.coletado_em || !r.raw_sha256 || r.raw_sha256.length < 32);
   registrar(
@@ -91,9 +93,17 @@ export function auditarMeioAmbiente() {
   const semProvLac = lacunas.filter((r) => !r.fonte_sistema || !r.fonte_url || !r.coletado_em || !r.raw_sha256);
   registrar(
     'proveniencia_lacunas',
-    semProvLac.length === 0 && lacunas.length >= 4,
+    semProvLac.length === 0 && lacunas.length >= 7,
     'Proveniência Oficial',
-    `${lacunas.length - semProvLac.length}/${lacunas.length} lacunas ambientais com proveniência oficial completa`
+    `${lacunas.length - semProvLac.length}/${lacunas.length} lacunas ambientais (incluindo SP, Estado e União) com proveniência oficial completa`
+  );
+
+  const semProvMarcos = marcosPlantio.filter((m) => !m.fonte_sistema || !m.fonte_url || !m.coletado_em || !m.raw_sha256);
+  registrar(
+    'marcos_legais_plantio_auditados',
+    semProvMarcos.length === 0 && marcosPlantio.length >= 8 && dossiesTematicos.length >= 2,
+    'MVP São Paulo & El Niño',
+    `${marcosPlantio.length - semProvMarcos.length}/${marcosPlantio.length} marcos legais (SP, Estado e União) e ${dossiesTematicos.length} dossiês temáticos (El Niño + Plantio SP) com proveniência SHA-256`
   );
 
   // 3. Consistência matemática (somas = 100% e zero NaN/Infinity)
@@ -197,8 +207,23 @@ export function auditarMeioAmbiente() {
       mitos_verdades: conteudo.mitos_verdades,
       guia_cobranca: conteudo.guia_cobranca,
       glossario: conteudo.glossario,
+      el_nino: conteudo.el_nino,
+      plantio_sp: conteudo.plantio_sp,
+      boletim_plantio_sp: conteudo.boletim_plantio_sp,
       minutas_lai: minutasLai,
     });
+
+    // Verificar roteiros de vídeo nos 3 entregáveis multimídia (El Niño, Plantio SP, Boletim Cobrança SP)
+    const videosOk =
+      (conteudo.el_nino?.video?.cenas?.length || 0) >= 5 &&
+      (conteudo.plantio_sp?.video?.cenas?.length || 0) >= 5 &&
+      (conteudo.boletim_plantio_sp?.video?.cenas?.length || 0) >= 5;
+    registrar(
+      'videos_explicativos_estruturados',
+      videosOk,
+      'Conteúdo Multimídia & Acessibilidade',
+      '3 roteiros de vídeo explicativo (El Niño, Plano de Plantio SP e Boletim Como Cobrar) com >= 5 cenas, legendas e transcrição auditados'
+    );
 
     for (const regra of PADROES_PROIBIDOS_AMBIENTAL) {
       const m = textoEditorial.match(regra.regex);

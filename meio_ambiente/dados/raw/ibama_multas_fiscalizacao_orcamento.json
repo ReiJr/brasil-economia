@@ -6,7 +6,7 @@
     "titulo_base": "Arrecadação e Prescrição de Multas Ambientais, Efetivo IBAMA e Orçamento Gestão Ambiental",
     "periodo_referencia": "2020–2024",
     "fonte_url": "https://dadosabertos.ibama.gov.br/",
-    "coletado_em": "2026-12-26T05:18:59.280Z",
+    "coletado_em": "2026-12-26T19:42:22.734Z",
     "modo_coleta": "snapshot_oficial_auditado"
   },
   "dados": {
@@ -22,6 +22,6 @@
     "efetivo_ibama_preenchido_pct": 52,
     "orcamento_funcao_18_teto_pib_pct": 0.3,
     "fonte_orcamento_url": "https://www.siop.planejamento.gov.br/",
-    "coletado_em": "2026-12-26T05:18:59.280Z"
+    "coletado_em": "2026-12-26T19:42:22.734Z"
   }
 }

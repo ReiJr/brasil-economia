@@ -6,7 +6,7 @@
     "titulo_base": "Taxas Oficiais de Desmatamento (Amazônia e Cerrado) e Vetores Econômicos",
     "periodo_referencia": "2024–2025",
     "fonte_url": "https://terrabrasilis.dpi.inpe.br/",
-    "coletado_em": "2026-12-26T05:18:59.280Z",
+    "coletado_em": "2026-12-26T19:42:22.734Z",
     "modo_coleta": "snapshot_oficial_auditado"
   },
   "dados": {
@@ -22,6 +22,6 @@
     "mapbiomas_conexao_agropecuaria_pct": 97,
     "mapbiomas_incidencia_reserva_legal_pct": 19.9,
     "fonte_complementar_url": "https://alerta.mapbiomas.org/",
-    "coletado_em": "2026-12-26T05:18:59.280Z"
+    "coletado_em": "2026-12-26T19:42:22.734Z"
   }
 }

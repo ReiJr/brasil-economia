@@ -1,7 +1,7 @@
 # Mapa Automático de Mudanças & Indexação UX/UI — Portal MBC
 
-- **Gerado em (UTC):** `2026-12-26T04:50:10.326Z`
-- **Score UX/UI & WCAG 2.2 AA:** **100/100** (64/64)
+- **Gerado em (UTC):** `2026-12-26T19:31:42.357Z`
+- **Score UX/UI & WCAG 2.2 AA:** **100/100** (136/136)
 - **Estudos/Abas de Economia auto-indexados:** **7** (8 pastas em `estudos/`)
 - **Pilares Plug-and-Play auto-descobertos:** **1** (meio_ambiente)
 
@@ -9,12 +9,12 @@
 
 | Frente | Arquivos Alterados | Auto-Indexação Aplicada |
 |---|---:|---|
-| Economia & Estudos | 15 | Home + Busca + `api/v1/economia.json` + `sitemap.xml` + `llms.txt` |
-| Novos Pilares (`saidas/*_web`) | 1 | Barra Global + Menu Mobile + Home + Busca + SEO/GEO |
-| Emendas Parlamentares | 0 | Radar + Busca + `api/v1/emendas.json` |
+| Economia & Estudos | 0 | Home + Busca + `api/v1/economia.json` + `sitemap.xml` + `llms.txt` |
+| Novos Pilares (`saidas/*_web`) | 0 | Barra Global + Menu Mobile + Home + Busca + SEO/GEO |
+| Emendas Parlamentares | 2 | Radar + Busca + `api/v1/emendas.json` |
 | Congresso Nacional | 0 | Pulso Cívico + Busca + `api/v1/congresso.json` |
-| Artigos Diários & Social | 4 | Páginas `/artigos/*.html` + RSS + Cards 1080×1350 |
-| Portal UX/UI & Shell | 4 | Auditoria WCAG 2.2 AA + Mobile |
+| Artigos Diários & Social | 0 | Páginas `/artigos/*.html` + RSS + Cards 1080×1350 |
+| Portal UX/UI & Shell | 3 | Auditoria WCAG 2.2 AA + Mobile |
 
 ## 2. Estudos de Economia Auto-Indexados Agora
 

@@ -13,6 +13,20 @@ Pilar consultivo, aberto, apartidário e auditável do **Movimento Brasil Conhec
 ## Pré-requisitos
 - **Node.js 22.5+ / 24+** (usa `node:sqlite`, `node:crypto` e `fetch` nativos — **zero dependências npm externas**).
 
+## Páginas Especiais com Vídeo Explicativo (`saidas/meio_ambiente_web/`)
+- [`index.html`](../saidas/meio_ambiente_web/index.html) — Mitos & Verdades, Gráficos de Escala, Como Cobrar & LAI, Congresso & Glossário.
+- [`el-nino.html`](../saidas/meio_ambiente_web/el-nino.html) — **El Niño em Português Claro** (com vídeo interativo narrado de 90s, diagramas por região do Brasil, Mito vs. Verdade e o que cobrar).
+- [`plantio-sp.html`](../saidas/meio_ambiente_web/plantio-sp.html) — **MVP Plano de Plantio — Cidade de São Paulo** (com vídeo de 95s, cobertura SVMA/GeoSampa, leis/decretos/planos de SP, Estado e União, diagnóstico do que existe, falta e é possível fazer).
+- [`boletim-plantio-sp.html`](../saidas/meio_ambiente_web/boletim-plantio-sp.html) — **Boletim Cidadão: Como Cobrar Plantio (SP · Estado · União)** (com vídeo de 85s, roteiro em 5 passos, 3 minutas LAI copiáveis e resumo para WhatsApp).
+
+## Renderização Opcional dos 3 Vídeos MP4 (Host com Python + FFmpeg + Azure Speech)
+As páginas já contam com **player explicativo narrado interativo** (100% offline no navegador, voz PT-BR + legendas `.srt`). Para gerar também arquivos `.mp4` autônomos (Instagram Reels, YouTube e WhatsApp):
+```bash
+python meio_ambiente/videos/gerar_videos_ambientais.py
+# Ou sem áudio (teste offline):
+python meio_ambiente/videos/gerar_videos_ambientais.py --sem-audio
+```
+
 ## Fluxo de Execução (1 comando por etapa)
 
 ```bash

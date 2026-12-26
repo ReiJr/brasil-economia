@@ -138,9 +138,16 @@ export function auditarPortalUxUi() {
     try {
       const cat = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
       for (const px of (cat.pilares || []).filter((p) => p.autodescoberto)) {
-        const relExtra = px.rota_web || `${px.id}/index.html`;
-        if (fs.existsSync(path.join(DIST, relExtra)) && !paginasCore.includes(relExtra)) {
-          paginasCore.push(relExtra);
+        const pxDir = path.join(DIST, px.id);
+        if (fs.existsSync(pxDir)) {
+          const htmls = fs
+            .readdirSync(pxDir, { withFileTypes: true })
+            .filter((e) => e.isFile() && e.name.endsWith('.html'))
+            .map((e) => `${px.id}/${e.name}`)
+            .sort();
+          for (const relExtra of htmls) {
+            if (!paginasCore.includes(relExtra)) paginasCore.push(relExtra);
+          }
         }
       }
     } catch {

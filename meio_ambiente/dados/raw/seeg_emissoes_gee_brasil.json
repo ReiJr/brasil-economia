@@ -6,7 +6,7 @@
     "titulo_base": "SEEG Coleção 12 — Emissões Brutas de Gases de Efeito Estufa no Brasil por Setor",
     "periodo_referencia": "Ano-base 2023 (Publicado 2024)",
     "fonte_url": "https://seeg.eco.br/",
-    "coletado_em": "2026-12-26T05:18:59.280Z",
+    "coletado_em": "2026-12-26T19:42:22.734Z",
     "modo_coleta": "snapshot_oficial_auditado"
   },
   "dados": {
@@ -45,6 +45,6 @@
     ],
     "variacao_uso_terra_2023_vs_2022_pct": -24,
     "variacao_agropecuaria_2023_vs_2022_pct": 2.2,
-    "coletado_em": "2026-12-26T05:18:59.280Z"
+    "coletado_em": "2026-12-26T19:42:22.734Z"
   }
 }

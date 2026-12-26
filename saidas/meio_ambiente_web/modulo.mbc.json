@@ -16,12 +16,23 @@
   ],
   "acoes": [
     { "label": "Explorar Mitos & Verdades", "href": "meio_ambiente/index.html", "primary": true },
-    { "label": "Gráficos de Escala", "href": "meio_ambiente/index.html?tab=tab-escala" },
-    { "label": "Como Cobrar & LAI", "href": "meio_ambiente/index.html?tab=tab-cobrar" }
+    { "label": "El Niño (com Vídeo)", "href": "meio_ambiente/el-nino.html" },
+    { "label": "Plantio SP & Boletim", "href": "meio_ambiente/plantio-sp.html" }
   ],
   "palavras_chave": [
     "meio ambiente",
     "mitos e verdades",
+    "el nino",
+    "la nina",
+    "ondas de calor",
+    "plano de plantio",
+    "arborizacao urbana",
+    "sao paulo",
+    "pmau",
+    "lei 17794",
+    "planclima",
+    "refloresta sp",
+    "planaveg",
     "agua",
     "saneamento",
     "esgoto",
