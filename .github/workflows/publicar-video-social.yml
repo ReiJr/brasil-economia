@@ -15,6 +15,10 @@ on:
         description: "Título do vídeo no Facebook"
         required: false
         default: "O que é o Movimento Brasil Conhece (MBC)? Conhecimento cidadão em dados oficiais"
+      legenda_file:
+        description: "Caminho relativo no repositório para arquivo .txt com a legenda completa"
+        required: false
+        default: ""
 
 jobs:
   publicar_video:
@@ -37,4 +41,5 @@ jobs:
           MBC_VIDEO_URL: ${{ inputs.video_url }}
           MBC_COVER_URL: ${{ inputs.cover_url }}
           MBC_VIDEO_TITULO: ${{ inputs.titulo }}
+          MBC_VIDEO_LEGENDA_FILE: ${{ inputs.legenda_file }}
         run: node escritor/social/publicar_video_avulso.mjs

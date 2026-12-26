@@ -3,6 +3,7 @@
  * Publicador de Vídeo Institucional / Reels Avulso MBC (Facebook + Instagram Reels)
  * Usa exclusivamente a Meta Graph API v22.0 oficial (Node.js 24 nativo) e passa pelo Gate Editorial.
  */
+import fs from 'node:fs';
 import { validarLegendaSocial } from './publicar_redes_sociais.mjs';
 
 const GRAPH_VERSION = process.env.META_GRAPH_VERSION || 'v22.0';
@@ -94,7 +95,11 @@ async function aguardarContainer(containerId, accessToken, maxTentativas = 45, i
 async function main() {
   const token = process.env.META_ACCESS_TOKEN;
   const fbPageId = process.env.META_FB_PAGE_ID;
-  const legenda = process.env.MBC_VIDEO_LEGENDA || LEGENDA_PADRAO;
+  const legendaFile = process.env.MBC_VIDEO_LEGENDA_FILE;
+  const legenda =
+    (legendaFile && fs.existsSync(legendaFile) ? fs.readFileSync(legendaFile, 'utf8').trim() : '') ||
+    process.env.MBC_VIDEO_LEGENDA ||
+    LEGENDA_PADRAO;
 
   if (!token || !fbPageId) {
     throw new Error('META_ACCESS_TOKEN e META_FB_PAGE_ID são obrigatórios.');
