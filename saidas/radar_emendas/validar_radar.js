@@ -139,6 +139,14 @@ if (elIndefinidas.length > 0) {
   ok(`Zero variáveis DOM não declaradas em app.js (${elDeclaradas.size} verificadas)`);
 }
 
+// 6c. Checagem de sintaxe JavaScript real em app.js (bloqueia SyntaxError antes de ir a produção)
+try {
+  new vm.Script(appJs, { filename: 'app.js' });
+  ok('Sintaxe JavaScript de app.js validada sem erros (vm.Script)');
+} catch (err) {
+  fail(`Erro de sintaxe em app.js: ${err.message}`);
+}
+
 // 7. Secretarias TCE-SP e bancada de parlamentares presentes
 if ((data?.parlamentares?.length || 0) < 70) {
   fail(`Esperava ao menos 70 parlamentares carregados, veio ${data?.parlamentares?.length || 0}`);

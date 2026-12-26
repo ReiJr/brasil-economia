@@ -922,7 +922,7 @@
 
     const filtrados = DATA.repasses.filter((rep) => {
       const em = emendaPorCodigo.get(rep.codigo_emenda);
-      if (uf && rep.municipio_uf !== uf) continue;
+      if (uf && rep.municipio_uf !== uf) return false;
       if (tipoMod && obterSlugModalidade(em) !== tipoMod) return false;
       if (areaSlug && obterAreaInfo(em).slug !== areaSlug) return false;
       if (ano && String(em?.ano_emenda) !== ano) return false;
