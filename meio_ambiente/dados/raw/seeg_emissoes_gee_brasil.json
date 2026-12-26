@@ -1,0 +1,50 @@
+{
+  "metadados": {
+    "fonte_id": "SEEG_OBSERVATORIO_CLIMA",
+    "fonte_sistema": "SEEG_OC_MCTI",
+    "orgao_publicador": "SEEG / Observatório do Clima (metodologia IPCC/MCTI)",
+    "titulo_base": "SEEG Coleção 12 — Emissões Brutas de Gases de Efeito Estufa no Brasil por Setor",
+    "periodo_referencia": "Ano-base 2023 (Publicado 2024)",
+    "fonte_url": "https://seeg.eco.br/",
+    "coletado_em": "2026-12-26T05:18:59.280Z",
+    "modo_coleta": "snapshot_oficial_auditado"
+  },
+  "dados": {
+    "emissoes_brutas_totais_gt_co2e": 2.296,
+    "setores_emissoes_brutas_pct": [
+      {
+        "setor": "Mudança de Uso da Terra e Florestas (Desmatamento)",
+        "pct": 46,
+        "mt_co2e": 1062,
+        "vetor": "empresas_setores"
+      },
+      {
+        "setor": "Agropecuária",
+        "pct": 28,
+        "mt_co2e": 631,
+        "vetor": "empresas_setores"
+      },
+      {
+        "setor": "Energia (Transportes, Indústria e Elétrica)",
+        "pct": 18,
+        "mt_co2e": 420,
+        "vetor": "misto"
+      },
+      {
+        "setor": "Resíduos (Esgoto e Lixo)",
+        "pct": 4,
+        "mt_co2e": 92,
+        "vetor": "estado"
+      },
+      {
+        "setor": "Processos Industriais",
+        "pct": 4,
+        "mt_co2e": 91,
+        "vetor": "empresas_setores"
+      }
+    ],
+    "variacao_uso_terra_2023_vs_2022_pct": -24,
+    "variacao_agropecuaria_2023_vs_2022_pct": 2.2,
+    "coletado_em": "2026-12-26T05:18:59.280Z"
+  }
+}

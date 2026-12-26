@@ -122,6 +122,20 @@ export function auditarPortalUxUi() {
   }
 
   const paginasCore = ['index.html', 'artigos/index.html', 'boletins/index.html', 'quem-somos/index.html', 'sobre/index.html'];
+  const catalogPath = path.join(DIST, 'api', 'v1', 'catalog.json');
+  if (fs.existsSync(catalogPath)) {
+    try {
+      const cat = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
+      for (const px of (cat.pilares || []).filter((p) => p.autodescoberto)) {
+        const relExtra = px.rota_web || `${px.id}/index.html`;
+        if (fs.existsSync(path.join(DIST, relExtra)) && !paginasCore.includes(relExtra)) {
+          paginasCore.push(relExtra);
+        }
+      }
+    } catch {
+      // ignora erro de leitura opcional do catálogo
+    }
+  }
   const relatoriosPaginas = paginasCore.map((rel) => {
     const html = fs.readFileSync(path.join(DIST, rel), 'utf8');
     return auditarPaginaHtml(rel, html);

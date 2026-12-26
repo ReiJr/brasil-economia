@@ -1,0 +1,79 @@
+{
+  "versao_protocolo": "1.0.0",
+  "gerado_em_utc": "2026-12-26T05:18:59.280Z",
+  "total_arquivos": 6,
+  "arquivos": [
+    {
+      "fonte_id": "ANA_CONJUNTURA",
+      "fonte_sistema": "ANA_CONJUNTURA",
+      "orgao_publicador": "Agência Nacional de Águas e Saneamento Básico (ANA)",
+      "titulo_base": "Conjuntura dos Recursos Hídricos no Brasil — Usos Consuntivos da Água",
+      "periodo_referencia": "2024–2025 (Consolidado)",
+      "fonte_url": "https://www.gov.br/ana/pt-br/assuntos/gestao-das-aguas/panorama-das-aguas/conjuntura-dos-recursos-hidricos",
+      "arquivo": "ana_conjuntura_recursos_hidricos.json",
+      "coletado_em": "2026-12-26T05:18:59.280Z",
+      "raw_sha256": "b03d48b9614e0cd107e6b7401427b04d29a65b28e07f3005788ef0c4ce077f31",
+      "bytes": 1631
+    },
+    {
+      "fonte_id": "SINISA_SNIS",
+      "fonte_sistema": "SINISA_SNIS",
+      "orgao_publicador": "Ministério das Cidades — SINISA / SNIS",
+      "titulo_base": "Sistema Nacional de Informações em Saneamento Básico (Água e Esgoto)",
+      "periodo_referencia": "2023–2024 (Consolidado)",
+      "fonte_url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa",
+      "arquivo": "sinisa_snis_saneamento.json",
+      "coletado_em": "2026-12-26T05:18:59.280Z",
+      "raw_sha256": "c95d59b892aa9abc0da239fea61a4ccd2dddbb240982d30a3f0f25aea463818a",
+      "bytes": 951
+    },
+    {
+      "fonte_id": "SEEG_OBSERVATORIO_CLIMA",
+      "fonte_sistema": "SEEG_OC_MCTI",
+      "orgao_publicador": "SEEG / Observatório do Clima (metodologia IPCC/MCTI)",
+      "titulo_base": "SEEG Coleção 12 — Emissões Brutas de Gases de Efeito Estufa no Brasil por Setor",
+      "periodo_referencia": "Ano-base 2023 (Publicado 2024)",
+      "fonte_url": "https://seeg.eco.br/",
+      "arquivo": "seeg_emissoes_gee_brasil.json",
+      "coletado_em": "2026-12-26T05:18:59.280Z",
+      "raw_sha256": "a08dcb60e4ee34f48bb5102116200f186127167c9f6991b7ff89a4fb8fb80a42",
+      "bytes": 1455
+    },
+    {
+      "fonte_id": "INPE_PRODES_MAPBIOMAS",
+      "fonte_sistema": "INPE_PRODES_MAPBIOMAS",
+      "orgao_publicador": "INPE (PRODES/TerraBrasilis) & MapBiomas Alerta (RAD)",
+      "titulo_base": "Taxas Oficiais de Desmatamento (Amazônia e Cerrado) e Vetores Econômicos",
+      "periodo_referencia": "2024–2025",
+      "fonte_url": "https://terrabrasilis.dpi.inpe.br/",
+      "arquivo": "inpe_prodes_mapbiomas_desmatamento.json",
+      "coletado_em": "2026-12-26T05:18:59.280Z",
+      "raw_sha256": "7ea41ddf75d65a02cfae26ad6cf12ad6fda08aef34485983eba13388a09c5fed",
+      "bytes": 1071
+    },
+    {
+      "fonte_id": "ABREMA_PNRS",
+      "fonte_sistema": "ABREMA_SNIS_RSU",
+      "orgao_publicador": "ABREMA (Panorama dos Resíduos Sólidos) & SINISA/PNRS",
+      "titulo_base": "Panorama dos Resíduos Sólidos Urbanos no Brasil (Geração, Reciclagem e Lixões)",
+      "periodo_referencia": "Ano-base 2024 (Panorama 2025)",
+      "fonte_url": "https://www.abrema.org.br/panorama/",
+      "arquivo": "abrema_residuos_solidos.json",
+      "coletado_em": "2026-12-26T05:18:59.280Z",
+      "raw_sha256": "0761a73cfa92901e23272d11230b08b545e6885477830ae2172052980b9d2ee1",
+      "bytes": 1049
+    },
+    {
+      "fonte_id": "IBAMA_SIOP_FISCALIZACAO",
+      "fonte_sistema": "IBAMA_DADOS_ABERTOS_SIOP",
+      "orgao_publicador": "IBAMA Dados Abertos · SIOP/Tesouro · Transparência Internacional Brasil",
+      "titulo_base": "Arrecadação e Prescrição de Multas Ambientais, Efetivo IBAMA e Orçamento Gestão Ambiental",
+      "periodo_referencia": "2020–2024",
+      "fonte_url": "https://dadosabertos.ibama.gov.br/",
+      "arquivo": "ibama_multas_fiscalizacao_orcamento.json",
+      "coletado_em": "2026-12-26T05:18:59.280Z",
+      "raw_sha256": "c211183793c4dda7616766ecf724858a0e0798e5c09909b4bbc907c5d497f6b7",
+      "bytes": 1153
+    }
+  ]
+}

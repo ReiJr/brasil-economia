@@ -47,10 +47,11 @@ const TRILHAS_META = {
   protecao: { label: 'Proteção & Educação Financeira', rotacao: 1 },
   cidadania: { label: 'Cidadania Ativa & Cobrança', rotacao: 2 },
   congresso: { label: 'Congresso & Orçamento', rotacao: 3 },
-  data_civica: { label: 'Datas Históricas & Reflexão', rotacao: 4 },
+  meio_ambiente: { label: 'Meio Ambiente: Mitos & Verdades', rotacao: 4 },
+  data_civica: { label: 'Datas Históricas & Reflexão', rotacao: 5 },
 };
 
-const ROTACAO_PADRAO = ['economia', 'protecao', 'cidadania', 'congresso'];
+const ROTACAO_PADRAO = ['economia', 'protecao', 'cidadania', 'congresso', 'meio_ambiente'];
 const REELS_BASE_URL = (process.env.MBC_REELS_BASE_URL || 'https://mbcbrprodvmuizfuh.blob.core.windows.net/reels').replace(/\/+$/, '');
 const VOZ_REELS_PADRAO = process.env.MBC_REELS_VOICE || 'pt-BR-ThalitaMultilingualNeural';
 
@@ -745,6 +746,169 @@ function construirArtigoDeterministico({ dataIso, trilha, marco, contexto }) {
       midia: montarMidiaUrls(id),
       nota_editorial: NOTA_EDITORIAL_PADRAO,
       fontes_oficiais: fontes,
+    };
+  }
+
+  if (trilha === 'meio_ambiente') {
+    const id = `artigo_${dataIso}_meio_ambiente_mitos_verdades`;
+    const ambPath = path.join(ROOT, 'meio_ambiente', 'dados', 'processed', 'conteudo_ambiental.json');
+    const amb = fs.existsSync(ambPath) ? JSON.parse(fs.readFileSync(ambPath, 'utf8')) : null;
+    const kpis = amb?.resumo?.kpis_destaque || {
+      agua_irrigacao_pct: 50.5,
+      agua_perdas_rede_pct: 39.5,
+      esgoto_tratado_pct: 52.2,
+      gee_uso_terra_agro_pct: 74.0,
+      reciclagem_secos_pct: 8.7,
+      lixoes_inadequado_pct: 40.3,
+      ibama_prescricao_bi: 1.65,
+      ibama_efetivo_pct: 52.0,
+    };
+    const fontesAmb = (amb?.fontes_oficiais || []).slice(0, 4).map((f) => ({
+      sistema: f.fonte_sistema,
+      descricao: `${f.orgao_publicador} — ${f.titulo_base}`,
+      url: f.fonte_url,
+      raw_sha256: f.raw_sha256,
+    }));
+    return {
+      id,
+      data: dataIso,
+      versao_schema: '2.0.0',
+      trilha: 'meio_ambiente',
+      trilha_label: TRILHAS_META.meio_ambiente.label,
+      titulo: 'Além do banho curto: o que os dados oficiais revelam sobre água, clima e responsabilidade ambiental',
+      subtitulo:
+        'Ações individuais importam na cultura, mas a escala real da crise ambiental exige cobrar grandes vetores produtivos e o dever constitucional do Estado (Art. 225 CF/88).',
+      tempo_leitura_min: 5,
+      status: 'editorial_deterministico',
+      origem_redacao: 'sintese_deterministica',
+      destaques_numericos: [
+        { valor: `${fmtPct(kpis.agua_irrigacao_pct, 1)}`, rotulo: 'Água na irrigação', contexto: 'Retirada total no Brasil (ANA)', fonte: 'ANA Conjuntura' },
+        { valor: `${fmtPct(kpis.agua_perdas_rede_pct, 1)}`, rotulo: 'Água perdida na rede', contexto: 'Vazamentos antes da torneira (SINISA)', fonte: 'SINISA/SNIS' },
+        { valor: `${fmtPct(kpis.gee_uso_terra_agro_pct, 1)}`, rotulo: 'Emissões: terra + agro', contexto: '46% uso da terra + 28% agro (SEEG 12)', fonte: 'SEEG / OC' },
+        { valor: `R$ ${Number(kpis.ibama_prescricao_bi).toLocaleString('pt-BR', { minimumFractionDigits: 2 })} bi`, rotulo: 'Multas prescritas', contexto: '2020–2024 com ~52% efetivo IBAMA', fonte: 'IBAMA / TI' },
+      ],
+      grafico_principal: {
+        tipo: 'barras_horizontais',
+        titulo: 'Emissões brutas de gases de efeito estufa no Brasil por setor (%)',
+        subtitulo: 'SEEG Coleção 12 (ano-base 2023): 74% concentrados em desmatamento/uso da terra e agropecuária',
+        unidade: '%',
+        fonte: 'SEEG / Observatório do Clima (metodologia IPCC/MCTI — série auditada MBC)',
+        dados: [
+          { label: 'Desmatamento / Uso da Terra', valor: 46.0 },
+          { label: 'Agropecuária', valor: 28.0 },
+          { label: 'Energia (Transp. & Ind.)', valor: 18.0 },
+          { label: 'Resíduos (Esgoto & Lixo)', valor: 4.0 },
+          { label: 'Processos Industriais', valor: 4.0 },
+        ],
+      },
+      secoes: [
+        {
+          subtitulo: '1. Por que o debate ambiental costuma culpar apenas o cidadão — e o que os números oficiais mostram',
+          paragrafos: [
+            `Durante décadas, campanhas educativas focaram quase exclusivamente em hábitos domésticos como fechar a torneira ao escovar os dentes ou lavar embalagens. Esses hábitos continuam úteis para educar e economizar em casa, mas escondem a escala real do problema: segundo a ANA, a irrigação retira ${fmtPct(kpis.agua_irrigacao_pct, 1)} da água do Brasil e os setores produtivos somam 74,6%, enquanto ${fmtPct(kpis.agua_perdas_rede_pct, 1)} da água tratada nas cidades se perde na própria rede de distribuição.`,
+            `No clima, o retrato oficial do SEEG 12 é igualmente direto: ${fmtPct(kpis.gee_uso_terra_agro_pct, 1)} das emissões brutas brasileiras vêm de Mudança de Uso da Terra/Desmatamento (46%) e Agropecuária (28%). Nos resíduos, apenas ${fmtPct(kpis.reciclagem_secos_pct, 1)} dos secos vão à reciclagem (65% graças a catadores informais) e ${fmtPct(kpis.lixoes_inadequado_pct, 1)} do lixo ainda termina em cerca de 3 mil lixões.`,
+          ],
+        },
+        {
+          subtitulo: '2. Responsabilidade de grandes cadeias econômicas e dever constitucional do Estado',
+          paragrafos: [
+            'A Política Nacional de Resíduos Sólidos (Lei nº 12.305/2010) obriga grandes fabricantes e embaladores à logística reversa, e o Marco Legal do Saneamento (Lei nº 14.026/2020) fixa metas de 90% de esgoto tratado (hoje 52,2%) e limite de 25% de perdas de água até 2033.',
+            `Quando o Estado opera o IBAMA com apenas ${fmtPct(kpis.ibama_efetivo_pct, 0)} dos cargos previstos em lei e deixa prescrever R$ ${Number(kpis.ibama_prescricao_bi).toLocaleString('pt-BR', { minimumFractionDigits: 2 })} bilhão em multas (2020–2024), a omissão institucional reduz o incentivo ao cumprimento da lei e penaliza inclusive produtores e empresas que atuam dentro das regras.`,
+          ],
+        },
+        {
+          subtitulo: '3. O equilíbrio técnico: produção legal, transição justa e o seu direito de cobrar',
+          paragrafos: [
+            'Proteger o meio ambiente não significa opor sociedade e economia: o desmatamento no Cerrado (7.235 km² no PRODES 2025) ameaça diretamente o regime de chuvas que sustenta a agricultura irrigada e a geração elétrica do país. Por outro lado, produtores e municípios pequenos precisam de assistência técnica, crédito verde e regras previsíveis para cumprir metas sem travar investimentos legítimos.',
+            'Para o cidadão, o maior salto de impacto é somar bons hábitos cotidianos com cobrança cívica informada — usando o Art. 225 da Constituição, a Lei de Acesso à Informação (LAI), ouvidorias e o acompanhamento de votações no Congresso.',
+          ],
+        },
+      ],
+      exemplo_pratico: {
+        titulo: 'Na prática: 3 minutos para sair da culpa individual e exercer seu direito constitucional',
+        cenario: 'Veja como transformar indignação ambiental em cobrança objetiva baseada em dados oficiais:',
+        passos_calculo: [
+          'Passo 1: Abra o novo pilar Meio Ambiente do Portal MBC e filtre os cards de Mitos e Verdades por Água, Clima, Lixo ou Fiscalização.',
+          'Passo 2: Na aba "Como Cobrar & LAI", copie uma minuta pronta (Saneamento, Logística Reversa ou IBAMA) e protocole gratuitamente no Fala.BR ou e-SIC da sua prefeitura.',
+          'Passo 3: Confira a aba "Congresso & Ambiente" para ver projetos ambientais reais e cobrar os representantes do seu estado.',
+        ],
+        conclusao: 'Um pedido de LAI ou uma cobrança coletiva baseada em dados oficiais gera muito mais transformação estrutural do que agir isolado.',
+      },
+      infografico_fluxo: {
+        titulo: 'Do Mito Individual à Cobrança Estrutural no Portal MBC',
+        etapas: [
+          { passo: '1', pilar: 'Dados Oficiais', titulo: 'Ver a Escala Real', descricao: 'Comparar hábitos domésticos com água (ANA), clima (SEEG) e lixo (ABREMA).' },
+          { passo: '2', pilar: 'Vetores', titulo: 'Empresas & Estado', descricao: 'Identificar obrigações legais (PNRS, Marco do Saneamento, Art. 225 CF/88).' },
+          { passo: '3', pilar: 'LAI & Controle', titulo: 'Protocolar Cobrança', descricao: 'Enviar minuta LAI no Fala.BR/e-SIC e acionar ouvidorias oficiais.' },
+          { passo: '4', pilar: 'Congresso', titulo: 'Fiscalizar Leis & Verba', descricao: 'Acompanhar votos ambientais e orçamento público no Portal MBC.' },
+        ],
+      },
+      dica_cidada: {
+        titulo: 'O que você pode fazer hoje além de economizar em casa',
+        passos: [
+          'Baixe ou copie uma minuta de Lei de Acesso à Informação (LAI) sobre perdas de água, esgoto tratado ou encerramento de lixões na sua cidade.',
+          'Verifique a consulta pública de áreas embargadas do IBAMA e cobre transparência de rastreabilidade das grandes marcas.',
+          'Acompanhe no Portal MBC as votações ambientais na Câmara e no Senado e pergunte ao seu parlamentar qual é a posição dele.',
+        ],
+      },
+      acoes_no_portal: [
+        { pilar: 'Meio Ambiente', titulo: 'Mitos & Verdades com Dados Oficiais', descricao: 'Explore 8 cards auditados comparando ação individual, grandes setores e dever do Estado.', href: '../meio_ambiente/index.html', cta: 'Abrir Meio Ambiente' },
+        { pilar: 'Meio Ambiente', titulo: 'Minutas LAI & Canais de Cobrança', descricao: 'Copie modelos respeitosos e fundamentados em lei para Fala.BR, IBAMA e MPF.', href: '../meio_ambiente/index.html?tab=tab-cobrar', cta: 'Como Cobrar' },
+        { pilar: 'Congresso', titulo: 'Pautas Ambientais no Congresso', descricao: 'Veja proposições reais e votos nominais cruzados com o banco legislativo.', href: '../meio_ambiente/index.html?tab=tab-congresso', cta: 'Ver Congresso' },
+      ],
+      roteiro_reels: {
+        duracao_alvo_seg: 38,
+        voz: VOZ_REELS_PADRAO,
+        cenas: [
+          {
+            id: 'gancho',
+            visual: 'capa',
+            titulo_tela: 'Só fechar a torneira resolve?',
+            texto_tela: 'Os dados oficiais mostram quem realmente concentra água, emissões e lixo no Brasil.',
+            narracao: 'Você já ouviu que a crise ambiental depende só do seu banho curto? Os dados oficiais contam outra história.',
+          },
+          {
+            id: 'grafico',
+            visual: 'grafico',
+            titulo_tela: '74% das emissões: terra e agro',
+            texto_tela: 'SEEG 12: 46% desmatamento + 28% agropecuária. Na água: 50,5% irrigação e 39,5% perdidos na rede.',
+            narracao: 'No clima, setenta e quatro por cento das emissões brutas vêm de desmatamento e agropecuária. Na água, metade vai para irrigação e quase quarenta por cento da água tratada vaza na rede.',
+          },
+          {
+            id: 'exemplo',
+            visual: 'exemplo',
+            titulo_tela: 'Omissão que custa caro',
+            texto_tela: '47,8% do esgoto sem tratamento · 40,3% do lixo em lixões · R$ 1,65 bi em multas prescritas.',
+            narracao: 'Quase metade do esgoto segue sem tratamento, quarenta por cento do lixo ainda vai para lixões e mais de um bilhão e meio em multas ambientais prescreveu.',
+          },
+          {
+            id: 'acao',
+            visual: 'fluxo',
+            titulo_tela: 'Seu direito constitucional (Art. 225)',
+            texto_tela: 'Cobre empresas (logística reversa) e o Estado (LAI, saneamento, fiscalização e votos).',
+            narracao: 'Bons hábitos importam, mas o maior poder do cidadão é cobrar empresas e o Estado usando a Lei de Acesso à Informação e fiscalizando o Congresso.',
+          },
+          {
+            id: 'cta',
+            visual: 'cta',
+            titulo_tela: 'brasilconhece.com.br',
+            texto_tela: 'Explore o novo Pilar Meio Ambiente: Mitos, Verdades e minutas LAI · @brasilconhece',
+            narracao: 'Acesse o novo pilar Meio Ambiente em brasil conhece ponto com ponto br.',
+          },
+        ],
+      },
+      pergunta_reflexao:
+        'Na sua cidade, qual é hoje a cobrança ambiental mais urgente junto à prefeitura ou às grandes empresas: tratamento de esgoto, vazamentos de água, coleta seletiva ou fiscalização?',
+      resumo_whatsapp: `🌿 *Novo Pilar MBC — Meio Ambiente: Mitos, Verdades & Direito de Cobrar*\n\nDados oficiais (ANA, SEEG, INPE, SINISA, IBAMA): 50,5% da água vai para irrigação, 39,5% vaza na rede urbana, 74% das emissões brutas vêm de uso da terra e agro, e R$ 1,65 bi em multas prescreveu.\n\nVeja os 8 cards auditados e copie minutas prontas de LAI em brasilconhece.com.br`,
+      links_mbc: [
+        { label: 'Explorar Mitos & Verdades (Meio Ambiente)', href: '../meio_ambiente/index.html' },
+        { label: 'Copiar Minutas LAI Ambientais', href: '../meio_ambiente/index.html?tab=tab-cobrar' },
+        { label: 'Ver Pautas no Congresso', href: '../congresso/index.html' },
+      ],
+      midia: montarMidiaUrls(id),
+      nota_editorial:
+        'Artigo educativo, consultivo e apartidário do Movimento Brasil Conhece (MBC), auditado sob o Protocolo Ambiental (meio_ambiente/PROTOCOLO_AMBIENTAL.md). Baseado exclusivamente em fontes oficiais (ANA, SINISA/SNIS, SEEG/MCTI, INPE PRODES, ABREMA e IBAMA), sem acusações pessoais ou partidárias.',
+      fontes_oficiais: fontesAmb.length > 0 ? fontesAmb : fontes,
     };
   }
 

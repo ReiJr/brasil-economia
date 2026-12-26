@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b4f3a" />
+  <meta name="description" content="Mitos e Verdades sobre Meio Ambiente no Brasil com dados oficiais (ANA, SEEG, INPE, SINISA, ABREMA e IBAMA): compare ações individuais com grandes vetores empresariais e o dever do Estado, e use minutas LAI para cobrar." />
+  <title>Meio Ambiente: Mitos, Verdades &amp; Direito de Cobrar — Movimento Brasil Conhece (MBC)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="mode-cidadao">
+  <header class="hero">
+    <div class="container">
+      <div class="hero-top">
+        <div>
+          <div class="hero-eyebrow">
+            <span class="hero-dot" aria-hidden="true"></span>
+            <span>Pilar 4 · Meio Ambiente · Art. 225 CF/88 · Dados Oficiais Auditados</span>
+          </div>
+          <h1>Meio Ambiente: mitos, verdades e quem realmente move a agulha</h1>
+          <p class="hero-lead">
+            Ações individuais educam e importam, mas <strong>não substituem o direito constitucional de cobrar grandes vetores empresariais e o Estado</strong>. Compare a escala real em água, clima, lixo e fiscalização com fontes primárias e minutas LAI prontas.
+          </p>
+        </div>
+
+        <div class="mode-switch" role="group" aria-label="Modo de leitura">
+          <button type="button" class="mode-btn active" data-mode="cidadao" aria-pressed="true">Modo Cidadão</button>
+          <button type="button" class="mode-btn" data-mode="auditoria" aria-pressed="false">Modo Auditoria</button>
+        </div>
+      </div>
+
+      <div class="kpi-strip">
+        <div class="kpi-box">
+          <strong id="kpi-agua-irrigacao">—</strong>
+          <span>Água retirada p/ irrigação (<span id="kpi-agua-perdas">—</span> perdidos na rede urbana)</span>
+        </div>
+        <div class="kpi-box">
+          <strong id="kpi-gee-terra-agro">—</strong>
+          <span>Emissões brutas em uso da terra + agropecuária (SEEG 12)</span>
+        </div>
+        <div class="kpi-box">
+          <strong id="kpi-reciclagem">—</strong>
+          <span>Reciclagem de secos (<span id="kpi-lixoes">—</span> do lixo em lixões/irregulares)</span>
+        </div>
+        <div class="kpi-box">
+          <strong id="kpi-ibama-presc">—</strong>
+          <span>Multas IBAMA prescritas 2020–24 (<span id="kpi-ibama-efetivo">—</span> efetivo)</span>
+        </div>
+        <div class="kpi-box">
+          <strong id="kpi-mitos-total">—</strong>
+          <span>Mitos &amp; Verdades revisados (Agente 2)</span>
+        </div>
+        <div class="kpi-box">
+          <strong id="kpi-congresso-total">—</strong>
+          <span>Pautas ambientais no Congresso MBC</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="protocol-banner">
+    <div class="container">
+      <strong>Protocolo Ambiental MBC:</strong> caráter educativo, consultivo e apartidário. Todos os dados vêm de fontes oficiais com hash <code>SHA-256</code>, revisados pelo <strong>Agente 2 (Anti-Viés &amp; Não-Acusação)</strong>. <span id="meta-auditoria-info">Carregando parecer...</span>
+    </div>
+  </div>
+
+  <nav class="tabs-bar" aria-label="Seções do Pilar Meio Ambiente">
+    <div class="container tabs-inner">
+      <button type="button" class="tab-btn active" data-tab="tab-mitos">Mitos &amp; Verdades</button>
+      <button type="button" class="tab-btn" data-tab="tab-escala">Escala Real (Gráficos)</button>
+      <button type="button" class="tab-btn" data-tab="tab-cobrar">Como Cobrar &amp; LAI</button>
+      <button type="button" class="tab-btn" data-tab="tab-congresso">Congresso &amp; Ambiente</button>
+      <button type="button" class="tab-btn" data-tab="tab-glossario">Glossário &amp; Auditoria</button>
+    </div>
+  </nav>
+
+  <main class="main-content" id="conteudo-principal">
+    <div class="container">
+      <div id="live-status" class="sr-only" role="status" aria-live="polite"></div>
+
+      <!-- ABA 1: MITOS & VERDADES -->
+      <section id="tab-mitos" class="tab-panel active" aria-labelledby="h2-mitos">
+        <div class="intro-callout">
+          <div>
+            <h2 id="h2-mitos">Mitos e Verdades: do hábito doméstico à responsabilidade estrutural</h2>
+            <p class="card-sub">
+              Veja os <strong>números oficiais em destaque</strong> e o veredito em 10 segundos. Expanda qualquer card para comparar <strong>Empresas × Estado</strong> e saber como cobrar.
+            </p>
+          </div>
+          <div class="filter-bar">
+            <input type="search" id="busca-mitos" class="search-input" placeholder="Buscar mito, lei, órgão ou tema..." aria-label="Buscar nos cards de Mitos e Verdades ambientais" />
+          </div>
+        </div>
+
+        <div class="chips-row" id="filtros-eixo" role="group" aria-label="Filtrar Mitos e Verdades por eixo">
+          <button type="button" class="chip active" data-eixo="todos">Todos os eixos</button>
+          <button type="button" class="chip" data-eixo="agua_saneamento">Água &amp; Saneamento</button>
+          <button type="button" class="chip" data-eixo="clima_emissoes">Clima &amp; Emissões</button>
+          <button type="button" class="chip" data-eixo="lixo_reciclagem">Lixo &amp; Reciclagem</button>
+          <button type="button" class="chip" data-eixo="fiscalizacao_estado">Fiscalização, Estado &amp; Cidadania</button>
+        </div>
+
+        <div class="results-toolbar">
+          <p class="results-meta" id="contagem-mitos" style="margin:0">Carregando cards...</p>
+          <button type="button" class="btn btn-secondary btn-sm" id="btn-toggle-todos-mitos" aria-pressed="false">Expandir todos os detalhes</button>
+        </div>
+        <div id="grid-mitos" class="mitos-stack"></div>
+      </section>
+
+      <!-- ABA 2: ESCALA REAL (GRÁFICOS SVG & INDICADORES) -->
+      <section id="tab-escala" class="tab-panel" aria-labelledby="h2-escala">
+        <div class="section-head">
+          <div>
+            <h2 id="h2-escala">Escala Real: Ação Individual × Grandes Vetores (Empresas &amp; Estado)</h2>
+            <p class="card-sub">
+              Comparação visual direta com séries oficiais (ANA, SEEG, INPE, SINISA, ABREMA e IBAMA). <span class="auditoria-only">Compilado deterministicamente de <code>meio_ambiente.sqlite</code> (Agente 1) e auditado pelo Agente 2.</span>
+            </p>
+          </div>
+          <div class="export-actions">
+            <button type="button" class="btn btn-secondary" id="btn-export-csv">Baixar Indicadores (CSV)</button>
+            <button type="button" class="btn btn-secondary" id="btn-export-json">Baixar Auditoria (JSON)</button>
+          </div>
+        </div>
+
+        <div class="legend-vectors" aria-label="Legenda dos vetores estruturais">
+          <span><i class="dot dot-empresas" aria-hidden="true"></i> Grandes Setores / Cadeias Empresariais</span>
+          <span><i class="dot dot-estado" aria-hidden="true"></i> Dever / Infraestrutura / Fiscalização Estatal</span>
+          <span><i class="dot dot-misto" aria-hidden="true"></i> Misto (Urbano/Energia + Perdas/Regulação)</span>
+          <span><i class="dot dot-individual" aria-hidden="true"></i> Escala Diretamente Individual / Rural</span>
+        </div>
+
+        <div id="grid-comparativos" class="cards-grid-2"></div>
+
+        <div class="card" style="margin-top:20px">
+          <div class="card-head">
+            <div>
+              <h3 class="card-title">Painel Completo de Indicadores Oficiais Auditados</h3>
+              <p class="card-sub">Todos os números usados nos cards de Mitos &amp; Verdades com período, fonte oficial e hash <code>SHA-256</code> (visível no Modo Auditoria).</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Indicador</th>
+                  <th>Valor Oficial</th>
+                  <th>Período</th>
+                  <th>Vetor Principal</th>
+                  <th>Fonte Primária</th>
+                </tr>
+              </thead>
+              <tbody id="tabela-indicadores"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABA 3: COMO COBRAR & MINUTAS LAI -->
+      <section id="tab-cobrar" class="tab-panel" aria-labelledby="h2-cobrar">
+        <div class="section-head">
+          <div>
+            <h2 id="h2-cobrar">Seu Direito de Cobrar: Empresas, Prefeituras, Governo Federal e Congresso</h2>
+            <p class="card-sub">
+              O <strong>Artigo 225 da Constituição Federal</strong> impõe ao Poder Público e à coletividade o dever de proteger o meio ambiente. Use rotas legais reais e copie minutas prontas de <strong>Lei de Acesso à Informação (LAI — Lei nº 12.527/2011)</strong>.
+            </p>
+          </div>
+        </div>
+
+        <div id="grid-rotas-cobranca" class="cards-grid-2"></div>
+
+        <div class="card" style="margin-top:22px">
+          <div class="card-head">
+            <div>
+              <h3 class="card-title">Minutas Prontas de Pedido LAI Ambiental (Human-in-the-Loop)</h3>
+              <p class="card-sub">
+                Todas as minutas nascem em status <code>rascunho_pendente_revisao</code>: revise seus dados, ajuste o nome da sua cidade/estado se desejar e protocole gratuitamente no Fala.BR ou e-SIC local. O MBC nunca envia pedidos automaticamente.
+              </p>
+            </div>
+          </div>
+          <div id="lista-minutas-lai" class="cards-stack"></div>
+        </div>
+      </section>
+
+      <!-- ABA 4: CONGRESSO & AMBIENTE -->
+      <section id="tab-congresso" class="tab-panel" aria-labelledby="h2-congresso">
+        <div class="section-head">
+          <div>
+            <h2 id="h2-congresso">Pautas Ambientais no Congresso Nacional</h2>
+            <p class="card-sub">
+              Proposições reais da Câmara dos Deputados e do Senado Federal ligadas a meio ambiente, clima, saneamento, água, florestas e energia. Clique em qualquer matéria para abrir o placar e os votos nominais direto no Pilar Congresso. <span class="auditoria-only">(Cruzamento determinístico via <code>congresso.sqlite</code>.)</span>
+            </p>
+          </div>
+          <div class="filter-bar">
+            <input type="search" id="busca-congresso-amb" class="search-input" placeholder="Filtrar proposições (ex.: água, clima, saneamento)..." aria-label="Filtrar proposições ambientais do Congresso" />
+          </div>
+        </div>
+
+        <div class="results-toolbar">
+          <p class="results-meta" id="contagem-congresso" style="margin:0">Carregando proposições...</p>
+          <a class="btn btn-secondary btn-sm" href="../congresso/index.html?tab=tab-votacoes&amp;tema=meio_ambiente_agro">Ver todas as votações ambientais no Congresso →</a>
+        </div>
+        <div id="lista-pautas-congresso" class="cards-stack"></div>
+      </section>
+
+      <!-- ABA 5: GLOSSÁRIO & AUDITORIA -->
+      <section id="tab-glossario" class="tab-panel" aria-labelledby="h2-glossario">
+        <div class="section-head">
+          <div>
+            <h2 id="h2-glossario">Glossário Ambiental Cidadão &amp; Parecer do Agente 2</h2>
+            <p class="card-sub">Termos ambientais, jurídicos e orçamentários traduzidos para português simples + auditoria anti-viés e registro completo de proveniência.</p>
+          </div>
+          <div class="filter-bar">
+            <input type="search" id="busca-glossario" class="search-input" placeholder="Buscar termo no glossário..." aria-label="Buscar termo no glossário ambiental" />
+          </div>
+        </div>
+
+        <div id="grid-glossario" class="cards-grid-2"></div>
+
+        <div class="card" style="margin-top:22px" id="bloco-parecer-agente2">
+          <h3 class="card-title">Parecer do Agente 2 — Revisor de Dados &amp; Advogado do Diabo (Steelmanning)</h3>
+          <p class="card-sub">Auditoria obrigatória de simetria, fidelidade numérica, não-acusação e limitações metodológicas.</p>
+          <div id="conteudo-parecer-agente2"></div>
+        </div>
+
+        <div class="card" style="margin-top:18px">
+          <h3 class="card-title">Registro de Fontes Oficiais &amp; Hashes SHA-256 (Agente 1)</h3>
+          <p class="card-sub">Cada snapshot bruto imutável em <code>meio_ambiente/dados/raw/</code> é verificável criptograficamente.</p>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Órgão / Base</th>
+                  <th>Período</th>
+                  <th>Link Oficial</th>
+                  <th>SHA-256</th>
+                </tr>
+              </thead>
+              <tbody id="tabela-fontes"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Movimento Brasil Conhece (MBC) — Pilar 4: Meio Ambiente</strong>
+        <p>Código aberto (MIT) · Conteúdo aberto (CC BY 4.0) · Zero rastreadores · Zero CDNs externos · Protocolo Anti-Viés &amp; Não-Acusação.</p>
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">Portal MBC</a>
+        <a href="../economia/index.html">Economia</a>
+        <a href="../emendas/index.html">Emendas</a>
+        <a href="../congresso/index.html">Congresso</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="dados_meio_ambiente.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

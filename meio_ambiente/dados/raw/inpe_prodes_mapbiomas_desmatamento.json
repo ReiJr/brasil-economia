@@ -1,0 +1,27 @@
+{
+  "metadados": {
+    "fonte_id": "INPE_PRODES_MAPBIOMAS",
+    "fonte_sistema": "INPE_PRODES_MAPBIOMAS",
+    "orgao_publicador": "INPE (PRODES/TerraBrasilis) & MapBiomas Alerta (RAD)",
+    "titulo_base": "Taxas Oficiais de Desmatamento (Amazônia e Cerrado) e Vetores Econômicos",
+    "periodo_referencia": "2024–2025",
+    "fonte_url": "https://terrabrasilis.dpi.inpe.br/",
+    "coletado_em": "2026-12-26T05:18:59.280Z",
+    "modo_coleta": "snapshot_oficial_auditado"
+  },
+  "dados": {
+    "prodes_amazonia_2024_km2": 6288,
+    "prodes_amazonia_2025_km2": 5796,
+    "prodes_amazonia_var_2025_pct": -11.08,
+    "prodes_cerrado_2024_km2": 8174,
+    "prodes_cerrado_2025_km2": 7235,
+    "prodes_cerrado_var_2025_pct": -11.49,
+    "mapbiomas_total_brasil_2024_ha": 1242079,
+    "mapbiomas_total_brasil_2025_ha": 984700,
+    "mapbiomas_var_2025_pct": -20.6,
+    "mapbiomas_conexao_agropecuaria_pct": 97,
+    "mapbiomas_incidencia_reserva_legal_pct": 19.9,
+    "fonte_complementar_url": "https://alerta.mapbiomas.org/",
+    "coletado_em": "2026-12-26T05:18:59.280Z"
+  }
+}

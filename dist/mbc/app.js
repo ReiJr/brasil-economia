@@ -228,6 +228,18 @@
         const acoesHtml = (px.acoes || [])
           .map((a, i) => `<a class="btn ${i === 0 || a.primary ? btnCls : 'btn-sm'}" href="${escapeHtml(a.href)}">${escapeHtml(a.label)}</a>`)
           .join('');
+        const svgIcone =
+          px.id === 'meio_ambiente' || px.icone === 'folha'
+            ? `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+                  <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+                </svg>`
+            : `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3v18"></path>
+                  <path d="m5 7 7-4 7 4"></path>
+                  <path d="M3 14h6l-3-7-3 7z"></path>
+                  <path d="M15 14h6l-3-7-3 7z"></path>
+                </svg>`;
         const card = document.createElement('article');
         card.id = `pilar-extra-${px.id}`;
         card.className = `pillar-card pillar-${cor}`;
@@ -235,12 +247,7 @@
           <div class="pillar-top">
             <span class="pillar-head-meta">
               <span class="pillar-icon pillar-icon-${cor}" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 3v18"></path>
-                  <path d="m5 7 7-4 7 4"></path>
-                  <path d="M3 14h6l-3-7-3 7z"></path>
-                  <path d="M15 14h6l-3-7-3 7z"></path>
-                </svg>
+                ${svgIcone}
               </span>
               <span class="pillar-num">${escapeHtml(px.kicker)}</span>
             </span>

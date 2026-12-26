@@ -1,0 +1,23 @@
+{
+  "metadados": {
+    "fonte_id": "SINISA_SNIS",
+    "fonte_sistema": "SINISA_SNIS",
+    "orgao_publicador": "Ministério das Cidades — SINISA / SNIS",
+    "titulo_base": "Sistema Nacional de Informações em Saneamento Básico (Água e Esgoto)",
+    "periodo_referencia": "2023–2024 (Consolidado)",
+    "fonte_url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa",
+    "coletado_em": "2026-12-26T05:18:59.280Z",
+    "modo_coleta": "snapshot_oficial_auditado"
+  },
+  "dados": {
+    "atendimento_agua_pct": 83.5,
+    "perdas_distribuicao_agua_pct": 39.5,
+    "meta_legal_perdas_2033_pct": 25,
+    "atendimento_coleta_esgoto_pct": 58,
+    "esgoto_tratado_sobre_gerado_pct": 52.2,
+    "esgoto_sem_tratamento_sobre_gerado_pct": 47.8,
+    "meta_legal_esgoto_2033_pct": 90,
+    "marco_legal": "Lei nº 14.026/2020 (Novo Marco Legal do Saneamento Básico)",
+    "coletado_em": "2026-12-26T05:18:59.280Z"
+  }
+}

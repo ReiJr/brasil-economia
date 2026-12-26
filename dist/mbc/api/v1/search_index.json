@@ -1,6 +1,6 @@
 {
-  "gerado_em_utc": "2026-12-23T19:15:19.359Z",
-  "total_itens": 1824,
+  "gerado_em_utc": "2026-12-26T05:19:00.072Z",
+  "total_itens": 1826,
   "itens": [
     {
       "id": "eco:estudo_01",
@@ -79,9 +79,9 @@
       "tipo": "boletim",
       "pilar": "economia",
       "titulo": "Votos nominais e emendas no mesmo cadastro: o que os dados abertos mostram",
-      "subtitulo": "Boletim MBC (Transparência Parlamentar & Rastreabilidade) · O MBC já vincula 594 parlamentares entre Câmara/Senado e o Radar de Emendas usando chave oficial única — sem juízo moral nem acusações.",
+      "subtitulo": "Boletim MBC (Transparência Parlamentar & Rastreabilidade) · O MBC já vincula 595 parlamentares entre Câmara/Senado e o Radar de Emendas usando chave oficial única — sem juízo moral nem acusações.",
       "url": "boletins/index.html#boletim_cruzamento_votos_emendas",
-      "keywords": "boletim explicador escritor transparencia parlamentar & rastreabilidade votos nominais e emendas no mesmo cadastro: o que os dados abertos mostram o mbc ja vincula 594 parlamentares entre camara/senado e o radar de emendas usando chave oficial unica — sem juizo moral nem acusacoes. congresso economia emendas"
+      "keywords": "boletim explicador escritor transparencia parlamentar & rastreabilidade votos nominais e emendas no mesmo cadastro: o que os dados abertos mostram o mbc ja vincula 595 parlamentares entre camara/senado e o radar de emendas usando chave oficial unica — sem juizo moral nem acusacoes. congresso economia emendas"
     },
     {
       "id": "bol:boletim_panorama_mbc",
@@ -91,6 +91,15 @@
       "subtitulo": "Boletim MBC (Panorama Geral do Brasil (3 Pilares)) · Resumo cidadão conectando 67 votações no Congresso, 38 anos de séries econômicas e 729 municípios no Radar de Emendas.",
       "url": "boletins/index.html#boletim_panorama_mbc",
       "keywords": "boletim explicador escritor panorama geral do brasil (3 pilares) panorama brasil conhece: o retrato auditado dos 3 pilares em 2 minutos resumo cidadao conectando 67 votacoes no congresso, 38 anos de series economicas e 729 municipios no radar de emendas. congresso economia emendas"
+    },
+    {
+      "id": "art:artigo_2026-12-25_economia_equipe_lula_iv",
+      "tipo": "artigo",
+      "pilar": "economia",
+      "titulo": "Equipe do Trabuco em 2027: o que muda na sua vida se vencer a visão liberal ou a desenvolvimentista?",
+      "subtitulo": "Artigo Diário (2026-12-25 · Economia & Seu Bolso) · Com Luiz Carlos Trabuco na Fazenda, nomes liberais-ortodoxos (Samuel Pessôa, Felipe Salto, George Santoro) e uma voz desenvolvimentista (Laura Carvalho) sentam à mesma mesa. Traduzimos o Estudo 08 (v6.2) para o bolso do povo: emprego, comida, parcelas e serviços públicos.",
+      "url": "artigos/index.html#artigo_2026-12-25_economia_equipe_lula_iv",
+      "keywords": "artigo diario editor 2026-12-25 economia economia & seu bolso equipe do trabuco em 2027: o que muda na sua vida se vencer a visao liberal ou a desenvolvimentista? com luiz carlos trabuco na fazenda, nomes liberais-ortodoxos (samuel pessoa, felipe salto, george santoro) e uma voz desenvolvimentista (laura carvalho) sentam a mesma mesa. traduzimos o estudo 08 (v6.2) para o bolso do povo: emprego, comida, parcelas e servicos publicos. pensando no dia a dia da sua familia em 2027, o que pesa mais primeiro: derrubar juros e inflacao com mais rigidez fiscal, ou acelerar obras e servicos publicos mesmo com mais debate sobre a divida?"
     },
     {
       "id": "art:artigo_2026-12-23_congresso_pl_plp_pec",
@@ -14581,6 +14590,15 @@
       "subtitulo": "196 votações auditadas · 12075 votos nominais · cruzado com Emendas.",
       "url": "congresso/index.html",
       "keywords": "congresso nacional camara deputados senado federal votacoes leis plenario dia legislativo"
+    },
+    {
+      "id": "pilar:meio_ambiente",
+      "tipo": "pilar",
+      "pilar": "meio_ambiente",
+      "titulo": "Meio Ambiente: Mitos, Verdades e Seu Direito de Cobrar",
+      "subtitulo": "Pilar 4 · Meio Ambiente & Responsabilidade Estrutural · Muito além do banho curto: dados oficiais (ANA, SEEG, INPE, SINISA, ABREMA e IBAMA) mostram a escala real entre ações individuais, grandes vetores empresariais e o dever constitucional do Estado — com minutas LAI prontas.",
+      "url": "meio_ambiente/index.html",
+      "keywords": "meio_ambiente meio ambiente meio ambiente: mitos, verdades e seu direito de cobrar muito alem do banho curto: dados oficiais (ana, seeg, inpe, sinisa, abrema e ibama) mostram a escala real entre acoes individuais, grandes vetores empresariais e o dever constitucional do estado — com minutas lai prontas. meio ambiente mitos e verdades agua saneamento esgoto desmatamento amazonia cerrado clima emissoes reciclagem lixo lixoes logistica reversa ibama multas ambientais artigo 225 lai ambiental empresas estado"
     },
     {
       "id": "prop:camara_prop:2610975",

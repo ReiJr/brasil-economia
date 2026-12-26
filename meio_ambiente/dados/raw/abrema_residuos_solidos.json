@@ -1,0 +1,26 @@
+{
+  "metadados": {
+    "fonte_id": "ABREMA_PNRS",
+    "fonte_sistema": "ABREMA_SNIS_RSU",
+    "orgao_publicador": "ABREMA (Panorama dos Resíduos Sólidos) & SINISA/PNRS",
+    "titulo_base": "Panorama dos Resíduos Sólidos Urbanos no Brasil (Geração, Reciclagem e Lixões)",
+    "periodo_referencia": "Ano-base 2024 (Panorama 2025)",
+    "fonte_url": "https://www.abrema.org.br/panorama/",
+    "coletado_em": "2026-12-26T05:18:59.280Z",
+    "modo_coleta": "snapshot_oficial_auditado"
+  },
+  "dados": {
+    "geracao_rsu_milhoes_t": 81.6,
+    "geracao_kg_hab_ano": 384,
+    "coleta_rsu_pct": 93.7,
+    "destinacao_adequada_aterros_pct": 59.7,
+    "destinacao_inadequada_lixoes_pct": 40.3,
+    "lixoes_ativos_estimados": 3000,
+    "reciclagem_secos_pct": 8.7,
+    "reciclagem_total_milhoes_t": 7.1,
+    "reciclagem_coleta_seletiva_publica_milhoes_t": 2.5,
+    "reciclagem_catadores_informal_milhoes_t": 4.6,
+    "prazo_legal_fim_lixoes": "Agosto/2024 (Lei nº 12.305/2010 e Lei nº 14.026/2020)",
+    "coletado_em": "2026-12-26T05:18:59.280Z"
+  }
+}

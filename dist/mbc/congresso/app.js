@@ -807,6 +807,76 @@
     document.getElementById('filtro-glossario')?.addEventListener('input', renderGlossario);
   }
 
+  function aplicarDeepLinkUrl() {
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const q = (params.get('q') || '').trim();
+      const tab = (params.get('tab') || '').trim();
+      const tema = (params.get('tema') || '').trim();
+      const casa = (params.get('casa') || '').trim();
+
+      if (tema) {
+        temaAtivo = tema;
+        renderGuiaTiposETemas();
+      }
+      if (casa) {
+        const selCasa = document.getElementById('filtro-casa');
+        if (selCasa) selCasa.value = casa;
+      }
+
+      if (q) {
+        const alvoTab = tab && document.getElementById(tab) ? tab : 'tab-votacoes';
+        if (alvoTab === 'tab-parlamentares') {
+          const inpParl = document.getElementById('filtro-parl-busca');
+          if (inpParl) inpParl.value = q;
+          renderParlamentares();
+          ativarAba('tab-parlamentares');
+          return;
+        }
+        if (alvoTab === 'tab-pauta') {
+          const inpPauta = document.getElementById('filtro-pauta-busca');
+          if (inpPauta) inpPauta.value = q;
+          renderPauta();
+          ativarAba('tab-pauta');
+          return;
+        }
+        if (alvoTab === 'tab-glossario') {
+          const inpGloss = document.getElementById('filtro-glossario');
+          if (inpGloss) inpGloss.value = q;
+          renderGlossario();
+          ativarAba('tab-glossario');
+          return;
+        }
+
+        const inpVot = document.getElementById('filtro-busca-vot');
+        if (inpVot) inpVot.value = q;
+        const chkMerito = document.getElementById('filtro-so-merito');
+        renderVotacoes();
+        if (chkMerito && chkMerito.checked && document.querySelector('#lista-votacoes .empty-state')) {
+          chkMerito.checked = false;
+          renderVotacoes();
+        }
+        ativarAba('tab-votacoes');
+        setTimeout(() => {
+          document.getElementById('resumo-filtro-vot')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 60);
+        return;
+      }
+
+      if (tema) {
+        renderVotacoes();
+        ativarAba('tab-votacoes');
+        return;
+      }
+
+      if (tab && document.getElementById(tab)) {
+        ativarAba(tab);
+      }
+    } catch (_err) {
+      // ignora em ambientes sem URLSearchParams
+    }
+  }
+
   hidratarCabecalho();
   popularFiltros();
   renderBalanco2026();
@@ -817,4 +887,5 @@
   renderParlamentares();
   renderLacunasEAuditoria();
   renderGlossario();
+  aplicarDeepLinkUrl();
 })();

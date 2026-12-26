@@ -3,7 +3,7 @@
 > Portal cívico brasileiro aberto, apartidário e 100% auditável que reúne Economia Brasileira (1989–2026*), Radar de Emendas Parlamentares, Dia Legislativo Federal (Congresso Nacional) e Artigos Cidadãos diários baseados exclusivamente em fontes oficiais (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, TCE-SP, Câmara dos Deputados e Senado Federal).
 
 ## Dados Oficiais Carregados Agora
-- **Atualizado em:** 2026-12-23
+- **Atualizado em:** 2026-12-26
 - **Economia (1989–2026*):** DBGG 83.7% do PIB | Juro real ex-post 9.18% | Primário RTN -0.27% PIB | Desocupação 5.1% | 8 estudos auditados (incl. Equipe Trabuco / Lula IV) + Simulador v6.2 (9 cenários, simetria SFC vs. NK, 2027–2036)
 - **Emendas Parlamentares:** 2.205 emendas | R$ 13,69 bi alocados | 729 municípios | 764 parlamentares | 3.668 lacunas objetivas | 2.391 minutas LAI
 - **Congresso Nacional:** 196 votações auditadas | 12.075 votos nominais | 656 parlamentares | 644 cruzados com Emendas
@@ -13,6 +13,7 @@
 - [Economia Brasileira & Simulador v6 (1989–2036)](https://brasilconhece.com.br/economia/index.html): 7 estudos (incl. Banco Central), Teste de Perfil, Lente Econômica, KPIs limpos e gráficos editoriais
 - [Radar Consultivo de Emendas & Transparência](https://brasilconhece.com.br/emendas/index.html): Consulta por cidade, UF, parlamentar, partido e minutas LAI
 - [Dia Legislativo Federal — Congresso Hoje](https://brasilconhece.com.br/congresso/index.html): Pauta do plenário, votações nominais e cruzamento Votos × Emendas
+- [Meio Ambiente: Mitos, Verdades e Seu Direito de Cobrar](https://brasilconhece.com.br/meio_ambiente/index.html): Muito além do banho curto: dados oficiais (ANA, SEEG, INPE, SINISA, ABREMA e IBAMA) mostram a escala real entre ações individuais, grandes vetores empresariais e o dever constitucional do Estado — com minutas LAI prontas.
 - [Artigos Cidadãos Multimídia (Seg/Qua/Sex)](https://brasilconhece.com.br/artigos/index.html): Análises aprofundadas com gráficos reais, exemplos práticos e vídeos curtos (Reels)
 - [Boletins Cross-Pilar](https://brasilconhece.com.br/boletins/index.html): Sínteses determinísticas ligando os 3 pilares com SHA-256
 - [Quem Somos — Missão, Independência e Contribuições](https://brasilconhece.com.br/quem-somos/index.html): Identidade institucional do Movimento Brasil Conhece (MBC), princípios apartidários, governança aberta e como colaborar
@@ -25,6 +26,7 @@
 - **Contribuições:** Abertas a cidadãos, desenvolvedores, economistas, professores e pesquisadores via contato@brasilconhece.com.br ou GitHub.
 
 ## Artigos Cidadãos Recentes (HTML estático indexável)
+- [Equipe do Trabuco em 2027: o que muda na sua vida se vencer a visão liberal ou a desenvolvimentista? (25/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-25_economia_equipe_lula_iv.html): Com Luiz Carlos Trabuco na Fazenda, nomes liberais-ortodoxos (Samuel Pessôa, Felipe Salto, George Santoro) e uma voz desenvolvimentista (Laura Carvalho) sentam à mesma mesa. Traduzimos o Estudo 08 (v6.2) para o bolso do povo: emprego, comida, parcelas e serviços públicos.
 - [Congresso, Orçamento e Emendas: como as decisões impactam sua cidade e a economia (23/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-23_congresso_pl_plp_pec.html): Na janela oficial de 2026, veja como as votações no Congresso influenciam o orçamento público, os juros e os recursos que chegam aos municípios.
 - [Como proteger o orçamento da família em um país de juros e spread altos (22/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-22_protecao_bolso_juros.html): Educação financeira cidadã sem fórmulas mágicas: entendendo inflação, crédito caro e reserva de emergência a partir dos dados oficiais do BCB e IBGE.
 - [Banco Central, Selic e Dívida: por que os juros pesam tanto no Brasil? (21/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-21_economia_bc_juros.html): Com juro real de 9,18% e Dívida Bruta em 83,7% do PIB, o novo Estudo 07 do MBC mostra o que os dados de 1989 a 2026 revelam.
@@ -90,6 +92,33 @@
 - **PL 657/2025 (Câmara, 2026-12-16)**: Altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial. | Placar: Simbólica
 
 ## Acervo Integral de Artigos Cidadãos Diários
+### Equipe do Trabuco em 2027: o que muda na sua vida se vencer a visão liberal ou a desenvolvimentista? (25/12/2026 · Economia & Seu Bolso)
+URL: https://brasilconhece.com.br/artigos/artigo_2026-12-25_economia_equipe_lula_iv.html
+
+Com Luiz Carlos Trabuco na Fazenda, nomes liberais-ortodoxos (Samuel Pessôa, Felipe Salto, George Santoro) e uma voz desenvolvimentista (Laura Carvalho) sentam à mesma mesa. Traduzimos o Estudo 08 (v6.2) para o bolso do povo: emprego, comida, parcelas e serviços públicos.
+
+#### 1. Quem é a nova equipe do Trabuco — e por que isso importa para quem paga boletos?
+Quando sai uma lista de nomes para o Ministério da Fazenda, muita gente pensa que é assunto só de Brasília ou da Faria Lima. Não é: as decisões tomadas ali definem o juro da parcela no cartão, o preço da comida no supermercado, se há vaga com carteira assinada e se o hospital ou a escola da sua cidade recebem verba para funcionar.
+Na composição confirmada em 23 de dezembro de 2026, o futuro ministro Luiz Carlos Trabuco montou um time deliberadamente plural para 2027: de um lado, nomes ligados à tradição fiscalista e liberal-ortodoxa — Felipe Salto (Tesouro), George Santoro (Executiva) e Samuel Pessôa (Política Econômica — SPE); do outro, Laura Carvalho (Reformas Econômicas — SRE), referência do campo social-desenvolvimentista, além de Robinson Barreirinhas (Receita) e Anelize Almeida (PGFN) conduzindo a Reforma Tributária. Eles assumem com desemprego baixo (5,1%) e déficit primário quase zerado (-0,27% do PIB), mas com juro real altíssimo (9,18%), spread bancário de 20,88 pontos e Dívida Bruta em 83,7% do PIB.
+
+#### 2. Se prevalecer a visão mais liberal-ortodoxa (L1): qual o ganho e qual o risco no seu dia a dia?
+Na agenda liberal-ortodoxa (estilo Samuel Pessôa — cenário L1 do Simulador v6.2), a prioridade número um é dar um choque de confiança nas contas públicas: cortar renúncias tributárias, rever vinculações obrigatórias, manter obras federais enxutas (0,60% do PIB, apostando em concessões/PPPs) e acelerar a Reforma Tributária e o crédito bancário. O Estudo 08 mostra que essa receita divide ao meio os economistas — e o motivo toca direto a vida do trabalhador.
+Na visão Ortodoxa (NK), o resultado para o povo é muito positivo: a dívida volta para 83,8%, o juro real despenca de 9,18% para 2,3% até 2036, o crédito fica mais barato, empresas voltam a investir e a renda real dos 40% mais pobres sobe +8,7% (com PIB +10,3%). Já na visão Heterodoxa (SFC), cortar gastos mantendo obras travadas esfria a economia (PIB negativo até 2030 e apenas +0,5% em 10 anos), comprime o custeio de serviços públicos (0,35% do PIB) e reduz o poder de compra dos 40% mais pobres em -3,1% — porque, sem demanda e infraestrutura, as reformas de oferta demoram muito mais para virar salário na ponta.
+
+#### 3. E se prevalecer uma linha mais desenvolvimentista — o que acontece com emprego, obras e preços?
+No outro extremo do debate (Preset 5 do Simulador v6.2 — Impulso Desenvolvimentista), o Estado acelera obras públicas em estradas, saneamento, habitação e transição verde (1,65% do PIB), barateia crédito produtivo e protege os serviços públicos, sem aperto fiscal rígido. Aqui acontece o espelho exato da divisão anterior.
+Na visão Heterodoxa (SFC), o cidadão sente melhora rápida no trabalho e nos serviços: obras puxam empregos na construção e na indústria, o custeio público fica protegido (0,59% do PIB), a inflação segue moderada (3,3%) e o PIB cresce +8,2%. Já na visão Ortodoxa (NK), gastar sem âncora fiscal acende o alerta de risco: a dívida escala para 191,8%, o Banco Central mantém juros reais altíssimos (12,3%) e a inflação sobe para 5,4% ao ano — corroendo no supermercado e no financiamento parte do ganho de salário.
+
+#### 4. O ponto de encontro possível da Equipe Trabuco (L3) — e o pior cenário que todos querem evitar (L2)
+É exatamente por causa desse empate teórico que o desenho plural da equipe de Trabuco chama atenção. No cenário L3 (Convergência da Equipe Plural), o governo combina disciplina fiscal real (95% de entrega cortando privilégios e renúncias) + Reforma Tributária limpa (+0,65 p.p. de produtividade) + queda forte do spread bancário (-5,5 p.p.) + recomposição gradual de obras e transição verde (1,05% do PIB). É o primeiro caminho de 2027 em que as duas escolas concordam no sinal positivo: o PIB sobe +6,3% (SFC) a +10,9% (NK) e a renda dos 40% mais pobres avança +4,9% a +10,0%, vencendo a inércia em 100% dos 1.000 sorteios Monte Carlo.
+O alerta máximo vem do cenário L2 (Reformas Travadas no Congresso): se lobbies bloquearem o corte de privilégios tributários e encherem a Reforma Tributária de exceções, sobram apenas cortes lineares na máquina pública (0,33% PIB) e menos obras (0,48%). Nesse cenário, ortodoxos e heterodoxos concordam 100% no desastre para o povo: a renda dos 40% mais pobres encolhe -5,3% a -7,2%, faltam verbas em serviços essenciais e a dívida ainda dispara para 132,5% a 159,1%.
+
+**Visão Ortodoxa / Novo-Keynesiana:** Para a visão liberal-ortodoxa, o maior alívio duradouro para o povo vem de derrubar a dívida (83,8%) e o juro real (de 9,2% para 2,3%), controlando a inflação e liberando crédito barato e investimento privado. O alerta é que aumentar obras públicas antes de cortar renúncias e despesas obrigatórias pode subir a dívida (+10,8 p.p. em L3 vs. L1) e travar a queda dos juros se houver ruído interno na Fazenda.
+**Visão Heterodoxa / Pós-Keynesiana:** Para a visão social-desenvolvimentista, austeridade dura sem obras públicas (L1) esfria o mercado de trabalho, reduz o ganho real da Reforma Tributária e corta a renda dos 40% mais pobres (-3,1%) enquanto comprime serviços públicos (0,35% PIB). O caminho sustentável exige investir em infraestrutura e transição verde (1,05%+ do PIB) e baixar o spread para fazer o crescimento ajudar a pagar a própria dívida.
+
+**Para refletir:** Pensando no dia a dia da sua família em 2027, o que pesa mais primeiro: derrubar juros e inflação com mais rigidez fiscal, ou acelerar obras e serviços públicos mesmo com mais debate sobre a dívida?
+**Nota editorial:** Artigo educativo, consultivo e apartidário do Movimento Brasil Conhece (MBC). Baseado exclusivamente em séries oficiais auditadas (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara e Senado). Não constitui recomendação de investimento nem acusação contra pessoas ou partidos.
+
 ### Congresso, Orçamento e Emendas: como as decisões impactam sua cidade e a economia (23/12/2026 · Congresso & Orçamento)
 URL: https://brasilconhece.com.br/artigos/artigo_2026-12-23_congresso_pl_plp_pec.html
 

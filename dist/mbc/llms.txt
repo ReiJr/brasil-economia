@@ -3,7 +3,7 @@
 > Portal cívico brasileiro aberto, apartidário e 100% auditável que reúne Economia Brasileira (1989–2026*), Radar de Emendas Parlamentares, Dia Legislativo Federal (Congresso Nacional) e Artigos Cidadãos diários baseados exclusivamente em fontes oficiais (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, TCE-SP, Câmara dos Deputados e Senado Federal).
 
 ## Dados Oficiais Carregados Agora
-- **Atualizado em:** 2026-12-23
+- **Atualizado em:** 2026-12-26
 - **Economia (1989–2026*):** DBGG 83.7% do PIB | Juro real ex-post 9.18% | Primário RTN -0.27% PIB | Desocupação 5.1% | 8 estudos auditados (incl. Equipe Trabuco / Lula IV) + Simulador v6.2 (9 cenários, simetria SFC vs. NK, 2027–2036)
 - **Emendas Parlamentares:** 2.205 emendas | R$ 13,69 bi alocados | 729 municípios | 764 parlamentares | 3.668 lacunas objetivas | 2.391 minutas LAI
 - **Congresso Nacional:** 196 votações auditadas | 12.075 votos nominais | 656 parlamentares | 644 cruzados com Emendas
@@ -13,6 +13,7 @@
 - [Economia Brasileira & Simulador v6 (1989–2036)](https://brasilconhece.com.br/economia/index.html): 7 estudos (incl. Banco Central), Teste de Perfil, Lente Econômica, KPIs limpos e gráficos editoriais
 - [Radar Consultivo de Emendas & Transparência](https://brasilconhece.com.br/emendas/index.html): Consulta por cidade, UF, parlamentar, partido e minutas LAI
 - [Dia Legislativo Federal — Congresso Hoje](https://brasilconhece.com.br/congresso/index.html): Pauta do plenário, votações nominais e cruzamento Votos × Emendas
+- [Meio Ambiente: Mitos, Verdades e Seu Direito de Cobrar](https://brasilconhece.com.br/meio_ambiente/index.html): Muito além do banho curto: dados oficiais (ANA, SEEG, INPE, SINISA, ABREMA e IBAMA) mostram a escala real entre ações individuais, grandes vetores empresariais e o dever constitucional do Estado — com minutas LAI prontas.
 - [Artigos Cidadãos Multimídia (Seg/Qua/Sex)](https://brasilconhece.com.br/artigos/index.html): Análises aprofundadas com gráficos reais, exemplos práticos e vídeos curtos (Reels)
 - [Boletins Cross-Pilar](https://brasilconhece.com.br/boletins/index.html): Sínteses determinísticas ligando os 3 pilares com SHA-256
 - [Quem Somos — Missão, Independência e Contribuições](https://brasilconhece.com.br/quem-somos/index.html): Identidade institucional do Movimento Brasil Conhece (MBC), princípios apartidários, governança aberta e como colaborar
@@ -25,6 +26,7 @@
 - **Contribuições:** Abertas a cidadãos, desenvolvedores, economistas, professores e pesquisadores via contato@brasilconhece.com.br ou GitHub.
 
 ## Artigos Cidadãos Recentes (HTML estático indexável)
+- [Equipe do Trabuco em 2027: o que muda na sua vida se vencer a visão liberal ou a desenvolvimentista? (25/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-25_economia_equipe_lula_iv.html): Com Luiz Carlos Trabuco na Fazenda, nomes liberais-ortodoxos (Samuel Pessôa, Felipe Salto, George Santoro) e uma voz desenvolvimentista (Laura Carvalho) sentam à mesma mesa. Traduzimos o Estudo 08 (v6.2) para o bolso do povo: emprego, comida, parcelas e serviços públicos.
 - [Congresso, Orçamento e Emendas: como as decisões impactam sua cidade e a economia (23/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-23_congresso_pl_plp_pec.html): Na janela oficial de 2026, veja como as votações no Congresso influenciam o orçamento público, os juros e os recursos que chegam aos municípios.
 - [Como proteger o orçamento da família em um país de juros e spread altos (22/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-22_protecao_bolso_juros.html): Educação financeira cidadã sem fórmulas mágicas: entendendo inflação, crédito caro e reserva de emergência a partir dos dados oficiais do BCB e IBGE.
 - [Banco Central, Selic e Dívida: por que os juros pesam tanto no Brasil? (21/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-21_economia_bc_juros.html): Com juro real de 9,18% e Dívida Bruta em 83,7% do PIB, o novo Estudo 07 do MBC mostra o que os dados de 1989 a 2026 revelam.

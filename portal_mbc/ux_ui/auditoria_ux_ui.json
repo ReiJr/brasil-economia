@@ -1,8 +1,8 @@
 {
-  "gerado_em_utc": "2026-12-23T19:15:24.626Z",
+  "gerado_em_utc": "2026-12-26T05:19:00.691Z",
   "score_ux_ui": 100,
-  "total_checks": 55,
-  "checks_aprovados": 55,
+  "total_checks": 64,
+  "checks_aprovados": 64,
   "total_achados": 0,
   "canais_oficiais": {
     "instagram": "https://www.instagram.com/brasilconhece/",
@@ -342,6 +342,66 @@
           "ok": true,
           "categoria": "Segurança & Confiança",
           "detalhe": "2/2 links externos usam rel=\"noopener noreferrer\""
+        },
+        {
+          "id": "zero_cdns_trackers",
+          "ok": true,
+          "categoria": "Privacidade & Performance",
+          "detalhe": "Zero CDNs externos e zero pixels/rastreadores"
+        }
+      ],
+      "achados": []
+    },
+    {
+      "pagina": "meio_ambiente/index.html",
+      "checks": [
+        {
+          "id": "lang_pt_br",
+          "ok": true,
+          "categoria": "WCAG 3.1.1",
+          "detalhe": "Atributo lang=\"pt-BR\" declarado"
+        },
+        {
+          "id": "viewport_meta",
+          "ok": true,
+          "categoria": "Mobile-First",
+          "detalhe": "Meta viewport responsiva presente"
+        },
+        {
+          "id": "meta_description",
+          "ok": true,
+          "categoria": "SEO & Descoberta",
+          "detalhe": "Meta description informativa presente"
+        },
+        {
+          "id": "h1_unico",
+          "ok": true,
+          "categoria": "WCAG 1.3.1",
+          "detalhe": "Exatamente 1 <h1> na página (encontrado: 1)"
+        },
+        {
+          "id": "landmark_main_id",
+          "ok": true,
+          "categoria": "WCAG 2.4.1",
+          "detalhe": "Landmark <main id=\"conteudo-principal\"> presente para skip-link"
+        },
+        {
+          "id": "landmark_footer",
+          "ok": true,
+          "categoria": "WCAG 1.3.1",
+          "detalhe": "Landmark <footer> presente"
+        },
+        {
+          "id": "search_aria_label",
+          "ok": true,
+          "categoria": "WCAG 4.1.2",
+          "detalhe": "3/3 campo(s) de busca possuem aria-label"
+        },
+        {
+          "id": "links_externos_seguros",
+          "ok": true,
+          "categoria": "Segurança & Confiança",
+          "detalhe": "0/0 links externos usam rel=\"noopener noreferrer\""
         },
         {
           "id": "zero_cdns_trackers",

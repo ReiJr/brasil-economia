@@ -13,6 +13,7 @@ Produzir **pelo menos 1 artigo diário** acessível, acolhedor, educativo e rigo
 - `protecao` — Educação Financeira & Proteção do Cidadão (orçamento, inflação, juros do crédito, reserva)
 - `cidadania` — Cidadania Ativa: Como Fiscalizar e Cobrar seus Eleitos (Votos × Emendas × e-SIC/LAI)
 - `congresso` — Congresso & Orçamento na Vida Real (PL, PLP, PEC, pauta e impacto fiscal)
+- `meio_ambiente` — Meio Ambiente: Mitos, Verdades & Responsabilidade Estrutural (escala individual vs. grandes vetores empresariais e dever constitucional do Estado — Art. 225 CF/88)
 
 ## Restrições Inegociáveis (Auditadas pelo `validador_editorial.mjs`)
 1. **Zero números inventados:** usar somente os números oficiais presentes no contexto factual fornecido.

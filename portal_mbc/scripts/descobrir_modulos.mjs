@@ -192,6 +192,7 @@ export function descobrirPilaresExternos(saidasDir) {
       titulo: manifest.titulo || tituloInferido,
       descricao,
       cor: manifest.cor || 'emerald',
+      icone: manifest.icone || null,
       status: manifest.status || 'ativo',
       kpis: Array.isArray(manifest.kpis) ? manifest.kpis.slice(0, 4) : [],
       acoes: Array.isArray(manifest.acoes) && manifest.acoes.length

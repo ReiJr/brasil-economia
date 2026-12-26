@@ -2292,9 +2292,47 @@
   elFiltroSecMun.addEventListener('change', renderSecretarias);
   elFiltroGloss.addEventListener('input', renderGlossario);
 
+  function aplicarDeepLinkEmendas() {
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const q = (params.get('q') || '').trim();
+      const tab = (params.get('tab') || '').trim();
+      const uf = (params.get('uf') || '').trim().toUpperCase();
+      let alterou = false;
+
+      if (uf && elFiltroUf && [...elFiltroUf.options].some((o) => o.value === uf)) {
+        elFiltroUf.value = uf;
+        popularFiltrosPorUf();
+        alterou = true;
+      }
+      if (q) {
+        if (tab === 'tab-bancada' && elBancBusca) {
+          elBancBusca.value = q;
+          renderBancada();
+        } else if (tab === 'tab-lai' && elFiltroBuscaLac) {
+          elFiltroBuscaLac.value = q;
+          renderLacunas();
+        } else if (tab === 'tab-glossario' && elFiltroGloss) {
+          elFiltroGloss.value = q;
+          renderGlossario();
+        } else if (elFiltroBusca) {
+          elFiltroBusca.value = q;
+          alterou = true;
+        }
+      }
+      if (alterou) atualizarTudo();
+      if (tab && document.getElementById(tab)) {
+        ativarAba(tab);
+      }
+    } catch (_err) {
+      // ignora em ambientes sem URLSearchParams
+    }
+  }
+
   popularFiltrosPorUf();
   popularSecretarias();
   renderSecretarias();
   renderGlossario();
   atualizarTudo();
+  aplicarDeepLinkEmendas();
 })();

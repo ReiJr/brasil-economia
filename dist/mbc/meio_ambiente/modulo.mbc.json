@@ -1,0 +1,44 @@
+{
+  "id": "meio_ambiente",
+  "nav_label": "Meio Ambiente",
+  "nav_desc": "Mitos, verdades e cobrança",
+  "kicker": "Pilar 4 · Meio Ambiente & Responsabilidade Estrutural",
+  "titulo": "Meio Ambiente: Mitos, Verdades e Seu Direito de Cobrar",
+  "descricao": "Muito além do banho curto: dados oficiais (ANA, SEEG, INPE, SINISA, ABREMA e IBAMA) mostram a escala real entre ações individuais, grandes vetores empresariais e o dever constitucional do Estado — com minutas LAI prontas.",
+  "cor": "emerald",
+  "icone": "folha",
+  "status": "ativo",
+  "kpis": [
+    { "valor": "8", "rotulo": "Mitos & Verdades auditados" },
+    { "valor": "74%", "rotulo": "Emissões: uso da terra + agro" },
+    { "valor": "39,5%", "rotulo": "Água tratada perdida na rede" },
+    { "valor": "4 LAI", "rotulo": "Minutas prontas p/ cobrar" }
+  ],
+  "acoes": [
+    { "label": "Explorar Mitos & Verdades", "href": "meio_ambiente/index.html", "primary": true },
+    { "label": "Gráficos de Escala", "href": "meio_ambiente/index.html?tab=tab-escala" },
+    { "label": "Como Cobrar & LAI", "href": "meio_ambiente/index.html?tab=tab-cobrar" }
+  ],
+  "palavras_chave": [
+    "meio ambiente",
+    "mitos e verdades",
+    "agua",
+    "saneamento",
+    "esgoto",
+    "desmatamento",
+    "amazonia",
+    "cerrado",
+    "clima",
+    "emissoes",
+    "reciclagem",
+    "lixo",
+    "lixoes",
+    "logistica reversa",
+    "ibama",
+    "multas ambientais",
+    "artigo 225",
+    "lai ambiental",
+    "empresas",
+    "estado"
+  ]
+}

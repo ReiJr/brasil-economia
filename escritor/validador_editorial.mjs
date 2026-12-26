@@ -114,7 +114,7 @@ export function validarArtigo(artigo) {
     erros.push(`Data do artigo deve estar em formato YYYY-MM-DD: ${artigo.data}`);
   }
 
-  const trilhasValidas = new Set(['economia', 'protecao', 'cidadania', 'congresso', 'data_civica']);
+  const trilhasValidas = new Set(['economia', 'protecao', 'cidadania', 'congresso', 'meio_ambiente', 'data_civica']);
   if (!trilhasValidas.has(artigo.trilha)) {
     erros.push(`Trilha inválida: ${artigo.trilha}`);
   }

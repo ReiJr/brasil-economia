@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mbc-portal-v17';
+const CACHE_NAME = 'mbc-portal-v18';
 const CORE_ASSETS = [
   './',
   './index.html',

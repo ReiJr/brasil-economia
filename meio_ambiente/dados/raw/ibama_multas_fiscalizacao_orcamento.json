@@ -1,0 +1,27 @@
+{
+  "metadados": {
+    "fonte_id": "IBAMA_SIOP_FISCALIZACAO",
+    "fonte_sistema": "IBAMA_DADOS_ABERTOS_SIOP",
+    "orgao_publicador": "IBAMA Dados Abertos · SIOP/Tesouro · Transparência Internacional Brasil",
+    "titulo_base": "Arrecadação e Prescrição de Multas Ambientais, Efetivo IBAMA e Orçamento Gestão Ambiental",
+    "periodo_referencia": "2020–2024",
+    "fonte_url": "https://dadosabertos.ibama.gov.br/",
+    "coletado_em": "2026-12-26T05:18:59.280Z",
+    "modo_coleta": "snapshot_oficial_auditado"
+  },
+  "dados": {
+    "arrecadacao_multas_2023_mi_brl": 219,
+    "arrecadacao_multas_2024_mi_brl": 729,
+    "arrecadacao_sobre_aplicado_2024_pct": 18.3,
+    "acumulado_multas_pagas_pct": 32,
+    "acumulado_multas_pendentes_disputa_pct": 39.1,
+    "acumulado_multas_prescritas_canceladas_pct": 24,
+    "acumulado_multas_outros_status_pct": 4.9,
+    "prescricao_2020_2024_bi_brl": 1.65,
+    "arrecadacao_2020_2024_bi_brl": 1.45,
+    "efetivo_ibama_preenchido_pct": 52,
+    "orcamento_funcao_18_teto_pib_pct": 0.3,
+    "fonte_orcamento_url": "https://www.siop.planejamento.gov.br/",
+    "coletado_em": "2026-12-26T05:18:59.280Z"
+  }
+}

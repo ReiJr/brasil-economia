@@ -1,0 +1,78 @@
+{
+  "agente": "Agente 2 — Revisor de Dados, Anti-Viés e Não-Acusação (Meio Ambiente)",
+  "gerado_em_utc": "2026-12-26T05:18:59.840Z",
+  "veredito": "APROVADO",
+  "aprovado": true,
+  "total_checks": 8,
+  "checks_aprovados": 8,
+  "total_erros": 0,
+  "resumo_base": {
+    "fontes_oficiais": 6,
+    "indicadores_ambientais": 15,
+    "comparativos_escala": 4,
+    "cards_mitos_verdades": 8,
+    "lacunas_ambientais": 4,
+    "minutas_lai": 4,
+    "pautas_congresso_ambiente": 17
+  },
+  "advogado_do_diabo": {
+    "objecao_economico_produtiva": "Críticos do aumento abrupto de exigências ambientais argumentam que custos regulatórios, rastreabilidade de cadeias e metas rápidas de saneamento/logística reversa exigem capital, infraestrutura e segurança jurídica, podendo pressionar pequenos produtores e tarifas locais se não houver crédito verde, assistência técnica e transição bem desenhada.",
+    "objecao_socioambiental": "Pesquisadores climáticos e órgãos de controle apontam que o custo da inação já é maior do que o custo da prevenção: desmatamento no Cerrado e na Amazônia altera o regime de chuvas que sustenta a própria agricultura e a geração hidrelétrica, a falta de saneamento sobrecarrega o SUS e a prescrição de R$ 1,65 bilhão em multas estimula a impunidade estrutural.",
+    "sintese_equilibrada": "Os dados oficiais confirmam que a solução não está em culpar isoladamente o cidadão comum nem em paralisar a produção legal, mas em cobrar do Estado fiscalização efetiva, saneamento e orçamento, e das grandes cadeias produtivas cumprimento legal, eficiência hídrica e logística reversa rastreável."
+  },
+  "checks": [
+    {
+      "id": "integridade_raw_sha256",
+      "ok": true,
+      "categoria": "Proveniência SHA-256",
+      "detalhe": "6/6 arquivos brutos em raw/ íntegros com hash SHA-256 verificado"
+    },
+    {
+      "id": "proveniencia_indicadores",
+      "ok": true,
+      "categoria": "Proveniência Oficial",
+      "detalhe": "15/15 indicadores oficiais com proveniência completa"
+    },
+    {
+      "id": "proveniencia_lacunas",
+      "ok": true,
+      "categoria": "Proveniência Oficial",
+      "detalhe": "4/4 lacunas ambientais com proveniência oficial completa"
+    },
+    {
+      "id": "consistencia_matematica_comparativos",
+      "ok": true,
+      "categoria": "Fidelidade Numérica",
+      "detalhe": "4/4 comparativos percentuais somam 100% (±0,5 p.p.) sem NaN/Infinity"
+    },
+    {
+      "id": "lai_human_in_the_loop",
+      "ok": true,
+      "categoria": "Human-in-the-Loop (LAI)",
+      "detalhe": "4/4 minutas LAI ambientais em status rascunho_pendente_revisao"
+    },
+    {
+      "id": "cards_mitos_verdades_auditados",
+      "ok": true,
+      "categoria": "Escala, Simetria & Proveniência",
+      "detalhe": "8/8 cards Mito vs. Verdade validados contra indicadores SQLite, steelmanning e ações cívicas"
+    },
+    {
+      "id": "regra_nao_acusacao",
+      "ok": true,
+      "categoria": "Regra de Não-Acusação",
+      "detalhe": "Zero termos difamatórios, acusatórios criminais diretos ou partidários nos conteúdos"
+    },
+    {
+      "id": "conformidade_lgpd",
+      "ok": true,
+      "categoria": "LGPD",
+      "detalhe": "Zero CPFs completos ou dados pessoais privados na base e nos conteúdos"
+    }
+  ],
+  "erros": [],
+  "ressalvas_metodologicas": [
+    "Séries oficiais têm defasagens naturais de publicação entre órgãos (SEEG 12 ano-base 2023; ABREMA/SINISA ano-base 2024; INPE PRODES 2025). Os períodos exatos são exibidos explicitamente em cada indicador.",
+    "O percentual de abastecimento urbano da ANA (23,8%) inclui residências, comércio, serviços públicos e ~39,5% de perdas na rede de distribuição; portanto o consumo estritamente residencial líquido é ainda menor."
+  ]
+}

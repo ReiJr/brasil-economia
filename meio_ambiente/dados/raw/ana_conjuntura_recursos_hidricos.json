@@ -1,0 +1,54 @@
+{
+  "metadados": {
+    "fonte_id": "ANA_CONJUNTURA",
+    "fonte_sistema": "ANA_CONJUNTURA",
+    "orgao_publicador": "Agência Nacional de Águas e Saneamento Básico (ANA)",
+    "titulo_base": "Conjuntura dos Recursos Hídricos no Brasil — Usos Consuntivos da Água",
+    "periodo_referencia": "2024–2025 (Consolidado)",
+    "fonte_url": "https://www.gov.br/ana/pt-br/assuntos/gestao-das-aguas/panorama-das-aguas/conjuntura-dos-recursos-hidricos",
+    "coletado_em": "2026-12-26T05:18:59.280Z",
+    "modo_coleta": "snapshot_oficial_auditado"
+  },
+  "dados": {
+    "retirada_total_m3_s": 2085,
+    "nota_faixa_retirada": "Estimativa consolidada ANA entre 2.030 e 2.140 m³/s (> 64 trilhões de litros/ano).",
+    "usos_consuntivos_retirada_pct": [
+      {
+        "setor": "Irrigação (Agricultura Irrigada)",
+        "pct": 50.5,
+        "vetor": "empresas_setores"
+      },
+      {
+        "setor": "Abastecimento Urbano (inclui ~39,5% de perdas na rede)",
+        "pct": 23.8,
+        "vetor": "misto"
+      },
+      {
+        "setor": "Indústria de Transformação",
+        "pct": 9.5,
+        "vetor": "empresas_setores"
+      },
+      {
+        "setor": "Uso Animal (Pecuária)",
+        "pct": 8,
+        "vetor": "empresas_setores"
+      },
+      {
+        "setor": "Termelétricas",
+        "pct": 5,
+        "vetor": "empresas_setores"
+      },
+      {
+        "setor": "Abastecimento Rural",
+        "pct": 1.6,
+        "vetor": "individual"
+      },
+      {
+        "setor": "Mineração",
+        "pct": 1.6,
+        "vetor": "empresas_setores"
+      }
+    ],
+    "coletado_em": "2026-12-26T05:18:59.280Z"
+  }
+}

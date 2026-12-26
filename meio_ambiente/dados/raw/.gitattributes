@@ -1,0 +1,2 @@
+# Preserva bytes exatos dos snapshots brutos imutáveis para validação SHA-256 (Windows <-> Linux)
+*.json -text
