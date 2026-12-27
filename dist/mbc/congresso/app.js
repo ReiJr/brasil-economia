@@ -677,18 +677,24 @@
                 <summary>O que foi votado e debatido em 2026 (${fmtNum(vots.length)} votação(ões) listada(s) · ${fmtNum(reuns.length)} reunião(ões))</summary>
                 <div class="ativ-list">
                   ${(c.atividades_2026 || [])
-                    .map(
-                      (a) => `
+                    .map((a) => {
+                      const u = String(a.url_oficial || '');
+                      const lblLink = u.includes('fichadetramitacao')
+                        ? 'Abrir ficha da proposição (Câmara) ↗'
+                        : u.includes('evento-legislativo') || u.includes('reuniao?reuniao=')
+                          ? 'Abrir registro oficial da reunião ↗'
+                          : 'Abrir registro oficial ↗';
+                      return `
                         <div class="ativ-item">
                           <div class="ativ-item-top">
                             <strong>${esc(a.data_dia)} · ${esc(a.proposicao_ident || a.titulo)}</strong>
                             <span class="pill">${a.tipo === 'votacao' ? 'Votação' : a.tipo === 'audiencia_publica' ? 'Audiência Pública' : a.tipo === 'sabatina' ? 'Sabatina' : 'Reunião'} · ${esc(a.resultado || 'Registrada')}</span>
                           </div>
                           <p class="card-sub" style="margin:0;color:var(--ink-soft)">${esc(a.descricao)}</p>
-                          ${a.url_oficial ? `<div style="margin-top:5px"><a href="${esc(a.url_oficial)}" target="_blank" rel="noopener noreferrer">Abrir registro oficial ↗</a></div>` : ''}
+                          ${u ? `<div style="margin-top:5px"><a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${lblLink}</a></div>` : ''}
                         </div>
-                      `
-                    )
+                      `;
+                    })
                     .join('')}
                 </div>
               </details>

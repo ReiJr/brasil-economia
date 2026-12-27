@@ -731,7 +731,7 @@
     "arquivo": "snapshots_banco/snapshot_congresso_atual.json",
     "fonte_sistema": "CONGRESSO_COLETA_UNIFICADA",
     "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/",
-    "coletado_em": "2026-12-27T05:16:58.594Z",
+    "coletado_em": "2026-12-27T05:30:28.564Z",
     "raw_sha256": "258b63fe668ef97c133bd4272300bc35cb8dde9db94fb37909ddf779a24ff0ab",
     "bytes": 8158194
   },
@@ -4035,8 +4035,8 @@
     "arquivo": "snapshots_banco/snapshot_comissoes_liderancas_2026.json",
     "fonte_sistema": "CONGRESSO_COLETA_UNIFICADA",
     "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/",
-    "coletado_em": "2026-12-27T05:16:58.369Z",
-    "raw_sha256": "a28eefde2b288bbcce2c2ead65e1e898a08ed8789b13031d819181c41cca1f4f",
-    "bytes": 1828145
+    "coletado_em": "2026-12-27T05:30:28.306Z",
+    "raw_sha256": "8e8a06bed91c550c758ee1c58c3a2303eabb7ea6192965a1ec5ff2f8fe5ee137",
+    "bytes": 1849853
   }
 ]

@@ -144,7 +144,7 @@ export async function coletarComissoesELiderancas({
         data_inicio: m.dataInicio || null,
         papel_cidadao: obterPapelCargoMesa(cargo),
         fonte_sistema: 'CAMARA_DADOS_ABERTOS',
-        fonte_url: 'https://www.camara.leg.br/orgaos/4',
+        fonte_url: 'https://www.camara.leg.br/deputados/mesa-diretora',
         coletado_em: metaM.coletado_em,
         raw_sha256: metaM.raw_sha256,
       });
@@ -249,7 +249,9 @@ export async function coletarComissoesELiderancas({
       const urlMem = `${CAMARA_BASE}/orgaos/${org.id}/membros?dataInicio=2026-01-01&dataFim=2026-12-27&itens=100`;
       const urlEv = `${CAMARA_BASE}/orgaos/${org.id}/eventos?dataInicio=2026-01-01&dataFim=2026-12-27&itens=100&ordem=DESC&ordenarPor=dataHoraInicio`;
 
-      const [memRes, evRes, ...votTriRes] = await Promise.all([
+      const urlOrgDet = `${CAMARA_BASE}/orgaos/${org.id}`;
+      const [orgDetRes, memRes, evRes, ...votTriRes] = await Promise.all([
+        fetchJsonComRetry(urlOrgDet, { timeoutMs: 15000, tentativas: 2 }).catch(() => ({ dados: {} })),
         fetchJsonComRetry(urlMem, { timeoutMs: 20000, tentativas: 2 }).catch(() => ({ dados: [] })),
         fetchJsonComRetry(urlEv, { timeoutMs: 20000, tentativas: 2 }).catch(() => ({ dados: [] })),
         ...TRIMESTRES_CAMARA_2026.map((t) =>
@@ -260,6 +262,19 @@ export async function coletarComissoesELiderancas({
         ),
       ]);
 
+      const URLS_CAMARA_CANON = {
+        CCTI: 'https://www2.camara.leg.br/atividade-legislativa/comissoes/comissoes-permanentes/cctci',
+        CDE: 'https://www2.camara.leg.br/atividade-legislativa/comissoes/comissoes-permanentes/cdeic',
+        CDHMIR: 'https://www2.camara.leg.br/atividade-legislativa/comissoes/comissoes-permanentes/cdhm',
+        CIDOSO: 'https://www2.camara.leg.br/atividade-legislativa/comissoes/comissoes-permanentes/comissao-de-defesa-dos-direitos-da-pessoa-idosa-cidoso',
+        CINDRE: 'https://www2.camara.leg.br/atividade-legislativa/comissoes/comissoes-permanentes/cindra',
+        CSAUDE: 'https://www2.camara.leg.br/atividade-legislativa/comissoes/comissoes-permanentes/cssf',
+        CTRAB: 'https://www2.camara.leg.br/atividade-legislativa/comissoes/comissoes-permanentes/ctasp',
+      };
+      const urlComissaoOficial =
+        URLS_CAMARA_CANON[org.sigla] ||
+        orgDetRes?.dados?.urlWebsite ||
+        `https://www2.camara.leg.br/atividade-legislativa/comissoes/comissoes-permanentes/${org.sigla.toLowerCase()}`;
       const membrosAtuais = filtrarMembrosAtuaisCamara(comoArray(memRes?.dados));
       const eventos2026 = comoArray(evRes?.dados);
       const votacoes2026 = votTriRes.flatMap((r) => comoArray(r?.dados));
@@ -277,7 +292,7 @@ export async function coletarComissoesELiderancas({
           votacoes_amostra: votacoes2026.slice(0, 30),
         },
         fonteSistema: 'CAMARA_DADOS_ABERTOS',
-        fonteUrl: `https://www.camara.leg.br/orgaos/${org.id}`,
+        fonteUrl: urlOrgDet,
       });
 
       // Detectar Presidente e 1º Vice-Presidente atuais
@@ -347,9 +362,9 @@ export async function coletarComissoesELiderancas({
         total_suplentes: suplentesSet.size,
         sessoes_2026: eventos2026.length,
         votacoes_2026: votacoes2026.length,
-        url_oficial: `https://www2.camara.leg.br/atividade-legislativa/comissoes/comissoes-permanentes/${org.sigla.toLowerCase()}`,
+        url_oficial: urlComissaoOficial,
         fonte_sistema: 'CAMARA_DADOS_ABERTOS',
-        fonte_url: `https://www.camara.leg.br/orgaos/${org.id}`,
+        fonte_url: urlOrgDet,
         coletado_em: metaDet.coletado_em,
         raw_sha256: metaDet.raw_sha256,
       });
@@ -360,19 +375,26 @@ export async function coletarComissoesELiderancas({
       );
       for (const v of votsOrdenadas.slice(0, 18)) {
         const resTxt = v.aprovacao === 1 ? 'Aprovada' : v.aprovacao === 0 ? 'Rejeitada' : 'Registrada';
+        const idPropUri = v.uriProposicaoObjeto ? String(v.uriProposicaoObjeto).split('/').pop() : '';
+        const idPropFromVot = /^\d+-\d+$/.test(String(v.id || '')) ? String(v.id).split('-')[0] : '';
+        const idPropFinal = /^\d+$/.test(idPropUri) ? idPropUri : idPropFromVot;
+        const idEvUri = v.uriEvento ? String(v.uriEvento).split('/').pop() : '';
+        const urlVotOficial = idPropFinal
+          ? `https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=${idPropFinal}`
+          : /^\d+$/.test(idEvUri)
+            ? `https://www.camara.leg.br/evento-legislativo/${idEvUri}`
+            : urlComissaoOficial;
         comissoesAtividades.push({
           id: `${comId}:vot:${v.id}`,
           comissao_id: comId,
           casa: 'camara',
           data_dia: String(v.dataHoraRegistro || v.data || '2026-01-01').slice(0, 10),
           tipo_atividade: 'votacao',
-          titulo: v.proposicaoObjeto || `Votação na ${org.sigla}`,
+          titulo: v.proposicaoObjeto || (idPropFinal ? `Proposição #${idPropFinal} (${org.sigla})` : `Votação na ${org.sigla}`),
           proposicao_ident: v.proposicaoObjeto || null,
           descricao: v.descricao || 'Deliberação registrada em comissão permanente.',
           resultado: resTxt,
-          url_oficial: v.uriProposicaoObjeto
-            ? `https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=${String(v.uriProposicaoObjeto).split('/').pop()}`
-            : `https://www.camara.leg.br/orgaos/${org.id}`,
+          url_oficial: urlVotOficial,
           fonte_sistema: 'CAMARA_DADOS_ABERTOS',
           fonte_url: `https://dadosabertos.camara.leg.br/api/v2/votacoes/${v.id}`,
           coletado_em: metaDet.coletado_em,
