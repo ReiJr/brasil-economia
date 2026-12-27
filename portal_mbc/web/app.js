@@ -122,7 +122,17 @@
     if (listaCong) {
       const vots = (DATA.congresso?.votacoes_recentes || []);
       const principais = vots.filter((v) => v.eh_votacao_principal && v.proposicao);
-      const exibidas = (principais.length >= 4 ? principais : vots).slice(0, 5);
+      const base = principais.length >= 4 ? principais : vots;
+      // Deduplicar por proposição (evitando repetir o mesmo PL votado 2x no mesmo dia)
+      const porProp = new Map();
+      for (const v of base) {
+        const chave = v.proposicao ? `${v.casa}:${v.proposicao}` : `id:${v.votacao_id}`;
+        const prev = porProp.get(chave);
+        if (!prev || (prev.tipo_votacao !== 'nominal' && v.tipo_votacao === 'nominal')) {
+          porProp.set(chave, v);
+        }
+      }
+      const exibidas = [...porProp.values()].slice(0, 5);
       listaCong.innerHTML = exibidas
         .map((v) => {
           const casaLbl = v.casa === 'senado' ? 'Senado' : 'Câmara';
@@ -173,7 +183,14 @@
 
     const listaEst = document.getElementById('lista-estudos-economia');
     if (listaEst) {
-      const estudos = DATA.economia?.estudos || [];
+      const estudos = [...(DATA.economia?.estudos || [])];
+      if (!estudos.some((e) => String(e.url || '').includes('pluralismo-godley'))) {
+        estudos.push({
+          titulo: 'Estudo 09 — Balanços de Godley, Moeda Endógena (BCB) e Motores da FBKF',
+          resumo: 'Passivo Interno BCB (13,02% PIB), Placar Shapley da FBKF e Investimento Público Amplo (FGV IBRE 1947–2025).',
+          url: 'economia/estudos/pluralismo-godley-moeda-endogena-fbkf/index.html',
+        });
+      }
       listaEst.innerHTML = estudos
         .map((e) => `
           <li>
@@ -187,6 +204,37 @@
           </li>
         `)
         .join('');
+    }
+
+    const listaSugs = document.getElementById('lista-sugs-home');
+    if (listaSugs) {
+      const sugs = (DATA.pl_participativa?.sugs_recentes || []).slice(0, 4);
+      if (sugs.length) {
+        listaSugs.innerHTML = sugs
+          .map((s) => `
+            <li>
+              <a class="pulse-item" href="pl_participativa/index.html?tab=tab-rastreador">
+                <div>
+                  <strong>${escapeHtml(s.identificacao)} · ${escapeHtml(s.tema_cidadao || 'Cidadania')}</strong>
+                  <small>${escapeHtml((s.ementa || '').slice(0, 118))}${(s.ementa || '').length > 118 ? '…' : ''}</small>
+                </div>
+                <span class="pulse-val">${s.tramitando ? `${fmtNum(s.dias_na_situacao || 0)}d` : 'Concluída'}</span>
+              </a>
+            </li>
+          `)
+          .join('');
+      } else {
+        listaSugs.innerHTML = `
+          <li>
+            <a class="pulse-item" href="pl_participativa/index.html">
+              <div>
+                <strong>4 Caminhos Constitucionais em Vídeo</strong>
+                <small>e-Cidadania (20 mil), CLP Câmara (0 assinaturas), Municipal (5%) e Federal (1%).</small>
+              </div>
+              <span class="pulse-val">▶ Assistir</span>
+            </a>
+          </li>`;
+      }
     }
 
     const listaArt = document.getElementById('lista-artigos-home');

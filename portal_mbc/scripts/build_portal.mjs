@@ -586,6 +586,16 @@ function construirContratoApi({ sim, radar, cong, meioAmb, plPart, boletins, art
     keywords: normalizarTexto('estudo 08 equipe economica trabuco samuel pessoa felipe salto george santoro laura carvalho lula 4 liberal ortodoxa desenvolvimentista'),
   });
 
+  searchItems.push({
+    id: 'eco:estudo_09_godley_mmt',
+    tipo: 'estudo',
+    pilar: 'economia',
+    titulo: 'Estudo 09 — Pluralismo Teórico: Balanços de Godley, Moeda Endógena (BCB) e Motores da FBKF',
+    subtitulo: 'Passivo Interno BCB (SGS 4516 · 13,02% PIB), Placar Shapley da FBKF e Investimento Público Amplo (FGV IBRE 1947–2025).',
+    url: 'economia/estudos/pluralismo-godley-moeda-endogena-fbkf/index.html',
+    keywords: normalizarTexto('estudo 09 godley balancos setoriais mmt moeda endogena bcb 4516 compromissadas shapley fbkf crowding in out fgv ibre pluralismo'),
+  });
+
   for (const bol of boletins.boletins || []) {
     searchItems.push({
       id: `bol:${bol.id}`,
@@ -1152,6 +1162,19 @@ export function buildPortalMbc() {
       lacunas_por_tipo: contrato.emendas.lacunas_por_tipo,
     },
     congresso: contrato.congresso,
+    pl_participativa: plPart
+      ? {
+          resumo: plPart.resumo || {},
+          sugs_recentes: (plPart.sugs_senado || []).slice(0, 6).map((s) => ({
+            identificacao: s.identificacao,
+            tema_cidadao: s.tema_cidadao,
+            ementa: s.ementa,
+            tramitando: s.tramitando,
+            dias_na_situacao: s.dias_na_situacao,
+            situacao_atual: s.situacao_atual,
+          })),
+        }
+      : null,
     boletins: contrato.boletins,
     artigos: contrato.artigos,
     pilares_extras: contrato.pilares_extras,

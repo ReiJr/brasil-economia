@@ -115,7 +115,7 @@
         </div>
         <h1>Entenda o Brasil com dados oficiais, linguagem clara e zero viés.</h1>
         <p class="hero-lead">
-          O <strong>Movimento Brasil Conhece (MBC)</strong> reúne em um só lugar a economia brasileira, o caminho das emendas parlamentares e o dia a dia das votações no Congresso Nacional — sempre com link para a fonte primária.
+          O <strong>Movimento Brasil Conhece (MBC)</strong> reúne em um só lugar <strong>5 pilares cívicos</strong> — Economia, Emendas Parlamentares, Congresso Nacional, Meio Ambiente e Propor Lei — sempre com link para a fonte primária e linguagem clara.
         </p>
 
         <div class="search-shell" id="global-search-shell">
@@ -142,18 +142,20 @@
 
         <div class="quick-questions">
           <span class="quick-label">Comece por uma pergunta:</span>
-          <a class="q-chip" href="artigos/index.html">Artigo Cidadão do Dia</a>
-          <a class="q-chip" href="economia/index.html?tab=tab-bc">Banco Central (1989–2026) · Novo</a>
-          <a class="q-chip" href="congresso/index.html">O que o Congresso votou?</a>
+          <button type="button" id="btn-abrir-tour-home" class="q-chip q-chip-tour">▶ Conheça o Portal (1 min)</button>
+          <a class="q-chip" href="pl_participativa/index.html">Propor uma Lei (Novo)</a>
           <a class="q-chip" href="emendas/index.html">Quanto minha cidade recebeu?</a>
-          <a class="q-chip" href="economia/index.html?tab=tab-simulador">Simulador 2036 &amp; Mini-Quiz</a>
+          <a class="q-chip" href="congresso/index.html">O que o Congresso votou?</a>
+          <a class="q-chip" href="meio_ambiente/el-nino.html">El Niño &amp; Arborização</a>
+          <a class="q-chip" href="economia/index.html?tab=tab-simulador">Simulador 2036 &amp; Estudo 09</a>
         </div>
 
         <div class="trust-sources-row" aria-label="Fontes oficiais auditadas">
           <span>Fontes primárias:</span>
           <span class="trust-pill">IBGE · BCB · Tesouro</span>
           <span class="trust-pill">CGU · Transferegov · PNCP</span>
-          <span class="trust-pill">Câmara · Senado</span>
+          <span class="trust-pill">Câmara · Senado · TSE</span>
+          <span class="trust-pill">INPE · ANA · FGV</span>
         </div>
       </div>
 
@@ -240,6 +242,20 @@
             </div>
             <span class="journey-arrow" aria-hidden="true">→</span>
           </a>
+
+          <a class="journey-card" href="pl_participativa/index.html">
+            <span class="journey-icon journey-icon-pl" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 20h9"></path>
+                <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"></path>
+              </svg>
+            </span>
+            <div class="journey-copy">
+              <strong>4. Proponha uma Lei</strong>
+              <span>4 caminhos em vídeo, 76 SUGs do Senado e Construtor de PL.</span>
+            </div>
+            <span class="journey-arrow" aria-hidden="true">→</span>
+          </a>
         </div>
       </div>
     </section>
@@ -275,7 +291,7 @@
             </div>
             <h3>Economia Brasileira &amp; Simulador (1989–2036)</h3>
             <p>
-              Entenda PIB, Banco Central, juros, dívida pública, produtividade, poupança e salário mínimo em <strong>Visão Cidadã ↔ Modo Técnico</strong>, com <strong>7 estudos auditados</strong> e <strong>Simulador v6</strong> (Teste de Perfil, Lente Econômica e gráficos editoriais).
+              Entenda PIB, Banco Central, juros, dívida pública, produtividade, poupança, Balanços de Godley e salário mínimo em <strong>Visão Cidadã ↔ Modo Técnico</strong>, com <strong>9 estudos auditados</strong> e <strong>Simulador v6.2</strong> (Teste de Perfil, Equipe 2027 e gráficos editoriais).
             </p>
             <div class="pillar-metrics">
               <div class="p-metric">
@@ -397,15 +413,15 @@
       </div>
     </section>
 
-    <!-- PULSO CÍVICO AO VIVO (DADOS REAIS DOS TRÊS PILARES) -->
+    <!-- PULSO CÍVICO AO VIVO (DADOS REAIS DOS 5 PILARES) -->
     <section class="section section-alt">
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="section-kicker">Pulso Cívico em Dados Reais · 3 Pilares Ativos</span>
+            <span class="section-kicker">Pulso Cívico em Dados Reais · 5 Pilares Ativos</span>
             <h2>Atalhos diretos para o que já está auditado</h2>
           </div>
-          <a class="btn btn-sm" href="sobre/index.html">Ver Contrato API v1 &amp; MCP →</a>
+          <a class="btn btn-sm" href="sobre/index.html">Ver Contrato API v1 &amp; MCP (14 tools) →</a>
         </div>
 
         <div class="card" style="margin-bottom:18px">
@@ -438,6 +454,67 @@
           <div class="card">
             <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:10px">
               <div>
+                <h3>Propor Lei — SUGs do Senado &amp; Oficina Cidadã</h3>
+                <p class="card-sub" style="margin-bottom:0">Acompanhe ideias populares na CDH do Senado, assista aos 4 caminhos em vídeo ou monte sua minuta.</p>
+              </div>
+              <a class="btn btn-purple btn-sm" href="pl_participativa/index.html">Abrir Propor Lei →</a>
+            </div>
+            <ul class="pulse-list" id="lista-sugs-home"></ul>
+          </div>
+
+          <div class="card">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:10px">
+              <div>
+                <h3>Meio Ambiente — Clima, El Niño &amp; Arborização</h3>
+                <p class="card-sub" style="margin-bottom:0">8 Mitos &amp; Verdades com dados oficiais (IBGE, INPE, ANA) e 3 guias em vídeo com voz neural PT-BR.</p>
+              </div>
+              <a class="btn btn-primary btn-sm" href="meio_ambiente/index.html">Abrir Meio Ambiente →</a>
+            </div>
+            <ul class="pulse-list">
+              <li>
+                <a class="pulse-item" href="meio_ambiente/el-nino.html">
+                  <div>
+                    <strong>El Niño no Brasil (Vídeo 90s)</strong>
+                    <small>Entenda como o aquecimento do Pacífico muda seca no Norte, calor no Sudeste e chuvas no Sul.</small>
+                  </div>
+                  <span class="pulse-val">▶ Assistir</span>
+                </a>
+              </li>
+              <li>
+                <a class="pulse-item" href="meio_ambiente/plantio-sp.html">
+                  <div>
+                    <strong>Plano de Plantio Urbano — São Paulo (Vídeo 95s)</strong>
+                    <small>Cobertura verde real na zona urbana (33,65%), leis municipais e corredores de sombra.</small>
+                  </div>
+                  <span class="pulse-val">▶ Assistir</span>
+                </a>
+              </li>
+              <li>
+                <a class="pulse-item" href="meio_ambiente/boletim-plantio-sp.html">
+                  <div>
+                    <strong>Boletim: Como Cobrar Arborização na Sua Cidade</strong>
+                    <small>Roteiro prático com pedidos LAI e fiscalização do saldo líquido de árvores.</small>
+                  </div>
+                  <span class="pulse-val">Ver guia →</span>
+                </a>
+              </li>
+              <li>
+                <a class="pulse-item" href="meio_ambiente/mitos/agua-banho/index.html">
+                  <div>
+                    <strong>8 Mitos &amp; Verdades Ambientais (Escala Real)</strong>
+                    <small>Água, reciclagem, desmatamento, emissões e poder cidadão sem culpa individual exagerada.</small>
+                  </div>
+                  <span class="pulse-val">Explorar →</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="grid-2" style="margin-top:18px">
+          <div class="card">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:10px">
+              <div>
                 <h3>Artigos Cidadãos Diários (Editor MBC)</h3>
                 <p class="card-sub" style="margin-bottom:0">Leitura diária sobre economia, proteção financeira, cidadania ativa e feriados nacionais.</p>
               </div>
@@ -449,7 +526,7 @@
           <div class="card">
             <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:10px">
               <div>
-                <h3>Boletins MBC — Os 3 Pilares Conectados</h3>
+                <h3>Boletins MBC — Sínteses Integradas do Portal</h3>
                 <p class="card-sub" style="margin-bottom:0">Sínteses determinísticas ligando Congresso, Economia e Emendas com hashes SHA-256.</p>
               </div>
               <a class="btn btn-sm" href="boletins/index.html">Ver Boletins →</a>
@@ -601,6 +678,7 @@
             <li><a href="emendas/index.html">Radar de Emendas &amp; Transparência</a></li>
             <li><a href="congresso/index.html">Dia Legislativo Federal (Congresso)</a></li>
             <li><a href="meio_ambiente/index.html">Meio Ambiente (Mitos &amp; Verdades)</a></li>
+            <li><a href="pl_participativa/index.html">Propor Lei (PL Participativa)</a></li>
             <li><a href="artigos/index.html">Artigos Cidadãos Diários</a></li>
             <li><a href="boletins/index.html">Boletins &amp; Explicadores MBC</a></li>
           </ul>
@@ -635,5 +713,6 @@
   <script src="mbc-nav-manifest.js"></script>
   <script src="mbc-shell.js" data-mbc-module="inicio" data-mbc-root="./"></script>
   <script src="app.js"></script>
+  <script src="home-video.js"></script>
 </body>
 </html>

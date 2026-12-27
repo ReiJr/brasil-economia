@@ -38,9 +38,22 @@ else ok(`modulo.mbc.json válido (id=${mf.id}, nav_label=${mf.nav_label})`);
 // 3. Sintaxe JS validada via vm.Script
 try {
   new vm.Script(appJs, { filename: 'app.js' });
-  ok('Sintaxe JavaScript de app.js validada sem erros (vm.Script)');
+  const vidJs = fs.readFileSync(path.join(__dirname, 'video-player-pl.js'), 'utf8');
+  new vm.Script(vidJs, { filename: 'video-player-pl.js' });
+  ok('Sintaxe JavaScript de app.js e video-player-pl.js validada sem erros (vm.Script)');
 } catch (err) {
-  fail(`Erro de sintaxe em app.js: ${err.message}`);
+  fail(`Erro de sintaxe em JS: ${err.message}`);
+}
+
+// 3b. Validar manifesto de áudios dos 4 caminhos
+const mfAudioPath = path.join(__dirname, 'video', 'audio', 'manifest_audio.json');
+if (!fs.existsSync(mfAudioPath)) {
+  fail('manifest_audio.json dos 4 caminhos ausente');
+} else {
+  const ma = JSON.parse(fs.readFileSync(mfAudioPath, 'utf8'));
+  const vids = Object.keys(ma.videos || {});
+  if (vids.length < 4) fail(`Esperava 4 vídeos de caminhos em manifest_audio.json, encontrou ${vids.length}`);
+  else ok(`4 vídeos neurais PT-BR validados em manifest_audio.json (${vids.join(', ')})`);
 }
 
 // 4. Carregar dados em sandbox VM + LGPD + Agente 2

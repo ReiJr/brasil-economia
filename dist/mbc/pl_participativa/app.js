@@ -68,6 +68,7 @@
       b.setAttribute('aria-selected', String(ativo));
     });
   }
+  window.mbcAtivarAbaPl = ativarAba;
 
   document.querySelectorAll('.tab-btn').forEach((b) => b.addEventListener('click', () => ativarAba(b.dataset.tab)));
   document.querySelectorAll('[data-jump-tab]').forEach((b) =>
@@ -110,6 +111,7 @@
             <p><strong>Limite honesto:</strong> ${esc(c.limite_honesto)}</p>
           </div>
           <div class="actions-row">
+            <button type="button" class="btn btn-secondary btn-sm btn-watch-via" data-via="${esc(c.id)}">▶ Assistir vídeo (1 min)</button>
             <a class="btn btn-secondary btn-sm" href="${esc(c.url_oficial)}" target="_blank" rel="noopener noreferrer">${esc(c.url_label)} ↗</a>
             ${
               c.id === 'ecidadania_senado'
@@ -121,6 +123,13 @@
       )
       .join('');
 
+    gridCaminhos.querySelectorAll('.btn-watch-via').forEach((b) =>
+      b.addEventListener('click', () => {
+        if (typeof window.abrirVideoCaminhoPl === 'function') {
+          window.abrirVideoCaminhoPl(b.dataset.via, true);
+        }
+      })
+    );
     gridCaminhos.querySelectorAll('.btn-go-rastreador').forEach((b) => b.addEventListener('click', () => ativarAba('tab-rastreador')));
     gridCaminhos.querySelectorAll('.btn-go-calc').forEach((b) => b.addEventListener('click', () => ativarAba('tab-calculadora')));
   }

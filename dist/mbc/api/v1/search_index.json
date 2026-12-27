@@ -1,6 +1,6 @@
 {
-  "gerado_em_utc": "2026-12-27T00:36:26.527Z",
-  "total_itens": 1908,
+  "gerado_em_utc": "2026-12-27T00:55:53.815Z",
+  "total_itens": 1909,
   "itens": [
     {
       "id": "eco:estudo_01",
@@ -73,6 +73,15 @@
       "subtitulo": "Simulação dual (Liberal-Ortodoxa vs. Desenvolvimentista vs. Equipe Plural) com 1.000 sorteios Monte Carlo.",
       "url": "economia/estudos/equipe-economica-trabuco-2027-2036/index.html",
       "keywords": "estudo 08 equipe economica trabuco samuel pessoa felipe salto george santoro laura carvalho lula 4 liberal ortodoxa desenvolvimentista"
+    },
+    {
+      "id": "eco:estudo_09_godley_mmt",
+      "tipo": "estudo",
+      "pilar": "economia",
+      "titulo": "Estudo 09 — Pluralismo Teórico: Balanços de Godley, Moeda Endógena (BCB) e Motores da FBKF",
+      "subtitulo": "Passivo Interno BCB (SGS 4516 · 13,02% PIB), Placar Shapley da FBKF e Investimento Público Amplo (FGV IBRE 1947–2025).",
+      "url": "economia/estudos/pluralismo-godley-moeda-endogena-fbkf/index.html",
+      "keywords": "estudo 09 godley balancos setoriais mmt moeda endogena bcb 4516 compromissadas shapley fbkf crowding in out fgv ibre pluralismo"
     },
     {
       "id": "bol:boletim_fiscal_congresso_economia",

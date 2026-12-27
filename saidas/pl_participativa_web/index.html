@@ -65,7 +65,8 @@
 
   <nav class="tabs-bar" aria-label="Seções da Oficina de PL Participativa">
     <div class="container tabs-inner">
-      <button type="button" class="tab-btn active" data-tab="tab-vitrine">Vitrine &amp; 4 Caminhos</button>
+      <button type="button" class="tab-btn active" data-tab="tab-inicio">Início &amp; Vídeos</button>
+      <button type="button" class="tab-btn" data-tab="tab-vitrine">4 Caminhos &amp; Propostas</button>
       <button type="button" class="tab-btn" data-tab="tab-rastreador">Rastreador de SUGs (Senado)</button>
       <button type="button" class="tab-btn" data-tab="tab-construtor">Construtor de Minuta PL</button>
       <button type="button" class="tab-btn" data-tab="tab-calculadora">Calculadora TSE</button>
@@ -77,8 +78,110 @@
     <div class="container">
       <div id="live-status" class="sr-only" role="status" aria-live="polite"></div>
 
+      <!-- ABA 0: PÁGINA INICIAL & VÍDEOS DOS 4 CAMINHOS -->
+      <section id="tab-inicio" class="tab-panel active" aria-labelledby="h2-inicio-pl">
+        <div class="card" style="margin-bottom:20px">
+          <div class="section-head">
+            <div>
+              <h2 id="h2-inicio-pl">Comece por aqui: 4 ferramentas para tirar sua ideia do papel</h2>
+              <p class="card-sub">
+                Resumo rápido do Pilar <strong>Propor Lei</strong> — escolha o que deseja fazer agora ou assista abaixo aos <strong>4 vídeos narrados</strong> explicando cada caminho constitucional em cerca de 1 minuto.
+              </p>
+            </div>
+            <button type="button" class="btn btn-primary" data-jump-tab="tab-construtor">+ Montar minha minuta agora</button>
+          </div>
+
+          <div class="pl-home-grid">
+            <button type="button" class="pl-home-card is-emerald" data-jump-tab="tab-vitrine">
+              <div class="pl-home-top">
+                <span class="pill pill-emerald">Passo 1 · Guia</span>
+                <strong>4 Caminhos</strong>
+              </div>
+              <h3>Escolha a Via Constitucional</h3>
+              <p>Compare e-Cidadania (20 mil apoios), CLP Câmara (0 assinaturas), Municipal (5%) e Federal (1%) + 2 propostas-piloto do portal.</p>
+              <span class="pl-home-cta">Ver 4 Caminhos &amp; Propostas →</span>
+            </button>
+
+            <button type="button" class="pl-home-card is-blue" data-jump-tab="tab-rastreador">
+              <div class="pl-home-top">
+                <span class="pill pill-blue">Passo 2 · Ao vivo</span>
+                <strong>76 SUGs</strong>
+              </div>
+              <h3>Rastreador de SUGs (Senado)</h3>
+              <p>Antídoto contra a gaveta: veja quais sugestões populares têm relator na CDH, quais viraram PL e quais estão paradas há 90+ dias.</p>
+              <span class="pl-home-cta">Abrir Rastreador da CDH →</span>
+            </button>
+
+            <button type="button" class="pl-home-card is-gold" data-jump-tab="tab-construtor">
+              <div class="pl-home-top">
+                <span class="pill pill-gold">Passo 3 · Oficina</span>
+                <strong>LC 95/98</strong>
+              </div>
+              <h3>Construtor de Minuta &amp; Folha A4</h3>
+              <p>Escreva sua lei com checagem automática de armadilhas da CF/88, copie para o e-Cidadania ou imprima a folha oficial de assinaturas.</p>
+              <span class="pl-home-cta">Abrir Construtor de PL →</span>
+            </button>
+
+            <button type="button" class="pl-home-card is-purple" data-jump-tab="tab-calculadora">
+              <div class="pl-home-top">
+                <span class="pill">Passo 4 · TSE</span>
+                <strong>27 UFs</strong>
+              </div>
+              <h3>Calculadora Oficial de Assinaturas</h3>
+              <p>Calcule o mínimo exato de assinaturas para sua cidade (5%) ou para o Brasil (1% + 5 UFs ≥ 0,3%) com margem de segurança de +15%.</p>
+              <span class="pl-home-cta">Calcular minha meta TSE →</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="card" id="secao-videos-caminhos" style="margin-bottom:20px">
+          <div class="section-head">
+            <div>
+              <h2>Vídeos Explicativos: Entenda os 4 Caminhos Constitucionais (~1 min cada)</h2>
+              <p class="card-sub">
+                Selecione qualquer um dos <strong>4 caminhos</strong> abaixo para assistir à animação comentada com <strong>voz neural PT-BR natural</strong>, legendas sincronizadas e transcrição acessível.
+              </p>
+            </div>
+            <span class="pill pill-emerald">4 Vídeos · Voz Neural PT-BR · WCAG</span>
+          </div>
+          <div id="pl-videos-hub"></div>
+        </div>
+
+        <div class="card">
+          <div class="section-head">
+            <div>
+              <h2>Propostas-Piloto em Destaque (Nascidas dos Dados do Portal MBC)</h2>
+              <p class="card-sub">Veja exemplos reais já estruturados na LC nº 95/1998 prontos para debate cidadão ou adaptação na sua cidade.</p>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" data-jump-tab="tab-vitrine">Ver detalhes completos →</button>
+          </div>
+          <div class="cards-grid-2">
+            <article class="caminho-card is-emerald">
+              <div>
+                <span class="pill pill-emerald">Proposta-Piloto #1 · Meio Ambiente</span>
+                <h3 style="margin-top:8px">Transparência Mensal do Saldo Líquido de Arborização Urbana</h3>
+                <p>Obriga prefeituras e capitais a publicar mensalmente o saldo líquido (plantios reais − supressões) georreferenciado por bairro.</p>
+              </div>
+              <div class="actions-row">
+                <a class="btn btn-primary btn-sm" href="propostas/transparencia-saldo-liquido-arborizacao-urbana/index.html">Ler página da proposta →</a>
+              </div>
+            </article>
+            <article class="caminho-card is-blue">
+              <div>
+                <span class="pill pill-blue">Proposta-Piloto #2 · Emendas</span>
+                <h3 style="margin-top:8px">Rastreabilidade do Fornecedor Final (CNPJ + PNCP) em Emendas Pix</h3>
+                <p>Exige vínculo público obrigatório entre cada repasse de Transferência Especial, o CNPJ do fornecedor final e o contrato no PNCP.</p>
+              </div>
+              <div class="actions-row">
+                <a class="btn btn-primary btn-sm" href="propostas/rastreabilidade-fornecedor-final-pncp-emendas-pix/index.html">Ler página da proposta →</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <!-- ABA 1: VITRINE & 4 CAMINHOS -->
-      <section id="tab-vitrine" class="tab-panel active" aria-labelledby="h2-vitrine">
+      <section id="tab-vitrine" class="tab-panel" aria-labelledby="h2-vitrine">
         <div class="card" style="margin-bottom:20px">
           <div class="section-head">
             <div>
@@ -331,6 +434,7 @@
   </footer>
 
   <script src="dados_pl_participativa.js"></script>
+  <script src="video-player-pl.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
