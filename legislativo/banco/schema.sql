@@ -227,6 +227,87 @@ CREATE TABLE IF NOT EXISTS auditoria_buscas (
     verificado_em TEXT NOT NULL
 );
 
+CREATE TABLE IF NOT EXISTS liderancas_mesa (
+    id TEXT PRIMARY KEY,
+    casa TEXT NOT NULL CHECK (casa IN ('camara', 'senado', 'congresso')),
+    cargo TEXT NOT NULL,
+    ordem_cargo INTEGER NOT NULL DEFAULT 99,
+    parlamentar_id TEXT,
+    nome TEXT NOT NULL,
+    partido TEXT,
+    uf TEXT,
+    url_perfil TEXT,
+    data_inicio TEXT,
+    papel_cidadao TEXT NOT NULL,
+    fonte_sistema TEXT NOT NULL,
+    fonte_url TEXT NOT NULL,
+    coletado_em TEXT NOT NULL,
+    raw_sha256 TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS comissoes (
+    comissao_id TEXT PRIMARY KEY,
+    casa TEXT NOT NULL CHECK (casa IN ('camara', 'senado', 'congresso')),
+    id_externo TEXT NOT NULL,
+    sigla TEXT NOT NULL,
+    nome TEXT NOT NULL,
+    tipo_comissao TEXT NOT NULL DEFAULT 'Permanente',
+    para_que_serve TEXT NOT NULL,
+    por_que_importa TEXT NOT NULL,
+    tema_macro TEXT,
+    presidente_nome TEXT,
+    presidente_partido TEXT,
+    presidente_uf TEXT,
+    presidente_parlamentar_id TEXT,
+    vice_presidente_nome TEXT,
+    vice_presidente_partido TEXT,
+    vice_presidente_uf TEXT,
+    total_membros INTEGER NOT NULL DEFAULT 0,
+    total_titulares INTEGER NOT NULL DEFAULT 0,
+    total_suplentes INTEGER NOT NULL DEFAULT 0,
+    sessoes_2026 INTEGER NOT NULL DEFAULT 0,
+    votacoes_2026 INTEGER NOT NULL DEFAULT 0,
+    url_oficial TEXT,
+    fonte_sistema TEXT NOT NULL,
+    fonte_url TEXT NOT NULL,
+    coletado_em TEXT NOT NULL,
+    raw_sha256 TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS comissoes_membros (
+    id TEXT PRIMARY KEY,
+    comissao_id TEXT NOT NULL REFERENCES comissoes(comissao_id),
+    parlamentar_id TEXT,
+    nome TEXT NOT NULL,
+    partido TEXT,
+    uf TEXT,
+    cargo_comissao TEXT NOT NULL,
+    eh_lideranca INTEGER NOT NULL DEFAULT 0 CHECK (eh_lideranca IN (0, 1)),
+    data_inicio TEXT,
+    url_perfil TEXT,
+    fonte_sistema TEXT NOT NULL,
+    fonte_url TEXT NOT NULL,
+    coletado_em TEXT NOT NULL,
+    raw_sha256 TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS comissoes_atividades_2026 (
+    id TEXT PRIMARY KEY,
+    comissao_id TEXT NOT NULL REFERENCES comissoes(comissao_id),
+    casa TEXT NOT NULL CHECK (casa IN ('camara', 'senado', 'congresso')),
+    data_dia TEXT NOT NULL,
+    tipo_atividade TEXT NOT NULL CHECK (tipo_atividade IN ('votacao', 'reuniao_deliberativa', 'audiencia_publica', 'sabatina')),
+    titulo TEXT NOT NULL,
+    proposicao_ident TEXT,
+    descricao TEXT NOT NULL,
+    resultado TEXT,
+    url_oficial TEXT,
+    fonte_sistema TEXT NOT NULL,
+    fonte_url TEXT NOT NULL,
+    coletado_em TEXT NOT NULL,
+    raw_sha256 TEXT NOT NULL
+);
+
 CREATE INDEX IF NOT EXISTS idx_parl_casa_uf ON parlamentares_leg(casa, uf);
 CREATE INDEX IF NOT EXISTS idx_parl_emendas ON parlamentares_leg(emendas_parlamentar_id);
 CREATE INDEX IF NOT EXISTS idx_sessoes_data ON sessoes_plenarias(data_inicio);
@@ -236,3 +317,6 @@ CREATE INDEX IF NOT EXISTS idx_votacoes_prop ON votacoes(proposicao_id);
 CREATE INDEX IF NOT EXISTS idx_votos_parl ON votos_parlamentares(parlamentar_id);
 CREATE INDEX IF NOT EXISTS idx_orient_vot ON orientacoes_bancada(votacao_id);
 CREATE INDEX IF NOT EXISTS idx_lacunas_tipo ON lacunas_legislativas(tipo_lacuna);
+CREATE INDEX IF NOT EXISTS idx_com_membros_com ON comissoes_membros(comissao_id);
+CREATE INDEX IF NOT EXISTS idx_com_ativ_com ON comissoes_atividades_2026(comissao_id);
+CREATE INDEX IF NOT EXISTS idx_com_ativ_data ON comissoes_atividades_2026(data_dia);

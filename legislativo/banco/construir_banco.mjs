@@ -88,6 +88,37 @@ function carregarLote(db, dados, provDefault) {
     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
   `);
 
+  const insMesa = db.prepare(`
+    INSERT OR REPLACE INTO liderancas_mesa
+    (id, casa, cargo, ordem_cargo, parlamentar_id, nome, partido, uf, url_perfil,
+     data_inicio, papel_cidadao, fonte_sistema, fonte_url, coletado_em, raw_sha256)
+    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+  `);
+
+  const insCom = db.prepare(`
+    INSERT OR REPLACE INTO comissoes
+    (comissao_id, casa, id_externo, sigla, nome, tipo_comissao, para_que_serve, por_que_importa,
+     tema_macro, presidente_nome, presidente_partido, presidente_uf, presidente_parlamentar_id,
+     vice_presidente_nome, vice_presidente_partido, vice_presidente_uf,
+     total_membros, total_titulares, total_suplentes, sessoes_2026, votacoes_2026, url_oficial,
+     fonte_sistema, fonte_url, coletado_em, raw_sha256)
+    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+  `);
+
+  const insComMem = db.prepare(`
+    INSERT OR REPLACE INTO comissoes_membros
+    (id, comissao_id, parlamentar_id, nome, partido, uf, cargo_comissao, eh_lideranca,
+     data_inicio, url_perfil, fonte_sistema, fonte_url, coletado_em, raw_sha256)
+    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+  `);
+
+  const insComAtiv = db.prepare(`
+    INSERT OR REPLACE INTO comissoes_atividades_2026
+    (id, comissao_id, casa, data_dia, tipo_atividade, titulo, proposicao_ident,
+     descricao, resultado, url_oficial, fonte_sistema, fonte_url, coletado_em, raw_sha256)
+    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+  `);
+
   const prov = (item) => {
     const p = {
       fonte_sistema: item.fonte_sistema || provDefault.fonte_sistema,
@@ -311,6 +342,102 @@ function carregarLote(db, dados, provDefault) {
       aud.verificado_em || provDefault.coletado_em
     );
   }
+
+  for (const m of dados.liderancas_mesa || []) {
+    const p = prov(m);
+    insMesa.run(
+      m.id,
+      m.casa,
+      m.cargo,
+      Number(m.ordem_cargo || 99),
+      m.parlamentar_id ?? null,
+      m.nome,
+      m.partido ?? null,
+      m.uf ?? null,
+      m.url_perfil ?? null,
+      m.data_inicio ?? null,
+      m.papel_cidadao,
+      p.fonte_sistema,
+      p.fonte_url,
+      p.coletado_em,
+      p.raw_sha256
+    );
+  }
+
+  for (const c of dados.comissoes || []) {
+    const p = prov(c);
+    insCom.run(
+      c.comissao_id,
+      c.casa,
+      String(c.id_externo),
+      c.sigla,
+      c.nome,
+      c.tipo_comissao || 'Comissão Permanente',
+      c.para_que_serve,
+      c.por_que_importa,
+      c.tema_macro ?? null,
+      c.presidente_nome ?? null,
+      c.presidente_partido ?? null,
+      c.presidente_uf ?? null,
+      c.presidente_parlamentar_id ?? null,
+      c.vice_presidente_nome ?? null,
+      c.vice_presidente_partido ?? null,
+      c.vice_presidente_uf ?? null,
+      Number(c.total_membros || 0),
+      Number(c.total_titulares || 0),
+      Number(c.total_suplentes || 0),
+      Number(c.sessoes_2026 || 0),
+      Number(c.votacoes_2026 || 0),
+      c.url_oficial ?? null,
+      p.fonte_sistema,
+      p.fonte_url,
+      p.coletado_em,
+      p.raw_sha256
+    );
+  }
+
+  const comsExist = new Set(db.prepare('SELECT comissao_id FROM comissoes').all().map((x) => x.comissao_id));
+  for (const cm of dados.comissoes_membros || []) {
+    if (!comsExist.has(cm.comissao_id)) continue;
+    const p = prov(cm);
+    insComMem.run(
+      cm.id,
+      cm.comissao_id,
+      cm.parlamentar_id ?? null,
+      cm.nome,
+      cm.partido ?? null,
+      cm.uf ?? null,
+      cm.cargo_comissao,
+      cm.eh_lideranca ? 1 : 0,
+      cm.data_inicio ?? null,
+      cm.url_perfil ?? null,
+      p.fonte_sistema,
+      p.fonte_url,
+      p.coletado_em,
+      p.raw_sha256
+    );
+  }
+
+  for (const ca of dados.comissoes_atividades_2026 || []) {
+    if (!comsExist.has(ca.comissao_id)) continue;
+    const p = prov(ca);
+    insComAtiv.run(
+      ca.id,
+      ca.comissao_id,
+      ca.casa,
+      ca.data_dia,
+      ca.tipo_atividade,
+      ca.titulo,
+      ca.proposicao_ident ?? null,
+      ca.descricao,
+      ca.resultado ?? null,
+      ca.url_oficial ?? null,
+      p.fonte_sistema,
+      p.fonte_url,
+      p.coletado_em,
+      p.raw_sha256
+    );
+  }
 }
 
 export function construirBancoLegislativo({
@@ -421,6 +548,10 @@ export function construirBancoLegislativo({
     votos_parlamentares: db.prepare('SELECT COUNT(*) AS n FROM votos_parlamentares').get().n,
     orientacoes_bancada: db.prepare('SELECT COUNT(*) AS n FROM orientacoes_bancada').get().n,
     resumos_cidadaos: db.prepare('SELECT COUNT(*) AS n FROM resumos_cidadaos').get().n,
+    liderancas_mesa: db.prepare('SELECT COUNT(*) AS n FROM liderancas_mesa').get().n,
+    comissoes: db.prepare('SELECT COUNT(*) AS n FROM comissoes').get().n,
+    comissoes_membros: db.prepare('SELECT COUNT(*) AS n FROM comissoes_membros').get().n,
+    comissoes_atividades_2026: db.prepare('SELECT COUNT(*) AS n FROM comissoes_atividades_2026').get().n,
     auditoria_buscas: db.prepare('SELECT COUNT(*) AS n FROM auditoria_buscas').get().n,
     por_casa: db.prepare('SELECT casa, COUNT(*) AS votacoes, SUM(CASE WHEN tipo_votacao = \'nominal\' THEN 1 ELSE 0 END) AS nominais FROM votacoes GROUP BY casa ORDER BY casa').all(),
     caminho_db: caminhoDb,

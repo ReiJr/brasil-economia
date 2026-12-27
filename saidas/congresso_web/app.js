@@ -293,6 +293,19 @@
       }
     }
 
+    const temasCom = [...new Set((DATA.comissoes || []).map((c) => c.tema_macro).filter(Boolean))].sort((a, b) =>
+      a.localeCompare(b, 'pt-BR')
+    );
+    const selTemaCom = document.getElementById('filtro-com-tema');
+    if (selTemaCom) {
+      for (const tm of temasCom) {
+        const opt = document.createElement('option');
+        opt.value = tm;
+        opt.textContent = tm;
+        selTemaCom.appendChild(opt);
+      }
+    }
+
     for (const selId of ['filtro-uf-voto', 'filtro-parl-uf']) {
       const sel = document.getElementById(selId);
       if (!sel) continue;
@@ -529,6 +542,226 @@
             ${drawerHtml}
             <div class="audit-meta audit-only">
               ID: ${esc(v.votacao_id)} | Proposição: ${esc(v.proposicao_id || 'N/A')} | Categoria: ${esc(v.categoria_votacao)} | Fonte: ${esc(v.fonte_sistema)} | Coletado UTC: ${esc(v.coletado_em)} | SHA-256: ${esc(v.raw_sha256)}
+            </div>
+          </article>
+        `;
+      })
+      .join('');
+  }
+
+  function renderMesaDiretora() {
+    const lista = DATA.liderancas_mesa || [];
+    const renderCasa = (casa, containerId) => {
+      const cont = document.getElementById(containerId);
+      if (!cont) return;
+      const itens = lista.filter((m) => m.casa === casa).sort((a, b) => (a.ordem_cargo || 99) - (b.ordem_cargo || 99));
+      if (itens.length === 0) {
+        cont.innerHTML = '<div class="empty-state">Composição da Mesa Diretora ainda não coletada para esta Casa.</div>';
+        return;
+      }
+      const principais = itens.filter((m) => (m.ordem_cargo || 99) <= 3);
+      const demais = itens.filter((m) => (m.ordem_cargo || 99) > 3);
+
+      const subRoot = window.MBC_SUBTOPIC_ROOT || '';
+      const cardItem = (m) => `
+        <div class="mesa-item">
+          <div class="mesa-item-head">
+            <span class="mesa-cargo">${esc(m.cargo)}</span>
+            <span class="pill">${esc(m.partido || 'S/P')}${m.uf ? `-${esc(m.uf)}` : ''}</span>
+          </div>
+          <div class="mesa-nome">${esc(m.nome)}</div>
+          <p class="mesa-papel">${esc(m.papel_cidadao)}</p>
+          <div class="badge-row" style="margin-top:7px">
+            <a class="btn btn-sm btn-secondary" href="${subRoot}parlamentares/index.html?q=${encodeURIComponent(m.nome)}">Votos &amp; Emendas →</a>
+            ${m.url_perfil ? `<a class="btn btn-sm" href="${esc(m.url_perfil)}" target="_blank" rel="noopener noreferrer">Perfil oficial ↗</a>` : ''}
+          </div>
+        </div>
+      `;
+
+      const demaisHtml =
+        demais.length > 0
+          ? `<details class="details-clean" style="margin-top:4px"><summary>Ver demais cargos da Mesa (${demais.length} Secretários e Suplentes)</summary><div class="mesa-list">${demais.map(cardItem).join('')}</div></details>`
+          : '';
+
+      cont.innerHTML = `${principais.map(cardItem).join('')}${demaisHtml}`;
+    };
+
+    renderCasa('camara', 'mesa-camara-lista');
+    renderCasa('senado', 'mesa-senado-lista');
+
+    const kpiGrid = document.getElementById('comissoes-kpis-grid');
+    if (kpiGrid) {
+      const r = DATA.resumo || {};
+      const kpis = [
+        { val: fmtNum(r.total_comissoes), lbl: `Comissões Permanentes (${fmtNum(r.total_comissoes_camara)} Câmara · ${fmtNum(r.total_comissoes_senado)} Senado)` },
+        { val: fmtNum(r.total_sessoes_comissoes_2026), lbl: 'Reuniões e audiências em comissões (2026)' },
+        { val: fmtNum(r.total_votacoes_comissoes_2026), lbl: 'Votações e deliberações em comissões (2026)' },
+        { val: fmtNum(r.total_liderancas_mesa), lbl: 'Cargos oficiais nas Mesas Diretoras' },
+      ];
+      kpiGrid.innerHTML = kpis
+        .map((k) => `<div class="balanco-kpi"><strong>${esc(k.val)}</strong><span>${esc(k.lbl)}</span></div>`)
+        .join('');
+    }
+  }
+
+  function renderComissoes() {
+    const casa = document.getElementById('filtro-com-casa')?.value || '';
+    const tema = document.getElementById('filtro-com-tema')?.value || '';
+    const q = norm(document.getElementById('filtro-com-busca')?.value || '');
+    const cont = document.getElementById('lista-comissoes');
+    if (!cont) return;
+
+    const todas = DATA.comissoes || [];
+    const filtradas = todas.filter((c) => {
+      if (casa && c.casa !== casa) return false;
+      if (tema && c.tema_macro !== tema) return false;
+      if (q) {
+        const hayBase = norm(`${c.sigla} ${c.nome} ${c.para_que_serve} ${c.presidente_nome || ''} ${c.vice_presidente_nome || ''} ${c.tema_macro || ''}`);
+        const hayMem = (c.membros || []).some((m) => norm(`${m.nome} ${m.partido} ${m.uf}`).includes(q));
+        const hayAtiv = (c.atividades_2026 || []).some((a) => norm(`${a.titulo} ${a.proposicao_ident || ''} ${a.descricao}`).includes(q));
+        if (!hayBase.includes(q) && !hayMem && !hayAtiv) return false;
+      }
+      return true;
+    });
+
+    setText('resumo-filtro-com', `Exibindo ${fmtNum(filtradas.length)} de ${fmtNum(todas.length)} comissões permanentes oficiais.`);
+
+    if (filtradas.length === 0) {
+      cont.innerHTML = `<div class="empty-state">Nenhuma comissão encontrada com os filtros aplicados. <button type="button" class="btn btn-sm btn-primary btn-limpar-filtros-com" style="margin-left:8px">Limpar filtros</button></div>`;
+      cont.querySelector('.btn-limpar-filtros-com')?.addEventListener('click', () => {
+        const sc = document.getElementById('filtro-com-casa');
+        const st = document.getElementById('filtro-com-tema');
+        const sb = document.getElementById('filtro-com-busca');
+        if (sc) sc.value = '';
+        if (st) st.value = '';
+        if (sb) sb.value = '';
+        document.querySelectorAll('#comissoes-atalhos .tema-chip').forEach((b) => b.classList.toggle('active', !b.dataset.comAtalho));
+        renderComissoes();
+      });
+      return;
+    }
+
+    cont.innerHTML = filtradas
+      .map((c) => {
+        const vots = (c.atividades_2026 || []).filter((a) => a.tipo === 'votacao');
+        const reuns = (c.atividades_2026 || []).filter((a) => a.tipo !== 'votacao');
+        const mems = c.membros || [];
+        const seenTit = new Set();
+        const titulares = mems.filter((m) => {
+          if (norm(m.cargo).includes('suplente')) return false;
+          const k = norm(m.nome);
+          if (seenTit.has(k)) return false;
+          seenTit.add(k);
+          return true;
+        });
+        const seenSup = new Set();
+        const suplentes = mems.filter((m) => {
+          if (!norm(m.cargo).includes('suplente')) return false;
+          const k = norm(m.nome);
+          if (seenSup.has(k)) return false;
+          seenSup.add(k);
+          return true;
+        });
+
+        const presTxt = c.presidente_nome
+          ? `${esc(c.presidente_nome)} (${esc(c.presidente_partido || 'S/P')}${c.presidente_uf ? `-${esc(c.presidente_uf)}` : ''})`
+          : 'Não informado na API atual';
+        const viceTxt = c.vice_presidente_nome
+          ? `${esc(c.vice_presidente_nome)} (${esc(c.vice_presidente_partido || 'S/P')}${c.vice_presidente_uf ? `-${esc(c.vice_presidente_uf)}` : ''})`
+          : '—';
+
+        const ativHtml =
+          (c.atividades_2026 || []).length > 0
+            ? `
+              <details class="details-clean">
+                <summary>O que foi votado e debatido em 2026 (${fmtNum(vots.length)} votação(ões) listada(s) · ${fmtNum(reuns.length)} reunião(ões))</summary>
+                <div class="ativ-list">
+                  ${(c.atividades_2026 || [])
+                    .map(
+                      (a) => `
+                        <div class="ativ-item">
+                          <div class="ativ-item-top">
+                            <strong>${esc(a.data_dia)} · ${esc(a.proposicao_ident || a.titulo)}</strong>
+                            <span class="pill">${a.tipo === 'votacao' ? 'Votação' : a.tipo === 'audiencia_publica' ? 'Audiência Pública' : a.tipo === 'sabatina' ? 'Sabatina' : 'Reunião'} · ${esc(a.resultado || 'Registrada')}</span>
+                          </div>
+                          <p class="card-sub" style="margin:0;color:var(--ink-soft)">${esc(a.descricao)}</p>
+                          ${a.url_oficial ? `<div style="margin-top:5px"><a href="${esc(a.url_oficial)}" target="_blank" rel="noopener noreferrer">Abrir registro oficial ↗</a></div>` : ''}
+                        </div>
+                      `
+                    )
+                    .join('')}
+                </div>
+              </details>
+            `
+            : '<p class="card-sub">Nenhuma deliberação detalhada listada na API para esta comissão em 2026.</p>';
+
+        const subRoot = window.MBC_SUBTOPIC_ROOT || '';
+        const membrosHtml =
+          mems.length > 0
+            ? `
+              <details class="details-clean">
+                <summary>Ver membros atuais (${fmtNum(titulares.length)} titular(es) · ${fmtNum(suplentes.length)} suplente(s))</summary>
+                <div class="com-membros-chips">
+                  ${titulares
+                    .slice(0, 60)
+                    .map((m) => {
+                      const inner = `<span>${esc(m.nome)}</span><small>(${esc(m.partido)}${m.uf ? `-${esc(m.uf)}` : ''}${m.eh_lideranca ? ` · ${esc(m.cargo)}` : ''})</small>`;
+                      return m.url_perfil
+                        ? `<a class="membro-pill ${m.eh_lideranca ? 'lider' : ''}" href="${esc(m.url_perfil)}" target="_blank" rel="noopener noreferrer">${inner}</a>`
+                        : `<span class="membro-pill ${m.eh_lideranca ? 'lider' : ''}">${inner}</span>`;
+                    })
+                    .join('')}
+                </div>
+                ${
+                  suplentes.length > 0
+                    ? `<p class="card-sub" style="margin-top:8px"><strong>Suplentes (${suplentes.length}):</strong> ${suplentes
+                        .slice(0, 35)
+                        .map((m) => `${esc(m.nome)} (${esc(m.partido)}${m.uf ? `-${esc(m.uf)}` : ''})`)
+                        .join(', ')}${suplentes.length > 35 ? '…' : ''}</p>`
+                    : ''
+                }
+              </details>
+            `
+            : '';
+
+        return `
+          <article class="card">
+            <div class="card-head">
+              <div>
+                <h4 class="card-title">${esc(c.sigla)} — ${esc(c.nome)}</h4>
+                <div class="card-meta-line">
+                  <span><strong>${fmtNum(c.sessoes_2026)}</strong> reuniões/audiências em 2026</span>
+                  <span>·</span>
+                  <span><strong>${fmtNum(c.votacoes_2026)}</strong> votações em 2026</span>
+                  <span>·</span>
+                  <span><strong>${fmtNum(c.total_membros)}</strong> membros</span>
+                </div>
+              </div>
+              <div class="badge-row">
+                <span class="pill ${c.casa === 'camara' ? 'pill-camara' : 'pill-senado'}">${esc(fmtCasa(c.casa))}</span>
+                ${c.tema_macro ? `<span class="pill">${esc(c.tema_macro)}</span>` : ''}
+              </div>
+            </div>
+
+            <div class="com-lider-strip">
+              <span><strong>Presidência atual:</strong> ${presTxt}</span>
+              <span><strong>Vice-Presidência:</strong> ${viceTxt}</span>
+            </div>
+
+            <div class="ementa-box">
+              <strong>Para que serve:</strong> ${esc(c.para_que_serve)}<br/>
+              <span style="font-size:0.84rem;color:var(--muted)"><strong>Por que importa:</strong> ${esc(c.por_que_importa)}</span>
+            </div>
+
+            ${ativHtml}
+            ${membrosHtml}
+
+            <div class="badge-row" style="margin-top:10px">
+              ${c.presidente_nome ? `<a class="btn btn-sm btn-secondary" href="${subRoot}parlamentares/index.html?q=${encodeURIComponent(c.presidente_nome)}">Votos &amp; Emendas da Presidência →</a>` : ''}
+              ${c.url_oficial ? `<a class="btn btn-sm" href="${esc(c.url_oficial)}" target="_blank" rel="noopener noreferrer">Página oficial da comissão ↗</a>` : ''}
+            </div>
+            <div class="audit-meta audit-only">
+              ID: ${esc(c.comissao_id)} | Fonte: ${esc(c.fonte_sistema)} | Coletado UTC: ${esc(c.coletado_em)} | SHA-256: ${esc(c.raw_sha256)}
             </div>
           </article>
         `;
@@ -824,6 +1057,24 @@
     document.getElementById('filtro-pauta-casa')?.addEventListener('change', renderPauta);
     document.getElementById('filtro-pauta-busca')?.addEventListener('input', renderPauta);
 
+    document.getElementById('filtro-com-casa')?.addEventListener('change', renderComissoes);
+    document.getElementById('filtro-com-tema')?.addEventListener('change', renderComissoes);
+    document.getElementById('filtro-com-busca')?.addEventListener('input', renderComissoes);
+    document.querySelectorAll('#comissoes-atalhos .tema-chip').forEach((chip) => {
+      chip.addEventListener('click', () => {
+        const sigla = chip.dataset.comAtalho || '';
+        const casaChip = chip.dataset.comCasa || '';
+        const selCasa = document.getElementById('filtro-com-casa');
+        const selTema = document.getElementById('filtro-com-tema');
+        const inpBusca = document.getElementById('filtro-com-busca');
+        if (selCasa) selCasa.value = casaChip;
+        if (selTema) selTema.value = '';
+        if (inpBusca) inpBusca.value = sigla;
+        document.querySelectorAll('#comissoes-atalhos .tema-chip').forEach((b) => b.classList.toggle('active', b === chip));
+        renderComissoes();
+      });
+    });
+
     for (const id of ['filtro-parl-casa', 'filtro-parl-uf', 'filtro-parl-partido']) {
       document.getElementById(id)?.addEventListener('change', renderParlamentares);
     }
@@ -855,6 +1106,13 @@
           if (inpParl) inpParl.value = q;
           renderParlamentares();
           ativarAba('tab-parlamentares');
+          return;
+        }
+        if (alvoTab === 'tab-comissoes') {
+          const inpCom = document.getElementById('filtro-com-busca');
+          if (inpCom) inpCom.value = q;
+          renderComissoes();
+          ativarAba('tab-comissoes');
           return;
         }
         if (alvoTab === 'tab-pauta') {
@@ -907,6 +1165,8 @@
   renderGuiaTiposETemas();
   bindEventos();
   renderVotacoes();
+  renderMesaDiretora();
+  renderComissoes();
   renderPauta();
   renderParlamentares();
   renderLacunasEAuditoria();

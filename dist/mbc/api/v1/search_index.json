@@ -1,6 +1,6 @@
 {
-  "gerado_em_utc": "2026-12-27T04:34:58.165Z",
-  "total_itens": 1938,
+  "gerado_em_utc": "2026-12-27T05:18:36.751Z",
+  "total_itens": 1939,
   "itens": [
     {
       "id": "eco:estudo_01",
@@ -17371,6 +17371,15 @@
       "subtitulo": "Consulte todas as votações nominais e simbólicas auditadas da Câmara e do Senado: filtre por tema, casa, UF, partido, veja o placar oficial e o voto individual de cada parlamentar.",
       "url": "congresso/votacoes/index.html",
       "keywords": "congresso congresso votacoes placar & votacoes placar votacoes nominais simbolicas camara senado como votou pl pec mpv"
+    },
+    {
+      "id": "mpa:congresso:comissoes",
+      "tipo": "subtopico",
+      "pilar": "congresso",
+      "titulo": "Congresso · Comissões & Lideranças",
+      "subtitulo": "Descubra quem preside a Câmara, o Senado e cada comissão permanente hoje, para que serve cada comissão, seus membros e o que elas votaram em 2026.",
+      "url": "congresso/comissoes/index.html",
+      "keywords": "congresso congresso comissoes comissoes & liderancas comissoes parlamentares liderancas mesa diretora presidente camara senado ccj cae cas membros 2026"
     },
     {
       "id": "mpa:congresso:pauta",

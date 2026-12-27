@@ -769,6 +769,95 @@ export function calcularAssinaturasIniciativaPopular({ esfera = 'federal', uf = 
   };
 }
 
+export function consultarComissoesELiderancas({ casa = null, sigla = null, termo = null, limite = 15 } = {}) {
+  const lim = Math.max(1, Math.min(Number(limite) || 15, 50));
+  const casaNorm = casa ? String(casa).trim().toLowerCase() : null;
+  const siglaNorm = sigla ? String(sigla).trim().toUpperCase() : null;
+  const qNorm = termo ? norm(termo) : null;
+
+  let liderancas = [];
+  let comissoes = [];
+
+  if (fs.existsSync(SQLITE_CONGRESSO_PATH)) {
+    const db = new DatabaseSync(SQLITE_CONGRESSO_PATH, { readOnly: true });
+    try {
+      liderancas = db
+        .prepare('SELECT * FROM liderancas_mesa ORDER BY casa ASC, ordem_cargo ASC, nome ASC')
+        .all()
+        .filter((l) => !casaNorm || l.casa === casaNorm);
+
+      const todasCom = db
+        .prepare('SELECT * FROM comissoes ORDER BY (votacoes_2026 + sessoes_2026) DESC, sigla ASC')
+        .all();
+
+      const getAtiv = db.prepare(
+        'SELECT data_dia, tipo_atividade, titulo, proposicao_ident, descricao, resultado, url_oficial FROM comissoes_atividades_2026 WHERE comissao_id = ? ORDER BY data_dia DESC LIMIT 8'
+      );
+
+      comissoes = todasCom
+        .filter((c) => {
+          if (casaNorm && c.casa !== casaNorm) return false;
+          if (siglaNorm && String(c.sigla || '').toUpperCase() !== siglaNorm) return false;
+          if (qNorm && !norm(`${c.sigla} ${c.nome} ${c.para_que_serve} ${c.presidente_nome || ''} ${c.tema_macro || ''}`).includes(qNorm)) {
+            return false;
+          }
+          return true;
+        })
+        .slice(0, lim)
+        .map((c) => ({
+          comissao_id: c.comissao_id,
+          casa: c.casa,
+          sigla: c.sigla,
+          nome: c.nome,
+          tema_macro: c.tema_macro,
+          para_que_serve: c.para_que_serve,
+          por_que_importa: c.por_que_importa,
+          presidente_atual: c.presidente_nome
+            ? { nome: c.presidente_nome, partido: c.presidente_partido, uf: c.presidente_uf }
+            : null,
+          vice_presidente_atual: c.vice_presidente_nome
+            ? { nome: c.vice_presidente_nome, partido: c.vice_presidente_partido, uf: c.vice_presidente_uf }
+            : null,
+          total_membros: c.total_membros,
+          sessoes_2026: c.sessoes_2026,
+          votacoes_2026: c.votacoes_2026,
+          atividades_recentes_2026: getAtiv.all(c.comissao_id),
+          url_oficial: c.url_oficial,
+          proveniencia: {
+            fonte_sistema: c.fonte_sistema,
+            fonte_url: c.fonte_url,
+            coletado_em: c.coletado_em,
+            raw_sha256: c.raw_sha256,
+          },
+        }));
+    } finally {
+      db.close();
+    }
+  }
+
+  return {
+    filtros_aplicados: { casa: casaNorm, sigla: siglaNorm, termo: termo || null },
+    liderancas_mesa: liderancas.map((l) => ({
+      casa: l.casa,
+      cargo: l.cargo,
+      nome: l.nome,
+      partido: l.partido,
+      uf: l.uf,
+      papel_cidadao: l.papel_cidadao,
+      url_perfil: l.url_perfil,
+      proveniencia: {
+        fonte_sistema: l.fonte_sistema,
+        fonte_url: l.fonte_url,
+        coletado_em: l.coletado_em,
+        raw_sha256: l.raw_sha256,
+      },
+    })),
+    total_comissoes_retornadas: comissoes.length,
+    comissoes,
+    aviso_metodologico: AVISO_NAO_ACUSACAO,
+  };
+}
+
 export function lerProtocoloTexto(tipo) {
   if (tipo === 'transparencia') {
     return fs.readFileSync(path.join(ROOT, 'transparencia', 'PROTOCOLO_TRANSPARENCIA.md'), 'utf8');

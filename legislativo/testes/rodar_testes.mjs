@@ -184,6 +184,9 @@ teste('Pipeline legislativo ponta a ponta (SQLite -> Cruzamento -> Lacunas/LAI -
   assert.ok(resDb.parlamentares >= 500, `Esperava ao menos 500 parlamentares reais, veio ${resDb.parlamentares}`);
   assert.ok(resDb.votacoes >= 10, `Esperava ao menos 10 votações reais, veio ${resDb.votacoes}`);
   assert.ok(resDb.votos_parlamentares >= 100, `Esperava ao menos 100 votos individuais, veio ${resDb.votos_parlamentares}`);
+  assert.ok(resDb.liderancas_mesa >= 10, `Esperava ao menos 10 lideranças de Mesa Diretora, veio ${resDb.liderancas_mesa}`);
+  assert.ok(resDb.comissoes >= 30, `Esperava ao menos 30 comissões permanentes, veio ${resDb.comissoes}`);
+  assert.ok(resDb.comissoes_membros >= 500, `Esperava ao menos 500 membros em comissões, veio ${resDb.comissoes_membros}`);
 
   const resCruz = executarCruzamentosLegislativos({ caminhoDb: dbPath });
   assert.equal(resCruz.db_emendas_disponivel, true);

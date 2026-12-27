@@ -137,6 +137,7 @@ export function auditarPortalUxUi() {
     'emendas/uf/sp/index.html',
     'congresso/index.html',
     'congresso/votacoes/index.html',
+    'congresso/comissoes/index.html',
     'congresso/votacoes/msc-112-2026/index.html',
     'meio_ambiente/escala-real/index.html',
     'meio_ambiente/mitos/agua-banho/index.html',

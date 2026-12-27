@@ -317,6 +317,60 @@ export function gerarDadosCongresso({
 
   const auditoriaBuscas = db.prepare('SELECT * FROM auditoria_buscas ORDER BY verificado_em DESC, id ASC').all();
 
+  const liderancasMesa = db.prepare(`
+    SELECT * FROM liderancas_mesa
+    ORDER BY casa ASC, ordem_cargo ASC, nome ASC
+  `).all();
+
+  const comMembrosPorId = new Map();
+  for (const m of db.prepare(`
+    SELECT * FROM comissoes_membros
+    ORDER BY eh_lideranca DESC,
+      CASE WHEN lower(cargo_comissao) LIKE '%presidente%' THEN 1
+           WHEN lower(cargo_comissao) LIKE '%vice%' THEN 2
+           WHEN lower(cargo_comissao) LIKE '%titular%' THEN 3
+           ELSE 4 END,
+      nome ASC
+  `).all()) {
+    if (!comMembrosPorId.has(m.comissao_id)) comMembrosPorId.set(m.comissao_id, []);
+    comMembrosPorId.get(m.comissao_id).push({
+      pid: m.parlamentar_id,
+      nome: m.nome,
+      partido: m.partido || 'S/P',
+      uf: m.uf || '',
+      cargo: m.cargo_comissao,
+      eh_lideranca: Boolean(m.eh_lideranca),
+      url_perfil: m.url_perfil,
+    });
+  }
+
+  const comAtivPorId = new Map();
+  for (const a of db.prepare(`
+    SELECT * FROM comissoes_atividades_2026
+    ORDER BY data_dia DESC, tipo_atividade ASC
+  `).all()) {
+    if (!comAtivPorId.has(a.comissao_id)) comAtivPorId.set(a.comissao_id, []);
+    comAtivPorId.get(a.comissao_id).push({
+      id: a.id,
+      data_dia: a.data_dia,
+      tipo: a.tipo_atividade,
+      titulo: a.titulo,
+      proposicao_ident: a.proposicao_ident,
+      descricao: a.descricao,
+      resultado: a.resultado,
+      url_oficial: a.url_oficial,
+    });
+  }
+
+  const comissoes = db.prepare(`
+    SELECT * FROM comissoes
+    ORDER BY (votacoes_2026 + sessoes_2026) DESC, sigla ASC
+  `).all().map((c) => ({
+    ...c,
+    membros: comMembrosPorId.get(c.comissao_id) || [],
+    atividades_2026: comAtivPorId.get(c.comissao_id) || [],
+  }));
+
   const datasVot = votacoes.map((v) => v.data_dia).filter(Boolean).sort();
   const balancoPath = path.resolve('legislativo/dados/processed/balanco_anual_2026.json');
   let balanco2026 = null;
@@ -385,6 +439,12 @@ export function gerarDadosCongresso({
     total_vinculados_emendas: parlamentares.filter((p) => Boolean(p.emendas_parlamentar_id)).length,
     total_com_emendas_ativas: parlamentares.filter((p) => Number(p.qtd_emendas || 0) > 0).length,
     total_temas_ativos: resumoTemas.length,
+    total_liderancas_mesa: liderancasMesa.length,
+    total_comissoes: comissoes.length,
+    total_comissoes_camara: comissoes.filter((c) => c.casa === 'camara').length,
+    total_comissoes_senado: comissoes.filter((c) => c.casa === 'senado').length,
+    total_sessoes_comissoes_2026: comissoes.reduce((acc, c) => acc + Number(c.sessoes_2026 || 0), 0),
+    total_votacoes_comissoes_2026: comissoes.reduce((acc, c) => acc + Number(c.votacoes_2026 || 0), 0),
     periodo_inicio: datasVot[0] || null,
     periodo_fim: datasVot[datasVot.length - 1] || null,
   };
@@ -398,6 +458,8 @@ export function gerarDadosCongresso({
     },
     resumo,
     balanco_2026: balanco2026,
+    liderancas_mesa: liderancasMesa,
+    comissoes,
     catalogo_tipos: tiposGuia,
     catalogo_temas: CATALOGO_TEMAS_CIDADAOS.map(({ id, label, cor, bg }) => ({ id, label, cor, bg })),
     resumo_temas: resumoTemas,

@@ -216,6 +216,16 @@ export const SUBTOPICOS_MPA_CONFIG = {
         keywords: 'placar votacoes nominais simbolicas camara senado como votou pl pec mpv',
       },
       {
+        slug: 'comissoes',
+        tabId: 'tab-comissoes',
+        label: 'Comissões & Lideranças',
+        badgeHtml: ' <span class="tab-pill-new">Novo</span>',
+        title: 'Comissões Parlamentares & Lideranças do Congresso Nacional (2026)',
+        h1: 'Comissões & Lideranças: quem preside e o que foi votado em 2026',
+        description: 'Descubra quem preside a Câmara, o Senado e cada comissão permanente hoje, para que serve cada comissão, seus membros e o que elas votaram em 2026.',
+        keywords: 'comissoes parlamentares liderancas mesa diretora presidente camara senado ccj cae cas membros 2026',
+      },
+      {
         slug: 'pauta',
         tabId: 'tab-pauta',
         label: 'Pauta do Plenário',

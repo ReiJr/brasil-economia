@@ -181,6 +181,12 @@
     <priority>0.88</priority>
   </url>
   <url>
+    <loc>https://brasilconhece.com.br/congresso/comissoes/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
     <loc>https://brasilconhece.com.br/congresso/pauta/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>

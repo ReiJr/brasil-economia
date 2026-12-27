@@ -620,7 +620,7 @@ export function gerarPacoteSeoGeo({ distDir, contrato, geradoEm, ssg = null, mpa
     `- [Catálogo API v1 (JSON)](${SITE_BASE}/api/v1/catalog.json)`,
     `- [Resumo KPIs (JSON)](${SITE_BASE}/api/v1/resumo.json)`,
     `- [OpenAPI 3.1 (ChatGPT Actions / SDKs)](${SITE_BASE}/api/v1/openapi.json)`,
-    `- **MCP Server Somente-Leitura (Streamable HTTP, 12 tools determinísticas):** \`${API_BASE}/mcp\``,
+    `- **MCP Server Somente-Leitura (Streamable HTTP, 15 tools determinísticas):** \`${API_BASE}/mcp\``,
     '',
     '## Canais Oficiais & Licença',
     '- Instagram: https://www.instagram.com/brasilconhece/',

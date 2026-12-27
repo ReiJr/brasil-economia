@@ -26,6 +26,7 @@ import {
   consultarVotacoesRecentes,
   consultarComoVotouParlamentar,
   consultarPerfilParlamentarCompleto,
+  consultarComissoesELiderancas,
   consultarBoletins,
   consultarArtigos,
   consultarSugsSenado,
@@ -246,6 +247,21 @@ const TOOLS = [
     },
   },
   {
+    name: 'mbc_consultar_comissoes_liderancas',
+    description:
+      'Retorna a composição atual das Mesas Diretoras da Câmara e do Senado (Presidentes, Vices e Secretários) e as Comissões Permanentes (presidência atual, para que serve, membros e o que foi votado em 2026).',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        casa: { type: 'string', enum: ['camara', 'senado'], description: 'Filtro opcional por Casa' },
+        sigla: { type: 'string', description: 'Sigla da comissão (ex.: CCJC, CFT, CAE, CCJ, CAS)' },
+        termo: { type: 'string', description: 'Busca livre por tema, nome da comissão ou presidente' },
+        limite: { type: 'integer', minimum: 1, maximum: 50, default: 15 },
+      },
+      additionalProperties: false,
+    },
+  },
+  {
     name: 'mbc_consultar_boletins',
     description:
       'Retorna boletins editoriais auditáveis (Agente Escritor) que conectam Congresso Nacional, Economia Brasileira e Emendas Parlamentares com simetria econômica e hashes SHA-256.',
@@ -358,6 +374,8 @@ function executarTool(name, args = {}) {
       return consultarComoVotouParlamentar(args);
     case 'mbc_perfil_parlamentar_completo':
       return consultarPerfilParlamentarCompleto(args);
+    case 'mbc_consultar_comissoes_liderancas':
+      return consultarComissoesELiderancas(args);
     case 'mbc_consultar_boletins':
       return consultarBoletins(args);
     case 'mbc_consultar_artigos':

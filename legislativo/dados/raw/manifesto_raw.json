@@ -731,7 +731,7 @@
     "arquivo": "snapshots_banco/snapshot_congresso_atual.json",
     "fonte_sistema": "CONGRESSO_COLETA_UNIFICADA",
     "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/",
-    "coletado_em": "2026-12-27T00:36:31.595Z",
+    "coletado_em": "2026-12-27T05:16:58.594Z",
     "raw_sha256": "258b63fe668ef97c133bd4272300bc35cb8dde9db94fb37909ddf779a24ff0ab",
     "bytes": 8158194
   },
@@ -3590,5 +3590,453 @@
     "coletado_em": "2026-12-23T11:30:46.763Z",
     "raw_sha256": "f26b4e3491dcd7e641f398175e7fd899350b853f5ff2db97e61ea925004a6085",
     "bytes": 7846
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/mesa_diretora_camara.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/orgaos/4/membros?dataInicio=2025-02-01&dataFim=2026-12-27&itens=100",
+    "coletado_em": "2026-12-27T04:59:30.218Z",
+    "raw_sha256": "611189101ee60c011f5ec65f91aa6560c63fedd6875074f726941acd03f29dec",
+    "bytes": 18546
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/senado/mesa_diretora_senado.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/composicao/mesaSF",
+    "coletado_em": "2026-12-27T04:59:31.599Z",
+    "raw_sha256": "67d92791f5f7e18fffd040f4e5c59964320a25feeeea8aa5b5520bada9921d5c",
+    "bytes": 4414
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/senado/mesa_diretora_senado_alt.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/composicao/comissao/MESA.json",
+    "coletado_em": "2026-12-27T04:54:46.406Z",
+    "raw_sha256": "ab5a67c03adbfbe79efd8fe8756af67d082f6b83b563fced1ccb3b80ddcc8116",
+    "bytes": 39
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/comissoes_permanentes_camara.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/orgaos?codTipoOrgao=2&itens=100&ordem=ASC&ordenarPor=sigla",
+    "coletado_em": "2026-12-27T04:59:31.676Z",
+    "raw_sha256": "7753c8c6dc6ef633c2e8b0352222b8f90a07bba069900b78dcfa216070390ec4",
+    "bytes": 13074
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/comissoes/comissao_CAPADR_2001.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://www.camara.leg.br/orgaos/2001",
+    "coletado_em": "2026-12-27T04:59:32.900Z",
+    "raw_sha256": "9502a5696053daf634d03182428ef15f28a25709ab36de81564c7538b53ffdb2",
+    "bytes": 20063
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/comissoes/comissao_CCJC_2003.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://www.camara.leg.br/orgaos/2003",
+    "coletado_em": "2026-12-27T04:59:33.224Z",
+    "raw_sha256": "c75cda41f948210ea5b00034b15d065347b012414f9e191bbbfdd4c544250958",
+    "bytes": 70245
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/comissoes/comissao_CCOM_539385.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://www.camara.leg.br/orgaos/539385",
+    "coletado_em": "2026-12-27T04:59:34.025Z",
+    "raw_sha256": "d4369e1de937b70b38de6e3ec35676414a5a7ed123b33a193676562d49dec1dc",
+    "bytes": 32418
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/comissoes/comissao_CASP_539388.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://www.camara.leg.br/orgaos/539388",
+    "coletado_em": "2026-12-27T04:59:33.863Z",
+    "raw_sha256": "3c640c07f059f92a46bc959fd7e5f53dedabbcf01307e17bc7022f545c97d2f8",
+    "bytes": 31884
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/comissoes/comissao_CCTI_2002.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://www.camara.leg.br/orgaos/2002",
+    "coletado_em": "2026-12-27T04:59:33.493Z",
+    "raw_sha256": "b361b733d98290773cd3acb4f4abfd98892ae36b75b1da42ab7a23cd5061a2d0",
+    "bytes": 36964
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/comissoes/comissao_CDHMIR_2007.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://www.camara.leg.br/orgaos/2007",
+    "coletado_em": "2026-12-27T04:59:36.543Z",
+    "raw_sha256": "7d42abbe3ca4ac72ec758c9479d73d14e6212b67c81b4d68b5f5254dfc70af79",
+    "bytes": 37076
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/comissoes/comissao_CCULT_536996.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://www.camara.leg.br/orgaos/536996",
+    "coletado_em": "2026-12-27T04:59:35.356Z",
+    "raw_sha256": "e16044c5aa4ad3b14eb3b7044209de63d3447b203da8a369cd88eb0e0c4137f7",
+    "bytes": 36083
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/comissoes/comissao_CDE_2008.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://www.camara.leg.br/orgaos/2008",
+    "coletado_em": "2026-12-27T04:59:36.165Z",
+    "raw_sha256": "636fd036d8bbb4c31f8e36e7147452403c82cfbe4c943c4632dad24777660ec6",
+    "bytes": 32347
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/comissoes/comissao_CDU_2006.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://www.camara.leg.br/orgaos/2006",
+    "coletado_em": "2026-12-27T04:59:36.151Z",
+    "raw_sha256": "791e83543f0c89e8fdc8e4bbc776e665625e5073b9ca0fbcfe590fade2ea5b81",
+    "bytes": 32449
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/comissoes/comissao_CDC_2004.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://www.camara.leg.br/orgaos/2004",
+    "coletado_em": "2026-12-27T04:59:36.289Z",
+    "raw_sha256": "172ac690d5c16c128462b1c0061ad89483c21dbaf4205fe9c1c15c7939e62030",
+    "bytes": 35189
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/comissoes/comissao_CFFC_2011.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://www.camara.leg.br/orgaos/2011",
+    "coletado_em": "2026-12-27T04:59:38.699Z",
+    "raw_sha256": "a672f3ffc1ee27547c7b55a49a2e19edab9392e687b130d5398eec6e34c8a7d8",
+    "bytes": 37800
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/comissoes/comissao_CE_2009.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://www.camara.leg.br/orgaos/2009",
+    "coletado_em": "2026-12-27T04:59:38.246Z",
+    "raw_sha256": "b0f572c41e373f72142bb2fa84804eb94b0ff890589973af052a194fc966cf84",
+    "bytes": 26294
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/comissoes/comissao_CFT_2010.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://www.camara.leg.br/orgaos/2010",
+    "coletado_em": "2026-12-27T04:59:38.199Z",
+    "raw_sha256": "3703010a20f3c16b46b3107cb9029e0b19ae94f385479d70755aa46bf1708449",
+    "bytes": 26673
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/comissoes/comissao_CICS_539386.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://www.camara.leg.br/orgaos/539386",
+    "coletado_em": "2026-12-27T04:59:38.022Z",
+    "raw_sha256": "70d07b79ce29ccb103e3f6d2a0cdad8a37a1deef42b5ef360fc5209a03b4c00a",
+    "bytes": 34265
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/comissoes/comissao_CESPO_537236.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://www.camara.leg.br/orgaos/537236",
+    "coletado_em": "2026-12-27T04:59:39.085Z",
+    "raw_sha256": "499b9f3c9f802c16df73135020cea3a5ac6d8a07623811db0dfc4bc98d2865d2",
+    "bytes": 40665
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/comissoes/comissao_CIDOSO_537871.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://www.camara.leg.br/orgaos/537871",
+    "coletado_em": "2026-12-27T04:59:41.094Z",
+    "raw_sha256": "b46b1abf8f8234b772b0fa8615ca006a3ef63a6b976a8e7413479b8c87cf18ad",
+    "bytes": 32925
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/comissoes/comissao_CLP_5438.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://www.camara.leg.br/orgaos/5438",
+    "coletado_em": "2026-12-27T04:59:40.799Z",
+    "raw_sha256": "c8261e3dfb06ae0bf296521da57867f421705e6e2a1c27bc76a592cb02306902",
+    "bytes": 29712
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/comissoes/comissao_CMADS_6174.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://www.camara.leg.br/orgaos/6174",
+    "coletado_em": "2026-12-27T04:59:40.643Z",
+    "raw_sha256": "510c943846e21f9f5ebbb337776e6adcff07fd08a8e3c3377bdeafe7aef6d8fe",
+    "bytes": 37335
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/comissoes/comissao_CME_2012.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://www.camara.leg.br/orgaos/2012",
+    "coletado_em": "2026-12-27T04:59:41.978Z",
+    "raw_sha256": "2c6dbf266031f2fbb67c50ca8da66db4ca289465ba78eb146f2c678d489e31ea",
+    "bytes": 24212
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/comissoes/comissao_CINDRE_2017.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://www.camara.leg.br/orgaos/2017",
+    "coletado_em": "2026-12-27T04:59:42.380Z",
+    "raw_sha256": "03a024c67e3aa133089a76db15a84fa779c7d1e61bed486bfea7e988fac4c4fb",
+    "bytes": 36406
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/comissoes/comissao_CPOVOS_539384.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://www.camara.leg.br/orgaos/539384",
+    "coletado_em": "2026-12-27T04:59:44.445Z",
+    "raw_sha256": "2d22babca01b5272792ffaedccd0ac886e1a9825481b5107d1bffd14684c6096",
+    "bytes": 30118
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/comissoes/comissao_CMULHER_537870.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://www.camara.leg.br/orgaos/537870",
+    "coletado_em": "2026-12-27T04:59:44.330Z",
+    "raw_sha256": "2e8cfbfe604e1f129163fa1f5508c3c7018e5308d2fc5671952d4686becf0f6a",
+    "bytes": 31549
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/comissoes/comissao_CPD_537480.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://www.camara.leg.br/orgaos/537480",
+    "coletado_em": "2026-12-27T04:59:46.344Z",
+    "raw_sha256": "4cd7f64d3e3832d6fd9dbb91218a02d802e08ab6a32e6dc5d4ac6bfee4aaddcd",
+    "bytes": 35056
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/comissoes/comissao_CPASF_539387.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://www.camara.leg.br/orgaos/539387",
+    "coletado_em": "2026-12-27T04:59:44.648Z",
+    "raw_sha256": "d8d8e01544e7872ef888719c850f243e8bcf6bcbc1236ee531d8b9f94c4c67ab",
+    "bytes": 33804
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/comissoes/comissao_CREDN_2018.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://www.camara.leg.br/orgaos/2018",
+    "coletado_em": "2026-12-27T04:59:44.505Z",
+    "raw_sha256": "2ba7411a428474625e8042331740a1df3848624e9903183c9015e2b8788af1b9",
+    "bytes": 31631
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/comissoes/comissao_CSAUDE_2014.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://www.camara.leg.br/orgaos/2014",
+    "coletado_em": "2026-12-27T04:59:48.407Z",
+    "raw_sha256": "2c5a4b49213e1354d02d69fa23ad730a24d4822dc0553d6ebaa9cbb4b586d910",
+    "bytes": 71375
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/comissoes/comissao_CTUR_6066.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://www.camara.leg.br/orgaos/6066",
+    "coletado_em": "2026-12-27T04:59:48.264Z",
+    "raw_sha256": "7a7e8e2fce7128451bc5786eeca3ed4b200a9a73bbe274ac0dc9b5c12085d3d2",
+    "bytes": 39591
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/comissoes/comissao_CVT_2016.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://www.camara.leg.br/orgaos/2016",
+    "coletado_em": "2026-12-27T04:59:51.474Z",
+    "raw_sha256": "da6cbb8a2bab2bc048189d6a0fa9ab3bf140c532f7bb5746f26319d936ef323a",
+    "bytes": 33274
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/comissoes/comissao_CTRAB_2015.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://www.camara.leg.br/orgaos/2015",
+    "coletado_em": "2026-12-27T04:59:48.602Z",
+    "raw_sha256": "753cd8fb1d4a5ff96c6cfee9e93d2c1c8151cbf9115bbb941470c3d5b3253afd",
+    "bytes": 40543
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/camara/comissoes/comissao_CSPCCO_5503.json",
+    "fonte_sistema": "CAMARA_DADOS_ABERTOS",
+    "fonte_url": "https://www.camara.leg.br/orgaos/5503",
+    "coletado_em": "2026-12-27T04:59:48.396Z",
+    "raw_sha256": "0732839f236a77ad0cdda0de70b31c8ca48ad46ae655c96e41495a491fe4eff9",
+    "bytes": 32606
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/senado/comissoes_permanentes_senado.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/comissao/lista/permanente",
+    "coletado_em": "2026-12-27T04:59:51.791Z",
+    "raw_sha256": "f63440e4ad2eeb55b98a17eaeb74d5db3d7aba825b9b2a9e7ed4880a6a0c2465",
+    "bytes": 11861
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/senado/agenda_comissoes/agenda_20260101_20260331.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/comissao/agenda/20260101/20260331",
+    "coletado_em": "2026-12-27T04:59:51.843Z",
+    "raw_sha256": "ea74aad6a0b075a05dab90d995b1032666a69c18385a1444c7088671bf663ed0",
+    "bytes": 293
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/senado/agenda_comissoes/agenda_20260401_20260630.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/comissao/agenda/20260401/20260630",
+    "coletado_em": "2026-12-27T04:59:52.555Z",
+    "raw_sha256": "c9a76b40c2a7d853d39cdeebb7bc1f40bca3e4a39cc8385ddaac937c4f6f7a6b",
+    "bytes": 5749129
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/senado/agenda_comissoes/agenda_20260701_20260930.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/comissao/agenda/20260701/20260930",
+    "coletado_em": "2026-12-27T04:59:53.253Z",
+    "raw_sha256": "6718e69eabb9af78715fb02f7829524e072a661d8c28df531d083281104e4efe",
+    "bytes": 5424289
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/senado/agenda_comissoes/agenda_20261001_20261227.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/comissao/agenda/20261001/20261227",
+    "coletado_em": "2026-12-27T04:59:53.558Z",
+    "raw_sha256": "908b42bc2d74e7b7f50681c9145a4c4cc22e42f6a4852bd51a3964c0d00c7915",
+    "bytes": 1930778
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/senado/comissoes/comissao_CCJ_34.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/comissao/34",
+    "coletado_em": "2026-12-27T04:59:54.425Z",
+    "raw_sha256": "fed6a8cc4ad9eed6dde6142ea2bd0ea0bcf9982e30632195dccd914d68044e76",
+    "bytes": 182249
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/senado/comissoes/comissao_CE_47.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/comissao/47",
+    "coletado_em": "2026-12-27T04:59:56.217Z",
+    "raw_sha256": "d77cf17c4d95fb81942ecac128dbb3ff786b9e6873a594faf7499d7ac6f4d084",
+    "bytes": 130598
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/senado/comissoes/comissao_CAS_40.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/comissao/40",
+    "coletado_em": "2026-12-27T04:59:56.538Z",
+    "raw_sha256": "3a8150019ca0c7a531c988dcddd64c528d4b6112fdccd4165198129a4a104a49",
+    "bytes": 156007
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/senado/comissoes/comissao_CAE_38.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/comissao/38",
+    "coletado_em": "2026-12-27T04:59:59.524Z",
+    "raw_sha256": "e57e0e9341cfeb1dac5baf430e306e28a7333f26ad54d818ffcfd2818602676a",
+    "bytes": 131825
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/senado/comissoes/comissao_CTFC_1956.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/comissao/1956",
+    "coletado_em": "2026-12-27T05:00:00.412Z",
+    "raw_sha256": "7312256ff88202199cd041acd65165be3ca2ba9d54dccc56edab0a8da549dd05",
+    "bytes": 59130
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/senado/comissoes/comissao_CRE_54.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/comissao/54",
+    "coletado_em": "2026-12-27T05:00:00.509Z",
+    "raw_sha256": "fdf38359f1d643f7e29eaba386172a670e38036e7ae404fd30532f8fd76f51c6",
+    "bytes": 50694
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/senado/comissoes/comissao_CI_59.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/comissao/59",
+    "coletado_em": "2026-12-27T05:00:00.543Z",
+    "raw_sha256": "c58c455295b299119647f1f0bc7c135ed28074a2f52e54753f64907c314580b4",
+    "bytes": 80824
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/senado/comissoes/comissao_CDH_834.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/comissao/834",
+    "coletado_em": "2026-12-27T05:00:00.828Z",
+    "raw_sha256": "5748849934739a0c0dab2578f9926479b5810760570eb777bb2bb2897f573c19",
+    "bytes": 80506
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/senado/comissoes/comissao_CDD_2617.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/comissao/2617",
+    "coletado_em": "2026-12-27T05:00:01.335Z",
+    "raw_sha256": "20aff42a54afe6d5d22b1d2125ebfcea04266e61085fb661ad7f5515b6789b79",
+    "bytes": 21086
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/senado/comissoes/comissao_CDR_1306.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/comissao/1306",
+    "coletado_em": "2026-12-27T05:00:01.676Z",
+    "raw_sha256": "a049b274c1a70a16ea4d295ead2f48e1b44e81c130c7e3adfd2e73f36db70cae",
+    "bytes": 61950
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/senado/comissoes/comissao_CRA_1307.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/comissao/1307",
+    "coletado_em": "2026-12-27T05:00:02.069Z",
+    "raw_sha256": "deaeafc26d43e0fb3b574f0630256c903e00274b53733613c9ce4df3f149774b",
+    "bytes": 64453
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/senado/comissoes/comissao_CCT_1363.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/comissao/1363",
+    "coletado_em": "2026-12-27T05:00:03.239Z",
+    "raw_sha256": "2b8d5cfbda46e85c766be70a1f6c6eb7372e86c36becb35dad7e2d76e561afcf",
+    "bytes": 114350
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/senado/comissoes/comissao_CEsp_2615.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/comissao/2615",
+    "coletado_em": "2026-12-27T05:00:03.829Z",
+    "raw_sha256": "9b81e48f58d84bce37791196a9a82669380bee96c73c2003a59187de1ddf46e2",
+    "bytes": 30083
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/senado/comissoes/comissao_CCDD_2614.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/comissao/2614",
+    "coletado_em": "2026-12-27T05:00:04.091Z",
+    "raw_sha256": "8bb2ab6195a9e8b63c9d2169872812561c77d6cd3036e7b63bdfb85ca6e79b5a",
+    "bytes": 32848
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/senado/comissoes/comissao_CSP_2429.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/comissao/2429",
+    "coletado_em": "2026-12-27T05:00:04.099Z",
+    "raw_sha256": "77e6dfbe39f738d4d507dd4e96c4c3572dceaf292c85380546c84831e2d37051",
+    "bytes": 59296
+  },
+  {
+    "arquivo": "coleta_comissoes_2026/senado/comissoes/comissao_CMA_50.json",
+    "fonte_sistema": "SENADO_DADOS_ABERTOS",
+    "fonte_url": "https://legis.senado.leg.br/dadosabertos/comissao/50",
+    "coletado_em": "2026-12-27T05:00:04.446Z",
+    "raw_sha256": "1fbb6c5bb1095ddc415023ea5c262a62fe3114eec54c7d0580998dc220514432",
+    "bytes": 73748
+  },
+  {
+    "arquivo": "snapshots_banco/snapshot_comissoes_liderancas_2026.json",
+    "fonte_sistema": "CONGRESSO_COLETA_UNIFICADA",
+    "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/",
+    "coletado_em": "2026-12-27T05:16:58.369Z",
+    "raw_sha256": "a28eefde2b288bbcce2c2ead65e1e898a08ed8789b13031d819181c41cca1f4f",
+    "bytes": 1828145
   }
 ]

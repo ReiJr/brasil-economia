@@ -78,6 +78,7 @@
     <div class="container tabs-inner">
       <a class="tab-btn" href="../index.html" data-tab="tab-balanco">Balanço 2026</a>
       <a class="tab-btn" href="../votacoes/index.html" data-tab="tab-votacoes">Placar &amp; Votações</a>
+      <a class="tab-btn" href="../comissoes/index.html" data-tab="tab-comissoes">Comissões &amp; Lideranças <span class="tab-pill-new">Novo</span></a>
       <a class="tab-btn" href="../pauta/index.html" data-tab="tab-pauta">Pauta do Plenário</a>
       <a class="tab-btn" href="../parlamentares/index.html" data-tab="tab-parlamentares">Parlamentares (Votos × Emendas)</a>
       <a class="tab-btn active" href="../lai/index.html" data-tab="tab-lai" aria-current="page">Transparência &amp; Minutas LAI</a>
@@ -181,6 +182,89 @@
         </div>
         <p class="card-sub" id="resumo-filtro-vot" style="margin-bottom:12px"></p>
         <div id="lista-votacoes" class="cards-stack"></div>
+      </section>
+
+      <!-- ABA 1B: COMISSÕES PARLAMENTARES & LIDERANÇAS -->
+      <section id="tab-comissoes" class="tab-panel">
+        <div class="balanco-hero">
+          <span class="pill pill-camara">Por Dentro do Congresso · Poder Real nas Comissões &amp; Mesas Diretoras</span>
+          <h2>Quem preside o Congresso e o que as Comissões decidiram em 2026</h2>
+          <p class="card-sub">
+            Muito do que vira lei no Brasil acontece <strong>antes</strong> (ou até <strong>sem passar</strong>) pelo Plenário. Aqui você vê quem comanda a Câmara, o Senado e cada comissão permanente hoje, para que cada uma serve e o que elas votaram em 2026.
+          </p>
+          <div class="balanco-kpis" id="comissoes-kpis-grid"></div>
+        </div>
+
+        <div class="bastidores-grid">
+          <div class="bastidor-card">
+            <strong>1. Quem define a pauta (Mesa Diretora)</strong>
+            <p>Os Presidentes da Câmara e do Senado decidem o que entra em votação no Plenário e o que fica parado na gaveta. Os Vices assumem na ausência e os Secretários administram orçamento e contratos da Casa.</p>
+          </div>
+          <div class="bastidor-card">
+            <strong>2. Leis aprovadas sem ir ao Plenário</strong>
+            <p>Pelo <em>poder conclusivo</em> (Câmara) e <em>terminativo</em> (Senado), uma comissão permanente pode aprovar um Projeto de Lei direto para a outra Casa ou sanção presidencial, sem votação no Plenário — salvo recurso.</p>
+          </div>
+          <div class="bastidor-card">
+            <strong>3. Presidência de Comissão = Relatoria &amp; Sabatinas</strong>
+            <p>O Presidente de cada comissão escolhe quem será o relator dos projetos, define a pauta semanal e, no Senado, conduz sabatinas de ministros do STF, diretores do Banco Central e agências reguladoras.</p>
+          </div>
+        </div>
+
+        <div class="cards-grid-2" style="margin-bottom:22px">
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h3 class="card-title">Mesa Diretora — Câmara dos Deputados</h3>
+                <p class="card-sub">Presidente, Vice-Presidentes e Secretários atuais (fonte oficial API v2).</p>
+              </div>
+              <span class="pill pill-camara">Câmara</span>
+            </div>
+            <div id="mesa-camara-lista" class="mesa-list"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h3 class="card-title">Mesa Diretora — Senado Federal</h3>
+                <p class="card-sub">Presidente, Vice-Presidentes e Secretários atuais (fonte oficial Senado).</p>
+              </div>
+              <span class="pill pill-senado">Senado</span>
+            </div>
+            <div id="mesa-senado-lista" class="mesa-list"></div>
+          </div>
+        </div>
+
+        <div class="card-head" style="margin-bottom:10px">
+          <div>
+            <h3 class="card-title" style="font-family:var(--font-serif);font-size:1.3rem">Comissões Permanentes (Câmara &amp; Senado — Atuação em 2026)</h3>
+            <p class="card-sub">Veja quem preside cada comissão hoje, para que ela serve, seus membros e o que foi votado e debatido em 2026.</p>
+          </div>
+        </div>
+
+        <div class="tema-bar" id="comissoes-atalhos" role="group" aria-label="Atalhos rápidos para as principais comissões">
+          <button type="button" class="tema-chip active" data-com-atalho="">Todas as Comissões</button>
+          <button type="button" class="tema-chip" data-com-atalho="CCJC" data-com-casa="camara">CCJC · Constituição (Câmara)</button>
+          <button type="button" class="tema-chip" data-com-atalho="CFT" data-com-casa="camara">CFT · Finanças (Câmara)</button>
+          <button type="button" class="tema-chip" data-com-atalho="CCJ" data-com-casa="senado">CCJ · Constituição (Senado)</button>
+          <button type="button" class="tema-chip" data-com-atalho="CAE" data-com-casa="senado">CAE · Economia (Senado)</button>
+          <button type="button" class="tema-chip" data-com-atalho="CAS" data-com-casa="senado">CAS · Assuntos Sociais (Senado)</button>
+          <button type="button" class="tema-chip" data-com-atalho="CDH" data-com-casa="senado">CDH · SUGs Populares (Senado)</button>
+          <button type="button" class="tema-chip" data-com-atalho="CLP" data-com-casa="camara">CLP · Participativa (Câmara)</button>
+        </div>
+
+        <div class="filter-bar">
+          <select id="filtro-com-casa" aria-label="Filtrar comissões por Casa">
+            <option value="">Câmara e Senado (Todas)</option>
+            <option value="camara">Câmara dos Deputados</option>
+            <option value="senado">Senado Federal</option>
+          </select>
+          <select id="filtro-com-tema" aria-label="Filtrar comissões por tema">
+            <option value="">Todos os Temas</option>
+          </select>
+          <input type="search" id="filtro-com-busca" aria-label="Buscar comissão por sigla, nome, presidente, membro ou projeto votado em 2026" placeholder="Buscar por sigla (CCJC, CAE, CAS...), presidente, membro ou projeto votado..." />
+        </div>
+        <p class="card-sub" id="resumo-filtro-com" style="margin-bottom:12px"></p>
+        <div id="lista-comissoes" class="cards-stack"></div>
       </section>
 
       <!-- ABA 2: PAUTA DO PLENÁRIO -->

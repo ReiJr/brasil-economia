@@ -303,6 +303,28 @@ body.mbc-has-shell .tabs-bar {
   color: #ffffff;
 }
 
+.tab-pill-new {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 0.67rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  background: var(--gold-soft);
+  color: var(--gold);
+  border: 1px solid #e6c678;
+  line-height: 1.25;
+}
+
+.tab-btn.active .tab-pill-new,
+.tab-btn[aria-current="page"] .tab-pill-new {
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
 /* ==========================================================================
    CARDS, BOTÕES, PILLS & GRADE DE ENTRADA (PADRÃO PROPOR LEI)
    ========================================================================== */

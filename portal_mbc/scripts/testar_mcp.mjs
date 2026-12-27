@@ -58,8 +58,8 @@ function runMcpTests() {
         console.log(`OK   : initialize -> ${init.serverInfo.name} v${init.serverInfo.version}`);
 
         const toolsRes = await call('tools/list');
-        if (!Array.isArray(toolsRes.tools) || toolsRes.tools.length !== 14) {
-          throw new Error(`Esperava 14 tools MCP, recebeu ${toolsRes.tools?.length}`);
+        if (!Array.isArray(toolsRes.tools) || toolsRes.tools.length !== 15) {
+          throw new Error(`Esperava 15 tools MCP, recebeu ${toolsRes.tools?.length}`);
         }
         console.log(`OK   : tools/list -> ${toolsRes.tools.map((t) => t.name).join(', ')}`);
 
@@ -125,6 +125,12 @@ function runMcpTests() {
           throw new Error('mbc_como_votou_parlamentar("Carlos") retornou 0 votos');
         }
         console.log(`OK   : mbc_como_votou_parlamentar("Carlos") -> ${comoVotouReal.total_votos_encontrados} voto(s) nominal(is)`);
+
+        const coms = JSON.parse((await call('tools/call', { name: 'mbc_consultar_comissoes_liderancas', arguments: { limite: 5 } })).content[0].text);
+        if (!coms.liderancas_mesa?.length || !coms.comissoes?.length) {
+          throw new Error('mbc_consultar_comissoes_liderancas retornou vazio');
+        }
+        console.log(`OK   : mbc_consultar_comissoes_liderancas -> ${coms.liderancas_mesa.length} cargos de Mesa / ${coms.comissoes.length} comissões exibidas`);
 
         const boletins = JSON.parse((await call('tools/call', { name: 'mbc_consultar_boletins', arguments: { limite: 5 } })).content[0].text);
         if (!Array.isArray(boletins.boletins) || boletins.total_encontrados < 1) {
