@@ -31,6 +31,7 @@ EST05_RES = ROOT / "estudos" / "05_fiscal_vs_juros_brasil_e_mundo" / "resultados
 EST06_RES = ROOT / "estudos" / "06_produtividade_poupanca_salario_minimo" / "resultados"
 EST07_RES = ROOT / "estudos" / "07_banco_central_1989_2026" / "resultados"
 EST08_RES = ROOT / "estudos" / "08_equipe_economica_lula_iv_2027_2036" / "resultados"
+EST09_RES = ROOT / "estudos" / "09_pluralismo_teorico_mmt_poupanca_investimento" / "resultados"
 OUT_DIR = Path(__file__).resolve().parent
 OUT_JS = OUT_DIR / "dados_simulador.js"
 OUT_JSON = OUT_DIR / "dados_simulador_audit.json"
@@ -631,15 +632,31 @@ def build_estudo08_equipe_lula_iv() -> dict[str, Any]:
     }
 
 
+def build_estudo09_pluralismo() -> dict[str, Any]:
+    """Carrega os resultados auditados do Estudo 09 (Balanços Setoriais de Godley, Moeda Endógena e Horse Race FBKF)."""
+    def load_rec(fname: str, nd: int = 2) -> list[dict[str, Any]]:
+        df = pd.read_csv(EST09_RES / fname)
+        return [{k: clean_val(v, nd) for k, v in r.items()} for _, r in df.iterrows()]
+
+    return {
+        "balancos_godley": load_rec("bloco1_balancos_setoriais_godley_brasil.csv", 2),
+        "fases_godley": load_rec("bloco1_fases_godley_brasil.csv", 2),
+        "moeda_endogena": load_rec("bloco2_moeda_endogena_brasil.csv", 2),
+        "horse_race_fbkf": load_rec("bloco4_horse_race_fbkf_brasil.csv", 4),
+        "shapley_fbkf": load_rec("bloco4_shapley_resumo.csv", 2),
+        "invest_publico_amplo": load_rec("bloco5_investimento_publico_amplo_fgv.csv", 2),
+    }
+
+
 def main() -> None:
     payload = {
         "meta": {
             "projeto": "Brasil Economia — Simulador Web Interativo Aberto",
             "gerado_em_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "fontes": [
-                "BCB SGS (Séries 433, 4390, 432, 13521, 10844, 4449, 11427, 11752, 13762, 5793, 5760, 20786, 21082, 3546, 27574) & Olinda Focus IPCA 12m",
+                "BCB SGS (Séries 433, 4390, 432, 13521, 10844, 4449, 4481, 4516, 11427, 11752, 13762, 5793, 5760, 20786, 21082, 3546, 27574) & Olinda Focus IPCA 12m",
                 "IBGE SIDRA (Contas Nacionais 1846/1621, Contas Econômicas 2072 e PNAD Contínua 6381/4097/8529)",
-                "Tesouro Nacional — Resultado do Tesouro Nacional (RTN, série histórica até out/2026 em R$ constantes)",
+                "Tesouro Nacional (RTN out/2026) & Observatório de Política Fiscal — FGV IBRE (Investimentos Públicos Consolidados 1947–2025: União, Estados, Municípios e Estatais Federais)",
                 "BIS (WS_CBPOL) / FMI (WEO & PFMH) / World Bank (WDI) / Penn World Table 11.0 (FRED) / OECD MEI (10Y) / Ipeadata (Swap 360d, EMBI+, Salário Mínimo)",
             ],
             "nota_2026": "Os dados de 2026 correspondem ao acumulado oficial em 12 meses até out/nov/dez de 2026 (RTN/BCB/IBGE) sobre PIB 4T até 2026Q3 (preliminar).",
@@ -650,6 +667,7 @@ def main() -> None:
         "estudo06": build_estudo06_prod_poup_sm(),
         "estudo07": build_estudo07_banco_central(),
         "estudo08": build_estudo08_equipe_lula_iv(),
+        "estudo09": build_estudo09_pluralismo(),
         "aba3": build_aba3_internacional_e_austeridade(),
         "aba4": build_aba4_decada_tetos(),
     }
@@ -661,7 +679,7 @@ def main() -> None:
 
     js_content = (
         "// ARQUIVO GERADO AUTOMATICAMENTE POR gerar_dados_simulador.py\n"
-        "// Fonte exclusiva: dados/processed/ e resultados auditados dos Estudos 01–08.\n"
+        "// Fonte exclusiva: dados/processed/ e resultados auditados dos Estudos 01–09.\n"
         "// NÃO EDITE MANUALMENTE.\n"
         "(function (root) {\n"
         "  const DATA = " + json_str + ";\n"
@@ -686,6 +704,7 @@ def main() -> None:
     print(f"  - Estudo 06 (Prod/Poup/SM): {len(payload_clean['estudo06']['growth_accounting'])} GA, {len(payload_clean['estudo06']['shift_share'])} SS, {len(payload_clean['estudo06']['sim_5regras_sm'])} regras SM")
     print(f"  - Estudo 07 (Banco Central 1989–2026): {len(payload_clean['estudo07']['metas_anuais'])} anos metas, {len(payload_clean['estudo07']['taylor_trimestral'])} tri Taylor, {len(payload_clean['estudo07']['sim_4modelos_2036'])} cenários BC")
     print(f"  - Estudo 08 (Equipe Lula IV 2027–2036): {len(payload_clean['estudo08']['cenarios_def'])} cenários, {len(payload_clean['estudo08']['trajetorias_2026_2036'])} pts trajetória, {len(payload_clean['estudo08']['decomposicao_pilares'])} decomposições, {len(payload_clean['estudo08']['sensibilidade_mc'])} linhas MC")
+    print(f"  - Estudo 09 (Pluralismo/Godley/MMT): {len(payload_clean['estudo09']['balancos_godley'])} anos Godley, {len(payload_clean['estudo09']['moeda_endogena'])} anos moeda endógena, {len(payload_clean['estudo09']['horse_race_fbkf'])} linhas Horse Race FBKF")
 
 
 if __name__ == "__main__":

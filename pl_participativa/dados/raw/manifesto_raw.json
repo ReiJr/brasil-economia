@@ -1,0 +1,22 @@
+{
+  "gerado_em": "2026-12-27T00:07:09.895Z",
+  "total_arquivos": 2,
+  "arquivos": [
+    {
+      "arquivo": "sugs_senado.json",
+      "fonte_sistema": "SENADO_DADOS_ABERTOS_PROCESSO_SUG",
+      "fonte_url": "https://legis.senado.leg.br/dadosabertos/processo?sigla=SUG&ano=2026",
+      "coletado_em": "2026-12-27T00:06:15.766Z",
+      "raw_sha256": "c440080cfd36e07ee19eb9dab21bd8825306e95a0788b30b3b40734c0ec8cbf3",
+      "total_registros": 76
+    },
+    {
+      "arquivo": "eleitorado_tse_2026.json",
+      "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
+      "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
+      "coletado_em": "2026-12-27T00:07:09.889Z",
+      "raw_sha256": "cdc1df3b21cacc9e0d4dc3b7f40d415f1f190e0bff3581d389e90cbcba83e426",
+      "total_registros": 27
+    }
+  ]
+}

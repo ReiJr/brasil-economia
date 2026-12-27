@@ -3,18 +3,19 @@
 > Portal cívico brasileiro aberto, apartidário e 100% auditável que reúne Economia Brasileira (1989–2026*), Radar de Emendas Parlamentares, Dia Legislativo Federal (Congresso Nacional) e Artigos Cidadãos diários baseados exclusivamente em fontes oficiais (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, TCE-SP, Câmara dos Deputados e Senado Federal).
 
 ## Dados Oficiais Carregados Agora
-- **Atualizado em:** 2026-12-26
+- **Atualizado em:** 2026-12-27
 - **Economia (1989–2026*):** DBGG 83.7% do PIB | Juro real ex-post 9.18% | Primário RTN -0.27% PIB | Desocupação 5.1% | 8 estudos auditados (incl. Equipe Trabuco / Lula IV) + Simulador v6.2 (9 cenários, simetria SFC vs. NK, 2027–2036)
 - **Emendas Parlamentares:** 2.205 emendas | R$ 13,69 bi alocados | 729 municípios | 764 parlamentares | 3.668 lacunas objetivas | 2.391 minutas LAI
 - **Congresso Nacional:** 196 votações auditadas | 12.075 votos nominais | 656 parlamentares | 644 cruzados com Emendas
 
 ## Páginas Principais
 - [Portal Inicial MBC](https://brasilconhece.com.br/): Busca global unificada e visão dos 4 pilares
-- [Diretório Completo de Páginas & Links Diretos](https://brasilconhece.com.br/diretorio/index.html): 342 páginas estáticas dedicadas (8 estudos de Economia, 27 UFs, principais municípios, proposições/votações do Congresso, Top 60 parlamentares e 8 Mitos de Meio Ambiente)
+- [Diretório Completo de Páginas & Links Diretos](https://brasilconhece.com.br/diretorio/index.html): 344 páginas estáticas dedicadas (8 estudos de Economia, 27 UFs, principais municípios, proposições/votações do Congresso, Top 60 parlamentares e 8 Mitos de Meio Ambiente)
 - [Economia Brasileira & Simulador v6.2 (1989–2036)](https://brasilconhece.com.br/economia/index.html): 8 estudos (incl. Equipe Trabuco 2027 e Banco Central), Teste de Perfil, Lente Econômica, Big Numbers e gráficos editoriais
 - [Radar Consultivo de Emendas & Transparência](https://brasilconhece.com.br/emendas/index.html): Consulta por cidade, UF, parlamentar, partido e minutas LAI
 - [Dia Legislativo Federal — Congresso Hoje](https://brasilconhece.com.br/congresso/index.html): Pauta do plenário, votações nominais e cruzamento Votos × Emendas
 - [Meio Ambiente: Mitos, Verdades e Seu Direito de Cobrar](https://brasilconhece.com.br/meio_ambiente/index.html): Muito além do banho curto: dados oficiais (ANA, SEEG, INPE, SINISA, ABREMA e IBAMA) mostram a escala real entre ações individuais, grandes vetores empresariais e o dever constitucional do Estado — com minutas LAI prontas.
+- [Propor Lei: Oficina de PL Participativa & Rastreador do Senado](https://brasilconhece.com.br/pl_participativa/index.html): Os 4 caminhos constitucionais para propor leis no Brasil, rastreador oficial das 76 Sugestões Legislativas (SUGs) na CDH do Senado, construtor guiado de minuta (LC 95/98) com folha de assinaturas e calculadora TSE.
 - [Artigos Cidadãos Multimídia (Seg/Qua/Sex)](https://brasilconhece.com.br/artigos/index.html): Análises aprofundadas com gráficos reais, exemplos práticos e vídeos curtos (Reels)
 - [Boletins Cross-Pilar](https://brasilconhece.com.br/boletins/index.html): Sínteses determinísticas ligando os 3 pilares com SHA-256
 - [Quem Somos — Missão, Independência e Contribuições](https://brasilconhece.com.br/quem-somos/index.html): Identidade institucional do Movimento Brasil Conhece (MBC), princípios apartidários, governança aberta e como colaborar

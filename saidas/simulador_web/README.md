@@ -40,7 +40,7 @@ Aplicação web estática, aberta e 100% autocontida (zero CDNs, zero backend, z
 5. **Banco Central (`1989–2026`, `Estudo 07`)** — Metas CMN vs. IPCA, Selic vs. Regra de Taylor Dinâmica (`2002–2026`), Reservas, 5 Episódios e 4 Modelos de BC (`2027–2036`).
 6. **Brasil vs. Mundo & O "Pós" da Austeridade (`Estudos 02 e 03`)** — corrida da convergência (`1990–2024`) e 14 episódios históricos de austeridade.
 7. **A Década dos Tetos (`2016–2026`, `Estudo 04`)** — regimes reais + contrafactuais da EC 95 rígida e PEC da Transição vs. LC 200.
-8. **Glossário Econômico (`46 termos`)** — busca instantânea, filtros por 5 categorias e links clicáveis `(?)`.
+8. **Glossário Econômico (`52 termos`)** — busca instantânea, filtros por 5 categorias e links clicáveis `(?)`, incluindo **MMT**, **Balanços Setoriais (Wynne Godley)**, **Moeda Endógena**, **Finance vs. Funding**, **Supermultiplicador Sraffiano** e **Hierarquia Monetária** (`Estudo 09`).
 9. **Metodologia, Fontes e Limitações** — guia das duas escolas, equações formais (Modo Técnico), críticas ortodoxa e heterodoxa (Agente 3) e central de downloads CSV/JSON.
 
 ---

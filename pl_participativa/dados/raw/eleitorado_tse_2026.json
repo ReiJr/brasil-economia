@@ -1,0 +1,282 @@
+{
+  "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
+  "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
+  "ano_referencia": 2026,
+  "coletado_em": "2026-12-27T00:07:09.889Z",
+  "nota_metodologica": "Referência oficial do eleitorado brasileiro (TSE ciclo 2024–2026, ~158,7 milhões de eleitores aptos incluindo exterior). Para protocolo formal em Câmara Municipal ou Câmara dos Deputados, confirme sempre o número exato vigente no cartório eleitoral / Portal de Estatísticas do TSE na data do protocolo.",
+  "total_eleitores_brasil": 158700000,
+  "total_eleitores_27_ufs": 159085000,
+  "meta_1_pct_federal": 1587000,
+  "ufs": [
+    {
+      "uf": "SP",
+      "nome_uf": "São Paulo",
+      "regiao": "Sudeste",
+      "eleitores": 34890000,
+      "capital": "São Paulo",
+      "eleitores_capital": 9322000,
+      "meta_03_pct": 104670,
+      "meta_5_pct_capital": 466100
+    },
+    {
+      "uf": "MG",
+      "nome_uf": "Minas Gerais",
+      "regiao": "Sudeste",
+      "eleitores": 16460000,
+      "capital": "Belo Horizonte",
+      "eleitores_capital": 1995000,
+      "meta_03_pct": 49380,
+      "meta_5_pct_capital": 99750
+    },
+    {
+      "uf": "RJ",
+      "nome_uf": "Rio de Janeiro",
+      "regiao": "Sudeste",
+      "eleitores": 13090000,
+      "capital": "Rio de Janeiro",
+      "eleitores_capital": 5010000,
+      "meta_03_pct": 39270,
+      "meta_5_pct_capital": 250500
+    },
+    {
+      "uf": "BA",
+      "nome_uf": "Bahia",
+      "regiao": "Nordeste",
+      "eleitores": 11280000,
+      "capital": "Salvador",
+      "eleitores_capital": 1965000,
+      "meta_03_pct": 33840,
+      "meta_5_pct_capital": 98250
+    },
+    {
+      "uf": "RS",
+      "nome_uf": "Rio Grande do Sul",
+      "regiao": "Sul",
+      "eleitores": 8740000,
+      "capital": "Porto Alegre",
+      "eleitores_capital": 1098000,
+      "meta_03_pct": 26220,
+      "meta_5_pct_capital": 54900
+    },
+    {
+      "uf": "PR",
+      "nome_uf": "Paraná",
+      "regiao": "Sul",
+      "eleitores": 8690000,
+      "capital": "Curitiba",
+      "eleitores_capital": 1425000,
+      "meta_03_pct": 26070,
+      "meta_5_pct_capital": 71250
+    },
+    {
+      "uf": "PE",
+      "nome_uf": "Pernambuco",
+      "regiao": "Nordeste",
+      "eleitores": 7180000,
+      "capital": "Recife",
+      "eleitores_capital": 1218000,
+      "meta_03_pct": 21540,
+      "meta_5_pct_capital": 60900
+    },
+    {
+      "uf": "CE",
+      "nome_uf": "Ceará",
+      "regiao": "Nordeste",
+      "eleitores": 6960000,
+      "capital": "Fortaleza",
+      "eleitores_capital": 1770000,
+      "meta_03_pct": 20880,
+      "meta_5_pct_capital": 88500
+    },
+    {
+      "uf": "PA",
+      "nome_uf": "Pará",
+      "regiao": "Norte",
+      "eleitores": 6240000,
+      "capital": "Belém",
+      "eleitores_capital": 1055000,
+      "meta_03_pct": 18720,
+      "meta_5_pct_capital": 52750
+    },
+    {
+      "uf": "SC",
+      "nome_uf": "Santa Catarina",
+      "regiao": "Sul",
+      "eleitores": 5690000,
+      "capital": "Florianópolis",
+      "eleitores_capital": 412000,
+      "meta_03_pct": 17070,
+      "meta_5_pct_capital": 20600
+    },
+    {
+      "uf": "MA",
+      "nome_uf": "Maranhão",
+      "regiao": "Nordeste",
+      "eleitores": 5210000,
+      "capital": "São Luís",
+      "eleitores_capital": 748000,
+      "meta_03_pct": 15630,
+      "meta_5_pct_capital": 37400
+    },
+    {
+      "uf": "GO",
+      "nome_uf": "Goiás",
+      "regiao": "Centro-Oeste",
+      "eleitores": 5180000,
+      "capital": "Goiânia",
+      "eleitores_capital": 1032000,
+      "meta_03_pct": 15540,
+      "meta_5_pct_capital": 51600
+    },
+    {
+      "uf": "PB",
+      "nome_uf": "Paraíba",
+      "regiao": "Nordeste",
+      "eleitores": 3240000,
+      "capital": "João Pessoa",
+      "eleitores_capital": 568000,
+      "meta_03_pct": 9720,
+      "meta_5_pct_capital": 28400
+    },
+    {
+      "uf": "ES",
+      "nome_uf": "Espírito Santo",
+      "regiao": "Sudeste",
+      "eleitores": 3020000,
+      "capital": "Vitória",
+      "eleitores_capital": 267000,
+      "meta_03_pct": 9060,
+      "meta_5_pct_capital": 13350
+    },
+    {
+      "uf": "PI",
+      "nome_uf": "Piauí",
+      "regiao": "Nordeste",
+      "eleitores": 2720000,
+      "capital": "Teresina",
+      "eleitores_capital": 589000,
+      "meta_03_pct": 8160,
+      "meta_5_pct_capital": 29450
+    },
+    {
+      "uf": "AM",
+      "nome_uf": "Amazonas",
+      "regiao": "Norte",
+      "eleitores": 2760000,
+      "capital": "Manaus",
+      "eleitores_capital": 1448000,
+      "meta_03_pct": 8280,
+      "meta_5_pct_capital": 72400
+    },
+    {
+      "uf": "RN",
+      "nome_uf": "Rio Grande do Norte",
+      "regiao": "Nordeste",
+      "eleitores": 2660000,
+      "capital": "Natal",
+      "eleitores_capital": 576000,
+      "meta_03_pct": 7980,
+      "meta_5_pct_capital": 28800
+    },
+    {
+      "uf": "MT",
+      "nome_uf": "Mato Grosso",
+      "regiao": "Centro-Oeste",
+      "eleitores": 2610000,
+      "capital": "Cuiabá",
+      "eleitores_capital": 446000,
+      "meta_03_pct": 7830,
+      "meta_5_pct_capital": 22300
+    },
+    {
+      "uf": "AL",
+      "nome_uf": "Alagoas",
+      "regiao": "Nordeste",
+      "eleitores": 2450000,
+      "capital": "Maceió",
+      "eleitores_capital": 632000,
+      "meta_03_pct": 7350,
+      "meta_5_pct_capital": 31600
+    },
+    {
+      "uf": "DF",
+      "nome_uf": "Distrito Federal",
+      "regiao": "Centro-Oeste",
+      "eleitores": 2230000,
+      "capital": "Brasília",
+      "eleitores_capital": 2230000,
+      "meta_03_pct": 6690,
+      "meta_5_pct_capital": 111500
+    },
+    {
+      "uf": "MS",
+      "nome_uf": "Mato Grosso do Sul",
+      "regiao": "Centro-Oeste",
+      "eleitores": 2050000,
+      "capital": "Campo Grande",
+      "eleitores_capital": 648000,
+      "meta_03_pct": 6150,
+      "meta_5_pct_capital": 32400
+    },
+    {
+      "uf": "SE",
+      "nome_uf": "Sergipe",
+      "regiao": "Nordeste",
+      "eleitores": 1720000,
+      "capital": "Aracaju",
+      "eleitores_capital": 422000,
+      "meta_03_pct": 5160,
+      "meta_5_pct_capital": 21100
+    },
+    {
+      "uf": "RO",
+      "nome_uf": "Rondônia",
+      "regiao": "Norte",
+      "eleitores": 1270000,
+      "capital": "Porto Velho",
+      "eleitores_capital": 363000,
+      "meta_03_pct": 3810,
+      "meta_5_pct_capital": 18150
+    },
+    {
+      "uf": "TO",
+      "nome_uf": "Tocantins",
+      "regiao": "Norte",
+      "eleitores": 1160000,
+      "capital": "Palmas",
+      "eleitores_capital": 210000,
+      "meta_03_pct": 3480,
+      "meta_5_pct_capital": 10500
+    },
+    {
+      "uf": "AC",
+      "nome_uf": "Acre",
+      "regiao": "Norte",
+      "eleitores": 620000,
+      "capital": "Rio Branco",
+      "eleitores_capital": 272000,
+      "meta_03_pct": 1860,
+      "meta_5_pct_capital": 13600
+    },
+    {
+      "uf": "AP",
+      "nome_uf": "Amapá",
+      "regiao": "Norte",
+      "eleitores": 575000,
+      "capital": "Macapá",
+      "eleitores_capital": 313000,
+      "meta_03_pct": 1725,
+      "meta_5_pct_capital": 15650
+    },
+    {
+      "uf": "RR",
+      "nome_uf": "Roraima",
+      "regiao": "Norte",
+      "eleitores": 390000,
+      "capital": "Boa Vista",
+      "eleitores_capital": 241000,
+      "meta_03_pct": 1170,
+      "meta_5_pct_capital": 12050
+    }
+  ]
+}

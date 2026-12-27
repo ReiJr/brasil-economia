@@ -28,6 +28,8 @@ import {
   consultarPerfilParlamentarCompleto,
   consultarBoletins,
   consultarArtigos,
+  consultarSugsSenado,
+  calcularAssinaturasIniciativaPopular,
   lerProtocoloTexto,
 } from './domain_queries.mjs';
 
@@ -215,6 +217,35 @@ const TOOLS = [
       additionalProperties: false,
     },
   },
+  {
+    name: 'mbc_consultar_sugs_senado',
+    description:
+      'Consulta Sugestões Legislativas (SUGs) oficiais do Senado Federal oriundas do e-Cidadania (20 mil apoios), incluindo situação na CDH, relator, dias sem movimentação e se virou Projeto de Lei.',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        status: { type: 'string', enum: ['todas', 'tramitando', 'paradas90', 'aprovadas'], default: 'todas' },
+        tema: { type: 'string', description: 'Filtro opcional de tema (ex.: Saúde, Impostos, Meio Ambiente)' },
+        termo: { type: 'string', description: 'Busca por palavra-chave, número (ex.: SUG 26/2026) ou relator' },
+        limite: { type: 'integer', minimum: 1, maximum: 50, default: 15 },
+      },
+      additionalProperties: false,
+    },
+  },
+  {
+    name: 'mbc_calcular_assinaturas_iniciativa_popular',
+    description:
+      'Calcula a meta constitucional exata de assinaturas de eleitores (TSE) para Projeto de Lei de Iniciativa Popular Federal (Art. 61 §2º CF · 1% + 5 UFs) ou Municipal (Art. 29 XIII CF · 5%).',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        esfera: { type: 'string', enum: ['federal', 'municipal'], default: 'federal' },
+        uf: { type: 'string', description: 'Sigla do estado com 2 letras (ex.: SP, MG, BA)' },
+        eleitores_municipio: { type: 'integer', minimum: 100, description: 'Número de eleitores do município (para cálculo municipal)' },
+      },
+      additionalProperties: false,
+    },
+  },
 ];
 
 const RESOURCES = [
@@ -276,6 +307,10 @@ function executarTool(name, args = {}) {
       return consultarBoletins(args);
     case 'mbc_consultar_artigos':
       return consultarArtigos(args);
+    case 'mbc_consultar_sugs_senado':
+      return consultarSugsSenado(args);
+    case 'mbc_calcular_assinaturas_iniciativa_popular':
+      return calcularAssinaturasIniciativaPopular(args);
     default:
       throw Object.assign(new Error(`Ferramenta desconhecida: ${name}`), { code: -32601 });
   }

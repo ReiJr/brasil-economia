@@ -1,0 +1,44 @@
+{
+  "id": "pl_participativa",
+  "nav_label": "Propor Lei",
+  "nav_desc": "PL Participativa e SUGs",
+  "kicker": "Pilar 5 · Democracia Participativa & Iniciativa Popular",
+  "titulo": "Propor Lei: Oficina de PL Participativa & Rastreador do Senado",
+  "descricao": "Os 4 caminhos constitucionais para propor leis no Brasil, rastreador oficial das 76 Sugestões Legislativas (SUGs) na CDH do Senado, construtor guiado de minuta (LC 95/98) com folha de assinaturas e calculadora TSE.",
+  "cor": "blue",
+  "icone": "lei",
+  "status": "ativo",
+  "kpis": [
+    { "valor": "76", "rotulo": "SUGs do Senado monitoradas" },
+    { "valor": "20 mil", "rotulo": "Apoios p/ virar SUG (Gov.br)" },
+    { "valor": "4 vias", "rotulo": "Senado · CLP · Cidade · País" },
+    { "valor": "100%", "rotulo": "LGPD (zero coleta de CPF)" }
+  ],
+  "acoes": [
+    { "label": "Abrir Oficina de PL", "href": "pl_participativa/index.html", "primary": true },
+    { "label": "Rastreador de SUGs", "href": "pl_participativa/index.html?tab=tab-rastreador" },
+    { "label": "Construtor & Calculadora", "href": "pl_participativa/index.html?tab=tab-construtor" }
+  ],
+  "palavras_chave": [
+    "propor lei",
+    "iniciativa popular",
+    "pl participativa",
+    "projeto de lei popular",
+    "sugestao legislativa",
+    "sug",
+    "e-cidadania",
+    "senado",
+    "cdh",
+    "clp",
+    "comissao de legislacao participativa",
+    "assinaturas",
+    "tse",
+    "eleitorado",
+    "lei 9709",
+    "artigo 61",
+    "artigo 29",
+    "gov.br",
+    "minuta pl",
+    "folha de assinaturas"
+  ]
+}

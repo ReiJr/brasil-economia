@@ -198,7 +198,7 @@ function carregarArtigosDiarios() {
   };
 }
 
-function construirContratoApi({ sim, radar, cong, meioAmb, boletins, artigos, geradoEm, descobertaEco, pilaresExtras }) {
+function construirContratoApi({ sim, radar, cong, meioAmb, plPart, boletins, artigos, geradoEm, descobertaEco, pilaresExtras }) {
   const simKpis = sim.data.aba1?.kpis || {};
   const serieAnual = (sim.data.aba1?.serie_anual || []).map((p) => ({
     periodo: p.periodo,
@@ -852,6 +852,32 @@ function construirContratoApi({ sim, radar, cong, meioAmb, boletins, artigos, ge
     }
   }
 
+  if (plPart?.propostas_piloto) {
+    for (const pp of plPart.propostas_piloto) {
+      const pSlug = slugify(pp.slug);
+      searchItems.push({
+        id: `plp:${pSlug}`,
+        tipo: 'pl_participativa',
+        pilar: 'pl_participativa',
+        titulo: `Proposta de Lei: ${pp.titulo}`,
+        subtitulo: `PL Participativa · ${String(pp.resumo_cidadao || '').slice(0, 120)}`,
+        url: `pl_participativa/propostas/${pSlug}/index.html`,
+        keywords: normalizarTexto(`propor lei pl participativa iniciativa popular e-cidadania ${pp.titulo} ${pp.ementa} ${pp.resumo_cidadao}`),
+      });
+    }
+    for (const s of (plPart.sugs_senado || []).slice(0, 30)) {
+      searchItems.push({
+        id: `sug:${s.id_processo}`,
+        tipo: 'sug_senado',
+        pilar: 'pl_participativa',
+        titulo: `${s.identificacao} — Sugestão Popular (Senado)`,
+        subtitulo: `${s.situacao_atual} · ${String(s.ementa || '').slice(0, 115)}`,
+        url: `pl_participativa/index.html?tab=tab-rastreador&q=${encodeURIComponent(s.identificacao)}`,
+        keywords: normalizarTexto(`sug sugestao legislativa senado cdh e-cidadania ${s.identificacao} ${s.ementa} ${s.relator_nome || ''}`),
+      });
+    }
+  }
+
   const searchIndex = {
     gerado_em_utc: geradoEm,
     total_itens: searchItems.length,
@@ -1044,12 +1070,22 @@ function carregarDadosMeioAmbiente() {
   return ctx.window.MEIO_AMBIENTE_MBC_DATA || null;
 }
 
+function carregarDadosPlParticipativa() {
+  const jsPath = path.join(PATHS.saidasDir, 'pl_participativa_web', 'dados_pl_participativa.js');
+  if (!fs.existsSync(jsPath)) return null;
+  const ctx = { window: {} };
+  vm.createContext(ctx);
+  vm.runInContext(fs.readFileSync(jsPath, 'utf8'), ctx);
+  return ctx.window.PL_PARTICIPATIVA_MBC_DATA || null;
+}
+
 export function buildPortalMbc() {
   const geradoEm = new Date().toISOString();
   const sim = carregarDadosSimulador();
   const radar = carregarDadosRadar();
   const cong = carregarDadosCongresso();
   const meioAmb = carregarDadosMeioAmbiente();
+  const plPart = carregarDadosPlParticipativa();
   const boletins = carregarBoletins();
   const artigos = carregarArtigosDiarios();
   const descobertaEco = descobrirEstudosEconomia(PATHS.simuladorDir, PATHS.estudosDir);
@@ -1059,6 +1095,7 @@ export function buildPortalMbc() {
     radar,
     cong,
     meioAmb,
+    plPart,
     boletins,
     artigos,
     geradoEm,
@@ -1182,13 +1219,14 @@ export function buildPortalMbc() {
       .filter((d) => d.isDirectory()).length;
   }
 
-  // 6a. Gerar páginas estáticas SSG individuais para todos os 4 pilares + Diretório Geral (Fase 1)
+  // 6a. Gerar páginas estáticas SSG individuais para todos os 5 pilares + Diretório Geral
   const ssg = gerarTodasPaginasSsg({
     distDir: PATHS.distDir,
     sim,
     radar,
     cong,
     meioAmb,
+    plPart,
     contrato,
     municipiosTodos: contrato.ssgRaw.municipiosTodos,
     parlamentaresTodos: contrato.ssgRaw.parlamentaresTodos,

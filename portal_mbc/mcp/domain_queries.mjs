@@ -690,6 +690,85 @@ export function consultarArtigos({ trilha = null, termo = null, limite = 10 } = 
   };
 }
 
+export function consultarSugsSenado({ status = 'todas', tema = null, termo = null, limite = 15 } = {}) {
+  const conteudoPath = path.join(ROOT, 'pl_participativa', 'dados', 'processed', 'conteudo_participativo.json');
+  if (!fs.existsSync(conteudoPath)) {
+    return { erro: 'Base de Sugestões Legislativas (SUGs) ainda não gerada.' };
+  }
+  const data = JSON.parse(fs.readFileSync(conteudoPath, 'utf8'));
+  const lim = Math.max(1, Math.min(Number(limite) || 15, 50));
+  const st = String(status || 'todas').toLowerCase();
+  const temaNorm = tema ? norm(tema) : null;
+  const termoNorm = termo ? norm(termo) : null;
+
+  const filtradas = (data.sugs_senado || []).filter((s) => {
+    if (st === 'tramitando' && s.tramitando !== 1) return false;
+    if (st === 'paradas90' && !(s.tramitando === 1 && Number(s.dias_na_situacao || 0) >= 90)) return false;
+    if (st === 'aprovadas') {
+      const up = String(s.situacao_atual || '').toUpperCase();
+      if (!(s.virou_proposicao === 1 || /TRANSFORMAD|APROVAD|CONVERTID/.test(up))) return false;
+    }
+    if (temaNorm && !norm(s.tema_cidadao).includes(temaNorm)) return false;
+    if (termoNorm && !norm(`${s.identificacao} ${s.ementa} ${s.relator_nome || ''} ${s.situacao_atual}`).includes(termoNorm)) {
+      return false;
+    }
+    return true;
+  });
+
+  return {
+    resumo: data.resumo,
+    total_encontradas: filtradas.length,
+    exibidas: Math.min(filtradas.length, lim),
+    sugs: filtradas.slice(0, lim),
+    aviso_metodologico: AVISO_NAO_ACUSACAO,
+  };
+}
+
+export function calcularAssinaturasIniciativaPopular({ esfera = 'federal', uf = null, eleitores_municipio = null } = {}) {
+  const conteudoPath = path.join(ROOT, 'pl_participativa', 'dados', 'processed', 'conteudo_participativo.json');
+  const data = fs.existsSync(conteudoPath) ? JSON.parse(fs.readFileSync(conteudoPath, 'utf8')) : null;
+  const ufs = data?.eleitorado_tse?.ufs || [];
+  const totalBrasil = data?.eleitorado_tse?.total_brasil || 158700000;
+
+  if (String(esfera).toLowerCase() === 'municipal') {
+    let eleit = Number(eleitores_municipio || 0);
+    let refNome = 'Município informado';
+    if (!eleit && uf) {
+      const match = ufs.find((u) => u.uf === String(uf).toUpperCase());
+      if (match) {
+        eleit = match.eleitores_capital;
+        refNome = `${match.capital} (${match.uf})`;
+      }
+    }
+    if (!eleit) eleit = 100000;
+    const min5 = Math.ceil(eleit * 0.05);
+    return {
+      esfera: 'municipal',
+      base_legal: 'Art. 29, inciso XIII da Constituição Federal (mínimo 5% do eleitorado municipal)',
+      referencia: refNome,
+      eleitores: eleit,
+      assinaturas_minimas_5_pct: min5,
+      meta_segura_com_margem_15_pct: Math.ceil(min5 * 1.15),
+      folhas_a4_15_linhas: Math.ceil(Math.ceil(min5 * 1.15) / 15),
+    };
+  }
+
+  const ufObj = uf ? ufs.find((u) => u.uf === String(uf).toUpperCase()) : null;
+  const min1 = Math.ceil(totalBrasil * 0.01);
+  return {
+    esfera: 'federal',
+    base_legal: 'Art. 61, § 2º da Constituição Federal + Lei nº 9.709/1998',
+    eleitorado_brasil_ref_tse: totalBrasil,
+    assinaturas_minimas_1_pct: min1,
+    meta_segura_com_margem_15_pct: Math.ceil(min1 * 1.15),
+    regra_geografica: 'Distribuídas em pelo menos 5 estados, com no mínimo 0,3% dos eleitores em cada um.',
+    estado_consultado: ufObj
+      ? { uf: ufObj.uf, nome_uf: ufObj.nome_uf, eleitores: ufObj.eleitores, piso_03_pct: ufObj.meta_03_pct }
+      : null,
+    atalho_digital_senado: 'Ideia Legislativa no e-Cidadania (Gov.br): 20.000 apoios em 4 meses para virar SUG na CDH.',
+  };
+}
+
 export function lerProtocoloTexto(tipo) {
   if (tipo === 'transparencia') {
     return fs.readFileSync(path.join(ROOT, 'transparencia', 'PROTOCOLO_TRANSPARENCIA.md'), 'utf8');

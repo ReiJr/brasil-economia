@@ -58,8 +58,8 @@ function runMcpTests() {
         console.log(`OK   : initialize -> ${init.serverInfo.name} v${init.serverInfo.version}`);
 
         const toolsRes = await call('tools/list');
-        if (!Array.isArray(toolsRes.tools) || toolsRes.tools.length !== 12) {
-          throw new Error(`Esperava 12 tools MCP, recebeu ${toolsRes.tools?.length}`);
+        if (!Array.isArray(toolsRes.tools) || toolsRes.tools.length !== 14) {
+          throw new Error(`Esperava 14 tools MCP, recebeu ${toolsRes.tools?.length}`);
         }
         console.log(`OK   : tools/list -> ${toolsRes.tools.map((t) => t.name).join(', ')}`);
 
@@ -137,6 +137,18 @@ function runMcpTests() {
           throw new Error('mbc_consultar_artigos retornou 0 artigos');
         }
         console.log(`OK   : mbc_consultar_artigos -> ${artigos.total_encontrados} artigo(s) diário(s)`);
+
+        const sugs = JSON.parse((await call('tools/call', { name: 'mbc_consultar_sugs_senado', arguments: { status: 'todas', limite: 5 } })).content[0].text);
+        if (!Array.isArray(sugs.sugs) || sugs.total_encontradas < 1) {
+          throw new Error('mbc_consultar_sugs_senado retornou 0 SUGs');
+        }
+        console.log(`OK   : mbc_consultar_sugs_senado -> ${sugs.total_encontradas} SUG(s) do Senado`);
+
+        const calcAssin = JSON.parse((await call('tools/call', { name: 'mbc_calcular_assinaturas_iniciativa_popular', arguments: { esfera: 'municipal', uf: 'SP', eleitores_municipio: 9322000 } })).content[0].text);
+        if (!calcAssin.assinaturas_minimas_5_pct || calcAssin.assinaturas_minimas_5_pct < 100000) {
+          throw new Error('mbc_calcular_assinaturas_iniciativa_popular retornou valor inválido');
+        }
+        console.log(`OK   : mbc_calcular_assinaturas_iniciativa_popular(SP) -> mínimo ${calcAssin.assinaturas_minimas_5_pct} assinaturas (5%)`);
 
         const cat = await call('resources/read', { uri: 'mbc://catalog' });
         if (!cat.contents?.[0]?.text?.includes('Movimento Brasil Conhece')) {

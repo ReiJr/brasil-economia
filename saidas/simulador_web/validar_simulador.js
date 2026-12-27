@@ -43,6 +43,7 @@ assert(D.estudo05 && Array.isArray(D.estudo05.regimes_brasil) && D.estudo05.regi
 assert(D.estudo06 && typeof D.estudo06 === "object", "Estudo 06 embarcado (Produtividade, Poupança e Salário Mínimo)");
 assert(D.estudo07 && Array.isArray(D.estudo07.metas_anuais) && D.estudo07.metas_anuais.length >= 26 && Array.isArray(D.estudo07.taylor_trimestral) && D.estudo07.taylor_trimestral.length >= 95 && Array.isArray(D.estudo07.sim_4modelos_2036) && D.estudo07.sim_4modelos_2036.length === 8, "Estudo 07 embarcado (Banco Central 1989–2026, Regra de Taylor e 4 Modelos BC)");
 assert(D.estudo08 && Array.isArray(D.estudo08.cenarios_def) && D.estudo08.cenarios_def.length === 4 && Array.isArray(D.estudo08.decomposicao_pilares) && D.estudo08.decomposicao_pilares.length >= 24 && Array.isArray(D.estudo08.sensibilidade_mc) && D.estudo08.sensibilidade_mc.length === 8, "Estudo 08 embarcado (Equipe Econômica Lula IV 2027–2036, Decomposição e Monte Carlo)");
+assert(D.estudo09 && Array.isArray(D.estudo09.balancos_godley) && D.estudo09.balancos_godley.length >= 24 && Array.isArray(D.estudo09.moeda_endogena) && D.estudo09.moeda_endogena.length >= 25 && Array.isArray(D.estudo09.shapley_fbkf) && D.estudo09.shapley_fbkf.length >= 4 && Array.isArray(D.estudo09.invest_publico_amplo) && D.estudo09.invest_publico_amplo.length >= 30, "Estudo 09 v2 embarcado (Godley, Moeda Endógena + Passivo BCB 4516, Shapley FBKF e Investimento Público Amplo FGV)");
 
 // 4. Checar integridade de IDs DOM referenciados em app.js
 const htmlIds = new Set([...html.matchAll(/\bid="([^"]+)"/g)].map((m) => m[1]));
@@ -55,9 +56,9 @@ const tabButtons = [...html.matchAll(/data-tab="([^"]+)"/g)].map((m) => m[1]);
 const missingTabs = tabButtons.filter((t) => !htmlIds.has(t));
 assert(tabButtons.length === 10 && missingTabs.length === 0, `Todas as ${tabButtons.length} abas de Economia possuem painel correspondente`);
 
-// 6. Checar contagem de termos do Glossário (46 termos)
+// 6. Checar contagem de termos do Glossário (52 termos)
 const glossCount = (appCode.match(/termo:\s*"/g) || []).length;
-assert(glossCount === 46, `Glossário atualizado com exatamente ${glossCount} termos (esperado: 46)`);
+assert(glossCount === 52, `Glossário atualizado com exatamente ${glossCount} termos (esperado: 52)`);
 
 // 7. Checar componentes v5/v6 (Visão Cidadã vs. Modo Técnico, Jornada v6 e Gráfico Largo)
 assert(html.includes("Visão Cidadã") && html.includes("Modo Técnico"), "Toggle renomeado para Visão Cidadã <-> Modo Técnico (preservando data-mode)");

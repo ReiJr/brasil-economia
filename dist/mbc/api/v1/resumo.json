@@ -1,11 +1,11 @@
 {
-  "gerado_em_utc": "2026-12-26T19:47:38.392Z",
+  "gerado_em_utc": "2026-12-27T00:16:03.634Z",
   "aviso_metodologico": "Portal cívico estritamente consultivo, aberto e apartidário. Exibe apenas dados de fontes oficiais com proveniência rastreável, sem emitir acusações ou juízos partidários.",
   "economia": {
     "periodo_historico": "1989–2026*",
     "horizonte_simulador": "2027–2036",
-    "total_estudos": 8,
-    "total_termos_glossario": 46,
+    "total_estudos": 9,
+    "total_termos_glossario": 52,
     "kpis": {
       "dbgg_2026_out_pct": 83.7,
       "juro_real_2026_out_pct": 9.18,
@@ -18,8 +18,8 @@
     "proveniencia": {
       "fonte_sistema": "BRASIL_ECONOMIA_AUDIT",
       "fonte_url": "saidas/simulador_web/dados_simulador_audit.json",
-      "coletado_em": "2026-12-23T18:43:09Z",
-      "raw_sha256": "d50d5d3e5d045c5cbead5c43d2fdc7f1f393c35bdeaf5db781b731cca22fea5c"
+      "coletado_em": "2026-12-26T23:54:20Z",
+      "raw_sha256": "e4d6c75dc6a5c38a19806b454ca747342eba71c6570b91cc5262c2ba61d13123"
     }
   },
   "emendas": {
@@ -151,6 +151,75 @@
         "lai ambiental",
         "empresas",
         "estado"
+      ],
+      "tem_manifesto_explicito": true
+    },
+    {
+      "id": "pl_participativa",
+      "pasta_origem": "pl_participativa_web",
+      "url": "pl_participativa/index.html",
+      "nav_label": "Propor Lei",
+      "nav_desc": "PL Participativa e SUGs",
+      "kicker": "Pilar 5 · Democracia Participativa & Iniciativa Popular",
+      "titulo": "Propor Lei: Oficina de PL Participativa & Rastreador do Senado",
+      "descricao": "Os 4 caminhos constitucionais para propor leis no Brasil, rastreador oficial das 76 Sugestões Legislativas (SUGs) na CDH do Senado, construtor guiado de minuta (LC 95/98) com folha de assinaturas e calculadora TSE.",
+      "cor": "blue",
+      "icone": "lei",
+      "status": "ativo",
+      "kpis": [
+        {
+          "valor": "76",
+          "rotulo": "SUGs do Senado monitoradas"
+        },
+        {
+          "valor": "20 mil",
+          "rotulo": "Apoios p/ virar SUG (Gov.br)"
+        },
+        {
+          "valor": "4 vias",
+          "rotulo": "Senado · CLP · Cidade · País"
+        },
+        {
+          "valor": "100%",
+          "rotulo": "LGPD (zero coleta de CPF)"
+        }
+      ],
+      "acoes": [
+        {
+          "label": "Abrir Oficina de PL",
+          "href": "pl_participativa/index.html",
+          "primary": true
+        },
+        {
+          "label": "Rastreador de SUGs",
+          "href": "pl_participativa/index.html?tab=tab-rastreador"
+        },
+        {
+          "label": "Construtor & Calculadora",
+          "href": "pl_participativa/index.html?tab=tab-construtor"
+        }
+      ],
+      "palavras_chave": [
+        "propor lei",
+        "iniciativa popular",
+        "pl participativa",
+        "projeto de lei popular",
+        "sugestao legislativa",
+        "sug",
+        "e-cidadania",
+        "senado",
+        "cdh",
+        "clp",
+        "comissao de legislacao participativa",
+        "assinaturas",
+        "tse",
+        "eleitorado",
+        "lei 9709",
+        "artigo 61",
+        "artigo 29",
+        "gov.br",
+        "minuta pl",
+        "folha de assinaturas"
       ],
       "tem_manifesto_explicito": true
     }

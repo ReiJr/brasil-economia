@@ -410,7 +410,7 @@
       cat: "Fiscal & Dívida",
       oquee: "A Poupança Nacional soma o que sobra ao setor privado (famílias + empresas) com o que sobra ao governo após pagar despesas correntes e juros (Resultado Nominal + Investimento Público).",
       exemplo: "Em 2026*, a poupança privada implícita brasileira chegou a 23,6% PIB, mas a poupança pública caiu a -8,96% PIB (espelho da conta de juros de 8,99%), derrubando a poupança total a 14,65%.",
-      debate: "Juros altos criam uma ilusão contábil: inflam a poupança financeira privada de detentores de títulos públicos enquanto destroem a poupança pública e travam a FBKF física.",
+      debate: "Na visão de fundos emprestáveis/NK, a despoupança pública pressiona juros e recursos reais em pleno emprego. Na visão de Balanços Setoriais (Godley/MMT/BoE), déficits públicos não destroem fundos privados — criam ativos financeiros privados; o travamento da FBKF vem dos juros altos, do custo do crédito e da restrição externa.",
     },
     {
       termo: "Vinculação Previdenciária do Salário Mínimo",
@@ -474,6 +474,48 @@
       oquee: "Plataformas digitais abertas operadas pelo Banco Central para baratear pagamentos instantâneos (Pix), compartilhar histórico de crédito (Open Finance) e tokenizar ativos/garantias (Drex).",
       exemplo: "O Pix consolidou o BCB como referência mundial em inovação financeira; no modelo BC-4, a agenda de Open Finance + garantias digitais ajuda a cortar o spread bancário em -6 p.p.",
       debate: "É um dos raros consensos entre todas as escolas econômicas sobre o BCB — o desafio atual é converter a inclusão digital em redução efetiva dos spreads de crédito (ainda em 20,9 p.p.).",
+    },
+    {
+      termo: "MMT (Teoria Monetária Moderna)",
+      cat: "Modelos & Estatística",
+      oquee: "Corrente macroeconômica (Lerner, Wray, Kelton, Dalto/Deccache) segundo a qual um Estado emissor de moeda fiduciária soberana não enfrenta risco técnico de insolvência na própria moeda; impostos e títulos regulam a demanda e os juros, não 'financiam' o gasto prévio.",
+      exemplo: "No Brasil, o Tesouro gasta em reais via Conta Única e o BCB administra reservas para sustentar a Selic — logo, o limite real do gasto público não é 'falta de reais', mas capacidade produtiva, inflação e divisas estrangeiras.",
+      debate: "Ortodoxos (Blanchard/Rogoff/Mankiw) alertam para inflação em pleno emprego, expectativas e prêmio de risco; críticos intra-heterodoxos (Vernengo/Fritz) destacam que na periferia a restrição externa (dólares) bate antes do pleno emprego.",
+    },
+    {
+      termo: "Balanços Setoriais (Wynne Godley)",
+      cat: "Fiscal & Dívida",
+      oquee: "Identidade contábil exata da macroeconomia SFC: a soma dos saldos financeiros líquidos do Setor Público, do Setor Privado e do Resto do Mundo é sempre zero (SF_pub + SF_priv + SF_ext ≡ 0).",
+      exemplo: "No Brasil em 2026*, o déficit público (-9,51% PIB) menos o déficit externo (-2,36% PIB) gerou superávit financeiro privado de +7,15% PIB. Já no auge da FBKF (2010–2013, >20,5% PIB), o setor privado operou em déficit financeiro (-0,6% a -1,5% PIB).",
+      debate: "Refuta o mito de que déficit público 'destrói' riqueza financeira privada, mas por ser uma identidade contábil ex-post não define sozinha a causalidade nem elimina riscos inflacionários ou de balanço de pagamentos.",
+    },
+    {
+      termo: "Moeda Endógena (Empréstimos Criam Depósitos)",
+      cat: "Juros & Moeda",
+      oquee: "Princípio operacional confirmado pelo Bank of England (2014) e pelo BIS (2015): bancos comerciais não esperam captar poupança prévia nem reservas para emprestar — ao conceder um empréstimo, criam simultaneamente um novo depósito bancário.",
+      exemplo: "No Brasil (2002–2026*), a Base Monetária caiu de 4,92% para 3,24% PIB enquanto o M4 saltou de 53,7% para 119,5% PIB (razão M4/Base triplicou de 10,9x para 36,9x), sem precedência estatística da Base sobre M4 ou Crédito.",
+      debate: "Hoje há amplo consenso operacional de que o 'multiplicador monetário fixo' não existe; o debate real deslocou-se para o custo do crédito (Selic e spread de ~21 p.p.) e os limites de recursos reais e inflação.",
+    },
+    {
+      termo: "Finance vs. Funding (Keynes)",
+      cat: "Juros & Moeda",
+      oquee: "Distinção de Keynes (1937) e do BIS (Borio & Disyatat): 'Finance' é o crédito de curto prazo que viabiliza iniciar o investimento ANTES de existir renda adicional; 'Funding' é a consolidação posterior dessa dívida em prazos longos com a poupança gerada depois.",
+      exemplo: "No Estudo 09 (2010–2026), o volume de crédito livre real e o juro real explicam 28,5%–32,4% da variação da FBKF brasileira, enquanto a taxa de poupança prévia (IBGE) tem efeito estatisticamente nulo (p = 0,869).",
+      debate: "Explica por que elevar a poupança cortando consumo não cria investimento automaticamente; por outro lado, economias com mercado de capitais curto e juros altos sofrem gargalos de funding para obras de longa maturação.",
+    },
+    {
+      termo: "Supermultiplicador Sraffiano",
+      cat: "Crescimento & Indústria",
+      oquee: "Teoria heterodoxa de crescimento (Serrano 1995; Freitas & Serrano 2015) na qual a expansão de longo prazo é liderada por gastos autônomos que não criam capacidade (gasto público, exportações, crédito), enquanto a FBKF privada é induzida pelo ajuste da capacidade à demanda.",
+      exemplo: "No Horse Race do Estudo 09 (2010–2026), o bloco Acelerador/Demanda liderou o poder explicativo da FBKF brasileira (36,4% do R² na amostra principal e 52,1% em 2004–2026).",
+      debate: "Explica bem ciclos de desaceleração pós-austeridade (2011–2016), mas encontra tensão no Brasil quando o consumo corrente do governo não puxa FBKF diretamente e quando booms de demanda vazam rapidamente para importações.",
+    },
+    {
+      termo: "Hierarquia Monetária Internacional & Restrição Externa",
+      cat: "Juros & Moeda",
+      oquee: "Conceito estruturalista/pós-keynesiano (Thirlwall; Fritz, Paula & Prates; Vernengo) que ordena as moedas pelo seu grau de aceitação e liquidez global: moedas periféricas como o Real sofrem maior volatilidade cambial e limite do balanço de pagamentos do que o Dólar ou o Euro.",
+      exemplo: "No Brasil, o único ciclo recente com FBKF acima de 20,5% PIB (2010–2013) elevou o déficit em transações correntes para 3,2%–3,9% PIB (4,5% em 2014), e o bloco externo explica 19,4%–25,6% da dinâmica da FBKF no Estudo 09.",
+      debate: "Serve de ponte crítica entre MMT e desenvolvimentismo: ter moeda soberana afasta calote técnico em reais, mas não dispensa reservas internacionais (US$ 360 bi), competitividade exportadora nem gestão prudente de juros e câmbio.",
     },
   ];
 
@@ -2953,7 +2995,7 @@
   // ========================================================================
   const e06State = {
     prodMode: "ga",
-    poupMode: "hist",
+    poupMode: "godley",
     smRegra: "Regra4B_Produtividade_Desvinc_Parcial_GND4",
     smSchool: "ambas",
   };
@@ -3096,10 +3138,30 @@
 
   function renderE06Poup() {
     const e06 = DATA.estudo06;
-    if (e06State.poupMode === "hist") {
+    const e09 = DATA.estudo09;
+    if (e06State.poupMode === "godley" && e09 && Array.isArray(e09.balancos_godley)) {
+      const rows = e09.balancos_godley;
+      document.getElementById("e06-poup-sub").textContent =
+        "Balanços Setoriais de Wynne Godley (2002–2026*, erro = 0,00): SF_priv + SF_pub + SF_ext ≡ 0. No auge da FBKF (2010–13), o setor privado operou em déficit financeiro; em 2023–26*, juros de 8,99% inflaram SF_priv a +7,15% PIB.";
+      renderLegend("legend-e06-poup", [
+        { label: "Saldo Financeiro Privado (% PIB)", color: COLORS.teal },
+        { label: "Saldo Setor Público — Nominal (% PIB)", color: COLORS.coral },
+        { label: "Saldo Resto do Mundo (-TC, % PIB)", color: COLORS.amber },
+      ]);
+      renderLineChart("chart-e06-poup", {
+        labels: rows.map((r) => String(r.periodo)),
+        ySuffix: "%",
+        refLines: [{ value: 0, color: COLORS.ink, label: "0% PIB", dash: "3,3" }],
+        series: [
+          { label: "Saldo Privado (SF_priv)", color: COLORS.teal, width: 2.7, values: rows.map((r) => r.SF_priv_pct_pib) },
+          { label: "Saldo Público (SF_pub)", color: COLORS.coral, width: 2.5, values: rows.map((r) => r.SF_pub_pct_pib) },
+          { label: "Setor Externo (SF_ext)", color: COLORS.amber, width: 2.2, dashed: true, values: rows.map((r) => r.SF_ext_bcb_pct_pib) },
+        ],
+      });
+    } else if (e06State.poupMode === "hist") {
       const rows = e06.poupanca_brasil.filter((r) => r.poupanca_publica_gnd4_pct !== null);
       document.getElementById("e06-poup-sub").textContent =
-        "Brasil 2003–2026* (% PIB): a poupança pública despencou de -1,55% a -8,96% acompanhando os juros (8,99%), enquanto a privada implícita subiu a 23,6% sem virar FBKF.";
+        "Contas Nacionais Brasil (2003–2026*, % PIB): a poupança pública contábil caiu a -8,96% acompanhando os juros (8,99%), enquanto a privada subiu a 23,6% sem virar FBKF física.";
       renderLegend("legend-e06-poup", [
         { label: "Poupança Privada Implícita (% PIB)", color: COLORS.teal },
         { label: "Poupança Bruta Total IBGE (% PIB)", color: COLORS.indigo },
@@ -3118,9 +3180,9 @@
     } else {
       const sfc = e06.sim_poupanca.filter((r) => r.modelo === "Modelo_A_SFC");
       const nk = e06.sim_poupanca.filter((r) => r.modelo === "Modelo_B_NK");
-      const labels = ["Base Inércia", "P1: Arrocho Consumo", "P2: Poupança Virtuosa"];
+      const labels = ["Base Inércia", "P1: Arrocho Consumo", "P2: Juros Baixos + Obras"];
       document.getElementById("e06-poup-sub").textContent =
-        "Simulação 2036: P1 (arrocho popular) gera o Paradoxo da Parcimônia (poupança não sobe e PIB/renda despencam); P2 leva Poupança Bruta e FBKF a ~20% PIB em ambas as escolas!";
+        "Simulação 2036 (Estudo 06): P1 (arrocho popular) gera Paradoxo da Parcimônia; P2 combina queda de juros/spread + obras + ajuste primário — ver ressalva do Estudo 09 sobre o papel de juros/crédito vs. aperto primário.";
       renderLegend("legend-e06-poup", [
         { label: "Poupança Bruta 2036 (SFC)", color: COLORS.teal },
         { label: "Poupança Bruta 2036 (NK)", color: COLORS.amber },
@@ -3141,19 +3203,19 @@
 
   function renderE06GrangerCard() {
     document.getElementById("e06-granger-card").innerHTML = `
-      <span class="badge badge-indigo">Causalidade de Granger · 11 Países (1991–2025)</span>
-      <h4 style="margin:.55rem 0 .4rem;font-family:var(--font-serif)">Quem Vem Primeiro: Poupança (Solow) ou Investimento/PIB (Keynes)?</h4>
-      <p style="font-size:.84rem;color:#3a4650;margin:0 0 .65rem">
-        Testamos estatisticamente os dois sentidos em primeiras diferenças (lags 1 a 3) no painel de 11 países e país por país:
+      <span class="badge badge-indigo">Re-auditoria · Estudo 09 (11 Países &amp; Brasil)</span>
+      <h4 style="margin:.55rem 0 .4rem;font-family:var(--font-serif)">Poupança Prévia ou Financiamento &amp; Demanda? O que os Dados Realmente Mostram</h4>
+      <p style="font-size:.82rem;color:#3a4650;margin:0 0 .6rem">
+        <strong>Nota de rigor (Estudo 09):</strong> a tese de que "poupança prévia financia investimento" é dos <em>Fundos Emprestáveis</em> — e <strong>não</strong> de Solow (1956), que modela efeitos <em>reais de nível</em> sem moeda nem bancos. Re-auditamos o teste de Granger (1992–2025) e o cruzamos com os motores trimestrais da FBKF no Brasil (<code>2010Q1–2026Q3</code>):
       </p>
       <div class="case-stats" style="background:var(--bg);padding:.75rem;border-radius:8px;border:1px solid var(--border)">
-        <div><span>Painel 11 Países (Solow):</span><br/><strong style="color:${COLORS.emerald}">Poupança → FBKF (p = 0,0003***)</strong></div>
-        <div><span>Painel 11 Países (Keynes):</span><br/><strong>FBKF → Poupança (p = 0,167, n.s.)</strong></div>
-        <div><span>Painel 11 Países (Solow):</span><br/><strong style="color:${COLORS.emerald}">Poupança → PIB (p = 0,011**)</strong></div>
-        <div><span>Brasil Isolado (1992–2023):</span><br/><strong style="color:${COLORS.amber}">PIB → Poupança (p = 0,029**)</strong></div>
+        <div><span>Brasil Isolado (IBGE / WDI):</span><br/><strong style="color:${COLORS.coral}">Δ Poupança → Δ FBKF é NULO (p = 0,869 / 0,187)</strong></div>
+        <div><span>Painel 11 Países (ctrl. ΔTC):</span><br/><strong style="color:${COLORS.teal}">ΔS → PIB some (p = 0,200); ΔFBKF → ΔS vira + (p = 0,036*)</strong></div>
+        <div><span>Identidade Contábil (11p):</span><br/><strong>ΔS → ΔFBKF | ΔTC (F=25,6) = ΔEstoques (F=25,6)</strong></div>
+        <div><span>Horse Race FBKF Brasil (M5):</span><br/><strong style="color:${COLORS.emerald}">Demanda (36,4%) + Crédito/Juros (28,5%) lideram</strong></div>
       </div>
-      <p style="font-size:.81rem;color:#3a4650;margin:.65rem 0 0">
-        <strong>Lição prática:</strong> no agregado internacional, países com poupança forte financiam ciclos mais altos de investimento (Solow). No Brasil, porém, tentar criar poupança <em>arrochando consumo popular</em> dispara o <strong>Paradoxo da Parcimônia</strong> (P1: Renda 40% cai <strong>-11% a -13%</strong> e poupança não sobe). O caminho consensual é <strong>P2</strong>: estancar a despoupança pública (<code>-8,96% → -1,7%/-2,8%</code> PIB) via queda de juros e incentivar reinvestimento corporativo em máquinas!
+      <p style="font-size:.80rem;color:#3a4650;margin:.6rem 0 0">
+        <strong>Síntese plural:</strong> no Brasil, <em>poupança prévia</em> não precede investimento, e aperto primário puro não elevou a FBKF (<code>p = 0,327</code>). Já <strong>juros nominais/reais altos</strong> (<code>p = 0,004</code>), <strong>crédito livre</strong> e <strong>demanda</strong> dominam o ciclo (e <code>M4/Base</code> triplicou de <code>10,9x</code> a <code>36,9x</code>, evidenciando moeda endógena). <em>Contrapontos:</em> em pleno emprego, recursos reais e expectativas ainda limitam o gasto (visão NK), e booms de FBKF acima de 20% (<code>2010–2013</code>) geraram déficits externos de <code>3,2%–3,9%</code> PIB (restrição externa).
       </p>
     `;
   }
@@ -4023,7 +4085,7 @@
   // ========================================================================
   function initGlobalNavigation() {
     document.getElementById("meta-geracao").textContent =
-      `Base embarcada gerada em ${DATA.meta.gerado_em_utc} (100% offline a partir de dados/processed/ e resultados auditados dos Estudos 01–08).`;
+      `Base embarcada gerada em ${DATA.meta.gerado_em_utc} (100% offline a partir de dados/processed/ e resultados auditados dos Estudos 01–09).`;
 
     document.getElementById("btn-dl-json").addEventListener("click", () => {
       downloadText("brasil_economia_dados_completos.json", JSON.stringify(DATA, null, 2), "application/json;charset=utf-8");

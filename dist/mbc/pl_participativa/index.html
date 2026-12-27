@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b4f3a" />
+  <meta name="description" content="Oficina de Projeto de Lei por Iniciativa Popular (MBC): 4 caminhos constitucionais, rastreador ao vivo de Sugestões Legislativas (SUGs) no Senado, construtor guiado de minuta (LC 95/98) e calculadora de assinaturas TSE." />
+  <title>Propor Lei (PL Participativa &amp; Iniciativa Popular) — Movimento Brasil Conhece (MBC)</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="../mbc-shell.css" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+</head>
+<body class="mode-cidadao">
+  <header class="hero">
+    <div class="container">
+      <div class="hero-top">
+        <div>
+          <div class="hero-eyebrow">
+            <span class="hero-dot" aria-hidden="true"></span>
+            <span>Pilar 5 · Democracia Participativa · Art. 61 §2º &amp; Art. 29 XIII CF/88</span>
+          </div>
+          <h1>Propor Lei: da ideia cidadã ao Congresso e à sua cidade</h1>
+          <p class="hero-lead">
+            Descubra qual dos <strong>4 caminhos constitucionais</strong> funciona de verdade hoje, acompanhe quais <strong>Sugestões Populares (SUGs)</strong> andam ou estão paradas no Senado, monte sua <strong>minuta de PL</strong> com checagem constitucional e calcule quantas assinaturas precisa pelo TSE.
+          </p>
+        </div>
+
+        <div class="mode-switch" role="group" aria-label="Modo de leitura">
+          <button type="button" class="mode-btn active" data-mode="cidadao" aria-pressed="true">Modo Cidadão</button>
+          <button type="button" class="mode-btn" data-mode="auditoria" aria-pressed="false">Modo Auditoria</button>
+        </div>
+      </div>
+
+      <div class="kpi-strip">
+        <div class="kpi-box">
+          <strong id="kpi-total-sugs">—</strong>
+          <span>SUGs do Senado monitoradas (2024–2026)</span>
+        </div>
+        <div class="kpi-box">
+          <strong id="kpi-sugs-tram">—</strong>
+          <span>Em tramitação ativa na CDH do Senado</span>
+        </div>
+        <div class="kpi-box">
+          <strong id="kpi-sugs-pl">—</strong>
+          <span>Aprovadas / convertidas em proposição</span>
+        </div>
+        <div class="kpi-box">
+          <strong id="kpi-meta-senado">20.000</strong>
+          <span>Apoios via Gov.br p/ virar SUG no Senado</span>
+        </div>
+        <div class="kpi-box">
+          <strong id="kpi-meta-federal">1,59 mi</strong>
+          <span>1% do eleitorado (Iniciativa Popular Federal)</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="protocol-banner" role="note">
+    <div class="container protocol-inner">
+      <p>
+        <strong>Zero coleta de CPF / Título de Eleitor (LGPD):</strong> o construtor de minuta e a folha de assinaturas rodam 100% no seu navegador. O apoio digital oficial acontece direto no <strong>e-Cidadania do Senado (Gov.br)</strong>.
+      </p>
+      <span class="protocol-meta" id="meta-auditoria">Dados oficiais: Senado Federal + TSE</span>
+    </div>
+  </div>
+
+  <nav class="tabs-bar" aria-label="Seções da Oficina de PL Participativa">
+    <div class="container tabs-inner">
+      <button type="button" class="tab-btn active" data-tab="tab-vitrine">Vitrine &amp; 4 Caminhos</button>
+      <button type="button" class="tab-btn" data-tab="tab-rastreador">Rastreador de SUGs (Senado)</button>
+      <button type="button" class="tab-btn" data-tab="tab-construtor">Construtor de Minuta PL</button>
+      <button type="button" class="tab-btn" data-tab="tab-calculadora">Calculadora TSE</button>
+      <button type="button" class="tab-btn" data-tab="tab-glossario">Glossário &amp; Regras</button>
+    </div>
+  </nav>
+
+  <main class="main-content" id="conteudo-principal">
+    <div class="container">
+      <div id="live-status" class="sr-only" role="status" aria-live="polite"></div>
+
+      <!-- ABA 1: VITRINE & 4 CAMINHOS -->
+      <section id="tab-vitrine" class="tab-panel active" aria-labelledby="h2-vitrine">
+        <div class="card" style="margin-bottom:20px">
+          <div class="section-head">
+            <div>
+              <h2 id="h2-vitrine">Qual caminho constitucional funciona melhor para sua ideia?</h2>
+              <p class="card-sub">Responda em 1 clique para ver a via recomendada hoje (sem pegadinhas e com base legal real).</p>
+            </div>
+            <div class="chips-row" id="wizard-caminhos" role="group" aria-label="Escolher objetivo da proposta">
+              <button type="button" class="chip active" data-via="todos">Ver todos os 4 caminhos</button>
+              <button type="button" class="chip" data-via="ecidadania_senado">100% digital hoje (Brasil)</button>
+              <button type="button" class="chip" data-via="municipal_5pct">Problema na minha cidade</button>
+              <button type="button" class="chip" data-via="clp_camara">Tenho associação / ONG</button>
+              <button type="button" class="chip" data-via="federal_1pct">Mobilização nacional (1%)</button>
+            </div>
+          </div>
+          <div id="grid-caminhos" class="cards-grid-2"></div>
+        </div>
+
+        <div class="card">
+          <div class="section-head">
+            <div>
+              <h2>Propostas-Piloto Cidadãs do Portal MBC (Consulta Aberta)</h2>
+              <p class="card-sub">
+                Minutas técnicas nascidas diretamente dos dados oficiais auditados no portal — prontas para debate público, adaptação na sua cidade ou protocolo no <strong>e-Cidadania do Senado</strong>.
+              </p>
+            </div>
+            <button type="button" class="btn btn-primary" data-jump-tab="tab-construtor">+ Criar minha própria minuta</button>
+          </div>
+          <div id="lista-propostas-piloto" class="cards-stack"></div>
+        </div>
+      </section>
+
+      <!-- ABA 2: RASTREADOR DE SUGs DO SENADO (ANTÍDOTO CONTRA A GAVETA) -->
+      <section id="tab-rastreador" class="tab-panel" aria-labelledby="h2-rastreador">
+        <div class="card">
+          <h2 id="h2-rastreador">Rastreador Público de Sugestões Populares (SUGs) no Senado</h2>
+          <p class="card-sub">
+            Acompanhe ao vivo todas as ideias populares que bateram <strong>20.000 apoios</strong> e viraram <strong>SUG</strong> na Comissão de Direitos Humanos e Legislação Participativa (CDH). Dados extraídos direto da API oficial do Senado Federal, sem acusações — apenas fatos, relatores e dias corridos.
+          </p>
+
+          <div class="mini-kpi-grid" id="sug-mini-kpis"></div>
+
+          <div class="filters-grid">
+            <label class="grow">
+              Buscar por tema, palavra-chave, número ou relator
+              <input type="search" id="filtro-sug-busca" class="search-input" aria-label="Buscar SUGs do Senado por tema, palavra-chave, número ou relator" placeholder="Ex.: BPC, imposto, saúde, servidor, Flávio Arns..." />
+            </label>
+            <label>
+              Recorte rápido
+              <select id="filtro-sug-status" class="select-input">
+                <option value="todas">Todas as SUGs (2024–2026)</option>
+                <option value="tramitando">Em tramitação na CDH</option>
+                <option value="paradas90">Tramitando sem mover há 90+ dias</option>
+                <option value="aprovadas">Aprovadas / transformadas em PL</option>
+              </select>
+            </label>
+            <label>
+              Tema cidadão
+              <select id="filtro-sug-tema" class="select-input">
+                <option value="">Todos os temas</option>
+              </select>
+            </label>
+            <label>
+              Ano
+              <select id="filtro-sug-ano" class="select-input">
+                <option value="">Todos os anos</option>
+                <option value="2026">2026</option>
+                <option value="2025">2025</option>
+                <option value="2024">2024</option>
+              </select>
+            </label>
+            <label>
+              Ordenar por
+              <select id="filtro-sug-ordem" class="select-input">
+                <option value="recentes">Mais recentes primeiro</option>
+                <option value="paradas_desc">Mais dias sem movimentação</option>
+              </select>
+            </label>
+          </div>
+
+          <p class="results-meta" id="contagem-sugs">Carregando SUGs oficiais...</p>
+          <div id="lista-sugs" class="cards-stack"></div>
+        </div>
+      </section>
+
+      <!-- ABA 3: CONSTRUTOR GUIADO DE MINUTA DE PL (LC 95/1998) -->
+      <section id="tab-construtor" class="tab-panel" aria-labelledby="h2-construtor">
+        <div class="card">
+          <div class="section-head">
+            <div>
+              <h2 id="h2-construtor">Construtor Guiado de Minuta de Projeto de Lei (LC nº 95/1998)</h2>
+              <p class="card-sub">
+                Estruture sua ideia em linguagem de lei com <strong>checagem automática de armadilhas constitucionais</strong> e gere o texto pronto para o <strong>e-Cidadania</strong> ou a <strong>Folha Oficial de Coleta de Assinaturas (PDF A4)</strong>. Tudo roda 100% no seu navegador.
+              </p>
+            </div>
+            <div class="chips-row">
+              <button type="button" class="btn btn-secondary btn-sm" id="btn-carregar-modelo-arvore">Usar modelo: Arborização</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="btn-carregar-modelo-emenda">Usar modelo: Emendas Pix</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="btn-limpar-builder">Limpar formulário</button>
+            </div>
+          </div>
+
+          <div class="builder-grid">
+            <div class="builder-form">
+              <div class="form-row-2">
+                <label>
+                  Esfera da Lei
+                  <select id="pl-esfera" class="select-input">
+                    <option value="federal">Federal (Congresso / e-Cidadania Senado)</option>
+                    <option value="municipal">Municipal (Câmara dos Vereadores · 5%)</option>
+                    <option value="estadual">Estadual (Assembleia Legislativa)</option>
+                  </select>
+                </label>
+                <label>
+                  Cidade ou Estado (se municipal/estadual)
+                  <input type="text" id="pl-local" class="search-input" placeholder="Ex.: São Paulo / SP (opcional)" />
+                </label>
+              </div>
+
+              <label>
+                Título curto da proposta (máx. 120 caracteres)
+                <input type="text" id="pl-titulo" class="search-input" maxlength="120" placeholder="Ex.: Transparência Mensal de Árvores Plantadas e Cortadas" />
+              </label>
+
+              <label>
+                Ementa (resumo em 1 frase do que a lei faz)
+                <textarea id="pl-ementa" class="textarea-input" rows="2" placeholder="Ex.: Dispõe sobre a publicação mensal, em formato aberto, do saldo líquido de arborização urbana..."></textarea>
+              </label>
+
+              <label>
+                Artigos da Lei (1 artigo por linha — padrão LC nº 95/1998)
+                <textarea id="pl-artigos" class="textarea-input" rows="7" placeholder="Art. 1º Esta Lei estabelece...&#10;Art. 2º Os órgãos públicos divulgarão mensalmente...&#10;Art. 3º Esta Lei entra em vigor na data de sua publicação."></textarea>
+              </label>
+
+              <label>
+                Justificativa (por que essa lei resolve um problema real? Cite dados oficiais)
+                <textarea id="pl-justificativa" class="textarea-input" rows="4" placeholder="Explique o problema com dados oficiais, quem se beneficia e por que não cria despesa irregular..."></textarea>
+              </label>
+            </div>
+
+            <div class="builder-preview-col">
+              <div class="check-card" id="pl-checklist-box" aria-live="polite">
+                <h3>Checklist Constitucional &amp; Técnica</h3>
+                <ul id="pl-checklist-itens"></ul>
+              </div>
+
+              <div class="preview-card">
+                <div class="preview-head">
+                  <h3>Prévia Oficial da Minuta</h3>
+                  <span class="pill" id="pl-char-count">0 caracteres</span>
+                </div>
+                <pre class="minuta-pre" id="pl-preview-texto"></pre>
+                <div class="actions-row">
+                  <button type="button" class="btn btn-primary" id="btn-copiar-ecidadania">Copiar p/ e-Cidadania</button>
+                  <button type="button" class="btn btn-secondary" id="btn-baixar-minuta">Baixar Minuta (.TXT)</button>
+                  <button type="button" class="btn btn-secondary" id="btn-imprimir-folha">Imprimir Folha de Assinaturas (A4)</button>
+                </div>
+                <div style="margin-top:10px">
+                  <a class="btn btn-secondary btn-sm" href="https://www12.senado.leg.br/ecidadania/principalideia" target="_blank" rel="noopener noreferrer">Protocolar no Portal e-Cidadania (Gov.br) ↗</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABA 4: CALCULADORA OFICIAL DE ASSINATURAS (TSE) -->
+      <section id="tab-calculadora" class="tab-panel" aria-labelledby="h2-calc">
+        <div class="card">
+          <h2 id="h2-calc">Calculadora Oficial de Assinaturas (Base Eleitorado TSE)</h2>
+          <p class="card-sub">
+            Veja quantas assinaturas válidas de eleitores a Constituição exige na sua cidade ou no Brasil inteiro — já incluindo uma <strong>margem de segurança (+15%)</strong> recomendada por juristas para compensar rasuras ou títulos irregulares.
+          </p>
+
+          <div class="cards-grid-2" style="margin-top:16px">
+            <article class="calc-box">
+              <span class="pill pill-gold">Art. 29, XIII CF/88 · 5% do eleitorado</span>
+              <h3>Iniciativa Popular Municipal (Sua Cidade)</h3>
+              <label style="margin-top:10px">
+                Escolha uma capital (referência TSE)
+                <select id="calc-uf-select" class="select-input"></select>
+              </label>
+              <label style="margin-top:10px">
+                Ou digite o nº exato de eleitores da sua cidade (TSE)
+                <input type="number" id="calc-mun-eleitores" class="search-input" min="500" step="100" value="9322000" />
+              </label>
+              <div class="calc-result-grid" id="calc-mun-resultado"></div>
+              <p class="card-sub" style="margin-top:10px">
+                Confira o total oficial atualizado do seu município nas <a href="https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home" target="_blank" rel="noopener noreferrer">Estatísticas do Eleitorado (TSE) ↗</a>.
+              </p>
+            </article>
+
+            <article class="calc-box">
+              <span class="pill pill-emerald">Art. 61, § 2º CF/88 · 1% Brasil + 5 UFs (0,3%)</span>
+              <h3>Iniciativa Popular Federal (Câmara dos Deputados)</h3>
+              <div class="calc-result-grid" id="calc-fed-resultado"></div>
+              <p class="card-sub" style="margin-top:10px">
+                <strong>Regra dos 5 estados:</strong> além de atingir 1% do Brasil (~1,59 milhão), é obrigatório alcançar no mínimo <strong>0,3% dos eleitores em pelo menos 5 estados diferentes</strong>. Veja o piso de cada UF abaixo:
+              </p>
+            </article>
+          </div>
+
+          <div class="table-wrap" style="margin-top:18px">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Estado (UF)</th>
+                  <th>Região</th>
+                  <th class="num">Eleitores (Ref. TSE)</th>
+                  <th class="num">Piso 0,3% (PL Federal)</th>
+                  <th>Capital</th>
+                  <th class="num">5% na Capital (PL Municipal)</th>
+                </tr>
+              </thead>
+              <tbody id="tabela-tse-ufs"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABA 5: GLOSSÁRIO & REGRAS -->
+      <section id="tab-glossario" class="tab-panel" aria-labelledby="h2-gloss">
+        <div class="card" style="margin-bottom:20px">
+          <h2 id="h2-gloss">Glossário Legislativo Participativo (Sem Juridiquês)</h2>
+          <p class="card-sub">Entenda os 6 termos essenciais para propor e acompanhar leis sem cair em armadilhas burocráticas.</p>
+          <div id="lista-glossario-pl" class="cards-grid-2" style="margin-top:14px"></div>
+        </div>
+
+        <div class="card">
+          <h3>Fontes Oficiais &amp; Auditoria de Integridade</h3>
+          <p class="card-sub">Todas as fontes primárias deste módulo passam por verificação de integridade (SHA-256), checagem LGPD e protocolo de não-acusação.</p>
+          <div id="lista-fontes-pl" class="cards-stack" style="margin-top:12px"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Movimento Brasil Conhece (MBC) — Pilar 5 · Propor Lei (PL Participativa)</strong>
+        <p>Constituição Federal (Art. 29 XIII &amp; Art. 61 §2º) · Lei 9.709/1998 · API Dados Abertos Senado · TSE · Zero CDNs.</p>
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">Início MBC</a>
+        <a href="../congresso/index.html">Congresso</a>
+        <a href="../emendas/index.html">Emendas</a>
+        <a href="../meio_ambiente/index.html">Meio Ambiente</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="dados_pl_participativa.js"></script>
+  <script src="app.js"></script>
+  <script src="../mbc-nav-manifest.js"></script>
+  <script src="../mbc-shell.js" data-mbc-module="pl_participativa" data-mbc-root="../"></script>
+</body>
+</html>

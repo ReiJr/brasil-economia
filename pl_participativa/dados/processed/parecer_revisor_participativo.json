@@ -1,0 +1,44 @@
+{
+  "veredito": "APROVADO",
+  "auditado_em": "2026-12-27T00:17:21.003Z",
+  "checks_aprovados": 7,
+  "total_checks": 7,
+  "total_erros": 0,
+  "checks": [
+    {
+      "criterio": "Integridade SHA-256 dos dados brutos (Senado + TSE)",
+      "status": "APROVADO",
+      "detalhe": "2 fontes verificadas"
+    },
+    {
+      "criterio": "Conformidade LGPD (zero CPF / dados pessoais)",
+      "status": "APROVADO",
+      "detalhe": "Zero dados pessoais coletados ou expostos"
+    },
+    {
+      "criterio": "Consistência numérica (todos os valores finitos e válidos)",
+      "status": "APROVADO",
+      "detalhe": "Todos os números válidos"
+    },
+    {
+      "criterio": "Protocolo de Não-Acusação e linguagem apartidária",
+      "status": "APROVADO",
+      "detalhe": "Linguagem técnica e consultiva"
+    },
+    {
+      "criterio": "Proveniência obrigatória em 100% das SUGs",
+      "status": "APROVADO",
+      "detalhe": "76 SUGs com SHA-256"
+    },
+    {
+      "criterio": "Contraponto equilibrado e artigos LC 95/98 nas propostas-piloto",
+      "status": "APROVADO",
+      "detalhe": "2 propostas-piloto auditadas"
+    },
+    {
+      "criterio": "Cobertura nacional na Calculadora TSE (27 UFs)",
+      "status": "APROVADO",
+      "detalhe": "27/27 UFs carregadas"
+    }
+  ]
+}

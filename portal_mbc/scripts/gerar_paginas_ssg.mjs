@@ -1581,15 +1581,100 @@ function gerarPaginaDiretorio({ distDir, todasPaginas, artigos, dataIso }) {
   gravarHtml(distDir, 'diretorio/index.html', html);
 }
 
-export function gerarTodasPaginasSsg({ distDir, sim, radar, cong, meioAmb, contrato, municipiosTodos, parlamentaresTodos, geradoEm }) {
+// ============================================================================
+// 4B. PL PARTICIPATIVA — PÁGINAS DEDICADAS DAS PROPOSTAS-PILOTO CIDADÃS
+// ============================================================================
+function gerarPaginasPlParticipativa({ distDir, plPart, dataIso }) {
+  const geradas = [];
+  if (!plPart?.propostas_piloto?.length) return geradas;
+
+  for (const p of plPart.propostas_piloto) {
+    const slug = slugify(p.slug);
+    if (!slug) continue;
+    const rel = `pl_participativa/propostas/${slug}/index.html`;
+
+    const artigosHtml = (p.artigos || []).map((a) => `<li>${escHtml(a)}</li>`).join('');
+    const bodyHtml = `
+      <div class="ssg-note">
+        <strong>Proposta Cidadã em Consulta Aberta (Apartidária):</strong> texto técnico no padrão da Lei Complementar nº 95/1998, acompanhado de dados públicos auditados e contraponto equilibrado.
+      </div>
+      <section class="ssg-card">
+        <h2>Ementa &amp; Justificativa Baseada em Dados Oficiais</h2>
+        <p><strong>Ementa:</strong> ${escHtml(p.ementa)}</p>
+        <p>${escHtml(p.justificativa_dados)}</p>
+      </section>
+      <section class="ssg-card">
+        <h2>Minuta Articulada (Padrão LC nº 95/1998)</h2>
+        <ol class="ssg-list">${artigosHtml}</ol>
+      </section>
+      <section class="ssg-card">
+        <h2>Contraponto Equilibrado (Desafios Reais)</h2>
+        <p>${escHtml(p.contraponto_equilibrado)}</p>
+        <div class="ssg-pill-row" style="margin-top:14px">
+          <a class="btn btn-primary" href="${escHtml(p.url_ecidadania)}" target="_blank" rel="noopener noreferrer">Apoiar / Protocolar no e-Cidadania (Gov.br) ↗</a>
+          <a class="btn btn-secondary" href="../../index.html?tab=tab-construtor&amp;proposta=${escHtml(slug)}">Personalizar no Construtor de PL →</a>
+          <a class="btn btn-secondary" href="../../../${escHtml(p.fonte_dados_mbc)}">Ver dados oficiais no MBC →</a>
+        </div>
+      </section>
+    `;
+
+    const html = renderLayoutSsg({
+      titulo: `Proposta de Lei Cidadã: ${p.titulo}`,
+      descricao: p.resumo_cidadao,
+      urlRel: rel,
+      depth: 3,
+      moduloId: 'pl_participativa',
+      eyebrow: 'Pilar 5 · PL Participativa · Minuta Cidadã (LC 95/1998)',
+      h1: p.titulo,
+      lead: p.resumo_cidadao,
+      breadcrumbs: [{ name: 'Propor Lei', href: 'pl_participativa/index.html', url: 'pl_participativa/index.html' }],
+      kpis: [
+        { valor: '20.000', rotulo: 'Apoios p/ virar SUG no Senado', sub: 'Via e-Cidadania (Gov.br)' },
+        { valor: `${(p.artigos || []).length} artigos`, rotulo: 'Texto Articulado LC 95/98', sub: 'Pronto para consulta e protocolo' },
+        { valor: '100% LGPD', rotulo: 'Zero coleta de CPF', sub: 'Apoio oficial direto no Senado' },
+      ],
+      ctaPrimary: { href: `../../index.html?tab=tab-construtor&proposta=${slug}`, label: 'Abrir no Construtor de PL / Folha A4 →' },
+      ctaSecondary: { href: '../../index.html?tab=tab-rastreador', label: 'Ver Rastreador de SUGs' },
+      bodyHtml,
+      jsonLdNodes: [
+        {
+          '@type': 'Article',
+          headline: p.titulo,
+          description: p.resumo_cidadao,
+          dateModified: dataIso,
+          inLanguage: 'pt-BR',
+          isAccessibleForFree: true,
+        },
+      ],
+      dataIso,
+    });
+
+    gravarHtml(distDir, rel, html);
+    geradas.push({
+      pilar: 'pl_participativa',
+      categoria: 'PL Participativa — Propostas Cidadãs',
+      titulo: p.titulo,
+      subtitulo: p.resumo_cidadao.slice(0, 110),
+      urlRel: `pl_participativa/propostas/${slug}/`,
+      urlAbs: `${SITE_BASE}/pl_participativa/propostas/${slug}/`,
+      priority: '0.85',
+      changefreq: 'weekly',
+    });
+  }
+
+  return geradas;
+}
+
+export function gerarTodasPaginasSsg({ distDir, sim, radar, cong, meioAmb, plPart, contrato, municipiosTodos, parlamentaresTodos, geradoEm }) {
   const dataIso = (geradoEm || new Date().toISOString()).slice(0, 10);
 
   const pagEco = gerarPaginasEconomia({ distDir, sim, dataIso });
   const { geradas: pagEme } = gerarPaginasEmendas({ distDir, contrato, radar, municipiosTodos, parlamentaresTodos, dataIso });
   const { geradas: pagCong, propSlugMap } = gerarPaginasCongresso({ distDir, cong, meioAmb, dataIso });
   const { geradas: pagAmb, mitoSlugMap } = gerarPaginasMeioAmbiente({ distDir, meioAmb, propSlugMap, dataIso });
+  const pagPl = gerarPaginasPlParticipativa({ distDir, plPart, dataIso });
 
-  const todasPaginas = [...pagEco, ...pagAmb, ...pagCong, ...pagEme];
+  const todasPaginas = [...pagEco, ...pagAmb, ...pagPl, ...pagCong, ...pagEme];
   gerarPaginaDiretorio({
     distDir,
     todasPaginas,
@@ -1620,6 +1705,7 @@ export function gerarTodasPaginasSsg({ distDir, sim, radar, cong, meioAmb, contr
       emendas: pagEme.length,
       congresso: pagCong.length,
       meio_ambiente: pagAmb.length,
+      pl_participativa: pagPl.length,
       diretorio: 1,
     },
     paginas: todasPaginas,
