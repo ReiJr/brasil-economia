@@ -113,6 +113,9 @@ function auditarPaginaHtml(relPath, html) {
   const temCdnOuPixel = /https?:\/\/.*(cdn|googleapis|unpkg|jsdelivr|cloudflare|connect\.facebook\.net|googletagmanager|analytics)/i.test(html);
   add('zero_cdns_trackers', !temCdnOuPixel, 'Privacidade & Performance', 'Zero CDNs externos e zero pixels/rastreadores', 'P0');
 
+  // Design System Unificado (Padrão Propor Lei)
+  add('design_system_unificado', html.includes('mbc-design-system.css'), 'Design System MBC', 'Carrega a folha única mbc-design-system.css (Padrão Propor Lei)', 'P1');
+
   return { pagina: relPath, checks, achados };
 }
 
@@ -125,9 +128,17 @@ export function auditarPortalUxUi() {
   for (const ssgSample of [
     'diretorio/index.html',
     'artigos/china-poupanca-divida/index.html',
+    'economia/index.html',
+    'economia/simulador/index.html',
+    'economia/banco-central/index.html',
     'economia/estudos/equipe-economica-trabuco-2027-2036/index.html',
+    'emendas/index.html',
+    'emendas/bancada/index.html',
     'emendas/uf/sp/index.html',
+    'congresso/index.html',
+    'congresso/votacoes/index.html',
     'congresso/votacoes/msc-112-2026/index.html',
+    'meio_ambiente/escala-real/index.html',
     'meio_ambiente/mitos/agua-banho/index.html',
   ]) {
     if (fs.existsSync(path.join(DIST, ssgSample)) && !paginasCore.includes(ssgSample)) {

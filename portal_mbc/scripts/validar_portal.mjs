@@ -25,6 +25,7 @@ if (!fs.existsSync(DIST)) {
 // 1. Arquivos essenciais presentes
 const obrigatorios = [
   'index.html',
+  'mbc-design-system.css',
   'styles.css',
   'app.js',
   'dados_portal.js',
@@ -67,7 +68,7 @@ for (const rel of obrigatorios) {
 if (falhas === 0) ok(`Todos os ${obrigatorios.length} arquivos essenciais presentes em dist/mbc`);
 
 // 2. Zero CDNs externos no Portal MBC
-const arquivosSemCdn = ['index.html', 'styles.css', 'mbc-shell.css', 'congresso/index.html', 'artigos/index.html', 'boletins/index.html', 'sobre/index.html'];
+const arquivosSemCdn = ['index.html', 'mbc-design-system.css', 'styles.css', 'mbc-shell.css', 'congresso/index.html', 'artigos/index.html', 'boletins/index.html', 'sobre/index.html'];
 for (const rel of arquivosSemCdn) {
   const txt = fs.readFileSync(path.join(DIST, rel), 'utf8');
   if (/https?:\/\/.*(cdn|googleapis|unpkg|jsdelivr|cloudflare)/i.test(txt)) {

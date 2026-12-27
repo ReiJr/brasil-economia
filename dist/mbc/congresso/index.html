@@ -4,8 +4,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#0b4f3a" />
-  <title>Dia Legislativo Federal (Congresso) — Movimento Brasil Conhece (MBC)</title>
+  <title>Congresso Nacional em Português Claro — Balanço Legislativo 2026 — Movimento Brasil Conhece (MBC)</title>
   <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Retrospectiva oficial e apartidária do Congresso Nacional em 2026: ritmo mensal, temas mais votados, tipos de proposição (PL, PEC, MPV) e principais votações no" />
+  <link rel="canonical" href="https://brasilconhece.com.br/congresso/index.html" />
+  <meta property="og:site_name" content="Movimento Brasil Conhece (MBC)" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Congresso Nacional em Português Claro — Balanço Legislativo 2026 — Movimento Brasil Conhece (MBC)" />
+  <meta property="og:description" content="Retrospectiva oficial e apartidária do Congresso Nacional em 2026: ritmo mensal, temas mais votados, tipos de proposição (PL, PEC, MPV) e principais votações no" />
+  <meta property="og:url" content="https://brasilconhece.com.br/congresso/index.html" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Congresso Nacional em Português Claro — Balanço Legislativo 2026 — Movimento Brasil Conhece (MBC)","description":"Retrospectiva oficial e apartidária do Congresso Nacional em 2026: ritmo mensal, temas mais votados, tipos de proposição (PL, PEC, MPV) e principais votações no","url":"https://brasilconhece.com.br/congresso/index.html","inLanguage":"pt-BR","isAccessibleForFree":true},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://brasilconhece.com.br/"},{"@type":"ListItem","position":2,"name":"Congresso","item":"https://brasilconhece.com.br/congresso/index.html"}]}]}</script>
+  <link rel="stylesheet" href="../mbc-design-system.css" />
   <link rel="stylesheet" href="../mbc-shell.css" />
   <link rel="manifest" href="../manifest.webmanifest" />
 </head>
@@ -67,12 +76,12 @@
 
   <nav class="tabs-bar" aria-label="Seções do Dia Legislativo Federal">
     <div class="container tabs-inner">
-      <button type="button" class="tab-btn active" data-tab="tab-balanco">Balanço 2026</button>
-      <button type="button" class="tab-btn" data-tab="tab-votacoes">Placar &amp; Votações</button>
-      <button type="button" class="tab-btn" data-tab="tab-pauta">Pauta do Plenário</button>
-      <button type="button" class="tab-btn" data-tab="tab-parlamentares">Parlamentares (Votos × Emendas)</button>
-      <button type="button" class="tab-btn" data-tab="tab-lai">Transparência &amp; Minutas LAI</button>
-      <button type="button" class="tab-btn" data-tab="tab-glossario">Glossário Legislativo</button>
+      <a class="tab-btn active" href="index.html" data-tab="tab-balanco" aria-current="page">Balanço 2026</a>
+      <a class="tab-btn" href="votacoes/index.html" data-tab="tab-votacoes">Placar &amp; Votações</a>
+      <a class="tab-btn" href="pauta/index.html" data-tab="tab-pauta">Pauta do Plenário</a>
+      <a class="tab-btn" href="parlamentares/index.html" data-tab="tab-parlamentares">Parlamentares (Votos × Emendas)</a>
+      <a class="tab-btn" href="lai/index.html" data-tab="tab-lai">Transparência &amp; Minutas LAI</a>
+      <a class="tab-btn" href="glossario/index.html" data-tab="tab-glossario">Glossário Legislativo</a>
     </div>
   </nav>
 
@@ -164,7 +173,7 @@
           <select id="filtro-partido-voto" aria-label="Destacar partido">
             <option value="">Todos os Partidos</option>
           </select>
-          <input type="search" id="filtro-busca-vot" placeholder="Buscar PL, PLP, PEC, tema ou parlamentar..." />
+          <input type="search" id="filtro-busca-vot" aria-label="Buscar votações por PL, PLP, PEC, tema ou parlamentar" placeholder="Buscar PL, PLP, PEC, tema ou parlamentar..." />
           <label class="check-label">
             <input type="checkbox" id="filtro-so-merito" checked />
             Ocultar requerimentos/destaques
@@ -182,7 +191,7 @@
             <option value="camara">Câmara dos Deputados</option>
             <option value="senado">Senado Federal</option>
           </select>
-          <input type="search" id="filtro-pauta-busca" placeholder="Buscar na pauta por número da proposição, relator ou tema..." />
+          <input type="search" id="filtro-pauta-busca" aria-label="Buscar na pauta do plenário por proposição, relator ou tema" placeholder="Buscar na pauta por número da proposição, relator ou tema..." />
         </div>
         <div id="lista-pauta" class="cards-stack"></div>
       </section>
@@ -201,7 +210,7 @@
           <select id="filtro-parl-partido" aria-label="Partido do parlamentar">
             <option value="">Todos os Partidos</option>
           </select>
-          <input type="search" id="filtro-parl-busca" placeholder="Buscar deputado ou senador por nome..." />
+          <input type="search" id="filtro-parl-busca" aria-label="Buscar deputado ou senador por nome" placeholder="Buscar deputado ou senador por nome..." />
         </div>
         <p class="card-sub" id="resumo-filtro-parl" style="margin-bottom:10px"></p>
         <div class="card">
@@ -259,7 +268,7 @@
       <!-- ABA 5: GLOSSÁRIO LEGISLATIVO -->
       <section id="tab-glossario" class="tab-panel">
         <div class="filter-bar">
-          <input type="search" id="filtro-glossario" placeholder="Buscar termo legislativo (ex.: PEC, Urgência, Destaque, Obstrução, Art. 113)..." />
+          <input type="search" id="filtro-glossario" aria-label="Buscar termo no glossário legislativo" placeholder="Buscar termo legislativo (ex.: PEC, Urgência, Destaque, Obstrução, Art. 113)..." />
         </div>
         <div id="lista-glossario" class="cards-grid-2"></div>
       </section>
@@ -274,6 +283,7 @@
   </footer>
 
   <script src="dados_congresso.js"></script>
+    <script>window.MBC_INITIAL_TAB="tab-balanco";window.MBC_SUBTOPIC_ROOT="";</script>
   <script src="app.js"></script>
   <script src="../mbc-nav-manifest.js"></script>
   <script src="../mbc-shell.js" data-mbc-module="congresso" data-mbc-root="../"></script>

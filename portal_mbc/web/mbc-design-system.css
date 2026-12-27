@@ -1,0 +1,473 @@
+/* ============================================================================
+   Movimento Brasil Conhece (MBC) — Design System Unificado (Padrão Propor Lei)
+   ÚNICA FONTE DE VERDADE visual para 100% do Portal MBC:
+   Home, Economia, Emendas, Congresso, Meio Ambiente, Propor Lei, Artigos,
+   Boletins, Quem Somos, Protocolo & API e todas as subpáginas MPA/SSG.
+
+   Qualquer evolução visual feita neste arquivo propaga automaticamente para
+   todo o portal. Zero CDNs externos · WCAG 2.2 AA · Mobile-First.
+   ============================================================================ */
+
+:root {
+  --bg: #f5f7f5;
+  --surface: #ffffff;
+  --surface-soft: #eef3f0;
+  --surface-warm: #faf9f5;
+  --ink: #102029;
+  --ink-soft: #334752;
+  --muted: #586c77;
+  --border: #dce4df;
+  --border-strong: #c4d2ca;
+
+  --emerald: #0b4f3a;
+  --emerald-dark: #073829;
+  --emerald-soft: #e4f3ec;
+  --blue: #15538a;
+  --blue-soft: #e8f1fa;
+  --gold: #8c5a04;
+  --gold-bright: #e5a928;
+  --gold-soft: #fdf4df;
+  --purple: #5b21b6;
+  --purple-soft: #f3ecff;
+  --red: #a31f16;
+  --red-soft: #fde8e6;
+
+  --radius: 14px;
+  --radius-sm: 10px;
+  --shadow-sm: 0 2px 8px rgba(16, 32, 41, 0.05);
+  --shadow-md: 0 10px 26px rgba(16, 32, 41, 0.09);
+
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-serif: Georgia, Cambria, "Times New Roman", serif;
+  --font-mono: ui-monospace, "Cascadia Code", Consolas, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.56;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.main-content {
+  padding: 24px 0 56px;
+}
+
+.main-wrap {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 24px 20px 56px;
+}
+
+/* ==========================================================================
+   HERO UNIFICADO (PADRÃO PROPOR LEI)
+   ========================================================================== */
+.hero {
+  background:
+    radial-gradient(circle at 86% 16%, rgba(229, 169, 40, 0.2), transparent 44%),
+    linear-gradient(135deg, #073829 0%, #0b4f3a 52%, #113c5d 100%);
+  color: #ffffff;
+  padding: 34px 0 38px;
+  border-bottom: 3px solid var(--gold-bright);
+}
+
+.hero:has(.hero-inner) {
+  padding: 44px 0 58px;
+}
+
+.hero-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #eaf7f1;
+  margin-bottom: 12px;
+}
+
+.hero-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--gold-bright);
+  flex-shrink: 0;
+}
+
+.hero h1 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.62rem, 3vw, 2.35rem);
+  line-height: 1.16;
+  margin: 0 0 10px;
+  color: #ffffff;
+  letter-spacing: -0.015em;
+}
+
+.hero-lead {
+  color: #e2f2eb;
+  max-width: 68ch;
+  margin: 0;
+  font-size: 0.99rem;
+  line-height: 1.56;
+}
+
+/* Seletor Modo Cidadão / Modo Auditoria (Técnico) */
+.mode-switch {
+  display: inline-flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 999px;
+  padding: 4px;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.mode-btn {
+  border: 0;
+  background: transparent;
+  color: #e6f4ee;
+  padding: 8px 14px;
+  min-height: 38px;
+  border-radius: 999px;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 0.84rem;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.mode-btn:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.mode-btn.active {
+  background: #ffffff;
+  color: var(--emerald-dark);
+}
+
+/* Faixa de Big Numbers / KPIs no Hero */
+.kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.kpi-box {
+  background: rgba(255, 255, 255, 0.11);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  padding: 13px 15px;
+}
+
+.kpi-box strong {
+  display: block;
+  font-size: 1.42rem;
+  line-height: 1.15;
+  color: #ffffff;
+  font-variant-numeric: tabular-nums;
+}
+
+.kpi-box span {
+  display: block;
+  font-size: 0.78rem;
+  color: #d5ebe1;
+  margin-top: 4px;
+  line-height: 1.32;
+}
+
+.kpi-box .kpi-box-lbl {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.8rem;
+}
+
+/* ==========================================================================
+   FAIXA DE PROTOCOLO E CONFIANÇA (PADRÃO PROPOR LEI)
+   ========================================================================== */
+.protocol-banner {
+  background: #fbf9f3;
+  border-bottom: 1px solid #e7dec8;
+  padding: 12px 0;
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+}
+
+.protocol-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.protocol-inner p,
+.protocol-text {
+  margin: 0;
+}
+
+.protocol-meta {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--emerald);
+}
+
+/* ==========================================================================
+   BARRA DE SUBTÓPICOS (URLs DEDICADAS · SEM CORTE NO DESKTOP E MOBILE)
+   ========================================================================== */
+.tabs-bar {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+body.mbc-has-shell .tabs-bar {
+  top: var(--mbc-bar-h, 52px);
+}
+
+.tabs-inner {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 10px 20px;
+}
+
+.tab-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ink-soft);
+  padding: 8px 14px;
+  min-height: 38px;
+  border-radius: 999px;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 0.86rem;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+}
+
+.tab-btn:hover {
+  background: var(--surface-soft);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.tab-btn.active,
+.tab-btn[aria-current="page"] {
+  background: var(--emerald);
+  color: #ffffff;
+  border-color: var(--emerald);
+}
+
+.tab-btn.active:hover,
+.tab-btn[aria-current="page"]:hover {
+  background: var(--emerald-dark);
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   CARDS, BOTÕES, PILLS & GRADE DE ENTRADA (PADRÃO PROPOR LEI)
+   ========================================================================== */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px;
+  box-shadow: var(--shadow-sm);
+}
+
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.card-sub {
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.52;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: 10px;
+  padding: 9px 15px;
+  min-height: 40px;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 0.86rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.14s ease, border-color 0.14s ease, transform 0.12s ease;
+}
+
+.btn:hover {
+  background: var(--surface-soft);
+  border-color: var(--emerald);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: var(--emerald);
+  border-color: var(--emerald);
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background: var(--emerald-dark);
+  border-color: var(--emerald-dark);
+  color: #ffffff;
+}
+
+.btn-secondary {
+  background: var(--emerald-soft);
+  border-color: #b7d7c8;
+  color: var(--emerald-dark);
+}
+
+.btn-secondary:hover {
+  background: #d3ebdf;
+  color: var(--emerald-dark);
+}
+
+.btn-sm {
+  padding: 6px 12px;
+  min-height: 34px;
+  font-size: 0.8rem;
+}
+
+/* Grade de cartões de entrada (4 cores de destaque no topo, padrão Propor Lei) */
+.mbc-home-grid,
+.pl-home-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+}
+
+.mbc-home-card,
+.pl-home-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--emerald);
+  border-radius: var(--radius);
+  padding: 18px;
+  text-decoration: none;
+  color: var(--ink);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.mbc-home-card:hover,
+.pl-home-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  text-decoration: none;
+}
+
+.mbc-home-card.is-emerald,
+.pl-home-card.is-emerald { border-top-color: var(--emerald); }
+.mbc-home-card.is-blue,
+.pl-home-card.is-blue    { border-top-color: var(--blue); }
+.mbc-home-card.is-gold,
+.pl-home-card.is-gold    { border-top-color: var(--gold-bright); }
+.mbc-home-card.is-purple,
+.pl-home-card.is-purple  { border-top-color: var(--purple); }
+
+/* ==========================================================================
+   ACESSIBILIDADE WCAG 2.2 AA & RESPONSIVIDADE GLOBAL
+   ========================================================================== */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--gold-bright);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (max-width: 960px) {
+  .container {
+    padding: 0 16px;
+  }
+  .main-wrap {
+    padding: 20px 16px 48px;
+  }
+  .hero {
+    padding: 28px 0 34px;
+  }
+  .tabs-inner {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding: 10px 16px;
+    scrollbar-width: thin;
+    -webkit-overflow-scrolling: touch;
+  }
+  .card {
+    padding: 18px 16px;
+  }
+}

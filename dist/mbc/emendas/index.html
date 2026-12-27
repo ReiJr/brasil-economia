@@ -3,9 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Radar Consultivo de Emendas Parlamentares das 27 UFs do Brasil (2024–2026): Transferegov, CGU, PNCP, Receita Federal, TCEs e minutas LAI auditáveis." />
-  <title>Brasil Conhece — Radar Consultivo de Emendas &amp; Transparência (27 UFs · 2024–2026)</title>
+  <meta name="description" content="Acompanhe 2.205 emendas parlamentares federais nas 27 UFs (2024–2026): Emenda Pix, Finalidade, Bancada, SUS, fornecedores CNPJ, PNCP e minutas LAI." />
+  <title>Radar de Emendas Parlamentares das 27 UFs (2024–2026) — Movimento Brasil Conhece (MBC)</title>
   <link rel="stylesheet" href="styles.css" />
+  <link rel="canonical" href="https://brasilconhece.com.br/emendas/index.html" />
+  <meta property="og:site_name" content="Movimento Brasil Conhece (MBC)" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Radar de Emendas Parlamentares das 27 UFs (2024–2026) — Movimento Brasil Conhece (MBC)" />
+  <meta property="og:description" content="Acompanhe 2.205 emendas parlamentares federais nas 27 UFs (2024–2026): Emenda Pix, Finalidade, Bancada, SUS, fornecedores CNPJ, PNCP e minutas LAI." />
+  <meta property="og:url" content="https://brasilconhece.com.br/emendas/index.html" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Radar de Emendas Parlamentares das 27 UFs (2024–2026) — Movimento Brasil Conhece (MBC)","description":"Acompanhe 2.205 emendas parlamentares federais nas 27 UFs (2024–2026): Emenda Pix, Finalidade, Bancada, SUS, fornecedores CNPJ, PNCP e minutas LAI.","url":"https://brasilconhece.com.br/emendas/index.html","inLanguage":"pt-BR","isAccessibleForFree":true},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://brasilconhece.com.br/"},{"@type":"ListItem","position":2,"name":"Emendas","item":"https://brasilconhece.com.br/emendas/index.html"}]}]}</script>
+  <link rel="stylesheet" href="../mbc-design-system.css" />
   <link rel="stylesheet" href="../mbc-shell.css" />
   <link rel="manifest" href="../manifest.webmanifest" />
 </head>
@@ -51,14 +59,14 @@
     </div>
   </div>
 
-  <nav class="tabs-bar" role="tablist" aria-label="Seções do Radar de Emendas">
+  <nav class="tabs-bar" aria-label="Seções do Radar de Emendas">
     <div class="container tabs-inner">
-      <button type="button" class="tab-btn active" role="tab" data-tab="tab-visao" aria-selected="true">Visão Geral &amp; Emendas</button>
-      <button type="button" class="tab-btn" role="tab" data-tab="tab-bancada" aria-selected="false">Bancada &amp; Partidos</button>
-      <button type="button" class="tab-btn" role="tab" data-tab="tab-detalhe" aria-selected="false">Rastro &amp; Fornecedores</button>
-      <button type="button" class="tab-btn" role="tab" data-tab="tab-lai" aria-selected="false">Lacunas &amp; Minutas LAI</button>
-      <button type="button" class="tab-btn" role="tab" data-tab="tab-secretarias" aria-selected="false">Cruzamentos, PNCP &amp; TCEs</button>
-      <button type="button" class="tab-btn" role="tab" data-tab="tab-glossario" aria-selected="false">Glossário &amp; Vídeo</button>
+      <a class="tab-btn active" href="index.html" data-tab="tab-visao" aria-current="page">Visão Geral &amp; Emendas</a>
+      <a class="tab-btn" href="bancada/index.html" data-tab="tab-bancada">Bancada &amp; Partidos</a>
+      <a class="tab-btn" href="rastro/index.html" data-tab="tab-detalhe">Rastro &amp; Fornecedores</a>
+      <a class="tab-btn" href="lai/index.html" data-tab="tab-lai">Lacunas &amp; Minutas LAI</a>
+      <a class="tab-btn" href="cruzamentos/index.html" data-tab="tab-secretarias">Cruzamentos, PNCP &amp; TCEs</a>
+      <a class="tab-btn" href="glossario/index.html" data-tab="tab-glossario">Glossário &amp; Vídeo</a>
     </div>
   </nav>
 
@@ -480,6 +488,7 @@
   </footer>
 
   <script src="dados_radar.js"></script>
+    <script>window.MBC_INITIAL_TAB="tab-visao";window.MBC_SUBTOPIC_ROOT="";</script>
   <script src="app.js"></script>
   <script src="../mbc-nav-manifest.js"></script>
   <script src="../mbc-shell.js" data-mbc-module="emendas" data-mbc-root="../"></script>

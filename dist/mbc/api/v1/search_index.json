@@ -1,6 +1,6 @@
 {
-  "gerado_em_utc": "2026-12-27T04:03:51.038Z",
-  "total_itens": 1915,
+  "gerado_em_utc": "2026-12-27T04:34:58.165Z",
+  "total_itens": 1938,
   "itens": [
     {
       "id": "eco:estudo_01",
@@ -17236,6 +17236,213 @@
       "subtitulo": "TRANSFORMADO EM INDICAÇÃO DO SENADO FEDERAL · Dispõe sobre criação de Lei para equiparar o auxílio-saúde (\"per capita\") dos servidores do Executivo Federal (ativ",
       "url": "pl_participativa/rastreador/index.html?q=SUG%2019%2F2026",
       "keywords": "sug sugestao legislativa senado cdh e-cidadania sug 19/2026 dispoe sobre criacao de lei para equiparar o auxilio-saude (\"per capita\") dos servidores do executivo federal (ativos, aposentados e pensionistas) aos valores dos demais poderes, corrigindo defasagem historica e garantindo isonomia."
+    },
+    {
+      "id": "mpa:economia:brasil-em-numeros",
+      "tipo": "subtopico",
+      "pilar": "economia",
+      "titulo": "Economia · Brasil em Números",
+      "subtitulo": "Séries oficiais de 1989 a 2026* (IBGE, BCB e Tesouro): PIB per capita, produtividade, juros reais, DBGG, obras federais (GND 4) e mercado de trabalho.",
+      "url": "economia/brasil-em-numeros/index.html",
+      "keywords": "economia economia brasil-em-numeros brasil em numeros brasil em numeros pib produtividade fbkf gnd4 desocupacao 5 nos"
+    },
+    {
+      "id": "mpa:economia:simulador",
+      "tipo": "subtopico",
+      "pilar": "economia",
+      "titulo": "Economia · Simulador 2027–2036",
+      "subtitulo": "Simule a economia do Brasil até 2036 em 9 cenários (incluindo Equipe Trabuco 2027), comparando projeções Ortodoxas e Heterodoxas com teste de perfil cidadão.",
+      "url": "economia/simulador/index.html",
+      "keywords": "economia economia simulador simulador 2027–2036 simulador economico 2027 2036 cenarios trabuco lula iv ortodoxa heterodoxa perfil"
+    },
+    {
+      "id": "mpa:economia:fiscal-vs-juros",
+      "tipo": "subtopico",
+      "pilar": "economia",
+      "titulo": "Economia · Fiscal vs. Juros",
+      "subtitulo": "Entenda a dinâmica entre resultado primário (RTN), taxa Selic real e dívida bruta (83,7% do PIB) com dados oficiais do Tesouro Nacional e do Banco Central.",
+      "url": "economia/fiscal-vs-juros/index.html",
+      "keywords": "economia economia fiscal-vs-juros fiscal vs. juros fiscal juros divida publica dbgg primario selic nominal tesouro"
+    },
+    {
+      "id": "mpa:economia:produtividade",
+      "tipo": "subtopico",
+      "pilar": "economia",
+      "titulo": "Economia · Produtividade & SM",
+      "subtitulo": "Estudo auditado sobre produtividade total dos fatores (PTF), taxa de investimento (FBKF), poupança e impacto do salário mínimo na renda do trabalhador.",
+      "url": "economia/produtividade/index.html",
+      "keywords": "economia economia produtividade produtividade & sm produtividade salario minimo ptf fbkf poupanca industria renda"
+    },
+    {
+      "id": "mpa:economia:banco-central",
+      "tipo": "subtopico",
+      "pilar": "economia",
+      "titulo": "Economia · Banco Central",
+      "subtitulo": "Radiografia apartidária de 37 anos do Banco Central do Brasil: decisões do Copom, juro real ex-post, spread bancário, reservas internacionais e metas de inflação.",
+      "url": "economia/banco-central/index.html",
+      "keywords": "economia economia banco-central banco central banco central copom selic autonomia spread bancario inflacao ipca reservas"
+    },
+    {
+      "id": "mpa:economia:brasil-vs-mundo",
+      "tipo": "subtopico",
+      "pilar": "economia",
+      "titulo": "Economia · Brasil vs. Mundo",
+      "subtitulo": "Compare Brasil, China, EUA, Chile, México e OCDE em juros reais, dívida, poupança, carga tributária e crescimento do PIB com dados do FMI, BIS e Banco Mundial.",
+      "url": "economia/brasil-vs-mundo/index.html",
+      "keywords": "economia economia brasil-vs-mundo brasil vs. mundo brasil mundo comparacao internacional fmi bis china eua ocde"
+    },
+    {
+      "id": "mpa:economia:decada-dos-tetos",
+      "tipo": "subtopico",
+      "pilar": "economia",
+      "titulo": "Economia · Década dos Tetos",
+      "subtitulo": "Análise empírica de 10 anos de regras fiscais no Brasil: o que funcionou e o que travou entre a EC 95/2016, o Novo Arcabouço Fiscal e as exceções orçamentárias.",
+      "url": "economia/decada-dos-tetos/index.html",
+      "keywords": "economia economia decada-dos-tetos decada dos tetos teto gastos ec 95 arcabouco fiscal regras fiscais orcamento uniao"
+    },
+    {
+      "id": "mpa:economia:glossario",
+      "tipo": "subtopico",
+      "pilar": "economia",
+      "titulo": "Economia · Glossário (52)",
+      "subtitulo": "Entenda 52 conceitos econômicos sem jargão: DBGG, Selic, IPCA, FBKF, Resultado Primário, Spread, PTF, Câmbio e Arcabouço Fiscal com exemplos do dia a dia.",
+      "url": "economia/glossario/index.html",
+      "keywords": "economia economia glossario glossario (52) glossario economia 52 termos dicionario economico sem economes"
+    },
+    {
+      "id": "mpa:economia:fontes",
+      "tipo": "subtopico",
+      "pilar": "economia",
+      "titulo": "Economia · Fontes & Dados",
+      "subtitulo": "Baixe todas as séries econômicas oficiais (IBGE, BCB SGS, Tesouro RTN, FMI, BIS e PWT 11.0) em CSV e JSON com hashes de auditoria e protocolo apartidário.",
+      "url": "economia/fontes/index.html",
+      "keywords": "economia economia fontes fontes & dados fontes dados abertos csv json ibge bcb tesouro auditoria metodologia"
+    },
+    {
+      "id": "mpa:emendas:bancada",
+      "tipo": "subtopico",
+      "pilar": "emendas",
+      "titulo": "Emendas · Bancada & Partidos",
+      "subtitulo": "Compare o volume alocado, empenhado e executado de emendas parlamentares por deputado, senador, partido e bancada estadual com proveniência oficial.",
+      "url": "emendas/bancada/index.html",
+      "keywords": "emendas emendas bancada bancada & partidos emendas bancada partidos deputados senadores autores ranking"
+    },
+    {
+      "id": "mpa:emendas:rastro",
+      "tipo": "subtopico",
+      "pilar": "emendas",
+      "titulo": "Emendas · Rastro & Fornecedores",
+      "subtitulo": "Inspecione o caminho completo de cada repasse de emenda parlamentar: plano de ação, conta bancária, pagamentos a fornecedores CNPJ e sócios na Receita Federal.",
+      "url": "emendas/rastro/index.html",
+      "keywords": "emendas emendas rastro rastro & fornecedores rastro fornecedores cnpj siafi pagamentos transferegov repasse"
+    },
+    {
+      "id": "mpa:emendas:lai",
+      "tipo": "subtopico",
+      "pilar": "emendas",
+      "titulo": "Emendas · Lacunas & Minutas LAI",
+      "subtitulo": "Consulte sinais objetivos de lacunas de transparência em emendas (sem acusação) e copie minutas prontas da Lei de Acesso à Informação (LAI) para cobrar prefeituras e órgãos.",
+      "url": "emendas/lai/index.html",
+      "keywords": "emendas emendas lai lacunas & minutas lai lacunas transparencia minutas lai lei acesso informacao cobrar emendas"
+    },
+    {
+      "id": "mpa:emendas:cruzamentos",
+      "tipo": "subtopico",
+      "pilar": "emendas",
+      "titulo": "Emendas · Cruzamentos, PNCP & TCEs",
+      "subtitulo": "Veja cruzamentos automáticos entre emendas federais, contratos públicos no Portal Nacional de Contratações Públicas (PNCP), secretarias municipais e Tribunais de Contas.",
+      "url": "emendas/cruzamentos/index.html",
+      "keywords": "emendas emendas cruzamentos cruzamentos, pncp & tces cruzamentos pncp tce contratos licitacoes secretarias municipais"
+    },
+    {
+      "id": "mpa:emendas:glossario",
+      "tipo": "subtopico",
+      "pilar": "emendas",
+      "titulo": "Emendas · Glossário & Vídeo",
+      "subtitulo": "Aprenda em linguagem simples o que é Emenda Pix, empenho, liquidação, pagamento, RP6, RP7, RP8 e como funcionam os anos orçamentários das emendas.",
+      "url": "emendas/glossario/index.html",
+      "keywords": "emendas emendas glossario glossario & video glossario emendas video explicativo emenda pix rp6 rp7 empenho"
+    },
+    {
+      "id": "mpa:congresso:votacoes",
+      "tipo": "subtopico",
+      "pilar": "congresso",
+      "titulo": "Congresso · Placar & Votações",
+      "subtitulo": "Consulte todas as votações nominais e simbólicas auditadas da Câmara e do Senado: filtre por tema, casa, UF, partido, veja o placar oficial e o voto individual de cada parlamentar.",
+      "url": "congresso/votacoes/index.html",
+      "keywords": "congresso congresso votacoes placar & votacoes placar votacoes nominais simbolicas camara senado como votou pl pec mpv"
+    },
+    {
+      "id": "mpa:congresso:pauta",
+      "tipo": "subtopico",
+      "pilar": "congresso",
+      "titulo": "Congresso · Pauta do Plenário",
+      "subtitulo": "Acompanhe as sessões deliberativas e itens de pauta oficiais do Plenário da Câmara e do Senado com acesso direto às fichas e pareceres legislativos.",
+      "url": "congresso/pauta/index.html",
+      "keywords": "congresso congresso pauta pauta do plenario pauta plenario sessoes camara senado agenda legislativa hoje"
+    },
+    {
+      "id": "mpa:congresso:parlamentares",
+      "tipo": "subtopico",
+      "pilar": "congresso",
+      "titulo": "Congresso · Parlamentares (Votos × Emendas)",
+      "subtitulo": "Pesquise deputados e senadores pelo cadastro canônico oficial: veja participação em votações nominais, alinhamento de bancada e acesso direto às suas emendas parlamentares.",
+      "url": "congresso/parlamentares/index.html",
+      "keywords": "congresso congresso parlamentares parlamentares (votos × emendas) parlamentares deputados senadores votos emendas perfil cruzado"
+    },
+    {
+      "id": "mpa:congresso:lai",
+      "tipo": "subtopico",
+      "pilar": "congresso",
+      "titulo": "Congresso · Transparência & Minutas LAI",
+      "subtitulo": "Consulte sinais objetivos de transparência legislativa (como votações simbólicas sem registro nominal e pareceres de plenário) com minutas prontas da LAI.",
+      "url": "congresso/lai/index.html",
+      "keywords": "congresso congresso lai transparencia & minutas lai transparencia legislativa minutas lai congresso votacao simbolica parecer"
+    },
+    {
+      "id": "mpa:congresso:glossario",
+      "tipo": "subtopico",
+      "pilar": "congresso",
+      "titulo": "Congresso · Glossário Legislativo",
+      "subtitulo": "Tradução direta do regimento do Congresso: entenda PL, PLP, PEC, Medida Provisória, requerimento de urgência, obstrução, destaque e votação simbólica.",
+      "url": "congresso/glossario/index.html",
+      "keywords": "congresso congresso glossario glossario legislativo glossario legislativo pl plp pec mpv pdl obstrucao urgencia regimento"
+    },
+    {
+      "id": "mpa:meio_ambiente:escala-real",
+      "tipo": "subtopico",
+      "pilar": "meio_ambiente",
+      "titulo": "Meio Ambiente · Escala Real (Gráficos)",
+      "subtitulo": "Gráficos comparativos oficiais (ANA, SEEG 12, INPE, SINISA e IBAMA) mostrando o peso real da irrigação, perdas na rede urbana, emissões, lixões e multas prescritas.",
+      "url": "meio_ambiente/escala-real/index.html",
+      "keywords": "meio_ambiente meio ambiente escala-real escala real (graficos) escala real graficos ambientais ana seeg inpe ibama indicadores csv"
+    },
+    {
+      "id": "mpa:meio_ambiente:como-cobrar",
+      "tipo": "subtopico",
+      "pilar": "meio_ambiente",
+      "titulo": "Meio Ambiente · Como Cobrar & LAI",
+      "subtitulo": "Guia prático do direito constitucional ao meio ambiente equilibrado (Art. 225 CF/88): rotas de cobrança municipal, estadual e federal + minutas LAI copiáveis.",
+      "url": "meio_ambiente/como-cobrar/index.html",
+      "keywords": "meio_ambiente meio ambiente como-cobrar como cobrar & lai como cobrar meio ambiente minutas lai ministerio publico ibama prefeitura"
+    },
+    {
+      "id": "mpa:meio_ambiente:congresso",
+      "tipo": "subtopico",
+      "pilar": "meio_ambiente",
+      "titulo": "Meio Ambiente · Congresso & Ambiente",
+      "subtitulo": "Acompanhe as proposições e votações ambientais em tramitação na Câmara dos Deputados e no Senado Federal conectadas diretamente ao placar do Congresso MBC.",
+      "url": "meio_ambiente/congresso/index.html",
+      "keywords": "meio_ambiente meio ambiente congresso congresso & ambiente congresso meio ambiente pautas ambientais projetos lei votacoes camara senado"
+    },
+    {
+      "id": "mpa:meio_ambiente:glossario",
+      "tipo": "subtopico",
+      "pilar": "meio_ambiente",
+      "titulo": "Meio Ambiente · Glossário & Auditoria",
+      "subtitulo": "Glossário sem tecniquês sobre saneamento, GEE, SEEG, SINISA, planos municipais de arborização e parecer integral do Agente 2 (Anti-Viés e Não-Acusação).",
+      "url": "meio_ambiente/glossario/index.html",
+      "keywords": "meio_ambiente meio ambiente glossario glossario & auditoria glossario ambiental auditoria sha256 seeg sinisa inpe ana fontes oficiais"
     }
   ]
 }

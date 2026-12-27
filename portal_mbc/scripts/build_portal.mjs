@@ -5,6 +5,7 @@ import crypto from 'node:crypto';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { gerarPacoteSeoGeo } from './gerar_seo_geo.mjs';
 import { gerarTodasPaginasSsg, slugify, normalizarAreaEmenda, MODALIDADES_EMENDA_SSG } from './gerar_paginas_ssg.mjs';
+import { gerarSubtopicosMpa, SUBTOPICOS_MPA_CONFIG } from './gerar_subtopicos_mpa.mjs';
 import { descobrirEstudosEconomia, descobrirPilaresExternos } from './descobrir_modulos.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -966,6 +967,22 @@ function construirContratoApi({ sim, radar, cong, meioAmb, plPart, boletins, art
     }
   }
 
+  // Indexar todos os subtópicos MPA dedicados de Economia, Emendas, Congresso e Meio Ambiente na busca global
+  for (const [pilarId, cfg] of Object.entries(SUBTOPICOS_MPA_CONFIG)) {
+    for (const sub of cfg.subtopicos) {
+      if (!sub.slug) continue;
+      searchItems.push({
+        id: `mpa:${pilarId}:${sub.slug}`,
+        tipo: 'subtopico',
+        pilar: pilarId,
+        titulo: `${cfg.pilarNome} · ${sub.label}`,
+        subtitulo: sub.description,
+        url: `${pilarId}/${sub.slug}/index.html`,
+        keywords: normalizarTexto(`${pilarId} ${cfg.pilarNome} ${sub.slug} ${sub.label} ${sub.keywords || ''}`),
+      });
+    }
+  }
+
   const searchIndex = {
     gerado_em_utc: geradoEm,
     total_itens: searchItems.length,
@@ -1134,6 +1151,12 @@ function copiarDiretorio(origem, destino, filtro = () => true) {
 
 function injetarShellMbc(htmlPath, moduloId, rootPrefix = '../') {
   let html = fs.readFileSync(htmlPath, 'utf8');
+  if (!html.includes('mbc-design-system.css')) {
+    html = html.replace(
+      '</head>',
+      `  <link rel="stylesheet" href="${rootPrefix}mbc-design-system.css" />\n</head>`
+    );
+  }
   if (!html.includes('mbc-shell.css')) {
     html = html.replace(
       '</head>',
@@ -1314,18 +1337,13 @@ export function buildPortalMbc() {
   copiarDiretorio(PATHS.simuladorDir, ecoDist, filtroModulo);
   copiarDiretorio(PATHS.radarDir, emeDist, filtroModulo);
 
-  // 5. Injetar barra global MBC + ponte deep-link APENAS na cópia de build
-  injetarShellMbc(path.join(ecoDist, 'index.html'), 'economia');
-  injetarShellMbc(path.join(emeDist, 'index.html'), 'emendas');
-
+  // 5. Copiar Congresso e Pilares Plug-and-Play ANTES de gerar subtópicos MPA + Design System
   if (cong && fs.existsSync(PATHS.congressoDir)) {
     const congDist = path.join(PATHS.distDir, 'congresso');
     fs.rmSync(congDist, { recursive: true, force: true });
     copiarDiretorio(PATHS.congressoDir, congDist, filtroModulo);
-    injetarShellMbc(path.join(congDist, 'index.html'), 'congresso');
   }
 
-  // 5a. Copiar e integrar automaticamente quaisquer pilares plug-and-play descobertos (ex.: saidas/meio_ambiente_web, saidas/pl_participativa_web)
   for (const px of pilaresExtras) {
     const pxDist = path.join(PATHS.distDir, px.id);
     fs.rmSync(pxDist, { recursive: true, force: true });
@@ -1333,6 +1351,8 @@ export function buildPortalMbc() {
     const entries = fs.readdirSync(pxDist, { withFileTypes: true });
     for (const e of entries) {
       if (e.isFile() && e.name.endsWith('.html')) {
+        // index.html de pilares que estão no SUBTOPICOS_MPA_CONFIG será processado por gerarSubtopicosMpa
+        if (e.name === 'index.html' && SUBTOPICOS_MPA_CONFIG[px.id]) continue;
         injetarShellMbc(path.join(pxDist, e.name), px.id, '../');
       } else if (e.isDirectory() && !['video', 'audio', 'assets', 'propostas'].includes(e.name)) {
         const subIdx = path.join(pxDist, e.name, 'index.html');
@@ -1342,6 +1362,14 @@ export function buildPortalMbc() {
       }
     }
   }
+
+  // 5a. Gerar subtópicos MPA dedicados (URLs limpas + Design System Unificado Propor Lei + Shell MBC)
+  // para Economia, Emendas, Congresso e Meio Ambiente (espelhando Propor Lei)
+  const mpa = gerarSubtopicosMpa({
+    distDir: PATHS.distDir,
+    injetarShellMbc,
+    geradoEm,
+  });
 
   // 5b. Copiar cards editoriais (carrosséis 1080x1350 JPEG) para dist/mbc/artigos/cards/
   let totalCardsArtigos = 0;
@@ -1368,7 +1396,7 @@ export function buildPortalMbc() {
   });
 
   // 6b. Gerar pacote SEO + GEO/IA (robots.txt, sitemap.xml, feed.xml, llms.txt, llms-full.txt e páginas estáticas por artigo)
-  const seoGeo = gerarPacoteSeoGeo({ distDir: PATHS.distDir, contrato, geradoEm, ssg });
+  const seoGeo = gerarPacoteSeoGeo({ distDir: PATHS.distDir, contrato, geradoEm, ssg, mpa });
 
   // 7. Garantir .nojekyll na raiz do build
   fs.writeFileSync(path.join(PATHS.distDir, '.nojekyll'), '', 'utf8');
@@ -1391,6 +1419,8 @@ export function buildPortalMbc() {
     totalPaginasArtigosEstaticas: seoGeo.totalPaginasArtigosEstaticas,
     totalPaginasSsg: ssg.totalPaginasSsg,
     paginasSsgPorPilar: ssg.porPilar,
+    totalSubtopicosMpa: mpa.totalSubtopicosGerados,
+    subtopicosMpaPorPilar: mpa.porPilar,
     totalEstudosEconomiaDescobertos: descobertaEco.estudos.length,
     pilaresExtrasDescobertos: pilaresExtras.map((p) => p.id),
   };

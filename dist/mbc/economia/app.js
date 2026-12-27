@@ -4322,18 +4322,33 @@
       });
     });
 
-    function switchTab(tabId) {
+    function switchTab(tabId, shouldScroll = true) {
       document.querySelectorAll(".tabs-bar .tab-btn").forEach((b) => {
         const on = b.dataset.tab === tabId;
         b.classList.toggle("active", on);
         b.setAttribute("aria-selected", on ? "true" : "false");
+        if (on) b.setAttribute("aria-current", "page");
+        else b.removeAttribute("aria-current");
       });
       document.querySelectorAll(".tab-panel").forEach((p) => p.classList.toggle("active", p.id === tabId));
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      if (shouldScroll) window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
-    document.querySelectorAll(".tabs-bar .tab-btn").forEach((btn) => btn.addEventListener("click", () => switchTab(btn.dataset.tab)));
-    document.querySelectorAll("[data-jump-tab]").forEach((btn) => btn.addEventListener("click", () => switchTab(btn.dataset.jumpTab)));
+    document.querySelectorAll(".tabs-bar .tab-btn").forEach((btn) => {
+      if (btn.tagName === "A") return;
+      btn.addEventListener("click", () => switchTab(btn.dataset.tab));
+    });
+    document.querySelectorAll("[data-jump-tab]").forEach((btn) =>
+      btn.addEventListener("click", () => {
+        const alvo = btn.dataset.jumpTab;
+        const linkSub = document.querySelector(`.tabs-bar a.tab-btn[data-tab="${alvo}"]`);
+        if (linkSub && linkSub.getAttribute("href") && alvo !== window.MBC_INITIAL_TAB) {
+          window.location.href = linkSub.getAttribute("href");
+          return;
+        }
+        switchTab(alvo);
+      })
+    );
 
     // Botões inline (?) que saltam direto para o termo filtrado no Glossário!
     document.querySelectorAll(".gloss-link[data-gloss]").forEach((btn) => {
@@ -4348,15 +4363,15 @@
         renderGlossario(term);
       });
     });
-    // Deep-link via URL (?tab=tab-bc&q=Copom) para integração com o Portal BrasilConhece
+    // Deep-link via URL (?tab=tab-bc&q=Copom) e suporte nativo a subtópicos MPA
     try {
       const params = new URLSearchParams(window.location.search);
-      const qTab = params.get("tab");
+      const qTab = params.get("tab") || window.MBC_INITIAL_TAB || "";
       const qSearch = params.get("q");
       const qPage = params.get("page");
       const qSec = params.get("sec") || (window.location.hash ? window.location.hash.slice(1) : "");
       if (qTab && document.getElementById(qTab)) {
-        switchTab(qTab);
+        switchTab(qTab, false);
         if (qTab === "tab-simulador" && qPage) {
           switchSimPage(qPage, false);
         }

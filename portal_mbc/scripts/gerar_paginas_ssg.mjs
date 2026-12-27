@@ -257,6 +257,7 @@ function renderLayoutSsg({
   <link rel="icon" type="image/svg+xml" href="${rootPrefix}assets/icon.svg" />
   <link rel="manifest" href="${rootPrefix}manifest.webmanifest" />
   <link rel="stylesheet" href="${rootPrefix}styles.css" />
+  <link rel="stylesheet" href="${rootPrefix}mbc-design-system.css" />
   <link rel="stylesheet" href="${rootPrefix}mbc-shell.css" />
   <style>
     .ssg-hero{background:radial-gradient(circle at 86% 16%,rgba(229,169,40,.2),transparent 44%),linear-gradient(135deg,#073829 0%,#0b4f3a 58%,#0d3a4b 100%);color:#fff;padding:30px 0 34px;border-bottom:3px solid #e5a928}

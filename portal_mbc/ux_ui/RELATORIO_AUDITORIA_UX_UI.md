@@ -1,7 +1,7 @@
 # Relatório de Auditoria UX/UI & Acessibilidade — Portal MBC
 
-- **Gerado em (UTC):** `2026-12-27T04:03:52.142Z`
-- **Score UX/UI Determinístico:** **100/100** (199/199 critérios aprovados)
+- **Gerado em (UTC):** `2026-12-27T04:34:59.349Z`
+- **Score UX/UI Determinístico:** **100/100** (330/330 critérios aprovados)
 - **Achados abertos:** 0
 
 ## 1. Matriz de Contraste WCAG 2.2 AA
@@ -29,27 +29,38 @@
 
 ## 3. Resumo por Página Core
 
-- **`index.html`**: 9/9 critérios aprovados ✅
-- **`artigos/index.html`**: 9/9 critérios aprovados ✅
-- **`boletins/index.html`**: 9/9 critérios aprovados ✅
-- **`quem-somos/index.html`**: 9/9 critérios aprovados ✅
-- **`sobre/index.html`**: 9/9 critérios aprovados ✅
-- **`diretorio/index.html`**: 9/9 critérios aprovados ✅
-- **`artigos/china-poupanca-divida/index.html`**: 9/9 critérios aprovados ✅
-- **`economia/estudos/equipe-economica-trabuco-2027-2036/index.html`**: 9/9 critérios aprovados ✅
-- **`emendas/uf/sp/index.html`**: 9/9 critérios aprovados ✅
-- **`congresso/votacoes/msc-112-2026/index.html`**: 9/9 critérios aprovados ✅
-- **`meio_ambiente/mitos/agua-banho/index.html`**: 9/9 critérios aprovados ✅
-- **`meio_ambiente/boletim-plantio-sp.html`**: 9/9 critérios aprovados ✅
-- **`meio_ambiente/el-nino.html`**: 9/9 critérios aprovados ✅
-- **`meio_ambiente/index.html`**: 9/9 critérios aprovados ✅
-- **`meio_ambiente/plantio-sp.html`**: 9/9 critérios aprovados ✅
-- **`pl_participativa/calculadora/index.html`**: 9/9 critérios aprovados ✅
-- **`pl_participativa/caminhos/index.html`**: 9/9 critérios aprovados ✅
-- **`pl_participativa/construtor/index.html`**: 9/9 critérios aprovados ✅
-- **`pl_participativa/glossario/index.html`**: 9/9 critérios aprovados ✅
-- **`pl_participativa/index.html`**: 9/9 critérios aprovados ✅
-- **`pl_participativa/rastreador/index.html`**: 9/9 critérios aprovados ✅
+- **`index.html`**: 10/10 critérios aprovados ✅
+- **`artigos/index.html`**: 10/10 critérios aprovados ✅
+- **`boletins/index.html`**: 10/10 critérios aprovados ✅
+- **`quem-somos/index.html`**: 10/10 critérios aprovados ✅
+- **`sobre/index.html`**: 10/10 critérios aprovados ✅
+- **`diretorio/index.html`**: 10/10 critérios aprovados ✅
+- **`artigos/china-poupanca-divida/index.html`**: 10/10 critérios aprovados ✅
+- **`economia/index.html`**: 10/10 critérios aprovados ✅
+- **`economia/simulador/index.html`**: 10/10 critérios aprovados ✅
+- **`economia/banco-central/index.html`**: 10/10 critérios aprovados ✅
+- **`economia/estudos/equipe-economica-trabuco-2027-2036/index.html`**: 10/10 critérios aprovados ✅
+- **`emendas/index.html`**: 10/10 critérios aprovados ✅
+- **`emendas/bancada/index.html`**: 10/10 critérios aprovados ✅
+- **`emendas/uf/sp/index.html`**: 10/10 critérios aprovados ✅
+- **`congresso/index.html`**: 10/10 critérios aprovados ✅
+- **`congresso/votacoes/index.html`**: 10/10 critérios aprovados ✅
+- **`congresso/votacoes/msc-112-2026/index.html`**: 10/10 critérios aprovados ✅
+- **`meio_ambiente/escala-real/index.html`**: 10/10 critérios aprovados ✅
+- **`meio_ambiente/mitos/agua-banho/index.html`**: 10/10 critérios aprovados ✅
+- **`meio_ambiente/boletim-plantio-sp.html`**: 10/10 critérios aprovados ✅
+- **`meio_ambiente/como-cobrar/index.html`**: 10/10 critérios aprovados ✅
+- **`meio_ambiente/congresso/index.html`**: 10/10 critérios aprovados ✅
+- **`meio_ambiente/el-nino.html`**: 10/10 critérios aprovados ✅
+- **`meio_ambiente/glossario/index.html`**: 10/10 critérios aprovados ✅
+- **`meio_ambiente/index.html`**: 10/10 critérios aprovados ✅
+- **`meio_ambiente/plantio-sp.html`**: 10/10 critérios aprovados ✅
+- **`pl_participativa/calculadora/index.html`**: 10/10 critérios aprovados ✅
+- **`pl_participativa/caminhos/index.html`**: 10/10 critérios aprovados ✅
+- **`pl_participativa/construtor/index.html`**: 10/10 critérios aprovados ✅
+- **`pl_participativa/glossario/index.html`**: 10/10 critérios aprovados ✅
+- **`pl_participativa/index.html`**: 10/10 critérios aprovados ✅
+- **`pl_participativa/rastreador/index.html`**: 10/10 critérios aprovados ✅
 
 ## 4. Achados Priorizados
 

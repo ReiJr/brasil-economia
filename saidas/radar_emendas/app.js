@@ -213,11 +213,15 @@
     if (elSeletorRepasse.value) renderDetalheRepasse(elSeletorRepasse.value);
   });
 
+  const SUB_ROOT = window.MBC_SUBTOPIC_ROOT || '';
+
   function ativarAba(tabId) {
     document.querySelectorAll('.tab-btn').forEach((b) => {
       const ativo = b.dataset.tab === tabId;
       b.classList.toggle('active', ativo);
       b.setAttribute('aria-selected', ativo ? 'true' : 'false');
+      if (ativo) b.setAttribute('aria-current', 'page');
+      else b.removeAttribute('aria-current');
     });
     document.querySelectorAll('.panel').forEach((p) => {
       p.classList.toggle('active', p.id === tabId);
@@ -225,6 +229,7 @@
   }
 
   document.querySelectorAll('.tab-btn').forEach((btn) => {
+    if (btn.tagName === 'A') return;
     btn.addEventListener('click', () => ativarAba(btn.dataset.tab));
   });
 
@@ -326,7 +331,7 @@
       if (!resolversUf.has(sigla)) resolversUf.set(sigla, []);
       resolversUf.get(sigla).push(resolve);
       const sc = document.createElement('script');
-      sc.src = `ufs/${sigla.toLowerCase()}.js`;
+      sc.src = `${SUB_ROOT}ufs/${sigla.toLowerCase()}.js`;
       sc.async = true;
       sc.onerror = () => {
         ufsEmCarga.delete(sigla);
@@ -391,7 +396,7 @@
     `;
     const ufChip = ufAtual
       ? `<span class="uf-active-chip">UF ativa: ${esc(ufAtual)} (${esc(catUfs[ufAtual]?.nome || ufAtual)}) <button type="button" class="btn-limpar-uf-top" aria-label="Limpar filtro de estado">×</button></span>
-         <a class="context-chip" href="uf/${esc(ufAtual.toLowerCase())}/index.html" style="text-decoration:none;font-weight:700;color:#0b4f3a;border-color:#9fc9b8;background:#eef7f2;">Página dedicada de ${esc(ufAtual)} ↗</a>`
+         <a class="context-chip" href="${SUB_ROOT}uf/${esc(ufAtual.toLowerCase())}/index.html" style="text-decoration:none;font-weight:700;color:#0b4f3a;border-color:#9fc9b8;background:#eef7f2;">Página dedicada de ${esc(ufAtual)} ↗</a>`
       : `<span class="context-chip"><strong>Abrangência:</strong> Brasil (${ufs.length} UFs)</span>`;
     elChips.innerHTML = baseChips + ufChip;
     const btnLimpar = elChips.querySelector('.btn-limpar-uf-top');
@@ -474,7 +479,7 @@
         ${
           ufAtual
             ? `<button type="button" class="btn-secondary btn-uf-chip" data-uf="" aria-pressed="false">× Voltar para Brasil (${listaUfs.length} UFs)</button>
-               <a class="btn-secondary btn-uf-chip" href="uf/${esc(ufAtual.toLowerCase())}/index.html" style="text-decoration:none;border-color:#0b4f3a;color:#0b4f3a;font-weight:700;">Página dedicada de ${esc(ufAtual)} (compartilhar) ↗</a>`
+               <a class="btn-secondary btn-uf-chip" href="${SUB_ROOT}uf/${esc(ufAtual.toLowerCase())}/index.html" style="text-decoration:none;border-color:#0b4f3a;color:#0b4f3a;font-weight:700;">Página dedicada de ${esc(ufAtual)} (compartilhar) ↗</a>`
             : ''
         }
         ${ufsExibidas
@@ -868,7 +873,7 @@
     const ativaObj = tipoAtivo ? MODALIDADES_EMENDA[tipoAtivo] : null;
     const linkTipoDedicado =
       ativaObj && resumo.has(ativaObj.slug)
-        ? `<a class="btn-tipo-chip" href="tipos/${esc(ativaObj.slug)}/index.html" style="text-decoration:none;border-color:#0b4f3a;color:#0b4f3a;font-weight:700;">Página dedicada (${esc(ativaObj.rotulo)}) ↗</a>`
+        ? `<a class="btn-tipo-chip" href="${SUB_ROOT}tipos/${esc(ativaObj.slug)}/index.html" style="text-decoration:none;border-color:#0b4f3a;color:#0b4f3a;font-weight:700;">Página dedicada (${esc(ativaObj.rotulo)}) ↗</a>`
         : '';
 
     elBarraTipos.innerHTML = `
@@ -1106,7 +1111,7 @@
                   .map((d) => {
                     const w = Math.max(5, Math.round((d.total / maxDest) * 100));
                     if (!ufAtual) {
-                      const ufHref = `uf/${esc(String(d.key || '').toLowerCase())}/index.html`;
+                      const ufHref = `${SUB_ROOT}uf/${esc(String(d.key || '').toLowerCase())}/index.html`;
                       return `
                         <a class="hbar-row" href="${ufHref}" title="Abrir página dedicada de ${esc(d.label)}: ${esc(fmtMoeda(d.total))} (${d.qtd} emendas)">
                           <span class="hbar-lbl">${esc(d.label)} <span class="hbar-arrow" aria-hidden="true">↗</span></span>
@@ -1117,7 +1122,7 @@
                     const cSlug = `${String(d.uf || ufAtual).toLowerCase()}-${slugifyRadar(d.label)}`;
                     if (top50CidsSlugSet.has(cSlug)) {
                       return `
-                        <a class="hbar-row" href="cidades/${esc(cSlug)}/index.html" title="Abrir página dedicada de ${esc(d.label)}: ${esc(fmtMoeda(d.total))} (${d.qtd} emendas)">
+                        <a class="hbar-row" href="${SUB_ROOT}cidades/${esc(cSlug)}/index.html" title="Abrir página dedicada de ${esc(d.label)}: ${esc(fmtMoeda(d.total))} (${d.qtd} emendas)">
                           <span class="hbar-lbl">${esc(d.label)} <span class="hbar-arrow" aria-hidden="true">↗</span></span>
                           <div class="hbar-track"><div class="hbar-fill" style="width:${w}%"></div></div>
                           <span class="hbar-val">${esc(fmtCompacto(d.total))} (${d.qtd})</span>
@@ -1149,7 +1154,7 @@
                     const w = Math.max(5, Math.round((a.total / maxArea) * 100));
                     const ativo = areaAtual === a.slug;
                     return `
-                      <a class="hbar-row ${ativo ? 'is-active' : ''}" href="areas/${esc(a.slug)}/index.html" title="Abrir página dedicada de ${esc(a.label)}: ${esc(fmtMoeda(a.total))} (${a.qtd} emendas)">
+                      <a class="hbar-row ${ativo ? 'is-active' : ''}" href="${SUB_ROOT}areas/${esc(a.slug)}/index.html" title="Abrir página dedicada de ${esc(a.label)}: ${esc(fmtMoeda(a.total))} (${a.qtd} emendas)">
                         <span class="hbar-lbl">${esc(a.label)} <span class="hbar-arrow" aria-hidden="true">↗</span></span>
                         <div class="hbar-track"><div class="hbar-fill ${areaCores[idx % areaCores.length]}" style="width:${w}%"></div></div>
                         <span class="hbar-val">${esc(fmtCompacto(a.total))} (${a.qtd})</span>
@@ -2590,7 +2595,7 @@
     try {
       const params = new URLSearchParams(window.location.search);
       const q = (params.get('q') || '').trim();
-      const tab = (params.get('tab') || '').trim();
+      const tab = (params.get('tab') || window.MBC_INITIAL_TAB || '').trim();
       const uf = (params.get('uf') || '').trim().toUpperCase();
       const tipo = (params.get('tipo') || '').trim().toLowerCase();
       const area = (params.get('area') || '').trim();

@@ -318,6 +318,7 @@ function renderArtigoEstaticoHtml(artigo, todosArtigos) {
   <link rel="icon" type="image/svg+xml" href="../assets/icon.svg" />
   <link rel="manifest" href="../manifest.webmanifest" />
   <link rel="stylesheet" href="../mbc-shell.css" />
+  <link rel="stylesheet" href="../mbc-design-system.css" />
   <link rel="stylesheet" href="../styles.css" />
   <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>
 </head>
@@ -397,7 +398,7 @@ function renderArtigoEstaticoHtml(artigo, todosArtigos) {
 `;
 }
 
-export function gerarPacoteSeoGeo({ distDir, contrato, geradoEm, ssg = null }) {
+export function gerarPacoteSeoGeo({ distDir, contrato, geradoEm, ssg = null, mpa = null }) {
   const dataHoje = (geradoEm || new Date().toISOString()).slice(0, 10);
   const artigos = contrato.artigos?.artigos || [];
   const boletins = contrato.boletins?.boletins || [];
@@ -498,6 +499,7 @@ export function gerarPacoteSeoGeo({ distDir, contrato, geradoEm, ssg = null }) {
 
   const todasUrls = [
     ...urlsFixas,
+    ...(mpa?.urlsSitemap || []),
     ...paginasArtigos.map((p) => ({
       url: p.url,
       lastmod: p.lastmod,

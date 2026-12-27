@@ -385,8 +385,13 @@
           return true;
         });
 
+        const SUB_ROOT = window.MBC_SUBTOPIC_ROOT || '';
         const linksEcoHtml = (prop?.links_economia || [])
-          .map((lk) => `<a class="pill pill-fiscal" href="${esc(lk.url)}">Conexão Economia: ${esc(lk.titulo)}</a>`)
+          .map((lk) => {
+            const u = String(lk.url || '');
+            const href = u.startsWith('../') ? `${SUB_ROOT}${u}` : u;
+            return `<a class="pill pill-fiscal" href="${esc(href)}">Conexão Economia: ${esc(lk.titulo)}</a>`;
+          })
           .join('');
 
         const orientHtml =
@@ -438,7 +443,7 @@
                               <td><span class="voto-tag voto-${esc(vt.voto)}">${esc(vt.bruto || vt.voto)}</span></td>
                               <td>${
                                 vt.em_id
-                                  ? `<a href="../emendas/index.html?uf=${encodeURIComponent(vt.uf)}&parlamentar=${encodeURIComponent(vt.em_id)}">Ver emendas →</a>`
+                                  ? `<a href="${SUB_ROOT}../emendas/index.html?uf=${encodeURIComponent(vt.uf)}&parlamentar=${encodeURIComponent(vt.em_id)}">Ver emendas →</a>`
                                   : '—'
                               }</td>
                             </tr>
@@ -505,7 +510,7 @@
             <div class="badge-row" style="margin-top:10px">
               ${
                 prop?.identificacao
-                  ? `<a class="btn" href="votacoes/${esc(
+                  ? `<a class="btn" href="${SUB_ROOT}votacoes/${esc(
                       String(prop.identificacao)
                         .normalize('NFD')
                         .replace(/[\u0300-\u036f]/g, '')
@@ -661,7 +666,7 @@
                 ${p.url_perfil ? `<a class="btn" href="${esc(p.url_perfil)}" target="_blank" rel="noopener">Perfil ↗</a>` : ''}
                 ${
                   p.emendas_parlamentar_id
-                    ? `<a class="btn btn-primary" href="../emendas/index.html?uf=${encodeURIComponent(p.uf || '')}&parlamentar=${encodeURIComponent(p.emendas_parlamentar_id)}">Emendas →</a>`
+                    ? `<a class="btn btn-primary" href="${window.MBC_SUBTOPIC_ROOT || ''}../emendas/index.html?uf=${encodeURIComponent(p.uf || '')}&parlamentar=${encodeURIComponent(p.emendas_parlamentar_id)}">Emendas →</a>`
                     : ''
                 }
               </div>
@@ -796,12 +801,18 @@
     });
 
     document.querySelectorAll('.tab-btn').forEach((btn) => {
+      if (btn.tagName === 'A') return;
       btn.addEventListener('click', () => {
         ativarAba(btn.getAttribute('data-tab'));
       });
     });
 
     document.getElementById('btn-ir-todas-votacoes')?.addEventListener('click', () => {
+      const linkVot = document.querySelector('.tabs-bar a.tab-btn[data-tab="tab-votacoes"]');
+      if (linkVot && linkVot.getAttribute('href') && window.MBC_INITIAL_TAB !== 'tab-votacoes') {
+        window.location.href = linkVot.getAttribute('href');
+        return;
+      }
       ativarAba('tab-votacoes');
     });
 
@@ -824,7 +835,7 @@
     try {
       const params = new URLSearchParams(window.location.search);
       const q = (params.get('q') || '').trim();
-      const tab = (params.get('tab') || '').trim();
+      const tab = (params.get('tab') || window.MBC_INITIAL_TAB || '').trim();
       const tema = (params.get('tema') || '').trim();
       const casa = (params.get('casa') || '').trim();
 

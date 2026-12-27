@@ -67,15 +67,17 @@
     return `${val.toLocaleString('pt-BR')} ${u}`;
   }
 
+  const SUB_ROOT = window.MBC_SUBTOPIC_ROOT || '';
+
   function linkCruzadoMito(m) {
     if (m.id === 'mito-07-orcamento-economia') {
-      return { href: '../economia/index.html?tab=tab-brasil', label: 'Ver Orçamento & Obras (Economia) →' };
+      return { href: `${SUB_ROOT}../economia/brasil-em-numeros/index.html`, label: 'Ver Orçamento & Obras (Economia) →' };
     }
     if (m.eixo === 'agua_saneamento') {
-      return { href: '../emendas/index.html?q=saneamento', label: 'Ver Emendas de Saneamento →' };
+      return { href: `${SUB_ROOT}../emendas/index.html?q=saneamento`, label: 'Ver Emendas de Saneamento →' };
     }
     return {
-      href: '../congresso/index.html?tab=tab-votacoes&tema=meio_ambiente_agro',
+      href: `${SUB_ROOT}../congresso/votacoes/index.html?tema=meio_ambiente_agro`,
       label: 'Votações Ambientais no Congresso →',
     };
   }
@@ -259,7 +261,7 @@
             <div class="mito-footer">
               <span><strong>Fontes:</strong> ${fontesLinks}</span>
               <div class="mito-footer-actions">
-                <a class="btn btn-secondary btn-sm" href="mitos/${escapeHtml(slugifyStr(m.id.replace(/^mito-\d+-/, '')))}/index.html">Link direto</a>
+                <a class="btn btn-secondary btn-sm" href="${SUB_ROOT}mitos/${escapeHtml(slugifyStr(m.id.replace(/^mito-\d+-/, '')))}/index.html">Link direto</a>
                 <a class="btn btn-secondary btn-sm" href="${escapeHtml(linkPilar.href)}">${escapeHtml(linkPilar.label)}</a>
                 <button type="button" class="btn btn-primary btn-sm btn-ir-lai" data-eixo-lai="${escapeHtml(m.eixo)}">Ver Minuta LAI →</button>
               </div>
@@ -383,7 +385,9 @@
               const externo = /^https?:\/\//i.test(c.url);
               let href = c.url;
               if (href === '../congresso/index.html') {
-                href = '../congresso/index.html?tab=tab-votacoes&tema=meio_ambiente_agro';
+                href = `${SUB_ROOT}../congresso/votacoes/index.html?tema=meio_ambiente_agro`;
+              } else if (!externo && href.startsWith('../')) {
+                href = `${SUB_ROOT}${href}`;
               }
               return `<a class="btn btn-secondary" href="${escapeHtml(href)}"${externo ? ' target="_blank" rel="noopener noreferrer"' : ''}>${escapeHtml(c.nome)}</a>`;
             })
@@ -470,14 +474,14 @@
     );
 
     if (pautas.length === 0) {
-      lista.innerHTML = `<div class="card"><p class="card-sub">Nenhuma proposição encontrada para esse termo. Você também pode explorar todas as votações ambientais diretamente no <a href="../congresso/index.html?tab=tab-votacoes&amp;tema=meio_ambiente_agro">Pilar Congresso</a>.</p></div>`;
+      lista.innerHTML = `<div class="card"><p class="card-sub">Nenhuma proposição encontrada para esse termo. Você também pode explorar todas as votações ambientais diretamente no <a href="${SUB_ROOT}../congresso/votacoes/index.html?tema=meio_ambiente_agro">Pilar Congresso</a>.</p></div>`;
       return;
     }
 
     lista.innerHTML = pautas
       .map((p) => {
-        const linkDireto = `../congresso/index.html?tab=tab-votacoes&q=${encodeURIComponent(p.identificacao || '')}`;
-        const linkPaginaSsg = `../congresso/votacoes/${escapeHtml(slugifyStr(p.identificacao || ''))}/index.html`;
+        const linkDireto = `${SUB_ROOT}../congresso/votacoes/index.html?q=${encodeURIComponent(p.identificacao || '')}`;
+        const linkPaginaSsg = `${SUB_ROOT}../congresso/votacoes/${escapeHtml(slugifyStr(p.identificacao || ''))}/index.html`;
         return `
         <article class="card">
           <div class="mito-head">
@@ -589,6 +593,7 @@
 
   function iniciarEventos() {
     document.querySelectorAll('.tab-btn').forEach((btn) => {
+      if (btn.tagName === 'A') return;
       btn.addEventListener('click', () => ativarAba(btn.dataset.tab));
     });
 
@@ -676,9 +681,9 @@
       });
     }
 
-    // Deep-linking via URL (?tab=...&eixo=...&q=...)
+    // Deep-linking via URL (?tab=...&eixo=...&q=...) e suporte nativo a subtópicos MPA
     const params = new URLSearchParams(window.location.search);
-    const tabParam = params.get('tab');
+    const tabParam = params.get('tab') || window.MBC_INITIAL_TAB || '';
     if (tabParam && document.getElementById(tabParam)) {
       ativarAba(tabParam);
     }
