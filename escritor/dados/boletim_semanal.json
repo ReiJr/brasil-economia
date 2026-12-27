@@ -1,0 +1,337 @@
+{
+  "meta": {
+    "gerado_em_utc": "2026-12-27T03:38:02.803Z",
+    "cadencia": "Sexta-feira às 18:00 BRT (E. South America Standard Time)",
+    "total_edicoes": 1,
+    "versao_schema": "2.0.0-semanal-5pilares"
+  },
+  "edicoes": [
+    {
+      "id": "boletim_semanal_2026_S52",
+      "semana_codigo": "2026_S52",
+      "semana_rotulo": "Semana 52/2026",
+      "data_publicacao": "2026-12-27",
+      "gerado_em_utc": "2026-12-27T03:38:02.791Z",
+      "origem": "agente_boletim_semanal_deterministico",
+      "status": "publicado",
+      "titulo": "Resumo Semanal dos 5 Pilares — Semana 52/2026",
+      "subtitulo": "Economia, Emendas (27 UFs), Congresso, Meio Ambiente e Propor Lei em 2 minutos de leitura ou 1 minuto de vídeo — pronto para encaminhar no WhatsApp.",
+      "blocos_pilares": [
+        {
+          "pilar": "Economia",
+          "cor": "emerald",
+          "numero_destaque": "9,18% juro real",
+          "rotulo_numero": "DBGG 83,7% PIB · Desemprego 5,1%",
+          "titulo": "Juros no centro do debate + Checagem China × Brasil",
+          "resumo": "Com juro real em 9,18% e desemprego em 5,1% (IBGE), a semana trouxe o Estudo 09 (Godley, BCB e FGV) e a checagem China × Brasil mostrando que a dívida chinesa (102,3% FMI) já supera a brasileira, mas com juros 9× menores.",
+          "href": "../artigos/china-poupanca-divida/index.html",
+          "cta": "Ler checagem China × Brasil →",
+          "metricas_grafico": [
+            {
+              "label": "Juro Real BR",
+              "valor": 9.18,
+              "max": 15,
+              "sufixo": "%"
+            },
+            {
+              "label": "Desemprego",
+              "valor": 5.1,
+              "max": 15,
+              "sufixo": "%"
+            },
+            {
+              "label": "Conta Juros/PIB",
+              "valor": 8.99,
+              "max": 15,
+              "sufixo": "%"
+            }
+          ]
+        },
+        {
+          "pilar": "Emendas (27 UFs)",
+          "cor": "blue",
+          "numero_destaque": "R$ 13,69 bi",
+          "rotulo_numero": "2.205 emendas em 729 cidades",
+          "titulo": "99,4% empenhado, 57,4% executado na ponta",
+          "resumo": "O Radar Nacional cobre os 27 estados com filtros por área e modalidade (Pix, Finalidade, Bancada e SUS). Do total previsto (R$ 13,69 bi), 99,4% foi empenhado e 57,4% tem execução declarada.",
+          "href": "../emendas/index.html",
+          "cta": "Consultar minha cidade →",
+          "metricas_grafico": [
+            {
+              "label": "Empenhado SIAFI",
+              "valor": 99.4,
+              "max": 100,
+              "sufixo": "%"
+            },
+            {
+              "label": "Executado Ponta",
+              "valor": 57.4,
+              "max": 100,
+              "sufixo": "%"
+            }
+          ]
+        },
+        {
+          "pilar": "Congresso",
+          "cor": "gold",
+          "numero_destaque": "196 votações",
+          "rotulo_numero": "12.075 votos nominais auditados",
+          "titulo": "Em pauta: PL 805/2024, PL 5086/2026, PL 6059/2026",
+          "resumo": "Entre as deliberações mais recentes estão PL 805/2024 (Câmara), PL 5086/2026 (Câmara), PL 6059/2026 (Câmara). Você pode cruzar diretamente como cada deputado ou senador votou com as emendas que destinou.",
+          "href": "../congresso/index.html",
+          "cta": "Ver placares no Congresso →",
+          "itens_destaque": [
+            {
+              "id": "PL 805/2024",
+              "casa": "Câmara",
+              "data": "2026-12-21",
+              "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para coibir ",
+              "placar": "Simbólica"
+            },
+            {
+              "id": "PL 5086/2026",
+              "casa": "Câmara",
+              "data": "2026-12-21",
+              "ementa": "Dispõe sobre o regime jurídico específico das associações civis sem fins lucrativos de utilidad",
+              "placar": "Simbólica"
+            },
+            {
+              "id": "PL 6059/2026",
+              "casa": "Câmara",
+              "data": "2026-12-21",
+              "ementa": "Dispõe sobre medidas de prevenção e segurança para a prática de atividades físicas em academias",
+              "placar": "Simbólica"
+            }
+          ]
+        },
+        {
+          "pilar": "Meio Ambiente",
+          "cor": "teal",
+          "numero_destaque": "33,65% verde urbano",
+          "rotulo_numero": "8 Mitos & Verdades · 3 Vídeos Narrados",
+          "titulo": "El Niño e arborização urbana contra ilhas de calor",
+          "resumo": "Enquanto a média total de São Paulo marca 48% de verde por conta dos mananciais, a zona urbana onde a população vive cai para 33,65%. Veja os vídeos sobre El Niño e como cobrar plantio na sua cidade.",
+          "href": "../meio_ambiente/el-nino.html",
+          "cta": "Assistir El Niño & Plantio →",
+          "metricas_grafico": [
+            {
+              "label": "Média SP (c/ mananciais)",
+              "valor": 48,
+              "max": 60,
+              "sufixo": "%"
+            },
+            {
+              "label": "Zona Urbana Real",
+              "valor": 33.65,
+              "max": 60,
+              "sufixo": "%"
+            }
+          ]
+        },
+        {
+          "pilar": "Propor Lei",
+          "cor": "purple",
+          "numero_destaque": "76 SUGs · 16 viraram PL",
+          "rotulo_numero": "59 em tramitação na CDH do Senado",
+          "titulo": "Destaque: SUG 26/2026 virou Projeto de Lei",
+          "resumo": "No e-Cidadania, o voto decisivo está na fase de Ideia Legislativa (20.000 apoios em 4 meses → vira SUG). Acompanhe as 76 SUGs ao vivo (como SUG 26/2026) ou monte sua minuta LC 95/98 no portal.",
+          "href": "../pl_participativa/rastreador/index.html",
+          "cta": "Abrir Rastreador & Construtor →",
+          "metricas_grafico": [
+            {
+              "label": "SUGs Monitoradas",
+              "valor": 76,
+              "max": 80,
+              "sufixo": ""
+            },
+            {
+              "label": "Em Tramitação CDH",
+              "valor": 59,
+              "max": 80,
+              "sufixo": ""
+            },
+            {
+              "label": "Viraram PL / Aprov.",
+              "valor": 16,
+              "max": 80,
+              "sufixo": ""
+            }
+          ]
+        }
+      ],
+      "resumo_whatsapp": "🇧🇷 *Boletim Semanal MBC — Semana 52/2026 (5 Pilares em 2 min)*\n\n📊 *Economia:* Juro real em 9,18% | DBGG 83,7% PIB | Nova checagem China × Brasil (juros 1,54% vs 14%+).\n🗺️ *Emendas (27 UFs):* R$ 13,69 bi em 729 cidades (57,4% executado na ponta).\n🏛️ *Congresso:* 196 votações e 12.075 votos nominais auditados.\n🌳 *Meio Ambiente:* Vídeos sobre El Niño e cobertura verde urbana (33,65% em SP).\n⚖️ *Propor Lei:* 76 SUGs do Senado monitoradas (16 viraram PL) + Construtor de Minuta & Calculadora TSE.\n\n▶ Assista ao vídeo e leia o resumo completo (100% gratuito e apartidário):\nhttps://brasilconhece.com.br/boletins/",
+      "legenda_redes": "🇧🇷 Resumo Semanal dos 5 Pilares do Brasil (Semana 52/2026) em 1 minuto — 100% dados oficiais (IBGE, BCB, CGU, Congresso, INPE, Senado e TSE), sem partido e sem acusações.\n\nAcesse o painel interativo e os dados abertos em brasilconhece.com.br/boletins/\n\n#BrasilConhece #DadosPublicos #Economia #Congresso #Transparencia #Cidadania",
+      "video": {
+        "arquivo_local": "escritor/dados/reels/boletim_semanal_2026_S52.mp4",
+        "poster_local": "portal_mbc/web/boletins/posters/boletim_semanal_2026_S52_poster.jpg",
+        "poster_rel": "posters/boletim_semanal_2026_S52_poster.jpg",
+        "mp4_url": "https://mbcbrprodvmuizfuh.blob.core.windows.net/reels/boletim_semanal_2026_S52.mp4",
+        "duracao_alvo_seg": 58,
+        "formato": "1080x1920 (9:16 HD · Motion Graphics 2.0 · Voz Neural PT-BR)",
+        "cenas": [
+          {
+            "id": "c1_abertura",
+            "pilar": "RESUMO DA SEMANA",
+            "tipo_visual": "abertura",
+            "titulo_tela": "Brasil em 1 Minuto · Semana 52/2026",
+            "subtitulo_tela": "5 Pilares Oficiais · Zero Partido · 100% Auditável",
+            "big_number": "5 PILARES",
+            "big_label": "Economia · Emendas · Congresso · Clima · Propor Lei",
+            "narracao": "Chegou o Resumo Semanal do Movimento Brasil Conhece! Em menos de um minuto, os cinco fatos oficiais que marcaram a semana no Brasil, direto das fontes públicas."
+          },
+          {
+            "id": "c2_economia",
+            "pilar": "1 · ECONOMIA",
+            "tipo_visual": "barras_eco",
+            "titulo_tela": "Juros no Centro + China × Brasil",
+            "subtitulo_tela": "FMI, Banco Mundial, BCB e IBGE",
+            "big_number": "9,18%",
+            "big_label": "Juro real oficial · DBGG 83,7% PIB",
+            "barras": [
+              {
+                "label": "Juro Real BR",
+                "val": 9.18,
+                "max": 15,
+                "txt": "9,18%"
+              },
+              {
+                "label": "Juros / PIB",
+                "val": 8.99,
+                "max": 15,
+                "txt": "8,99%"
+              },
+              {
+                "label": "Desemprego",
+                "val": 5.1,
+                "max": 15,
+                "txt": "5,1%"
+              }
+            ],
+            "narracao": "Na Economia, o juro real segue em nove vírgula dezoito por cento e o desemprego em cinco vírgula um. Nossa checagem China versus Brasil mostrou que o abismo real está nos juros: um e meio por cento lá contra mais de quatorze por cento aqui."
+          },
+          {
+            "id": "c3_emendas",
+            "pilar": "2 · EMENDAS (27 UFs)",
+            "tipo_visual": "barras_emendas",
+            "titulo_tela": "R$ 13,69 bi em 729 Cidades",
+            "subtitulo_tela": "Cobertura Nacional · CGU, SIAFI e Transferegov",
+            "big_number": "R$ 13,69 bi",
+            "big_label": "2.205 emendas parlamentares rastreadas",
+            "barras": [
+              {
+                "label": "Empenhado SIAFI",
+                "val": 99.4,
+                "max": 100,
+                "txt": "99,4%"
+              },
+              {
+                "label": "Executado Ponta",
+                "val": 57.4,
+                "max": 100,
+                "txt": "57,4%"
+              }
+            ],
+            "narracao": "No Radar de Emendas nos vinte e sete estados, são treze vírgula sessenta e nove bilhões rastreados em setecentas e vinte e nove cidades. Noventa e nove por cento já foi empenhado, mas cinquenta e sete por cento tem execução declarada na ponta."
+          },
+          {
+            "id": "c4_congresso",
+            "pilar": "3 · CONGRESSO",
+            "tipo_visual": "lista_congresso",
+            "titulo_tela": "196 Votações Auditadas",
+            "subtitulo_tela": "Câmara dos Deputados & Senado Federal",
+            "big_number": "12.075",
+            "big_label": "Votos nominais ligados a emendas",
+            "itens": [
+              "PL 805/2024 (Câmara) · Simbólica",
+              "PL 5086/2026 (Câmara) · Simbólica",
+              "PL 6059/2026 (Câmara) · Simbólica"
+            ],
+            "narracao": "No Congresso Nacional, monitoramos cento e noventa e seis votações e mais de doze mil votos nominais. No portal, você vê o placar em português claro e cruza como seu deputado votou com as emendas dele."
+          },
+          {
+            "id": "c5_ambiente",
+            "pilar": "4 · MEIO AMBIENTE",
+            "tipo_visual": "barras_ambiente",
+            "titulo_tela": "El Niño & Sombra nas Cidades",
+            "subtitulo_tela": "IBGE, INPE, ANA e GeoSampa",
+            "big_number": "33,65%",
+            "big_label": "Cobertura verde na zona urbana de SP",
+            "barras": [
+              {
+                "label": "Média SP (c/ mananciais)",
+                "val": 48,
+                "max": 60,
+                "txt": "48,0%"
+              },
+              {
+                "label": "Zona Urbana Real",
+                "val": 33.65,
+                "max": 60,
+                "txt": "33,65%"
+              }
+            ],
+            "narracao": "Em Meio Ambiente, mostramos por que o El Niño agrava ilhas de calor: a zona urbana de São Paulo tem apenas trinta e três vírgula seis por cento de cobertura verde. No portal, há vídeos e roteiros para cobrar arborização."
+          },
+          {
+            "id": "c6_propor_lei",
+            "pilar": "5 · PROPOR LEI + CTA",
+            "tipo_visual": "funil_pl",
+            "titulo_tela": "Da Ideia Cidadã ao Projeto de Lei",
+            "subtitulo_tela": "brasilconhece.com.br/boletins/",
+            "big_number": "16 viraram PL",
+            "big_label": "76 SUGs do Senado monitoradas ao vivo",
+            "barras": [
+              {
+                "label": "SUGs na CDH",
+                "val": 76,
+                "max": 80,
+                "txt": "76"
+              },
+              {
+                "label": "Em Tramitação",
+                "val": 59,
+                "max": 80,
+                "txt": "59"
+              },
+              {
+                "label": "Viraram PL",
+                "val": 16,
+                "max": 80,
+                "txt": "16"
+              }
+            ],
+            "narracao": "E em Propor Lei, acompanhamos setenta e seis sugestões populares no Senado — dezesseis já viraram Projeto de Lei! Acesse brasilconhece.com.br, compartilhe este resumo no WhatsApp e cobre com dados oficiais."
+          }
+        ],
+        "duracao_real_seg": 78.3
+      },
+      "fontes_oficiais": [
+        {
+          "sistema": "SIMULADOR_ECONOMIA_MBC",
+          "descricao": "Séries IBGE, BCB, Tesouro e Estudos 01–09",
+          "raw_sha256": "7078535eafec9ede4f586b6177ee4c68cd235757d08145311f422388684c9c66"
+        },
+        {
+          "sistema": "RADAR_EMENDAS_MBC",
+          "descricao": "CGU, Transferegov, SIAFI, PNCP e TCE-SP (27 UFs)",
+          "raw_sha256": "69f4680722c7a430d37320f07335cf445097ce040259fb6ccb8a165d1aae7ebb"
+        },
+        {
+          "sistema": "CONGRESSO_DADOS_ABERTOS",
+          "descricao": "Câmara dos Deputados & Senado Federal",
+          "raw_sha256": "a6ca559b368227251e1ceb46106b83b9914850a395001e901a81e07413aef6f4"
+        },
+        {
+          "sistema": "MEIO_AMBIENTE_MBC",
+          "descricao": "IBGE, INPE, ANA, SVMA/GeoSampa",
+          "raw_sha256": "61046ac4ae36075dad2187aa665280750795f596b49755010b87bfcb84bdb3ff"
+        },
+        {
+          "sistema": "PL_PARTICIPATIVA_SENADO_TSE",
+          "descricao": "API Senado (SUGs CDH) + Base TSE",
+          "raw_sha256": "a4c86d2182d31f91513daa92df36a2f161375654e8187af5dfb30802febc003e"
+        }
+      ]
+    }
+  ]
+}

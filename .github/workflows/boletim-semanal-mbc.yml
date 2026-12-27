@@ -1,0 +1,158 @@
+name: Boletim Semanal 5 Pilares (Vídeo Motion Graphics 2.0 + Portal)
+
+on:
+  # Disparo oficial via Azure Logic App (mbcbr-prod-scheduler-boletim-semanal):
+  # Toda Sexta-feira às 18:00 BRT (E. South America Standard Time)
+  workflow_dispatch:
+    inputs:
+      coletar_ao_vivo:
+        description: "Atualizar Congresso e SUGs do Senado ao vivo antes do Boletim?"
+        required: false
+        default: "true"
+        type: choice
+        options: ["true", "false"]
+      usar_ia:
+        description: "Refinar roteiro com Azure AI Foundry (gpt-4.1-mini) + Gate Anti-Viés?"
+        required: false
+        default: "true"
+        type: choice
+        options: ["true", "false"]
+      publicar_redes_sociais:
+        description: "Publicar vídeo semanal automaticamente no Instagram Reels e Facebook?"
+        required: false
+        default: "false"
+        type: choice
+        options: ["false", "publicar"]
+
+permissions:
+  id-token: write
+  contents: write
+
+concurrency:
+  group: "mbc-azure-deploy"
+  cancel-in-progress: false
+
+jobs:
+  boletim_semanal:
+    name: Agente Boletim Semanal (5 Pilares + Vídeo 9:16 + Deploy Portal)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Configurar Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Configurar Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar Pillow, imageio-ffmpeg e edge-tts (Voz Neural PT-BR gratuita)
+        run: |
+          python -m pip install --quiet pillow imageio-ffmpeg edge-tts
+
+      - name: Coletar novidades da semana ao vivo (Congresso + SUGs do Senado)
+        if: inputs.coletar_ao_vivo != 'false'
+        run: |
+          node legislativo/conectores/coletar_dia_legislativo.mjs --dias=45 || true
+          node legislativo/rodar_pipeline.mjs || true
+          node pl_participativa/rodar_pipeline.mjs || node pl_participativa/rodar_pipeline.mjs --offline
+
+      - name: Agente Boletim Semanal — Gerar edição dos 5 pilares + roteiro
+        env:
+          AZURE_AI_ENDPOINT: ${{ secrets.AZURE_AI_ENDPOINT }}
+          AZURE_AI_API_KEY: ${{ secrets.AZURE_AI_API_KEY }}
+          AZURE_AI_DEPLOYMENT: ${{ vars.AZURE_AI_DEPLOYMENT }}
+        run: |
+          if [ "${{ inputs.usar_ia }}" != "false" ] && [ -n "$AZURE_AI_ENDPOINT" ] && [ -n "$AZURE_AI_API_KEY" ]; then
+            node escritor/gerar_boletim_semanal.mjs --com-ia
+          else
+            node escritor/gerar_boletim_semanal.mjs
+          fi
+          node escritor/gerar_boletins.mjs
+
+      - name: Renderizar Vídeo Motion Graphics 2.0 (9:16 HD · Voz Neural PT-BR)
+        run: |
+          python escritor/social/gerar_video_boletim_semanal.py
+
+      - name: Login no Azure via OIDC para subir vídeo no Blob Storage
+        if: env.AZURE_CLIENT_ID != ''
+        uses: azure/login@v2
+        with:
+          client-id: ${{ secrets.AZURE_CLIENT_ID }}
+          tenant-id: ${{ secrets.AZURE_TENANT_ID }}
+          subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+        env:
+          AZURE_CLIENT_ID: ${{ secrets.AZURE_CLIENT_ID }}
+
+      - name: Publicar Vídeo MP4 Semanal no Azure Blob Storage (container reels)
+        if: env.AZURE_CLIENT_ID != ''
+        env:
+          AZURE_CLIENT_ID: ${{ secrets.AZURE_CLIENT_ID }}
+        run: |
+          STORAGE_KEY=$(az storage account keys list -g "${{ vars.AZURE_RESOURCE_GROUP || 'rg-mbc-prod' }}" -n mbcbrprodvmuizfuh --query "[0].value" -o tsv)
+          az storage blob upload-batch \
+            --account-name mbcbrprodvmuizfuh \
+            --account-key "$STORAGE_KEY" \
+            --destination reels \
+            --source escritor/dados/reels \
+            --pattern "boletim_semanal_*.mp4" \
+            --overwrite true \
+            --content-type "video/mp4" \
+            --content-cache-control "public, max-age=31536000" \
+            --only-show-errors
+
+      - name: Reconstruir Portal MBC e Validar 100% (UX/UI + MCP + Pilares)
+        run: |
+          node portal_mbc/scripts/build_portal.mjs
+          node portal_mbc/scripts/validar_portal.mjs
+          node portal_mbc/ux_ui/auditar_ux_ui.mjs
+          node portal_mbc/scripts/testar_mcp.mjs
+
+      - name: Salvar nova edição semanal no repositório (sem loop CI)
+        run: |
+          git config user.name "MBC Bot Semanal"
+          git config user.email "contato@brasilconhece.com.br"
+          git add escritor/dados/boletim_semanal.json portal_mbc/web/boletins/posters/ dist/mbc/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(boletim-semanal): publicar edicao semanal dos 5 pilares e video 9x16 [skip ci]"
+            git push origin main
+          fi
+
+      - name: Deploy imediato no Azure Static Web Apps
+        if: env.AZURE_STATIC_WEB_APPS_API_TOKEN != ''
+        uses: Azure/static-web-apps-deploy@v1
+        with:
+          azure_static_web_apps_api_token: ${{ secrets.AZURE_STATIC_WEB_APPS_API_TOKEN }}
+          repo_token: ${{ secrets.GITHUB_TOKEN }}
+          action: "upload"
+          app_location: "dist/mbc"
+          skip_app_build: true
+          skip_api_build: true
+        env:
+          AZURE_STATIC_WEB_APPS_API_TOKEN: ${{ secrets.AZURE_STATIC_WEB_APPS_API_TOKEN }}
+
+      - name: (Opcional) Publicar Vídeo Semanal no Facebook e Instagram Reels
+        if: inputs.publicar_redes_sociais == 'publicar'
+        env:
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          META_FB_PAGE_ID: ${{ secrets.META_FB_PAGE_ID }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+        run: |
+          node -e '
+            const fs = require("fs");
+            const d = JSON.parse(fs.readFileSync("escritor/dados/boletim_semanal.json", "utf8"));
+            const ed = d.edicoes[0];
+            fs.writeFileSync("/tmp/legenda_boletim_semanal.txt", ed.legenda_redes || ed.resumo_whatsapp || ed.subtitulo, "utf8");
+            fs.appendFileSync(process.env.GITHUB_ENV, `MBC_VIDEO_URL=${ed.video.mp4_url}\n`);
+            fs.appendFileSync(process.env.GITHUB_ENV, `MBC_COVER_URL=https://brasilconhece.com.br/boletins/${ed.video.poster_rel}\n`);
+            fs.appendFileSync(process.env.GITHUB_ENV, `MBC_VIDEO_TITULO=${ed.titulo}\n`);
+            fs.appendFileSync(process.env.GITHUB_ENV, `MBC_VIDEO_LEGENDA_FILE=/tmp/legenda_boletim_semanal.txt\n`);
+            console.log("Publicando vídeo semanal nas redes:", ed.id, ed.video.mp4_url);
+          '
+          node escritor/social/publicar_video_avulso.mjs

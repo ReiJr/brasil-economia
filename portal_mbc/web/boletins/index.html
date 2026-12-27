@@ -4,15 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#0b4f3a" />
-  <meta name="description" content="Boletins auditáveis do Movimento Brasil Conhece (MBC) conectando Economia, Emendas Parlamentares e Votações do Congresso Nacional com fontes oficiais SHA-256." />
+  <meta name="description" content="Boletim Semanal dos 5 Pilares do Movimento Brasil Conhece (MBC): resumo em 2 minutos e vídeo 9:16 toda sexta-feira às 18h conectando Economia, Emendas, Congresso, Meio Ambiente e Propor Lei." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://brasilconhece.com.br/boletins/index.html" />
   <meta property="og:site_name" content="Movimento Brasil Conhece (MBC)" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Boletins &amp; Explicadores — Movimento Brasil Conhece (MBC)" />
-  <meta property="og:description" content="Sínteses cross-pilar ligando Economia, Emendas e Congresso com simetria econômica e fontes oficiais." />
+  <meta property="og:title" content="Boletim Semanal dos 5 Pilares (Vídeo + 2 min) — Movimento Brasil Conhece (MBC)" />
+  <meta property="og:description" content="Toda sexta-feira às 18h: resumo dos 5 pilares oficiais do Brasil em 2 minutos de leitura ou 1 minuto de vídeo pronto para WhatsApp." />
   <meta property="og:url" content="https://brasilconhece.com.br/boletins/index.html" />
-  <title>Boletins &amp; Explicadores — Movimento Brasil Conhece (MBC)</title>
+  <title>Boletim Semanal dos 5 Pilares (Vídeo + Resumo) — Movimento Brasil Conhece (MBC)</title>
   <link rel="icon" type="image/svg+xml" href="../assets/icon.svg" />
   <link rel="manifest" href="../manifest.webmanifest" />
   <link rel="stylesheet" href="../mbc-shell.css" />
@@ -23,11 +23,11 @@
     <div class="container">
       <div class="hero-eyebrow">
         <span class="hero-dot" aria-hidden="true"></span>
-        <span>Agente Escritor Auditável · 3 Pilares Conectados · Zero Acusação</span>
+        <span>Agente Semanal Autônomo · Sextas às 18h BRT · 5 Pilares + Vídeo 9:16</span>
       </div>
-      <h1>Boletins MBC: Economia, Emendas e Congresso juntos</h1>
+      <h1>Boletim Semanal MBC: os 5 pilares do Brasil em 2 minutos</h1>
       <p class="hero-lead" style="margin-bottom:0">
-        Sínteses cidadãs construídas exclusivamente a partir de <strong>dossiês determinísticos</strong> com hashes <code>SHA-256</code>, apresentando sempre os dois lados do debate econômico e separando estritamente fatos oficiais de opiniões.
+        Toda <strong>sexta-feira às 18h</strong>, um resumo direto e apartidário conectando <strong>Economia, Emendas (27 UFs), Congresso, Meio Ambiente e Propor Lei</strong> — com <strong>vídeo narrado 9:16</strong> pronto para assistir e encaminhar no WhatsApp.
       </p>
     </div>
   </header>
@@ -35,11 +35,21 @@
   <main id="conteudo-principal">
     <section class="section">
       <div class="container">
-        <div class="notice-box" style="margin-bottom:22px" id="boletins-meta-aviso">
-          <strong>Protocolo Editorial MBC:</strong> cada boletim passa por gate automático contra acusações, falsa causalidade entre votos e emendas, viés unilateral e vazamento LGPD. Rascunhos gerados por IA exigem aprovação humana antes da publicação.
-        </div>
+        <div id="boletim-semanal-destaque" style="margin-bottom:28px"></div>
 
-        <div id="lista-boletins-completos" style="display:flex;flex-direction:column;gap:22px"></div>
+        <div id="boletins-semanais-arquivo" style="margin-bottom:28px"></div>
+
+        <div class="card" style="margin-bottom:18px;padding:18px 20px">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+            <div>
+              <span class="section-kicker" style="margin:0">Dossiês Cruzados Auditados (SHA-256)</span>
+              <h2 style="font-family:var(--font-serif);margin:4px 0 2px;font-size:1.25rem">Análises Determinísticas Cross-Pilar</h2>
+              <p class="card-sub" style="margin:0">Sínteses técnicas permanentes com simetria econômica e proveniência criptográfica.</p>
+            </div>
+            <span class="status-badge status-ativo">Zero Acusação · LGPD</span>
+          </div>
+          <div id="lista-boletins-completos" class="bol-dossies-grid" style="margin-top:16px"></div>
+        </div>
       </div>
     </section>
   </main>
@@ -47,7 +57,7 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-meta" style="margin-top:0;padding-top:0;border-top:0">
-        <span id="boletins-footer-meta">Movimento Brasil Conhece (MBC) · Boletins Cross-Pilar</span>
+        <span id="boletins-footer-meta">Movimento Brasil Conhece (MBC) · Boletim Semanal dos 5 Pilares</span>
         <div class="footer-social-inline">
           <a href="https://www.instagram.com/brasilconhece/" target="_blank" rel="noopener noreferrer">Instagram (@brasilconhece)</a>
           <a href="https://web.facebook.com/profile.php?id=61597716248233" target="_blank" rel="noopener noreferrer">Facebook</a>

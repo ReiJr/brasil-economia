@@ -18,6 +18,7 @@ const PATHS = {
   radarDir: path.join(ROOT, 'saidas', 'radar_emendas'),
   congressoDir: path.join(ROOT, 'saidas', 'congresso_web'),
   boletinsFile: path.join(ROOT, 'escritor', 'dados', 'boletins.json'),
+  boletimSemanalFile: path.join(ROOT, 'escritor', 'dados', 'boletim_semanal.json'),
   artigosFile: path.join(ROOT, 'escritor', 'dados', 'artigos_diarios.json'),
   cardsDir: path.join(ROOT, 'escritor', 'dados', 'cards'),
   portalWebDir: path.join(ROOT, 'portal_mbc', 'web'),
@@ -156,10 +157,23 @@ function carregarDadosCongresso() {
 }
 
 function carregarBoletins() {
+  let semanal = { meta: { total_edicoes: 0 }, edicoes: [] };
+  if (fs.existsSync(PATHS.boletimSemanalFile)) {
+    const semParsed = JSON.parse(fs.readFileSync(PATHS.boletimSemanalFile, 'utf8'));
+    semanal = {
+      meta: {
+        ...(semParsed.meta || {}),
+        total_edicoes: (semParsed.edicoes || []).length,
+        raw_sha256: sha256File(PATHS.boletimSemanalFile),
+      },
+      edicoes: semParsed.edicoes || [],
+    };
+  }
   if (!fs.existsSync(PATHS.boletinsFile)) {
     return {
-      meta: { total_boletins: 0, modo_geracao: 'ausente' },
+      meta: { total_boletins: 0, total_semanais: semanal.edicoes.length, modo_geracao: 'ausente' },
       boletins: [],
+      semanal,
     };
   }
   const parsed = JSON.parse(fs.readFileSync(PATHS.boletinsFile, 'utf8'));
@@ -171,9 +185,11 @@ function carregarBoletins() {
     meta: {
       ...(parsed.meta || {}),
       total_boletins: publicaveis.length,
+      total_semanais: semanal.edicoes.length,
       raw_sha256: sha256File(PATHS.boletinsFile),
     },
     boletins: publicaveis,
+    semanal,
   };
 }
 
