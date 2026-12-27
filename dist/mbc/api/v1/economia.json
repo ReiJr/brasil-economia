@@ -1,7 +1,7 @@
 {
   "meta": {
     "projeto": "Brasil Economia — Simulador Web Interativo Aberto",
-    "gerado_em_utc": "2026-12-27T06:05:01.692Z",
+    "gerado_em_utc": "2026-12-27T08:06:55.697Z",
     "fontes": [
       "BCB SGS (Séries 433, 4390, 432, 13521, 10844, 4449, 4481, 4516, 11427, 11752, 13762, 5793, 5760, 20786, 21082, 3546, 27574) & Olinda Focus IPCA 12m",
       "IBGE SIDRA (Contas Nacionais 1846/1621, Contas Econômicas 2072 e PNAD Contínua 6381/4097/8529)",
@@ -9,7 +9,7 @@
       "BIS (WS_CBPOL) / FMI (WEO & PFMH) / World Bank (WDI) / Penn World Table 11.0 (FRED) / OECD MEI (10Y) / Ipeadata (Swap 360d, EMBI+, Salário Mínimo)"
     ],
     "nota_2026": "Os dados de 2026 correspondem ao acumulado oficial em 12 meses até out/nov/dez de 2026 (RTN/BCB/IBGE) sobre PIB 4T até 2026Q3 (preliminar).",
-    "raw_sha256": "f3907885ac945e36c1eb6200877e2a697dcc03f5c8f5955f5d06919563248ef3"
+    "raw_sha256": "2ced2fa58426dc0efcb7844a998342e6584dfb59d839f0b0d63ee53443f12cad"
   },
   "kpis": {
     "cagr_pib_pc_1990_2024": 1.31,
@@ -50,9 +50,9 @@
     },
     {
       "id": "simulador_2027_2036",
-      "titulo": "Simulador Macroeconômico Interativo v6.1 (2027–2036) & Equipe Lula IV",
+      "titulo": "Projeções 2027–2036 (Escolas vs. Dados) & Equipe Trabuco",
       "aba": "tab-simulador",
-      "resumo": "Teste de Perfil (30s), Lente Econômica visível (Heterodoxa vs. Ortodoxa), 9 planos (incluindo Agenda Samuel Pessôa e Equipe Plural Lula IV), decomposição de 3 pilares e Monte Carlo.",
+      "resumo": "Lente Econômica visível (Heterodoxa vs. Ortodoxa), 9 planos (incluindo Agenda Samuel Pessôa e Equipe Plural Lula IV), Âncora Empírica do Estudo 05 + 10 (5.000 sorteios) e mapa Fato vs. Premissa.",
       "url": "economia/index.html?tab=tab-simulador",
       "novo": false,
       "autodescoberto": false

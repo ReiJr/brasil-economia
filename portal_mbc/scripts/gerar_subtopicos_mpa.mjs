@@ -57,11 +57,12 @@ export const SUBTOPICOS_MPA_CONFIG = {
       {
         slug: 'simulador',
         tabId: 'tab-simulador',
-        label: 'Simulador 2027–2036',
-        title: 'Simulador Econômico Brasileiro 2027–2036 (9 Cenários & 2 Escolas)',
-        h1: 'Simulador Econômico 2027–2036: compare os 2 lados',
-        description: 'Simule a economia do Brasil até 2036 em 9 cenários (incluindo Equipe Trabuco 2027), comparando projeções Ortodoxas e Heterodoxas com teste de perfil cidadão.',
-        keywords: 'simulador economico 2027 2036 cenarios trabuco lula iv ortodoxa heterodoxa perfil',
+        label: 'Projeções 2027–2036',
+        badgeHtml: ' <span class="tab-pill-new">Novo</span>',
+        title: 'Projeções Econômicas 2027–2036 (Escolas vs. Âncora Empírica · Estudo 10)',
+        h1: 'Projeções 2027–2036: compare as 2 escolas com a Âncora Empírica',
+        description: 'Teste 9 planos econômicos até 2036 (incluindo Equipe Trabuco 2027) comparando projeções Ortodoxas, Heterodoxas e a Âncora Empírica de 27 anos de dados oficiais (5.000 sorteios).',
+        keywords: 'projecoes simulador economico 2027 2036 cenarios trabuco ancora empirica estudo 10 ortodoxa heterodoxa',
       },
       {
         slug: 'fiscal-vs-juros',

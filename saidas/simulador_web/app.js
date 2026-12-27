@@ -855,6 +855,10 @@
         }
       });
     });
+    if (cfg.empBand && Array.isArray(cfg.empBand.lo) && Array.isArray(cfg.empBand.hi)) {
+      cfg.empBand.lo.forEach((v) => { if (v !== null && v !== undefined && !Number.isNaN(v)) { if (cfg.yMin === undefined && v < yMin) yMin = v; if (cfg.yMax === undefined && v > yMax) yMax = v; } });
+      cfg.empBand.hi.forEach((v) => { if (v !== null && v !== undefined && !Number.isNaN(v)) { if (cfg.yMin === undefined && v < yMin) yMin = v; if (cfg.yMax === undefined && v > yMax) yMax = v; } });
+    }
     if (cfg.refLines) {
       cfg.refLines.forEach((rl) => {
         if (cfg.yMin === undefined && rl.value < yMin) yMin = rl.value;
@@ -886,6 +890,23 @@
           svg += `<text x="${m.left + 4}" y="${(y - 4).toFixed(1)}" text-anchor="start" font-size="9.5" font-weight="700" fill="${rl.color || "#c83e3b"}">${rl.label}</text>`;
         }
       });
+    }
+
+    // Faixa empírica [P10–P90] da Âncora Empírica (Estudo 05 + 10)
+    if (cfg.empBand && Array.isArray(cfg.empBand.lo) && Array.isArray(cfg.empBand.hi)) {
+      const topE = [];
+      const botE = [];
+      for (let i = 0; i < n; i++) {
+        const loV = cfg.empBand.lo[i];
+        const hiV = cfg.empBand.hi[i];
+        if (loV !== null && loV !== undefined && !Number.isNaN(loV) && hiV !== null && hiV !== undefined && !Number.isNaN(hiV)) {
+          topE.push(`${xPos(i).toFixed(1)},${yPos(hiV).toFixed(1)}`);
+          botE.unshift(`${xPos(i).toFixed(1)},${yPos(loV).toFixed(1)}`);
+        }
+      }
+      if (topE.length >= 2) {
+        svg += `<polygon points="${topE.concat(botE).join(" ")}" fill="${cfg.empBand.color || "#3d5a99"}" fill-opacity="0.14"/>`;
+      }
     }
 
     // Faixa sombreada sutil de divergência entre 2 curvas (ex.: Heterodoxa vs. Ortodoxa)
@@ -1391,6 +1412,8 @@
     </div>`;
   }
 
+  let globalSwitchTab = null;
+
   const simState = {
     presetId: "lula4_plural",
     basePresetId: "lula4_plural",
@@ -1399,6 +1422,8 @@
     inputs: Object.assign({}, PRESETS[8].inputs),
     schoolLens: "ambas",
     chartMetric: "dbgg",       // "dbgg" | "pib" | "renda40" | "juros_ipca"
+    showEmpiricalAnchor: true,
+    fatoMetric: "juro",        // "juro" | "pib" | "dbgg"
     activeProfile: null,       // null | "hetero" | "orto" | "hib"
     customParams: { enabled: false, phi_d: null, lambda_infra: null, k_mult: null },
     lastResult: null,
@@ -1442,14 +1467,17 @@
     });
   }
 
-  function openQuizDrawer(open) {
-    const drawer = document.getElementById("sim-quiz-drawer");
-    const btnOpen = document.getElementById("btn-open-quiz");
-    const btnReopen = document.getElementById("btn-reopen-quiz");
-    if (!drawer) return;
-    drawer.classList.toggle("open", open);
-    if (btnOpen) btnOpen.setAttribute("aria-expanded", open ? "true" : "false");
-    if (btnReopen) btnReopen.textContent = open ? "Fechar Teste de Perfil ↑" : "Abrir Teste de Perfil (30s)";
+  function goToHomeQuiz() {
+    const linkHome = document.querySelector('.tabs-bar a.tab-btn[data-tab="tab-inicio"]');
+    if (linkHome && linkHome.getAttribute("href") && window.MBC_INITIAL_TAB && window.MBC_INITIAL_TAB !== "tab-inicio") {
+      window.location.href = `${linkHome.getAttribute("href")}#eco-quiz-section`;
+      return;
+    }
+    if (typeof globalSwitchTab === "function") {
+      globalSwitchTab("tab-inicio", false);
+    }
+    const q = document.getElementById("sim-quiz-box");
+    if (q) setTimeout(() => q.scrollIntoView({ behavior: "smooth", block: "start" }), 60);
   }
 
   function updateLensLabelsForMode() {
@@ -1539,7 +1567,10 @@
       btn.addEventListener("click", () => {
         const target = btn.dataset.simPage;
         switchSimPage(target, false);
-        if (target === "debate") openQuizDrawer(true);
+        if (target === "debate") {
+          renderEstudo10Scorecard();
+          renderEstudo10DumbbellChart();
+        }
       });
     });
 
@@ -1547,16 +1578,49 @@
       btn.addEventListener("click", () => {
         const target = btn.dataset.gotoSimPage;
         switchSimPage(target, true);
+        if (target === "debate") {
+          renderEstudo10Scorecard();
+          renderEstudo10DumbbellChart();
+        }
       });
     });
 
-    document.getElementById("btn-quiz-close").addEventListener("click", () => openQuizDrawer(false));
-    document.getElementById("btn-reopen-quiz").addEventListener("click", () => {
-      const drawer = document.getElementById("sim-quiz-drawer");
-      const willOpen = !drawer.classList.contains("open");
-      openQuizDrawer(willOpen);
-      if (willOpen) drawer.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    const btnScrollHomeQuiz = document.getElementById("btn-scroll-home-quiz");
+    if (btnScrollHomeQuiz) {
+      btnScrollHomeQuiz.addEventListener("click", () => {
+        const q = document.getElementById("sim-quiz-box");
+        if (q) q.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    }
+
+    const btnGotoHomeQuiz = document.getElementById("btn-goto-home-quiz");
+    if (btnGotoHomeQuiz) btnGotoHomeQuiz.addEventListener("click", goToHomeQuiz);
+
+    const chkAnchor = document.getElementById("chk-sim-anchor");
+    if (chkAnchor) {
+      chkAnchor.addEventListener("change", () => {
+        simState.showEmpiricalAnchor = chkAnchor.checked;
+        if (simState.lastResult) renderSimMainChart(simState.lastResult);
+      });
+    }
+
+    document.querySelectorAll("#fato-chart-metric .pill-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#fato-chart-metric .pill-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        simState.fatoMetric = btn.dataset.metric;
+        renderEstudo10DumbbellChart();
+      });
     });
+
+    const btnCsvE10 = document.getElementById("btn-csv-e10");
+    if (btnCsvE10) {
+      btnCsvE10.addEventListener("click", () => {
+        const rows = (DATA.estudo10 && DATA.estudo10.comparacao_9presets) || [];
+        if (!rows.length) return;
+        downloadText("estudo10_ponte_empirica_fiscal_juros_2036.csv", toCSV(rows, Object.keys(rows[0])), "text/csv;charset=utf-8");
+      });
+    }
 
     document.querySelectorAll("#sim-lens-switch .lens-btn").forEach((btn) => {
       btn.addEventListener("click", () => setSchoolLens(btn.dataset.lens));
@@ -1959,8 +2023,12 @@
     renderSimVerdictStrip(diag);
     renderSimKPIs(res);
     renderSimMainChart(res);
+    renderSimRealityCard(res);
     renderSimConclusion(res, diag);
     renderSimTwoSides(res);
+    renderEstudo10Scorecard();
+    renderEstudo10DumbbellChart();
+    renderEstudo10Table();
     renderSimTable(res);
   }
 
@@ -2009,12 +2077,15 @@
       <div class="profile-banner-txt">${msg}</div>
       <div class="profile-banner-actions">
         ${btns}
+        <button type="button" class="btn btn-sm" data-pb-quiz="1">Refazer teste (Resumo) ↩</button>
         <button type="button" class="btn btn-sm" data-pb-dismiss="1" aria-label="Fechar faixa de perfil">&times;</button>
       </div>
     `;
 
     el.querySelectorAll("[data-pb-lens]").forEach((b) => b.addEventListener("click", () => setSchoolLens(b.dataset.pbLens)));
     el.querySelectorAll("[data-pb-preset]").forEach((b) => b.addEventListener("click", () => applySimPreset(b.dataset.pbPreset, false)));
+    const pbQuiz = el.querySelector("[data-pb-quiz]");
+    if (pbQuiz) pbQuiz.addEventListener("click", goToHomeQuiz);
     const dis = el.querySelector("[data-pb-dismiss]");
     if (dis) dis.addEventListener("click", () => { simState.activeProfile = null; renderSimProfileBanner(); });
   }
@@ -2466,6 +2537,48 @@
       }
     }
 
+    // Âncora Empírica (Estudo 05 + 10): banda [P10–P90] + mediana tracejada para o preset ativo
+    let empBand = null;
+    const e10Traj = (DATA.estudo10 && Array.isArray(DATA.estudo10.trajetorias_2026_2036))
+      ? DATA.estudo10.trajetorias_2026_2036.filter((r) => r.preset_id === simState.basePresetId)
+      : [];
+    const showAnchor = Boolean(simState.showEmpiricalAnchor && e10Traj.length === labels.length && simState.presetId !== "custom");
+    if (showAnchor) {
+      const fieldMap = { dbgg: "dbgg_EMP", pib: "Y_EMP", renda40: "renda40_EMP", juros_ipca: "r_EMP" };
+      const fBase = fieldMap[metric];
+      if (fBase) {
+        const medVals = e10Traj.map((r) => r[`${fBase}_med`]);
+        const p10Vals = e10Traj.map((r) => r[`${fBase}_P10`]);
+        const p90Vals = e10Traj.map((r) => r[`${fBase}_P90`]);
+        empBand = { lo: p10Vals, hi: p90Vals, color: COLORS.indigo };
+        const empLbl = cit ? "Dados BR (Estudo 05)" : "Âncora Empírica (Est. 05+10)";
+        series.push({
+          label: empLbl,
+          shortLabel: "Dados BR",
+          color: COLORS.indigo,
+          dashed: true,
+          width: 2.3,
+          dec: metric === "juros_ipca" ? 1 : 1,
+          values: medVals,
+        });
+        leg.push({ label: cit ? "Faixa dos dados reais [P10–P90]" : "Âncora Empírica [P10–P90] · 5.000 sorteios", color: COLORS.indigo, dashed: true });
+        // Em modo 2 escolas com âncora ativa, suaviza a curva auxiliar de Inércia para respeitar no máx. 3 séries fortes
+        if (lens === "ambas") {
+          series.forEach((s) => {
+            if (s.shortLabel === "Inércia") {
+              s.opacity = 0.28;
+              s.width = 1.2;
+            }
+          });
+        }
+        const prevTip = tooltipExtra;
+        tooltipExtra = (idx) => {
+          const baseTip = prevTip ? prevTip(idx) : "";
+          return `${baseTip}<div style="margin-top:4px;font-size:.71rem;color:#c7d8ff">Âncora Empírica (1999–2026): <strong>${fmt(medVals[idx], 1)}${ySuffix}</strong> [P10: ${fmt(p10Vals[idx], 1)} · P90: ${fmt(p90Vals[idx], 1)}]</div>`;
+        };
+      }
+    }
+
     document.getElementById("sim-chart-title").textContent = title;
     document.getElementById("sim-chart-sub").textContent = sub;
     document.getElementById("sim-chart-takeaway").innerHTML = takeaway;
@@ -2478,10 +2591,324 @@
       yDec,
       directLabels: true,
       bandBetween,
+      empBand,
       refLines,
       tooltipExtra,
       series,
     });
+  }
+
+  function getE10Row(presetId) {
+    const arr = (DATA.estudo10 && DATA.estudo10.comparacao_9presets) || [];
+    return arr.find((r) => r.preset_id === presetId) || arr[0] || null;
+  }
+
+  function scoreClass(sc) {
+    if (sc >= 75) return { cls: "badge-emerald", bar: "is-high", lbl: "Alta aderência" };
+    if (sc >= 58) return { cls: "badge-amber", bar: "is-mid", lbl: "Moderada" };
+    return { cls: "badge-coral", bar: "is-low", lbl: "Aposta forte" };
+  }
+
+  function renderSimRealityCard(res) {
+    const el = document.getElementById("sim-reality-card");
+    if (!el) return;
+    const row = getE10Row(simState.basePresetId);
+    if (!row) { el.style.display = "none"; return; }
+    el.style.display = "block";
+
+    const cit = isCitizenMode();
+    const lens = simState.schoolLens;
+    const scSfc = scoreClass(row.aderencia_SFC_0_100);
+    const scNk = scoreClass(row.aderencia_NK_0_100);
+    const isCustom = simState.presetId === "custom";
+
+    const pillsHtml = lens === "SFC"
+      ? `<span class="badge ${scSfc.cls}">Aderência Histórica (Heterodoxa): ${fmt(row.aderencia_SFC_0_100, 0)}/100</span>`
+      : lens === "NK"
+        ? `<span class="badge ${scNk.cls}">Aderência Histórica (Ortodoxa): ${fmt(row.aderencia_NK_0_100, 0)}/100</span>`
+        : `<span class="badge ${scSfc.cls}">Heterodoxa: ${fmt(row.aderencia_SFC_0_100, 0)}/100</span><span class="badge ${scNk.cls}">Ortodoxa: ${fmt(row.aderencia_NK_0_100, 0)}/100</span>`;
+
+    const fatoTxt = cit
+      ? `Nos últimos 27 anos (Estudo 05), o <strong>"Resíduo Brasil" (+3,3 a +4,1 p.p.)</strong> impediu o juro real de cair abaixo de ~3,5% só por aperto fiscal. Neste plano, os dados históricos apontam juro em <strong>${fmt(row.juro_EMP_med_pct, 1)}%</strong> (faixa ${fmt(row.juro_EMP_P10_pct, 1)}%–${fmt(row.juro_EMP_P90_pct, 1)}%), PIB <strong>${fmtSigned(row.dPIB_EMP_med_pct, 1, "%")}</strong> e dívida em <strong>${fmt(row.dbgg_EMP_med_pct, 1)}%</strong>.`
+      : `Âncora Empírica (Estudo 10 · 5.000 MC sobre Est. 05+09): <strong>Juro Real ${fmt(row.juro_EMP_med_pct, 2)}%</strong> [${fmt(row.juro_EMP_P10_pct, 1)}–${fmt(row.juro_EMP_P90_pct, 1)}%], <strong>ΔPIB ${fmtSigned(row.dPIB_EMP_med_pct, 1, "%")}</strong> [${fmtSigned(row.dPIB_EMP_P10_pct, 1, "%")}; ${fmtSigned(row.dPIB_EMP_P90_pct, 1, "%")}], <strong>DBGG ${fmt(row.dbgg_EMP_med_pct, 1)}%</strong> (P(DBGG&lt;100%): <strong>${fmt(row.prob_EMP_dbgg_menor_100_pct, 0)}%</strong>).`;
+
+    const premissaTxt = `${row.veredito_fato_vs_premissa}${isCustom ? " <em>(Referência calculada para o plano-base; mova para um cenário fechado para banda exata.)</em>" : ""}`;
+
+    el.innerHTML = `
+      <div class="reality-head">
+        <div>
+          <span class="reality-kicker">Teste de Realidade · Aderência ao Padrão Histórico Brasileiro (1999–2026)</span>
+          <h4 class="reality-title">Fato Empírico (Estudo 05) vs. Premissa de Escola em ${row.codigo} — ${row.preset_nome.replace(/^\d+\.\s*/, "")}</h4>
+        </div>
+        <div class="reality-pills">${pillsHtml}</div>
+      </div>
+      <div class="reality-cols">
+        <div class="reality-col">
+          <strong class="rc-lbl">O que 27 anos de dados comprovam (Fato · Estudo 05 + 09)</strong>
+          ${fatoTxt}
+        </div>
+        <div class="reality-col is-premise">
+          <strong class="rc-lbl">Onde entra a aposta teórica da escola (Premissa)</strong>
+          ${premissaTxt}
+        </div>
+      </div>
+      <div class="reality-foot">
+        <div style="display:flex;flex-wrap:wrap;gap:.45rem">
+          <button type="button" class="btn btn-primary btn-sm" data-reality-goto="debate">Ver análise completa Fato vs. Premissa →</button>
+          <button type="button" class="btn btn-sm" data-reality-goto="e05">Abrir Estudo 05 (Fiscal vs. Juros) ↗</button>
+        </div>
+        <span style="font-size:.71rem;color:var(--muted)">Padrão 1999–2026 (não é verdade absoluta: sujeito à Crítica de Lucas e a mudanças de regime).</span>
+      </div>
+    `;
+
+    const bDeb = el.querySelector("[data-reality-goto='debate']");
+    if (bDeb) bDeb.addEventListener("click", () => { switchSimPage("debate", true); renderEstudo10Scorecard(); renderEstudo10DumbbellChart(); });
+    const bE05 = el.querySelector("[data-reality-goto='e05']");
+    if (bE05) {
+      bE05.addEventListener("click", () => {
+        const linkE05 = document.querySelector('.tabs-bar a.tab-btn[data-tab="tab-juros"]');
+        if (linkE05 && linkE05.getAttribute("href") && window.MBC_INITIAL_TAB !== "tab-juros") {
+          window.location.href = linkE05.getAttribute("href");
+          return;
+        }
+        if (typeof globalSwitchTab === "function") globalSwitchTab("tab-juros", true);
+      });
+    }
+  }
+
+  function renderEstudo10Scorecard() {
+    const el = document.getElementById("sim-empirical-scorecard");
+    if (!el || !DATA.estudo10 || !Array.isArray(DATA.estudo10.comparacao_9presets)) return;
+    const rows = DATA.estudo10.comparacao_9presets;
+    const row = getE10Row(simState.basePresetId);
+    if (!row) return;
+
+    const scSfc = scoreClass(row.aderencia_SFC_0_100);
+    const scNk = scoreClass(row.aderencia_NK_0_100);
+    const shapRows = (DATA.estudo10.decomposicao_divergencia || []).filter((r) => r.preset_id === row.preset_id);
+    const getSh = (cmp, bloco) => shapRows.find((r) => r.comparacao === cmp && r.bloco_premissa === bloco) || {};
+    const nkA = getSh("NK_vs_EMP", "A_Residuo_Brasil_Juros");
+    const sfcA = getSh("SFC_vs_EMP", "A_Residuo_Brasil_Juros");
+    const nkC = getSh("NK_vs_EMP", "C_Kaldor_Verdoorn_PTF_Oferta");
+    const sfcC = getSh("SFC_vs_EMP", "C_Kaldor_Verdoorn_PTF_Oferta");
+    const nkB = getSh("NK_vs_EMP", "B_Premio_Emergente_Inflacao_Ext");
+    const sfcB = getSh("SFC_vs_EMP", "B_Premio_Emergente_Inflacao_Ext");
+
+    const opts = rows.map((r) => `<option value="${r.preset_id}" ${r.preset_id === row.preset_id ? "selected" : ""}>${r.codigo} · ${r.preset_nome}</option>`).join("");
+
+    el.innerHTML = `
+      <div class="empirical-head">
+        <div>
+          <div style="display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.3rem">
+            <span class="badge badge-indigo">Estudo 10 · Ponte Empírica</span>
+            <span class="badge badge-teal">Estudo 05 (Fiscal vs. Juros) × Projeções 2036</span>
+          </div>
+          <h3 class="section-title" style="margin:0">Fato Empírico vs. Premissa de Escola — Aderência ao Padrão Histórico (1999–2026)</h3>
+          <p class="section-lead" style="margin:.2rem 0 0">Mede o quanto cada escola fica dentro da faixa de 27 anos de dados brasileiros (<code>[P10–P90]</code>, 5.000 sorteios) — sem eleger "dona da verdade".</p>
+        </div>
+        <div style="min-width:240px">
+          <label style="display:block;font-size:.71rem;font-weight:700;color:var(--muted);margin-bottom:.2rem">CENÁRIO ANALISADO</label>
+          <select class="school-select js-fato-cenario" aria-label="Cenário analisado no Estudo 10" style="margin:0">${opts}</select>
+        </div>
+      </div>
+
+      <div class="score-pair-grid">
+        <div class="score-card">
+          <div class="score-top">
+            <span class="badge badge-teal">Visão Heterodoxa (SFC)</span>
+            <span class="badge ${scSfc.cls}">${scSfc.lbl}</span>
+          </div>
+          <div style="display:flex;align-items:baseline;justify-content:space-between;margin-bottom:.35rem">
+            <span class="score-big">${fmt(row.aderencia_SFC_0_100, 1)}<small style="font-size:.82rem;color:var(--muted);font-weight:600">/100</small></span>
+            <span style="font-size:.76rem;color:var(--ink-soft)">Juro: <strong>${fmt(row.juro_SFC_pct, 1)}%</strong> (Dados: ${fmt(row.juro_EMP_med_pct, 1)}%) · PIB: <strong>${fmtSigned(row.dPIB_SFC_pct, 1, "%")}</strong></span>
+          </div>
+          <div class="score-bar-track"><div class="score-bar-fill ${scSfc.bar}" style="width:${Math.min(100, Math.max(4, row.aderencia_SFC_0_100))}%"></div></div>
+          <p style="margin:0;font-size:.78rem;color:var(--ink-soft)"><strong>Ponto de atenção nos dados:</strong> ${row.alertas_SFC === "Nenhum alerta duro" ? "Projeção próxima da faixa histórica [P10–P90] neste cenário." : row.alertas_SFC}</p>
+        </div>
+
+        <div class="score-card is-nk">
+          <div class="score-top">
+            <span class="badge badge-amber">Visão Ortodoxa (NK · BCB)</span>
+            <span class="badge ${scNk.cls}">${scNk.lbl}</span>
+          </div>
+          <div style="display:flex;align-items:baseline;justify-content:space-between;margin-bottom:.35rem">
+            <span class="score-big">${fmt(row.aderencia_NK_0_100, 1)}<small style="font-size:.82rem;color:var(--muted);font-weight:600">/100</small></span>
+            <span style="font-size:.76rem;color:var(--ink-soft)">Juro: <strong>${fmt(row.juro_NK_pct, 1)}%</strong> (Dados: ${fmt(row.juro_EMP_med_pct, 1)}%) · PIB: <strong>${fmtSigned(row.dPIB_NK_pct, 1, "%")}</strong></span>
+          </div>
+          <div class="score-bar-track"><div class="score-bar-fill ${scNk.bar}" style="width:${Math.min(100, Math.max(4, row.aderencia_NK_0_100))}%"></div></div>
+          <p style="margin:0;font-size:.78rem;color:var(--ink-soft)"><strong>Ponto de atenção nos dados:</strong> ${row.alertas_NK === "Nenhum alerta duro" ? "Projeção próxima da faixa histórica [P10–P90] neste cenário." : row.alertas_NK}</p>
+        </div>
+      </div>
+
+      <div class="premise-3grid">
+        <div class="premise-card">
+          <span class="badge badge-indigo" style="align-self:flex-start">1. Resíduo Brasil &amp; Juros (Estudo 05)</span>
+          <h4>Superávit sozinho derruba o juro?</h4>
+          <p><strong>Fato:</strong> em 15 anos de superávit (1999–2013), o juro real médio foi 8,5%–9,0%; 80%–91% do excesso é estrutural.</p>
+          <p class="deep-only" style="font-family:var(--font-mono);font-size:.72rem;color:var(--indigo)">Shapley Bloco A (Juro): NK ${fmtSigned(nkA.contrib_r_2036_pp || 0, 2, " p.p.")} · SFC ${fmtSigned(sfcA.contrib_r_2036_pp || 0, 2, " p.p.")} vs. EMP</p>
+        </div>
+        <div class="premise-card">
+          <span class="badge badge-teal" style="align-self:flex-start">2. Kaldor-Verdoorn &amp; PTF (Est. 06/09)</span>
+          <h4>Reformas funcionam sem obras públicas?</h4>
+          <p><strong>Fato:</strong> reformas elevam PTF, mas austeridade severa sem demanda reduz parte do retorno real observado.</p>
+          <p class="deep-only" style="font-family:var(--font-mono);font-size:.72rem;color:var(--teal)">Shapley Bloco C (ΔPIB): NK ${fmtSigned(nkC.contrib_dPIB_pp || 0, 2, " p.p.")} · SFC ${fmtSigned(sfcC.contrib_dPIB_pp || 0, 2, " p.p.")} vs. EMP</p>
+        </div>
+        <div class="premise-card">
+          <span class="badge badge-amber" style="align-self:flex-start">3. Prêmio Emergente &amp; Externo (Est. 05/09)</span>
+          <h4>Dívida alta em pleno emprego cobra preço?</h4>
+          <p><strong>Fato:</strong> em emergentes, DBGG em alta pressiona juros de 10 anos e cada +1 p.p. em FBKF piora a conta externa em -0,85 p.p.</p>
+          <p class="deep-only" style="font-family:var(--font-mono);font-size:.72rem;color:#965709">Shapley Bloco B (DBGG): NK ${fmtSigned(nkB.contrib_dbgg_2036_pp || 0, 1, " p.p.")} · SFC ${fmtSigned(sfcB.contrib_dbgg_2036_pp || 0, 1, " p.p.")} vs. EMP</p>
+        </div>
+      </div>
+
+      <div class="callout callout-info" style="margin:.85rem 0 0;font-size:.77rem">
+        <strong>Transparência metodológica (Auditoria Anti-Viés · Agente 3):</strong> a <em>Âncora Empírica</em> projeta a continuidade das relações estatísticas observadas no Brasil em <code>1999–2026</code> (inclusive o piso do Resíduo Brasil). <strong>Crítica Ortodoxa (Crítica de Lucas):</strong> uma reforma fiscal-institucional inédita poderia quebrar o padrão histórico e derrubar o juro mais rápido. <strong>Crítica Heterodoxa:</strong> a taxa Selic depende de convenção de política monetária, e obras em gargalos de oferta podem gerar menos pressão inflacionária.
+      </div>
+    `;
+
+    const sel = el.querySelector(".js-fato-cenario");
+    if (sel) {
+      sel.addEventListener("change", () => {
+        applySimPreset(sel.value, false);
+        switchSimPage("debate", false);
+        renderEstudo10Scorecard();
+        renderEstudo10DumbbellChart();
+      });
+    }
+  }
+
+  function renderEstudo10DumbbellChart() {
+    const box = document.getElementById("chart-sim-fato-premissa");
+    if (!box || !DATA.estudo10 || !Array.isArray(DATA.estudo10.comparacao_9presets)) return;
+    const rows = DATA.estudo10.comparacao_9presets;
+    const m = simState.fatoMetric || "juro";
+    const cit = isCitizenMode();
+
+    const cfg = {
+      juro: {
+        lo: "juro_EMP_P10_pct", med: "juro_EMP_med_pct", hi: "juro_EMP_P90_pct",
+        sfc: "juro_SFC_pct", nk: "juro_NK_pct", suf: "%", dec: 1,
+        take: "<strong>Em uma frase:</strong> Quando o ponto sai da faixa azul-cinza, a escola faz uma aposta além do padrão histórico de 27 anos — repare na <strong>Agenda Samuel Pessôa (L1)</strong> (Ortodoxa em 2,3% vs. faixa 3,9%–6,3%) e no <strong>Desenvolvimentista (P5)</strong> (Heterodoxa em 5,7% vs. faixa 7,4%–11,3%).",
+      },
+      pib: {
+        lo: "dPIB_EMP_P10_pct", med: "dPIB_EMP_med_pct", hi: "dPIB_EMP_P90_pct",
+        sfc: "dPIB_SFC_pct", nk: "dPIB_NK_pct", suf: "%", dec: 1,
+        take: "<strong>Em uma frase:</strong> No PIB em 2036, <strong>Pacto Híbrido (P6: +11,4%)</strong> e <strong>Equipe Plural (L3: +8,3%)</strong> reúnem consenso positivo nas 3 lentes; já em <strong>L1 (Samuel Pessôa)</strong> a faixa empírica (+4,1% a +6,0%) fica exatamente entre o pessimismo Heterodoxo (+0,5%) e o otimismo Ortodoxo (+10,3%).",
+      },
+      dbgg: {
+        lo: "dbgg_EMP_P10_pct", med: "dbgg_EMP_med_pct", hi: "dbgg_EMP_P90_pct",
+        sfc: "dbgg_SFC_pct", nk: "dbgg_NK_pct", suf: "%", dec: 0,
+        take: "<strong>Em uma frase:</strong> Na Dívida Bruta (2036), mesmo nos planos de maior convergência (<strong>P6: 97,9%</strong> e <strong>L3: 103,3%</strong>), estabilizar abaixo de 100% exige reformas completas — e na Inércia ou Asfixia todas as lentes disparam acima de 135%–187%.",
+      },
+    }[m];
+
+    const takeEl = document.getElementById("fato-chart-takeaway");
+    if (takeEl) takeEl.innerHTML = cfg.take;
+
+    renderLegend("legend-sim-fato-premissa", [
+      { label: cit ? "Faixa dos dados reais [P10–P90] + Mediana" : "Âncora Empírica [P10–P90] · 5.000 sorteios", color: COLORS.indigo },
+      { label: cit ? "● Visão Heterodoxa" : "● Modelo A (SFC)", color: COLORS.teal, dot: true },
+      { label: cit ? "◆ Visão Ortodoxa" : "◆ Modelo B (NK)", color: COLORS.amber, dot: true },
+    ]);
+
+    const vals = [];
+    rows.forEach((r) => vals.push(r[cfg.lo], r[cfg.hi], r[cfg.sfc], r[cfg.nk]));
+    let xMin = Math.min(...vals);
+    let xMax = Math.max(...vals);
+    const padX = (xMax - xMin) * 0.09;
+    xMin -= padX;
+    xMax += padX;
+
+    const W = 760;
+    const rowH = 38;
+    const mTop = 18;
+    const mBot = 30;
+    const mLeft = 228;
+    const mRight = 28;
+    const H = mTop + rows.length * rowH + mBot;
+    const pw = W - mLeft - mRight;
+    const xPos = (v) => mLeft + ((v - xMin) / (xMax - xMin)) * pw;
+
+    let svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Comparação Fato Empírico versus Visão Heterodoxa e Ortodoxa nos 9 cenários">`;
+    for (let t = 0; t <= 5; t++) {
+      const val = xMin + (t / 5) * (xMax - xMin);
+      const x = xPos(val);
+      svg += `<line x1="${x.toFixed(1)}" y1="${mTop}" x2="${x.toFixed(1)}" y2="${H - mBot}" stroke="#e9edf2" stroke-width="1"/>`;
+      svg += `<text x="${x.toFixed(1)}" y="${H - 10}" text-anchor="middle" font-size="10.2" fill="#616d78">${fmt(val, cfg.dec)}${cfg.suf}</text>`;
+    }
+
+    rows.forEach((r, idx) => {
+      const yMid = mTop + idx * rowH + rowH / 2;
+      const isSel = r.preset_id === simState.basePresetId;
+      const shortName = `${r.codigo} · ${r.preset_nome.replace(/^\d+\.\s*/, "").replace(/\s*\(.*?\)/g, "").slice(0, 26)}`;
+      const xLo = xPos(r[cfg.lo]);
+      const xHi = xPos(r[cfg.hi]);
+      const xMed = xPos(r[cfg.med]);
+      const xSfc = xPos(r[cfg.sfc]);
+      const xNk = xPos(r[cfg.nk]);
+
+      svg += `<g class="dumbbell-row" data-db-preset="${r.preset_id}" tabindex="0" role="button" aria-label="Selecionar cenário ${shortName}">`;
+      svg += `<rect class="db-bg" x="2" y="${(yMid - rowH / 2 + 2).toFixed(1)}" width="${W - 4}" height="${rowH - 4}" rx="7" fill="${isSel ? "#edf7f4" : "transparent"}" stroke="${isSel ? "#0b4f3a" : "none"}" stroke-width="1.2"/>`;
+      svg += `<text x="${mLeft - 10}" y="${(yMid + 4).toFixed(1)}" text-anchor="end" font-size="10.8" font-weight="${isSel ? "800" : "600"}" fill="${isSel ? "#0b4f3a" : "#243038"}">${shortName}</text>`;
+      // Banda empírica [P10-P90]
+      svg += `<rect x="${xLo.toFixed(1)}" y="${(yMid - 6).toFixed(1)}" width="${Math.max(4, xHi - xLo).toFixed(1)}" height="12" rx="6" fill="#d7e2f5" stroke="#98b0dc" stroke-width="0.9"/>`;
+      // Mediana empírica
+      svg += `<line x1="${xMed.toFixed(1)}" y1="${(yMid - 9).toFixed(1)}" x2="${xMed.toFixed(1)}" y2="${(yMid + 9).toFixed(1)}" stroke="${COLORS.indigo}" stroke-width="2.4"/>`;
+      // Segmento ligando SFC e NK
+      svg += `<line x1="${xSfc.toFixed(1)}" y1="${yMid.toFixed(1)}" x2="${xNk.toFixed(1)}" y2="${yMid.toFixed(1)}" stroke="#9aa5b1" stroke-width="1.6"/>`;
+      // Círculo SFC (Heterodoxa)
+      svg += `<circle cx="${xSfc.toFixed(1)}" cy="${yMid.toFixed(1)}" r="6" fill="${COLORS.teal}" stroke="#ffffff" stroke-width="1.6"/>`;
+      // Losango NK (Ortodoxa)
+      svg += `<polygon points="${xNk.toFixed(1)},${(yMid - 7).toFixed(1)} ${(xNk + 7).toFixed(1)},${yMid.toFixed(1)} ${xNk.toFixed(1)},${(yMid + 7).toFixed(1)} ${(xNk - 7).toFixed(1)},${yMid.toFixed(1)}" fill="${COLORS.amber}" stroke="#ffffff" stroke-width="1.4"/>`;
+      svg += `</g>`;
+    });
+
+    svg += `</svg>`;
+    box.innerHTML = svg;
+
+    box.querySelectorAll(".dumbbell-row").forEach((g) => {
+      const pid = g.dataset.dbPreset;
+      const r = rows.find((x) => x.preset_id === pid);
+      const selectRow = () => {
+        applySimPreset(pid, false);
+        switchSimPage("debate", false);
+        renderEstudo10Scorecard();
+        renderEstudo10DumbbellChart();
+      };
+      g.addEventListener("click", selectRow);
+      g.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); selectRow(); } });
+      g.addEventListener("mousemove", (evt) => {
+        if (!r) return;
+        showTooltip(
+          evt,
+          `<div class="tt-title">${r.codigo} · ${r.preset_nome}</div>
+           <div class="tt-row"><span style="color:#a9c3ff">Faixa Empírica [P10–P90]</span><strong>${fmt(r[cfg.med], cfg.dec)}${cfg.suf} [${fmt(r[cfg.lo], cfg.dec)}–${fmt(r[cfg.hi], cfg.dec)}]</strong></div>
+           <div class="tt-row"><span style="color:#7bd3e3">● Heterodoxa (SFC)</span><strong>${fmt(r[cfg.sfc], cfg.dec)}${cfg.suf} (Ader. ${fmt(r.aderencia_SFC_0_100, 0)})</strong></div>
+           <div class="tt-row"><span style="color:#f5c57a">◆ Ortodoxa (NK)</span><strong>${fmt(r[cfg.nk], cfg.dec)}${cfg.suf} (Ader. ${fmt(r.aderencia_NK_0_100, 0)})</strong></div>`
+        );
+      });
+      g.addEventListener("mouseleave", hideTooltip);
+    });
+  }
+
+  function renderEstudo10Table() {
+    const tbody = document.getElementById("e10-table-body");
+    if (!tbody || !DATA.estudo10 || !Array.isArray(DATA.estudo10.comparacao_9presets)) return;
+    tbody.innerHTML = DATA.estudo10.comparacao_9presets
+      .map((r) => {
+        const hl = r.preset_id === simState.basePresetId ? "row-highlight" : "";
+        return `<tr class="${hl}">
+          <td><strong>${r.codigo}</strong> · ${r.preset_nome.replace(/^\d+\.\s*/, "")}</td>
+          <td class="num"><strong>${fmt(r.juro_EMP_med_pct, 1)}%</strong> [${fmt(r.juro_EMP_P10_pct, 1)}–${fmt(r.juro_EMP_P90_pct, 1)}]</td>
+          <td class="num">${fmt(r.juro_SFC_pct, 1)}% | ${fmt(r.juro_NK_pct, 1)}%</td>
+          <td class="num"><strong>${fmtSigned(r.dPIB_EMP_med_pct, 1, "%")}</strong> [${fmtSigned(r.dPIB_EMP_P10_pct, 1, "%")}; ${fmtSigned(r.dPIB_EMP_P90_pct, 1, "%")}]</td>
+          <td class="num">${fmtSigned(r.dPIB_SFC_pct, 1, "%")} | ${fmtSigned(r.dPIB_NK_pct, 1, "%")}</td>
+          <td class="num">${fmt(r.dbgg_EMP_med_pct, 1)}% [${fmt(r.dbgg_EMP_P10_pct, 0)}–${fmt(r.dbgg_EMP_P90_pct, 0)}]</td>
+          <td class="num">${fmt(r.prob_EMP_dbgg_menor_100_pct, 0)}%</td>
+          <td class="num"><strong>${fmt(r.aderencia_SFC_0_100, 0)}</strong> | <strong>${fmt(r.aderencia_NK_0_100, 0)}</strong></td>
+        </tr>`;
+      })
+      .join("");
   }
 
   function renderSimConclusion(res, diag) {
@@ -2644,11 +3071,18 @@
     const resultEl = document.getElementById("sim-quiz-result");
     if (!quizBox || !resultEl) return;
 
+    const progEl = document.getElementById("quiz-progress");
+    const updateQuizProgress = () => {
+      const n = ["quiz-q1", "quiz-q2", "quiz-q3"].filter((nm) => quizBox.querySelector(`input[name='${nm}']:checked`)).length;
+      if (progEl) progEl.textContent = `${n}/3 respondidas`;
+    };
+
     quizBox.querySelectorAll(".quiz-opt input[type='radio']").forEach((inp) => {
       inp.addEventListener("change", () => {
         const group = inp.closest(".quiz-opts");
         group.querySelectorAll(".quiz-opt").forEach((lbl) => lbl.classList.remove("selected"));
         inp.closest(".quiz-opt").classList.add("selected");
+        updateQuizProgress();
       });
     });
 
@@ -2657,6 +3091,7 @@
       quizBox.querySelectorAll(".quiz-opt").forEach((lbl) => lbl.classList.remove("selected"));
       resultEl.style.display = "none";
       resultEl.innerHTML = "";
+      updateQuizProgress();
     });
 
     document.getElementById("btn-quiz-eval").addEventListener("click", () => {
@@ -2744,15 +3179,23 @@
         </div>
       `;
 
-      resultEl.querySelector("[data-quiz-apply='mine']").addEventListener("click", () => {
+      const irParaSimuladorComPerfil = (preset, lens) => {
+        const linkSim = document.querySelector('.tabs-bar a.tab-btn[data-tab="tab-simulador"]');
+        if (linkSim && linkSim.getAttribute("href") && window.MBC_INITIAL_TAB && window.MBC_INITIAL_TAB !== "tab-simulador") {
+          const qs = new URLSearchParams({ perfil: perfilKey, preset, lens }).toString();
+          window.location.href = `${linkSim.getAttribute("href")}?${qs}#sim-profile-banner`;
+          return;
+        }
         simState.activeProfile = perfilKey;
-        openQuizDrawer(false);
-        applySimPreset(pf.btn1Preset, "sim-subnav", pf.btn1Lens);
+        if (typeof globalSwitchTab === "function") globalSwitchTab("tab-simulador", false);
+        applySimPreset(preset, "sim-profile-banner", lens);
+      };
+
+      resultEl.querySelector("[data-quiz-apply='mine']").addEventListener("click", () => {
+        irParaSimuladorComPerfil(pf.btn1Preset, pf.btn1Lens);
       });
       resultEl.querySelector("[data-quiz-apply='opp']").addEventListener("click", () => {
-        simState.activeProfile = perfilKey;
-        openQuizDrawer(false);
-        applySimPreset(pf.btn2Preset, "sim-subnav", pf.btn2Lens);
+        irParaSimuladorComPerfil(pf.btn2Preset, pf.btn2Lens);
       });
     });
   }
@@ -4251,7 +4694,7 @@
   // ========================================================================
   function initGlobalNavigation() {
     document.getElementById("meta-geracao").textContent =
-      `Base embarcada gerada em ${DATA.meta.gerado_em_utc} (100% offline a partir de dados/processed/ e resultados auditados dos Estudos 01–09).`;
+      `Base embarcada gerada em ${DATA.meta.gerado_em_utc} (100% offline a partir de dados/processed/ e resultados auditados dos Estudos 01–10).`;
 
     document.getElementById("btn-dl-json").addEventListener("click", () => {
       downloadText("brasil_economia_dados_completos.json", JSON.stringify(DATA, null, 2), "application/json;charset=utf-8");
@@ -4333,6 +4776,7 @@
       document.querySelectorAll(".tab-panel").forEach((p) => p.classList.toggle("active", p.id === tabId));
       if (shouldScroll) window.scrollTo({ top: 0, behavior: "smooth" });
     }
+    globalSwitchTab = switchTab;
 
     document.querySelectorAll(".tabs-bar .tab-btn").forEach((btn) => {
       if (btn.tagName === "A") return;
@@ -4369,11 +4813,29 @@
       const qTab = params.get("tab") || window.MBC_INITIAL_TAB || "";
       const qSearch = params.get("q");
       const qPage = params.get("page");
+      const qPerfil = params.get("perfil");
+      const qPreset = params.get("preset");
+      const qLens = params.get("lens");
       const qSec = params.get("sec") || (window.location.hash ? window.location.hash.slice(1) : "");
       if (qTab && document.getElementById(qTab)) {
         switchTab(qTab, false);
-        if (qTab === "tab-simulador" && qPage) {
-          switchSimPage(qPage, false);
+        if (qTab === "tab-simulador") {
+          if (qPerfil && ["orto", "hib", "hetero"].includes(qPerfil)) {
+            simState.activeProfile = qPerfil;
+          }
+          if (qPreset && PRESETS.some((p) => p.id === qPreset)) {
+            const validLens = qLens && ["ambas", "hetero", "orto"].includes(qLens) ? qLens : undefined;
+            applySimPreset(qPreset, false, validLens);
+          } else if (simState.activeProfile) {
+            renderSimProfileBanner();
+          }
+          if (qPage) {
+            switchSimPage(qPage, false);
+            if (qPage === "debate") {
+              renderEstudo10Scorecard();
+              renderEstudo10DumbbellChart();
+            }
+          }
         }
         if (qTab === "tab-glossario" && qSearch) {
           glossCat = "Todos";

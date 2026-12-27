@@ -4,13 +4,13 @@
 
 ## Dados Oficiais Carregados Agora
 - **Atualizado em:** 2026-12-27
-- **Economia (1989–2026*):** DBGG 83.7% do PIB | Juro real ex-post 9.18% | Primário RTN -0.27% PIB | Desocupação 5.1% | 8 estudos auditados (incl. Equipe Trabuco / Lula IV) + Simulador v6.2 (9 cenários, simetria SFC vs. NK, 2027–2036)
+- **Economia (1989–2026*):** DBGG 83.7% do PIB | Juro real ex-post 9.18% | Primário RTN -0.27% PIB | Desocupação 5.1% | 10 estudos auditados (incl. Equipe Trabuco / Lula IV e Estudo 10 · Ponte Empírica Fiscal × Juros) + Projeções 2027–2036 (9 cenários, SFC vs. NK vs. Âncora Empírica)
 - **Emendas Parlamentares:** 2.205 emendas | R$ 13,69 bi alocados | 729 municípios | 764 parlamentares | 3.668 lacunas objetivas | 2.391 minutas LAI
 - **Congresso Nacional:** 196 votações auditadas | 12.075 votos nominais | 656 parlamentares | 644 cruzados com Emendas
 
 ## Páginas Principais
 - [Portal Inicial MBC](https://brasilconhece.com.br/): Busca global unificada e visão dos 4 pilares
-- [Diretório Completo de Páginas & Links Diretos](https://brasilconhece.com.br/diretorio/index.html): 397 páginas estáticas dedicadas (8 estudos de Economia, 27 UFs, principais municípios, proposições/votações do Congresso, Top 60 parlamentares e 8 Mitos de Meio Ambiente)
+- [Diretório Completo de Páginas & Links Diretos](https://brasilconhece.com.br/diretorio/index.html): 398 páginas estáticas dedicadas (8 estudos de Economia, 27 UFs, principais municípios, proposições/votações do Congresso, Top 60 parlamentares e 8 Mitos de Meio Ambiente)
 - [Economia Brasileira & Simulador v6.2 (1989–2036)](https://brasilconhece.com.br/economia/index.html): 8 estudos (incl. Equipe Trabuco 2027 e Banco Central), Teste de Perfil, Lente Econômica, Big Numbers e gráficos editoriais
 - [Radar Consultivo de Emendas & Transparência](https://brasilconhece.com.br/emendas/index.html): Consulta por cidade, UF, parlamentar, partido e minutas LAI
 - [Dia Legislativo Federal — Congresso Hoje](https://brasilconhece.com.br/congresso/index.html): Pauta do plenário, votações nominais e cruzamento Votos × Emendas
@@ -41,6 +41,7 @@
 ## Páginas Estáticas Diretas em Destaque (SSG — 4 Pilares)
 - [O Brasil em Números (1989–2026*): Os 5 Nós da Economia](https://brasilconhece.com.br/economia/estudos/brasil-em-numeros-5-nos/): Por que o Brasil cresce devagar há 35 anos mesmo com desemprego no menor nível histórico (5,1%)? Veja os 5 nós
 - [Simulador Macroeconômico 2027–2036 (v6.2 · 9 Cenários)](https://brasilconhece.com.br/economia/estudos/simulador-2027-2036/): Compare 9 caminhos econômicos para o Brasil de 2027 a 2036 sob duas escolas rivais lado a lado (Ortodoxa NK vs
+- [Estudo 10 — Ponte Empírica (Fiscal vs. Juros) × Projeções 2027–2036](https://brasilconhece.com.br/economia/estudos/ponte-empirica-fiscal-juros-2036/): Quando as projeções Ortodoxas e Heterodoxas divergem sobre 2036, o que dizem 27 anos de dados reais do Brasil?
 - [Estudo 05 — Superávit/Déficit vs. Juros e o Resíduo Brasil](https://brasilconhece.com.br/economia/estudos/superavit-deficit-vs-juros/): Se o governo fizer superávit, os juros caem automaticamente? Testamos essa hipótese em 27 anos do Brasil e em 
 - [Estudo 06 — Produtividade (PTF), Poupança e Salário Mínimo](https://brasilconhece.com.br/economia/estudos/produtividade-poupanca-salario-minimo/): Como a eficiência da economia limita a renda média, de onde vem a poupança nacional e o impacto fiscal e socia
 - [Estudo 07 — Banco Central do Brasil (1989–2026): 8 Gestões e 4 Modelos](https://brasilconhece.com.br/economia/estudos/banco-central-1989-2026/): Do fim da hiperinflação à autonomia formal: scorecard das 8 gestões do Banco Central, Regra de Taylor estimada

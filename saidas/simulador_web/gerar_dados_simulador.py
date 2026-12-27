@@ -32,6 +32,7 @@ EST06_RES = ROOT / "estudos" / "06_produtividade_poupanca_salario_minimo" / "res
 EST07_RES = ROOT / "estudos" / "07_banco_central_1989_2026" / "resultados"
 EST08_RES = ROOT / "estudos" / "08_equipe_economica_lula_iv_2027_2036" / "resultados"
 EST09_RES = ROOT / "estudos" / "09_pluralismo_teorico_mmt_poupanca_investimento" / "resultados"
+EST10_RES = ROOT / "estudos" / "10_ponte_empirica_fiscal_juros_projecoes_2036" / "resultados"
 OUT_DIR = Path(__file__).resolve().parent
 OUT_JS = OUT_DIR / "dados_simulador.js"
 OUT_JSON = OUT_DIR / "dados_simulador_audit.json"
@@ -648,6 +649,22 @@ def build_estudo09_pluralismo() -> dict[str, Any]:
     }
 
 
+def build_estudo10_ponte_empirica() -> dict[str, Any]:
+    """Carrega os resultados auditados do Estudo 10 (Ponte Empírica: Fiscal vs. Juros x Projeções 2027–2036)."""
+    def load_rec(fname: str, nd: int = 2) -> list[dict[str, Any]]:
+        df = pd.read_csv(EST10_RES / fname)
+        return [{k: clean_val(v, nd) for k, v in r.items()} for _, r in df.iterrows()]
+
+    meta_json = json.loads((EST10_RES / "resultados_estudo10.json").read_text(encoding="utf-8"))
+    return {
+        "meta": meta_json.get("meta", {}),
+        "parametros_empiricos": load_rec("bloco1_parametros_empiricos_estudo05_09.csv", 4),
+        "comparacao_9presets": load_rec("bloco2_comparacao_9presets_sfc_nk_empirico.csv", 2),
+        "trajetorias_2026_2036": load_rec("bloco3_trajetorias_2026_2036_empirico.csv", 2),
+        "decomposicao_divergencia": load_rec("bloco4_decomposicao_divergencia_escolas.csv", 2),
+    }
+
+
 def main() -> None:
     payload = {
         "meta": {
@@ -668,6 +685,7 @@ def main() -> None:
         "estudo07": build_estudo07_banco_central(),
         "estudo08": build_estudo08_equipe_lula_iv(),
         "estudo09": build_estudo09_pluralismo(),
+        "estudo10": build_estudo10_ponte_empirica(),
         "aba3": build_aba3_internacional_e_austeridade(),
         "aba4": build_aba4_decada_tetos(),
     }
@@ -705,6 +723,7 @@ def main() -> None:
     print(f"  - Estudo 07 (Banco Central 1989–2026): {len(payload_clean['estudo07']['metas_anuais'])} anos metas, {len(payload_clean['estudo07']['taylor_trimestral'])} tri Taylor, {len(payload_clean['estudo07']['sim_4modelos_2036'])} cenários BC")
     print(f"  - Estudo 08 (Equipe Lula IV 2027–2036): {len(payload_clean['estudo08']['cenarios_def'])} cenários, {len(payload_clean['estudo08']['trajetorias_2026_2036'])} pts trajetória, {len(payload_clean['estudo08']['decomposicao_pilares'])} decomposições, {len(payload_clean['estudo08']['sensibilidade_mc'])} linhas MC")
     print(f"  - Estudo 09 (Pluralismo/Godley/MMT): {len(payload_clean['estudo09']['balancos_godley'])} anos Godley, {len(payload_clean['estudo09']['moeda_endogena'])} anos moeda endógena, {len(payload_clean['estudo09']['horse_race_fbkf'])} linhas Horse Race FBKF")
+    print(f"  - Estudo 10 (Ponte Empírica 2036): {len(payload_clean['estudo10']['comparacao_9presets'])} presets, {len(payload_clean['estudo10']['trajetorias_2026_2036'])} pts trajetória, {len(payload_clean['estudo10']['decomposicao_divergencia'])} linhas Shapley")
 
 
 if __name__ == "__main__":

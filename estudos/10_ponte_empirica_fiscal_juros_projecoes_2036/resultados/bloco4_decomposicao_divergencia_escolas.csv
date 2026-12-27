@@ -1,0 +1,73 @@
+preset_id,codigo,preset_nome,comparacao,bloco_premissa,contrib_r_2036_pp,contrib_dbgg_2036_pp,contrib_dPIB_pp,contrib_pi_2036_pp,contrib_dRenda40_pp,gap_total_r_pp,gap_total_dbgg_pp,gap_total_dPIB_pp,gap_total_pi_pp,gap_total_dRenda40_pp
+inercia,P1,1. Inércia (LC 200 sem ajuste),NK_vs_EMP,A_Residuo_Brasil_Juros,0.367,4.744,0.0,0.059,0.0,2.12,26.01,0.0,0.99,0.0
+inercia,P1,1. Inércia (LC 200 sem ajuste),NK_vs_EMP,B_Premio_Emergente_Inflacao_Ext,1.793,21.211,0.0,0.967,0.0,2.12,26.01,0.0,0.99,0.0
+inercia,P1,1. Inércia (LC 200 sem ajuste),NK_vs_EMP,C_Kaldor_Verdoorn_PTF_Oferta,-0.01,-0.376,0.0,-0.006,0.0,2.12,26.01,0.0,0.99,0.0
+inercia,P1,1. Inércia (LC 200 sem ajuste),NK_vs_EMP,D_Multiplicador_Demanda_FBKF,-0.03,0.431,0.0,-0.031,0.0,2.12,26.01,0.0,0.99,0.0
+inercia,P1,1. Inércia (LC 200 sem ajuste),SFC_vs_EMP,A_Residuo_Brasil_Juros,-0.198,-2.331,0.0,-0.016,0.0,-3.08,-22.08,0.0,-0.54,0.0
+inercia,P1,1. Inércia (LC 200 sem ajuste),SFC_vs_EMP,B_Premio_Emergente_Inflacao_Ext,-2.892,-19.552,0.0,-0.541,0.0,-3.08,-22.08,0.0,-0.54,0.0
+inercia,P1,1. Inércia (LC 200 sem ajuste),SFC_vs_EMP,C_Kaldor_Verdoorn_PTF_Oferta,0.004,0.144,0.0,0.002,0.0,-3.08,-22.08,0.0,-0.54,0.0
+inercia,P1,1. Inércia (LC 200 sem ajuste),SFC_vs_EMP,D_Multiplicador_Demanda_FBKF,0.006,-0.341,0.0,0.014,0.0,-3.08,-22.08,0.0,-0.54,0.0
+ec143_plena,P2,2. EC 143/2026 — Execução Plena,NK_vs_EMP,A_Residuo_Brasil_Juros,-2.917,-19.447,0.74,-0.178,0.67,-1.04,-9.16,1.773,0.09,1.803
+ec143_plena,P2,2. EC 143/2026 — Execução Plena,NK_vs_EMP,B_Premio_Emergente_Inflacao_Ext,2.005,11.918,0.144,0.265,0.192,-1.04,-9.16,1.773,0.09,1.803
+ec143_plena,P2,2. EC 143/2026 — Execução Plena,NK_vs_EMP,C_Kaldor_Verdoorn_PTF_Oferta,-0.152,-1.467,0.333,-0.027,0.294,-1.04,-9.16,1.773,0.09,1.803
+ec143_plena,P2,2. EC 143/2026 — Execução Plena,NK_vs_EMP,D_Multiplicador_Demanda_FBKF,0.023,-0.165,0.555,0.03,0.647,-1.04,-9.16,1.773,0.09,1.803
+ec143_plena,P2,2. EC 143/2026 — Execução Plena,SFC_vs_EMP,A_Residuo_Brasil_Juros,0.968,6.95,-0.228,0.022,-0.204,-0.44,-0.81,-1.522,-0.21,-1.592
+ec143_plena,P2,2. EC 143/2026 — Execução Plena,SFC_vs_EMP,B_Premio_Emergente_Inflacao_Ext,-1.515,-9.73,-0.238,-0.228,-0.211,-0.44,-0.81,-1.522,-0.21,-1.592
+ec143_plena,P2,2. EC 143/2026 — Execução Plena,SFC_vs_EMP,C_Kaldor_Verdoorn_PTF_Oferta,0.105,1.437,-0.485,0.02,-0.432,-0.44,-0.81,-1.522,-0.21,-1.592
+ec143_plena,P2,2. EC 143/2026 — Execução Plena,SFC_vs_EMP,D_Multiplicador_Demanda_FBKF,0.002,0.533,-0.571,-0.023,-0.746,-0.44,-0.81,-1.522,-0.21,-1.592
+ec143_asfixia,P3,3. EC 143/2026 — Risco de Asfixia (40%),NK_vs_EMP,A_Residuo_Brasil_Juros,0.084,0.738,0.095,0.007,0.09,1.78,19.99,0.522,0.83,0.496
+ec143_asfixia,P3,3. EC 143/2026 — Risco de Asfixia (40%),NK_vs_EMP,B_Premio_Emergente_Inflacao_Ext,1.774,20.297,0.014,0.88,0.051,1.78,19.99,0.522,0.83,0.496
+ec143_asfixia,P3,3. EC 143/2026 — Risco de Asfixia (40%),NK_vs_EMP,C_Kaldor_Verdoorn_PTF_Oferta,-0.049,-1.419,0.352,-0.023,0.306,1.78,19.99,0.522,0.83,0.496
+ec143_asfixia,P3,3. EC 143/2026 — Risco de Asfixia (40%),NK_vs_EMP,D_Multiplicador_Demanda_FBKF,-0.029,0.374,0.06,-0.033,0.049,1.78,19.99,0.522,0.83,0.496
+ec143_asfixia,P3,3. EC 143/2026 — Risco de Asfixia (40%),SFC_vs_EMP,A_Residuo_Brasil_Juros,-0.1,-1.195,-0.025,-0.007,-0.024,-2.88,-19.32,-0.486,-0.49,-0.426
+ec143_asfixia,P3,3. EC 143/2026 — Risco de Asfixia (40%),SFC_vs_EMP,B_Premio_Emergente_Inflacao_Ext,-2.813,-18.967,-0.018,-0.509,-0.017,-2.88,-19.32,-0.486,-0.49,-0.426
+ec143_asfixia,P3,3. EC 143/2026 — Risco de Asfixia (40%),SFC_vs_EMP,C_Kaldor_Verdoorn_PTF_Oferta,0.027,1.042,-0.379,0.011,-0.328,-2.88,-19.32,-0.486,-0.49,-0.426
+ec143_asfixia,P3,3. EC 143/2026 — Risco de Asfixia (40%),SFC_vs_EMP,D_Multiplicador_Demanda_FBKF,0.007,-0.2,-0.064,0.016,-0.056,-2.88,-19.32,-0.486,-0.49,-0.426
+suecia_canada,P4,4. Austeridade Estilo Suécia/Canadá,NK_vs_EMP,A_Residuo_Brasil_Juros,-2.457,-15.939,0.812,-0.12,1.153,-0.47,-5.28,3.152,0.16,3.656
+suecia_canada,P4,4. Austeridade Estilo Suécia/Canadá,NK_vs_EMP,B_Premio_Emergente_Inflacao_Ext,2.349,15.249,-0.083,0.303,-0.455,-0.47,-5.28,3.152,0.16,3.656
+suecia_canada,P4,4. Austeridade Estilo Suécia/Canadá,NK_vs_EMP,C_Kaldor_Verdoorn_PTF_Oferta,-0.422,-4.407,1.729,-0.087,1.557,-0.47,-5.28,3.152,0.16,3.656
+suecia_canada,P4,4. Austeridade Estilo Suécia/Canadá,NK_vs_EMP,D_Multiplicador_Demanda_FBKF,0.061,-0.182,0.695,0.063,1.4,-0.47,-5.28,3.152,0.16,3.656
+suecia_canada,P4,4. Austeridade Estilo Suécia/Canadá,SFC_vs_EMP,A_Residuo_Brasil_Juros,1.383,9.803,-0.282,0.025,-0.251,-0.06,2.33,-3.174,-0.32,-3.963
+suecia_canada,P4,4. Austeridade Estilo Suécia/Canadá,SFC_vs_EMP,B_Premio_Emergente_Inflacao_Ext,-1.69,-12.256,-0.215,-0.345,-0.188,-0.06,2.33,-3.174,-0.32,-3.963
+suecia_canada,P4,4. Austeridade Estilo Suécia/Canadá,SFC_vs_EMP,C_Kaldor_Verdoorn_PTF_Oferta,0.277,4.228,-1.949,0.06,-1.707,-0.06,2.33,-3.174,-0.32,-3.963
+suecia_canada,P4,4. Austeridade Estilo Suécia/Canadá,SFC_vs_EMP,D_Multiplicador_Demanda_FBKF,-0.03,0.556,-0.729,-0.06,-1.816,-0.06,2.33,-3.174,-0.32,-3.963
+desenvolvimentista,P5,5. Impulso Desenvolvimentista,NK_vs_EMP,A_Residuo_Brasil_Juros,0.536,6.446,-0.023,0.076,-0.049,3.0,36.72,-1.044,1.31,-1.363
+desenvolvimentista,P5,5. Impulso Desenvolvimentista,NK_vs_EMP,B_Premio_Emergente_Inflacao_Ext,2.419,28.194,-0.104,1.211,-0.454,3.0,36.72,-1.044,1.31,-1.363
+desenvolvimentista,P5,5. Impulso Desenvolvimentista,NK_vs_EMP,C_Kaldor_Verdoorn_PTF_Oferta,0.069,2.006,-1.003,0.041,-0.942,3.0,36.72,-1.044,1.31,-1.363
+desenvolvimentista,P5,5. Impulso Desenvolvimentista,NK_vs_EMP,D_Multiplicador_Demanda_FBKF,-0.024,0.074,0.087,-0.018,0.082,3.0,36.72,-1.044,1.31,-1.363
+desenvolvimentista,P5,5. Impulso Desenvolvimentista,SFC_vs_EMP,A_Residuo_Brasil_Juros,-0.338,-3.254,0.006,-0.018,0.002,-3.54,-28.03,0.601,-0.75,0.537
+desenvolvimentista,P5,5. Impulso Desenvolvimentista,SFC_vs_EMP,B_Premio_Emergente_Inflacao_Ext,-3.167,-23.554,-0.039,-0.713,-0.038,-3.54,-28.03,0.601,-0.75,0.537
+desenvolvimentista,P5,5. Impulso Desenvolvimentista,SFC_vs_EMP,C_Kaldor_Verdoorn_PTF_Oferta,-0.035,-1.223,0.746,-0.015,0.684,-3.54,-28.03,0.601,-0.75,0.537
+desenvolvimentista,P5,5. Impulso Desenvolvimentista,SFC_vs_EMP,D_Multiplicador_Demanda_FBKF,-0.0,0.001,-0.112,-0.003,-0.11,-3.54,-28.03,0.601,-0.75,0.537
+pacto_hibrido,P6,6. Pacto Híbrido + Produtividade,NK_vs_EMP,A_Residuo_Brasil_Juros,-2.248,-13.71,0.868,-0.009,1.538,-1.34,-6.77,1.986,0.04,2.338
+pacto_hibrido,P6,6. Pacto Híbrido + Produtividade,NK_vs_EMP,B_Premio_Emergente_Inflacao_Ext,0.962,8.197,0.23,0.011,-0.14,-1.34,-6.77,1.986,0.04,2.338
+pacto_hibrido,P6,6. Pacto Híbrido + Produtividade,NK_vs_EMP,C_Kaldor_Verdoorn_PTF_Oferta,-0.116,-1.09,0.179,-0.022,0.223,-1.34,-6.77,1.986,0.04,2.338
+pacto_hibrido,P6,6. Pacto Híbrido + Produtividade,NK_vs_EMP,D_Multiplicador_Demanda_FBKF,0.061,-0.167,0.71,0.061,0.717,-1.34,-6.77,1.986,0.04,2.338
+pacto_hibrido,P6,6. Pacto Híbrido + Produtividade,SFC_vs_EMP,A_Residuo_Brasil_Juros,0.3,2.504,-0.184,-0.003,-0.421,-0.39,-3.31,-1.2,-0.24,-0.823
+pacto_hibrido,P6,6. Pacto Híbrido + Produtividade,SFC_vs_EMP,B_Premio_Emergente_Inflacao_Ext,-0.738,-7.126,-0.095,-0.203,0.62,-0.39,-3.31,-1.2,-0.24,-0.823
+pacto_hibrido,P6,6. Pacto Híbrido + Produtividade,SFC_vs_EMP,C_Kaldor_Verdoorn_PTF_Oferta,0.08,1.021,-0.338,0.017,-0.365,-0.39,-3.31,-1.2,-0.24,-0.823
+pacto_hibrido,P6,6. Pacto Híbrido + Produtividade,SFC_vs_EMP,D_Multiplicador_Demanda_FBKF,-0.032,0.291,-0.583,-0.05,-0.658,-0.39,-3.31,-1.2,-0.24,-0.823
+lula4_ortodoxa,L1,7. Agenda Liberal-Ortodoxa (Estilo Samuel Pessôa),NK_vs_EMP,A_Residuo_Brasil_Juros,-2.618,-16.539,1.143,0.012,1.996,-2.29,-16.49,5.274,0.0,6.669
+lula4_ortodoxa,L1,7. Agenda Liberal-Ortodoxa (Estilo Samuel Pessôa),NK_vs_EMP,B_Premio_Emergente_Inflacao_Ext,0.787,6.539,0.286,0.002,0.124,-2.29,-16.49,5.274,0.0,6.669
+lula4_ortodoxa,L1,7. Agenda Liberal-Ortodoxa (Estilo Samuel Pessôa),NK_vs_EMP,C_Kaldor_Verdoorn_PTF_Oferta,-0.554,-6.186,2.913,-0.103,2.973,-2.29,-16.49,5.274,0.0,6.669
+lula4_ortodoxa,L1,7. Agenda Liberal-Ortodoxa (Estilo Samuel Pessôa),NK_vs_EMP,D_Multiplicador_Demanda_FBKF,0.094,-0.304,0.932,0.09,1.575,-2.29,-16.49,5.274,0.0,6.669
+lula4_ortodoxa,L1,7. Agenda Liberal-Ortodoxa (Estilo Samuel Pessôa),SFC_vs_EMP,A_Residuo_Brasil_Juros,1.364,9.63,-0.299,0.025,-0.266,0.78,9.84,-4.538,-0.11,-5.15
+lula4_ortodoxa,L1,7. Agenda Liberal-Ortodoxa (Estilo Samuel Pessôa),SFC_vs_EMP,B_Premio_Emergente_Inflacao_Ext,-0.979,-7.068,-0.32,-0.168,-0.28,0.78,9.84,-4.538,-0.11,-5.15
+lula4_ortodoxa,L1,7. Agenda Liberal-Ortodoxa (Estilo Samuel Pessôa),SFC_vs_EMP,C_Kaldor_Verdoorn_PTF_Oferta,0.429,6.383,-2.951,0.108,-2.582,0.78,9.84,-4.538,-0.11,-5.15
+lula4_ortodoxa,L1,7. Agenda Liberal-Ortodoxa (Estilo Samuel Pessôa),SFC_vs_EMP,D_Multiplicador_Demanda_FBKF,-0.034,0.895,-0.968,-0.075,-2.022,0.78,9.84,-4.538,-0.11,-5.15
+lula4_travada,L2,8. Ortodoxa Travada no Congresso (Só Aperto),NK_vs_EMP,A_Residuo_Brasil_Juros,-0.256,-2.743,0.186,-0.03,0.17,1.59,13.93,1.026,0.61,0.956
+lula4_travada,L2,8. Ortodoxa Travada no Congresso (Só Aperto),NK_vs_EMP,B_Premio_Emergente_Inflacao_Ext,1.964,18.817,0.001,0.705,0.063,1.59,13.93,1.026,0.61,0.956
+lula4_travada,L2,8. Ortodoxa Travada no Congresso (Só Aperto),NK_vs_EMP,C_Kaldor_Verdoorn_PTF_Oferta,-0.104,-2.278,0.618,-0.045,0.538,1.59,13.93,1.026,0.61,0.956
+lula4_travada,L2,8. Ortodoxa Travada no Congresso (Só Aperto),NK_vs_EMP,D_Multiplicador_Demanda_FBKF,-0.014,0.135,0.221,-0.02,0.185,1.59,13.93,1.026,0.61,0.956
+lula4_travada,L2,8. Ortodoxa Travada no Congresso (Só Aperto),SFC_vs_EMP,A_Residuo_Brasil_Juros,0.137,1.232,-0.078,0.009,-0.071,-2.23,-12.68,-1.088,-0.37,-0.954
+lula4_travada,L2,8. Ortodoxa Travada no Congresso (Só Aperto),SFC_vs_EMP,B_Premio_Emergente_Inflacao_Ext,-2.448,-15.903,-0.106,-0.417,-0.093,-2.23,-12.68,-1.088,-0.37,-0.954
+lula4_travada,L2,8. Ortodoxa Travada no Congresso (Só Aperto),SFC_vs_EMP,C_Kaldor_Verdoorn_PTF_Oferta,0.077,1.853,-0.652,0.028,-0.569,-2.23,-12.68,-1.088,-0.37,-0.954
+lula4_travada,L2,8. Ortodoxa Travada no Congresso (Só Aperto),SFC_vs_EMP,D_Multiplicador_Demanda_FBKF,0.005,0.138,-0.252,0.011,-0.221,-2.23,-12.68,-1.088,-0.37,-0.954
+lula4_plural,L3,9. Equipe Plural Lula IV (Convergência),NK_vs_EMP,A_Residuo_Brasil_Juros,-2.183,-13.259,0.796,-0.063,1.497,-1.09,-7.02,2.571,-0.02,3.21
+lula4_plural,L3,9. Equipe Plural Lula IV (Convergência),NK_vs_EMP,B_Premio_Emergente_Inflacao_Ext,1.295,8.794,0.238,0.047,0.106,-1.09,-7.02,2.571,-0.02,3.21
+lula4_plural,L3,9. Equipe Plural Lula IV (Convergência),NK_vs_EMP,C_Kaldor_Verdoorn_PTF_Oferta,-0.258,-2.394,0.828,-0.063,0.882,-1.09,-7.02,2.571,-0.02,3.21
+lula4_plural,L3,9. Equipe Plural Lula IV (Convergência),NK_vs_EMP,D_Multiplicador_Demanda_FBKF,0.057,-0.161,0.71,0.06,0.725,-1.09,-7.02,2.571,-0.02,3.21
+lula4_plural,L3,9. Equipe Plural Lula IV (Convergência),SFC_vs_EMP,A_Residuo_Brasil_Juros,0.657,4.699,-0.19,0.011,-0.25,-0.23,-0.71,-1.962,-0.2,-1.875
+lula4_plural,L3,9. Equipe Plural Lula IV (Convergência),SFC_vs_EMP,B_Premio_Emergente_Inflacao_Ext,-1.008,-7.833,-0.28,-0.203,-0.076,-0.23,-0.71,-1.962,-0.2,-1.875
+lula4_plural,L3,9. Equipe Plural Lula IV (Convergência),SFC_vs_EMP,C_Kaldor_Verdoorn_PTF_Oferta,0.155,2.094,-0.878,0.041,-0.859,-0.23,-0.71,-1.962,-0.2,-1.875
+lula4_plural,L3,9. Equipe Plural Lula IV (Convergência),SFC_vs_EMP,D_Multiplicador_Demanda_FBKF,-0.033,0.329,-0.614,-0.049,-0.69,-0.23,-0.71,-1.962,-0.2,-1.875

@@ -1,5 +1,5 @@
 {
-  "gerado_em_utc": "2026-12-27T06:05:01.692Z",
+  "gerado_em_utc": "2026-12-27T08:06:55.697Z",
   "total_itens": 1939,
   "itens": [
     {
@@ -15,10 +15,10 @@
       "id": "eco:simulador_2027_2036",
       "tipo": "estudo",
       "pilar": "economia",
-      "titulo": "Simulador Macroeconômico Interativo v6.1 (2027–2036) & Equipe Lula IV",
-      "subtitulo": "Teste de Perfil (30s), Lente Econômica visível (Heterodoxa vs. Ortodoxa), 9 planos (incluindo Agenda Samuel Pessôa e Equipe Plural Lula IV), decomposição de 3 pilares e Monte Carlo.",
+      "titulo": "Projeções 2027–2036 (Escolas vs. Dados) & Equipe Trabuco",
+      "subtitulo": "Lente Econômica visível (Heterodoxa vs. Ortodoxa), 9 planos (incluindo Agenda Samuel Pessôa e Equipe Plural Lula IV), Âncora Empírica do Estudo 05 + 10 (5.000 sorteios) e mapa Fato vs. Premissa.",
       "url": "economia/estudos/simulador-2027-2036/index.html",
-      "keywords": "simulador macroeconomico interativo v6.1 (2027–2036) & equipe lula iv teste de perfil (30s), lente economica visivel (heterodoxa vs. ortodoxa), 9 planos (incluindo agenda samuel pessoa e equipe plural lula iv), decomposicao de 3 pilares e monte carlo. economia simulador brasil"
+      "keywords": "projecoes 2027–2036 (escolas vs. dados) & equipe trabuco lente economica visivel (heterodoxa vs. ortodoxa), 9 planos (incluindo agenda samuel pessoa e equipe plural lula iv), ancora empirica do estudo 05 + 10 (5.000 sorteios) e mapa fato vs. premissa. economia simulador brasil"
     },
     {
       "id": "eco:estudo_05",
@@ -17250,10 +17250,10 @@
       "id": "mpa:economia:simulador",
       "tipo": "subtopico",
       "pilar": "economia",
-      "titulo": "Economia · Simulador 2027–2036",
-      "subtitulo": "Simule a economia do Brasil até 2036 em 9 cenários (incluindo Equipe Trabuco 2027), comparando projeções Ortodoxas e Heterodoxas com teste de perfil cidadão.",
+      "titulo": "Economia · Projeções 2027–2036",
+      "subtitulo": "Teste 9 planos econômicos até 2036 (incluindo Equipe Trabuco 2027) comparando projeções Ortodoxas, Heterodoxas e a Âncora Empírica de 27 anos de dados oficiais (5.000 sorteios).",
       "url": "economia/simulador/index.html",
-      "keywords": "economia economia simulador simulador 2027–2036 simulador economico 2027 2036 cenarios trabuco lula iv ortodoxa heterodoxa perfil"
+      "keywords": "economia economia simulador projecoes 2027–2036 projecoes simulador economico 2027 2036 cenarios trabuco ancora empirica estudo 10 ortodoxa heterodoxa"
     },
     {
       "id": "mpa:economia:fiscal-vs-juros",

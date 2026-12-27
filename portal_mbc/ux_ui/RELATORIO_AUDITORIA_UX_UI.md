@@ -1,7 +1,7 @@
 # Relatório de Auditoria UX/UI & Acessibilidade — Portal MBC
 
-- **Gerado em (UTC):** `2026-12-27T06:05:02.809Z`
-- **Score UX/UI Determinístico:** **100/100** (360/360 critérios aprovados)
+- **Gerado em (UTC):** `2026-12-27T08:07:00.179Z`
+- **Score UX/UI Determinístico:** **100/100** (370/370 critérios aprovados)
 - **Achados abertos:** 0
 
 ## 1. Matriz de Contraste WCAG 2.2 AA
@@ -40,6 +40,7 @@
 - **`economia/simulador/index.html`**: 10/10 critérios aprovados ✅
 - **`economia/banco-central/index.html`**: 10/10 critérios aprovados ✅
 - **`economia/estudos/equipe-economica-trabuco-2027-2036/index.html`**: 10/10 critérios aprovados ✅
+- **`economia/estudos/ponte-empirica-fiscal-juros-2036/index.html`**: 10/10 critérios aprovados ✅
 - **`emendas/index.html`**: 10/10 critérios aprovados ✅
 - **`emendas/bancada/index.html`**: 10/10 critérios aprovados ✅
 - **`emendas/uf/sp/index.html`**: 10/10 critérios aprovados ✅

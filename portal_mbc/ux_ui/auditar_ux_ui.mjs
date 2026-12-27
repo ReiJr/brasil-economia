@@ -132,6 +132,7 @@ export function auditarPortalUxUi() {
     'economia/simulador/index.html',
     'economia/banco-central/index.html',
     'economia/estudos/equipe-economica-trabuco-2027-2036/index.html',
+    'economia/estudos/ponte-empirica-fiscal-juros-2036/index.html',
     'emendas/index.html',
     'emendas/bancada/index.html',
     'emendas/uf/sp/index.html',

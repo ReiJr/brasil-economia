@@ -44,6 +44,7 @@ assert(D.estudo06 && typeof D.estudo06 === "object", "Estudo 06 embarcado (Produ
 assert(D.estudo07 && Array.isArray(D.estudo07.metas_anuais) && D.estudo07.metas_anuais.length >= 26 && Array.isArray(D.estudo07.taylor_trimestral) && D.estudo07.taylor_trimestral.length >= 95 && Array.isArray(D.estudo07.sim_4modelos_2036) && D.estudo07.sim_4modelos_2036.length === 8, "Estudo 07 embarcado (Banco Central 1989–2026, Regra de Taylor e 4 Modelos BC)");
 assert(D.estudo08 && Array.isArray(D.estudo08.cenarios_def) && D.estudo08.cenarios_def.length === 4 && Array.isArray(D.estudo08.decomposicao_pilares) && D.estudo08.decomposicao_pilares.length >= 24 && Array.isArray(D.estudo08.sensibilidade_mc) && D.estudo08.sensibilidade_mc.length === 8, "Estudo 08 embarcado (Equipe Econômica Lula IV 2027–2036, Decomposição e Monte Carlo)");
 assert(D.estudo09 && Array.isArray(D.estudo09.balancos_godley) && D.estudo09.balancos_godley.length >= 24 && Array.isArray(D.estudo09.moeda_endogena) && D.estudo09.moeda_endogena.length >= 25 && Array.isArray(D.estudo09.shapley_fbkf) && D.estudo09.shapley_fbkf.length >= 4 && Array.isArray(D.estudo09.invest_publico_amplo) && D.estudo09.invest_publico_amplo.length >= 30, "Estudo 09 v2 embarcado (Godley, Moeda Endógena + Passivo BCB 4516, Shapley FBKF e Investimento Público Amplo FGV)");
+assert(D.estudo10 && Array.isArray(D.estudo10.comparacao_9presets) && D.estudo10.comparacao_9presets.length === 9 && Array.isArray(D.estudo10.trajetorias_2026_2036) && D.estudo10.trajetorias_2026_2036.length === 99 && Array.isArray(D.estudo10.decomposicao_divergencia) && D.estudo10.decomposicao_divergencia.length >= 72, "Estudo 10 embarcado (Ponte Empírica Fiscal vs. Juros x Projeções 2027–2036, 9 presets, 99 pts trajetória, Shapley)");
 
 // 4. Checar integridade de IDs DOM referenciados em app.js
 const htmlIds = new Set([...html.matchAll(/\bid="([^"]+)"/g)].map((m) => m[1]));
@@ -63,8 +64,15 @@ assert(glossCount === 52, `Glossário atualizado com exatamente ${glossCount} te
 // 7. Checar componentes v5/v6 (Visão Cidadã vs. Modo Técnico, Jornada v6 e Gráfico Largo)
 assert(html.includes("Visão Cidadã") && html.includes("Modo Técnico"), "Toggle renomeado para Visão Cidadã <-> Modo Técnico (preservando data-mode)");
 assert(
-  htmlIds.has("sim-action-guide") && htmlIds.has("sim-conclusion-panel") && htmlIds.has("sim-two-sides") && htmlIds.has("sim-quiz-box"),
-  "Componentes essenciais da Aba 2 presentes (Guia da Ação, Conclusão, Arena 2 Lados e Mini-Quiz)"
+  htmlIds.has("eco-quiz-section") &&
+    htmlIds.has("sim-quiz-box") &&
+    htmlIds.has("chk-sim-anchor") &&
+    htmlIds.has("sim-reality-card") &&
+    htmlIds.has("sim-empirical-scorecard") &&
+    htmlIds.has("chart-sim-fato-premissa") &&
+    htmlIds.has("e10-table-body") &&
+    html.includes("Projeções 2027–2036"),
+  "Componentes Estudo 10 presentes (Quiz na Primeira Página, Projeções 2027–2036, Toggle Âncora Empírica, Teste de Realidade e Dumbbell 9 cenários)"
 );
 assert(
   htmlIds.has("sim-lens-bar") && htmlIds.has("sim-profile-banner") && htmlIds.has("sim-verdict-strip") && htmlIds.has("chart-sim-main") && htmlIds.has("sim-chart-tabs"),
