@@ -13,6 +13,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import http from 'node:http';
+import crypto from 'node:crypto';
 import readline from 'node:readline';
 import { fileURLToPath } from 'node:url';
 import {
@@ -457,6 +458,12 @@ function processarJsonRpc(req) {
       case 'resources/list':
         return { jsonrpc: '2.0', id: req.id, result: { resources: RESOURCES } };
 
+      case 'resources/templates/list':
+        return { jsonrpc: '2.0', id: req.id, result: { resourceTemplates: [] } };
+
+      case 'prompts/list':
+        return { jsonrpc: '2.0', id: req.id, result: { prompts: [] } };
+
       case 'resources/read': {
         const uri = req.params?.uri;
         return { jsonrpc: '2.0', id: req.id, result: { contents: lerResource(uri) } };
@@ -513,12 +520,18 @@ const MIME = {
   '.mp4': 'video/mp4',
 };
 
-function enviarJson(res, status, obj) {
+const CORS_HEADERS = {
+  'Access-Control-Allow-Origin': '*',
+  'Access-Control-Allow-Headers': 'Content-Type, Accept, Authorization, Mcp-Session-Id, MCP-Protocol-Version, Last-Event-ID',
+  'Access-Control-Allow-Methods': 'GET, POST, DELETE, OPTIONS',
+  'Access-Control-Expose-Headers': 'Mcp-Session-Id, MCP-Protocol-Version',
+};
+
+function enviarJson(res, status, obj, extraHeaders = {}) {
   res.writeHead(status, {
     'Content-Type': 'application/json; charset=utf-8',
-    'Access-Control-Allow-Origin': '*',
-    'Access-Control-Allow-Headers': 'Content-Type',
-    'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
+    ...CORS_HEADERS,
+    ...extraHeaders,
   });
   res.end(JSON.stringify(obj, null, 2));
 }
@@ -528,11 +541,7 @@ function iniciarHttp(port, host = '127.0.0.1') {
     const url = new URL(req.url || '/', `http://${host}:${port}`);
 
     if (req.method === 'OPTIONS') {
-      res.writeHead(204, {
-        'Access-Control-Allow-Origin': '*',
-        'Access-Control-Allow-Headers': 'Content-Type',
-        'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
-      });
+      res.writeHead(204, CORS_HEADERS);
       res.end();
       return;
     }
@@ -542,8 +551,30 @@ function iniciarHttp(port, host = '127.0.0.1') {
       return;
     }
 
-    // Endpoint MCP JSON-RPC (Streamable HTTP simplificado + telemetria estruturada p/ Log Analytics)
-    if (url.pathname === '/mcp' && req.method === 'POST') {
+    const isMcpPath = url.pathname === '/mcp' || url.pathname === '/mcp/';
+    const isRootMcpPost = url.pathname === '/' && req.method === 'POST';
+
+    // MCP Streamable HTTP (spec 2025-03-26 / 2025-06-18):
+    // GET /mcp -> 405 Method Not Allowed (servidor stateless sem stream SSE iniciado pelo servidor)
+    if (isMcpPath && req.method === 'GET') {
+      enviarJson(
+        res,
+        405,
+        { jsonrpc: '2.0', id: null, error: { code: -32000, message: 'Method Not Allowed: use POST /mcp para JSON-RPC 2.0.' } },
+        { Allow: 'POST, DELETE, OPTIONS' }
+      );
+      return;
+    }
+
+    // DELETE /mcp -> encerra sessão stateless com 204 No Content
+    if (isMcpPath && req.method === 'DELETE') {
+      res.writeHead(204, CORS_HEADERS);
+      res.end();
+      return;
+    }
+
+    // Endpoint MCP JSON-RPC (Streamable HTTP completo p/ Claude Desktop, Claude.ai, ChatGPT, Cursor e Antigravity)
+    if ((isMcpPath && req.method === 'POST') || isRootMcpPost) {
       const startedAt = Date.now();
       let body = '';
       req.on('data', (chunk) => {
@@ -553,6 +584,20 @@ function iniciarHttp(port, host = '127.0.0.1') {
       req.on('end', () => {
         try {
           const parsed = JSON.parse(body || '{}');
+          const incomingSession = req.headers['mcp-session-id'];
+
+          if (Array.isArray(parsed)) {
+            const responses = parsed.map((item) => processarJsonRpc(item)).filter(Boolean);
+            if (responses.length === 0) {
+              res.writeHead(202, CORS_HEADERS);
+              res.end();
+              return;
+            }
+            const extra = incomingSession ? { 'Mcp-Session-Id': String(incomingSession) } : {};
+            enviarJson(res, 200, responses, extra);
+            return;
+          }
+
           const resp = processarJsonRpc(parsed);
           if (parsed.method === 'tools/call') {
             console.log(
@@ -566,11 +611,21 @@ function iniciarHttp(port, host = '127.0.0.1') {
             );
           }
           if (!resp) {
-            res.writeHead(202);
+            const extra = incomingSession ? { 'Mcp-Session-Id': String(incomingSession) } : {};
+            res.writeHead(202, { ...CORS_HEADERS, ...extra });
             res.end();
             return;
           }
-          enviarJson(res, 200, resp);
+          const extra = {};
+          if (parsed.method === 'initialize') {
+            extra['Mcp-Session-Id'] = incomingSession ? String(incomingSession) : crypto.randomUUID();
+            if (resp.result?.protocolVersion) {
+              extra['MCP-Protocol-Version'] = String(resp.result.protocolVersion);
+            }
+          } else if (incomingSession) {
+            extra['Mcp-Session-Id'] = String(incomingSession);
+          }
+          enviarJson(res, 200, resp, extra);
         } catch {
           enviarJson(res, 400, { jsonrpc: '2.0', id: null, error: { code: -32700, message: 'JSON inválido' } });
         }
