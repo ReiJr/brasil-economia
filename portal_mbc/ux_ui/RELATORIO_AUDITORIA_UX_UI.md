@@ -1,7 +1,7 @@
 # Relatório de Auditoria UX/UI & Acessibilidade — Portal MBC
 
-- **Gerado em (UTC):** `2026-12-27T02:37:37.781Z`
-- **Score UX/UI Determinístico:** **100/100** (190/190 critérios aprovados)
+- **Gerado em (UTC):** `2026-12-27T02:58:08.425Z`
+- **Score UX/UI Determinístico:** **100/100** (199/199 critérios aprovados)
 - **Achados abertos:** 0
 
 ## 1. Matriz de Contraste WCAG 2.2 AA
@@ -35,6 +35,7 @@
 - **`quem-somos/index.html`**: 9/9 critérios aprovados ✅
 - **`sobre/index.html`**: 9/9 critérios aprovados ✅
 - **`diretorio/index.html`**: 9/9 critérios aprovados ✅
+- **`artigos/china-poupanca-divida/index.html`**: 9/9 critérios aprovados ✅
 - **`economia/estudos/equipe-economica-trabuco-2027-2036/index.html`**: 9/9 critérios aprovados ✅
 - **`emendas/uf/sp/index.html`**: 9/9 critérios aprovados ✅
 - **`congresso/votacoes/msc-112-2026/index.html`**: 9/9 critérios aprovados ✅

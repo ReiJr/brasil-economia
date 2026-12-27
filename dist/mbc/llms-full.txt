@@ -10,7 +10,7 @@
 
 ## Páginas Principais
 - [Portal Inicial MBC](https://brasilconhece.com.br/): Busca global unificada e visão dos 4 pilares
-- [Diretório Completo de Páginas & Links Diretos](https://brasilconhece.com.br/diretorio/index.html): 350 páginas estáticas dedicadas (8 estudos de Economia, 27 UFs, principais municípios, proposições/votações do Congresso, Top 60 parlamentares e 8 Mitos de Meio Ambiente)
+- [Diretório Completo de Páginas & Links Diretos](https://brasilconhece.com.br/diretorio/index.html): 351 páginas estáticas dedicadas (8 estudos de Economia, 27 UFs, principais municípios, proposições/votações do Congresso, Top 60 parlamentares e 8 Mitos de Meio Ambiente)
 - [Economia Brasileira & Simulador v6.2 (1989–2036)](https://brasilconhece.com.br/economia/index.html): 8 estudos (incl. Equipe Trabuco 2027 e Banco Central), Teste de Perfil, Lente Econômica, Big Numbers e gráficos editoriais
 - [Radar Consultivo de Emendas & Transparência](https://brasilconhece.com.br/emendas/index.html): Consulta por cidade, UF, parlamentar, partido e minutas LAI
 - [Dia Legislativo Federal — Congresso Hoje](https://brasilconhece.com.br/congresso/index.html): Pauta do plenário, votações nominais e cruzamento Votos × Emendas
@@ -47,6 +47,7 @@
 - [Estudo 04 — A Década dos Tetos Fiscais (2016–2026): EC 95, LC 200 e EC 143](https://brasilconhece.com.br/economia/estudos/decada-dos-tetos-fiscais/): Comparação empírica entre Teto de Gastos (EC 95), PEC da Transição, Arcabouço Fiscal (LC 200) e os gatilhos de
 - [Estudo 08 — Nova Equipe Econômica do Trabuco (2027–2036): Liberal vs. Desenvolvimentista](https://brasilconhece.com.br/economia/estudos/equipe-economica-trabuco-2027-2036/): Com Luiz Carlos Trabuco na Fazenda, Samuel Pessôa na SPE, Felipe Salto no Tesouro, George Santoro na Executiva
 - [Estudo 09 — Pluralismo Teórico: Balanços de Godley, Moeda Endógena (BCB) e Motores da FBKF](https://brasilconhece.com.br/economia/estudos/pluralismo-godley-moeda-endogena-fbkf/): A poupança prévia financia o investimento no Brasil? Auditamos Balanços Setoriais de Wynne Godley (2002–2026*)
+- [A China Não Emite Dívida Porque Poupa 45%? Checagem China × Brasil](https://brasilconhece.com.br/artigos/china-poupanca-divida/): Dívida FMI (102,3% vs 96,0%), Juros (1,54% vs 14%+), Poupança, Reservas (% PIB) e Rating Fitch.
 - [Distorção de Escala: Se cada cidadão tomar banho de 5 minutos e fechar a torneira, a crise hí](https://brasilconhece.com.br/meio_ambiente/mitos/agua-banho/): Água & Saneamento
 - [Mito: Rios urbanos poluídos são culpa principalmente da falta de educação ambi](https://brasilconhece.com.br/meio_ambiente/mitos/rios-esgoto/): Água & Saneamento
 - [Mito: As emissões climáticas do Brasil vêm sobretudo do carro, do ar-condicion](https://brasilconhece.com.br/meio_ambiente/mitos/emissoes-pegada/): Clima & Emissões

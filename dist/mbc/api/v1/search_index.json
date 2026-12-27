@@ -1,6 +1,6 @@
 {
-  "gerado_em_utc": "2026-12-27T02:37:36.476Z",
-  "total_itens": 1914,
+  "gerado_em_utc": "2026-12-27T02:58:07.347Z",
+  "total_itens": 1915,
   "itens": [
     {
       "id": "eco:estudo_01",
@@ -82,6 +82,15 @@
       "subtitulo": "Passivo Interno BCB (SGS 4516 · 13,02% PIB), Placar Shapley da FBKF e Investimento Público Amplo (FGV IBRE 1947–2025).",
       "url": "economia/estudos/pluralismo-godley-moeda-endogena-fbkf/index.html",
       "keywords": "estudo 09 godley balancos setoriais mmt moeda endogena bcb 4516 compromissadas shapley fbkf crowding in out fgv ibre pluralismo"
+    },
+    {
+      "id": "art:china_poupanca_divida",
+      "tipo": "artigo",
+      "pilar": "economia",
+      "titulo": "A China Não Emite Dívida Porque Poupa 45%? Checagem China × Brasil",
+      "subtitulo": "Dívida FMI (102,3% vs 96,0%), Juros (0,95% vs 8,99% PIB), Poupança, Reservas/PIB e Rating Fitch A vs BB.",
+      "url": "artigos/china-poupanca-divida/index.html",
+      "keywords": "china brasil poupanca 45% 14% divida publica fmi reservas cambiais 3.4 trilhoes 360 bilhoes fitch rating a bb juros 1.54% lgfv credito privado artigo 04"
     },
     {
       "id": "bol:boletim_fiscal_congresso_economia",

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "source": "static_build_snapshot",
-  "generated_at_utc": "2026-12-27T02:37:36.476Z",
+  "generated_at_utc": "2026-12-27T02:58:07.347Z",
   "flags": {
     "pillar.meio_ambiente": {
       "enabled": true,

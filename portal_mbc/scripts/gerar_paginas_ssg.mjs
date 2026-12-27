@@ -182,6 +182,7 @@ function renderLayoutSsg({
   ctaSecondary = null,
   bodyHtml = '',
   jsonLdNodes = [],
+  ogImage = null,
   dataIso,
 }) {
   const rootPrefix = '../'.repeat(depth);
@@ -249,10 +250,10 @@ function renderLayoutSsg({
   <meta property="og:site_name" content="Movimento Brasil Conhece (MBC)" />
   <meta property="og:title" content="${escHtml(titulo)}" />
   <meta property="og:description" content="${escHtml(descricao.slice(0, 200))}" />
-  <meta property="og:url" content="${escHtml(urlCanon)}" />
+  <meta property="og:url" content="${escHtml(urlCanon)}" />${ogImage ? `\n  <meta property="og:image" content="${escHtml(ogImage)}" />` : ''}
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${escHtml(titulo)}" />
-  <meta name="twitter:description" content="${escHtml(descricao.slice(0, 200))}" />
+  <meta name="twitter:description" content="${escHtml(descricao.slice(0, 200))}" />${ogImage ? `\n  <meta name="twitter:image" content="${escHtml(ogImage)}" />` : ''}
   <link rel="icon" type="image/svg+xml" href="${rootPrefix}assets/icon.svg" />
   <link rel="manifest" href="${rootPrefix}manifest.webmanifest" />
   <link rel="stylesheet" href="${rootPrefix}styles.css" />
@@ -1707,16 +1708,223 @@ function gerarPaginasPlParticipativa({ distDir, plPart, dataIso }) {
   return geradas;
 }
 
+// ============================================================================
+// 4C. ARTIGOS ESPECIAIS DE ECONOMIA (China × Brasil — Poupança, Dívida, Reservas & Rating)
+// ============================================================================
+function gerarArtigoEspecialChinaBrasil({ distDir, dataIso }) {
+  const repoRoot = path.resolve(distDir, '..', '..');
+  const srcArtigoDir = path.join(repoRoot, 'saidas', 'artigos');
+  const mdPath = path.join(srcArtigoDir, 'artigo_04_china_poupanca_divida_investimento.md');
+  if (!fs.existsSync(mdPath)) return [];
+
+  const slug = 'china-poupanca-divida';
+  const rel = `artigos/${slug}/index.html`;
+  const assetsDist = path.join(distDir, 'artigos', slug, 'assets');
+  fs.mkdirSync(assetsDist, { recursive: true });
+
+  const figsDir = path.join(srcArtigoDir, 'figuras_artigo_04');
+  for (const fname of [
+    'fig1_china_vs_brasil_poupanca_fbkf_tc.png',
+    'fig2_mito_divida_china_vs_brasil.png',
+    'fig3_reservas_escala_vs_pib_e_rating.png',
+    'fig4_veredito_checagem_4_afirmacoes.png',
+  ]) {
+    const src = path.join(figsDir, fname);
+    if (fs.existsSync(src)) fs.copyFileSync(src, path.join(assetsDist, fname));
+  }
+  const csvSrc = path.join(srcArtigoDir, 'dados_artigo_04', 'painel_china_vs_brasil_1990_2026.csv');
+  if (fs.existsSync(csvSrc)) fs.copyFileSync(csvSrc, path.join(assetsDist, 'painel_china_vs_brasil_1990_2026.csv'));
+  const posterSrc = path.join(srcArtigoDir, 'videos_artigo_04', 'poster_artigo_04.jpg');
+  if (fs.existsSync(posterSrc)) fs.copyFileSync(posterSrc, path.join(assetsDist, 'poster_artigo_04.jpg'));
+
+  const figHtml = (fname, alt, caption) => `
+    <figure style="margin:18px 0;padding:12px;background:#fafcfb;border:1px solid #dce4df;border-radius:12px">
+      <img src="assets/${fname}" alt="${escHtml(alt)}" loading="lazy" style="width:100%;height:auto;display:block;border-radius:8px" />
+      <figcaption style="margin-top:8px;font-size:.82rem;color:#586c77">${escHtml(caption)}</figcaption>
+    </figure>`;
+
+  const bodyHtml = `
+    <div class="ssg-note">
+      <strong>Veredito em 30 segundos (dados oficiais FMI, Banco Mundial, SAFE, BCB e Fitch/S&amp;P/Moody’s · 1990–2026*):</strong>
+      na mesma metodologia do FMI, a dívida pública chinesa (<strong>96,3% em 2025 / 102,3% em 2026*</strong>; <strong>125%+</strong> com LGFVs) já é <strong>MAIOR</strong> que a brasileira (<strong>92,0% / 96,0% FMI</strong>; <strong>83,7% DBGG BCB</strong>). O verdadeiro abismo está no custo dos juros: com o mesmo déficit nominal (<strong>~8,5% PIB</strong>), a China gasta <strong>~0,95% PIB em juros</strong> (10 anos a <strong>1,54% a.a.</strong>) enquanto o Brasil gasta <strong>8,28% a 8,99% PIB</strong> (10 anos acima de <strong>14% a.a.</strong>).
+    </div>
+
+    <section class="ssg-card">
+      <h2>Checagem Factual das 4 Afirmações (Linha por Linha)</h2>
+      <p>Auditamos cada número usando sempre a <strong>mesma metodologia internacional</strong> (IMF World Economic Outlook, World Bank WDI, SAFE/PBoC e BCB/IBGE):</p>
+      <div class="ssg-table-wrap">
+        <table class="ssg-table">
+          <thead>
+            <tr>
+              <th>Afirmação Viral</th>
+              <th>Dado Oficial Auditado (China × Brasil)</th>
+              <th>Veredito</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. “A China não precisa emitir títulos da dívida de forma recorrente...”</strong></td>
+              <td>Dívida Bruta GG (FMI): <strong>China 96,3% (2025) / 102,3% (2026*)</strong> vs. <strong>Brasil 92,0% / 96,0%</strong> (83,7% DBGG BCB). Dívida Ampliada FMI (c/ LGFVs): <strong>China ~125%+ PIB</strong>. Emissões 2024–2026: <strong>¥ 1,0–1,3 tri/ano</strong> ultra-longos (20–50a) + <strong>¥ 3,9–4,4 tri/ano</strong> locais especiais + <strong>¥ 10 tri</strong> swap.</td>
+              <td><span class="ssg-pill is-red">FALSO</span></td>
+            </tr>
+            <tr>
+              <td><strong>2. “...pois tem 45% de poupança interna (Brasil 14%).”</strong></td>
+              <td>Poupança Bruta WDI (2025): <strong>China 42,64%</strong> vs. <strong>Brasil 14,60%</strong>. Mas Crédito Privado (2024): <strong>China 194,3% PIB</strong> (2,6× o Brasil: 75,6%); Consumo das Famílias: <strong>China 40,0%</strong> vs. <strong>Brasil 63,4%</strong>. Poupança é espelho contábil <em>ex-post</em> de investimento + superávit externo + consumo reprimido.</td>
+              <td><span class="ssg-pill is-amber">CAUSALIDADE INVERTIDA</span></td>
+            </tr>
+            <tr>
+              <td><strong>3. “Tem US$ 3,4 tri de reservas (Brasil US$ 400 bi).”</strong></td>
+              <td>Reservas WDI incl. ouro (2025): <strong>China US$ 3,75 tri</strong> (~US$ 3,4 tri divisas SAFE) vs. <strong>Brasil US$ 358,5 bi</strong> (~US$ 360 bi em 2026). <strong>Em % do PIB: China 19,49% vs. Brasil 16,86%</strong> (só 2,6 p.p. de diferença!). Cobertura: 11,9 vs. 8,4 meses de importação.</td>
+              <td><span class="ssg-pill is-amber">ILUSÃO DE ESCALA</span></td>
+            </tr>
+            <tr>
+              <td><strong>4. “Grau de investimento chinês é A (Brasil BB).”</strong></td>
+              <td><strong>China:</strong> Fitch <strong>A</strong> <em>(rebaixada de A+ em abr/2025 exatamente por déficits crescentes e emissão acelerada de dívida!)</em>, S&amp;P <strong>A+</strong>, Moody’s <strong>A1</strong>. <strong>Brasil:</strong> S&amp;P <strong>BB</strong>, Fitch <strong>BB</strong>, Moody’s <strong>Ba1</strong>.</td>
+              <td><span class="ssg-pill is-emerald">VERDADEIRO (C/ IRONIA)</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      ${figHtml('fig4_veredito_checagem_4_afirmacoes.png', 'Placar factual das 4 afirmações comparando China e Brasil em dados oficiais do FMI e Banco Mundial', 'Figura 1 — Resumo da checagem factual das 4 afirmações (FMI WEO, Banco Mundial WDI, SAFE, BCB e Fitch/S&P/Moody’s).')}
+    </section>
+
+    <section class="ssg-card">
+      <h2>1. O Mito de que “a China Não Emite Dívida” — e o Verdadeiro Abismo dos Juros</h2>
+      <p>Pela primeira vez em décadas, aplicando a <strong>mesma régua harmonizada do FMI (WEO)</strong>, a Dívida Bruta do Governo Geral chinês ultrapassou a brasileira: saltou de <strong>22,7% (2000)</strong> para <strong>96,3% (2025)</strong> e <strong>102,3% (2026*)</strong> — e supera <strong>125% do PIB</strong> incluindo veículos locais (LGFVs, FMI Artigo IV).</p>
+      <p>Só entre 2024 e 2026, Pequim emitiu <strong>¥ 1,0 a ¥ 1,3 trilhão/ano</strong> em títulos soberanos especiais ultra-longos (20 a 50 anos), <strong>¥ 3,9 a ¥ 4,4 trilhões/ano</strong> em bônus especiais locais e um pacote de <strong>¥ 10 trilhões</strong> de refinanciamento. Alta poupança doméstica não elimina a emissão de títulos públicos — ao contrário, é o que permite absorvê-los a juros baixíssimos (<strong>1,54% a.a.</strong> em 10 anos).</p>
+      <div class="ssg-table-wrap">
+        <table class="ssg-table">
+          <thead>
+            <tr>
+              <th>Indicador Financeiro-Fiscal (2025–2026*)</th>
+              <th class="num">China</th>
+              <th class="num">Brasil</th>
+              <th>Diferença Estrutural</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Déficit Nominal do Governo Geral (FMI 2025)</td><td class="num"><strong>-8,57% PIB</strong></td><td class="num"><strong>-8,52% PIB</strong></td><td>Praticamente idêntico (0,05 p.p.)</td></tr>
+            <tr><td>Despesa Pública com Juros (FMI / BCB 2026*)</td><td class="num"><strong>~0,95% PIB</strong></td><td class="num"><strong>8,28%–8,99% PIB</strong></td><td>Brasil paga ~9× mais juros em % PIB</td></tr>
+            <tr><td>Juro do Título Soberano de 10 Anos (fim 2026)</td><td class="num"><strong>~1,54% a.a.</strong></td><td class="num"><strong>~14,0%–14,5% a.a.</strong></td><td>Diferencial de ~13 p.p.</td></tr>
+            <tr><td>Crédito ao Setor Privado (2024, WDI)</td><td class="num"><strong>194,3% PIB</strong></td><td class="num"><strong>75,6% PIB</strong></td><td>China oferta 2,6× mais crédito produtivo</td></tr>
+            <tr><td>Indústria de Transformação (2025, WDI)</td><td class="num"><strong>24,73% PIB</strong></td><td class="num"><strong>11,77% PIB</strong></td><td>Base industrial 2,1× maior</td></tr>
+          </tbody>
+        </table>
+      </div>
+      ${figHtml('fig2_mito_divida_china_vs_brasil.png', 'Evolução da dívida pública bruta FMI e despesa com juros na China e no Brasil', 'Figura 2 — Dívida Bruta do Governo Geral (FMI WEO 2000–2026*) e despesa pública com juros (% PIB): China vs. Brasil.')}
+    </section>
+
+    <section class="ssg-card">
+      <h2>2. Poupança de 43% vs. 14%: Causalidade Invertida e o Consumo Reprimido</h2>
+      <p>Na contabilidade nacional, <strong>Poupança Bruta ≡ Investimento (FBKF + Estoques) + Transações Correntes</strong>. Bancos não emprestam "poupança prévia": empréstimos criam depósitos e financiam o investimento primeiro (Keynes 1937 <em>Finance vs. Funding</em>; Bank of England 2014; BIS 2015), gerando renda e poupança <em>ex-post</em>. Na China, o crédito privado atingiu <strong>194,3% do PIB</strong>!</p>
+      <p>Além disso, poupar ~43% do PIB é o espelho aritmético de <strong>comprimir o consumo das famílias a 40,0% do PIB</strong> (vs. <strong>63,4%</strong> no Brasil — correlação de <strong>r = -0,95</strong> nos dois países). Hoje, o próprio FMI e Pequim reconhecem esse excesso de poupança como causa de deflação, demanda interna fraca e sobrecapacidade industrial.</p>
+      ${figHtml('fig1_china_vs_brasil_poupanca_fbkf_tc.png', 'Comparação histórica de poupança bruta, investimento FBKF e consumo das famílias na China e no Brasil', 'Figura 3 — Poupança Bruta, Investimento (FBKF) e Consumo das Famílias (% PIB, World Bank WDI 1995–2025): China vs. Brasil.')}
+    </section>
+
+    <section class="ssg-card">
+      <h2>3. Reservas (US$ 3,4 tri vs. US$ 360 bi) e Rating (A vs. BB)</h2>
+      <p>O PIB chinês (~US$ 19,6 tri) é <strong>8,5× maior</strong> que o brasileiro (~US$ 2,3 tri). Dividindo pelo tamanho de cada economia, as reservas são muito parecidas: <strong>19,49% do PIB na China vs. 16,86% no Brasil</strong> (8,4 a 11,9 meses de importação, ambos bem acima do piso do FMI). A vantagem externa real da China está no <strong>superávit em transações correntes (+3,77% vs. -2,96%)</strong>, na <strong>indústria (24,7% vs. 11,8%)</strong> e no <strong>controle de capitais</strong>.</p>
+      <p>Já sobre o rating: em <strong>abril de 2025</strong>, a <strong>Fitch rebaixou a China de A+ para A exatamente devido aos déficits fiscais amplos (~8,5% PIB) e à emissão acelerada de dívida pública</strong> — fato que desmonta sozinho a tese de que Pequim não emite títulos recorrentemente.</p>
+      ${figHtml('fig3_reservas_escala_vs_pib_e_rating.png', 'Reservas cambiais absolutas versus percentual do PIB e notas de crédito soberano de China e Brasil', 'Figura 4 — Ilusão de escala nas reservas cambiais (US$ absolutos vs. % do PIB) e notas soberanas (Fitch, S&P e Moody’s).')}
+    </section>
+
+    <div class="ssg-grid-2">
+      <article class="ssg-card">
+        <h2>O que a Lente Ortodoxa / NK Acerta (e Onde Limita)</h2>
+        <p><strong>Acerta:</strong> mesmo emitindo em moeda própria, alavancagem total em ~310% do PIB e investimentos imobiliários/LGFVs improdutivos reduziram a eficiência do capital chinês e motivaram o rebaixamento da Fitch para <code>A</code>. Inflação baixa e credibilidade ajudam a sustentar juros de 1,5%.</p>
+        <p><strong>Limite:</strong> erra ao explicar a China por <em>Fundos Emprestáveis</em> simples ("poupança prévia dispensa dívida"), ignorando dívida pública crescente (22,7% → 102,3% FMI) e crédito bancário de 194% do PIB.</p>
+      </article>
+      <article class="ssg-card">
+        <h2>O que a Lente Heterodoxa / Estruturalista Acerta (e Onde Limita)</h2>
+        <p><strong>Acerta:</strong> descreve corretamente que crédito bancário endógeno + emissão soberana a juros baixos financiaram a base industrial chinesa, gerando poupança <em>ex-post</em> — e que o gargalo fiscal brasileiro é a conta de juros (8,99% PIB).</p>
+        <p><strong>Limite:</strong> não dá para copiar mecanicamente no Brasil sem olhar que a China tem deflação, consumo em 40% PIB, superávit externo (+3,8%) e controle de capitais, enquanto o Brasil opera com consumo em 63,4%, desemprego em 5,1% e déficit externo (-3,0%).</p>
+      </article>
+    </div>
+
+    <section class="ssg-card">
+      <h2>5 Lições Práticas, Dados Abertos &amp; Fontes Oficiais</h2>
+      <ol class="ssg-list">
+        <li><strong>A China emite trilhões em dívida todos os anos</strong> — o debate maduro é para que serve a dívida e quanto custa rolá-la.</li>
+        <li><strong>Poupar 43% custou comprimir o consumo das famílias a 40% PIB</strong> — o Brasil precisa destravar crédito e baixar juros reais, não achatar consumo popular.</li>
+        <li><strong>O nó brasileiro é juro real (9,2%) + spread (20,9 p.p.):</strong> mesmo déficit nominal (~8,5%), mas juros 9× maiores em % PIB.</li>
+        <li><strong>Reservas do Brasil (~US$ 360 bi · 16,9% PIB) são sólidas;</strong> o desafio externo real é produtividade e reindustrialização.</li>
+        <li><strong>Responsabilidade macroeconômica + política de crédito, obras e P&amp;D</strong> precisam caminhar juntas.</li>
+      </ol>
+      <p style="margin-top:12px;font-size:.86rem;color:#586c77">
+        <strong>Fontes primárias:</strong> IMF World Economic Outlook (GGXWDG_NGDP, GGXCNL_NGDP) &amp; Article IV China (2024–2025) · World Bank WDI (1990–2025) · Fitch Ratings (abr/2025), S&amp;P, Moody’s · SAFE/PBoC/ChinaBond · BCB &amp; IBGE · Estudo 09 v2 Brasil Economia.
+      </p>
+      <div class="ssg-pill-row" style="margin-top:14px">
+        <a class="btn btn-primary" href="../../economia/estudos/pluralismo-godley-moeda-endogena-fbkf/index.html">Ver Estudo 09 (Godley, Moeda Endógena &amp; FBKF) →</a>
+        <a class="btn btn-secondary" href="../../economia/index.html?tab=tab-estudo06&amp;sec=secao-estudo09">Abrir Gráficos Interativos no Simulador →</a>
+        <a class="btn btn-secondary" href="assets/painel_china_vs_brasil_1990_2026.csv" download>Baixar Painel CSV (1990–2026*)</a>
+      </div>
+    </section>
+  `;
+
+  const html = renderLayoutSsg({
+    titulo: 'A China Não Emite Dívida Porque Poupa 45%? Checagem Profunda China × Brasil',
+    descricao: 'Checagem com 35 anos de dados oficiais (FMI, Banco Mundial, SAFE, BCB e Fitch): na régua do FMI, a dívida chinesa (102,3% PIB) já supera a do Brasil (96,0%), e o abismo real está nos juros (1,54% vs 14%+).',
+    urlRel: rel,
+    depth: 2,
+    moduloId: 'artigos',
+    eyebrow: 'Checagem Econômica Especial · Artigo 04 · China × Brasil (1990–2026*)',
+    h1: 'A China Não Emite Dívida Porque Poupa 45%? Checagem Profunda China × Brasil',
+    lead: 'Auditamos 4 afirmações virais sobre dívida pública, poupança interna, reservas cambiais e rating soberano com 35 anos de dados oficiais do FMI, Banco Mundial, SAFE, BCB e Fitch — sob as lentes ortodoxa, heterodoxa e estruturalista.',
+    breadcrumbs: [
+      { name: 'Artigos', href: 'artigos/index.html', url: 'artigos/index.html' },
+    ],
+    kpis: [
+      { valor: '102,3% vs 96,0%', rotulo: 'Dívida Bruta FMI (2026*)', sub: 'China já supera o Brasil (+125% c/ LGFVs)' },
+      { valor: '0,95% vs 8,99%', rotulo: 'Despesa de Juros (% PIB)', sub: 'Juro 10a: 1,54% China vs 14%+ Brasil' },
+      { valor: '19,5% vs 16,9%', rotulo: 'Reservas / PIB (2025)', sub: 'US$ 3,75 tri vs US$ 358,5 bi (escala 8,5×)' },
+      { valor: '194,3% vs 75,6%', rotulo: 'Crédito Privado (% PIB)', sub: 'Poupança 43% = consumo em 40% PIB' },
+    ],
+    ctaPrimary: { href: '../../economia/estudos/pluralismo-godley-moeda-endogena-fbkf/index.html', label: 'Explorar Estudo 09 (Godley & Moeda Endógena) →' },
+    ctaSecondary: { href: 'assets/painel_china_vs_brasil_1990_2026.csv', label: 'Baixar Dados Abertos (.CSV)' },
+    bodyHtml,
+    ogImage: `${SITE_BASE}/artigos/${slug}/assets/fig4_veredito_checagem_4_afirmacoes.png`,
+    jsonLdNodes: [
+      {
+        '@type': 'Article',
+        headline: 'A China Não Emite Dívida Porque Poupa 45%? Checagem Profunda China × Brasil',
+        description: 'Checagem com 35 anos de dados oficiais (FMI, Banco Mundial, SAFE, BCB e Fitch) sobre dívida pública, poupança, reservas e rating.',
+        image: `${SITE_BASE}/artigos/${slug}/assets/fig4_veredito_checagem_4_afirmacoes.png`,
+        datePublished: '2026-12-26',
+        dateModified: dataIso,
+        inLanguage: 'pt-BR',
+        isAccessibleForFree: true,
+        author: { '@type': 'Organization', name: 'Movimento Brasil Conhece (MBC)', url: `${SITE_BASE}/` },
+      },
+    ],
+    dataIso,
+  });
+
+  gravarHtml(distDir, rel, html);
+  return [
+    {
+      pilar: 'economia',
+      categoria: 'Checagens & Artigos Especiais de Economia',
+      titulo: 'A China Não Emite Dívida Porque Poupa 45%? Checagem China × Brasil',
+      subtitulo: 'Dívida FMI (102,3% vs 96,0%), Juros (1,54% vs 14%+), Poupança, Reservas (% PIB) e Rating Fitch.',
+      urlRel: `artigos/${slug}/`,
+      urlAbs: `${SITE_BASE}/artigos/${slug}/`,
+      priority: '0.90',
+      changefreq: 'weekly',
+    },
+  ];
+}
+
 export function gerarTodasPaginasSsg({ distDir, sim, radar, cong, meioAmb, plPart, contrato, municipiosTodos, parlamentaresTodos, geradoEm }) {
   const dataIso = (geradoEm || new Date().toISOString()).slice(0, 10);
 
   const pagEco = gerarPaginasEconomia({ distDir, sim, dataIso });
+  const pagArtEspecial = gerarArtigoEspecialChinaBrasil({ distDir, dataIso });
   const { geradas: pagEme } = gerarPaginasEmendas({ distDir, contrato, radar, municipiosTodos, parlamentaresTodos, dataIso });
   const { geradas: pagCong, propSlugMap } = gerarPaginasCongresso({ distDir, cong, meioAmb, dataIso });
   const { geradas: pagAmb, mitoSlugMap } = gerarPaginasMeioAmbiente({ distDir, meioAmb, propSlugMap, dataIso });
   const pagPl = gerarPaginasPlParticipativa({ distDir, plPart, dataIso });
 
-  const todasPaginas = [...pagEco, ...pagAmb, ...pagPl, ...pagCong, ...pagEme];
+  const todasPaginas = [...pagEco, ...pagArtEspecial, ...pagAmb, ...pagPl, ...pagCong, ...pagEme];
   gerarPaginaDiretorio({
     distDir,
     todasPaginas,

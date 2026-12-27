@@ -596,6 +596,16 @@ function construirContratoApi({ sim, radar, cong, meioAmb, plPart, boletins, art
     keywords: normalizarTexto('estudo 09 godley balancos setoriais mmt moeda endogena bcb 4516 compromissadas shapley fbkf crowding in out fgv ibre pluralismo'),
   });
 
+  searchItems.push({
+    id: 'art:china_poupanca_divida',
+    tipo: 'artigo',
+    pilar: 'economia',
+    titulo: 'A China Não Emite Dívida Porque Poupa 45%? Checagem China × Brasil',
+    subtitulo: 'Dívida FMI (102,3% vs 96,0%), Juros (0,95% vs 8,99% PIB), Poupança, Reservas/PIB e Rating Fitch A vs BB.',
+    url: 'artigos/china-poupanca-divida/index.html',
+    keywords: normalizarTexto('china brasil poupanca 45% 14% divida publica fmi reservas cambiais 3.4 trilhoes 360 bilhoes fitch rating a bb juros 1.54% lgfv credito privado artigo 04'),
+  });
+
   for (const bol of boletins.boletins || []) {
     searchItems.push({
       id: `bol:${bol.id}`,

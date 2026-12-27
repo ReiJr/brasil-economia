@@ -201,24 +201,24 @@ def draw_title_block(draw: ImageDraw.ImageDraw, y: int, titulo: str, subtitulo: 
 
 def draw_bar_pair(draw: ImageDraw.ImageDraw, x0: int, y0: int, width: int, label: str,
                   v_chn: float, v_bra: float, vmax: float, fmt_s: str, anim: float, dark: bool = False) -> int:
-    draw.text((x0, y0), label, font=fnt("bold", 28), fill=WHITE if dark else INK)
-    y_c = y0 + 44
-    bar_max = width - 220
+    draw.text((x0, y0), label, font=fnt("bold", 26), fill=WHITE if dark else INK)
+    y_c = y0 + 38
+    bar_max = width - 250
 
     # Barra China
     w_c = max(12, int(bar_max * min(1.0, (v_chn / vmax)) * anim))
-    draw.text((x0, y_c + 8), "CHINA", font=fnt("bold", 24), fill=TEAL_BRIGHT if dark else TEAL)
-    draw.rounded_rectangle((x0 + 120, y_c, x0 + 120 + w_c, y_c + 44), radius=10, fill=TEAL_BRIGHT if dark else TEAL)
-    draw.text((x0 + 134 + w_c, y_c + 7), fmt_s.format(v_chn * anim), font=fnt("bold", 26), fill=TEAL_BRIGHT if dark else TEAL)
+    draw.text((x0, y_c + 7), "CHINA", font=fnt("bold", 23), fill=TEAL_BRIGHT if dark else TEAL)
+    draw.rounded_rectangle((x0 + 112, y_c, x0 + 112 + w_c, y_c + 40), radius=10, fill=TEAL_BRIGHT if dark else TEAL)
+    draw.text((x0 + 126 + w_c, y_c + 6), fmt_s.format(v_chn * anim), font=fnt("bold", 25), fill=TEAL_BRIGHT if dark else TEAL)
 
     # Barra Brasil
-    y_b = y_c + 58
+    y_b = y_c + 50
     w_b = max(12, int(bar_max * min(1.0, (v_bra / vmax)) * anim))
-    draw.text((x0, y_b + 8), "BRASIL", font=fnt("bold", 24), fill=CORAL_BRIGHT if dark else CORAL)
-    draw.rounded_rectangle((x0 + 120, y_b, x0 + 120 + w_b, y_b + 44), radius=10, fill=CORAL_BRIGHT if dark else CORAL)
-    draw.text((x0 + 134 + w_b, y_b + 7), fmt_s.format(v_bra * anim), font=fnt("bold", 26), fill=CORAL_BRIGHT if dark else CORAL)
+    draw.text((x0, y_b + 7), "BRASIL", font=fnt("bold", 23), fill=CORAL_BRIGHT if dark else CORAL)
+    draw.rounded_rectangle((x0 + 112, y_b, x0 + 112 + w_b, y_b + 40), radius=10, fill=CORAL_BRIGHT if dark else CORAL)
+    draw.text((x0 + 126 + w_b, y_b + 6), fmt_s.format(v_bra * anim), font=fnt("bold", 25), fill=CORAL_BRIGHT if dark else CORAL)
 
-    return y_b + 78
+    return y_b + 58
 
 
 def render_frame(bg_dark: Image.Image, bg_light: Image.Image, cena: dict[str, Any],
@@ -271,63 +271,72 @@ def render_frame(bg_dark: Image.Image, bg_light: Image.Image, cena: dict[str, An
             iy += 126
 
     elif tipo == "divida":
-        card_y = cy + 8
-        draw.rounded_rectangle((70, card_y, W - 70, card_y + 720), radius=28, fill=WHITE, outline=BORDER, width=2)
-        draw.text((106, card_y + 32), "DÍVIDA PÚBLICA BRUTA — MESMA RÉGUA FMI (% PIB)", font=fnt("bold", 25), fill=TEAL)
-        by = card_y + 92
+        card_y = min(cy + 4, 690)
+        card_bot = min(1495, card_y + 735)
+        draw.rounded_rectangle((70, card_y, W - 70, card_bot), radius=28, fill=WHITE, outline=BORDER, width=2)
+        draw.text((106, card_y + 28), "DÍVIDA PÚBLICA BRUTA — MESMA RÉGUA FMI (% PIB)", font=fnt("bold", 24), fill=TEAL)
+        by = card_y + 78
         by = draw_bar_pair(draw, 106, by, W - 212, "Dívida Bruta Governo Geral (2025 · FMI WEO)", 96.3, 92.0, 135.0, "{:.1f}%", anim_chart)
-        by = draw_bar_pair(draw, 106, by + 10, W - 212, "Projeção Dívida Bruta (2026* · FMI WEO)", 102.3, 96.0, 135.0, "{:.1f}%", anim_chart)
-        by = draw_bar_pair(draw, 106, by + 10, W - 212, "Dívida Ampliada (China c/ LGFVs · Brasil DBGG BCB)", 125.0, 83.7, 135.0, "{:.1f}%", anim_chart)
+        by = draw_bar_pair(draw, 106, by + 6, W - 212, "Projeção Dívida Bruta (2026* · FMI WEO)", 102.3, 96.0, 135.0, "{:.1f}%", anim_chart)
+        by = draw_bar_pair(draw, 106, by + 6, W - 212, "Dívida Ampliada (China c/ LGFVs · Brasil DBGG BCB)", 125.0, 83.7, 135.0, "{:.1f}%", anim_chart)
 
-        # Caixa de emissões chinesas
-        draw.rounded_rectangle((106, by + 18, W - 106, card_y + 690), radius=18, fill=(254, 242, 242), outline=RED_BADGE, width=2)
-        draw.text((132, by + 34), "EMISSÕES REAIS DE PEQUIM (2024–2026):", font=fnt("bold", 23), fill=RED_BADGE)
-        draw.text((132, by + 68), "• ¥1,0–1,3 tri/ano em títulos ultra-longos (20–50 anos)", font=fnt("reg", 23), fill=INK)
-        draw.text((132, by + 100), "• ¥3,9–4,4 tri/ano em bônus locais + ¥10 tri de swap", font=fnt("reg", 23), fill=INK)
+        box_top = by + 12
+        box_bot = max(box_top + 128, card_bot - 24)
+        draw.rounded_rectangle((106, box_top, W - 106, box_bot), radius=18, fill=(254, 242, 242), outline=RED_BADGE, width=2)
+        draw.text((132, box_top + 16), "EMISSÕES REAIS DE PEQUIM (2024–2026):", font=fnt("bold", 23), fill=RED_BADGE)
+        draw.text((132, box_top + 52), "• ¥1,0–1,3 tri/ano em títulos ultra-longos (20–50 anos)", font=fnt("reg", 23), fill=INK)
+        draw.text((132, box_top + 86), "• ¥3,9–4,4 tri/ano em bônus locais + ¥10 tri de swap", font=fnt("reg", 23), fill=INK)
 
     elif tipo == "juros":
-        card_y = cy + 12
-        draw.rounded_rectangle((70, card_y, W - 70, card_y + 700), radius=28, fill=(10, 56, 42), outline=GOLD_BRIGHT, width=2)
-        draw.text((106, card_y + 32), "POR QUE A CHINA CRESCE COM A MESMA DÍVIDA?", font=fnt("bold", 25), fill=GOLD_BRIGHT)
-        by = card_y + 92
+        card_y = min(cy + 4, 690)
+        card_bot = min(1495, card_y + 735)
+        draw.rounded_rectangle((70, card_y, W - 70, card_bot), radius=28, fill=(10, 56, 42), outline=GOLD_BRIGHT, width=2)
+        draw.text((106, card_y + 28), "POR QUE A CHINA CRESCE COM A MESMA DÍVIDA?", font=fnt("bold", 24), fill=GOLD_BRIGHT)
+        by = card_y + 78
         by = draw_bar_pair(draw, 106, by, W - 212, "Déficit Nominal do Governo (2025 · FMI)", 8.57, 8.52, 16.0, "{:.2f}% PIB", anim_chart, dark=True)
-        by = draw_bar_pair(draw, 106, by + 12, W - 212, "Conta de Juros da Dívida Pública (FMI / BCB)", 0.95, 8.99, 16.0, "{:.2f}% PIB", anim_chart, dark=True)
-        by = draw_bar_pair(draw, 106, by + 12, W - 212, "Juro do Título Soberano de 10 Anos (fim 2026)", 1.54, 14.50, 16.0, "{:.2f}% a.a.", anim_chart, dark=True)
+        by = draw_bar_pair(draw, 106, by + 6, W - 212, "Conta de Juros da Dívida Pública (FMI / BCB)", 0.95, 8.99, 16.0, "{:.2f}% PIB", anim_chart, dark=True)
+        by = draw_bar_pair(draw, 106, by + 6, W - 212, "Juro do Título Soberano de 10 Anos (fim 2026)", 1.54, 14.50, 16.0, "{:.2f}% a.a.", anim_chart, dark=True)
 
-        draw.rounded_rectangle((106, by + 16, W - 106, card_y + 668), radius=18, fill=(18, 80, 61), outline=TEAL_BRIGHT, width=2)
-        draw.text((132, by + 38), "Na China, déficit vira obra e indústria (~1% PIB de juros).", font=fnt("bold", 24), fill=WHITE)
-        draw.text((132, by + 74), "No Brasil, 8,99% PIB vão para juros da dívida pública.", font=fnt("bold", 24), fill=GOLD_BRIGHT)
+        box_top = by + 12
+        box_bot = max(box_top + 114, card_bot - 24)
+        draw.rounded_rectangle((106, box_top, W - 106, box_bot), radius=18, fill=(18, 80, 61), outline=TEAL_BRIGHT, width=2)
+        draw.text((132, box_top + 22), "Na China, déficit vira obra e indústria (~1% PIB de juros).", font=fnt("bold", 24), fill=WHITE)
+        draw.text((132, box_top + 60), "No Brasil, 8,99% PIB vão para juros da dívida pública.", font=fnt("bold", 24), fill=GOLD_BRIGHT)
 
     elif tipo == "poupanca":
-        card_y = cy + 8
-        draw.rounded_rectangle((70, card_y, W - 70, card_y + 720), radius=28, fill=WHITE, outline=BORDER, width=2)
-        draw.text((106, card_y + 32), "O ESPELHO CONTÁBIL (WORLD BANK WDI · 2024–2025)", font=fnt("bold", 25), fill=TEAL)
-        by = card_y + 90
+        card_y = min(cy + 4, 690)
+        card_bot = min(1495, card_y + 735)
+        draw.rounded_rectangle((70, card_y, W - 70, card_bot), radius=28, fill=WHITE, outline=BORDER, width=2)
+        draw.text((106, card_y + 28), "O ESPELHO CONTÁBIL (WORLD BANK WDI · 2024–2025)", font=fnt("bold", 24), fill=TEAL)
+        by = card_y + 78
         by = draw_bar_pair(draw, 106, by, W - 212, "Poupança Bruta (% PIB · 2025)", 42.64, 14.60, 75.0, "{:.1f}%", anim_chart)
-        by = draw_bar_pair(draw, 106, by + 10, W - 212, "Consumo das Famílias (% PIB · 2025)", 40.03, 63.44, 75.0, "{:.1f}%", anim_chart)
-        by = draw_bar_pair(draw, 106, by + 10, W - 212, "Crédito Privado (% PIB · 2024 · 2,6x maior!)", 194.3, 75.6, 220.0, "{:.1f}%", anim_chart)
+        by = draw_bar_pair(draw, 106, by + 6, W - 212, "Consumo das Famílias (% PIB · 2025)", 40.03, 63.44, 75.0, "{:.1f}%", anim_chart)
+        by = draw_bar_pair(draw, 106, by + 6, W - 212, "Crédito Privado (% PIB · 2024 · 2,6x maior!)", 194.3, 75.6, 220.0, "{:.1f}%", anim_chart)
 
-        draw.rounded_rectangle((106, by + 18, W - 106, card_y + 690), radius=18, fill=(255, 251, 235), outline=AMBER_BADGE, width=2)
-        draw.text((132, by + 34), "CORRELAÇÃO POUPANÇA × CONSUMO: r = -0,95!", font=fnt("bold", 24), fill=AMBER_BADGE)
-        draw.text((132, by + 68), "Alta poupança chinesa hoje gera subconsumo, deflação e", font=fnt("reg", 23), fill=INK)
-        draw.text((132, by + 98), "obriga Pequim a emitir dívida para estimular a economia.", font=fnt("reg", 23), fill=INK)
+        box_top = by + 12
+        box_bot = max(box_top + 128, card_bot - 24)
+        draw.rounded_rectangle((106, box_top, W - 106, box_bot), radius=18, fill=(255, 251, 235), outline=AMBER_BADGE, width=2)
+        draw.text((132, box_top + 16), "CORRELAÇÃO POUPANÇA × CONSUMO: r = -0,95!", font=fnt("bold", 24), fill=AMBER_BADGE)
+        draw.text((132, box_top + 52), "Alta poupança chinesa hoje gera subconsumo, deflação e", font=fnt("reg", 23), fill=INK)
+        draw.text((132, box_top + 84), "obriga Pequim a emitir dívida para estimular a economia.", font=fnt("reg", 23), fill=INK)
 
     elif tipo == "reservas_rating":
-        card_y = cy + 8
-        draw.rounded_rectangle((70, card_y, W - 70, card_y + 720), radius=28, fill=WHITE, outline=BORDER, width=2)
-        draw.text((106, card_y + 32), "RESERVAS NORMALIZADAS & RATING SOBERANO (2025–26)", font=fnt("bold", 24), fill=BLUE_BADGE)
-        by = card_y + 88
+        card_y = min(cy + 4, 690)
+        card_bot = min(1495, card_y + 735)
+        draw.rounded_rectangle((70, card_y, W - 70, card_bot), radius=28, fill=WHITE, outline=BORDER, width=2)
+        draw.text((106, card_y + 28), "RESERVAS NORMALIZADAS & RATING SOBERANO (2025–26)", font=fnt("bold", 24), fill=BLUE_BADGE)
+        by = card_y + 78
         by = draw_bar_pair(draw, 106, by, W - 212, "Reservas em % do PIB (diferença real: só 2,6 p.p.!)", 19.49, 16.86, 28.0, "{:.1f}% PIB", anim_chart)
-        by = draw_bar_pair(draw, 106, by + 10, W - 212, "Indústria de Transformação (% PIB · vantagem real)", 24.73, 11.77, 28.0, "{:.1f}% PIB", anim_chart)
+        by = draw_bar_pair(draw, 106, by + 8, W - 212, "Indústria de Transformação (% PIB · vantagem real)", 24.73, 11.77, 28.0, "{:.1f}% PIB", anim_chart)
 
-        # Bloco Rating com ironia
-        ry = by + 20
-        draw.rounded_rectangle((106, ry, W - 106, card_y + 692), radius=20, fill=(239, 246, 255), outline=BLUE_BADGE, width=2)
-        draw.text((132, ry + 26), "RATING: China A / A+ / A1  vs.  Brasil BB / Ba1", font=fnt("bold", 26), fill=BLUE_BADGE)
-        draw.text((132, ry + 68), "A IRONIA FATAL (Abril/2025):", font=fnt("bold", 23), fill=RED_BADGE)
-        draw.text((132, ry + 102), "A Fitch rebaixou a China de A+ para A justamente", font=fnt("reg", 24), fill=INK)
-        draw.text((132, ry + 134), "pelos déficits (~8,5% PIB) e emissão acelerada de dívida!", font=fnt("reg", 24), fill=INK)
-        draw.text((132, ry + 174), "Mas ela retém nota A por juro baixo e superávit (+3,8%).", font=fnt("bold", 23), fill=TEAL)
+        ry = by + 16
+        rbot = max(ry + 225, card_bot - 24)
+        draw.rounded_rectangle((106, ry, W - 106, rbot), radius=20, fill=(239, 246, 255), outline=BLUE_BADGE, width=2)
+        draw.text((132, ry + 22), "RATING: China A / A+ / A1  vs.  Brasil BB / Ba1", font=fnt("bold", 26), fill=BLUE_BADGE)
+        draw.text((132, ry + 64), "A IRONIA FATAL (Abril/2025):", font=fnt("bold", 23), fill=RED_BADGE)
+        draw.text((132, ry + 98), "A Fitch rebaixou a China de A+ para A justamente", font=fnt("reg", 24), fill=INK)
+        draw.text((132, ry + 130), "pelos déficits (~8,5% PIB) e emissão acelerada de dívida!", font=fnt("reg", 24), fill=INK)
+        draw.text((132, ry + 170), "Mas ela retém nota A por juro baixo e superávit (+3,8%).", font=fnt("bold", 23), fill=TEAL)
 
     elif tipo == "cta":
         card_y = cy + 16
@@ -359,6 +368,7 @@ def render_frame(bg_dark: Image.Image, bg_light: Image.Image, cena: dict[str, An
 
 def main() -> None:
     ffmpeg_exe = find_ffmpeg()
+    print(f"[1/4] FFmpeg: {ffmpeg_exe}", flush=True)
     cenas = json.loads(MANIFEST.read_text(encoding="utf-8"))
 
     bg_dark = make_gradient(EMERALD_DEEP, EMERALD)
@@ -366,29 +376,29 @@ def main() -> None:
 
     with tempfile.TemporaryDirectory(prefix="art04_vid_") as tmp:
         tmp_p = Path(tmp)
-        padded_audios: list[Path] = []
-        durations: list[float] = []
+        inputs_cmd: list[str] = []
+        for c in cenas:
+            inputs_cmd += ["-i", str(Path(c["audio_file"]))]
 
-        for idx, c in enumerate(cenas):
-            src = Path(c["audio_file"])
-            dst = tmp_p / f"aud_{idx:02d}.mp3"
-            pad = 0.45 if idx < len(cenas) - 1 else 0.90
-            subprocess.run(
-                [ffmpeg_exe, "-y", "-i", str(src), "-af", f"apad=pad_dur={pad:.2f}",
-                 "-c:a", "libmp3lame", "-b:a", "96k", str(dst)],
-                check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
-            )
-            dur = medir_duracao(ffmpeg_exe, dst)
-            padded_audios.append(dst)
-            durations.append(dur)
+        # 1 única chamada FFmpeg para medir durações dos 6 MP3s
+        probe = subprocess.run([ffmpeg_exe, *inputs_cmd], capture_output=True, text=True)
+        raw_durs = [
+            int(m.group(1)) * 3600 + int(m.group(2)) * 60 + float(m.group(3))
+            for m in re.finditer(r"Duration:\s*(\d+):(\d+):(\d+\.\d+)", probe.stderr)
+        ]
+        if len(raw_durs) != len(cenas):
+            raw_durs = [max(5.0, len(c["narracao"].split()) / 2.7) for c in cenas]
+        pads = [0.45 if i < len(cenas) - 1 else 0.90 for i in range(len(cenas))]
+        durations = [d + p for d, p in zip(raw_durs, pads)]
+        print(f"[2/4] Duracoes medidas ({sum(durations):.1f}s total): {[round(d,1) for d in durations]}", flush=True)
 
-        # Concatena áudio
-        list_txt = tmp_p / "concat.txt"
-        list_txt.write_text("\n".join(f"file '{p.as_posix()}'" for p in padded_audios), encoding="utf-8")
+        # 1 única chamada FFmpeg para aplicar padding + concatenar em AAC
+        fc_parts = [f"[{i}:a]apad=pad_dur={pads[i]:.2f}[a{i}]" for i in range(len(cenas))]
+        fc_concat = "".join(f"[a{i}]" for i in range(len(cenas))) + f"concat=n={len(cenas)}:v=0:a=1[outa]"
         full_audio = tmp_p / "full_audio.m4a"
         subprocess.run(
-            [ffmpeg_exe, "-y", "-f", "concat", "-safe", "0", "-i", str(list_txt),
-             "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-ac", "2", str(full_audio)],
+            [ffmpeg_exe, "-y", *inputs_cmd, "-filter_complex", ";".join(fc_parts) + ";" + fc_concat,
+             "-map", "[outa]", "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-ac", "2", str(full_audio)],
             check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
         )
 
@@ -413,9 +423,14 @@ def main() -> None:
             t_acc += dur
         OUT_SRT.write_text("\n".join(srt_lines), encoding="utf-8")
 
+        # Pre-flight: testa 1 frame estável de cada uma das 6 cenas antes de abrir o FFmpeg
+        for idx_chk, c_chk in enumerate(cenas):
+            _ = render_frame(bg_dark, bg_light, c_chk, 0.95, (idx_chk + 0.5) / len(cenas), "Teste de legenda")
+
         # Salva capa (poster) nítida
         poster = render_frame(bg_dark, bg_light, cenas[0], 0.90, 0.08, "")
         poster.save(OUT_POSTER, format="JPEG", quality=92, optimize=True)
+        print(f"[3/4] Pre-flight 6/6 OK, Poster e SRT salvos. Iniciando streaming RGB24 ({int(round(total_dur*FPS))} frames)...", flush=True)
 
         # Stream RGB24 direto pro FFmpeg
         cmd = [
@@ -431,30 +446,52 @@ def main() -> None:
         proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
         assert proc.stdin is not None
 
-        elapsed = 0.0
-        for c, dur, sched in zip(cenas, durations, scene_sub_sched):
-            n_frames = max(1, int(round(dur * FPS)))
-            for f_i in range(n_frames):
-                t_sec = f_i / FPS
-                local_t = t_sec / max(0.01, dur)
-                g_prog = (elapsed + t_sec) / max(0.01, total_dur)
-                sub = ""
-                for s0, s1, ch in sched:
-                    if s0 <= t_sec <= s1 + 0.15:
-                        sub = ch
-                        break
-                frame = render_frame(bg_dark, bg_light, c, local_t, g_prog, sub)
-                proc.stdin.write(frame.tobytes())
-            elapsed += dur
-
-        proc.stdin.close()
-        stderr = proc.stderr.read().decode("utf-8", "ignore") if proc.stderr else ""
-        rc = proc.wait()
+        try:
+            elapsed = 0.0
+            for s_i, (c, dur, sched) in enumerate(zip(cenas, durations, scene_sub_sched)):
+                n_frames = max(1, int(round(dur * FPS)))
+                static_base = None
+                last_sub_key = None
+                cached_bytes = None
+                for f_i in range(n_frames):
+                    t_sec = f_i / FPS
+                    local_t = t_sec / max(0.01, dur)
+                    g_prog = (elapsed + t_sec) / max(0.01, total_dur)
+                    sub = ""
+                    for s0, s1, ch in sched:
+                        if s0 <= t_sec <= s1 + 0.15:
+                            sub = ch
+                            break
+                    # Anima apenas nos primeiros 65% da cena; depois reusa frame base + legenda + barra topo (3x mais rápido!)
+                    if local_t < 0.65:
+                        frame = render_frame(bg_dark, bg_light, c, local_t, g_prog, sub)
+                        proc.stdin.write(frame.tobytes())
+                    else:
+                        prog_bucket = int(g_prog * 200)
+                        sub_key = (sub, prog_bucket)
+                        if sub_key != last_sub_key or cached_bytes is None:
+                            if static_base is None:
+                                static_base = render_frame(bg_dark, bg_light, c, 1.0, g_prog, "")
+                            frame = static_base.copy()
+                            d = ImageDraw.Draw(frame)
+                            dark = c["tipo"] in ("gancho", "juros", "cta")
+                            d.rectangle((0, 0, int(W * g_prog), 12), fill=GOLD_BRIGHT if dark else TEAL)
+                            draw_subtitles_and_footer(d, sub, dark)
+                            cached_bytes = frame.tobytes()
+                            last_sub_key = sub_key
+                        proc.stdin.write(cached_bytes)
+                elapsed += dur
+                print(f"   Cena {s_i+1}/{len(cenas)} renderizada ({n_frames} frames)", flush=True)
+        finally:
+            if proc.stdin and not proc.stdin.closed:
+                proc.stdin.close()
+            stderr = proc.stderr.read().decode("utf-8", "ignore") if proc.stderr else ""
+            rc = proc.wait()
         if rc != 0:
             raise RuntimeError(f"FFmpeg falhou (rc={rc}): {stderr[-500:]}")
 
-    print(f"OK! Video gerado: {OUT_MP4} ({OUT_MP4.stat().st_size / (1024*1024):.2f} MB, {total_dur:.1f}s)")
-    print(f"OK! Capa: {OUT_POSTER} | Legendas SRT: {OUT_SRT}")
+    print(f"[4/4] OK! Video gerado: {OUT_MP4} ({OUT_MP4.stat().st_size / (1024*1024):.2f} MB, {total_dur:.1f}s)", flush=True)
+    print(f"OK! Capa: {OUT_POSTER} | Legendas SRT: {OUT_SRT}", flush=True)
 
 
 if __name__ == "__main__":

@@ -124,6 +124,7 @@ export function auditarPortalUxUi() {
   const paginasCore = ['index.html', 'artigos/index.html', 'boletins/index.html', 'quem-somos/index.html', 'sobre/index.html'];
   for (const ssgSample of [
     'diretorio/index.html',
+    'artigos/china-poupanca-divida/index.html',
     'economia/estudos/equipe-economica-trabuco-2027-2036/index.html',
     'emendas/uf/sp/index.html',
     'congresso/votacoes/msc-112-2026/index.html',
