@@ -138,6 +138,8 @@ export function auditarPortalUxUi() {
     'congresso/index.html',
     'congresso/votacoes/index.html',
     'congresso/comissoes/index.html',
+    'congresso/comissoes/camara-ccti/index.html',
+    'congresso/comissoes/senado-cct/index.html',
     'congresso/votacoes/msc-112-2026/index.html',
     'meio_ambiente/escala-real/index.html',
     'meio_ambiente/mitos/agua-banho/index.html',

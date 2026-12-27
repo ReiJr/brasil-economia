@@ -572,7 +572,7 @@
           <div class="mesa-nome">${esc(m.nome)}</div>
           <p class="mesa-papel">${esc(m.papel_cidadao)}</p>
           <div class="badge-row" style="margin-top:7px">
-            <a class="btn btn-sm btn-secondary" href="${subRoot}parlamentares/index.html?q=${encodeURIComponent(m.nome)}">Votos &amp; Emendas →</a>
+            <a class="btn btn-sm btn-secondary" href="${subRoot}parlamentares/index.html?q=${encodeURIComponent(m.nome)}">Ver atuação no Congresso →</a>
             ${m.url_perfil ? `<a class="btn btn-sm" href="${esc(m.url_perfil)}" target="_blank" rel="noopener noreferrer">Perfil oficial ↗</a>` : ''}
           </div>
         </div>
@@ -730,11 +730,19 @@
             `
             : '';
 
+        const slugCom = `${c.casa}-${String(c.sigla || '')
+          .normalize('NFD')
+          .replace(/[\u0300-\u036f]/g, '')
+          .toLowerCase()
+          .replace(/[^a-z0-9]+/g, '-')
+          .replace(/^-+|-+$/g, '')}`;
+        const urlPaginaCom = `${subRoot}comissoes/${slugCom}/index.html`;
+
         return `
           <article class="card">
             <div class="card-head">
               <div>
-                <h4 class="card-title">${esc(c.sigla)} — ${esc(c.nome)}</h4>
+                <h4 class="card-title"><a href="${esc(urlPaginaCom)}" style="color:inherit;text-decoration:none">${esc(c.sigla)} — ${esc(c.nome)}</a></h4>
                 <div class="card-meta-line">
                   <span><strong>${fmtNum(c.sessoes_2026)}</strong> reuniões/audiências em 2026</span>
                   <span>·</span>
@@ -763,7 +771,7 @@
             ${membrosHtml}
 
             <div class="badge-row" style="margin-top:10px">
-              ${c.presidente_nome ? `<a class="btn btn-sm btn-secondary" href="${subRoot}parlamentares/index.html?q=${encodeURIComponent(c.presidente_nome)}">Votos &amp; Emendas da Presidência →</a>` : ''}
+              <a class="btn btn-sm btn-primary" href="${esc(urlPaginaCom)}">Abrir página da comissão (PLs &amp; Reuniões) →</a>
               ${c.url_oficial ? `<a class="btn btn-sm" href="${esc(c.url_oficial)}" target="_blank" rel="noopener noreferrer">Página oficial da comissão ↗</a>` : ''}
             </div>
             <div class="audit-meta audit-only">

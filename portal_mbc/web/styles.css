@@ -2379,3 +2379,121 @@ summary:focus-visible {
     grid-template-columns: 1fr;
   }
 }
+
+/* ==========================================================================
+   PÁGINAS DEDICADAS DE COMISSÕES PERMANENTES (REUNIÕES & PLs EM PAUTA)
+   ========================================================================== */
+.com-reuniao-card {
+  border-top: 3px solid var(--emerald);
+  margin-bottom: 16px;
+}
+
+.com-reuniao-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 14px;
+}
+
+.com-pl-list {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.com-pl-item {
+  background: var(--surface-warm);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--emerald);
+  border-radius: 10px;
+  padding: 13px 15px;
+}
+
+.com-pl-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 6px;
+}
+
+.com-pl-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.com-pl-ordem {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  height: 24px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--emerald);
+  color: #ffffff;
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+
+.com-pill-term {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  background: #fde8e6;
+  color: #8f1c14;
+  border: 1px solid #f5b9b3;
+}
+
+.com-pl-ementa,
+.com-pl-exp,
+.com-pl-res {
+  margin: 5px 0 0;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+
+.com-pl-exp {
+  background: #eef6f2;
+  border-radius: 8px;
+  padding: 7px 10px;
+  color: var(--emerald-dark);
+}
+
+.com-pl-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-top: 7px;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.com-pl-res.is-result {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.com-req-details {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--border-strong);
+  font-size: 0.85rem;
+}
+
+.com-req-details summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--emerald-dark);
+}

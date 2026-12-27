@@ -1915,6 +1915,248 @@ function gerarArtigoEspecialChinaBrasil({ distDir, dataIso }) {
   ];
 }
 
+function gerarPaginasComissoes({ distDir, cong, dataIso }) {
+  const comissoes = cong?.data?.comissoes || [];
+  if (!comissoes.length) return [];
+
+  const pautasPath = path.resolve(distDir, '..', '..', 'legislativo', 'dados', 'coletas', 'comissoes_pautas_2026.json');
+  let pautasPorCom = {};
+  if (fs.existsSync(pautasPath)) {
+    try {
+      pautasPorCom = JSON.parse(fs.readFileSync(pautasPath, 'utf8')).por_comissao || {};
+    } catch {
+      pautasPorCom = {};
+    }
+  }
+
+  const geradas = [];
+  for (const c of comissoes) {
+    const comSlug = `${c.casa}-${slugify(c.sigla)}`;
+    const rel = `congresso/comissoes/${comSlug}/index.html`;
+    const casaNome = c.casa === 'senado' ? 'Senado Federal' : 'Câmara dos Deputados';
+    const pautaCom = pautasPorCom[c.comissao_id] || { reunioes: [], total_materias_principais: 0, total_itens_pauta: 0 };
+    const reunioes = pautaCom.reunioes || [];
+
+    const presTxt = c.presidente_nome
+      ? `${c.presidente_nome} (${c.presidente_partido || 'S/P'}${c.presidente_uf ? `-${c.presidente_uf}` : ''})`
+      : 'Não informado na API atual';
+    const viceTxt = c.vice_presidente_nome
+      ? `${c.vice_presidente_nome} (${c.vice_presidente_partido || 'S/P'}${c.vice_presidente_uf ? `-${c.vice_presidente_uf}` : ''})`
+      : '—';
+
+    const mems = c.membros || [];
+    const seenTit = new Set();
+    const titulares = mems.filter((m) => {
+      if (String(m.cargo || '').toLowerCase().includes('suplente')) return false;
+      const k = String(m.nome || '').toLowerCase();
+      if (seenTit.has(k)) return false;
+      seenTit.add(k);
+      return true;
+    });
+    const seenSup = new Set();
+    const suplentes = mems.filter((m) => {
+      if (!String(m.cargo || '').toLowerCase().includes('suplente')) return false;
+      const k = String(m.nome || '').toLowerCase();
+      if (seenSup.has(k)) return false;
+      seenSup.add(k);
+      return true;
+    });
+
+    const reunioesHtml = reunioes.length
+      ? reunioes
+          .map((reu) => {
+            const principais = (reu.itens || []).filter((i) => i.eh_materia_principal);
+            const acessorios = (reu.itens || []).filter((i) => !i.eh_materia_principal);
+
+            const renderItemPl = (it) => `
+              <article class="com-pl-item">
+                <div class="com-pl-head">
+                  <div class="com-pl-title-row">
+                    ${it.ordem ? `<span class="com-pl-ordem">${escHtml(it.ordem)}</span>` : ''}
+                    <strong>${escHtml(it.identificacao)}</strong>
+                    ${it.terminativo ? '<span class="com-pill-term">Apreciação terminativa / conclusiva</span>' : ''}
+                    ${it.regime && !it.terminativo ? `<span class="ssg-pill">${escHtml(it.regime)}</span>` : ''}
+                  </div>
+                  ${it.url_proposicao ? `<a class="btn btn-sm btn-secondary" href="${escHtml(it.url_proposicao)}" target="_blank" rel="noopener noreferrer">Ver ficha oficial ↗</a>` : ''}
+                </div>
+                ${it.ementa ? `<p class="com-pl-ementa"><strong>Ementa:</strong> ${escHtml(it.ementa)}</p>` : ''}
+                ${it.explicacao_cidada ? `<p class="com-pl-exp"><strong>Em linguagem simples:</strong> ${escHtml(it.explicacao_cidada)}</p>` : ''}
+                <div class="com-pl-meta">
+                  ${it.relator ? `<span><strong>Relator(a):</strong> ${escHtml(it.relator)}</span>` : ''}
+                  ${it.autoria ? `<span><strong>Autoria:</strong> ${escHtml(it.autoria)}</span>` : ''}
+                </div>
+                ${it.relatorio ? `<p class="com-pl-res"><strong>Relatório:</strong> ${escHtml(it.relatorio)}</p>` : ''}
+                ${it.resultado ? `<p class="com-pl-res is-result"><strong>Resultado:</strong> ${escHtml(it.resultado)}</p>` : ''}
+              </article>`;
+
+            const principaisHtml = principais.length
+              ? `<div class="com-pl-list">${principais.map(renderItemPl).join('')}</div>`
+              : '<p class="card-sub">Esta reunião tratou apenas de requerimentos administrativos ou audiências (veja abaixo).</p>';
+
+            const acessoriosHtml = acessorios.length
+              ? `<details class="com-req-details">
+                  <summary>Ver ${acessorios.length} requerimento(s) / item(ns) administrativo(s) desta reunião</summary>
+                  <div class="com-pl-list" style="margin-top:10px">${acessorios.map(renderItemPl).join('')}</div>
+                </details>`
+              : '';
+
+            return `
+              <section class="ssg-card com-reuniao-card">
+                <div class="com-reuniao-head">
+                  <div>
+                    <span class="ssg-pill is-emerald">${escHtml(reu.data_dia)}</span>
+                    <h3 style="margin:6px 0 2px;font-family:var(--font-serif);font-size:1.15rem">${escHtml(reu.titulo)}</h3>
+                    <p style="margin:0;font-size:0.84rem;color:var(--muted)">${principais.length} projeto(s) de lei / matéria(s) · ${acessorios.length} requerimento(s)</p>
+                  </div>
+                  <a class="btn btn-sm" href="${escHtml(reu.url_reuniao)}" target="_blank" rel="noopener noreferrer">Abrir reunião oficial ↗</a>
+                </div>
+                ${principaisHtml}
+                ${acessoriosHtml}
+              </section>`;
+          })
+          .join('')
+      : `<section class="ssg-card">
+          <p style="margin:0;color:var(--ink-soft)">A API oficial não publicou pauta detalhada de reuniões recentes para esta comissão em 2026. Consulte as deliberações registradas abaixo ou a <a href="${escHtml(c.url_oficial)}" target="_blank" rel="noopener noreferrer">página oficial da comissão ↗</a>.</p>
+        </section>`;
+
+    const ativs2026 = (c.atividades_2026 || []).filter((a) => a.tipo === 'votacao');
+    const votacoesHtml = ativs2026.length
+      ? `<section class="ssg-card">
+          <details ${reunioes.length === 0 ? 'open' : ''}>
+            <summary style="cursor:pointer;font-weight:700;font-size:1rem;color:var(--emerald-dark)">Últimas votações registradas em 2026 (${ativs2026.length} listadas de ${fmtNum(c.votacoes_2026)} no ano)</summary>
+            <div class="com-pl-list" style="margin-top:12px">
+              ${ativs2026
+                .map((a) => {
+                  const u = String(a.url_oficial || '');
+                  const lbl = u.includes('fichadetramitacao')
+                    ? 'Abrir ficha da proposição (Câmara) ↗'
+                    : u.includes('reuniao?reuniao=') || u.includes('evento-legislativo')
+                      ? 'Abrir registro da reunião ↗'
+                      : 'Abrir registro oficial ↗';
+                  return `
+                    <div class="com-pl-item">
+                      <div class="com-pl-head">
+                        <strong>${escHtml(a.data_dia)} · ${escHtml(a.proposicao_ident || a.titulo)}</strong>
+                        <span class="ssg-pill">${escHtml(a.resultado || 'Registrada')}</span>
+                      </div>
+                      <p class="com-pl-ementa">${escHtml(a.descricao)}</p>
+                      ${u ? `<div style="margin-top:6px"><a href="${escHtml(u)}" target="_blank" rel="noopener noreferrer">${lbl}</a></div>` : ''}
+                    </div>`;
+                })
+                .join('')}
+            </div>
+          </details>
+        </section>`
+      : '';
+
+    const membrosChipsHtml = titulares
+      .slice(0, 60)
+      .map((m) => {
+        const inner = `${escHtml(m.nome)} <small>(${escHtml(m.partido || 'S/P')}${m.uf ? `-${escHtml(m.uf)}` : ''}${m.eh_lideranca ? ` · ${escHtml(m.cargo)}` : ''})</small>`;
+        return m.url_perfil
+          ? `<a class="ssg-pill${m.eh_lideranca ? ' is-gold' : ''}" href="${escHtml(m.url_perfil)}" target="_blank" rel="noopener noreferrer">${inner}</a>`
+          : `<span class="ssg-pill${m.eh_lideranca ? ' is-gold' : ''}">${inner}</span>`;
+      })
+      .join(' ');
+
+    const bodyHtml = `
+      <section class="ssg-card">
+        <h2>Presidência &amp; Papel da Comissão</h2>
+        <div class="ssg-grid-2" style="margin-top:10px">
+          <div>
+            <p style="margin:0 0 6px"><strong>Presidência atual:</strong> ${escHtml(presTxt)}</p>
+            <p style="margin:0"><strong>Vice-Presidência:</strong> ${escHtml(viceTxt)}</p>
+          </div>
+          <div>
+            <p style="margin:0 0 6px"><strong>Para que serve:</strong> ${escHtml(c.para_que_serve)}</p>
+            <p style="margin:0;color:var(--muted)"><strong>Por que importa:</strong> ${escHtml(c.por_que_importa)}</p>
+          </div>
+        </div>
+        ${
+          mems.length
+            ? `<details style="margin-top:14px;border-top:1px solid var(--border);padding-top:10px">
+                <summary style="cursor:pointer;font-weight:700;color:var(--emerald-dark)">Ver membros atuais (${titulares.length} titular(es) · ${suplentes.length} suplente(s))</summary>
+                <div class="ssg-pill-row" style="margin-top:10px">${membrosChipsHtml}</div>
+                ${
+                  suplentes.length
+                    ? `<p style="margin:10px 0 0;font-size:0.84rem;color:var(--muted)"><strong>Suplentes (${suplentes.length}):</strong> ${suplentes
+                        .slice(0, 40)
+                        .map((m) => `${escHtml(m.nome)} (${escHtml(m.partido || 'S/P')}${m.uf ? `-${escHtml(m.uf)}` : ''})`)
+                        .join(', ')}${suplentes.length > 40 ? '…' : ''}</p>`
+                    : ''
+                }
+              </details>`
+            : ''
+        }
+      </section>
+
+      <h2 style="font-family:var(--font-serif);font-size:1.38rem;margin:22px 0 12px;color:var(--ink)">Reuniões Recentes de 2026 &amp; Projetos de Lei (PLs) em Pauta</h2>
+      ${reunioesHtml}
+
+      ${votacoesHtml}
+
+      <section class="ssg-card">
+        <h2>Comissões também propõem Emendas ao Orçamento?</h2>
+        <p style="margin:0 0 12px;color:var(--ink-soft)">
+          Sim — além de debater e aprovar Projetos de Lei, as comissões permanentes apresentam <strong>Emendas de Comissão (RP8)</strong>, que são indicações coletivas de recursos federais para áreas temáticas (diferentes das emendas individuais de cada parlamentar).
+        </p>
+        <div class="ssg-pill-row">
+          <a class="btn btn-secondary" href="../../../emendas/index.html?tipo=comissao">Consultar Emendas de Comissão (RP8) no Radar →</a>
+          <a class="btn" href="../index.html">← Voltar para todas as 46 Comissões</a>
+        </div>
+      </section>
+    `;
+
+    const html = renderLayoutSsg({
+      titulo: `${c.sigla} — ${c.nome} (${casaNome})`,
+      descricao: `Presidência atual (${presTxt}), membros, reuniões de 2026 e Projetos de Lei (PLs) debatidos e votados na ${c.sigla} (${casaNome}).`,
+      urlRel: rel,
+      depth: 3,
+      moduloId: 'congresso',
+      eyebrow: `Pilar 3 · ${casaNome} · ${c.tema_macro || 'Comissão Permanente'}`,
+      h1: `${c.sigla} — ${c.nome}`,
+      lead: `${c.para_que_serve} ${c.por_que_importa}`,
+      breadcrumbs: [
+        { name: 'Congresso', href: 'congresso/index.html', url: 'congresso/index.html' },
+        { name: 'Comissões & Lideranças', href: 'congresso/comissoes/index.html', url: 'congresso/comissoes/' },
+      ],
+      kpis: [
+        { valor: fmtNum(c.sessoes_2026), rotulo: 'Reuniões em 2026', sub: 'Deliberativas e audiências' },
+        { valor: fmtNum(c.votacoes_2026), rotulo: 'Votações em 2026', sub: 'Deliberações oficiais' },
+        { valor: fmtNum(pautaCom.total_materias_principais || 0), rotulo: 'PLs / Matérias nas pautas', sub: `${reunioes.length} reunião(ões) detalhada(s)` },
+        { valor: fmtNum(c.total_membros), rotulo: 'Membros atuais', sub: `${titulares.length} titulares · ${suplentes.length} suplentes` },
+      ],
+      ctaPrimary: { href: '../index.html', label: '← Todas as 46 Comissões' },
+      ctaSecondary: c.url_oficial ? { href: c.url_oficial, label: 'Página oficial da comissão ↗' } : null,
+      bodyHtml,
+      jsonLdNodes: [
+        {
+          '@type': 'WebPage',
+          name: `${c.sigla} — ${c.nome} (${casaNome})`,
+          description: c.para_que_serve,
+          url: `${SITE_BASE}/congresso/comissoes/${comSlug}/`,
+          inLanguage: 'pt-BR',
+          isAccessibleForFree: true,
+        },
+      ],
+      dataIso,
+    });
+
+    gravarHtml(distDir, rel, html);
+    geradas.push({
+      pilar: 'congresso',
+      categoria: 'Comissões Permanentes (Câmara & Senado)',
+      titulo: `${c.sigla} — ${c.nome} (${c.casa === 'senado' ? 'Senado' : 'Câmara'})`,
+      subtitulo: `${fmtNum(c.sessoes_2026)} reuniões · ${fmtNum(c.votacoes_2026)} votações · ${pautaCom.total_materias_principais || 0} PLs nas pautas recentes`,
+      urlRel: `congresso/comissoes/${comSlug}/`,
+      urlAbs: `${SITE_BASE}/congresso/comissoes/${comSlug}/`,
+      priority: '0.84',
+      changefreq: 'weekly',
+    });
+  }
+  return geradas;
+}
+
 export function gerarTodasPaginasSsg({ distDir, sim, radar, cong, meioAmb, plPart, contrato, municipiosTodos, parlamentaresTodos, geradoEm }) {
   const dataIso = (geradoEm || new Date().toISOString()).slice(0, 10);
 
@@ -1922,10 +2164,11 @@ export function gerarTodasPaginasSsg({ distDir, sim, radar, cong, meioAmb, plPar
   const pagArtEspecial = gerarArtigoEspecialChinaBrasil({ distDir, dataIso });
   const { geradas: pagEme } = gerarPaginasEmendas({ distDir, contrato, radar, municipiosTodos, parlamentaresTodos, dataIso });
   const { geradas: pagCong, propSlugMap } = gerarPaginasCongresso({ distDir, cong, meioAmb, dataIso });
+  const pagComissoes = gerarPaginasComissoes({ distDir, cong, dataIso });
   const { geradas: pagAmb, mitoSlugMap } = gerarPaginasMeioAmbiente({ distDir, meioAmb, propSlugMap, dataIso });
   const pagPl = gerarPaginasPlParticipativa({ distDir, plPart, dataIso });
 
-  const todasPaginas = [...pagEco, ...pagArtEspecial, ...pagAmb, ...pagPl, ...pagCong, ...pagEme];
+  const todasPaginas = [...pagEco, ...pagArtEspecial, ...pagAmb, ...pagPl, ...pagCong, ...pagComissoes, ...pagEme];
   gerarPaginaDiretorio({
     distDir,
     todasPaginas,
@@ -1954,7 +2197,7 @@ export function gerarTodasPaginasSsg({ distDir, sim, radar, cong, meioAmb, plPar
     porPilar: {
       economia: pagEco.length,
       emendas: pagEme.length,
-      congresso: pagCong.length,
+      congresso: pagCong.length + pagComissoes.length,
       meio_ambiente: pagAmb.length,
       pl_participativa: pagPl.length,
       diretorio: 1,
