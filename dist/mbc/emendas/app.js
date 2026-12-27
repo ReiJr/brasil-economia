@@ -914,6 +914,85 @@
     });
   }
 
+  function analisarEscopoEConta(rep) {
+    const titular = String(rep?.titular_conta || '').trim();
+    const titularUp = titular.toUpperCase();
+    const fonte = String(rep?.fonte_sistema || '');
+    const ehCgu = fonte === 'CGU_TRANSPARENCIA';
+    const ehMultiplo = titularUp.startsWith('MÚLTIPLO') || titularUp.startsWith('MULTIPLO');
+    const ehNacional = titularUp.startsWith('NACIONAL');
+    const ehEstadual = /\(UF\)/i.test(titular);
+
+    let badgeEscopo = '';
+    let avisoEscopo = '';
+    if (ehCgu && ehMultiplo) {
+      badgeEscopo = '<span class="badge badge-info" title="A CGU consolidou vários municípios/beneficiários nesta emenda sob Localidade: MÚLTIPLO; a capital aparece apenas como referência estadual.">Vários municípios (MÚLTIPLO)</span>';
+      avisoEscopo = 'Localidade consolidada como MÚLTIPLO na CGU (emenda dividida entre vários municípios/beneficiários; a capital aparece apenas como referência estadual).';
+    } else if (ehCgu && ehNacional) {
+      badgeEscopo = '<span class="badge badge-info" title="Recurso classificado como Nacional na API da CGU.">Execução Nacional</span>';
+      avisoEscopo = 'Recurso classificado como Nacional na CGU (execução federal ou multirregional; a capital aparece apenas como referência estadual).';
+    } else if (ehCgu && ehEstadual) {
+      badgeEscopo = '<span class="badge badge-info" title="Recurso de abrangência estadual (UF) na API da CGU.">Abrangência Estadual (UF)</span>';
+      avisoEscopo = 'Recurso de abrangência estadual (UF) na CGU; a capital aparece apenas como referência do estado.';
+    }
+
+    if (ehCgu) {
+      if (ehMultiplo) {
+        return {
+          badgeEscopo,
+          avisoEscopo,
+          contaCls: 'badge-info',
+          contaLabel: 'Múltiplas contas (CGU)',
+          contaDesc: 'Emenda dividida entre vários municípios/beneficiários (Localidade: MÚLTIPLO). A API da CGU não publica agência/conta — cada município contemplado possui sua própria conta exclusiva no Transferegov / Painel TCU.',
+          chkCls: 'chk-pending',
+          chkText: '— Múltiplas contas (não exibidas pela API CGU)',
+        };
+      }
+      if (ehNacional) {
+        return {
+          badgeEscopo,
+          avisoEscopo,
+          contaCls: 'badge-info',
+          contaLabel: 'Não informada (API CGU)',
+          contaDesc: 'Execução federal/nacional (Localidade: Nacional). A API /emendas da CGU não retorna número de agência/conta bancária — consulte os documentos SIAFI vinculados.',
+          chkCls: 'chk-pending',
+          chkText: '— Conta não exibida pela API CGU',
+        };
+      }
+      return {
+        badgeEscopo,
+        avisoEscopo,
+        contaCls: 'badge-info',
+        contaLabel: 'Não informada (API CGU)',
+        contaDesc: `${titular}. A API /emendas da CGU não publica número de agência/conta bancária — esse dado só consta nos planos individuais do Transferegov ou extratos do Painel TCU.`,
+        chkCls: 'chk-pending',
+        chkText: '— Conta não exibida pela API CGU',
+      };
+    }
+
+    if (rep?.conta_bancaria_exclusiva) {
+      return {
+        badgeEscopo,
+        avisoEscopo,
+        contaCls: 'badge-ok',
+        contaLabel: fonte === 'TRANSFEREGOV' ? 'Conta verificada' : 'Vinculada',
+        contaDesc: titular || 'Conta bancária específica registrada na fonte oficial.',
+        chkCls: 'chk-ok',
+        chkText: '✓ Conta Exclusiva',
+      };
+    }
+
+    return {
+      badgeEscopo,
+      avisoEscopo,
+      contaCls: 'badge-crit',
+      contaLabel: 'Ausente / não aberta',
+      contaDesc: `${titular || 'Beneficiário'} — ainda sem agência e conta exclusiva registradas no Transferegov.`,
+      chkCls: 'chk-crit',
+      chkText: '✗ Conta Exclusiva',
+    };
+  }
+
   function obterRepassesFiltrados() {
     const uf = elFiltroUf.value;
     const tipoMod = elFiltroTipoEmenda?.value || '';
@@ -1343,6 +1422,7 @@
           .replace(/\s*\(Em exercício\)/i, '')
           .replace(/\s*\(Licenciado[^)]*\)/i, ' · Licenciado');
 
+        const escopoContaTab = analisarEscopoEConta(rep);
         return `
           <tr>
             <td>
@@ -1358,7 +1438,7 @@
               <div class="cell-meta">${esc(cargoCurto)}</div>
             </td>
             <td>
-              <div class="cell-primary">${esc(rep.municipio_nome)} (${esc(rep.municipio_uf)})</div>
+              <div class="cell-primary">${esc(rep.municipio_nome)} (${esc(rep.municipio_uf)}) ${escopoContaTab.badgeEscopo}</div>
               <div class="cell-meta">${esc(rep.titular_conta)}</div>
             </td>
             <td>
@@ -1579,12 +1659,14 @@
     const qtdMinutasRep = lacsRep.filter((l) => minutaPorLac.has(l.id)).length;
 
     const modRep = obterModalidade(em);
+    const infoConta = analisarEscopoEConta(rep);
     elCardTrilha.innerHTML = `
-      <h3>${esc(rep.municipio_nome)} (${esc(rep.municipio_uf)}) — ${esc(fmtMoeda(rep.valor_repassado))} <span class="badge badge-info">Ano ${esc(em?.ano_emenda)}</span> ${badgeModalidadeHtml(em)}</h3>
+      <h3>${esc(rep.municipio_nome)} (${esc(rep.municipio_uf)}) — ${esc(fmtMoeda(rep.valor_repassado))} <span class="badge badge-info">Ano ${esc(em?.ano_emenda)}</span> ${badgeModalidadeHtml(em)} ${infoConta.badgeEscopo}</h3>
       <div class="mod-explain-box ${modRep.cls}">
         <strong>Como funciona (${esc(modRep.nome)}):</strong>
         <span>${esc(modRep.explicacao)}</span>
       </div>
+      ${infoConta.avisoEscopo ? `<p class="muted" style="margin:6px 0 0;"><strong>Abrangência na CGU:</strong> ${esc(infoConta.avisoEscopo)}</p>` : ''}
       <p class="muted">
         Autor: <strong>${esc(em?.parlamentar_nome)}</strong>
         ${em?.parlamentar_partido ? `<span class="badge badge-party">${esc(em.parlamentar_partido)}</span>` : ''}
@@ -1610,8 +1692,8 @@
         </div>
         <div class="trilha-step">
           <strong>4. Conta Exclusiva</strong>
-          <span class="badge ${rep.conta_bancaria_exclusiva ? 'badge-ok' : 'badge-crit'}">${rep.conta_bancaria_exclusiva ? 'Vinculada' : 'Ausente'}</span>
-          <p class="muted">${esc(rep.titular_conta)}</p>
+          <span class="badge ${infoConta.contaCls}">${esc(infoConta.contaLabel)}</span>
+          <p class="muted">${esc(infoConta.contaDesc)}</p>
         </div>
       </div>
       <p class="muted audit-only" style="margin-top:10px;">
@@ -1951,7 +2033,7 @@
 
         // Checklist exato ("tickizinhos") para a VISÃO CIDADÃ — pré-indexado O(1)
         const temEmpenho = Number(em?.valor_empenhado || 0) > 0;
-        const temConta = rep ? Boolean(rep.conta_bancaria_exclusiva) : true;
+        const infoContaLac = rep ? analisarEscopoEConta(rep) : { chkCls: 'chk-ok', chkText: '✓ Conta Exclusiva' };
         const pagsRepPriv = rep ? (pagamentosPrivPorRepasse.get(rep.id) || []) : [];
         const temFornPriv = pagsRepPriv.length > 0;
         const temContratoPncpExato = pagAlvo
@@ -1962,7 +2044,7 @@
           <div class="citizen-checks" aria-label="Resumo rápido de verificação">
             <span class="chk-pill chk-ok">✓ Emenda e Autor</span>
             <span class="chk-pill ${temEmpenho ? 'chk-ok' : 'chk-crit'}">${temEmpenho ? '✓' : '✗'} Empenho SIAFI</span>
-            <span class="chk-pill ${temConta ? 'chk-ok' : 'chk-crit'}">${temConta ? '✓' : '✗'} Conta Exclusiva</span>
+            <span class="chk-pill ${infoContaLac.chkCls}">${esc(infoContaLac.chkText)}</span>
             <span class="chk-pill ${temFornPriv ? 'chk-ok' : 'chk-miss'}">${temFornPriv ? '✓ Fornecedor (CNPJ) encontrado' : '✗ Sem Fornecedor (CNPJ) na base federal'}</span>
             <span class="chk-pill ${temContratoPncpExato ? 'chk-ok' : 'chk-pending'}">${temContratoPncpExato ? '✓ Contrato PNCP vinculado' : '— Contrato PNCP não vinculado a este CNPJ'}</span>
           </div>
