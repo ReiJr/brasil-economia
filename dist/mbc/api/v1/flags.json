@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0.0",
+  "source": "static_build_snapshot",
+  "generated_at_utc": "2026-12-27T02:37:36.476Z",
+  "flags": {
+    "pillar.meio_ambiente": {
+      "enabled": true,
+      "rollout_pct": 100,
+      "beta_only": false
+    },
+    "pillar.pl_participativa": {
+      "enabled": true,
+      "rollout_pct": 100,
+      "beta_only": false
+    },
+    "pillar.stf": {
+      "enabled": false,
+      "rollout_pct": 0,
+      "beta_only": false
+    },
+    "ui.dark_mode": {
+      "enabled": false,
+      "rollout_pct": 0,
+      "beta_only": false
+    },
+    "ui.article_carousel_preview": {
+      "enabled": false,
+      "rollout_pct": 0,
+      "beta_only": false
+    },
+    "ui.home_quick_journeys_v2": {
+      "enabled": true,
+      "rollout_pct": 100,
+      "beta_only": false
+    },
+    "ui.civic_alert_banner": {
+      "enabled": false,
+      "rollout_pct": 0,
+      "beta_only": false,
+      "payload": {
+        "text": "",
+        "href": ""
+      }
+    },
+    "ops.editorial_auto_social": {
+      "enabled": true,
+      "rollout_pct": 100,
+      "beta_only": false
+    },
+    "ops.editorial_reels_tts": {
+      "enabled": true,
+      "rollout_pct": 100,
+      "beta_only": false
+    },
+    "ops.topic_emendas_sync": {
+      "enabled": false,
+      "rollout_pct": 0,
+      "beta_only": false
+    },
+    "ai.embedded_civic_assistant": {
+      "enabled": false,
+      "rollout_pct": 0,
+      "beta_only": false
+    }
+  }
+}

@@ -32,3 +32,6 @@ desktop.ini
 *.tmp
 .vscode/
 .idea/
+
+# Estado runtime local do Agentic Control Plane (audit trail e aprovações locais)
+control_plane/.state/

@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0.0",
+  "namespace": "mbc:flags",
+  "description": "Contrato canônico de Feature Flags dinâmicas do Portal Movimento Brasil Conhece (Azure App Configuration Free Tier + fallback estático offline-first).",
+  "flags": {
+    "pillar.meio_ambiente": {
+      "enabled": true,
+      "category": "pillar",
+      "risk_tier": "tier_2_production",
+      "rollout_pct": 100,
+      "description": "Exibe o pilar Meio Ambiente (Mitos, Verdades & Plantio SP) na barra global e na Home."
+    },
+    "pillar.pl_participativa": {
+      "enabled": true,
+      "category": "pillar",
+      "risk_tier": "tier_2_production",
+      "rollout_pct": 100,
+      "description": "Exibe o pilar Propor Lei (Oficina de PL Participativa & SUGs do Senado)."
+    },
+    "pillar.stf": {
+      "enabled": false,
+      "category": "pillar",
+      "risk_tier": "tier_2_production",
+      "rollout_pct": 0,
+      "description": "Pré-habilitação do futuro pilar plug-and-play STF & Judiciário (saidas/stf_web)."
+    },
+    "ui.dark_mode": {
+      "enabled": false,
+      "category": "ui",
+      "risk_tier": "tier_1_reversible",
+      "rollout_pct": 0,
+      "description": "Alternância de Modo Escuro / Alto Contraste (Item P2 do backlog UX/UI)."
+    },
+    "ui.article_carousel_preview": {
+      "enabled": false,
+      "category": "ui",
+      "risk_tier": "tier_1_reversible",
+      "rollout_pct": 0,
+      "description": "Exibe botão de prévia do Carrossel 4 Slides e selo de última atualização oficial nos artigos (Item P1 UX/UI)."
+    },
+    "ui.home_quick_journeys_v2": {
+      "enabled": true,
+      "category": "ui",
+      "risk_tier": "tier_1_reversible",
+      "rollout_pct": 100,
+      "description": "Faixa de jornadas rápidas na Home (Lei de Hick · primeiro insight em < 15s)."
+    },
+    "ui.civic_alert_banner": {
+      "enabled": false,
+      "category": "ui",
+      "risk_tier": "tier_2_production",
+      "rollout_pct": 0,
+      "description": "Banner cívico informativo no topo do portal para votações relevantes ou boletins extraordinários.",
+      "payload": {
+        "text": "",
+        "href": ""
+      }
+    },
+    "ops.editorial_auto_social": {
+      "enabled": true,
+      "category": "ops",
+      "risk_tier": "tier_2_production",
+      "rollout_pct": 100,
+      "description": "Kill switch mestre para publicação automática do Agente 04 no Facebook e Instagram."
+    },
+    "ops.editorial_reels_tts": {
+      "enabled": true,
+      "category": "ops",
+      "risk_tier": "tier_1_reversible",
+      "rollout_pct": 100,
+      "description": "Habilita geração de narração neural PT-BR (Azure AI Speech) nos Reels 9:16."
+    },
+    "ops.topic_emendas_sync": {
+      "enabled": false,
+      "category": "ops",
+      "risk_tier": "tier_1_reversible",
+      "rollout_pct": 0,
+      "description": "Habilita sincronização periódica automatizada do pipeline de Emendas (transparencia/)."
+    },
+    "ai.embedded_civic_assistant": {
+      "enabled": false,
+      "category": "genai",
+      "risk_tier": "tier_2_production",
+      "rollout_pct": 0,
+      "description": "Habilita widget de assistente cívico embarcado conectado ao MCP read-only do MBC."
+    }
+  }
+}

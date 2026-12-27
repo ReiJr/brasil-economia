@@ -1,0 +1,121 @@
+version: "1.0.0"
+description: "Catálogo declarativo de tópicos de mudança, pilares e pipelines do Portal MBC controláveis pelo topics-orchestrator."
+
+topics:
+  congresso:
+    title: "Dia Legislativo Federal (Câmara & Senado)"
+    pillar_id: "congresso"
+    owner_agent: "topics-orchestrator"
+    risk_tier: "tier_1_reversible"
+    freshness_sla_days: 3
+    workflow_file: "run-topic-pipeline.yml"
+    commands:
+      - "node legislativo/conectores/coletar_dia_legislativo.mjs --dias=45"
+      - "node legislativo/rodar_pipeline.mjs"
+    validators:
+      - "node legislativo/testes/rodar_testes.mjs"
+      - "node saidas/congresso_web/validar_congresso.js"
+    outputs:
+      - "dist/mbc/api/v1/congresso.json"
+      - "saidas/congresso_web/dados_congresso.js"
+
+  emendas:
+    title: "Radar de Emendas Parlamentares & Lacunas LAI"
+    pillar_id: "emendas"
+    owner_agent: "topics-orchestrator"
+    risk_tier: "tier_1_reversible"
+    freshness_sla_days: 14
+    workflow_file: "run-topic-pipeline.yml"
+    commands:
+      - "node transparencia/rodar_pipeline.mjs"
+    validators:
+      - "node transparencia/testes/rodar_testes.mjs"
+      - "node saidas/radar_emendas/validar_radar.js"
+    outputs:
+      - "dist/mbc/api/v1/emendas.json"
+      - "saidas/radar_emendas/dados_radar.js"
+
+  meio_ambiente:
+    title: "Meio Ambiente: Mitos, Verdades & Arborização SP"
+    pillar_id: "meio_ambiente"
+    owner_agent: "topics-orchestrator"
+    risk_tier: "tier_1_reversible"
+    freshness_sla_days: 15
+    workflow_file: "run-topic-pipeline.yml"
+    commands:
+      - "node meio_ambiente/rodar_pipeline.mjs"
+    validators:
+      - "node meio_ambiente/testes/rodar_testes.mjs"
+      - "node meio_ambiente/validador/auditar_meio_ambiente.mjs"
+      - "node saidas/meio_ambiente_web/validar_meio_ambiente.js"
+    outputs:
+      - "saidas/meio_ambiente_web/dados_meio_ambiente.js"
+      - "saidas/meio_ambiente_web/modulo.mbc.json"
+
+  pl_participativa:
+    title: "Propor Lei: Oficina de PL & SUGs do Senado"
+    pillar_id: "pl_participativa"
+    owner_agent: "topics-orchestrator"
+    risk_tier: "tier_1_reversible"
+    freshness_sla_days: 7
+    workflow_file: "run-topic-pipeline.yml"
+    commands:
+      - "node pl_participativa/rodar_pipeline.mjs"
+    validators:
+      - "node pl_participativa/testes/rodar_testes.mjs"
+      - "node pl_participativa/validador/auditar_participativo.mjs"
+      - "node saidas/pl_participativa_web/validar_pl_participativa.js"
+    outputs:
+      - "saidas/pl_participativa_web/dados_pl_participativa.js"
+      - "saidas/pl_participativa_web/modulo.mbc.json"
+
+  economia_series:
+    title: "Séries Macroeconômicas Oficiais & Simulador 1989–2036"
+    pillar_id: "economia"
+    owner_agent: "topics-orchestrator"
+    risk_tier: "tier_2_production"
+    freshness_sla_days: 30
+    workflow_file: "run-topic-pipeline.yml"
+    commands:
+      - "python dados/coletar_banco_central_1989_2026.py"
+      - "python dados/processar_banco_central_1989_2026.py"
+      - "python saidas/simulador_web/gerar_dados_simulador.py"
+    validators:
+      - "node saidas/simulador_web/validar_simulador.js"
+    outputs:
+      - "dist/mbc/api/v1/economia.json"
+      - "saidas/simulador_web/dados_simulador_audit.json"
+
+  editorial_artigo:
+    title: "Agente 04 — Artigo v2.0.0, Carrossel & Reels 9:16"
+    pillar_id: "artigos"
+    owner_agent: "editorial-director"
+    risk_tier: "tier_2_production"
+    freshness_sla_days: 3
+    workflow_file: "deploy-mbc-azure.yml"
+    commands:
+      - "node escritor/orquestrar_producao_editorial.mjs --com-ia"
+    validators:
+      - "node escritor/testes/rodar_testes.mjs"
+    outputs:
+      - "escritor/dados/artigos_diarios.json"
+      - "escritor/dados/relatorio_producao_editorial.json"
+
+  ux_ui_auditoria:
+    title: "Auditoria UX/UI WCAG 2.2 AA & Mapa de Mudanças"
+    pillar_id: "portal"
+    owner_agent: "topics-orchestrator"
+    risk_tier: "tier_0_read_only"
+    freshness_sla_days: 7
+    workflow_file: "deploy-mbc-azure.yml"
+    commands:
+      - "node portal_mbc/scripts/build_portal.mjs"
+      - "node portal_mbc/ux_ui/auditar_ux_ui.mjs"
+      - "node portal_mbc/ux_ui/mapear_mudancas_ux.mjs"
+    validators:
+      - "node portal_mbc/scripts/validar_portal.mjs"
+      - "node portal_mbc/scripts/testar_autodescoberta.mjs"
+      - "node portal_mbc/scripts/testar_mcp.mjs"
+    outputs:
+      - "portal_mbc/ux_ui/auditoria_ux_ui.json"
+      - "portal_mbc/ux_ui/MAPA_MUDANCAS_PORTAL.md"

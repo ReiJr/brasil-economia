@@ -863,6 +863,23 @@ function construirContratoApi({ sim, radar, cong, meioAmb, plPart, boletins, art
   }
 
   if (plPart?.propostas_piloto) {
+    for (const sub of [
+      { id: 'caminhos', titulo: '4 Caminhos Constitucionais para Propor Lei & Propostas-Piloto', subtitulo: 'Compare e-Cidadania (Ideia 20k → SUG), CLP Câmara (0 assinaturas), Municipal (5%) e Federal (1%).', url: 'pl_participativa/caminhos/index.html', kw: '4 caminhos iniciativa popular ecidadania clp camara municipal federal propostas piloto' },
+      { id: 'rastreador', titulo: 'Rastreador de SUGs no Senado (CDH — 76 Sugestões ao Vivo)', subtitulo: 'Acompanhe relator, situação atual e dias sem movimentação de cada SUG na CDH do Senado.', url: 'pl_participativa/rastreador/index.html', kw: 'rastreador sugs senado cdh relator paradas gaveta ideia legislativa' },
+      { id: 'construtor', titulo: 'Construtor Guiado de Minuta de Projeto de Lei (LC nº 95/1998) + Folha A4', subtitulo: 'Escreva sua proposta de lei com checagem constitucional ao vivo e imprima a folha de assinaturas.', url: 'pl_participativa/construtor/index.html', kw: 'construtor minuta projeto de lei pl lc 95 1998 folha a4 assinaturas modelo' },
+      { id: 'calculadora', titulo: 'Calculadora Oficial de Assinaturas para Iniciativa Popular (TSE · 27 UFs)', subtitulo: 'Calcule 5% do eleitorado municipal ou 1% nacional + 0,3% em 5 estados com margem de +15%.', url: 'pl_participativa/calculadora/index.html', kw: 'calculadora assinaturas tse eleitorado 5% municipal 1% federal 27 ufs' },
+      { id: 'glossario', titulo: 'Glossário Legislativo Participativo & Auditoria de Fontes (Propor Lei)', subtitulo: 'Ideia Legislativa vs. SUG, Iniciativa Privativa (Art. 61 §1º), Assunto Único e fontes SHA-256.', url: 'pl_participativa/glossario/index.html', kw: 'glossario legislativo participativo ideia vs sug iniciativa privativa assunto unico sha256' },
+    ]) {
+      searchItems.push({
+        id: `pl_sub:${sub.id}`,
+        tipo: 'pl_participativa',
+        pilar: 'pl_participativa',
+        titulo: sub.titulo,
+        subtitulo: sub.subtitulo,
+        url: sub.url,
+        keywords: normalizarTexto(`propor lei pl participativa ${sub.titulo} ${sub.kw}`),
+      });
+    }
     for (const pp of plPart.propostas_piloto) {
       const pSlug = slugify(pp.slug);
       searchItems.push({
@@ -882,7 +899,7 @@ function construirContratoApi({ sim, radar, cong, meioAmb, plPart, boletins, art
         pilar: 'pl_participativa',
         titulo: `${s.identificacao} — Sugestão Popular (Senado)`,
         subtitulo: `${s.situacao_atual} · ${String(s.ementa || '').slice(0, 115)}`,
-        url: `pl_participativa/index.html?tab=tab-rastreador&q=${encodeURIComponent(s.identificacao)}`,
+        url: `pl_participativa/rastreador/index.html?q=${encodeURIComponent(s.identificacao)}`,
         keywords: normalizarTexto(`sug sugestao legislativa senado cdh e-cidadania ${s.identificacao} ${s.ementa} ${s.relator_nome || ''}`),
       });
     }
@@ -1054,18 +1071,18 @@ function copiarDiretorio(origem, destino, filtro = () => true) {
   }
 }
 
-function injetarShellMbc(htmlPath, moduloId) {
+function injetarShellMbc(htmlPath, moduloId, rootPrefix = '../') {
   let html = fs.readFileSync(htmlPath, 'utf8');
   if (!html.includes('mbc-shell.css')) {
     html = html.replace(
       '</head>',
-      '  <link rel="stylesheet" href="../mbc-shell.css" />\n  <link rel="manifest" href="../manifest.webmanifest" />\n</head>'
+      `  <link rel="stylesheet" href="${rootPrefix}mbc-shell.css" />\n  <link rel="manifest" href="${rootPrefix}manifest.webmanifest" />\n</head>`
     );
   }
   if (!html.includes('mbc-shell.js')) {
     html = html.replace(
       '</body>',
-      `  <script src="../mbc-nav-manifest.js"></script>\n  <script src="../mbc-shell.js" data-mbc-module="${moduloId}" data-mbc-root="../"></script>\n</body>`
+      `  <script src="${rootPrefix}mbc-nav-manifest.js"></script>\n  <script src="${rootPrefix}mbc-shell.js" data-mbc-module="${moduloId}" data-mbc-root="${rootPrefix}"></script>\n</body>`
     );
   }
   fs.writeFileSync(htmlPath, html, 'utf8');
@@ -1140,6 +1157,35 @@ export function buildPortalMbc() {
       throw new Error(`Valor inválido (NaN/Infinity) detectado em api/v1/${nome}`);
     }
     fs.writeFileSync(path.join(apiDir, nome), txt, 'utf8');
+  }
+
+  // 2b. Snapshot estático offline-first de Feature Flags (governadas pelo Control Plane / App Configuration)
+  const flagsSchemaPath = path.join(ROOT, 'control_plane', 'catalog', 'feature_flags_schema.json');
+  if (fs.existsSync(flagsSchemaPath)) {
+    const flagsSchema = JSON.parse(fs.readFileSync(flagsSchemaPath, 'utf8'));
+    const compactFlags = {};
+    for (const [k, v] of Object.entries(flagsSchema.flags || {})) {
+      compactFlags[k] = {
+        enabled: Boolean(v.enabled),
+        rollout_pct: Number(v.rollout_pct ?? (v.enabled ? 100 : 0)),
+        beta_only: Boolean(v.beta_only),
+        ...(v.payload ? { payload: v.payload } : {}),
+      };
+    }
+    fs.writeFileSync(
+      path.join(apiDir, 'flags.json'),
+      JSON.stringify(
+        {
+          schema_version: flagsSchema.schema_version || '1.0.0',
+          source: 'static_build_snapshot',
+          generated_at_utc: geradoEm,
+          flags: compactFlags,
+        },
+        null,
+        2
+      ),
+      'utf8'
+    );
   }
 
   // 3. Gravar dados_portal.js (compatível 100% offline e file://)
@@ -1218,17 +1264,21 @@ export function buildPortalMbc() {
     injetarShellMbc(path.join(congDist, 'index.html'), 'congresso');
   }
 
-  // 5a. Copiar e integrar automaticamente quaisquer pilares plug-and-play descobertos (ex.: saidas/meio_ambiente_web)
+  // 5a. Copiar e integrar automaticamente quaisquer pilares plug-and-play descobertos (ex.: saidas/meio_ambiente_web, saidas/pl_participativa_web)
   for (const px of pilaresExtras) {
     const pxDist = path.join(PATHS.distDir, px.id);
     fs.rmSync(pxDist, { recursive: true, force: true });
     copiarDiretorio(px.caminho_origem, pxDist, filtroModulo);
-    const htmlRaiz = fs
-      .readdirSync(pxDist, { withFileTypes: true })
-      .filter((e) => e.isFile() && e.name.endsWith('.html'))
-      .map((e) => path.join(pxDist, e.name));
-    for (const hPath of htmlRaiz) {
-      injetarShellMbc(hPath, px.id);
+    const entries = fs.readdirSync(pxDist, { withFileTypes: true });
+    for (const e of entries) {
+      if (e.isFile() && e.name.endsWith('.html')) {
+        injetarShellMbc(path.join(pxDist, e.name), px.id, '../');
+      } else if (e.isDirectory() && !['video', 'audio', 'assets', 'propostas'].includes(e.name)) {
+        const subIdx = path.join(pxDist, e.name, 'index.html');
+        if (fs.existsSync(subIdx)) {
+          injetarShellMbc(subIdx, px.id, '../../');
+        }
+      }
     }
   }
 

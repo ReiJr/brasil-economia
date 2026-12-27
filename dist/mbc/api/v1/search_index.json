@@ -1,6 +1,6 @@
 {
-  "gerado_em_utc": "2026-12-27T02:02:27.549Z",
-  "total_itens": 1909,
+  "gerado_em_utc": "2026-12-27T02:37:36.476Z",
+  "total_itens": 1914,
   "itens": [
     {
       "id": "eco:estudo_01",
@@ -16896,6 +16896,51 @@
       "keywords": "meio ambiente cidadania & cobranca verdade estrutural “se empresas e estado tem peso muito maior, entao o cidadao comum nao pode fazer nada.” o cidadao sozinho nao resolve a crise fechando a torneira, mas como titular do direito constitucional ao meio ambiente equilibrado (art. 225 cf/88) tem ferramentas reais para cobrar empresas, prefeituras, orgaos federais e parlamentares."
     },
     {
+      "id": "pl_sub:caminhos",
+      "tipo": "pl_participativa",
+      "pilar": "pl_participativa",
+      "titulo": "4 Caminhos Constitucionais para Propor Lei & Propostas-Piloto",
+      "subtitulo": "Compare e-Cidadania (Ideia 20k → SUG), CLP Câmara (0 assinaturas), Municipal (5%) e Federal (1%).",
+      "url": "pl_participativa/caminhos/index.html",
+      "keywords": "propor lei pl participativa 4 caminhos constitucionais para propor lei & propostas-piloto 4 caminhos iniciativa popular ecidadania clp camara municipal federal propostas piloto"
+    },
+    {
+      "id": "pl_sub:rastreador",
+      "tipo": "pl_participativa",
+      "pilar": "pl_participativa",
+      "titulo": "Rastreador de SUGs no Senado (CDH — 76 Sugestões ao Vivo)",
+      "subtitulo": "Acompanhe relator, situação atual e dias sem movimentação de cada SUG na CDH do Senado.",
+      "url": "pl_participativa/rastreador/index.html",
+      "keywords": "propor lei pl participativa rastreador de sugs no senado (cdh — 76 sugestoes ao vivo) rastreador sugs senado cdh relator paradas gaveta ideia legislativa"
+    },
+    {
+      "id": "pl_sub:construtor",
+      "tipo": "pl_participativa",
+      "pilar": "pl_participativa",
+      "titulo": "Construtor Guiado de Minuta de Projeto de Lei (LC nº 95/1998) + Folha A4",
+      "subtitulo": "Escreva sua proposta de lei com checagem constitucional ao vivo e imprima a folha de assinaturas.",
+      "url": "pl_participativa/construtor/index.html",
+      "keywords": "propor lei pl participativa construtor guiado de minuta de projeto de lei (lc nº 95/1998) + folha a4 construtor minuta projeto de lei pl lc 95 1998 folha a4 assinaturas modelo"
+    },
+    {
+      "id": "pl_sub:calculadora",
+      "tipo": "pl_participativa",
+      "pilar": "pl_participativa",
+      "titulo": "Calculadora Oficial de Assinaturas para Iniciativa Popular (TSE · 27 UFs)",
+      "subtitulo": "Calcule 5% do eleitorado municipal ou 1% nacional + 0,3% em 5 estados com margem de +15%.",
+      "url": "pl_participativa/calculadora/index.html",
+      "keywords": "propor lei pl participativa calculadora oficial de assinaturas para iniciativa popular (tse · 27 ufs) calculadora assinaturas tse eleitorado 5% municipal 1% federal 27 ufs"
+    },
+    {
+      "id": "pl_sub:glossario",
+      "tipo": "pl_participativa",
+      "pilar": "pl_participativa",
+      "titulo": "Glossário Legislativo Participativo & Auditoria de Fontes (Propor Lei)",
+      "subtitulo": "Ideia Legislativa vs. SUG, Iniciativa Privativa (Art. 61 §1º), Assunto Único e fontes SHA-256.",
+      "url": "pl_participativa/glossario/index.html",
+      "keywords": "propor lei pl participativa glossario legislativo participativo & auditoria de fontes (propor lei) glossario legislativo participativo ideia vs sug iniciativa privativa assunto unico sha256"
+    },
+    {
       "id": "plp:transparencia-saldo-liquido-arborizacao-urbana",
       "tipo": "pl_participativa",
       "pilar": "pl_participativa",
@@ -16919,7 +16964,7 @@
       "pilar": "pl_participativa",
       "titulo": "SUG 48/2026 — Sugestão Popular (Senado)",
       "subtitulo": "AGUARDANDO DESIGNAÇÃO DO RELATOR · Dispõe sobre \"Reduzir salário de deputados e senadores, extinguir auxílios e cortar cotas parlamentares\".",
-      "url": "pl_participativa/index.html?tab=tab-rastreador&q=SUG%2048%2F2026",
+      "url": "pl_participativa/rastreador/index.html?q=SUG%2048%2F2026",
       "keywords": "sug sugestao legislativa senado cdh e-cidadania sug 48/2026 dispoe sobre \"reduzir salario de deputados e senadores, extinguir auxilios e cortar cotas parlamentares\"."
     },
     {
@@ -16928,7 +16973,7 @@
       "pilar": "pl_participativa",
       "titulo": "SUG 47/2026 — Sugestão Popular (Senado)",
       "subtitulo": "AGUARDANDO DESIGNAÇÃO DO RELATOR · Dispõe sobre \"Piso Nacional da Psicologia, Jornada de 20h e 30h e Remuneração Mínima para PJ\"",
-      "url": "pl_participativa/index.html?tab=tab-rastreador&q=SUG%2047%2F2026",
+      "url": "pl_participativa/rastreador/index.html?q=SUG%2047%2F2026",
       "keywords": "sug sugestao legislativa senado cdh e-cidadania sug 47/2026 dispoe sobre \"piso nacional da psicologia, jornada de 20h e 30h e remuneracao minima para pj\""
     },
     {
@@ -16937,7 +16982,7 @@
       "pilar": "pl_participativa",
       "titulo": "SUG 46/2026 — Sugestão Popular (Senado)",
       "subtitulo": "AGUARDANDO DESIGNAÇÃO DO RELATOR · Dispõe sobre \"Fisioterapia e reabilitação contínua sem limites de sessões no SUS\"",
-      "url": "pl_participativa/index.html?tab=tab-rastreador&q=SUG%2046%2F2026",
+      "url": "pl_participativa/rastreador/index.html?q=SUG%2046%2F2026",
       "keywords": "sug sugestao legislativa senado cdh e-cidadania sug 46/2026 dispoe sobre \"fisioterapia e reabilitacao continua sem limites de sessoes no sus\""
     },
     {
@@ -16946,7 +16991,7 @@
       "pilar": "pl_participativa",
       "titulo": "SUG 45/2026 — Sugestão Popular (Senado)",
       "subtitulo": "AGUARDANDO DESIGNAÇÃO DO RELATOR · Dispõe sobre \"Incluir profissionais de serviços digitais e tecnologia nas atividades permitidas ao MEI\"",
-      "url": "pl_participativa/index.html?tab=tab-rastreador&q=SUG%2045%2F2026",
+      "url": "pl_participativa/rastreador/index.html?q=SUG%2045%2F2026",
       "keywords": "sug sugestao legislativa senado cdh e-cidadania sug 45/2026 dispoe sobre \"incluir profissionais de servicos digitais e tecnologia nas atividades permitidas ao mei\""
     },
     {
@@ -16955,7 +17000,7 @@
       "pilar": "pl_participativa",
       "titulo": "SUG 44/2026 — Sugestão Popular (Senado)",
       "subtitulo": "AGUARDANDO DESIGNAÇÃO DO RELATOR · Dispõe sobre \"PEC para garantir constitucionalmente os direitos civis da população LGBTQIAPN+\"",
-      "url": "pl_participativa/index.html?tab=tab-rastreador&q=SUG%2044%2F2026",
+      "url": "pl_participativa/rastreador/index.html?q=SUG%2044%2F2026",
       "keywords": "sug sugestao legislativa senado cdh e-cidadania sug 44/2026 dispoe sobre \"pec para garantir constitucionalmente os direitos civis da populacao lgbtqiapn+\""
     },
     {
@@ -16964,7 +17009,7 @@
       "pilar": "pl_participativa",
       "titulo": "SUG 43/2026 — Sugestão Popular (Senado)",
       "subtitulo": "MATÉRIA COM A RELATORIA · Propõe \"Limitar a remuneração de agentes políticos a 5 vezes a mediana da renda brasileira\".",
-      "url": "pl_participativa/index.html?tab=tab-rastreador&q=SUG%2043%2F2026",
+      "url": "pl_participativa/rastreador/index.html?q=SUG%2043%2F2026",
       "keywords": "sug sugestao legislativa senado cdh e-cidadania sug 43/2026 propoe \"limitar a remuneracao de agentes politicos a 5 vezes a mediana da renda brasileira\"."
     },
     {
@@ -16973,7 +17018,7 @@
       "pilar": "pl_participativa",
       "titulo": "SUG 42/2026 — Sugestão Popular (Senado)",
       "subtitulo": "AGUARDANDO DESIGNAÇÃO DO RELATOR · Propõe a \"Obrigatoriedade de checagem de fatos ao vivo durante debates presidenciais e afins\".",
-      "url": "pl_participativa/index.html?tab=tab-rastreador&q=SUG%2042%2F2026",
+      "url": "pl_participativa/rastreador/index.html?q=SUG%2042%2F2026",
       "keywords": "sug sugestao legislativa senado cdh e-cidadania sug 42/2026 propoe a \"obrigatoriedade de checagem de fatos ao vivo durante debates presidenciais e afins\"."
     },
     {
@@ -16982,7 +17027,7 @@
       "pilar": "pl_participativa",
       "titulo": "SUG 41/2026 — Sugestão Popular (Senado)",
       "subtitulo": "AGUARDANDO DESIGNAÇÃO DO RELATOR · Propõe a \"Cassação de mandato por disseminação deliberada de notícias falsas e desinformação\".",
-      "url": "pl_participativa/index.html?tab=tab-rastreador&q=SUG%2041%2F2026",
+      "url": "pl_participativa/rastreador/index.html?q=SUG%2041%2F2026",
       "keywords": "sug sugestao legislativa senado cdh e-cidadania sug 41/2026 propoe a \"cassacao de mandato por disseminacao deliberada de noticias falsas e desinformacao\"."
     },
     {
@@ -16991,7 +17036,7 @@
       "pilar": "pl_participativa",
       "titulo": "SUG 40/2026 — Sugestão Popular (Senado)",
       "subtitulo": "PRONTA PARA A PAUTA NA COMISSÃO · Propõe o \"Fim do Limite de 8 Anos para Militares Temporários\".",
-      "url": "pl_participativa/index.html?tab=tab-rastreador&q=SUG%2040%2F2026",
+      "url": "pl_participativa/rastreador/index.html?q=SUG%2040%2F2026",
       "keywords": "sug sugestao legislativa senado cdh e-cidadania sug 40/2026 propoe o \"fim do limite de 8 anos para militares temporarios\"."
     },
     {
@@ -17000,7 +17045,7 @@
       "pilar": "pl_participativa",
       "titulo": "SUG 39/2026 — Sugestão Popular (Senado)",
       "subtitulo": "AGUARDANDO DESIGNAÇÃO DO RELATOR · Dispõe sobre \"Projeto de LEI Desfacilitadora da Violência Vicária\".",
-      "url": "pl_participativa/index.html?tab=tab-rastreador&q=SUG%2039%2F2026",
+      "url": "pl_participativa/rastreador/index.html?q=SUG%2039%2F2026",
       "keywords": "sug sugestao legislativa senado cdh e-cidadania sug 39/2026 dispoe sobre \"projeto de lei desfacilitadora da violencia vicaria\"."
     },
     {
@@ -17009,7 +17054,7 @@
       "pilar": "pl_participativa",
       "titulo": "SUG 37/2026 — Sugestão Popular (Senado)",
       "subtitulo": "MATÉRIA COM A RELATORIA · Institui a Política Nacional de Desenvolvimento Escolar e Cidadania (“Juventude Sem Barreiras”), criando programas ",
-      "url": "pl_participativa/index.html?tab=tab-rastreador&q=SUG%2037%2F2026",
+      "url": "pl_participativa/rastreador/index.html?q=SUG%2037%2F2026",
       "keywords": "sug sugestao legislativa senado cdh e-cidadania sug 37/2026 institui a politica nacional de desenvolvimento escolar e cidadania (“juventude sem barreiras”), criando programas de incentivo a oportunidades educacionais, letramento digital e cidadania democratica."
     },
     {
@@ -17018,7 +17063,7 @@
       "pilar": "pl_participativa",
       "titulo": "SUG 36/2026 — Sugestão Popular (Senado)",
       "subtitulo": "MATÉRIA COM A RELATORIA · Institui a Política Nacional de Apoio e Acompanhamento ao Estudante Imigrante e Refugiado.",
-      "url": "pl_participativa/index.html?tab=tab-rastreador&q=SUG%2036%2F2026",
+      "url": "pl_participativa/rastreador/index.html?q=SUG%2036%2F2026",
       "keywords": "sug sugestao legislativa senado cdh e-cidadania sug 36/2026 institui a politica nacional de apoio e acompanhamento ao estudante imigrante e refugiado."
     },
     {
@@ -17027,7 +17072,7 @@
       "pilar": "pl_participativa",
       "titulo": "SUG 38/2026 — Sugestão Popular (Senado)",
       "subtitulo": "MATÉRIA COM A RELATORIA · Institui a Política Nacional de Prevenção à Violência contra Meninas e Mulheres e estabelece diretrizes para a atua",
-      "url": "pl_participativa/index.html?tab=tab-rastreador&q=SUG%2038%2F2026",
+      "url": "pl_participativa/rastreador/index.html?q=SUG%2038%2F2026",
       "keywords": "sug sugestao legislativa senado cdh e-cidadania sug 38/2026 institui a politica nacional de prevencao a violencia contra meninas e mulheres e estabelece diretrizes para a atuacao integrada do poder publico na prevencao das diversas formas de violencia contra meninas e mulheres."
     },
     {
@@ -17036,7 +17081,7 @@
       "pilar": "pl_participativa",
       "titulo": "SUG 35/2026 — Sugestão Popular (Senado)",
       "subtitulo": "MATÉRIA COM A RELATORIA · Propõe tornar obrigatória a divulgação clara da remuneração (ou faixa salarial) e\ndos benefícios oferecidos em qual",
-      "url": "pl_participativa/index.html?tab=tab-rastreador&q=SUG%2035%2F2026",
+      "url": "pl_participativa/rastreador/index.html?q=SUG%2035%2F2026",
       "keywords": "sug sugestao legislativa senado cdh e-cidadania sug 35/2026 propoe tornar obrigatoria a divulgacao clara da remuneracao (ou faixa salarial) e\ndos beneficios oferecidos em qualquer anuncio ou divulgacao de vaga de emprego"
     },
     {
@@ -17045,7 +17090,7 @@
       "pilar": "pl_participativa",
       "titulo": "SUG 34/2026 — Sugestão Popular (Senado)",
       "subtitulo": "MATÉRIA COM A RELATORIA · \"Dispõe sobre PEC de Incentivo à Educação Nacional\"",
-      "url": "pl_participativa/index.html?tab=tab-rastreador&q=SUG%2034%2F2026",
+      "url": "pl_participativa/rastreador/index.html?q=SUG%2034%2F2026",
       "keywords": "sug sugestao legislativa senado cdh e-cidadania sug 34/2026 \"dispoe sobre pec de incentivo a educacao nacional\""
     },
     {
@@ -17054,7 +17099,7 @@
       "pilar": "pl_participativa",
       "titulo": "SUG 33/2026 — Sugestão Popular (Senado)",
       "subtitulo": "MATÉRIA COM A RELATORIA · Propõe que o Congresso Nacional suste os arts. 8º, II, e 9º, II, da Resolução CONTRAN nº 1.031/2026, que permitem q",
-      "url": "pl_participativa/index.html?tab=tab-rastreador&q=SUG%2033%2F2026",
+      "url": "pl_participativa/rastreador/index.html?q=SUG%2033%2F2026",
       "keywords": "sug sugestao legislativa senado cdh e-cidadania sug 33/2026 propoe que o congresso nacional suste os arts. 8º, ii, e 9º, ii, da resolucao contran nº 1.031/2026, que permitem que o resultado qualitativo positivo do drogometro, sem indicar concentracao, seja suficiente para caracterizar infracao e crime."
     },
     {
@@ -17063,7 +17108,7 @@
       "pilar": "pl_participativa",
       "titulo": "SUG 32/2026 — Sugestão Popular (Senado)",
       "subtitulo": "MATÉRIA COM A RELATORIA · Propõe a redução do custo de INSS e Fundo de Garantia para quem emprega trabalhador aposentado e também para o trab",
-      "url": "pl_participativa/index.html?tab=tab-rastreador&q=SUG%2032%2F2026",
+      "url": "pl_participativa/rastreador/index.html?q=SUG%2032%2F2026",
       "keywords": "sug sugestao legislativa senado cdh e-cidadania sug 32/2026 propoe a reducao do custo de inss e fundo de garantia para quem emprega trabalhador aposentado e tambem para o trabalhador."
     },
     {
@@ -17072,7 +17117,7 @@
       "pilar": "pl_participativa",
       "titulo": "SUG 31/2026 — Sugestão Popular (Senado)",
       "subtitulo": "MATÉRIA COM A RELATORIA · Altera a Lei nº 14.133, de 1º de abril de 2021, para tornar obrigatório o Plano de Contratações Anual – PCA e estab",
-      "url": "pl_participativa/index.html?tab=tab-rastreador&q=SUG%2031%2F2026",
+      "url": "pl_participativa/rastreador/index.html?q=SUG%2031%2F2026",
       "keywords": "sug sugestao legislativa senado cdh e-cidadania sug 31/2026 altera a lei nº 14.133, de 1º de abril de 2021, para tornar obrigatorio o plano de contratacoes anual – pca e estabelecer diretrizes nacionais para seu planejamento, monitoramento, transparencia e rastreabilidade."
     },
     {
@@ -17081,7 +17126,7 @@
       "pilar": "pl_participativa",
       "titulo": "SUG 30/2026 — Sugestão Popular (Senado)",
       "subtitulo": "AGUARDANDO DESIGNAÇÃO DO RELATOR · Trata da disponibilização de gasolina pura e gasolina E10 em todo o território nacional.",
-      "url": "pl_participativa/index.html?tab=tab-rastreador&q=SUG%2030%2F2026",
+      "url": "pl_participativa/rastreador/index.html?q=SUG%2030%2F2026",
       "keywords": "sug sugestao legislativa senado cdh e-cidadania sug 30/2026 trata da disponibilizacao de gasolina pura e gasolina e10 em todo o territorio nacional."
     },
     {
@@ -17090,7 +17135,7 @@
       "pilar": "pl_participativa",
       "titulo": "SUG 29/2026 — Sugestão Popular (Senado)",
       "subtitulo": "PRONTA PARA A PAUTA NA COMISSÃO · Propõe sobre a \"Valorização do Soldo dos Militares das FFAA e Reajuste Anual Inflacionário\".",
-      "url": "pl_participativa/index.html?tab=tab-rastreador&q=SUG%2029%2F2026",
+      "url": "pl_participativa/rastreador/index.html?q=SUG%2029%2F2026",
       "keywords": "sug sugestao legislativa senado cdh e-cidadania sug 29/2026 propoe sobre a \"valorizacao do soldo dos militares das ffaa e reajuste anual inflacionario\"."
     },
     {
@@ -17099,7 +17144,7 @@
       "pilar": "pl_participativa",
       "titulo": "SUG 28/2026 — Sugestão Popular (Senado)",
       "subtitulo": "MATÉRIA COM A RELATORIA · Propõe \"alterar a carga horária mínima anual para 800 (oitocentas) horas em 180 dias letivos.\"",
-      "url": "pl_participativa/index.html?tab=tab-rastreador&q=SUG%2028%2F2026",
+      "url": "pl_participativa/rastreador/index.html?q=SUG%2028%2F2026",
       "keywords": "sug sugestao legislativa senado cdh e-cidadania sug 28/2026 propoe \"alterar a carga horaria minima anual para 800 (oitocentas) horas em 180 dias letivos.\""
     },
     {
@@ -17108,7 +17153,7 @@
       "pilar": "pl_participativa",
       "titulo": "SUG 27/2026 — Sugestão Popular (Senado)",
       "subtitulo": "MATÉRIA COM A RELATORIA · Propõe a \"revisão da carga horária anual de ensino: redução de 200 para 180 dias letivos\".",
-      "url": "pl_participativa/index.html?tab=tab-rastreador&q=SUG%2027%2F2026",
+      "url": "pl_participativa/rastreador/index.html?q=SUG%2027%2F2026",
       "keywords": "sug sugestao legislativa senado cdh e-cidadania sug 27/2026 propoe a \"revisao da carga horaria anual de ensino: reducao de 200 para 180 dias letivos\"."
     },
     {
@@ -17117,7 +17162,7 @@
       "pilar": "pl_participativa",
       "titulo": "SUG 26/2026 — Sugestão Popular (Senado)",
       "subtitulo": "TRANSFORMADA EM PROJETO DE LEI DO SENADO · Propõe \"Excluir da renda familiar no BPC-LOAS a remuneração do Cuidador da Pessoa com Deficiência\"",
-      "url": "pl_participativa/index.html?tab=tab-rastreador&q=SUG%2026%2F2026",
+      "url": "pl_participativa/rastreador/index.html?q=SUG%2026%2F2026",
       "keywords": "sug sugestao legislativa senado cdh e-cidadania sug 26/2026 propoe \"excluir da renda familiar no bpc-loas a remuneracao do cuidador da pessoa com deficiencia\""
     },
     {
@@ -17126,7 +17171,7 @@
       "pilar": "pl_participativa",
       "titulo": "SUG 25/2026 — Sugestão Popular (Senado)",
       "subtitulo": "MATÉRIA COM A RELATORIA · Dispõe sobre o reajuste anual da bolsa de residência médica e multiprofissional.",
-      "url": "pl_participativa/index.html?tab=tab-rastreador&q=SUG%2025%2F2026",
+      "url": "pl_participativa/rastreador/index.html?q=SUG%2025%2F2026",
       "keywords": "sug sugestao legislativa senado cdh e-cidadania sug 25/2026 dispoe sobre o reajuste anual da bolsa de residencia medica e multiprofissional."
     },
     {
@@ -17135,7 +17180,7 @@
       "pilar": "pl_participativa",
       "titulo": "SUG 24/2026 — Sugestão Popular (Senado)",
       "subtitulo": "MATÉRIA COM A RELATORIA · Dispõe sobre o piso salarial da engenharia e arquitetura aos servidores públicos estatutários.",
-      "url": "pl_participativa/index.html?tab=tab-rastreador&q=SUG%2024%2F2026",
+      "url": "pl_participativa/rastreador/index.html?q=SUG%2024%2F2026",
       "keywords": "sug sugestao legislativa senado cdh e-cidadania sug 24/2026 dispoe sobre o piso salarial da engenharia e arquitetura aos servidores publicos estatutarios."
     },
     {
@@ -17144,7 +17189,7 @@
       "pilar": "pl_participativa",
       "titulo": "SUG 23/2026 — Sugestão Popular (Senado)",
       "subtitulo": "AGUARDANDO DESIGNAÇÃO DO RELATOR · Institui o Programa de Regularização do FGTS (Refis-FGTS), altera a sistemática de multas moratórias da Lei nº 8.03",
-      "url": "pl_participativa/index.html?tab=tab-rastreador&q=SUG%2023%2F2026",
+      "url": "pl_participativa/rastreador/index.html?q=SUG%2023%2F2026",
       "keywords": "sug sugestao legislativa senado cdh e-cidadania sug 23/2026 institui o programa de regularizacao do fgts (refis-fgts), altera a sistematica de multas moratorias da lei nº 8.036/1990 para equiparacao aos tributos federais e da outras providencias."
     },
     {
@@ -17153,7 +17198,7 @@
       "pilar": "pl_participativa",
       "titulo": "SUG 22/2026 — Sugestão Popular (Senado)",
       "subtitulo": "MATÉRIA COM A RELATORIA · Altera a Lei nº 8.036, de 11 de maio de 1990, para estabelecer novos percentuais de aplicação de recursos do Fundo ",
-      "url": "pl_participativa/index.html?tab=tab-rastreador&q=SUG%2022%2F2026",
+      "url": "pl_participativa/rastreador/index.html?q=SUG%2022%2F2026",
       "keywords": "sug sugestao legislativa senado cdh e-cidadania sug 22/2026 altera a lei nº 8.036, de 11 de maio de 1990, para estabelecer novos percentuais de aplicacao de recursos do fundo de garantia do tempo de servico, priorizando o saneamento basico e a infraestrutura urbana como medidas de saude publica e dignidade social."
     },
     {
@@ -17162,7 +17207,7 @@
       "pilar": "pl_participativa",
       "titulo": "SUG 21/2026 — Sugestão Popular (Senado)",
       "subtitulo": "AGUARDANDO DESIGNAÇÃO DO RELATOR · Institui o Programa \"Pacto pelo Emprego Formal\", dispondo sobre a isenção temporária da Contribuição Patronal Previ",
-      "url": "pl_participativa/index.html?tab=tab-rastreador&q=SUG%2021%2F2026",
+      "url": "pl_participativa/rastreador/index.html?q=SUG%2021%2F2026",
       "keywords": "sug sugestao legislativa senado cdh e-cidadania sug 21/2026 institui o programa \"pacto pelo emprego formal\", dispondo sobre a isencao temporaria da contribuicao patronal previdenciaria para novas contratacoes e regularizacao de vinculos empregaticios, e da outras providencias."
     },
     {
@@ -17171,7 +17216,7 @@
       "pilar": "pl_participativa",
       "titulo": "SUG 20/2026 — Sugestão Popular (Senado)",
       "subtitulo": "MATÉRIA COM A RELATORIA · Altera a Lei nº 8.036, de 11 de maio de 1990, para restringir a modalidade de saque-aniversário exclusivamente às c",
-      "url": "pl_participativa/index.html?tab=tab-rastreador&q=SUG%2020%2F2026",
+      "url": "pl_participativa/rastreador/index.html?q=SUG%2020%2F2026",
       "keywords": "sug sugestao legislativa senado cdh e-cidadania sug 20/2026 altera a lei nº 8.036, de 11 de maio de 1990, para restringir a modalidade de saque-aniversario exclusivamente as contas inativas do fgts, assegurar a liberacao integral do saldo de contas ativas em caso de demissao sem justa causa e disciplinar as garantias de alienacao fiduciaria."
     },
     {
@@ -17180,7 +17225,7 @@
       "pilar": "pl_participativa",
       "titulo": "SUG 19/2026 — Sugestão Popular (Senado)",
       "subtitulo": "TRANSFORMADO EM INDICAÇÃO DO SENADO FEDERAL · Dispõe sobre criação de Lei para equiparar o auxílio-saúde (\"per capita\") dos servidores do Executivo Federal (ativ",
-      "url": "pl_participativa/index.html?tab=tab-rastreador&q=SUG%2019%2F2026",
+      "url": "pl_participativa/rastreador/index.html?q=SUG%2019%2F2026",
       "keywords": "sug sugestao legislativa senado cdh e-cidadania sug 19/2026 dispoe sobre criacao de lei para equiparar o auxilio-saude (\"per capita\") dos servidores do executivo federal (ativos, aposentados e pensionistas) aos valores dos demais poderes, corrigindo defasagem historica e garantindo isonomia."
     }
   ]

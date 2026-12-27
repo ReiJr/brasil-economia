@@ -1,0 +1,112 @@
+name: Executar Tópico de Mudança & Pipeline de Pilar (Control Plane MBC)
+
+on:
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "Tópico de mudança / pilar a ativar (ver control_plane/catalog/topics.yaml)"
+        required: true
+        type: choice
+        options:
+          - congresso
+          - emendas
+          - meio_ambiente
+          - pl_participativa
+          - economia_series
+          - ux_ui_auditoria
+      publish_to_main:
+        description: "Comitar atualização direto na main? (false = abre artefato/PR seguro)"
+        required: false
+        default: "false"
+        type: choice
+        options: ["false", "true"]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: "mbc-topic-${{ inputs.topic }}"
+  cancel-in-progress: false
+
+jobs:
+  run_topic_pipeline:
+    name: Pipeline Determinístico — Tópico ${{ inputs.topic }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Configurar Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Configurar Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Executar pipeline do tópico selecionado
+        run: |
+          case "${{ inputs.topic }}" in
+            congresso)
+              node legislativo/conectores/coletar_dia_legislativo.mjs --dias=45
+              node legislativo/rodar_pipeline.mjs
+              node legislativo/testes/rodar_testes.mjs
+              node saidas/congresso_web/validar_congresso.js
+              ;;
+            emendas)
+              node transparencia/rodar_pipeline.mjs
+              node transparencia/testes/rodar_testes.mjs
+              node saidas/radar_emendas/validar_radar.js
+              ;;
+            meio_ambiente)
+              node meio_ambiente/rodar_pipeline.mjs
+              node meio_ambiente/testes/rodar_testes.mjs
+              node meio_ambiente/validador/auditar_meio_ambiente.mjs
+              node saidas/meio_ambiente_web/validar_meio_ambiente.js
+              ;;
+            pl_participativa)
+              node pl_participativa/rodar_pipeline.mjs
+              node pl_participativa/testes/rodar_testes.mjs
+              node pl_participativa/validador/auditar_participativo.mjs
+              node saidas/pl_participativa_web/validar_pl_participativa.js
+              ;;
+            economia_series)
+              python -m pip install --quiet requests pandas numpy
+              python dados/coletar_banco_central_1989_2026.py
+              python dados/processar_banco_central_1989_2026.py
+              python saidas/simulador_web/gerar_dados_simulador.py
+              node saidas/simulador_web/validar_simulador.js
+              ;;
+            ux_ui_auditoria)
+              echo "Executando apenas build + auditoria completa UX/UI WCAG 2.2 AA"
+              ;;
+          esac
+
+      - name: Recompilar Portal Unificado e rodar gates obrigatórios
+        run: |
+          node portal_mbc/scripts/build_portal.mjs
+          node portal_mbc/scripts/testar_autodescoberta.mjs
+          node portal_mbc/scripts/validar_portal.mjs
+          node portal_mbc/ux_ui/auditar_ux_ui.mjs
+          node portal_mbc/ux_ui/mapear_mudancas_ux.mjs
+          node portal_mbc/scripts/testar_mcp.mjs
+
+      - name: Validar suite Python do Control Plane
+        run: |
+          PYTHONPATH=control_plane/src python -m unittest discover -s control_plane/tests -v
+
+      - name: Comitar atualização na main (somente quando aprovado Tier 2)
+        if: inputs.publish_to_main == 'true'
+        run: |
+          git config user.name "mbc-control-plane-bot"
+          git config user.email "mbc-control-plane-bot@users.noreply.github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(topic:${{ inputs.topic }}): atualização auditada via Control Plane MBC"
+            git push
+          fi

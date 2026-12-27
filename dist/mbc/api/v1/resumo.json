@@ -1,5 +1,5 @@
 {
-  "gerado_em_utc": "2026-12-27T02:02:27.549Z",
+  "gerado_em_utc": "2026-12-27T02:37:36.476Z",
   "aviso_metodologico": "Portal cívico estritamente consultivo, aberto e apartidário. Exibe apenas dados de fontes oficiais com proveniência rastreável, sem emitir acusações ou juízos partidários.",
   "economia": {
     "periodo_historico": "1989–2026*",
@@ -192,11 +192,11 @@
         },
         {
           "label": "Rastreador de SUGs",
-          "href": "pl_participativa/index.html?tab=tab-rastreador"
+          "href": "pl_participativa/rastreador/index.html"
         },
         {
-          "label": "Construtor & Calculadora",
-          "href": "pl_participativa/index.html?tab=tab-construtor"
+          "label": "Construtor de PL",
+          "href": "pl_participativa/construtor/index.html"
         }
       ],
       "palavras_chave": [

@@ -213,7 +213,7 @@
         listaSugs.innerHTML = sugs
           .map((s) => `
             <li>
-              <a class="pulse-item" href="pl_participativa/index.html?tab=tab-rastreador">
+              <a class="pulse-item" href="pl_participativa/rastreador/index.html?q=${encodeURIComponent(s.identificacao)}">
                 <div>
                   <strong>${escapeHtml(s.identificacao)} · ${escapeHtml(s.tema_cidadao || 'Cidadania')}</strong>
                   <small>${escapeHtml((s.ementa || '').slice(0, 118))}${(s.ementa || '').length > 118 ? '…' : ''}</small>

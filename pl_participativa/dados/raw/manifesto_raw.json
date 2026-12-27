@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-27T02:02:26.032Z",
+  "gerado_em": "2026-12-27T02:37:35.794Z",
   "total_arquivos": 2,
   "arquivos": [
     {
@@ -14,8 +14,8 @@
       "arquivo": "eleitorado_tse_2026.json",
       "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
       "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
-      "coletado_em": "2026-12-27T02:02:26.026Z",
-      "raw_sha256": "cc2b0009c9a7346d533cca53db7ee6edf01eb1badb1a1d4ffd761e60a6429e7e",
+      "coletado_em": "2026-12-27T02:37:35.792Z",
+      "raw_sha256": "37165e56e7d9b32a6b16f38b81f85e40d1ab6456c28d7b9265430cb20cc8d3b8",
       "total_registros": 27
     }
   ]

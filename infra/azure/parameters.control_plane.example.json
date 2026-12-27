@@ -1,0 +1,15 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "projectPrefix": { "value": "mbcbr" },
+    "environment": { "value": "prod" },
+    "location": { "value": "brazilsouth" },
+    "foundryLocation": { "value": "eastus2" },
+    "existingLogicAppName": { "value": "mbcbr-prod-scheduler-artigos" },
+    "deployDefaultModels": { "value": true },
+    "miniModelName": { "value": "gpt-4.1-mini" },
+    "reasoningModelName": { "value": "gpt-4.1" },
+    "operatorPrincipalId": { "value": "" }
+  }
+}

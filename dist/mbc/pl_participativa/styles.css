@@ -151,6 +151,9 @@ body.mbc-has-shell .tabs-bar { top: var(--mbc-bar-h, 52px); }
   scrollbar-width: thin;
 }
 .tab-btn {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
   border: 1px solid transparent;
   background: transparent;
   color: var(--ink-soft);
@@ -410,6 +413,8 @@ body.mbc-has-shell .tabs-bar { top: var(--mbc-bar-h, 52px); }
 }
 .pl-home-card {
   text-align: left;
+  text-decoration: none;
+  color: var(--ink);
   background: var(--surface-warm);
   border: 1px solid var(--border);
   border-top: 4px solid var(--emerald);

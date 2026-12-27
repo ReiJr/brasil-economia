@@ -386,8 +386,84 @@
     }
   }
 
+  const DEFAULT_FLAGS = {
+    'pillar.meio_ambiente': { enabled: true, rollout_pct: 100, beta_only: false },
+    'pillar.pl_participativa': { enabled: true, rollout_pct: 100, beta_only: false },
+    'pillar.stf': { enabled: false, rollout_pct: 0, beta_only: false },
+    'ui.dark_mode': { enabled: false, rollout_pct: 0, beta_only: false },
+    'ui.article_carousel_preview': { enabled: false, rollout_pct: 0, beta_only: false },
+    'ui.home_quick_journeys_v2': { enabled: true, rollout_pct: 100, beta_only: false },
+    'ui.civic_alert_banner': { enabled: false, rollout_pct: 0, beta_only: false },
+    'ai.embedded_civic_assistant': { enabled: false, rollout_pct: 0, beta_only: false },
+  };
+
+  function isBetaSession() {
+    try {
+      const params = new URLSearchParams(window.location.search);
+      return params.get('beta') === '1' || params.get('preview') === 'mbc-beta';
+    } catch (_) {
+      return false;
+    }
+  }
+
+  function avaliarFlag(key, flagsMap) {
+    const entry = (flagsMap || window.MBC_FLAGS || DEFAULT_FLAGS)[key];
+    if (!entry) return false;
+    if (!entry.enabled) return false;
+    if (entry.beta_only) return isBetaSession();
+    return Number(entry.rollout_pct ?? 100) > 0;
+  }
+
+  function aplicarFeatureFlagsNoDom(flagsMap) {
+    window.MBC_FLAGS = flagsMap;
+    window.mbcFlagEnabled = function (key) {
+      return avaliarFlag(key, window.MBC_FLAGS);
+    };
+
+    document.querySelectorAll('[data-mbc-flag]').forEach((el) => {
+      const key = el.getAttribute('data-mbc-flag');
+      if (!key) return;
+      el.hidden = !avaliarFlag(key, flagsMap);
+    });
+
+    // Permite ocultar pilares plug-and-play desligados via feature flag sem quebrar build estático
+    ['meio_ambiente', 'pl_participativa', 'stf'].forEach((pillarId) => {
+      const flagKey = `pillar.${pillarId}`;
+      if (flagsMap[flagKey] && !avaliarFlag(flagKey, flagsMap)) {
+        document
+          .querySelectorAll(`#mbc-global-bar a[href*="${pillarId}/index.html"]`)
+          .forEach((a) => {
+            a.hidden = true;
+          });
+      }
+    });
+
+    document.documentElement.dataset.mbcFlagsReady = 'true';
+    window.dispatchEvent(new CustomEvent('mbc:flags-ready', { detail: flagsMap }));
+  }
+
+  function carregarFeatureFlagsRuntime() {
+    const merged = { ...DEFAULT_FLAGS };
+    aplicarFeatureFlagsNoDom(merged);
+
+    if (window.location.protocol !== 'http:' && window.location.protocol !== 'https:') {
+      return;
+    }
+
+    fetch(urlPara('api/v1/flags.json'), { cache: 'default' })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (!data || !data.flags) return;
+        aplicarFeatureFlagsNoDom({ ...DEFAULT_FLAGS, ...data.flags });
+      })
+      .catch(() => {
+        // Offline-first: mantém DEFAULT_FLAGS silenciosamente
+      });
+  }
+
   function init() {
     montarBarraGlobal();
+    carregarFeatureFlagsRuntime();
     // Aguarda um ciclo para garantir que o app.js do módulo já populou os selects
     setTimeout(aplicarDeepLinks, 60);
   }

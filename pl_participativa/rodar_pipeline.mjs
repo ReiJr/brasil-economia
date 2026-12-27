@@ -10,6 +10,7 @@ import { coletarDadosParticipativos } from './conectores/coletar_sugs_senado.mjs
 import { construirBancoParticipativo } from './banco/construir_banco.mjs';
 import { gerarConteudoParticipativo } from './conteudo/gerar_conteudo_pl.mjs';
 import { auditarParticipativo } from './validador/auditar_participativo.mjs';
+import { gerarPaginasWebPl } from './gerar_paginas_web.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -40,8 +41,9 @@ export async function rodarPipelineParticipativo({ offline = false } = {}) {
   fs.mkdirSync(path.dirname(OUT_WEB_JS), { recursive: true });
   const jsContent = `// Arquivo gerado automaticamente por pl_participativa/rodar_pipeline.mjs\n// Nao editar manualmente.\nwindow.PL_PARTICIPATIVA_MBC_DATA = ${JSON.stringify(bundle)};\n`;
   fs.writeFileSync(OUT_WEB_JS, jsContent, 'utf8');
-  console.log(`PUBLICADO: ${OUT_WEB_JS} (${Buffer.byteLength(jsContent, 'utf8')} bytes) — Aprovado pelo Agente 2.`);
-  return { col, dbRes, parecer };
+  const paginasWeb = gerarPaginasWebPl();
+  console.log(`PUBLICADO: ${OUT_WEB_JS} (${Buffer.byteLength(jsContent, 'utf8')} bytes) + ${paginasWeb.length} páginas MPA — Aprovado pelo Agente 2.`);
+  return { col, dbRes, parecer, paginasWeb };
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {

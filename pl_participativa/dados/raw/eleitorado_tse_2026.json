@@ -2,7 +2,7 @@
   "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
   "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
   "ano_referencia": 2026,
-  "coletado_em": "2026-12-27T02:02:26.026Z",
+  "coletado_em": "2026-12-27T02:37:35.792Z",
   "nota_metodologica": "Referência oficial do eleitorado brasileiro (TSE ciclo 2024–2026, ~158,7 milhões de eleitores aptos incluindo exterior). Para protocolo formal em Câmara Municipal ou Câmara dos Deputados, confirme sempre o número exato vigente no cartório eleitoral / Portal de Estatísticas do TSE na data do protocolo.",
   "total_eleitores_brasil": 158700000,
   "total_eleitores_27_ufs": 159085000,

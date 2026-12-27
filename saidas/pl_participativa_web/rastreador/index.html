@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b4f3a" />
+  <meta name="description" content="Acompanhe ao vivo todas as Sugestões Legislativas (SUGs) na CDH do Senado Federal (2024–2026) com relator, situação oficial, dias paradas e distinção entre Ideia Legislativa (20k) e enquete da SUG." />
+  <link rel="canonical" href="https://brasilconhece.com.br/pl_participativa/rastreador/" />
+  <meta property="og:site_name" content="Movimento Brasil Conhece (MBC)" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Rastreador de SUGs no Senado (CDH) — Ideias Populares ao Vivo — Portal MBC" />
+  <meta property="og:description" content="Acompanhe ao vivo todas as Sugestões Legislativas (SUGs) na CDH do Senado Federal (2024–2026) com relator, situação oficial, dias paradas e distinção entre Ideia Legislativa (20k) e enquete da SUG." />
+  <meta property="og:url" content="https://brasilconhece.com.br/pl_participativa/rastreador/" />
+  <title>Rastreador de SUGs no Senado (CDH) — Ideias Populares ao Vivo — Portal MBC</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Rastreador de SUGs no Senado (CDH) — Ideias Populares ao Vivo — Portal MBC","description":"Acompanhe ao vivo todas as Sugestões Legislativas (SUGs) na CDH do Senado Federal (2024–2026) com relator, situação oficial, dias paradas e distinção entre Ideia Legislativa (20k) e enquete da SUG.","url":"https://brasilconhece.com.br/pl_participativa/rastreador/","inLanguage":"pt-BR","isAccessibleForFree":true},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://brasilconhece.com.br/"},{"@type":"ListItem","position":2,"name":"Propor Lei","item":"https://brasilconhece.com.br/pl_participativa/"},{"@type":"ListItem","position":3,"name":"Rastreador de SUGs (Senado)","item":"https://brasilconhece.com.br/pl_participativa/rastreador/"}]}]}</script>
+</head>
+<body class="mode-cidadao" data-pl-page="rastreador" data-pl-root="../">
+  <header class="hero">
+    <div class="container">
+      <div class="hero-top">
+        <div>
+          <div class="hero-eyebrow">
+            <span class="hero-dot" aria-hidden="true"></span>
+            <span>Pilar 5 · Democracia Participativa · Art. 61 §2º &amp; Art. 29 XIII CF/88</span>
+          </div>
+          <h1>Rastreador Público de Sugestões Populares (SUGs) no Senado</h1>
+          <p class="hero-lead">Acompanhe ao vivo as <strong>Ideias Legislativas</strong> que bateram <strong>20.000 apoios</strong> no e-Cidadania e viraram <strong>SUG</strong> na Comissão de Direitos Humanos (CDH): relator, situação atual e dias sem movimentação.</p>
+        </div>
+
+        <div class="mode-switch" role="group" aria-label="Modo de leitura">
+          <button type="button" class="mode-btn active" data-mode="cidadao" aria-pressed="true">Modo Cidadão</button>
+          <button type="button" class="mode-btn" data-mode="auditoria" aria-pressed="false">Modo Auditoria</button>
+        </div>
+      </div>
+
+      <div class="kpi-strip">
+        <div class="kpi-box">
+          <strong id="kpi-total-sugs">—</strong>
+          <span>SUGs do Senado monitoradas (2024–2026)</span>
+        </div>
+        <div class="kpi-box">
+          <strong id="kpi-sugs-tram">—</strong>
+          <span>Em tramitação ativa na CDH do Senado</span>
+        </div>
+        <div class="kpi-box">
+          <strong id="kpi-sugs-pl">—</strong>
+          <span>Aprovadas / convertidas em proposição</span>
+        </div>
+        <div class="kpi-box">
+          <strong id="kpi-meta-senado">20.000</strong>
+          <span>Apoios na Ideia p/ virar SUG no Senado</span>
+        </div>
+        <div class="kpi-box">
+          <strong id="kpi-meta-federal">1,59 mi</strong>
+          <span>1% do eleitorado (Iniciativa Popular Federal)</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="protocol-banner" role="note">
+    <div class="container protocol-inner">
+      <p>
+        <strong>Zero coleta de CPF / Título de Eleitor (LGPD):</strong> o construtor de minuta e a folha de assinaturas rodam 100% no seu navegador. O apoio digital oficial acontece direto no <strong>e-Cidadania do Senado (Gov.br)</strong>.
+      </p>
+      <span class="protocol-meta" id="meta-auditoria">Dados oficiais: Senado Federal + TSE</span>
+    </div>
+  </div>
+
+  <nav class="tabs-bar" aria-label="Seções da Oficina de PL Participativa">
+    <div class="container tabs-inner">
+      <a class="tab-btn" href="../index.html">Início &amp; Vídeos</a>
+      <a class="tab-btn" href="../caminhos/index.html">4 Caminhos &amp; Propostas</a>
+      <a class="tab-btn active" href="../rastreador/index.html" aria-current="page">Rastreador de SUGs (Senado)</a>
+      <a class="tab-btn" href="../construtor/index.html">Construtor de Minuta PL</a>
+      <a class="tab-btn" href="../calculadora/index.html">Calculadora TSE</a>
+      <a class="tab-btn" href="../glossario/index.html">Glossário &amp; Regras</a>
+    </div>
+  </nav>
+
+  <main class="main-content" id="conteudo-principal">
+    <div class="container">
+      <div id="live-status" class="sr-only" role="status" aria-live="polite"></div>
+
+      <!-- SUBPÁGINA: RASTREADOR DE SUGs DO SENADO (CDH) -->
+      <section id="tab-rastreador" class="tab-panel active" aria-labelledby="h2-rastreador">
+        <div class="card">
+          <h2 id="h2-rastreador">Rastreador Público de Sugestões Populares (SUGs) no Senado</h2>
+          <p class="card-sub">
+            Acompanhe ao vivo as <strong>Ideias Legislativas</strong> que já bateram <strong>20.000 apoios</strong> no e-Cidadania (ou foram enviadas por entidades civis pelo Art. 102-E RISF) e viraram <strong>SUG</strong> na Comissão de Direitos Humanos (CDH).
+          </p>
+
+          <div class="ideia-vs-sug-box" role="note" aria-label="Diferença entre Ideia Legislativa e SUG">
+            <div class="ivs-step is-main">
+              <span class="pill pill-emerald">Fase 1 · Onde seu voto é obrigatório</span>
+              <strong>Ideia Legislativa (e-Cidadania)</strong>
+              <p>Precisa atingir <strong>20.000 apoios em 4 meses</strong>. É essa votação que abre obrigatoriamente a porta do Senado e transforma a Ideia em SUG.</p>
+              <a class="btn btn-primary btn-sm" href="https://www12.senado.leg.br/ecidadania/principalideia" target="_blank" rel="noopener noreferrer">Apoiar ou criar Ideia no e-Cidadania ↗</a>
+            </div>
+            <div class="ivs-arrow" aria-hidden="true">→</div>
+            <div class="ivs-step">
+              <span class="pill pill-blue">Fase 2 · Acompanhamento abaixo</span>
+              <strong>Virou SUG na CDH do Senado</strong>
+              <p>A enquete <em>"Sim / Não"</em> que aparece zerada na ficha da SUG é <strong>apenas termômetro político</strong> (não vinculante). Aqui quem decide são o <strong>relator e os senadores</strong> — por isso monitoramos dias parados e pauta.</p>
+            </div>
+          </div>
+
+          <div class="mini-kpi-grid" id="sug-mini-kpis"></div>
+
+          <div class="filters-grid">
+            <label class="grow">
+              Buscar por tema, palavra-chave, número ou relator
+              <input type="search" id="filtro-sug-busca" class="search-input" aria-label="Buscar SUGs do Senado por tema, palavra-chave, número ou relator" placeholder="Ex.: BPC, imposto, saúde, servidor, Flávio Arns..." />
+            </label>
+            <label>
+              Recorte rápido
+              <select id="filtro-sug-status" class="select-input">
+                <option value="todas">Todas as SUGs (2024–2026)</option>
+                <option value="tramitando">Em tramitação na CDH</option>
+                <option value="paradas90">Tramitando sem mover há 90+ dias</option>
+                <option value="aprovadas">Aprovadas / transformadas em PL</option>
+              </select>
+            </label>
+            <label>
+              Tema cidadão
+              <select id="filtro-sug-tema" class="select-input">
+                <option value="">Todos os temas</option>
+              </select>
+            </label>
+            <label>
+              Ano
+              <select id="filtro-sug-ano" class="select-input">
+                <option value="">Todos os anos</option>
+                <option value="2026">2026</option>
+                <option value="2025">2025</option>
+                <option value="2024">2024</option>
+              </select>
+            </label>
+            <label>
+              Ordenar por
+              <select id="filtro-sug-ordem" class="select-input">
+                <option value="recentes">Mais recentes primeiro</option>
+                <option value="paradas_desc">Mais dias sem movimentação</option>
+              </select>
+            </label>
+          </div>
+
+          <p class="results-meta" id="contagem-sugs">Carregando SUGs oficiais...</p>
+          <div id="lista-sugs" class="cards-stack"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Movimento Brasil Conhece (MBC) — Pilar 5 · Propor Lei (PL Participativa)</strong>
+        <p>Constituição Federal (Art. 29 XIII &amp; Art. 61 §2º) · Lei 9.709/1998 · API Dados Abertos Senado · TSE · Zero CDNs.</p>
+      </div>
+      <div class="footer-links">
+        <a href="../../index.html">Início MBC</a>
+        <a href="../../congresso/index.html">Congresso</a>
+        <a href="../../emendas/index.html">Emendas</a>
+        <a href="../../meio_ambiente/index.html">Meio Ambiente</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../dados_pl_participativa.js"></script>
+  <script src="../app.js"></script>
+</body>
+</html>

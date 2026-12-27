@@ -23,6 +23,10 @@ param swaSku string = 'Free'
 @description('Imagem inicial do Container App (substituída no primeiro deploy CI/CD)')
 param containerImage string = 'mcr.microsoft.com/azuredocs/containerapps-helloworld:latest'
 
+@description('Modo de revisões do Container App público (Multiple habilita canary e rollback instantâneo pelo Control Plane)')
+@allowed(['Single', 'Multiple'])
+param mcpActiveRevisionsMode string = 'Multiple'
+
 @description('Orçamento mensal em USD para alerta de FinOps')
 @minValue(10)
 @maxValue(500)
@@ -154,7 +158,7 @@ resource mcpContainerApp 'Microsoft.App/containerApps@2024-03-01' = {
   properties: {
     managedEnvironmentId: acaEnv.id
     configuration: {
-      activeRevisionsMode: 'Single'
+      activeRevisionsMode: mcpActiveRevisionsMode
       ingress: {
         external: true
         targetPort: 8080

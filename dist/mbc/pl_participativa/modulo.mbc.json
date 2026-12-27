@@ -16,8 +16,8 @@
   ],
   "acoes": [
     { "label": "Abrir Oficina de PL", "href": "pl_participativa/index.html", "primary": true },
-    { "label": "Rastreador de SUGs", "href": "pl_participativa/index.html?tab=tab-rastreador" },
-    { "label": "Construtor & Calculadora", "href": "pl_participativa/index.html?tab=tab-construtor" }
+    { "label": "Rastreador de SUGs", "href": "pl_participativa/rastreador/index.html" },
+    { "label": "Construtor de PL", "href": "pl_participativa/construtor/index.html" }
   ],
   "palavras_chave": [
     "propor lei",

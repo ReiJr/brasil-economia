@@ -58,15 +58,46 @@
     `Senado Federal + TSE · Atualizado em ${fmtDataBr(DATA.meta?.gerado_em)} · Agente 2: ${DATA.parecer_agente2?.veredito || 'APROVADO'}`
   );
 
-  // 2. Navegação por Abas + Modo Cidadão/Auditoria
+  const PL_ROOT = document.body?.dataset?.plRoot || '';
+  const PL_PAGE = document.body?.dataset?.plPage || 'inicio';
+
+  const TAB_TO_PAGE = {
+    'tab-inicio': `${PL_ROOT}index.html`,
+    'tab-vitrine': `${PL_ROOT}caminhos/index.html`,
+    'tab-rastreador': `${PL_ROOT}rastreador/index.html`,
+    'tab-construtor': `${PL_ROOT}construtor/index.html`,
+    'tab-calculadora': `${PL_ROOT}calculadora/index.html`,
+    'tab-glossario': `${PL_ROOT}glossario/index.html`,
+  };
+
+  // Compatibilidade retroativa: redireciona URLs antigas (?tab=tab-*) para a subpágina dedicada
+  try {
+    const legacyParams = new URLSearchParams(window.location.search);
+    const legacyTab = (legacyParams.get('tab') || '').trim();
+    if (PL_PAGE === 'inicio' && legacyTab && legacyTab !== 'tab-inicio' && TAB_TO_PAGE[legacyTab]) {
+      legacyParams.delete('tab');
+      const qs = legacyParams.toString();
+      window.location.replace(`${TAB_TO_PAGE[legacyTab]}${qs ? `?${qs}` : ''}`);
+      return;
+    }
+  } catch {
+    // noop
+  }
+
+  // 2. Navegação por Abas/Páginas + Modo Cidadão/Auditoria
   function ativarAba(tabId) {
-    if (!document.getElementById(tabId)) return;
-    document.querySelectorAll('.tab-panel').forEach((p) => p.classList.toggle('active', p.id === tabId));
-    document.querySelectorAll('.tab-btn').forEach((b) => {
-      const ativo = b.dataset.tab === tabId;
-      b.classList.toggle('active', ativo);
-      b.setAttribute('aria-selected', String(ativo));
-    });
+    if (document.getElementById(tabId)) {
+      document.querySelectorAll('.tab-panel').forEach((p) => p.classList.toggle('active', p.id === tabId));
+      document.querySelectorAll('.tab-btn').forEach((b) => {
+        const ativo = b.dataset.tab === tabId;
+        b.classList.toggle('active', ativo);
+        b.setAttribute('aria-selected', String(ativo));
+      });
+      return;
+    }
+    if (TAB_TO_PAGE[tabId]) {
+      window.location.href = TAB_TO_PAGE[tabId];
+    }
   }
   window.mbcAtivarAbaPl = ativarAba;
 
@@ -111,27 +142,17 @@
             <p><strong>Limite honesto:</strong> ${esc(c.limite_honesto)}</p>
           </div>
           <div class="actions-row">
-            <button type="button" class="btn btn-secondary btn-sm btn-watch-via" data-via="${esc(c.id)}">▶ Assistir vídeo (1 min)</button>
+            <a class="btn btn-secondary btn-sm" href="${PL_ROOT}index.html?video=${encodeURIComponent(c.id)}#secao-videos-caminhos">▶ Assistir vídeo (1 min)</a>
             <a class="btn btn-secondary btn-sm" href="${esc(c.url_oficial)}" target="_blank" rel="noopener noreferrer">${esc(c.url_label)} ↗</a>
             ${
               c.id === 'ecidadania_senado'
-                ? '<button type="button" class="btn btn-primary btn-sm btn-go-rastreador">Ver SUGs no Senado →</button>'
-                : '<button type="button" class="btn btn-primary btn-sm btn-go-calc">Calcular assinaturas →</button>'
+                ? `<a class="btn btn-primary btn-sm" href="${PL_ROOT}rastreador/index.html">Ver SUGs no Senado →</a>`
+                : `<a class="btn btn-primary btn-sm" href="${PL_ROOT}calculadora/index.html">Calcular assinaturas →</a>`
             }
           </div>
         </article>`
       )
       .join('');
-
-    gridCaminhos.querySelectorAll('.btn-watch-via').forEach((b) =>
-      b.addEventListener('click', () => {
-        if (typeof window.abrirVideoCaminhoPl === 'function') {
-          window.abrirVideoCaminhoPl(b.dataset.via, true);
-        }
-      })
-    );
-    gridCaminhos.querySelectorAll('.btn-go-rastreador').forEach((b) => b.addEventListener('click', () => ativarAba('tab-rastreador')));
-    gridCaminhos.querySelectorAll('.btn-go-calc').forEach((b) => b.addEventListener('click', () => ativarAba('tab-calculadora')));
   }
 
   document.querySelectorAll('#wizard-caminhos .chip').forEach((ch) => {
@@ -173,22 +194,13 @@
 
           <div class="actions-row">
             <a class="btn btn-primary" href="${esc(p.url_ecidadania)}" target="_blank" rel="noopener noreferrer">Abrir e-Cidadania do Senado (Gov.br) ↗</a>
-            <button type="button" class="btn btn-secondary btn-usar-no-builder" data-slug="${esc(p.slug)}">Personalizar no Construtor de PL</button>
-            <a class="btn btn-secondary" href="propostas/${esc(p.slug)}/index.html">Página dedicada (compartilhar) ↗</a>
-            <a class="btn btn-secondary" href="../${esc(p.fonte_dados_mbc)}">Ver dados no MBC →</a>
+            <a class="btn btn-secondary" href="${PL_ROOT}construtor/index.html?proposta=${encodeURIComponent(p.slug)}">Personalizar no Construtor de PL</a>
+            <a class="btn btn-secondary" href="${PL_ROOT}propostas/${esc(p.slug)}/index.html">Página dedicada (compartilhar) ↗</a>
+            <a class="btn btn-secondary" href="${PL_ROOT}../${esc(p.fonte_dados_mbc)}">Ver dados no MBC →</a>
           </div>
         </article>`
       )
       .join('');
-
-    listaPropostas.querySelectorAll('.btn-usar-no-builder').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const alvo = (DATA.propostas_piloto || []).find((x) => x.slug === btn.dataset.slug);
-        if (alvo) carregarPropostaNoBuilder(alvo);
-        ativarAba('tab-construtor');
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      });
-    });
   }
 
   // 4. Rastreador de SUGs do Senado (CDH)

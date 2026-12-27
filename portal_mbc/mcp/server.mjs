@@ -37,6 +37,61 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const ROOT = path.resolve(__dirname, '..', '..');
 const DIST_DIR = path.join(ROOT, 'dist', 'mbc');
+const FLAGS_SCHEMA_PATH = path.join(ROOT, 'control_plane', 'catalog', 'feature_flags_schema.json');
+const FLAGS_LOCAL_OVERRIDE_PATH = path.join(ROOT, 'control_plane', '.state', 'flags_override.json');
+
+function carregarFeatureFlagsRuntime() {
+  const compact = {};
+  let schemaVersion = '1.0.0';
+  let source = 'static_defaults';
+
+  if (fs.existsSync(FLAGS_SCHEMA_PATH)) {
+    const schema = JSON.parse(fs.readFileSync(FLAGS_SCHEMA_PATH, 'utf8'));
+    schemaVersion = schema.schema_version || '1.0.0';
+    for (const [k, v] of Object.entries(schema.flags || {})) {
+      compact[k] = {
+        enabled: Boolean(v.enabled),
+        rollout_pct: Number(v.rollout_pct ?? (v.enabled ? 100 : 0)),
+        beta_only: Boolean(v.beta_only),
+        ...(v.payload ? { payload: v.payload } : {}),
+      };
+    }
+    source = 'control_plane_schema';
+  }
+
+  if (fs.existsSync(FLAGS_LOCAL_OVERRIDE_PATH)) {
+    try {
+      const overrides = JSON.parse(fs.readFileSync(FLAGS_LOCAL_OVERRIDE_PATH, 'utf8'));
+      for (const [k, v] of Object.entries(overrides || {})) {
+        if (compact[k]) {
+          compact[k] = { ...compact[k], ...v };
+        }
+      }
+      source = 'control_plane_local_override';
+    } catch {
+      // mantém defaults seguros em caso de arquivo parcial
+    }
+  }
+
+  if (process.env.MBC_FLAGS_JSON) {
+    try {
+      const envFlags = JSON.parse(process.env.MBC_FLAGS_JSON);
+      for (const [k, v] of Object.entries(envFlags || {})) {
+        compact[k] = { ...(compact[k] || {}), ...v };
+      }
+      source = 'azure_app_configuration_env';
+    } catch {
+      // fallback seguro
+    }
+  }
+
+  return {
+    schema_version: schemaVersion,
+    source,
+    generated_at_utc: new Date().toISOString(),
+    flags: compact,
+  };
+}
 
 const SERVER_INFO = {
   name: 'movimento-brasil-conhece-mcp',
@@ -469,8 +524,9 @@ function iniciarHttp(port, host = '127.0.0.1') {
       return;
     }
 
-    // Endpoint MCP JSON-RPC (Streamable HTTP simplificado)
+    // Endpoint MCP JSON-RPC (Streamable HTTP simplificado + telemetria estruturada p/ Log Analytics)
     if (url.pathname === '/mcp' && req.method === 'POST') {
+      const startedAt = Date.now();
       let body = '';
       req.on('data', (chunk) => {
         body += chunk;
@@ -480,6 +536,17 @@ function iniciarHttp(port, host = '127.0.0.1') {
         try {
           const parsed = JSON.parse(body || '{}');
           const resp = processarJsonRpc(parsed);
+          if (parsed.method === 'tools/call') {
+            console.log(
+              JSON.stringify({
+                event: 'mbc_mcp_tool_call',
+                tool: parsed.params?.name || 'unknown',
+                ok: !resp?.error,
+                latency_ms: Date.now() - startedAt,
+                ts_utc: new Date().toISOString(),
+              })
+            );
+          }
           if (!resp) {
             res.writeHead(202);
             res.end();
@@ -490,6 +557,17 @@ function iniciarHttp(port, host = '127.0.0.1') {
           enviarJson(res, 400, { jsonrpc: '2.0', id: null, error: { code: -32700, message: 'JSON inválido' } });
         }
       });
+      return;
+    }
+
+    // Feature Flags runtime (somente leitura, governadas pelo Control Plane / Azure App Configuration)
+    if (url.pathname === '/api/v1/flags.json' && req.method === 'GET') {
+      res.writeHead(200, {
+        'Content-Type': 'application/json; charset=utf-8',
+        'Cache-Control': 'public, max-age=60, stale-while-revalidate=300',
+        'Access-Control-Allow-Origin': '*',
+      });
+      res.end(JSON.stringify(carregarFeatureFlagsRuntime(), null, 2));
       return;
     }
 

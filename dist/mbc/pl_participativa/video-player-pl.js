@@ -533,21 +533,26 @@
 
     container.querySelector('#pl-vid-cta').addEventListener('click', (e) => {
       const tab = e.currentTarget.dataset.jumpTab;
-      if (tab && typeof window.mbcAtivarAbaPl === 'function') {
-        pararTudo();
+      const mapaUrl = {
+        'tab-vitrine': 'caminhos/index.html',
+        'tab-rastreador': 'rastreador/index.html',
+        'tab-construtor': 'construtor/index.html',
+        'tab-calculadora': 'calculadora/index.html',
+        'tab-glossario': 'glossario/index.html',
+      };
+      pararTudo();
+      if (tab && mapaUrl[tab]) {
+        window.location.href = mapaUrl[tab];
+      } else if (tab && typeof window.mbcAtivarAbaPl === 'function') {
         window.mbcAtivarAbaPl(tab);
-        window.scrollTo({ top: 0, behavior: 'smooth' });
       }
     });
 
     window.abrirVideoCaminhoPl = (viaId, autoPlay) => {
-      if (typeof window.mbcAtivarAbaPl === 'function') {
-        window.mbcAtivarAbaPl('tab-inicio');
-      }
       selecionarVia(viaId, Boolean(autoPlay));
     };
 
-    // Carregar manifesto oficial de áudios neurais
+    // Carregar manifesto oficial de áudios neurais e checar ?video=<viaId>
     fetch('video/audio/manifest_audio.json')
       .then((r) => (r.ok ? r.json() : null))
       .then((json) => {
@@ -555,6 +560,10 @@
           manifestCache = json.videos;
           videosMap = json.videos;
         }
+        try {
+          const qp = new URLSearchParams(window.location.search).get('video');
+          if (qp && videosMap[qp]) viaAtiva = qp;
+        } catch (_e) {}
         renderizarCena();
       })
       .catch(() => {

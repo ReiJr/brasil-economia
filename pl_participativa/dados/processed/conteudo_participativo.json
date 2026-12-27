@@ -1,7 +1,7 @@
 {
   "meta": {
     "pilar": "pl_participativa",
-    "gerado_em": "2026-12-27T02:02:26.786Z",
+    "gerado_em": "2026-12-27T02:37:36.161Z",
     "versao": "1.0.0",
     "aviso_metodologico": "Ferramenta educativa, apartidária e 100% consultiva. Na Fase 1, o Portal MBC não coleta nem armazena CPF, título de eleitor ou assinaturas (conformidade plena com a LGPD). O rastreador de SUGs exibe exclusivamente dados oficiais da API do Senado Federal sem emitir acusações.",
     "fontes": [
@@ -9,8 +9,8 @@
         "arquivo": "eleitorado_tse_2026.json",
         "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
         "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
-        "coletado_em": "2026-12-27T02:02:26.026Z",
-        "raw_sha256": "cc2b0009c9a7346d533cca53db7ee6edf01eb1badb1a1d4ffd761e60a6429e7e"
+        "coletado_em": "2026-12-27T02:37:35.792Z",
+        "raw_sha256": "37165e56e7d9b32a6b16f38b81f85e40d1ab6456c28d7b9265430cb20cc8d3b8"
       },
       {
         "arquivo": "sugs_senado.json",
@@ -2125,8 +2125,8 @@
         "ano_referencia": 2026,
         "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
         "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
-        "coletado_em": "2026-12-27T02:02:26.026Z",
-        "raw_sha256": "cc2b0009c9a7346d533cca53db7ee6edf01eb1badb1a1d4ffd761e60a6429e7e"
+        "coletado_em": "2026-12-27T02:37:35.792Z",
+        "raw_sha256": "37165e56e7d9b32a6b16f38b81f85e40d1ab6456c28d7b9265430cb20cc8d3b8"
       },
       {
         "uf": "MG",
@@ -2140,8 +2140,8 @@
         "ano_referencia": 2026,
         "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
         "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
-        "coletado_em": "2026-12-27T02:02:26.026Z",
-        "raw_sha256": "cc2b0009c9a7346d533cca53db7ee6edf01eb1badb1a1d4ffd761e60a6429e7e"
+        "coletado_em": "2026-12-27T02:37:35.792Z",
+        "raw_sha256": "37165e56e7d9b32a6b16f38b81f85e40d1ab6456c28d7b9265430cb20cc8d3b8"
       },
       {
         "uf": "RJ",
@@ -2155,8 +2155,8 @@
         "ano_referencia": 2026,
         "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
         "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
-        "coletado_em": "2026-12-27T02:02:26.026Z",
-        "raw_sha256": "cc2b0009c9a7346d533cca53db7ee6edf01eb1badb1a1d4ffd761e60a6429e7e"
+        "coletado_em": "2026-12-27T02:37:35.792Z",
+        "raw_sha256": "37165e56e7d9b32a6b16f38b81f85e40d1ab6456c28d7b9265430cb20cc8d3b8"
       },
       {
         "uf": "BA",
@@ -2170,8 +2170,8 @@
         "ano_referencia": 2026,
         "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
         "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
-        "coletado_em": "2026-12-27T02:02:26.026Z",
-        "raw_sha256": "cc2b0009c9a7346d533cca53db7ee6edf01eb1badb1a1d4ffd761e60a6429e7e"
+        "coletado_em": "2026-12-27T02:37:35.792Z",
+        "raw_sha256": "37165e56e7d9b32a6b16f38b81f85e40d1ab6456c28d7b9265430cb20cc8d3b8"
       },
       {
         "uf": "RS",
@@ -2185,8 +2185,8 @@
         "ano_referencia": 2026,
         "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
         "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
-        "coletado_em": "2026-12-27T02:02:26.026Z",
-        "raw_sha256": "cc2b0009c9a7346d533cca53db7ee6edf01eb1badb1a1d4ffd761e60a6429e7e"
+        "coletado_em": "2026-12-27T02:37:35.792Z",
+        "raw_sha256": "37165e56e7d9b32a6b16f38b81f85e40d1ab6456c28d7b9265430cb20cc8d3b8"
       },
       {
         "uf": "PR",
@@ -2200,8 +2200,8 @@
         "ano_referencia": 2026,
         "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
         "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
-        "coletado_em": "2026-12-27T02:02:26.026Z",
-        "raw_sha256": "cc2b0009c9a7346d533cca53db7ee6edf01eb1badb1a1d4ffd761e60a6429e7e"
+        "coletado_em": "2026-12-27T02:37:35.792Z",
+        "raw_sha256": "37165e56e7d9b32a6b16f38b81f85e40d1ab6456c28d7b9265430cb20cc8d3b8"
       },
       {
         "uf": "PE",
@@ -2215,8 +2215,8 @@
         "ano_referencia": 2026,
         "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
         "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
-        "coletado_em": "2026-12-27T02:02:26.026Z",
-        "raw_sha256": "cc2b0009c9a7346d533cca53db7ee6edf01eb1badb1a1d4ffd761e60a6429e7e"
+        "coletado_em": "2026-12-27T02:37:35.792Z",
+        "raw_sha256": "37165e56e7d9b32a6b16f38b81f85e40d1ab6456c28d7b9265430cb20cc8d3b8"
       },
       {
         "uf": "CE",
@@ -2230,8 +2230,8 @@
         "ano_referencia": 2026,
         "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
         "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
-        "coletado_em": "2026-12-27T02:02:26.026Z",
-        "raw_sha256": "cc2b0009c9a7346d533cca53db7ee6edf01eb1badb1a1d4ffd761e60a6429e7e"
+        "coletado_em": "2026-12-27T02:37:35.792Z",
+        "raw_sha256": "37165e56e7d9b32a6b16f38b81f85e40d1ab6456c28d7b9265430cb20cc8d3b8"
       },
       {
         "uf": "PA",
@@ -2245,8 +2245,8 @@
         "ano_referencia": 2026,
         "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
         "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
-        "coletado_em": "2026-12-27T02:02:26.026Z",
-        "raw_sha256": "cc2b0009c9a7346d533cca53db7ee6edf01eb1badb1a1d4ffd761e60a6429e7e"
+        "coletado_em": "2026-12-27T02:37:35.792Z",
+        "raw_sha256": "37165e56e7d9b32a6b16f38b81f85e40d1ab6456c28d7b9265430cb20cc8d3b8"
       },
       {
         "uf": "SC",
@@ -2260,8 +2260,8 @@
         "ano_referencia": 2026,
         "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
         "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
-        "coletado_em": "2026-12-27T02:02:26.026Z",
-        "raw_sha256": "cc2b0009c9a7346d533cca53db7ee6edf01eb1badb1a1d4ffd761e60a6429e7e"
+        "coletado_em": "2026-12-27T02:37:35.792Z",
+        "raw_sha256": "37165e56e7d9b32a6b16f38b81f85e40d1ab6456c28d7b9265430cb20cc8d3b8"
       },
       {
         "uf": "MA",
@@ -2275,8 +2275,8 @@
         "ano_referencia": 2026,
         "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
         "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
-        "coletado_em": "2026-12-27T02:02:26.026Z",
-        "raw_sha256": "cc2b0009c9a7346d533cca53db7ee6edf01eb1badb1a1d4ffd761e60a6429e7e"
+        "coletado_em": "2026-12-27T02:37:35.792Z",
+        "raw_sha256": "37165e56e7d9b32a6b16f38b81f85e40d1ab6456c28d7b9265430cb20cc8d3b8"
       },
       {
         "uf": "GO",
@@ -2290,8 +2290,8 @@
         "ano_referencia": 2026,
         "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
         "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
-        "coletado_em": "2026-12-27T02:02:26.026Z",
-        "raw_sha256": "cc2b0009c9a7346d533cca53db7ee6edf01eb1badb1a1d4ffd761e60a6429e7e"
+        "coletado_em": "2026-12-27T02:37:35.792Z",
+        "raw_sha256": "37165e56e7d9b32a6b16f38b81f85e40d1ab6456c28d7b9265430cb20cc8d3b8"
       },
       {
         "uf": "PB",
@@ -2305,8 +2305,8 @@
         "ano_referencia": 2026,
         "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
         "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
-        "coletado_em": "2026-12-27T02:02:26.026Z",
-        "raw_sha256": "cc2b0009c9a7346d533cca53db7ee6edf01eb1badb1a1d4ffd761e60a6429e7e"
+        "coletado_em": "2026-12-27T02:37:35.792Z",
+        "raw_sha256": "37165e56e7d9b32a6b16f38b81f85e40d1ab6456c28d7b9265430cb20cc8d3b8"
       },
       {
         "uf": "ES",
@@ -2320,8 +2320,8 @@
         "ano_referencia": 2026,
         "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
         "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
-        "coletado_em": "2026-12-27T02:02:26.026Z",
-        "raw_sha256": "cc2b0009c9a7346d533cca53db7ee6edf01eb1badb1a1d4ffd761e60a6429e7e"
+        "coletado_em": "2026-12-27T02:37:35.792Z",
+        "raw_sha256": "37165e56e7d9b32a6b16f38b81f85e40d1ab6456c28d7b9265430cb20cc8d3b8"
       },
       {
         "uf": "AM",
@@ -2335,8 +2335,8 @@
         "ano_referencia": 2026,
         "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
         "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
-        "coletado_em": "2026-12-27T02:02:26.026Z",
-        "raw_sha256": "cc2b0009c9a7346d533cca53db7ee6edf01eb1badb1a1d4ffd761e60a6429e7e"
+        "coletado_em": "2026-12-27T02:37:35.792Z",
+        "raw_sha256": "37165e56e7d9b32a6b16f38b81f85e40d1ab6456c28d7b9265430cb20cc8d3b8"
       },
       {
         "uf": "PI",
@@ -2350,8 +2350,8 @@
         "ano_referencia": 2026,
         "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
         "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
-        "coletado_em": "2026-12-27T02:02:26.026Z",
-        "raw_sha256": "cc2b0009c9a7346d533cca53db7ee6edf01eb1badb1a1d4ffd761e60a6429e7e"
+        "coletado_em": "2026-12-27T02:37:35.792Z",
+        "raw_sha256": "37165e56e7d9b32a6b16f38b81f85e40d1ab6456c28d7b9265430cb20cc8d3b8"
       },
       {
         "uf": "RN",
@@ -2365,8 +2365,8 @@
         "ano_referencia": 2026,
         "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
         "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
-        "coletado_em": "2026-12-27T02:02:26.026Z",
-        "raw_sha256": "cc2b0009c9a7346d533cca53db7ee6edf01eb1badb1a1d4ffd761e60a6429e7e"
+        "coletado_em": "2026-12-27T02:37:35.792Z",
+        "raw_sha256": "37165e56e7d9b32a6b16f38b81f85e40d1ab6456c28d7b9265430cb20cc8d3b8"
       },
       {
         "uf": "MT",
@@ -2380,8 +2380,8 @@
         "ano_referencia": 2026,
         "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
         "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
-        "coletado_em": "2026-12-27T02:02:26.026Z",
-        "raw_sha256": "cc2b0009c9a7346d533cca53db7ee6edf01eb1badb1a1d4ffd761e60a6429e7e"
+        "coletado_em": "2026-12-27T02:37:35.792Z",
+        "raw_sha256": "37165e56e7d9b32a6b16f38b81f85e40d1ab6456c28d7b9265430cb20cc8d3b8"
       },
       {
         "uf": "AL",
@@ -2395,8 +2395,8 @@
         "ano_referencia": 2026,
         "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
         "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
-        "coletado_em": "2026-12-27T02:02:26.026Z",
-        "raw_sha256": "cc2b0009c9a7346d533cca53db7ee6edf01eb1badb1a1d4ffd761e60a6429e7e"
+        "coletado_em": "2026-12-27T02:37:35.792Z",
+        "raw_sha256": "37165e56e7d9b32a6b16f38b81f85e40d1ab6456c28d7b9265430cb20cc8d3b8"
       },
       {
         "uf": "DF",
@@ -2410,8 +2410,8 @@
         "ano_referencia": 2026,
         "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
         "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
-        "coletado_em": "2026-12-27T02:02:26.026Z",
-        "raw_sha256": "cc2b0009c9a7346d533cca53db7ee6edf01eb1badb1a1d4ffd761e60a6429e7e"
+        "coletado_em": "2026-12-27T02:37:35.792Z",
+        "raw_sha256": "37165e56e7d9b32a6b16f38b81f85e40d1ab6456c28d7b9265430cb20cc8d3b8"
       },
       {
         "uf": "MS",
@@ -2425,8 +2425,8 @@
         "ano_referencia": 2026,
         "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
         "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
-        "coletado_em": "2026-12-27T02:02:26.026Z",
-        "raw_sha256": "cc2b0009c9a7346d533cca53db7ee6edf01eb1badb1a1d4ffd761e60a6429e7e"
+        "coletado_em": "2026-12-27T02:37:35.792Z",
+        "raw_sha256": "37165e56e7d9b32a6b16f38b81f85e40d1ab6456c28d7b9265430cb20cc8d3b8"
       },
       {
         "uf": "SE",
@@ -2440,8 +2440,8 @@
         "ano_referencia": 2026,
         "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
         "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
-        "coletado_em": "2026-12-27T02:02:26.026Z",
-        "raw_sha256": "cc2b0009c9a7346d533cca53db7ee6edf01eb1badb1a1d4ffd761e60a6429e7e"
+        "coletado_em": "2026-12-27T02:37:35.792Z",
+        "raw_sha256": "37165e56e7d9b32a6b16f38b81f85e40d1ab6456c28d7b9265430cb20cc8d3b8"
       },
       {
         "uf": "RO",
@@ -2455,8 +2455,8 @@
         "ano_referencia": 2026,
         "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
         "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
-        "coletado_em": "2026-12-27T02:02:26.026Z",
-        "raw_sha256": "cc2b0009c9a7346d533cca53db7ee6edf01eb1badb1a1d4ffd761e60a6429e7e"
+        "coletado_em": "2026-12-27T02:37:35.792Z",
+        "raw_sha256": "37165e56e7d9b32a6b16f38b81f85e40d1ab6456c28d7b9265430cb20cc8d3b8"
       },
       {
         "uf": "TO",
@@ -2470,8 +2470,8 @@
         "ano_referencia": 2026,
         "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
         "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
-        "coletado_em": "2026-12-27T02:02:26.026Z",
-        "raw_sha256": "cc2b0009c9a7346d533cca53db7ee6edf01eb1badb1a1d4ffd761e60a6429e7e"
+        "coletado_em": "2026-12-27T02:37:35.792Z",
+        "raw_sha256": "37165e56e7d9b32a6b16f38b81f85e40d1ab6456c28d7b9265430cb20cc8d3b8"
       },
       {
         "uf": "AC",
@@ -2485,8 +2485,8 @@
         "ano_referencia": 2026,
         "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
         "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
-        "coletado_em": "2026-12-27T02:02:26.026Z",
-        "raw_sha256": "cc2b0009c9a7346d533cca53db7ee6edf01eb1badb1a1d4ffd761e60a6429e7e"
+        "coletado_em": "2026-12-27T02:37:35.792Z",
+        "raw_sha256": "37165e56e7d9b32a6b16f38b81f85e40d1ab6456c28d7b9265430cb20cc8d3b8"
       },
       {
         "uf": "AP",
@@ -2500,8 +2500,8 @@
         "ano_referencia": 2026,
         "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
         "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
-        "coletado_em": "2026-12-27T02:02:26.026Z",
-        "raw_sha256": "cc2b0009c9a7346d533cca53db7ee6edf01eb1badb1a1d4ffd761e60a6429e7e"
+        "coletado_em": "2026-12-27T02:37:35.792Z",
+        "raw_sha256": "37165e56e7d9b32a6b16f38b81f85e40d1ab6456c28d7b9265430cb20cc8d3b8"
       },
       {
         "uf": "RR",
@@ -2515,8 +2515,8 @@
         "ano_referencia": 2026,
         "fonte_sistema": "TSE_ESTATISTICAS_ELEITORADO",
         "fonte_url": "https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home",
-        "coletado_em": "2026-12-27T02:02:26.026Z",
-        "raw_sha256": "cc2b0009c9a7346d533cca53db7ee6edf01eb1badb1a1d4ffd761e60a6429e7e"
+        "coletado_em": "2026-12-27T02:37:35.792Z",
+        "raw_sha256": "37165e56e7d9b32a6b16f38b81f85e40d1ab6456c28d7b9265430cb20cc8d3b8"
       }
     ]
   },

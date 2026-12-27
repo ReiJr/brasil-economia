@@ -1604,6 +1604,30 @@ function gerarPaginaDiretorio({ distDir, todasPaginas, artigos, dataIso }) {
 // ============================================================================
 function gerarPaginasPlParticipativa({ distDir, plPart, dataIso }) {
   const geradas = [];
+
+  // Registrar as 5 subpáginas MPA dedicadas no sitemap e no Diretório Completo
+  const subpaginasMpa = [
+    { slug: 'caminhos', titulo: '4 Caminhos Constitucionais para Propor Lei & Propostas-Piloto', subtitulo: 'Compare e-Cidadania (Ideia 20k → SUG), CLP Câmara, Municipal (5%) e Federal (1%).' },
+    { slug: 'rastreador', titulo: 'Rastreador de SUGs no Senado (CDH — 76 Sugestões ao Vivo)', subtitulo: 'Acompanhe relator, situação oficial e dias sem movimentação de cada SUG.' },
+    { slug: 'construtor', titulo: 'Construtor Guiado de Minuta de PL (LC nº 95/1998) + Folha A4', subtitulo: 'Escreva sua proposta de lei com checagem constitucional e imprima a folha de assinaturas.' },
+    { slug: 'calculadora', titulo: 'Calculadora Oficial de Assinaturas (Base TSE · 27 UFs)', subtitulo: 'Calcule 5% municipal ou 1% nacional + 0,3% em 5 estados com margem de +15%.' },
+    { slug: 'glossario', titulo: 'Glossário Legislativo Participativo & Fontes Auditadas', subtitulo: 'Ideia vs. SUG, Iniciativa Privativa, Assunto Único e fontes oficiais SHA-256.' },
+  ];
+  for (const sub of subpaginasMpa) {
+    if (fs.existsSync(path.join(distDir, 'pl_participativa', sub.slug, 'index.html'))) {
+      geradas.push({
+        pilar: 'pl_participativa',
+        categoria: 'PL Participativa — Ferramentas & Propostas',
+        titulo: sub.titulo,
+        subtitulo: sub.subtitulo,
+        urlRel: `pl_participativa/${sub.slug}/`,
+        urlAbs: `${SITE_BASE}/pl_participativa/${sub.slug}/`,
+        priority: '0.88',
+        changefreq: 'weekly',
+      });
+    }
+  }
+
   if (!plPart?.propostas_piloto?.length) return geradas;
 
   for (const p of plPart.propostas_piloto) {
@@ -1630,7 +1654,7 @@ function gerarPaginasPlParticipativa({ distDir, plPart, dataIso }) {
         <p>${escHtml(p.contraponto_equilibrado)}</p>
         <div class="ssg-pill-row" style="margin-top:14px">
           <a class="btn btn-primary" href="${escHtml(p.url_ecidadania)}" target="_blank" rel="noopener noreferrer">Apoiar / Protocolar no e-Cidadania (Gov.br) ↗</a>
-          <a class="btn btn-secondary" href="../../index.html?tab=tab-construtor&amp;proposta=${escHtml(slug)}">Personalizar no Construtor de PL →</a>
+          <a class="btn btn-secondary" href="../../construtor/index.html?proposta=${escHtml(slug)}">Personalizar no Construtor de PL →</a>
           <a class="btn btn-secondary" href="../../../${escHtml(p.fonte_dados_mbc)}">Ver dados oficiais no MBC →</a>
         </div>
       </section>
@@ -1651,8 +1675,8 @@ function gerarPaginasPlParticipativa({ distDir, plPart, dataIso }) {
         { valor: `${(p.artigos || []).length} artigos`, rotulo: 'Texto Articulado LC 95/98', sub: 'Pronto para consulta e protocolo' },
         { valor: '100% LGPD', rotulo: 'Zero coleta de CPF', sub: 'Apoio oficial direto no Senado' },
       ],
-      ctaPrimary: { href: `../../index.html?tab=tab-construtor&proposta=${slug}`, label: 'Abrir no Construtor de PL / Folha A4 →' },
-      ctaSecondary: { href: '../../index.html?tab=tab-rastreador', label: 'Ver Rastreador de SUGs' },
+      ctaPrimary: { href: `../../construtor/index.html?proposta=${slug}`, label: 'Abrir no Construtor de PL / Folha A4 →' },
+      ctaSecondary: { href: '../../rastreador/index.html', label: 'Ver Rastreador de SUGs' },
       bodyHtml,
       jsonLdNodes: [
         {

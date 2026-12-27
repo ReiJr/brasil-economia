@@ -140,11 +140,18 @@ export function auditarPortalUxUi() {
       for (const px of (cat.pilares || []).filter((p) => p.autodescoberto)) {
         const pxDir = path.join(DIST, px.id);
         if (fs.existsSync(pxDir)) {
-          const htmls = fs
-            .readdirSync(pxDir, { withFileTypes: true })
-            .filter((e) => e.isFile() && e.name.endsWith('.html'))
-            .map((e) => `${px.id}/${e.name}`)
-            .sort();
+          const entries = fs.readdirSync(pxDir, { withFileTypes: true });
+          const htmls = [];
+          for (const e of entries) {
+            if (e.isFile() && e.name.endsWith('.html')) {
+              htmls.push(`${px.id}/${e.name}`);
+            } else if (e.isDirectory() && !['video', 'audio', 'assets', 'propostas', 'mitos'].includes(e.name)) {
+              if (fs.existsSync(path.join(pxDir, e.name, 'index.html'))) {
+                htmls.push(`${px.id}/${e.name}/index.html`);
+              }
+            }
+          }
+          htmls.sort();
           for (const relExtra of htmls) {
             if (!paginasCore.includes(relExtra)) paginasCore.push(relExtra);
           }

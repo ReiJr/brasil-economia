@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b4f3a" />
+  <meta name="description" content="Calcule exatamente quantas assinaturas válidas de eleitores (TSE) são exigidas para Projeto de Lei de Iniciativa Popular Municipal (5%) ou Federal (1% Brasil + 0,3% em 5 estados), incluindo tabela das 27 UFs." />
+  <link rel="canonical" href="https://brasilconhece.com.br/pl_participativa/calculadora/" />
+  <meta property="og:site_name" content="Movimento Brasil Conhece (MBC)" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Calculadora Oficial de Assinaturas para Iniciativa Popular (Base TSE) — Portal MBC" />
+  <meta property="og:description" content="Calcule exatamente quantas assinaturas válidas de eleitores (TSE) são exigidas para Projeto de Lei de Iniciativa Popular Municipal (5%) ou Federal (1% Brasil + 0,3% em 5 estados), incluindo tabela das 27 UFs." />
+  <meta property="og:url" content="https://brasilconhece.com.br/pl_participativa/calculadora/" />
+  <title>Calculadora Oficial de Assinaturas para Iniciativa Popular (Base TSE) — Portal MBC</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Calculadora Oficial de Assinaturas para Iniciativa Popular (Base TSE) — Portal MBC","description":"Calcule exatamente quantas assinaturas válidas de eleitores (TSE) são exigidas para Projeto de Lei de Iniciativa Popular Municipal (5%) ou Federal (1% Brasil + 0,3% em 5 estados), incluindo tabela das 27 UFs.","url":"https://brasilconhece.com.br/pl_participativa/calculadora/","inLanguage":"pt-BR","isAccessibleForFree":true},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://brasilconhece.com.br/"},{"@type":"ListItem","position":2,"name":"Propor Lei","item":"https://brasilconhece.com.br/pl_participativa/"},{"@type":"ListItem","position":3,"name":"Calculadora TSE","item":"https://brasilconhece.com.br/pl_participativa/calculadora/"}]}]}</script>
+</head>
+<body class="mode-cidadao" data-pl-page="calculadora" data-pl-root="../">
+  <header class="hero">
+    <div class="container">
+      <div class="hero-top">
+        <div>
+          <div class="hero-eyebrow">
+            <span class="hero-dot" aria-hidden="true"></span>
+            <span>Pilar 5 · Democracia Participativa · Art. 61 §2º &amp; Art. 29 XIII CF/88</span>
+          </div>
+          <h1>Calculadora Oficial de Assinaturas (Base Eleitorado TSE)</h1>
+          <p class="hero-lead">Descubra quantas assinaturas de eleitores a Constituição exige na <strong>sua cidade (5% — Art. 29 XIII)</strong> ou no <strong>Brasil inteiro (1% + 5 estados ≥ 0,3% — Art. 61 §2º)</strong>, com margem de segurança de +15%.</p>
+        </div>
+
+        <div class="mode-switch" role="group" aria-label="Modo de leitura">
+          <button type="button" class="mode-btn active" data-mode="cidadao" aria-pressed="true">Modo Cidadão</button>
+          <button type="button" class="mode-btn" data-mode="auditoria" aria-pressed="false">Modo Auditoria</button>
+        </div>
+      </div>
+
+      <div class="kpi-strip">
+        <div class="kpi-box">
+          <strong id="kpi-total-sugs">—</strong>
+          <span>SUGs do Senado monitoradas (2024–2026)</span>
+        </div>
+        <div class="kpi-box">
+          <strong id="kpi-sugs-tram">—</strong>
+          <span>Em tramitação ativa na CDH do Senado</span>
+        </div>
+        <div class="kpi-box">
+          <strong id="kpi-sugs-pl">—</strong>
+          <span>Aprovadas / convertidas em proposição</span>
+        </div>
+        <div class="kpi-box">
+          <strong id="kpi-meta-senado">20.000</strong>
+          <span>Apoios na Ideia p/ virar SUG no Senado</span>
+        </div>
+        <div class="kpi-box">
+          <strong id="kpi-meta-federal">1,59 mi</strong>
+          <span>1% do eleitorado (Iniciativa Popular Federal)</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="protocol-banner" role="note">
+    <div class="container protocol-inner">
+      <p>
+        <strong>Zero coleta de CPF / Título de Eleitor (LGPD):</strong> o construtor de minuta e a folha de assinaturas rodam 100% no seu navegador. O apoio digital oficial acontece direto no <strong>e-Cidadania do Senado (Gov.br)</strong>.
+      </p>
+      <span class="protocol-meta" id="meta-auditoria">Dados oficiais: Senado Federal + TSE</span>
+    </div>
+  </div>
+
+  <nav class="tabs-bar" aria-label="Seções da Oficina de PL Participativa">
+    <div class="container tabs-inner">
+      <a class="tab-btn" href="../index.html">Início &amp; Vídeos</a>
+      <a class="tab-btn" href="../caminhos/index.html">4 Caminhos &amp; Propostas</a>
+      <a class="tab-btn" href="../rastreador/index.html">Rastreador de SUGs (Senado)</a>
+      <a class="tab-btn" href="../construtor/index.html">Construtor de Minuta PL</a>
+      <a class="tab-btn active" href="../calculadora/index.html" aria-current="page">Calculadora TSE</a>
+      <a class="tab-btn" href="../glossario/index.html">Glossário &amp; Regras</a>
+    </div>
+  </nav>
+
+  <main class="main-content" id="conteudo-principal">
+    <div class="container">
+      <div id="live-status" class="sr-only" role="status" aria-live="polite"></div>
+
+      <!-- SUBPÁGINA: CALCULADORA OFICIAL DE ASSINATURAS (TSE) -->
+      <section id="tab-calculadora" class="tab-panel active" aria-labelledby="h2-calc">
+        <div class="card">
+          <h2 id="h2-calc">Calculadora Oficial de Assinaturas (Base Eleitorado TSE)</h2>
+          <p class="card-sub">
+            Veja quantas assinaturas válidas de eleitores a Constituição exige na sua cidade ou no Brasil inteiro — já incluindo uma <strong>margem de segurança (+15%)</strong> recomendada por juristas para compensar rasuras ou títulos irregulares.
+          </p>
+
+          <div class="cards-grid-2" style="margin-top:16px">
+            <article class="calc-box">
+              <span class="pill pill-gold">Art. 29, XIII CF/88 · 5% do eleitorado</span>
+              <h3>Iniciativa Popular Municipal (Sua Cidade)</h3>
+              <label style="margin-top:10px">
+                Escolha uma capital (referência TSE)
+                <select id="calc-uf-select" class="select-input"></select>
+              </label>
+              <label style="margin-top:10px">
+                Ou digite o nº exato de eleitores da sua cidade (TSE)
+                <input type="number" id="calc-mun-eleitores" class="search-input" min="500" step="100" value="9322000" />
+              </label>
+              <div class="calc-result-grid" id="calc-mun-resultado"></div>
+              <p class="card-sub" style="margin-top:10px">
+                Confira o total oficial atualizado do seu município nas <a href="https://sig.tse.jus.br/ords/dwapr/r/seai/sig-eleicao-eleitorado/home" target="_blank" rel="noopener noreferrer">Estatísticas do Eleitorado (TSE) ↗</a>.
+              </p>
+            </article>
+
+            <article class="calc-box">
+              <span class="pill pill-emerald">Art. 61, § 2º CF/88 · 1% Brasil + 5 UFs (0,3%)</span>
+              <h3>Iniciativa Popular Federal (Câmara dos Deputados)</h3>
+              <div class="calc-result-grid" id="calc-fed-resultado"></div>
+              <p class="card-sub" style="margin-top:10px">
+                <strong>Regra dos 5 estados:</strong> além de atingir 1% do Brasil (~1,59 milhão), é obrigatório alcançar no mínimo <strong>0,3% dos eleitores em pelo menos 5 estados diferentes</strong>. Veja o piso de cada UF abaixo:
+              </p>
+            </article>
+          </div>
+
+          <div class="table-wrap" style="margin-top:18px">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Estado (UF)</th>
+                  <th>Região</th>
+                  <th class="num">Eleitores (Ref. TSE)</th>
+                  <th class="num">Piso 0,3% (PL Federal)</th>
+                  <th>Capital</th>
+                  <th class="num">5% na Capital (PL Municipal)</th>
+                </tr>
+              </thead>
+              <tbody id="tabela-tse-ufs"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Movimento Brasil Conhece (MBC) — Pilar 5 · Propor Lei (PL Participativa)</strong>
+        <p>Constituição Federal (Art. 29 XIII &amp; Art. 61 §2º) · Lei 9.709/1998 · API Dados Abertos Senado · TSE · Zero CDNs.</p>
+      </div>
+      <div class="footer-links">
+        <a href="../../index.html">Início MBC</a>
+        <a href="../../congresso/index.html">Congresso</a>
+        <a href="../../emendas/index.html">Emendas</a>
+        <a href="../../meio_ambiente/index.html">Meio Ambiente</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../dados_pl_participativa.js"></script>
+  <script src="../app.js"></script>
+</body>
+</html>
