@@ -11,18 +11,18 @@
   const FALLBACK_VIDEOS = {
     ecidadania_senado: {
       id: 'ecidadania_senado',
-      titulo: 'Caminho 1: Ideia Legislativa no Senado (e-Cidadania)',
-      subtitulo: '100% digital hoje · Grátis via Gov.br · Meta: 20.000 apoios em 4 meses',
-      tag: 'Via 1 · 100% Digital',
+      titulo: 'Caminho 1: Ideia Legislativa → vira SUG no Senado (e-Cidadania)',
+      subtitulo: 'O voto decisivo é na IDEIA (20.000 apoios em 4 meses) · Depois vira SUG na CDH',
+      tag: 'Via 1 · Ideia → SUG',
       cor: 'emerald',
       cta_tab: 'tab-rastreador',
       cta_label: 'Abrir Rastreador de SUGs →',
-      duracao_total_seg: 56,
+      duracao_total_seg: 58,
       cenas: [
-        { id: 'c1', etapa: '1. CADASTRO GOV.BR', titulo: 'Qualquer cidadão publica sua ideia de graça', visual: 'ecid_cadastro', destaque: 'Sem papel, sem cartório e sem precisar de partido político', narracao: 'O caminho mais rápido e 100% digital hoje é a Ideia Legislativa no portal e-Cidadania do Senado Federal. Qualquer brasileiro com conta Gov.br pode cadastrar uma proposta de graça, em poucos minutos.', duracao_seg: 13 },
-        { id: 'c2', etapa: '2. META DE 20 MIL APOIOS', titulo: '20.000 apoios em 4 meses abrem as portas do Senado', visual: 'ecid_meta', destaque: 'Apoio oficial com validação Gov.br direto no site do Senado', narracao: 'Publicada a ideia, você tem quatro meses para reunir vinte mil apoios digitais de outros cidadãos. Bateu a meta? Ela deixa de ser apenas uma ideia e vira oficialmente uma Sugestão Legislativa (SUG).', duracao_seg: 14 },
-        { id: 'c3', etapa: '3. COMISSÃO CDH', titulo: 'A proposta entra na pauta da CDH com relator oficial', visual: 'ecid_cdh', destaque: 'Se aprovada na CDH, vira Projeto de Lei oficial do Senado', narracao: 'A SUG vai para a Comissão de Direitos Humanos e Legislação Participativa do Senado, onde ganha um senador relator. Se os senadores aprovarem o relatório, ela se transforma em Projeto de Lei de verdade.', duracao_seg: 14 },
-        { id: 'c4', etapa: '4. ANTÍDOTO CONTRA A GAVETA', titulo: 'O risco da gaveta existe — por isso criamos o Rastreador', visual: 'ecid_rastreador', destaque: 'Acompanhe 76 SUGs reais e cobre o relator com fatos públicos', narracao: 'Atenção ao ponto crítico: o presidente da comissão não é obrigado a pautar a proposta na hora, e muitas ficam paradas. Por isso o Brasil Conhece monitora ao vivo todas as SUGs do Senado.', duracao_seg: 15 },
+        { id: 'c1', etapa: '1. A IDEIA LEGISLATIVA', titulo: 'Tudo começa na Ideia Legislativa — grátis com Gov.br', visual: 'ecid_cadastro', destaque: 'É na fase da IDEIA que o apoio popular tem efeito obrigatório', narracao: 'O caminho 100% digital começa com uma Ideia Legislativa no portal e-Cidadania do Senado. Qualquer brasileiro com conta Gov.br cadastra sua ideia de graça — e é aqui que a votação popular realmente abre a porta.', duracao_seg: 14 },
+        { id: 'c2', etapa: '2. 20 MIL APOIOS NA IDEIA', titulo: 'Votação decisiva: 20.000 apoios transformam Ideia em SUG', visual: 'ecid_meta', destaque: 'Sem 20 mil apoios em 4 meses, a Ideia expira · Bateu 20 mil → vira SUG!', narracao: 'Essa é a etapa mais importante: a Ideia precisa atingir 20.000 apoios digitais em até 4 meses. Sem essa marca, ela é arquivada. Bateu 20 mil apoios? Ela vira obrigatoriamente uma Sugestão Legislativa (SUG) no Senado.', duracao_seg: 15 },
+        { id: 'c3', etapa: '3. VIROU SUG NA CDH', titulo: 'Não confunda: na SUG, a enquete Sim/Não é só termômetro', visual: 'ecid_cdh', destaque: 'O placar Sim/Não da SUG zera e NÃO é vinculante · Quem vota são os senadores', narracao: 'Atenção para não se confundir: depois que a Ideia bate 20 mil apoios e vira SUG na CDH, o Senado abre uma enquete Sim/Não do zero. Esse placar novo é apenas um termômetro político — quem decide a aprovação ali são o relator e os senadores.', duracao_seg: 15 },
+        { id: 'c4', etapa: '4. COBRE PAUTA & RELATOR', titulo: 'Depois de virar SUG, o foco muda para cobrar relator e pauta', visual: 'ecid_rastreador', destaque: 'Mobilize 20 mil na Ideia → depois cobre relator e pauta no Rastreador MBC', narracao: 'Resumo prático: concentre a força de votos na fase da Ideia até bater 20 mil apoios. Depois que virar SUG, use o Rastreador MBC para acompanhar o relator e cobrar pauta na CDH.', duracao_seg: 14 },
       ],
     },
   };
@@ -47,36 +47,36 @@
   function desenharCenaSvg(visual, etapa, titulo) {
     const mapas = {
       ecid_cadastro: {
-        bg1: '#072a20', bg2: '#0f4c3a', acento: '#4ade80', badge: 'GOV.BR · GRATUITO',
-        kicker: 'ETAPA 1 · SEM BUROCRACIA', big: '100% Digital',
-        l1: '• Login com conta Gov.br (qualquer cidadão)',
-        l2: '• Sem assinatura em papel nem cartório',
-        l3: '• Fica pública no portal oficial do Senado',
-        statTop: '0', statSub: 'Custo p/ cadastrar',
+        bg1: '#072a20', bg2: '#0f4c3a', acento: '#4ade80', badge: 'FASE 1 · PORTAL E-CIDADANIA',
+        kicker: 'AQUI O VOTO POPULAR ABRE A PORTA', big: 'Ideia Legislativa',
+        l1: '• Qualquer cidadão cadastra grátis com Gov.br',
+        l2: '• Sem papel, sem cartório e sem partido',
+        l3: '• É na IDEIA que os apoios são obrigatórios',
+        statTop: 'FASE 1', statSub: 'Cadastre a Ideia',
       },
       ecid_meta: {
-        bg1: '#082b24', bg2: '#135743', acento: '#f5b82e', badge: 'PRAZO: 4 MESES',
-        kicker: 'ETAPA 2 · MOBILIZAÇÃO ONLINE', big: '20.000 apoios',
-        l1: '• Compartilhe o link oficial do e-Cidadania',
-        l2: '• Cada cidadão apoia em 2 cliques com Gov.br',
-        l3: '• Bateu 20 mil? Vira SUG oficial no Senado',
-        statTop: '20 mil', statSub: 'Apoios em 4 meses',
+        bg1: '#082b24', bg2: '#135743', acento: '#f5b82e', badge: 'VOTAÇÃO DECISIVA · 4 MESES',
+        kicker: 'IDEIA (20 MIL) → VIRA SUG OFICIAL', big: '20.000 apoios',
+        l1: '• Sem 20 mil apoios em 4 meses, a Ideia expira',
+        l2: '• Bateu 20 mil? Vira SUG obrigatoriamente!',
+        l3: '• Concentre a mobilização de votos AQUI',
+        statTop: '20 mil', statSub: 'Ideia → SUG',
       },
       ecid_cdh: {
-        bg1: '#0b2538', bg2: '#15538a', acento: '#7ec4ff', badge: 'COMISSÃO CDH · SENADO',
-        kicker: 'ETAPA 3 · TRAMITAÇÃO OFICIAL', big: 'SUG → Projeto de Lei',
-        l1: '• Recebe número oficial (ex.: SUG 26/2026)',
-        l2: '• Ganha senador relator na Comissão CDH',
-        l3: '• Aprovada na CDH, vira PL oficial da Casa',
-        statTop: '16', statSub: 'Aprovadas / PL (24–26)',
+        bg1: '#0b2538', bg2: '#15538a', acento: '#7ec4ff', badge: 'FASE 2 · NÃO CONFUNDA!',
+        kicker: 'DEPOIS QUE VIROU SUG NA CDH', big: 'Sim/Não = Termômetro',
+        l1: '• A enquete Sim/Não da SUG zera do 0',
+        l2: '• NÃO é vinculante — serve só de termômetro',
+        l3: '• Quem decide ali: Relator + Senadores da CDH',
+        statTop: 'CDH', statSub: 'Voto dos Senadores',
       },
       ecid_rastreador: {
-        bg1: '#23190c', bg2: '#5c3c0e', acento: '#f5b82e', badge: 'TRANSPARÊNCIA ATIVA MBC',
-        kicker: 'ETAPA 4 · ANTÍDOTO DA GAVETA', big: '76 SUGs ao vivo',
-        l1: '• Veja quem é o relator e há quantos dias espera',
-        l2: '• Filtre SUGs sem movimento há 90+ dias',
-        l3: '• Cobre pauta na CDH com dados oficiais',
-        statTop: '90+ d', statSub: 'Alerta de parada',
+        bg1: '#23190c', bg2: '#5c3c0e', acento: '#f5b82e', badge: 'FOCO PÓS-IDEIA · RASTREADOR MBC',
+        kicker: 'VIROU SUG? COBRE PAUTA & RELATOR', big: '76 SUGs ao vivo',
+        l1: '• Ideia: junte 20 mil apoios no e-Cidadania',
+        l2: '• SUG: acompanhe relator e dias sem andar',
+        l3: '• Aprovada na CDH, vira Projeto de Lei (PL)',
+        statTop: 'SUG→PL', statSub: 'Cobre na CDH',
       },
       clp_entidades: {
         bg1: '#0b2238', bg2: '#154776', acento: '#7ec4ff', badge: 'CÂMARA DOS DEPUTADOS · CLP',
@@ -439,8 +439,8 @@
     container.innerHTML = `
       <div class="pl-vid-selector" role="group" aria-label="Escolher vídeo de um dos 4 caminhos constitucionais">
         <button type="button" class="pl-vid-selector-btn active" data-via="ecidadania_senado" aria-pressed="true">
-          <span class="pl-vs-tag">Via 1 · 100% Digital</span>
-          <strong>Senado (e-Cidadania · 20 mil)</strong>
+          <span class="pl-vs-tag">Via 1 · Ideia → SUG</span>
+          <strong>Senado: Ideia (20k) → SUG</strong>
         </button>
         <button type="button" class="pl-vid-selector-btn" data-via="clp_camara" aria-pressed="false">
           <span class="pl-vs-tag">Via 2 · 0 Assinaturas</span>

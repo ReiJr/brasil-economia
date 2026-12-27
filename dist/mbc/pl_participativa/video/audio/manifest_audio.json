@@ -7,108 +7,113 @@
   "videos": {
     "ecidadania_senado": {
       "id": "ecidadania_senado",
-      "titulo": "Caminho 1: Ideia Legislativa no Senado (e-Cidadania)",
-      "subtitulo": "100% digital hoje · Grátis via Gov.br · Meta: 20.000 apoios em 4 meses",
-      "tag": "Via 1 · 100% Digital",
+      "titulo": "Caminho 1: Ideia Legislativa → vira SUG no Senado (e-Cidadania)",
+      "subtitulo": "O voto decisivo é na IDEIA (20.000 apoios em 4 meses) · Depois vira SUG na CDH",
+      "tag": "Via 1 · Ideia → SUG",
       "cor": "emerald",
       "cta_tab": "tab-rastreador",
       "cta_label": "Abrir Rastreador de SUGs →",
-      "duracao_total_seg": 60.3,
+      "duracao_total_seg": 71.1,
       "cenas": [
         {
           "id": "c1",
-          "etapa": "1. CADASTRO GOV.BR",
-          "titulo": "Qualquer cidadão publica sua ideia de graça",
+          "etapa": "1. A IDEIA LEGISLATIVA",
+          "titulo": "Tudo começa na Ideia Legislativa — grátis com Gov.br",
           "visual": "ecid_cadastro",
-          "destaque": "Sem papel, sem cartório e sem precisar de partido político",
-          "narracao": "O caminho mais rápido e 100% digital hoje é a Ideia Legislativa no portal e-Cidadania do Senado Federal. Qualquer brasileiro com conta Gov.br pode cadastrar uma proposta de graça, em poucos minutos.",
+          "destaque": "É na fase da IDEIA que o apoio popular tem efeito obrigatório",
+          "narracao": "O caminho cem por cento digital começa com uma Ideia Legislativa no portal e-Cidadania do Senado. Qualquer brasileiro com conta Gov.br cadastra sua ideia de graça, sem papel e sem partido — e é aqui que a votação popular realmente abre a porta.",
           "audio_rel": "video/audio/ecidadania_senado/cena_01.mp3",
-          "duracao_seg": 13.66,
-          "bytes": 82368,
+          "duracao_seg": 16.83,
+          "bytes": 95472,
           "cues": [
             {
               "ini": 0.0,
-              "fim": 7.21,
-              "texto": "O caminho mais rápido e 100% digital hoje é a Ideia Legislativa no portal e-Cidadania do Senado Federal."
+              "fim": 6.72,
+              "texto": "O caminho cem por cento digital começa com uma Ideia Legislativa no portal e-Cidadania do Senado."
             },
             {
-              "ini": 7.21,
-              "fim": 13.66,
-              "texto": "Qualquer brasileiro com conta Gov.br pode cadastrar uma proposta de graça, em poucos minutos."
+              "ini": 6.72,
+              "fim": 16.83,
+              "texto": "Qualquer brasileiro com conta Gov.br cadastra sua ideia de graça, sem papel e sem partido — e é aqui que a votação popular realmente abre a porta."
             }
           ]
         },
         {
           "id": "c2",
-          "etapa": "2. META DE 20 MIL APOIOS",
-          "titulo": "20.000 apoios em 4 meses abrem as portas do Senado",
+          "etapa": "2. 20 MIL APOIOS NA IDEIA",
+          "titulo": "Votação decisiva: 20.000 apoios transformam Ideia em SUG",
           "visual": "ecid_meta",
-          "destaque": "Apoio oficial com validação Gov.br direto no site do Senado",
-          "narracao": "Publicada a ideia, você tem quatro meses para reunir vinte mil apoios digitais de outros cidadãos. Bateu a meta? Ela deixa de ser apenas uma ideia e vira oficialmente uma Sugestão Legislativa, chamada de S U G.",
+          "destaque": "Sem 20 mil apoios em 4 meses, a Ideia expira · Bateu 20 mil → vira SUG!",
+          "narracao": "Essa é a etapa mais importante: a Ideia precisa atingir vinte mil apoios digitais em até quatro meses. Sem essa marca, ela é arquivada. Bateu vinte mil apoios? Ela vira obrigatoriamente uma Sugestão Legislativa, a S U G, dentro do Senado.",
           "audio_rel": "video/audio/ecidadania_senado/cena_02.mp3",
-          "duracao_seg": 14.48,
-          "bytes": 84384,
+          "duracao_seg": 16.41,
+          "bytes": 99216,
           "cues": [
             {
               "ini": 0.0,
-              "fim": 6.82,
-              "texto": "Publicada a ideia, você tem quatro meses para reunir vinte mil apoios digitais de outros cidadãos."
+              "fim": 7.12,
+              "texto": "Essa é a etapa mais importante: a Ideia precisa atingir vinte mil apoios digitais em até quatro meses."
             },
             {
-              "ini": 6.82,
-              "fim": 7.73,
-              "texto": "Bateu a meta?"
+              "ini": 7.12,
+              "fim": 9.35,
+              "texto": "Sem essa marca, ela é arquivada."
             },
             {
-              "ini": 7.73,
-              "fim": 14.48,
-              "texto": "Ela deixa de ser apenas uma ideia e vira oficialmente uma Sugestão Legislativa, chamada de S U G."
+              "ini": 9.35,
+              "fim": 10.96,
+              "texto": "Bateu vinte mil apoios?"
+            },
+            {
+              "ini": 10.96,
+              "fim": 16.41,
+              "texto": "Ela vira obrigatoriamente uma Sugestão Legislativa, a S U G, dentro do Senado."
             }
           ]
         },
         {
           "id": "c3",
-          "etapa": "3. COMISSÃO CDH",
-          "titulo": "A proposta entra na pauta da CDH com relator oficial",
+          "etapa": "3. VIROU SUG NA CDH",
+          "titulo": "Não confunda: na SUG, a enquete Sim/Não é só termômetro",
           "visual": "ecid_cdh",
-          "destaque": "Se aprovada na CDH, vira Projeto de Lei oficial do Senado",
-          "narracao": "A S U G vai para a Comissão de Direitos Humanos e Legislação Participativa do Senado, onde ganha um senador relator. Se os senadores aprovarem o relatório, ela se transforma em Projeto de Lei de verdade.",
+          "destaque": "O placar Sim/Não da SUG zera e NÃO é vinculante · Quem vota são os senadores",
+          "narracao": "Atenção para não se confundir: depois que a Ideia bate vinte mil apoios e vira S U G na Comissão de Direitos Humanos, o Senado abre uma enquete de Sim ou Não do zero. Esse placar novo é apenas um termômetro político — quem decide a aprovação ali são o relator e os senadores da comissão.",
           "audio_rel": "video/audio/ecidadania_senado/cena_03.mp3",
-          "duracao_seg": 14.0,
-          "bytes": 77760,
+          "duracao_seg": 19.79,
+          "bytes": 106848,
           "cues": [
             {
               "ini": 0.0,
-              "fim": 8.04,
-              "texto": "A S U G vai para a Comissão de Direitos Humanos e Legislação Participativa do Senado, onde ganha um senador relator."
+              "fim": 11.49,
+              "texto": "Atenção para não se confundir: depois que a Ideia bate vinte mil apoios e vira S U G na Comissão de Direitos Humanos, o Senado abre uma enquete de Sim ou Não do zero."
             },
             {
-              "ini": 8.04,
-              "fim": 14.0,
-              "texto": "Se os senadores aprovarem o relatório, ela se transforma em Projeto de Lei de verdade."
+              "ini": 11.49,
+              "fim": 19.79,
+              "texto": "Esse placar novo é apenas um termômetro político — quem decide a aprovação ali são o relator e os senadores da comissão."
             }
           ]
         },
         {
           "id": "c4",
-          "etapa": "4. ANTÍDOTO CONTRA A GAVETA",
-          "titulo": "O risco da gaveta existe — por isso criamos o Rastreador",
+          "etapa": "4. COBRE PAUTA & RELATOR",
+          "titulo": "Depois de virar SUG, o foco muda para cobrar relator e pauta",
           "visual": "ecid_rastreador",
-          "destaque": "Acompanhe 76 SUGs reais e cobre o relator com fatos públicos",
-          "narracao": "Atenção ao ponto crítico: o presidente da comissão não é obrigado a pautar a proposta na hora, e muitas ficam paradas. Por isso o Brasil Conhece monitora ao vivo todas as S U Gs do Senado, mostrando relator e dias sem andamento para você cobrar com transparência.",
+          "destaque": "Mobilize 20 mil na Ideia → depois cobre relator e pauta no Rastreador MBC",
+          "narracao": "Resumo prático: concentre a força de votos na fase da Ideia até bater vinte mil apoios. Depois que ela virar S U G, use o Rastreador do Brasil Conhece para acompanhar o relator, ver há quantos dias está parada e cobrar que vá a votação para virar Projeto de Lei.",
           "audio_rel": "video/audio/ecidadania_senado/cena_04.mp3",
-          "duracao_seg": 18.14,
-          "bytes": 99504,
+          "duracao_seg": 18.07,
+          "bytes": 98208,
           "cues": [
             {
               "ini": 0.0,
-              "fim": 8.17,
-              "texto": "Atenção ao ponto crítico: o presidente da comissão não é obrigado a pautar a proposta na hora, e muitas ficam paradas."
+              "fim": 6.02,
+              "texto": "Resumo prático: concentre a força de votos na fase da Ideia até bater vinte mil apoios."
             },
             {
-              "ini": 8.17,
-              "fim": 18.14,
-              "texto": "Por isso o Brasil Conhece monitora ao vivo todas as S U Gs do Senado, mostrando relator e dias sem andamento para você cobrar com transparência."
+              "ini": 6.02,
+              "fim": 18.07,
+              "texto": "Depois que ela virar S U G, use o Rastreador do Brasil Conhece para acompanhar o relator, ver há quantos dias está parada e cobrar que vá a votação para virar Projeto de Lei."
             }
           ]
         }

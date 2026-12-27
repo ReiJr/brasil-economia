@@ -49,16 +49,16 @@ export function gerarConteudoParticipativo() {
   const caminhosConstitucionais = [
     {
       id: 'ecidadania_senado',
-      titulo: '1. Ideia Legislativa no Senado (e-Cidadania)',
-      badge: '100% digital hoje · Gov.br',
+      titulo: '1. Ideia Legislativa → vira SUG no Senado (e-Cidadania)',
+      badge: 'Voto decisivo na IDEIA · 20 mil apoios',
       tom: 'emerald',
-      base_legal: 'Resolução do Senado Federal nº 19/2015',
-      meta_apoios: '20.000 apoios em até 4 meses',
-      quem_pode: 'Qualquer cidadão brasileiro com conta Gov.br gratuita.',
-      vantagem: 'É o caminho mais rápido e 100% online com validação oficial feita pelo próprio Senado (zero risco de fraude ou LGPD).',
-      limite_honesto: 'Ao virar Sugestão Legislativa (SUG), depende do presidente da CDH designar relator e colocar em pauta — por isso criamos o Rastreador de SUGs ao vivo aqui no portal.',
+      base_legal: 'Resolução do Senado Federal nº 19/2015 (e Art. 102-E RISF p/ entidades)',
+      meta_apoios: '20.000 apoios na fase de Ideia (em até 4 meses) → vira SUG',
+      quem_pode: 'Qualquer cidadão com Gov.br (via Ideia) ou entidades civis com CNPJ direto na CDH (0 assinaturas).',
+      vantagem: 'É na fase da IDEIA que o voto popular tem força obrigatória: bateu 20 mil apoios, ela entra automaticamente como SUG na CDH do Senado.',
+      limite_honesto: 'Depois que vira SUG, a enquete "Sim/Não" na ficha da SUG recomeça do zero e é apenas termômetro político (não vinculante) — ali quem decide são o relator e os senadores da CDH.',
       url_oficial: 'https://www12.senado.leg.br/ecidadania/principalideia',
-      url_label: 'Abrir e-Cidadania Oficial',
+      url_label: 'Apoiar/Criar Ideia no e-Cidadania',
     },
     {
       id: 'clp_camara',
@@ -103,10 +103,10 @@ export function gerarConteudoParticipativo() {
 
   const glossario = [
     {
-      termo: 'Sugestão Legislativa (SUG)',
+      termo: 'Ideia Legislativa vs. Sugestão Legislativa (SUG)',
       categoria: 'Senado Federal',
-      o_que_e: 'É o status oficial que uma Ideia Legislativa ganha no Senado depois de alcançar 20.000 apoios no portal e-Cidadania em até 4 meses.',
-      importancia: 'A partir desse momento, a proposta ganha número oficial (ex.: SUG 26/2026) e entra na Comissão de Direitos Humanos e Legislação Participativa (CDH) para virar Projeto de Lei.',
+      o_que_e: 'A Ideia Legislativa é a fase inicial no portal e-Cidadania onde o voto popular é obrigatório (precisa bater 20.000 apoios em 4 meses). Ao bater a meta, ela vira uma SUG oficial na CDH. (Entidades civis com CNPJ também podem protocolar SUG direto na CDH sem 20 mil apoios, pelo Art. 102-E do RISF.)',
+      importancia: 'Não confunda os placares: depois que a Ideia vira SUG, o Senado abre uma enquete "Sim/Não" zerada na ficha da SUG. Essa enquete NÃO é obrigatória — serve só como termômetro político; quem decide a aprovação da SUG são o relator e os senadores da CDH.',
     },
     {
       termo: 'Iniciativa Privativa (Art. 61, § 1º CF/88)',

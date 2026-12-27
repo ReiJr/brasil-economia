@@ -1,5 +1,5 @@
 {
-  "gerado_em_utc": "2026-12-27T00:55:58.238Z",
+  "gerado_em_utc": "2026-12-27T02:02:30.781Z",
   "score_ux_ui": 100,
   "total_checks": 145,
   "checks_aprovados": 145,
@@ -941,7 +941,7 @@
           "id": "links_externos_seguros",
           "ok": true,
           "categoria": "Segurança & Confiança",
-          "detalhe": "2/2 links externos usam rel=\"noopener noreferrer\""
+          "detalhe": "3/3 links externos usam rel=\"noopener noreferrer\""
         },
         {
           "id": "zero_cdns_trackers",
