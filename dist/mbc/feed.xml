@@ -6,7 +6,15 @@
     <atom:link href="https://brasilconhece.com.br/feed.xml" rel="self" type="application/rss+xml" />
     <description>Portal cívico aberto, apartidário e auditável sobre Economia Brasileira, Emendas Parlamentares e Congresso Nacional.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sun, 27 Dec 2026 02:58:07 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 03:14:43 GMT</lastBuildDate>
+    <item>
+      <title>A China Não Emite Dívida Porque Poupa 45%? Checagem Profunda China × Brasil</title>
+      <link>https://brasilconhece.com.br/artigos/artigo_2026-12-26_china_poupanca_divida.html</link>
+      <guid isPermaLink="true">https://brasilconhece.com.br/artigos/artigo_2026-12-26_china_poupanca_divida.html</guid>
+      <category>Economia &amp; Seu Bolso</category>
+      <pubDate>Sat, 26 Dec 2026 11:00:00 GMT</pubDate>
+      <description>Auditamos 4 afirmações virais com 35 anos de dados oficiais (FMI, Banco Mundial, SAFE, BCB e Fitch): na mesma régua do FMI, a dívida chinesa (102,3% PIB) já supera a do Brasil (96,0%) — e o verdadeiro abismo está nos juros (1,54% vs. 14%+). — Se China e Brasil têm praticamente o mesmo déficit nominal (~8,5% PIB), por que o Brasil paga 9× mais juros em % do PIB — e o que realmente muda esse jogo?</description>
+    </item>
     <item>
       <title>Equipe do Trabuco em 2027: o que muda na sua vida se vencer a visão liberal ou a desenvolvimentista?</title>
       <link>https://brasilconhece.com.br/artigos/artigo_2026-12-25_economia_equipe_lula_iv.html</link>
@@ -76,7 +84,7 @@
       <link>https://brasilconhece.com.br/boletins/index.html#boletim_fiscal_congresso_economia</link>
       <guid isPermaLink="true">https://brasilconhece.com.br/boletins/index.html#boletim_fiscal_congresso_economia</guid>
       <category>Boletim Cross-Pilar</category>
-      <pubDate>Sun, 27 Dec 2026 02:58:07 GMT</pubDate>
+      <pubDate>Sun, 27 Dec 2026 03:14:43 GMT</pubDate>
       <description>Como 8 votações de tema fiscal no Congresso dialogam com a Dívida Bruta de 83,7% e R$ 13,69 bilhões em emendas rastreadas.</description>
     </item>
     <item>
@@ -84,7 +92,7 @@
       <link>https://brasilconhece.com.br/boletins/index.html#boletim_cruzamento_votos_emendas</link>
       <guid isPermaLink="true">https://brasilconhece.com.br/boletins/index.html#boletim_cruzamento_votos_emendas</guid>
       <category>Boletim Cross-Pilar</category>
-      <pubDate>Sun, 27 Dec 2026 02:58:07 GMT</pubDate>
+      <pubDate>Sun, 27 Dec 2026 03:14:43 GMT</pubDate>
       <description>O MBC já vincula 595 parlamentares entre Câmara/Senado e o Radar de Emendas usando chave oficial única — sem juízo moral nem acusações.</description>
     </item>
     <item>
@@ -92,7 +100,7 @@
       <link>https://brasilconhece.com.br/boletins/index.html#boletim_panorama_mbc</link>
       <guid isPermaLink="true">https://brasilconhece.com.br/boletins/index.html#boletim_panorama_mbc</guid>
       <category>Boletim Cross-Pilar</category>
-      <pubDate>Sun, 27 Dec 2026 02:58:07 GMT</pubDate>
+      <pubDate>Sun, 27 Dec 2026 03:14:43 GMT</pubDate>
       <description>Resumo cidadão conectando 67 votações no Congresso, 38 anos de séries econômicas e 729 municípios no Radar de Emendas.</description>
     </item>
   </channel>

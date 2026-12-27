@@ -241,9 +241,11 @@
     if (listaArt) {
       const artigos = (DATA.artigos?.artigos || []).slice(0, 4);
       listaArt.innerHTML = artigos
-        .map((a) => `
+        .map((a) => {
+          const href = a.url_dedicada ? `artigos/${a.url_dedicada}` : `artigos/${encodeURIComponent(a.id)}.html`;
+          return `
           <li>
-            <a class="pulse-item" href="artigos/${encodeURIComponent(a.id)}.html">
+            <a class="pulse-item" href="${escapeHtml(href)}">
               <div>
                 <strong>${escapeHtml(a.titulo)}</strong>
                 <small>${escapeHtml(fmtDataBr(a.data))} · ${escapeHtml(a.trilha_label || a.trilha)}</small>
@@ -251,7 +253,8 @@
               <span class="pulse-val">Ler →</span>
             </a>
           </li>
-        `)
+        `;
+        })
         .join('');
     }
 

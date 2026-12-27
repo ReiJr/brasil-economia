@@ -188,6 +188,39 @@ function carregarArtigosDiarios() {
   const publicaveis = (parsed.artigos || []).filter(
     (a) => a.status === 'editorial_deterministico' || a.status === 'editorial_ia_validado' || a.status === 'aprovado_publicacao'
   );
+
+  // Incluir automaticamente o Artigo Especial China × Brasil (Artigo 04) no topo do acervo de Artigos
+  const chinaMd = path.join(ROOT, 'saidas', 'artigos', 'artigo_04_china_poupanca_divida_investimento.md');
+  if (fs.existsSync(chinaMd) && !publicaveis.some((a) => a.id === 'artigo_2026-12-26_china_poupanca_divida')) {
+    publicaveis.unshift({
+      id: 'artigo_2026-12-26_china_poupanca_divida',
+      data: '2026-12-26',
+      trilha: 'economia',
+      trilha_label: 'Economia & Seu Bolso',
+      titulo: 'A China Não Emite Dívida Porque Poupa 45%? Checagem Profunda China × Brasil',
+      subtitulo:
+        'Auditamos 4 afirmações virais com 35 anos de dados oficiais (FMI, Banco Mundial, SAFE, BCB e Fitch): na mesma régua do FMI, a dívida chinesa (102,3% PIB) já supera a do Brasil (96,0%) — e o verdadeiro abismo está nos juros (1,54% vs. 14%+).',
+      tempo_leitura_min: 7,
+      status: 'editorial_deterministico',
+      eh_especial: true,
+      url_dedicada: 'china-poupanca-divida/index.html',
+      capa_rel: 'china-poupanca-divida/assets/fig4_veredito_checagem_4_afirmacoes.png',
+      selos: ['Checagem Especial', '4 Gráficos + CSV'],
+      destaques_numericos: [
+        { valor: '102,3% vs 96,0%', rotulo: 'Dívida Bruta FMI (2026*)', contexto: 'China já supera o Brasil (+125% c/ LGFVs)', fonte: 'IMF WEO' },
+        { valor: '0,95% vs 8,99%', rotulo: 'Despesa de Juros (% PIB)', contexto: 'Juro 10 anos: 1,54% China vs. 14%+ Brasil', fonte: 'FMI / BCB' },
+        { valor: '19,5% vs 16,9%', rotulo: 'Reservas / PIB (2025)', contexto: 'Escala real: PIB chinês é 8,5× maior', fonte: 'World Bank WDI' },
+        { valor: '194,3% vs 75,6%', rotulo: 'Crédito Privado (% PIB)', contexto: 'Poupança 43% = consumo em 40% PIB', fonte: 'World Bank WDI' },
+      ],
+      pergunta_reflexao:
+        'Se China e Brasil têm praticamente o mesmo déficit nominal (~8,5% PIB), por que o Brasil paga 9× mais juros em % do PIB — e o que realmente muda esse jogo?',
+      resumo_whatsapp:
+        '📊 Checagem China × Brasil (FMI, Banco Mundial, BCB e Fitch): na mesma base do FMI, a dívida chinesa (96,3% em 2025; 102,3% em 2026*) já supera a do Brasil — e o abismo real está nos juros (1,54% vs 14%+). Veja os 4 gráficos e dados abertos: https://brasilconhece.com.br/artigos/china-poupanca-divida/',
+      nota_editorial:
+        'Checagem apartidária com simetria entre escolas (Ortodoxa, Heterodoxa/MMT e Estruturalista) usando séries oficiais do FMI (WEO/Article IV), Banco Mundial (WDI), SAFE/PBoC, BCB, IBGE e agências de rating.',
+    });
+  }
+
   return {
     meta: {
       ...(parsed.meta || {}),
@@ -619,14 +652,16 @@ function construirContratoApi({ sim, radar, cong, meioAmb, plPart, boletins, art
   }
 
   for (const art of artigos.artigos || []) {
+    if (art.id === 'artigo_2026-12-26_china_poupanca_divida') continue;
     const pilarArt = art.trilha === 'congresso' ? 'congresso' : art.trilha === 'cidadania' ? 'emendas' : 'economia';
+    const artUrl = art.url_dedicada ? `artigos/${art.url_dedicada}` : `artigos/${encodeURIComponent(art.id)}.html`;
     searchItems.push({
       id: `art:${art.id}`,
       tipo: 'artigo',
       pilar: pilarArt,
       titulo: art.titulo,
       subtitulo: `Artigo Diário (${art.data} · ${art.trilha_label || art.trilha}) · ${art.subtitulo}`,
-      url: `artigos/index.html#${encodeURIComponent(art.id)}`,
+      url: artUrl,
       keywords: normalizarTexto(`artigo diario editor ${art.data} ${art.trilha} ${art.trilha_label || ''} ${art.titulo} ${art.subtitulo} ${art.pergunta_reflexao || ''}`),
     });
   }

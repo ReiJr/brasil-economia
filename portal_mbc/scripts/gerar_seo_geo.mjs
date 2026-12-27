@@ -409,6 +409,7 @@ export function gerarPacoteSeoGeo({ distDir, contrato, geradoEm, ssg = null }) {
   fs.mkdirSync(artigosDir, { recursive: true });
   const paginasArtigos = [];
   for (const a of artigos) {
+    if (a.url_dedicada) continue;
     const fname = `${a.id}.html`;
     fs.writeFileSync(path.join(artigosDir, fname), renderArtigoEstaticoHtml(a, artigos), 'utf8');
     paginasArtigos.push({
@@ -591,7 +592,10 @@ export function gerarPacoteSeoGeo({ distDir, contrato, geradoEm, ssg = null }) {
     '- **Contribuições:** Abertas a cidadãos, desenvolvedores, economistas, professores e pesquisadores via contato@brasilconhece.com.br ou GitHub.',
     '',
     '## Artigos Cidadãos Recentes (HTML estático indexável)',
-    ...artigos.map((a) => `- [${a.titulo} (${fmtDataBr(a.data)})](${SITE_BASE}/artigos/${encodeURIComponent(a.id)}.html): ${a.subtitulo}`),
+    ...artigos.map((a) => {
+      const aUrl = a.url_dedicada ? `${SITE_BASE}/artigos/${a.url_dedicada.replace(/index\.html$/, '')}` : `${SITE_BASE}/artigos/${encodeURIComponent(a.id)}.html`;
+      return `- [${a.titulo} (${fmtDataBr(a.data)})](${aUrl}): ${a.subtitulo}`;
+    }),
     '',
     ...(ssg?.paginas?.length
       ? [

@@ -1893,3 +1893,182 @@ summary:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   .mbc-cv-pill { transition: none !important; }
 }
+
+/* ==========================================================================
+   VITRINE EDITORIAL LIMPA DE ARTIGOS (PROGRESSIVE DISCLOSURE · LEI DE HICK)
+   ========================================================================== */
+.art-featured-card {
+  padding: 22px;
+  border-top: 4px solid var(--emerald);
+}
+.art-featured-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(240px, 0.95fr);
+  gap: 20px;
+  align-items: center;
+}
+.art-featured-body { display: flex; flex-direction: column; gap: 10px; }
+.art-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+}
+.art-meta-date { font-size: 0.78rem; color: var(--muted); font-weight: 600; }
+.art-featured-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(1.32rem, 2.2vw, 1.65rem);
+  line-height: 1.24;
+}
+.art-featured-title a,
+.art-compact-title a {
+  color: var(--ink);
+  text-decoration: none;
+}
+.art-featured-title a:hover,
+.art-compact-title a:hover {
+  color: var(--emerald);
+  text-decoration: underline;
+}
+.art-featured-sub {
+  margin: 0;
+  font-size: 0.94rem;
+  color: var(--ink-soft);
+  line-height: 1.56;
+}
+.art-kpi-mini-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 2px;
+}
+.art-kpi-mini {
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--emerald);
+  border-radius: 9px;
+  padding: 8px 10px;
+}
+.art-kpi-mini strong {
+  display: block;
+  font-size: 0.92rem;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.art-kpi-mini span {
+  display: block;
+  font-size: 0.72rem;
+  color: var(--muted);
+  margin-top: 2px;
+  line-height: 1.25;
+}
+.art-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-top: 4px;
+}
+.art-featured-media {
+  display: block;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: #fafcfb;
+}
+.art-featured-media img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.art-grid-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin: 6px 0 -8px;
+}
+.art-grid-head h2 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  color: var(--ink);
+}
+.art-grid-head span { font-size: 0.82rem; color: var(--muted); font-weight: 600; }
+
+.art-editorial-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.art-card-compact {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 18px;
+  transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease;
+}
+.art-card-compact:hover {
+  transform: translateY(-2px);
+  border-color: var(--emerald);
+  box-shadow: 0 12px 26px rgba(11, 79, 58, 0.09);
+}
+.art-compact-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  line-height: 1.3;
+}
+.art-card-clamp {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+  line-height: 1.54;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.art-pill-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  background: #e8f1fa;
+  color: #15538a;
+}
+.art-pill-tag.is-gold { background: #fdf4df; color: #8c5a04; }
+.art-quick-preview {
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 7px 10px;
+}
+.art-quick-preview summary { cursor: pointer; font-weight: 700; color: var(--emerald-dark); }
+.art-quick-preview ul { margin: 6px 0 0; padding-left: 16px; line-height: 1.5; }
+.art-card-foot {
+  margin-top: auto;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.art-foot-utils { display: flex; gap: 6px; flex-wrap: wrap; }
+
+@media (max-width: 880px) {
+  .art-featured-grid,
+  .art-editorial-grid {
+    grid-template-columns: 1fr;
+  }
+  .art-kpi-mini-row {
+    grid-template-columns: 1fr;
+  }
+}

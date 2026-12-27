@@ -28,6 +28,7 @@
 - **Contribuições:** Abertas a cidadãos, desenvolvedores, economistas, professores e pesquisadores via contato@brasilconhece.com.br ou GitHub.
 
 ## Artigos Cidadãos Recentes (HTML estático indexável)
+- [A China Não Emite Dívida Porque Poupa 45%? Checagem Profunda China × Brasil (26/12/2026)](https://brasilconhece.com.br/artigos/china-poupanca-divida/): Auditamos 4 afirmações virais com 35 anos de dados oficiais (FMI, Banco Mundial, SAFE, BCB e Fitch): na mesma régua do FMI, a dívida chinesa (102,3% PIB) já supera a do Brasil (96,0%) — e o verdadeiro abismo está nos juros (1,54% vs. 14%+).
 - [Equipe do Trabuco em 2027: o que muda na sua vida se vencer a visão liberal ou a desenvolvimentista? (25/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-25_economia_equipe_lula_iv.html): Com Luiz Carlos Trabuco na Fazenda, nomes liberais-ortodoxos (Samuel Pessôa, Felipe Salto, George Santoro) e uma voz desenvolvimentista (Laura Carvalho) sentam à mesma mesa. Traduzimos o Estudo 08 (v6.2) para o bolso do povo: emprego, comida, parcelas e serviços públicos.
 - [Congresso, Orçamento e Emendas: como as decisões impactam sua cidade e a economia (23/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-23_congresso_pl_plp_pec.html): Na janela oficial de 2026, veja como as votações no Congresso influenciam o orçamento público, os juros e os recursos que chegam aos municípios.
 - [Como proteger o orçamento da família em um país de juros e spread altos (22/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-22_protecao_bolso_juros.html): Educação financeira cidadã sem fórmulas mágicas: entendendo inflação, crédito caro e reserva de emergência a partir dos dados oficiais do BCB e IBGE.
@@ -124,6 +125,14 @@
 - **PL 657/2025 (Câmara, 2026-12-16)**: Altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial. | Placar: Simbólica
 
 ## Acervo Integral de Artigos Cidadãos Diários
+### A China Não Emite Dívida Porque Poupa 45%? Checagem Profunda China × Brasil (26/12/2026 · Economia & Seu Bolso)
+URL: https://brasilconhece.com.br/artigos/artigo_2026-12-26_china_poupanca_divida.html
+
+Auditamos 4 afirmações virais com 35 anos de dados oficiais (FMI, Banco Mundial, SAFE, BCB e Fitch): na mesma régua do FMI, a dívida chinesa (102,3% PIB) já supera a do Brasil (96,0%) — e o verdadeiro abismo está nos juros (1,54% vs. 14%+).
+
+**Para refletir:** Se China e Brasil têm praticamente o mesmo déficit nominal (~8,5% PIB), por que o Brasil paga 9× mais juros em % do PIB — e o que realmente muda esse jogo?
+**Nota editorial:** Checagem apartidária com simetria entre escolas (Ortodoxa, Heterodoxa/MMT e Estruturalista) usando séries oficiais do FMI (WEO/Article IV), Banco Mundial (WDI), SAFE/PBoC, BCB, IBGE e agências de rating.
+
 ### Equipe do Trabuco em 2027: o que muda na sua vida se vencer a visão liberal ou a desenvolvimentista? (25/12/2026 · Economia & Seu Bolso)
 URL: https://brasilconhece.com.br/artigos/artigo_2026-12-25_economia_equipe_lula_iv.html
 
