@@ -3,8 +3,8 @@
 **Etapa:** 02 — Análise Empírica, Contabilidade Macroeconômica e Econometria Comparada  
 **Responsável:** Agente 2 (Econometrista e Modelador)  
 **Data:** Dezembro/2026  
-**Script Reproduzível (`SEED = 202509`, 100% offline):** [`rodar_estudo09_balancos_financiamento.py`](file:///c:/Users/reina/brasil_economia/estudos/09_pluralismo_teorico_mmt_poupanca_investimento/scripts/rodar_estudo09_balancos_financiamento.py)  
-**Resultados Gerados:** [`resultados_estudo09.json`](file:///c:/Users/reina/brasil_economia/estudos/09_pluralismo_teorico_mmt_poupanca_investimento/resultados/resultados_estudo09.json) e 5 arquivos CSV em `estudos/09_pluralismo_teorico_mmt_poupanca_investimento/resultados/`  
+**Scripts Reproduzíveis (`SEED = 202509`, 100% offline):** [`rodar_estudo09_balancos_financiamento.py`](file:///c:/Users/reina/brasil_economia/estudos/09_pluralismo_teorico_mmt_poupanca_investimento/scripts/rodar_estudo09_balancos_financiamento.py) (Blocos 1–4) e [`rodar_estudo09_v2_enriquecido.py`](file:///c:/Users/reina/brasil_economia/estudos/09_pluralismo_teorico_mmt_poupanca_investimento/scripts/rodar_estudo09_v2_enriquecido.py) (enriquecimento v2: Passivo Interno BCB `SGS 4516/4481` e Bloco 5 FGV IBRE)  
+**Resultados Gerados:** [`resultados_estudo09.json`](file:///c:/Users/reina/brasil_economia/estudos/09_pluralismo_teorico_mmt_poupanca_investimento/resultados/resultados_estudo09.json) e 8 arquivos CSV em `estudos/09_pluralismo_teorico_mmt_poupanca_investimento/resultados/`  
 **Conformidade:** [`PROTOCOLO_METODOLOGICO.md`](file:///c:/Users/reina/brasil_economia/PROTOCOLO_METODOLOGICO.md) (separação estrita entre identidade contábil, fato empírico observado e inferência causal; simetria rigorosa entre escolas; declaração explícita de limitações e resultados inconclusivos).
 
 ---
@@ -35,6 +35,10 @@ Este relatório testa empiricamente, sobre as séries oficiais auditadas de `dad
      4. **M3 — Poupança Prévia / Fiscal (Fundos Emprestáveis/Ortodoxia):** $R^2_{\text{adj}} = \mathbf{0,2002}$ | Shapley = **`15,67%`**.
    - **Descoberta fiscal crucial (reparametrização exata de M3):** Quando se separa o resultado nominal em **Resultado Primário** vs. **Juros Nominais**, **aperto primário ($\Delta\text{Primário} > 0$) NÃO eleva a FBKF** — tem coeficiente pontual negativo e não significante (`-0,566, p = 0,327` em M5; `-0,811, p = 0,205` em M3). O que realmente pesa negativamente dentro do bloco fiscal é o **aumento da conta de juros nominais (`-1,979, p = 0,0037` em M5; `-3,020, p = 0,0232` em M3)**!
    - **Tensões empíricas também para teses heterodoxas (reporte simétrico):** (i) **Consumo corrente do governo** não exibe efeito positivo sobre FBKF (`-0,257, p = 0,289` em M5); (ii) **Investimento público `GND 4`** é fortemente positivo e significante em M1 isolado (`+25,63, p = 0,0287`), mas perde significância estatística em M5 (`+0,74, p = 0,933`); (iii) **Crédito direcionado** perde significância em M5 (`+0,080, p = 0,451`), enquanto **Crédito Livre Real** é o preditor individual mais forte do estudo (`β_std = +0,560, p < 0,0001`); (iv) **Depreciação real do câmbio** tem sinal **negativo** a 10% no curto prazo (`-0,259, p = 0,062`), refletindo encarecimento de bens de capital importados.
+
+5. **Enriquecimento Empírico v2 — Passivo de Enxugamento do BCB (`SGS 4516/4481`) e Investimento Público Amplo (FGV IBRE `1947–2025`):**
+   - **Separação rigorosa das compromissadas do BCB:** Enquanto as compromissadas privadas do M3 (`SGS 1839/27812`) representam apenas `1,19%` PIB em `2026*`, o **Passivo Interno Líquido do BCB (`SGS 4516`, DLSP Interna BCB — que engloba Compromissadas do BCB + Depósitos Voluntários Remunerados + Base Monetária)** atingiu pico de **`20,61%` PIB em `2015`** (`19,17%` em `2020`) e fecha `2026*` em **`13,02%` PIB (`R$ 1,76 trilhão`, `SGS 4481`)** — correspondendo a **`~9,78%` PIB** de enxugamento remunerado de liquidez acima da Base Monetária (`3,24%`).
+   - **Investimento Público Consolidado (`FGV IBRE 1995–2025`) e Teste de *Crowding-In* vs. *Crowding-Out* (Bloco 5):** Incluindo União, Estados, Municípios (`GG`) e Estatais Federais (`EPU`), o investimento público total (`SP = GG + EPU`) atingiu o auge de **`4,72%` PIB em `2010`** (`23,0%` de toda a FBKF), tombou ao piso de **`1,94%` (`2017`) / `2,00%` (`2021`, `11,1%` da FBKF)** e reagiu para **`3,05%` (`2024`) / `2,71%` (`2025`)**. Em nível (`1995–2025`, $n=31$), `SP` e Investimento Privado Implícito (`FBCF - SP`) têm forte correlação positiva (`r = +0,630, p = 0,0001`). Nas regressões anuais em primeiras diferenças (OLS-HAC, `1997–2025`, $T=29$), **não há evidência estatística de *crowding-out* nem de *crowding-in* imediato contemporâneo** (`d_sp = -0,357, p = 0,114`; defasado `d_sp_L1 = +0,167, p = 0,651`). Já na janela pós-2008 controlada por crédito e juros reais (`2008–2025`, $T=18$), surge **sinal positivo de *crowding-in* defasado a 10% (`d_sp_L1 = +0,648, p = 0,068`)**, enquanto o **juro real defasado é o freio mais forte sobre o investimento privado (`-0,124, p = 0,0033`)**.
 
 ---
 
@@ -138,6 +142,24 @@ Onde adotamos a convenção uniforme (em `% do PIB`, com **`+` = superávit fina
    - $\Delta\text{M4} \to \Delta\text{Base}$ (`p = 0,8519`) e $\Delta\text{Crédito} \to \Delta\text{Base}$ (`p = 0,5100`): tampouco são significantes em frequência anual — coerente com o fato operacional de que o BCB acomoda reservas **intradiariamente** para fixar a Selic (logo, a acomodação de reservas ocorre em alta frequência diária, não com defasagem de 1–2 anos, e a queda estrutural da Base/PIB reflete digitalização de meios de pagamento como o Pix, reduzindo papel-moeda em poder do público).
 
 **Veredito do Bloco 2:** Os dados oficiais brasileiros refutam integralmente o modelo didático do multiplicador de reservas fixo e são plenamente consistentes com a descrição operacional de moeda endógena adotada tanto por pós-keynesianos/MMT (Lavoie, Wray, Graziani) quanto por bancos centrais modernos (McLeay, Radia & Thomas, BoE 2014; Borio & Disyatat, BIS 2015): em regime de metas para a taxa de juros (Selic), **crédito e moeda ampla (`M4`) expandem-se endogenamente** segundo a demanda por financiamento, condições de risco/spread e acumulação de passivos remunerados (incluindo títulos públicos e depósitos), sem depender de expansão prévia da Base Monetária.
+
+### 2.3 Upgrade v2 — Passivo Interno Líquido do Banco Central (`SGS 4516` e `4481`) vs. Compromissadas Privadas M3 (`2002–2026*`)
+
+Para atender integralmente à **Ressalva 3.4** do Parecer Crítico (Agente 3), incorporamos as séries oficiais do BCB confirmadas via metadados SOAP (`FachadaWSSGS`): **`SGS 4516`** (*Dívida Líquida do Setor Público — Interna — Banco Central, % PIB*) e **`SGS 4481`** (*R\$ milhões*), que capturam o **passivo doméstico consolidado do BCB** — incluindo **Operações Compromissadas do BCB**, **Depósitos Voluntários Remunerados (DVR, criados em 2021)** e **Base Monetária** — em contraste direto com as operações compromissadas de títulos privados que integram o M3 (`SGS 1839/27812`).
+
+| Ano | Base Monetária (% PIB) | Compromissadas Privadas M3 (% PIB) | **Passivo Interno BCB `SGS 4516` (% PIB)** | **Enxugamento Remunerado Est. (`4516 - Base`, % PIB)** | **Passivo Interno BCB `SGS 4481` (R\$ bi)** |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| `2002` | `4,92` | `0,75` | `3,58` | `-1,34`* | `52,4` |
+| `2007` | `5,39` | `1,56` | `12,05` | `+6,66` | `327,6` |
+| `2010` | `5,32` | `1,82` | `11,07` | `+5,75` | `429,8` |
+| **`2015`** | `4,26` | `3,27` | **`20,61`** *(pico)* | **`+16,35`** | `1.236,3` |
+| `2019` | `4,28` | `1,83` | `15,92` | `+11,64` | `1.176,5` |
+| `2020` | `5,67` | `2,01` | `19,17` | `+13,50` | `1.458,8` |
+| `2023` | `3,86` | `0,86` | `15,31` | `+11,45` | `1.674,9` |
+| `2025` | `3,49` | `0,95` | `12,66` | `+9,17` | `1.613,5` |
+| **`2026*`** | **`3,24`** | **`1,19`** | **`13,02`** | **`+9,78`** | **`1.761,5`** |
+
+*\*Nota técnica: em 2002, o estoque de ativos domésticos do BCB (como títulos públicos em carteira líquida antes da acumulação maciça de reservas internacionais pós-2006) fazia `SGS 4516` ficar abaixo da Base Monetária. A partir de 2007, a compra de reservas internacionais (~US\$ 360 bi) esterilizada em reais pelo BCB elevou estruturalmente o passivo remunerado de enxugamento para a faixa de `9%–16%` do PIB — evidência operacional direta do mecanismo descrito por MMT/BoE: para defender a taxa básica Selic acima de zero, o Banco Central precisa continuamente remunerar o excesso de reservas bancárias via compromissadas e depósitos voluntários (R\$ 1,76 trilhão no total interno do BCB em out/2026).*
 
 ---
 
@@ -314,16 +336,57 @@ Fonte: [`bloco4_horse_race_fbkf_brasil.csv`](file:///c:/Users/reina/brasil_econo
 
 ---
 
-## 5. Limitações Metodológicas Declaradas (O Que os Dados *Não* Permitem Concluir)
+## 5. Bloco 5 (Upgrade v2) — Investimento Público Amplo (FGV IBRE `1947–2025`) e Teste Empírico de *Crowding-In* vs. *Crowding-Out*
+
+### 5.1 Superando a Limitação do `GND 4` Federal Isolado
+
+Uma limitação legítima apontada no Bloco 4 (e destacada pelo Agente 3 na crítica heterodoxa residual) é que `rtn_investimento_gnd4` cobre **apenas o Governo Central** (`0,25%–0,84%` do PIB), deixando de fora **Estados, Municípios e Empresas Estatais Federais** (como a Petrobras). Para superar essa lacuna com dado oficial auditado, incorporamos integralmente a **Série Histórica de Investimentos Públicos (`1947–2025`, % PIB)** do **Observatório de Política Fiscal — FGV IBRE** (salva em [`painel_fgv_investimento_publico_1947_2025.csv`](file:///c:/Users/reina/brasil_economia/dados/processed/painel_fgv_investimento_publico_1947_2025.csv) e [`bloco5_investimento_publico_amplo_fgv.csv`](file:///c:/Users/reina/brasil_economia/estudos/09_pluralismo_teorico_mmt_poupanca_investimento/resultados/bloco5_investimento_publico_amplo_fgv.csv)), decompondo o Setor Público Total (`SP = GG + EPU`) e o **Investimento Privado Implícito (`FBCF - SP`)**.
+
+| Ano-Marco | Governo Central (`GC`) | Estados (`GE`) | Municípios (`GM`) | **Governo Geral (`GG`)** | **Estatais Fed. (`EPU`)** | **Setor Público Total (`SP`)** | **Invest. Privado Implícito (`FBCF - SP`)** | **FBCF Total** | Peso Público na FBCF |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| `1995` | `0,57` | `0,53` | `1,14` | `2,24` | `1,25` | `3,48` | `16,80` | `20,29` | `17,2%` |
+| `2002` | `0,45` | `0,73` | `0,95` | `2,13` | `1,11` | `3,25` | `14,68` | `17,93` | `18,1%` |
+| **`2010` *(Auge SP)*** | **`0,84`** | **`1,11`** | `0,89` | **`2,85`** | `1,87` | **`4,72`** | `15,82` | `20,53` | **`23,0%`** |
+| **`2013` *(Pico FBCF)*** | `0,66` | `0,93` | `0,64` | `2,23` | **`1,92`** | `4,15` | **`16,77`** | **`20,91`** | `19,8%` |
+| **`2017` *(Piso SP)*** | `0,38` | `0,50` | `0,37` | `1,26` | `0,68` | **`1,94`** | `12,62` | `14,56` | `13,3%` |
+| **`2021` *(Piso GC/Peso)*** | **`0,25`** | `0,56` | `0,55` | `1,36` | `0,64` | **`2,00`** | `15,92` | `17,92` | **`11,1%`** |
+| `2024` | `0,31` | `0,73` | **`1,19`** | `2,23` | `0,82` | `3,05` | `13,86` | `16,91` | `18,0%` |
+| **`2025` *(Fechado)*** | `0,28` | `0,74` | `0,78` | `1,80` | `0,91` | **`2,71`** | **`14,13`** | **`16,84`** | `16,1%` |
+
+**Fatos estruturais imediatos:**
+1. O Governo Central (`0,28%` PIB em `2025`) responde hoje por apenas **`10,4%`** do investimento público total (`2,71%` PIB) — Estados (`0,74%`), Municípios (`0,78%`) e Estatais Federais (`0,91%`) representam quase **90%** do esforço público de capital.
+2. O colapso de investimento público entre `2010–2013` (`4,15%–4,72%` PIB) e `2017–2021` (`1,94%–2,00%` PIB) foi puxado simultaneamente pela queda das Estatais (`1,92% → 0,51%` em `2022`) e do Governo Geral (`2,85% → 1,26%`), acompanhado de queda paralela do investimento privado (`16,77% → 12,52%` em `2018`).
+
+### 5.2 Teste Empírico de *Crowding-In* vs. *Crowding-Out* (OLS-HAC, `1997–2025` e `2008–2025`)
+
+Fonte: [`bloco5_crowding_in_out_regressoes.csv`](file:///c:/Users/reina/brasil_economia/estudos/09_pluralismo_teorico_mmt_poupanca_investimento/resultados/bloco5_crowding_in_out_regressoes.csv). Em nível (`1995–2025`, $n = 31$), há forte co-movimento positivo entre Investimento Público Amplo (`SP`) e Investimento Privado Implícito (`r = +0,6302, p = 0,0001`), assim como entre Estatais (`EPU`) e Privado (`r = +0,5450, p = 0,0015`). Em primeiras diferenças brutas (`ΔSP` vs. `ΔPriv`), a correlação simples é nula (`r = -0,0495, p = 0,7949`). Para testar *crowding-in* (`β > 0`) vs. *crowding-out* (`β < 0`) controlando por ciclo (`g_PIB_{t-1}`), política monetária (`ΔJuroReal_{t-1}`), choque externo (`Δln ToT_t`) e crédito (`ΔCrédito_t` pós-2008), estimamos 6 especificações OLS-HAC (Newey-West, `maxlags = 2`):
+
+| Especificação (`y` = variação em p.p. PIB) | Janela ($T$) | Regressor-Chave | Coef. (`β`) | `SE-HAC` | `p-HAC` | `R²` / `R²_adj` | Leitura Honesta |
+| :--- | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| **S1. Contemporânea (`ΔPriv`)** | `1997–2025` (`29`) | `ΔSP_t` (Público Total) | `-0,3565` | `0,2173` | `0,1139` | `0,382 / 0,279` | Negativo, **não significante** (p > 0,10); `Δln ToT` domina (`+0,072***`) |
+| **S2. Defasada (`ΔPriv`)** | `1997–2025` (`29`) | `ΔSP_{t-1}` (Público Total) | `+0,1672` | `0,3651` | `0,6512` | `0,348 / 0,240` | Sinal positivo, **estatisticamente nulo** na amostra longa |
+| **S3. Decomposta Contemp. (`ΔPriv`)** | `1997–2025` (`29`) | `ΔGG_t` / `ΔEPU_t` | `-0,478` / `-0,151` | `0,325 / 0,483` | `0,154 / 0,757` | `0,386 / 0,253` | Nenhum dos dois gera *crowding-out* estatisticamente significante |
+| **S4. Decomposta Defasada (`ΔPriv`)** | `1997–2025` (`29`) | `ΔGG_{t-1}` / `ΔEPU_{t-1}` | `+0,067` / `+0,321` | `0,643 / 0,570` | `0,918 / 0,579` | `0,350 / 0,209` | Sinais positivos (maior em estatais), mas imprecisos em $T=29$ |
+| **S5. FBCF Total (`ΔFBCF`)** | `1997–2025` (`29`) | `ΔSP_{t-1}` | `-0,2649` | `0,3075` | `0,3974` | `0,476 / 0,388` | Nulo em $t-1$; `Δln ToT` (`+0,097***`) é principal determinante anual |
+| **S6. Pós-2008 com Crédito (`ΔPriv`)** | **`2008–2025` (`18`)** | **`ΔSP_{t-1}`** *(e `ΔSP_t`)* | **`+0,6478`** *(`-0,040`)* | `0,3259` | **`0,0683*`** *(`0,900`)* | **`0,489 / 0,332`** | **Sinal de *crowding-in* defasado a 10%**; `ΔSP_t` contemp. = zero |
+| *S6 (mesma regressão)* | `2008–2025` (`18`) | **`ΔJuroReal_{t-1}`** | **`-0,1236`** | `0,0345` | **`0,0033***`** | `0,489 / 0,332` | **Juro real defasado é o freio mais forte sobre o investimento privado** |
+
+**Síntese plural e anti-viés do Bloco 5:**
+1. **Contra a tese de *crowding-out* mecânico (ortodoxia simplista):** Em **nenhuma** das 6 especificações anuais (`1997–2025` ou `2008–2025`) o investimento público amplo (`GG` ou `EPU`) expulsou estatisticamente o investimento privado (`p ≥ 0,114` em todas). Em nível de longo prazo (`1995–2025`), investimento público e privado movem-se **juntos** (`r = +0,630, p = 0,0001`).
+2. **Contra a tese de *crowding-in* automático e imediato (heterodoxia simplista):** Na amostra anual longa (`1997–2025`, $T = 29$), o efeito defasado de `ΔSP` sobre `ΔPriv` é pequeno e estatisticamente impreciso (`+0,167, p = 0,651`), só ganhando força a 10% no período pós-2008 controlado por crédito e juros (`+0,648, p = 0,068`, $T = 18$, amostra reduzida). Além disso, em dados anuais, **termos de troca (`Δln ToT`, `p ≤ 0,039`)** e **juro real defasado (`-0,124, p = 0,0033` pós-2008)** mostram poder explicativo muito mais robusto do que qualquer rubrica fiscal isolada — reforçando a convergência com o Bloco 4: **investimento público bem selecionado é complementar, mas não substitui juro real baixo, crédito produtivo e alívio da restrição externa**.
+
+---
+
+## 6. Limitações Metodológicas Declaradas (O Que os Dados *Não* Permitem Concluir)
 
 1. **Correlação / Precedência Preditiva ≠ Causalidade Estrutural:** Tanto os testes de Granger (Blocos 2 e 3) quanto as regressões OLS-HAC com variáveis em `t-1` (Bloco 4) medem **precedência temporal condicional**, não efeitos causais estruturais identificados por choques exógenos (como instrumentos de alta frequência de política monetária, narrativas fiscais estilo Romer-Romer ou SVAR com restrições de sinais). Expectativas empresariais podem mover simultaneamente crédito em `t-1` e FBKF em `t`.
 2. **Persistência em Séries YoY (`Δ₄`) e Quebras Estruturais:** Em `T = 67` trimestres (`2010Q1–2026Q3`), o crescimento YoY do crédito real e a variação YoY dos juros nominais exibem alta persistência (ADF não rejeita $H_0$), e o período concentra quebras severas (`2015–2016`, TLP/BNDES `2017–2018`, COVID-19 `2020`, choque de juros `2022–2026*`). Embora a robustez `E` (sem pandemia) e `F` (`QoQ`, com menor $R^2_{\text{adj}} = 0,197$ pelo ruído trimestral) preserve os sinais centrais de juro real, crédito livre e acelerador, extrapolações lineares exigem cautela.
-3. **Limitação da Proxy de Investimento Público e Estoque vs. Fluxo de Crédito:** `rtn_investimento_gnd4` cobre apenas o Governo Central (excluindo estados, municípios e estatais como a Petrobras), e `credito_*_pct_pib` mede estoques (e não novas concessões brutas de crédito PJ para investimento).
+3. **Limitação de Frequência no Investimento Público Amplo e Estoque vs. Fluxo de Crédito:** Embora o Bloco 5 (v2) tenha superado a restrição do `GND 4` federal ao incorporar a série FGV IBRE consolidada (`GG + Estatais`, `1947–2025`), essa base é **anual** (`T = 29` em `1997–2025` e `T = 18` pós-2008), mantendo baixo poder estatístico para distinguir efeitos moderados de *crowding-in/out* em primeiras diferenças. Já na base trimestral (Bloco 4), `credito_*_pct_pib` mede estoques (e não novas concessões brutas de crédito PJ para investimento).
 4. **Ano Parcial `2026*`:** Nos Blocos 1 e 2, `2026*` é apresentado apenas em tabelas descritivas (devidamente marcado com `*`), sendo **excluído** de todas as correlações, tendências e testes de Granger anuais (que utilizam estritamente anos fechados até `2025`).
 
 ---
 
-## 6. Recomendações Objetivas para Correção e Enriquecimento da Seção "Poupança vs. Investimento" do Site
+## 7. Recomendações Objetivas para Correção e Enriquecimento da Seção "Poupança vs. Investimento" do Site
 
 1. **Substituir o card binário "Solow vs. Keynes (Granger)" pela re-auditoria completa do Bloco 3:**
    - Corrigir o rótulo equivocado de Solow (1956) para **Fundos Emprestáveis**;

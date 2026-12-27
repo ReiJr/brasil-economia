@@ -1,1 +1,8 @@
-
+especificacao,amostra,T,r2_m5,r2_adj_m5,M1_Acelerador_Demanda_pct,M2_Financiamento_Credito_Juros_pct,M3_Poupanca_Fiscal_pct,M4_Restricao_Externa_pct
+A_Principal_Credito_GND4,2010Q1–2026Q3 (T=67),67,0.8074,0.7601,36.41,28.52,15.67,19.4
+B_Com_Spread_Bancario,2012Q3–2026Q3 (T=57),57,0.7989,0.7319,35.8,32.39,12.3,19.51
+C_Janela_Longa_2004_2026,2004Q1–2026Q3 (T=91),91,0.6334,0.5823,52.09,11.69,15.52,20.7
+D_Robustez_Delta_FBKF_PIB,2010Q1–2026Q3 (T=67),67,0.9257,0.9074,16.2,46.67,11.56,25.58
+E_Robustez_Sem_Pandemia,2010Q1–2026Q3 (T=62),62,0.8342,0.7893,39.21,26.67,14.73,19.39
+A2_Reparametrizacao_Primario_vs_Juros,2010Q1–2026Q3 (T=67),67,0.8074,0.7601,36.4,28.51,15.7,19.4
+F_Robustez_QoQ,2009Q2–2026Q3 (T=70),70,0.3368,0.1972,25.12,28.85,24.13,21.9

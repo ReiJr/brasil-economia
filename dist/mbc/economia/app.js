@@ -2996,6 +2996,8 @@
   const e06State = {
     prodMode: "ga",
     poupMode: "godley",
+    e09MoedaMode: "bcb",
+    e09FbkfMode: "shapley",
     smRegra: "Regra4B_Produtividade_Desvinc_Parcial_GND4",
     smSchool: "ambas",
   };
@@ -3035,6 +3037,34 @@
       });
     });
 
+    // Bind toggles Estudo 09 (Moeda Endógena & FBKF/FGV)
+    document.querySelectorAll("#e09-moeda-mode .pill-btn").forEach((btn) => {
+      btn.setAttribute("aria-pressed", btn.classList.contains("active") ? "true" : "false");
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#e09-moeda-mode .pill-btn").forEach((b) => {
+          b.classList.remove("active");
+          b.setAttribute("aria-pressed", "false");
+        });
+        btn.classList.add("active");
+        btn.setAttribute("aria-pressed", "true");
+        e06State.e09MoedaMode = btn.dataset.val;
+        renderE09Moeda();
+      });
+    });
+    document.querySelectorAll("#e09-fbkf-mode .pill-btn").forEach((btn) => {
+      btn.setAttribute("aria-pressed", btn.classList.contains("active") ? "true" : "false");
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#e09-fbkf-mode .pill-btn").forEach((b) => {
+          b.classList.remove("active");
+          b.setAttribute("aria-pressed", "false");
+        });
+        btn.classList.add("active");
+        btn.setAttribute("aria-pressed", "true");
+        e06State.e09FbkfMode = btn.dataset.val;
+        renderE09Fbkf();
+      });
+    });
+
     // Bind toggles Comparador 5 Regras SM
     document.querySelectorAll("#e06-sm-regras-btns .pill-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -3063,6 +3093,8 @@
     renderE06Prod();
     renderE06Poup();
     renderE06GrangerCard();
+    renderE09Moeda();
+    renderE09Fbkf();
     renderE06SmHist();
     renderE06SmComparator();
     renderE06SmTable();
@@ -3218,6 +3250,140 @@
         <strong>Síntese plural:</strong> no Brasil, <em>poupança prévia</em> não precede investimento, e aperto primário puro não elevou a FBKF (<code>p = 0,327</code>). Já <strong>juros nominais/reais altos</strong> (<code>p = 0,004</code>), <strong>crédito livre</strong> e <strong>demanda</strong> dominam o ciclo (e <code>M4/Base</code> triplicou de <code>10,9x</code> a <code>36,9x</code>, evidenciando moeda endógena). <em>Contrapontos:</em> em pleno emprego, recursos reais e expectativas ainda limitam o gasto (visão NK), e booms de FBKF acima de 20% (<code>2010–2013</code>) geraram déficits externos de <code>3,2%–3,9%</code> PIB (restrição externa).
       </p>
     `;
+  }
+
+  function renderE09Moeda() {
+    const e09 = DATA.estudo09;
+    if (!e09 || !Array.isArray(e09.moeda_endogena)) return;
+    const rows = e09.moeda_endogena.filter((r) => r.ano >= 2002);
+    const subEl = document.getElementById("e09-moeda-sub");
+    const takeEl = document.getElementById("e09-moeda-takeaway");
+
+    if (e06State.e09MoedaMode === "bcb") {
+      if (subEl) {
+        subEl.textContent =
+          "Passivo Interno Líquido do BCB (SGS 4516: Compromissadas + Depósitos Voluntários Remunerados + Base) vs. Base Monetária e Compromissadas Privadas M3 (% PIB, 2002–2026*).";
+      }
+      if (takeEl) {
+        takeEl.innerHTML =
+          "<strong>Em uma frase:</strong> Para defender a meta Selic, o BCB mantém um passivo interno de <strong>13,02% PIB (R$ 1,76 tri em 2026*)</strong> — sendo ~<strong>9,78% PIB</strong> de enxugamento remunerado —, muito acima da Base Monetária (3,24%) e das Compromissadas M3 privadas (1,19%).";
+      }
+      renderLegend("legend-e09-moeda", [
+        { label: "Passivo Interno BCB — SGS 4516 (% PIB)", color: COLORS.coral },
+        { label: "Enxugamento Remunerado Est. (Comprom./DVR)", color: COLORS.amber },
+        { label: "Base Monetária (% PIB)", color: COLORS.teal },
+        { label: "Compromissadas Privadas M3 (% PIB)", color: COLORS.indigo, dashed: true },
+      ]);
+      renderLineChart("chart-e09-moeda", {
+        labels: rows.map((r) => String(r.periodo)),
+        ySuffix: "%",
+        series: [
+          { label: "Passivo Interno BCB (4516)", color: COLORS.coral, width: 2.7, values: rows.map((r) => r.dlsp_interna_bcb_pct_pib) },
+          { label: "Enxugamento BCB Est.", color: COLORS.amber, width: 2.3, values: rows.map((r) => r.enxugamento_bcb_est_pct_pib) },
+          { label: "Base Monetária", color: COLORS.teal, width: 2.2, values: rows.map((r) => r.base_monetaria_pct_pib) },
+          { label: "Compromissadas M3 (priv.)", color: COLORS.indigo, dashed: true, values: rows.map((r) => r.compromissadas_m3_pct_pib) },
+        ],
+      });
+    } else {
+      if (subEl) {
+        subEl.textContent =
+          "Moeda Endógena (2002–2026*): M4/PIB dobrou (53,7% → 119,5%) e Crédito/PIB subiu a 55,5% enquanto a Base Monetária caiu a 3,24% (M4/Base triplicou de 10,9x para 36,9x; ΔBase não causa ΔM4 nem ΔCrédito).";
+      }
+      if (takeEl) {
+        takeEl.innerHTML =
+          "<strong>Em uma frase:</strong> Bancos criam depósitos ao emprestar: a razão <code>M4/Base</code> saltou de <strong>10,9x para 36,9x</strong> sem nenhum multiplicador fixo de reservas (evidência brasileira de BoE 2014 / BIS / MMT).";
+      }
+      renderLegend("legend-e09-moeda", [
+        { label: "M4 — Meios de Pagamento Amplos (% PIB)", color: COLORS.indigo },
+        { label: "Crédito Total SFN (% PIB)", color: COLORS.emerald },
+        { label: "Base Monetária (% PIB)", color: COLORS.coral },
+      ]);
+      renderLineChart("chart-e09-moeda", {
+        labels: rows.map((r) => String(r.periodo)),
+        ySuffix: "%",
+        series: [
+          { label: "M4 (% PIB)", color: COLORS.indigo, width: 2.7, values: rows.map((r) => r.m4_pct_pib) },
+          { label: "Crédito Total (% PIB)", color: COLORS.emerald, width: 2.5, values: rows.map((r) => r.credito_total_pct_pib) },
+          { label: "Base Monetária (% PIB)", color: COLORS.coral, width: 2.2, values: rows.map((r) => r.base_monetaria_pct_pib) },
+        ],
+      });
+    }
+  }
+
+  function renderE09Fbkf() {
+    const e09 = DATA.estudo09;
+    if (!e09) return;
+    const subEl = document.getElementById("e09-fbkf-sub");
+    const takeEl = document.getElementById("e09-fbkf-takeaway");
+    const srcEl = document.getElementById("e09-fbkf-src");
+
+    if (e06State.e09FbkfMode === "shapley" && Array.isArray(e09.shapley_fbkf)) {
+      const want = [
+        { key: "A_Principal_Credito_GND4", lbl: "Principal (10–26)" },
+        { key: "B_Com_Spread_Bancario", lbl: "c/ Spread (12–26)" },
+        { key: "C_Janela_Longa_2004_2026", lbl: "Longo (04–26)" },
+        { key: "F_Robustez_QoQ", lbl: "QoQ Estac." },
+      ];
+      const sel = want.map((w) => ({
+        lbl: w.lbl,
+        row: e09.shapley_fbkf.find((r) => r.especificacao === w.key),
+      })).filter((x) => x.row);
+
+      if (subEl) {
+        subEl.textContent =
+          "Decomposição exata de Shapley (% do R² total de M5) dos 4 blocos teóricos explicando o crescimento real da FBKF brasileira (OLS-HAC, preditores em t-1, incluindo robustez QoQ estacionária).";
+      }
+      if (takeEl) {
+        takeEl.innerHTML =
+          "<strong>Em uma frase:</strong> <strong>Demanda/Acelerador (36,4%–52,1% em YoY)</strong> e <strong>Crédito/Juros (28,5%–32,4%; líder em QoQ com 28,9%)</strong> dominam o investimento brasileiro; <strong>Poupança/Fiscal (12,3%–15,7% em YoY)</strong> fica em último lugar.";
+      }
+      if (srcEl) {
+        srcEl.textContent = "Fonte: Estudo 09 Bloco 4 (bloco4_shapley_resumo.csv, OLS-HAC Newey-West sobre IBGE/BCB/RTN 2004Q1–2026Q3).";
+      }
+      const series = [
+        { label: "M1: Demanda/Acelerador (%)", color: COLORS.teal, values: sel.map((x) => x.row.M1_Acelerador_Demanda_pct) },
+        { label: "M2: Crédito & Juros (%)", color: COLORS.emerald, values: sel.map((x) => x.row.M2_Financiamento_Credito_Juros_pct) },
+        { label: "M4: Restrição Externa (%)", color: COLORS.amber, values: sel.map((x) => x.row.M4_Restricao_Externa_pct) },
+        { label: "M3: Poupança / Fiscal (%)", color: COLORS.coral, values: sel.map((x) => x.row.M3_Poupanca_Fiscal_pct) },
+      ];
+      renderLegend("legend-e09-fbkf", series);
+      renderGroupedBarChart("chart-e09-fbkf", {
+        labels: sel.map((x) => x.lbl),
+        ySuffix: "%",
+        showValueLabels: true,
+        ariaLabel: "Placar Shapley dos 4 blocos determinantes da FBKF no Brasil",
+        series,
+      });
+    } else if (Array.isArray(e09.invest_publico_amplo)) {
+      const rows = e09.invest_publico_amplo.filter((r) => r.ano >= 1995);
+      if (subEl) {
+        subEl.textContent =
+          "Investimento Público Consolidado (FGV IBRE 1995–2025, % PIB): União + Estados + Municípios (GG) + Estatais Federais (EPU) vs. Investimento Privado Implícito (FBCF - SP).";
+      }
+      if (takeEl) {
+        takeEl.innerHTML =
+          "<strong>Em uma frase:</strong> O investimento público total (União+Estados+Municípios+Estatais) caiu de <strong>4,72% PIB (2010)</strong> ao piso de <strong>1,94%–2,00% (2017/21)</strong> e reagiu para <strong>2,71%–3,05% (2024–25)</strong>. No teste de crowding-in/out (Bloco 5), não há crowding-out estatístico; pós-2008 há sinal positivo defasado (<code>+0,65, p=0,068</code>) enquanto juro real alto derruba o investimento privado (<code>p=0,003</code>).";
+      }
+      if (srcEl) {
+        srcEl.textContent = "Fonte: Observatório de Política Fiscal — FGV IBRE (Série Histórica de Investimentos Públicos 1947–2025, Estudo 09 Bloco 5).";
+      }
+      renderLegend("legend-e09-fbkf", [
+        { label: "Invest. Privado Implícito (FBCF - SP)", color: COLORS.indigo },
+        { label: "Setor Público Total (GG + Estatais)", color: COLORS.teal },
+        { label: "Governo Geral (União+Est.+Mun.)", color: COLORS.emerald },
+        { label: "Estatais Federais (EPU)", color: COLORS.amber, dashed: true },
+      ]);
+      renderLineChart("chart-e09-fbkf", {
+        labels: rows.map((r) => String(r.ano)),
+        ySuffix: "%",
+        series: [
+          { label: "Invest. Privado Implícito", color: COLORS.indigo, width: 2.5, values: rows.map((r) => r.inv_privado_impl_pct_pib) },
+          { label: "Setor Público Total (SP)", color: COLORS.teal, width: 2.7, values: rows.map((r) => r.inv_publico_total_sp_pct_pib) },
+          { label: "Governo Geral (GG)", color: COLORS.emerald, width: 2.1, values: rows.map((r) => r.inv_gg_pct_pib) },
+          { label: "Estatais Federais (EPU)", color: COLORS.amber, dashed: true, values: rows.map((r) => r.inv_epu_estatais_pct_pib) },
+        ],
+      });
+    }
   }
 
   function renderE06SmHist() {
@@ -4095,6 +4261,36 @@
     document.getElementById("btn-dl-e06").addEventListener("click", () => document.getElementById("btn-csv-e06-ga").click());
     document.getElementById("btn-dl-e07").addEventListener("click", () => document.getElementById("btn-csv-e07-sc").click());
     document.getElementById("btn-dl-e08").addEventListener("click", () => document.getElementById("btn-csv-e08").click());
+    document.getElementById("btn-dl-e09").addEventListener("click", () => {
+      const e09 = DATA.estudo09 || {};
+      const godley = e09.balancos_godley || [];
+      const moedaMap = new Map((e09.moeda_endogena || []).map((r) => [r.ano, r]));
+      const fgvMap = new Map((e09.invest_publico_amplo || []).map((r) => [r.ano, r]));
+      const merged = godley.map((g) => {
+        const m = moedaMap.get(g.ano) || {};
+        const f = fgvMap.get(g.ano) || {};
+        return {
+          periodo: g.periodo,
+          ano: g.ano,
+          SF_priv_pct_pib: g.SF_priv_pct_pib,
+          SF_pub_pct_pib: g.SF_pub_pct_pib,
+          SF_ext_bcb_pct_pib: g.SF_ext_bcb_pct_pib,
+          erro_contabil_godley: g.erro_contabil_godley,
+          base_monetaria_pct_pib: m.base_monetaria_pct_pib ?? "",
+          m4_pct_pib: m.m4_pct_pib ?? "",
+          dlsp_interna_bcb_pct_pib: m.dlsp_interna_bcb_pct_pib ?? "",
+          enxugamento_bcb_est_pct_pib: m.enxugamento_bcb_est_pct_pib ?? "",
+          inv_publico_total_sp_pct_pib: f.inv_publico_total_sp_pct_pib ?? "",
+          inv_privado_impl_pct_pib: f.inv_privado_impl_pct_pib ?? "",
+        };
+      });
+      const cols = [
+        "periodo", "ano", "SF_priv_pct_pib", "SF_pub_pct_pib", "SF_ext_bcb_pct_pib", "erro_contabil_godley",
+        "base_monetaria_pct_pib", "m4_pct_pib", "dlsp_interna_bcb_pct_pib", "enxugamento_bcb_est_pct_pib",
+        "inv_publico_total_sp_pct_pib", "inv_privado_impl_pct_pib",
+      ];
+      downloadText("estudo09_godley_moeda_bcb_fgv.csv", toCSV(merged, cols), "text/csv;charset=utf-8");
+    });
     document.getElementById("btn-dl-episodios").addEventListener("click", () => document.getElementById("btn-csv-a3").click());
     document.getElementById("btn-dl-tetos").addEventListener("click", () => document.getElementById("btn-csv-a4").click());
 
@@ -4158,6 +4354,7 @@
       const qTab = params.get("tab");
       const qSearch = params.get("q");
       const qPage = params.get("page");
+      const qSec = params.get("sec") || (window.location.hash ? window.location.hash.slice(1) : "");
       if (qTab && document.getElementById(qTab)) {
         switchTab(qTab);
         if (qTab === "tab-simulador" && qPage) {
@@ -4169,6 +4366,12 @@
           const inp = document.getElementById("gloss-search");
           if (inp) inp.value = qSearch;
           renderGlossario(qSearch);
+        }
+        if (qSec) {
+          const secEl = document.getElementById(qSec);
+          if (secEl) {
+            setTimeout(() => secEl.scrollIntoView({ behavior: "smooth", block: "start" }), 120);
+          }
         }
       }
     } catch (_err) {

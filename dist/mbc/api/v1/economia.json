@@ -1,15 +1,15 @@
 {
   "meta": {
     "projeto": "Brasil Economia — Simulador Web Interativo Aberto",
-    "gerado_em_utc": "2026-12-27T00:16:03.634Z",
+    "gerado_em_utc": "2026-12-27T00:36:26.527Z",
     "fontes": [
-      "BCB SGS (Séries 433, 4390, 432, 13521, 10844, 4449, 11427, 11752, 13762, 5793, 5760, 20786, 21082, 3546, 27574) & Olinda Focus IPCA 12m",
+      "BCB SGS (Séries 433, 4390, 432, 13521, 10844, 4449, 4481, 4516, 11427, 11752, 13762, 5793, 5760, 20786, 21082, 3546, 27574) & Olinda Focus IPCA 12m",
       "IBGE SIDRA (Contas Nacionais 1846/1621, Contas Econômicas 2072 e PNAD Contínua 6381/4097/8529)",
-      "Tesouro Nacional — Resultado do Tesouro Nacional (RTN, série histórica até out/2026 em R$ constantes)",
+      "Tesouro Nacional (RTN out/2026) & Observatório de Política Fiscal — FGV IBRE (Investimentos Públicos Consolidados 1947–2025: União, Estados, Municípios e Estatais Federais)",
       "BIS (WS_CBPOL) / FMI (WEO & PFMH) / World Bank (WDI) / Penn World Table 11.0 (FRED) / OECD MEI (10Y) / Ipeadata (Swap 360d, EMBI+, Salário Mínimo)"
     ],
     "nota_2026": "Os dados de 2026 correspondem ao acumulado oficial em 12 meses até out/nov/dez de 2026 (RTN/BCB/IBGE) sobre PIB 4T até 2026Q3 (preliminar).",
-    "raw_sha256": "e4d6c75dc6a5c38a19806b454ca747342eba71c6570b91cc5262c2ba61d13123"
+    "raw_sha256": "f3907885ac945e36c1eb6200877e2a697dcc03f5c8f5955f5d06919563248ef3"
   },
   "kpis": {
     "cagr_pib_pc_1990_2024": 1.31,

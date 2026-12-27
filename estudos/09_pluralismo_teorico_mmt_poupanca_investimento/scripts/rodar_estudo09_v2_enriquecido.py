@@ -157,7 +157,7 @@ def main() -> None:
     jdata = json.loads(jpath.read_text(encoding="utf-8"))
     shap_rows = []
     for esp_key, esp_obj in jdata.get("bloco4_horse_race_fbkf", {}).get("especificacoes", {}).items():
-        sh = esp_obj.get("shapley_r2_pct_total", {})
+        sh = esp_obj.get("shapley_importancia_relativa_pct", {})
         r2m5 = esp_obj.get("r2_por_modelo", {}).get("M5_Abrangente_HorseRace", None)
         r2adj = esp_obj.get("r2_adj_por_modelo", {}).get("M5_Abrangente_HorseRace", None)
         if sh:

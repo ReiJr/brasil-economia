@@ -731,9 +731,9 @@
     "arquivo": "snapshots_banco/snapshot_congresso_atual.json",
     "fonte_sistema": "CONGRESSO_COLETA_UNIFICADA",
     "fonte_url": "https://dadosabertos.camara.leg.br/api/v2/",
-    "coletado_em": "2026-12-23T11:35:32.391Z",
-    "raw_sha256": "1bf1a15321f363973c0cc30f6fb7ed0d109f399f53bf590dc8a829fdbfecf3c2",
-    "bytes": 7969801
+    "coletado_em": "2026-12-27T00:36:31.595Z",
+    "raw_sha256": "258b63fe668ef97c133bd4272300bc35cb8dde9db94fb37909ddf779a24ff0ab",
+    "bytes": 8158194
   },
   {
     "arquivo": "coleta_2026-12-21/camara/votacoes/votacao_749470-468.json",

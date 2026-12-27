@@ -342,6 +342,7 @@ function renderLayoutSsg({
         <a href="${rootPrefix}emendas/index.html">Emendas</a>
         <a href="${rootPrefix}congresso/index.html">Congresso</a>
         <a href="${rootPrefix}meio_ambiente/index.html">Meio Ambiente</a>
+        <a href="${rootPrefix}pl_participativa/index.html">Propor Lei</a>
         <a href="${rootPrefix}diretorio/index.html">Diretório Completo</a>
       </div>
     </div>
@@ -495,6 +496,23 @@ function gerarPaginasEconomia({ distDir, sim, dataIso }) {
       heterodoxa: 'Na lente Pós-Keynesiana (SFC — Lei de Kaldor-Verdoorn), austeridade severa com obras travadas em 0,60% reduz o retorno das reformas de oferta (PIB +0,5%) e derruba a renda da base (-3,1%) — que só vira positiva (+4,9%) com o eixo de obras e spread da Equipe Plural (L3).',
       fontes: 'Estudo 08 Brasil Economia v6.2 (simular_agenda_ortodoxa_lula_iv.py, SEED = 202508, 1.000 sorteios Monte Carlo, baseline out/2026).',
     },
+    {
+      slug: 'pluralismo-godley-moeda-endogena-fbkf',
+      titulo: 'Estudo 09 — Pluralismo Teórico: Balanços de Godley, Moeda Endógena (BCB) e Motores da FBKF',
+      eyebrow: 'Pilar 1 · Estudo 09 v2 · Godley · BoE/BIS/MMT · FGV IBRE',
+      lead: 'A poupança prévia financia o investimento no Brasil? Auditamos Balanços Setoriais de Wynne Godley (2002–2026*), Moeda Endógena + Passivo Interno do BCB (SGS 4516), Placar Shapley da FBKF e Investimento Público Amplo (FGV IBRE 1947–2025).',
+      tabLink: '../../index.html?tab=tab-estudo06&sec=secao-estudo09',
+      ctaLabel: 'Abrir Gráficos Interativos do Estudo 09 →',
+      kpis: [
+        { valor: '13,02% PIB', rotulo: 'Passivo Interno BCB (SGS 4516)', sub: 'R$ 1,76 tri enxugando liquidez vs. Base 3,24%' },
+        { valor: '65%–68%', rotulo: 'Shapley: Demanda + Crédito/Juros', sub: 'Explicam dois terços da FBKF (R² = 80,7%)' },
+        { valor: '+7,15% PIB', rotulo: 'Superávit Privado de Godley (2026*)', sub: 'Erro contábil 0,00; juros públicos = 8,99%' },
+        { valor: '4,72% → 2,71%', rotulo: 'Invest. Público Amplo (FGV 10–25)', sub: 'União+Estados+Municípios+Estatais sem crowding-out' },
+      ],
+      ortodoxa: 'A visão Novo-Keynesiana e de restrição real lembra que, perto do pleno emprego, recursos reais escassos, expectativas inflacionárias e credibilidade fiscal limitam o gasto público — e booms de FBKF acima de 20% (2010–2013) pressionaram o déficit em transações correntes.',
+      heterodoxa: 'Pela ótica de Wynne Godley, BoE (2014), BIS e MMT, bancos criam depósitos ao emprestar (M4/Base saltou de 10,9x para 36,9x) e o déficit público gera ativos líquidos no setor privado; no Brasil, juros altos e falta de demanda — e não falta de poupança prévia — travaram a FBKF.',
+      fontes: 'Estudo 09 v2 (SEED = 202509): IBGE Tabela 2072, BCB SGS (4516, 4481, 1839, 27812, M4, Crédito), Tesouro Nacional RTN, Observatório de Política Fiscal (FGV IBRE 1947–2025) e WDI/PWT.',
+    },
   ];
 
   const geradas = [];
@@ -516,7 +534,7 @@ function gerarPaginasEconomia({ distDir, sim, dataIso }) {
         <p>${escHtml(est.fontes)}</p>
         <div class="ssg-pill-row">
           <a class="btn btn-primary" href="${escHtml(est.tabLink)}">${escHtml(est.ctaLabel)}</a>
-          <a class="btn btn-secondary" href="../../index.html?tab=tab-glossario">Consultar Glossário (46 termos)</a>
+          <a class="btn btn-secondary" href="../../index.html?tab=tab-glossario">Consultar Glossário (52 termos)</a>
           <a class="btn btn-secondary" href="../../../congresso/index.html?tab=tab-votacoes&amp;tema=economia_fiscal">Ver Votações Econômicas no Congresso →</a>
         </div>
       </section>

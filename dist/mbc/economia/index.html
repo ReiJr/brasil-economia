@@ -213,14 +213,14 @@
           <span class="eco-topic-cta">Ver Juros vs. Fiscal →</span>
         </button>
 
-        <button type="button" class="eco-topic-card" data-jump-tab="tab-estudo06">
+        <button type="button" class="eco-topic-card is-new" data-jump-tab="tab-estudo06">
           <div class="eco-topic-top">
-            <span class="eco-topic-tag">Estudo 06 · 11 Países</span>
-            <span class="eco-topic-kpi">PTF 76,0</span>
+            <span class="eco-topic-tag">Estudos 06 &amp; 09 · Pluralismo</span>
+            <span class="eco-topic-kpi">Godley · BCB · FGV</span>
           </div>
-          <h4>5. Produtividade, Poupança &amp; Salário Mínimo</h4>
-          <p>Como a eficiência da economia limita a renda, de onde vem a poupança nacional e o impacto fiscal/social de 5 regras de salário mínimo até 2036.</p>
-          <span class="eco-topic-cta">Abrir Produtividade &amp; SM →</span>
+          <h4>5. Produtividade, Poupança, Godley &amp; Salário Mínimo</h4>
+          <p>Eficiência (PTF), Balanços Setoriais de Godley, Moeda Endógena (Passivo BCB 13,02% PIB), Placar Shapley da FBKF, Investimento Público Amplo (FGV) e 5 regras de Salário Mínimo.</p>
+          <span class="eco-topic-cta">Abrir Produtividade, Estudo 09 &amp; SM →</span>
         </button>
 
         <button type="button" class="eco-topic-card" data-jump-tab="tab-mundo">
@@ -414,7 +414,7 @@
                 <p class="section-lead" style="margin:0">Filtre por ano (ex.: "202", "199") e exporte diretamente em CSV.</p>
               </div>
               <div style="display:flex;gap:.5rem;flex-wrap:wrap;align-items:center">
-                <input type="text" id="a1-filter-ano" class="filter-input" placeholder="Filtrar ano (ex.: 2020, 199)..." />
+                <input type="text" id="a1-filter-ano" class="filter-input" aria-label="Filtrar tabela histórica do Brasil por ano" placeholder="Filtrar ano (ex.: 2020, 199)..." />
                 <button type="button" class="btn btn-primary btn-sm" id="btn-csv-a1">Baixar CSV (Brasil)</button>
               </div>
             </div>
@@ -1214,6 +1214,43 @@
             <div class="card" id="e06-granger-card"></div>
           </div>
 
+          <!-- SUBSEÇÃO 2B: ESTUDO 09 — MOEDA ENDÓGENA, COMPROMISSADAS BCB & MOTORES DA FBKF -->
+          <div class="grid-2" id="secao-estudo09" style="margin-top:1.15rem">
+            <div class="chart-card">
+              <div class="chart-head">
+                <div>
+                  <h4 class="chart-title">2B. Moeda Endógena &amp; Enxugamento de Liquidez do BCB (2002–2026*)</h4>
+                  <p class="chart-sub" id="e09-moeda-sub">Enquanto a Base Monetária caiu para 3,24% PIB, o M4 saltou a 119,5% (M4/Base triplicou de 10,9x para 36,9x) e o passivo interno do BCB (Compromissadas/DVR) soma 13,02% PIB.</p>
+                </div>
+                <div class="pill-group" id="e09-moeda-mode">
+                  <button type="button" class="pill-btn active" data-val="bcb">Passivo BCB vs. Base</button>
+                  <button type="button" class="pill-btn" data-val="m4">M4 vs. Crédito vs. Base</button>
+                </div>
+              </div>
+              <div class="chart-takeaway" id="e09-moeda-takeaway"><strong>Em uma frase:</strong> Para defender a Selic, o BCB enxuga ~9,8% do PIB em compromissadas/depósitos remunerados (Passivo Interno de 13,02% PIB = R$ 1,76 tri), muito acima da Base Monetária (3,24%) — confirmando moeda endógena (BoE/BIS/MMT).</div>
+              <div class="chart-legend" id="legend-e09-moeda"></div>
+              <div class="chart-box" id="chart-e09-moeda"></div>
+              <div class="chart-source" id="e09-moeda-src">Fontes: BCB SGS (4516 DLSP Interna BCB, 4481, 1839/27812 Compromissadas M3, M4, Base e Crédito — Estudo 09 Bloco 2).</div>
+            </div>
+
+            <div class="chart-card">
+              <div class="chart-head">
+                <div>
+                  <h4 class="chart-title">2C. O Que Move o Investimento (FBKF) &amp; Investimento Público Amplo</h4>
+                  <p class="chart-sub" id="e09-fbkf-sub">Placar Shapley (Horse Race trimestral 2010–2026, R² = 80,7%): Demanda e Crédito/Juros respondem por ~65%–68% do poder explicativo, enquanto Poupança/Fiscal fica em último.</p>
+                </div>
+                <div class="pill-group" id="e09-fbkf-mode">
+                  <button type="button" class="pill-btn active" data-val="shapley">Placar Shapley (4 Escolas)</button>
+                  <button type="button" class="pill-btn" data-val="fgv">Invest. Público Amplo (FGV)</button>
+                </div>
+              </div>
+              <div class="chart-takeaway" id="e09-fbkf-takeaway"><strong>Em uma frase:</strong> Demanda/Acelerador (36,4%) + Crédito/Juros (28,5%) explicam dois terços do investimento no Brasil; aperto primário isolado não eleva a FBKF (p = 0,327).</div>
+              <div class="chart-legend" id="legend-e09-fbkf"></div>
+              <div class="chart-box" id="chart-e09-fbkf"></div>
+              <div class="chart-source" id="e09-fbkf-src">Fontes: IBGE Contas Nacionais, BCB SGS e Observatório de Política Fiscal / FGV IBRE (1947–2025, Estudo 09 Blocos 4 e 5).</div>
+            </div>
+          </div>
+
           <!-- SUBSEÇÃO 3: SALÁRIO MÍNIMO -->
           <h3 class="section-title">3. Salário Mínimo: História Real (1995–2026*) e Comparador das 5 Regras (2027–2036)</h3>
           <p class="section-lead">Veja como o SM cresceu +167% reais desde 1995 (contra +26,5% da produtividade) e compare os trade-offs reais das 5 regras para a próxima década.</p>
@@ -1868,7 +1905,7 @@
           </div>
 
           <div class="gloss-toolbar">
-            <input type="text" id="gloss-search" class="filter-input" style="min-width:290px" placeholder="Buscar termo ou palavra-chave (ex.: MMT, Godley, juros, Copom, dívida, PTF)..." />
+            <input type="text" id="gloss-search" class="filter-input" aria-label="Buscar termo ou palavra-chave no Glossário Econômico" style="min-width:290px" placeholder="Buscar termo ou palavra-chave (ex.: MMT, Godley, juros, Copom, dívida, PTF)..." />
             <div class="pill-group" id="gloss-cat-filters">
               <button type="button" class="pill-btn active" data-cat="Todos">Todos (52)</button>
               <button type="button" class="pill-btn" data-cat="Fiscal & Dívida">Fiscal &amp; Dívida</button>
@@ -1961,17 +1998,17 @@
           </div>
 
           <div class="callout callout-warn" style="margin-top:1rem">
-            <strong>Ressalvas Obrigatórias:</strong> (1) <code>2026*</code> é preliminar (12m até out/2026 sobre PIB 4T até 2026Q3); (2) o simulador web é semi-estrutural anual e não modela crises não-lineares súbitas (pânico cambial ou colapso externo); (3) a EC 143/2026 depende de regulamentação infraconstitucional; (4) no Estudo 05, a sensibilidade 5× maior da DBGG em emergentes no 10Y vem de 4 emergentes OCDE (`MEX, CHL, POL, ZAF`) e é sugestiva, não definitiva para o Brasil.
+            <strong>Ressalvas Obrigatórias:</strong> (1) <code>2026*</code> é preliminar (12m até out/2026 sobre PIB 4T até 2026Q3); (2) o simulador web é semi-estrutural anual e não modela crises não-lineares súbitas (pânico cambial ou colapso externo); (3) a EC 143/2026 depende de regulamentação infraconstitucional; (4) no Estudo 05, a sensibilidade 5× maior da DBGG em emergentes no 10Y vem de 4 emergentes OCDE (<code>MEX, CHL, POL, ZAF</code>) e é sugestiva, não definitiva para o Brasil.
           </div>
 
           <div class="grid-2" style="margin-top:1rem">
             <div class="card">
               <h4 style="margin:0 0 .45rem">Fontes Oficiais Primárias</h4>
               <ul style="font-size:.82rem;color:var(--ink-soft);padding-left:1.1rem;margin:0;line-height:1.62">
-                <li><strong>BCB (SGS &amp; Olinda):</strong> IPCA (433), Selic (4390/432), Câmbio Real (11752), DBGG (13762), NFSP (5793/5760), Crédito/Spread (20786), IC-Br (27574) e Focus IPCA 12m.</li>
-                <li><strong>IBGE (SIDRA):</strong> Contas Nacionais Trimestrais (1846/1621) e PNAD Contínua (6381, 4097, 6390, 8529).</li>
-                <li><strong>Tesouro Nacional:</strong> RTN (série histórica out/2026 em R$ constantes, GND 4 vs. GND 5 e Custeio Adm.).</li>
-                <li><strong>Bases Internacionais:</strong> BIS (`WS_CBPOL`), FMI (WEO &amp; PFMH), World Bank (WDI), Penn World Table 11.0 (FRED), OECD MEI (10Y) e Ipeadata (`SWAPDI360`, `EMBI+`, Termos de Troca).</li>
+                <li><strong>BCB (SGS &amp; Olinda):</strong> IPCA (433), Selic (4390/432), Câmbio Real (11752), DBGG (13762), NFSP (5793/5760), Passivo Interno BCB (4516/4481), Crédito/Spread (20786), IC-Br (27574) e Focus IPCA 12m.</li>
+                <li><strong>IBGE (SIDRA):</strong> Contas Nacionais Trimestrais (1846/1621), Contas Econômicas (2072) e PNAD Contínua (6381, 4097, 6390, 8529).</li>
+                <li><strong>Tesouro Nacional &amp; FGV IBRE:</strong> RTN (série histórica out/2026 em R$ constantes, GND 4 vs. GND 5 e Custeio Adm.) e Observatório de Política Fiscal — FGV IBRE (Investimento Público Consolidado 1947–2025: União, Estados, Municípios e Estatais).</li>
+                <li><strong>Bases Internacionais:</strong> BIS (<code>WS_CBPOL</code>), FMI (WEO &amp; PFMH), World Bank (WDI), Penn World Table 11.0 (FRED), OECD MEI (10Y) e Ipeadata (<code>SWAPDI360</code>, <code>EMBI+</code>, Termos de Troca).</li>
               </ul>
             </div>
 
@@ -1987,6 +2024,7 @@
                 <button type="button" class="btn btn-sm" id="btn-dl-e06">CSV Produtividade &amp; SM (Estudo 06)</button>
                 <button type="button" class="btn btn-sm" id="btn-dl-e07">CSV Banco Central (Estudo 07)</button>
                 <button type="button" class="btn btn-sm" id="btn-dl-e08">CSV Equipe Lula IV (Estudo 08)</button>
+                <button type="button" class="btn btn-sm" id="btn-dl-e09">CSV Godley, BCB &amp; FGV (Estudo 09)</button>
                 <button type="button" class="btn btn-sm" id="btn-dl-episodios">CSV 14 Austeridades</button>
                 <button type="button" class="btn btn-sm" id="btn-dl-tetos">CSV Contrafactuais 2016–2026</button>
               </div>
