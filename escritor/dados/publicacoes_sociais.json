@@ -1,11 +1,31 @@
 {
   "meta": {
-    "atualizado_em_utc": "2026-12-25T11:05:55.613Z",
+    "atualizado_em_utc": "2026-12-28T11:06:30.400Z",
     "versao_schema": "1.0.0",
     "descricao": "Registro auditável e idempotente de publicações do MBC no Facebook e Instagram.",
-    "total_publicacoes": 5
+    "total_publicacoes": 6
   },
   "publicacoes": [
+    {
+      "artigo_id": "artigo_2026-12-28_protecao_bolso_juros",
+      "data_artigo": "2026-12-28",
+      "trilha": "protecao",
+      "titulo": "Spread de 21 pontos percentuais: como proteger o bolso da família no crédito caro",
+      "url_artigo": "https://brasilconhece.com.br/artigos/artigo_2026-12-28_protecao_bolso_juros.html",
+      "slides_urls": [
+        "https://brasilconhece.com.br/artigos/cards/artigo_2026-12-28_protecao_bolso_juros/slide_01.jpg",
+        "https://brasilconhece.com.br/artigos/cards/artigo_2026-12-28_protecao_bolso_juros/slide_02.jpg",
+        "https://brasilconhece.com.br/artigos/cards/artigo_2026-12-28_protecao_bolso_juros/slide_03.jpg",
+        "https://brasilconhece.com.br/artigos/cards/artigo_2026-12-28_protecao_bolso_juros/slide_04.jpg"
+      ],
+      "reel_url": "https://mbcbrprodvmuizfuh.blob.core.windows.net/reels/artigo_2026-12-28_protecao_bolso_juros.mp4",
+      "fb_post_id": "1471680422700189_122107387581590541",
+      "ig_media_id": "18137768890749722",
+      "fb_video_id": "1176401855274640",
+      "ig_reel_id": "18227143726360172",
+      "ig_username": "brasilconhece",
+      "publicado_em_utc": "2026-12-28T11:06:30.400Z"
+    },
     {
       "artigo_id": "artigo_2026-12-25_economia_equipe_lula_iv",
       "data_artigo": "2026-12-25",
