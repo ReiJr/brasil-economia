@@ -1,11 +1,11 @@
 {
   "meta": {
-    "atualizado_em_utc": "2026-12-25T11:01:28.007Z",
+    "atualizado_em_utc": "2026-12-28T11:01:53.111Z",
     "versao_schema": "2.0.0",
     "cadencia": "Segunda, Quarta e Sexta-feira às 08h00 BRT (Azure Logic App)",
     "protocolo": "escritor/PROTOCOLO_ESCRITOR.md",
     "agente": "escritor/agentes/04_agente_produtor_multimidia.md",
-    "total_artigos": 8,
+    "total_artigos": 9,
     "trilhas": [
       {
         "id": "economia",
@@ -24,6 +24,10 @@
         "label": "Congresso & Orçamento"
       },
       {
+        "id": "meio_ambiente",
+        "label": "Meio Ambiente: Mitos & Verdades"
+      },
+      {
         "id": "data_civica",
         "label": "Datas Históricas & Reflexão"
       }
@@ -31,6 +35,278 @@
     "aviso_editorial": "Artigo educativo, consultivo e apartidário do Movimento Brasil Conhece (MBC). Baseado exclusivamente em séries oficiais auditadas (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara e Senado). Não constitui recomendação de investimento nem acusação contra pessoas ou partidos."
   },
   "artigos": [
+    {
+      "id": "artigo_2026-12-28_protecao_bolso_juros",
+      "data": "2026-12-28",
+      "versao_schema": "2.0.0",
+      "trilha": "protecao",
+      "trilha_label": "Proteção & Educação Financeira",
+      "titulo": "Spread de 21 pontos percentuais: como proteger o bolso da família no crédito caro",
+      "subtitulo": "Educação financeira cidadã sem promessas mágicas: entenda com gráfico oficial e exemplos simples como inflação, juros compostos e Custo Efetivo Total (CET) pesam no seu orçamento.",
+      "tempo_leitura_min": 5,
+      "status": "editorial_ia_validado",
+      "origem_redacao": "azure_ai_foundry",
+      "destaques_numericos": [
+        {
+          "valor": "21,0 p.p.",
+          "rotulo": "Spread bancário médio",
+          "contexto": "Margem entre captação e empréstimo (crédito livre)",
+          "fonte": "BCB SGS"
+        },
+        {
+          "valor": "9,18%",
+          "rotulo": "Juro real oficial",
+          "contexto": "Selic acima da inflação (out/2026)",
+          "fonte": "BCB SGS"
+        },
+        {
+          "valor": "37,5%",
+          "rotulo": "Informalidade no trabalho",
+          "contexto": "Famílias sem rede formal de proteção",
+          "fonte": "IBGE PNAD"
+        },
+        {
+          "valor": "46 termos",
+          "rotulo": "Glossário sem economês",
+          "contexto": "CET, IPCA, Selic e spread explicados no MBC",
+          "fonte": "Portal MBC"
+        }
+      ],
+      "grafico_principal": {
+        "tipo": "barras_horizontais",
+        "titulo": "Spread bancário médio no Brasil (2019–2025, em pontos percentuais)",
+        "subtitulo": "Diferença média entre o custo de captação dos bancos e a taxa cobrada no crédito — um dos maiores do mundo",
+        "unidade": " p.p.",
+        "fonte": "Banco Central do Brasil (BCB SGS — série auditada MBC)",
+        "dados": [
+          {
+            "label": "2019",
+            "valor": 18.84,
+            "destaque": false,
+            "nota": "IPCA do ano: 4,3%"
+          },
+          {
+            "label": "2020",
+            "valor": 15.91,
+            "destaque": false,
+            "nota": "IPCA do ano: 4,5%"
+          },
+          {
+            "label": "2021",
+            "valor": 14.86,
+            "destaque": false,
+            "nota": "IPCA do ano: 10,1%"
+          },
+          {
+            "label": "2022",
+            "valor": 17.99,
+            "destaque": false,
+            "nota": "IPCA do ano: 5,8%"
+          },
+          {
+            "label": "2023",
+            "valor": 20.45,
+            "destaque": false,
+            "nota": "IPCA do ano: 4,6%"
+          },
+          {
+            "label": "2024",
+            "valor": 18.66,
+            "destaque": false,
+            "nota": "IPCA do ano: 4,8%"
+          },
+          {
+            "label": "2025",
+            "valor": 20.32,
+            "destaque": true,
+            "nota": "IPCA do ano: 4,3%"
+          }
+        ]
+      },
+      "secoes": [
+        {
+          "subtitulo": "1. O que é spread bancário — e por que o empréstimo no Brasil pesa tanto",
+          "paragrafos": [
+            "Você já reparou que o rendimento de uma aplicação segura costuma ser muito menor do que o juro cobrado quando você precisa pegar dinheiro emprestado? Essa diferença gigante tem nome: spread bancário. Nos dados oficiais do Banco Central acompanhados pelo MBC, o spread médio do Brasil ronda 21,0 pontos percentuais, somado a um juro real básico de 9,18%.",
+            "Em linguagem simples: o dinheiro já nasce caro na taxa básica e chega ainda mais caro no balcão por causa de inadimplência, impostos sobre crédito, custos administrativos e concentração bancária. Por isso, entrar no rotativo do cartão ou no cheque especial vira bola de neve rapidamente."
+          ]
+        },
+        {
+          "subtitulo": "2. Os 3 escudos práticos para proteger a renda da casa (educação financeira)",
+          "paragrafos": [
+            "1) Mapeie a sua inflação pessoal: o IPCA (Índice Nacional de Preços ao Consumidor Amplo) mede a média do país, mas cada família sente o peso de um jeito — quem gasta mais com alimentos, aluguel e transporte pode sentir uma alta diferente da média. Anotar os 5 maiores gastos fixos do mês revela onde o orçamento está vazando.",
+            "2) Exija sempre o CET (Custo Efetivo Total): antes de parcelar um eletrodoméstico, refinanciar dívida ou assinar um empréstimo, pergunte qual é o CET anual. Ele soma juros, tarifas, IOF e seguros embutidos, evitando cair na armadilha da \"parcela que cabe no bolso\" mas dobra o preço final.",
+            "3) Monte um colchão de emergência passo a passo: em um país onde 37,5% da força de trabalho está na informalidade, separar um valor mensal — mesmo pequeno no início — para imprevistos médicos ou perda de renda é o que impede a família de recorrer a crédito caro."
+          ]
+        },
+        {
+          "subtitulo": "3. O que a macroeconomia e o Congresso têm a ver com seu orçamento",
+          "paragrafos": [
+            "Cuidar das contas de casa é essencial, mas o cidadão também precisa enxergar o quadro maior: leis sobre teto do rotativo, competição bancária, impostos sobre consumo (Reforma Tributária) e equilíbrio fiscal são votadas no Congresso Nacional e afetam diretamente o preço do crédito e da cesta básica."
+          ]
+        }
+      ],
+      "exemplo_pratico": {
+        "titulo": "Na prática: a diferença real entre pagar à vista, parcelar ou cair no rotativo (exemplo ilustrativo)",
+        "cenario": "Exemplo didático de uma despesa imprevista de R$ 1.000 no orçamento doméstico:",
+        "passos_calculo": [
+          "Com reserva de emergência (ou desconto à vista de 8%): a família paga R$ 920 e não compromete os meses seguintes.",
+          "No parcelamento com juros de 3,5% ao mês por 12 meses: a parcela parece pequena (~R$ 103), mas o total pago chega a cerca de R$ 1.242 (+24% a mais).",
+          "No crédito rotativo caro (juros acima de 10% ao mês): se não renegociado, R$ 1.000 podem dobrar em poucos meses, virando bola de neve."
+        ],
+        "conclusao": "Antes de buscar qualquer aplicação complexa, a maior proteção financeira da família brasileira é fugir de juros compostos contra si mesma e comparar sempre o CET."
+      },
+      "infografico_fluxo": {
+        "titulo": "Do juro em Brasília ao plano de proteção da sua casa",
+        "etapas": [
+          {
+            "passo": "1",
+            "pilar": "Economia",
+            "titulo": "Selic + Spread (~21 p.p.)",
+            "descricao": "O crédito livre no Brasil combina juro básico alto e spread elevado."
+          },
+          {
+            "passo": "2",
+            "pilar": "Seu Orçamento",
+            "titulo": "Identificar vazamentos",
+            "descricao": "Listar os 5 maiores gastos e ordenar dívidas pelo maior CET anual."
+          },
+          {
+            "passo": "3",
+            "pilar": "Escudo Prático",
+            "titulo": "Reserva + Negociação",
+            "descricao": "Quitar a dívida mais cara primeiro e montar colchão líquido de emergência."
+          },
+          {
+            "passo": "4",
+            "pilar": "Portal MBC",
+            "titulo": "Aprender e acompanhar",
+            "descricao": "Consultar Juros & Spread, Glossário e leis econômicas no Congresso."
+          }
+        ]
+      },
+      "debate_economico": null,
+      "dica_cidada": {
+        "titulo": "Checklist de proteção financeira para fazer esta semana",
+        "passos": [
+          "Liste todas as dívidas atuais da casa ordenadas pelo maior CET anual, priorizando renegociar ou quitar a mais cara primeiro.",
+          "Peça sempre o preço à vista e compare com o total parcelado antes de fechar qualquer compra.",
+          "Desconfie de qualquer promessa de lucro fácil ou ganhos fora da realidade oficial — educação financeira começa pela cautela."
+        ]
+      },
+      "acoes_no_portal": [
+        {
+          "pilar": "Economia",
+          "titulo": "Painel de Juros & Spread",
+          "descricao": "Entenda de forma visual como o Brasil se compara a outros países no custo do crédito.",
+          "href": "../economia/index.html?tab=tab-juros",
+          "cta": "Ver Juros & Spread"
+        },
+        {
+          "pilar": "Economia",
+          "titulo": "Glossário sem Economês (46 termos)",
+          "descricao": "Consulte CET, IPCA, Selic, Spread e IOF em linguagem clara e exemplos práticos.",
+          "href": "../economia/index.html?tab=tab-glossario",
+          "cta": "Abrir Glossário"
+        },
+        {
+          "pilar": "Congresso",
+          "titulo": "Projetos de Economia & Tributos",
+          "descricao": "Acompanhe votações no Congresso que afetam consumo, crédito e renda.",
+          "href": "../congresso/index.html",
+          "cta": "Acompanhar Congresso"
+        }
+      ],
+      "roteiro_reels": {
+        "duracao_alvo_seg": 38,
+        "voz": "pt-BR-ThalitaMultilingualNeural",
+        "cenas": [
+          {
+            "id": "gancho",
+            "visual": "capa",
+            "titulo_tela": "Por que o crédito é tão caro?",
+            "texto_tela": "Com spread de 21 pontos percentuais, 3 regras simples protegem o bolso da sua família.",
+            "narracao": "Por que pagar parcelado ou entrar no rotativo vira bola de neve tão rápido no Brasil?"
+          },
+          {
+            "id": "grafico",
+            "visual": "grafico",
+            "titulo_tela": "Spread médio: ~21 p.p.",
+            "texto_tela": "Nos dados do Banco Central, o spread bancário brasileiro segue entre os mais altos do mundo.",
+            "narracao": "Segundo dados oficiais do Banco Central, o spread bancário brasileiro gira em torno de vinte e um pontos percentuais, somado a um juro real acima de nove por cento."
+          },
+          {
+            "id": "exemplo",
+            "visual": "exemplo",
+            "titulo_tela": "3 escudos para sua casa",
+            "texto_tela": "1) Peça o CET anual · 2) Quite a dívida mais cara · 3) Monte reserva de emergência.",
+            "narracao": "Três escudos práticos: peça sempre o Custo Efetivo Total antes de parcelar, ataque primeiro a dívida com juro mais alto e comece sua reserva de emergência, mesmo pequena."
+          },
+          {
+            "id": "acao",
+            "visual": "fluxo",
+            "titulo_tela": "Entenda sem economês",
+            "texto_tela": "Veja o gráfico de Juros e Spread e o Glossário de 46 termos no Portal MBC.",
+            "narracao": "No Portal Movimento Brasil Conhece você entende juros, inflação e spread em linguagem clara, sem promessas milagrosas e cem por cento gratuito."
+          },
+          {
+            "id": "cta",
+            "visual": "cta",
+            "titulo_tela": "brasilconhece.com.br",
+            "texto_tela": "Salve este Reels e leia o guia completo · @brasilconhece",
+            "narracao": "Salve este vídeo para consultar depois e leia o guia completo em brasil conhece ponto com ponto br."
+          }
+        ]
+      },
+      "pergunta_reflexao": "Qual gasto mensal da sua casa mais subiu nos últimos 12 meses — e que ajuste prático ajudaria a proteger melhor sua renda?",
+      "resumo_whatsapp": "🛡️ *Artigo MBC — Spread de 21 p.p.: Proteja seu Bolso*\n\nCom gráfico oficial do BCB e exemplo prático, mostramos como fugir da bola de neve dos juros, conferir o CET anual e montar sua reserva de emergência sem fórmulas mágicas.\n\nLeia completo + vídeo em brasilconhece.com.br",
+      "links_mbc": [
+        {
+          "label": "Entender Juros e Spread (Economia)",
+          "href": "../economia/index.html?tab=tab-juros"
+        },
+        {
+          "label": "Glossário sem Economês",
+          "href": "../economia/index.html?tab=tab-glossario"
+        },
+        {
+          "label": "Votações Econômicas (Congresso)",
+          "href": "../congresso/index.html"
+        }
+      ],
+      "nota_editorial": "Artigo educativo, consultivo e apartidário do Movimento Brasil Conhece (MBC). Baseado exclusivamente em séries oficiais auditadas (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara e Senado). Não constitui recomendação de investimento nem acusação contra pessoas ou partidos.",
+      "fontes_oficiais": [
+        {
+          "sistema": "BRASIL_ECONOMIA_AUDIT",
+          "descricao": "Séries oficiais IBGE, BCB SGS, Tesouro RTN, BIS, FMI, WDI e PWT 11.0 (1989–2026*)",
+          "url": "saidas/simulador_web/dados_simulador_audit.json",
+          "raw_sha256": "df34017d28c8bb887b9147d049e85eddf406e20beebbe706429946e5af4a4f9a"
+        },
+        {
+          "sistema": "RADAR_EMENDAS_SQLITE",
+          "descricao": "Base SQLite auditada de Emendas Parlamentares (CGU, Transferegov, PNCP, TCE-SP, Receita/BrasilAPI)",
+          "url": "transparencia/dados/processed/radar_emendas.sqlite",
+          "raw_sha256": "8f70028331db0135f2468f29fe9fdb35d5df3e7f5abb04889fe29a84ffd7c9ff"
+        },
+        {
+          "sistema": "CONGRESSO_MBC_SQLITE",
+          "descricao": "Base SQLite auditada do Dia Legislativo Federal (Câmara API v2 e Senado Dados Abertos)",
+          "url": "legislativo/dados/processed/congresso.sqlite",
+          "raw_sha256": "6642e07db77a0c4cce5a48a9a77b3a29f8369c698ce35f9812aa75cc96283a69"
+        }
+      ],
+      "midia": {
+        "infografico_rel": "cards/artigo_2026-12-28_protecao_bolso_juros/infografico.jpg",
+        "slides_rel": [
+          "cards/artigo_2026-12-28_protecao_bolso_juros/slide_01.jpg",
+          "cards/artigo_2026-12-28_protecao_bolso_juros/slide_02.jpg",
+          "cards/artigo_2026-12-28_protecao_bolso_juros/slide_03.jpg",
+          "cards/artigo_2026-12-28_protecao_bolso_juros/slide_04.jpg"
+        ],
+        "reel_mp4_url": "https://mbcbrprodvmuizfuh.blob.core.windows.net/reels/artigo_2026-12-28_protecao_bolso_juros.mp4",
+        "reel_poster_rel": "cards/artigo_2026-12-28_protecao_bolso_juros/reel_poster.jpg"
+      }
+    },
     {
       "data": "2026-12-25",
       "id": "artigo_2026-12-25_economia_equipe_lula_iv",
