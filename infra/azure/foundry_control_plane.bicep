@@ -185,6 +185,9 @@ resource foundryProject 'Microsoft.CognitiveServices/accounts/projects@2025-04-0
 resource miniDeployment 'Microsoft.CognitiveServices/accounts/deployments@2025-04-01-preview' = if (deployDefaultModels) {
   parent: foundryAccount
   name: miniModelName
+  dependsOn: [
+    foundryProject
+  ]
   sku: {
     name: 'GlobalStandard'
     capacity: 30

@@ -147,13 +147,38 @@ def provision_foundry_agents(
             credential=DefaultAzureCredential(),
         )
         provisioned = []
-        for spec in specs.values():
-            created = client.agents.create_agent(
-                model=spec.model_deployment,
-                name=spec.name,
-                instructions=spec.instructions,
-            )
-            provisioned.append({"name": spec.name, "id": getattr(created, "id", "created")})
+        if hasattr(client.agents, "create_version"):
+            from azure.ai.projects.models import PromptAgentDefinition  # type: ignore
+
+            for spec in specs.values():
+                created = client.agents.create_version(
+                    agent_name=spec.name,
+                    definition=PromptAgentDefinition(
+                        model=spec.model_deployment,
+                        instructions=spec.instructions,
+                    ),
+                    description=spec.role,
+                    metadata={
+                        "project": "movimento-brasil-conhece",
+                        "allowed_tools": ",".join(spec.allowed_tools) or "supervisor_only",
+                    },
+                )
+                provisioned.append(
+                    {
+                        "name": spec.name,
+                        "id": getattr(created, "id", "created"),
+                        "version": getattr(created, "version", "1"),
+                        "model": spec.model_deployment,
+                    }
+                )
+        else:
+            for spec in specs.values():
+                created = client.agents.create_agent(
+                    model=spec.model_deployment,
+                    name=spec.name,
+                    instructions=spec.instructions,
+                )
+                provisioned.append({"name": spec.name, "id": getattr(created, "id", "created")})
         return {
             "mode": "provisioned_in_foundry",
             "endpoint": settings.foundry_project_endpoint,
