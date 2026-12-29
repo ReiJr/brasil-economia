@@ -1,6 +1,6 @@
 # Relatório de Auditoria UX/UI & Acessibilidade — Portal MBC
 
-- **Gerado em (UTC):** `2026-12-29T17:14:00.591Z`
+- **Gerado em (UTC):** `2026-12-29T17:40:12.987Z`
 - **Score UX/UI Determinístico:** **100/100** (411/411 critérios aprovados)
 - **Achados abertos:** 0
 

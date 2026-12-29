@@ -5465,6 +5465,7 @@
     actorId: "bcb",
     vizMode: "rede",
     redeFilter: "todos",
+    selectedNodeId: null,
     selectedEloId: "E02",
     hmMetric: "r_delta",
     selectedPair: { i: 1, j: 5 }, // DBGG x FBKF (Elo Robusto)
@@ -5573,18 +5574,32 @@
       });
     }
 
-    // Filtros da Rede (Forte Positivo / Negativo / Condicional / Refutado / Contábil)
+    // Filtros da Rede (Sobe junto / Puxa p/ baixo / Condicional / Mito Zero / Contábil)
     const redeFilters = document.getElementById("e12-rede-filters");
     if (redeFilters) {
       redeFilters.addEventListener("click", (evt) => {
         const btn = evt.target.closest("[data-tipo]");
         if (!btn) return;
         e12State.redeFilter = btn.dataset.tipo || "todos";
+        e12State.selectedNodeId = null;
         redeFilters.querySelectorAll(".pill-btn").forEach((b) => b.classList.toggle("active", b.dataset.tipo === e12State.redeFilter));
         const vis = (e12.elos_12 || []).filter((x) => e12State.redeFilter === "todos" || x.forca_tipo === e12State.redeFilter);
         if (vis.length && !vis.some((x) => x.id === e12State.selectedEloId)) {
           e12State.selectedEloId = vis[0].id;
         }
+        renderE12RedeChart();
+        renderE12EloPills();
+        renderE12EloDetail();
+      });
+    }
+
+    // Barra de foco interativo por bloco (limpar foco)
+    const focusBar = document.getElementById("e12-rede-focus-bar");
+    if (focusBar) {
+      focusBar.addEventListener("click", (evt) => {
+        const clearBtn = evt.target.closest("[data-clear-node]");
+        if (!clearBtn) return;
+        e12State.selectedNodeId = null;
         renderE12RedeChart();
         renderE12EloPills();
         renderE12EloDetail();
@@ -5828,8 +5843,11 @@
 
   function renderE12RedeChart() {
     const box = document.getElementById("chart-e12-rede");
+    const focusBar = document.getElementById("e12-rede-focus-bar");
     const elos = (DATA.estudo12 && DATA.estudo12.elos_12) || [];
     if (!box || !elos.length) return;
+
+    const citizen = isCitizenMode();
 
     renderLegend("legend-e12-rede", [
       { label: "Forte Positivo (5)", color: COLORS.teal },
@@ -5839,46 +5857,76 @@
       { label: "Identidade Contábil (E12 · DVR)", color: COLORS.purple, dashed: true },
     ]);
 
-    const W = 880;
-    const H = 472;
+    const W = 920;
+    const H = 530;
 
-    const nodes = {
-      externo: { x: 140, y: 122, title: "Fed & Externo", sub: "US10Y · Câmbio · Comércio", color: COLORS.coral },
-      bc_juros: { x: 440, y: 98, title: "Banco Central & Juros", sub: "Selic · Taylor · Crédito", color: COLORS.indigo },
-      divida: { x: 740, y: 122, title: "Dívida & Arquitetura", sub: "DBGG 83,7% · LFTs · DVR", color: COLORS.teal },
-      fiscal: { x: 740, y: 350, title: "Fiscal & Regras", sub: "EC 95 · LC 200 · EC 143", color: COLORS.amber },
-      investimento: { x: 440, y: 374, title: "Investimento & Indústria", sub: "FBKF · GND 4 · PTF", color: COLORS.emerald },
-      trabalho: { x: 140, y: 350, title: "Trabalho & Renda 40%", sub: "SM · Inflação · 5,1% Desoc.", color: COLORS.purple },
-    };
+    const nodes = citizen
+      ? {
+          externo: { x: 132, y: 145, title: "EUA & Exterior", sub: "Juro EUA · Dólar · Comércio", color: COLORS.coral },
+          bc_juros: { x: 460, y: 118, title: "Banco Central & Juros", sub: "Selic · Spread · Crédito", color: COLORS.indigo },
+          divida: { x: 788, y: 145, title: "Dívida Pública", sub: "83,7% PIB · LFTs · Prazo", color: COLORS.teal },
+          fiscal: { x: 788, y: 385, title: "Contas & Regras Fiscais", sub: "Orçamento · Teto · Arcabouço", color: COLORS.amber },
+          investimento: { x: 460, y: 405, title: "Obras, Indústria & PIB", sub: "Investimento · Produtividade", color: COLORS.emerald },
+          trabalho: { x: 132, y: 385, title: "Trabalho & Renda 40%", sub: "Salário Mín. · IPCA · Emprego", color: COLORS.purple },
+        }
+      : {
+          externo: { x: 132, y: 145, title: "Fed & Externo", sub: "US10Y · Câmbio · Comércio", color: COLORS.coral },
+          bc_juros: { x: 460, y: 118, title: "Banco Central & Juros", sub: "Selic · Taylor · Crédito", color: COLORS.indigo },
+          divida: { x: 788, y: 145, title: "Dívida & Arquitetura", sub: "DBGG 83,7% · LFTs · DVR", color: COLORS.teal },
+          fiscal: { x: 788, y: 385, title: "Fiscal & Regras", sub: "EC 95 · LC 200 · EC 143", color: COLORS.amber },
+          investimento: { x: 460, y: 405, title: "Investimento & Indústria", sub: "FBKF · GND 4 · PTF", color: COLORS.emerald },
+          trabalho: { x: 132, y: 385, title: "Trabalho & Renda 40%", sub: "SM · Inflação · 5,1% Desoc.", color: COLORS.purple },
+        };
 
-    const citizen = isCitizenMode();
-    // Geometria manual limpa (zero colisão entre os 12 rótulos)
+    // Geometria calibrada matematicamente em 920×530: ZERO colisões entre os 12 rótulos e 6 nós
     const edgeGeo = {
-      E01: { d: "M 218,108 Q 292,58 360,90", lx: 286, ly: 74, tag: citizen ? "EUA +2,11 p.p." : "E01 · +2,11***" },
-      E03: { d: "M 692,94 Q 440,4 188,94", lx: 440, ly: 26, tag: citizen ? "Dívida → 10a/Dólar" : "E03 · 10Y/Câmbio" },
-      E04: { d: "M 518,88 Q 598,54 666,102", lx: 596, ly: 66, tag: citizen ? "Juros +0,54% PIB" : "E04 · +0,54% PIB" },
-      E05: { d: "M 664,136 Q 598,166 518,118", lx: 596, ly: 152, tag: citizen ? "Resíduo +4,05 p.p." : "E05 · +4,05 p.p." },
-      E02: { d: "M 676,322 Q 558,236 472,128", lx: 544, ly: 212, tag: citizen ? "Superávit → Selic: Zero" : "E02 · ZERO (ns)" },
-      E12: { d: "M 762,150 Q 828,236 762,322", lx: 794, ly: 238, tag: citizen ? "DVR = Zero real" : "E12 · DVR = 0" },
-      E10: { d: "M 426,128 Q 394,238 426,344", lx: 392, ly: 238, tag: citizen ? "Crédito → Invest." : "E10 · 64,9% FBKF" },
-      E08: { d: "M 382,348 Q 250,262 168,152", lx: 244, ly: 238, tag: citizen ? "Invest. × Externo" : "E08 · -0,85***" },
-      E09: { d: "M 498,348 Q 642,292 718,152", lx: 650, ly: 286, tag: citizen ? "PIB → Menos Dívida" : "E09 · PIB→Dívida" },
-      E07: { d: "M 366,368 C 284,344 316,294 398,346", lx: 306, ly: 334, tag: citizen ? "Obras → Privado" : "E07 · +0,65*" },
-      E06: { d: "M 664,366 Q 596,408 522,384", lx: 598, ly: 398, tag: citizen ? "Teto → Menos Obras" : "E06 · Inv.Pub" },
-      E11: { d: "M 184,378 Q 440,466 696,378", lx: 296, ly: 432, tag: citizen ? "Salário Mín. & IPCA" : "E11 · SM/IPCA" },
+      E01: { d: "M 219,130 Q 295,88 373,112", lx: 295, ly: 92, tag: citizen ? "EUA +2,11 p.p." : "E01 · +2,11***" },
+      E03: { d: "M 744,114 Q 460,8 176,114", lx: 460, ly: 32, tag: citizen ? "Dívida → 10a e Dólar" : "E03 · 10Y/Câmbio" },
+      E04: { d: "M 547,108 Q 626,78 701,128", lx: 626, ly: 86, tag: citizen ? "Juros +0,54% PIB" : "E04 · +0,54% PIB" },
+      E05: { d: "M 701,158 Q 626,192 547,140", lx: 626, ly: 174, tag: citizen ? "Resíduo +4,05 p.p." : "E05 · +4,05 p.p." },
+      E02: { d: "M 738,354 Q 600,256 496,149", lx: 598, ly: 238, tag: citizen ? "Superávit → Selic: Zero" : "E02 · ZERO (ns)" },
+      E12: { d: "M 812,176 Q 872,265 812,354", lx: 840, ly: 265, tag: citizen ? "DVR = Zero real" : "E12 · DVR = 0" },
+      E10: { d: "M 444,149 Q 426,262 444,374", lx: 428, ly: 262, tag: citizen ? "Crédito → Invest." : "E10 · 64,9% FBKF" },
+      E08: { d: "M 396,374 Q 266,286 164,176", lx: 256, ly: 266, tag: citizen ? "Invest. × Externo" : "E08 · -0,85***" },
+      E09: { d: "M 526,374 Q 668,322 758,176", lx: 676, ly: 308, tag: citizen ? "PIB → Menos Dívida" : "E09 · PIB→Dívida" },
+      E07: { d: "M 373,390 C 310,362 310,434 373,418", lx: 296, ly: 398, tag: citizen ? "Obras → Privado" : "E07 · +0,65*" },
+      E06: { d: "M 701,398 Q 626,426 547,414", lx: 626, ly: 422, tag: citizen ? "Teto → Menos Obras" : "E06 · Inv.Pub" },
+      E11: { d: "M 176,416 Q 460,520 744,416", lx: 460, ly: 492, tag: citizen ? "Salário Mín. & IPCA" : "E11 · SM/IPCA" },
     };
 
     const filter = e12State.redeFilter;
+    const activeNodeId = e12State.selectedNodeId;
     const activeId = e12State.selectedEloId;
     const byId = Object.fromEntries(elos.map((e) => [e.id, e]));
 
+    const matchesEdge = (elo) => {
+      const okTipo = filter === "todos" || elo.forca_tipo === filter;
+      const okNode = !activeNodeId || elo.no_origem === activeNodeId || elo.no_destino === activeNodeId;
+      return okTipo && okNode;
+    };
+
+    // Atualiza barra de foco / instrução acima do infográfico
+    if (focusBar) {
+      if (activeNodeId && nodes[activeNodeId]) {
+        const nd = nodes[activeNodeId];
+        const count = elos.filter(matchesEdge).length;
+        focusBar.innerHTML = `<span class="e12-focus-status"><span class="e12-focus-dot" style="background:${nd.color}"></span><strong>Foco no bloco: ${nd.title}</strong> (${count} ${count === 1 ? "conexão" : "conexões"} ligadas a ele)</span><button type="button" class="btn btn-sm" data-clear-node="1">Mostrar todos os 12 elos ×</button>`;
+        focusBar.classList.add("is-filtered");
+      } else {
+        const sel = byId[activeId];
+        const selTxt = sel ? `<strong>Em destaque agora:</strong> ${sel.titulo_elo}` : "";
+        focusBar.innerHTML = `<span class="e12-focus-status">💡 <strong>Dica:</strong> clique em qualquer <strong>bloco</strong> para isolar só as suas conexões, ou clique em uma <strong>seta</strong> para ver a explicação abaixo.</span>${selTxt ? `<span class="e12-focus-active">${selTxt}</span>` : ""}`;
+        focusBar.classList.remove("is-filtered");
+      }
+    }
+
     let svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Diagrama de rede interativo conectando os 12 elos empíricos dos 11 estudos">`;
     svg += `<defs>
-      <marker id="e12-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="${COLORS.teal}"/></marker>
-      <marker id="e12-arr-coral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="${COLORS.coral}"/></marker>
-      <marker id="e12-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="${COLORS.amber}"/></marker>
-      <marker id="e12-arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#6b7785"/></marker>
-      <marker id="e12-arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="${COLORS.purple}"/></marker>
+      <marker id="e12-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="${COLORS.teal}"/></marker>
+      <marker id="e12-arr-coral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="${COLORS.coral}"/></marker>
+      <marker id="e12-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="${COLORS.amber}"/></marker>
+      <marker id="e12-arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#6b7785"/></marker>
+      <marker id="e12-arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="${COLORS.purple}"/></marker>
     </defs>`;
 
     const markerOf = (t) => {
@@ -5889,70 +5937,135 @@
       return "url(#e12-arr-purple)";
     };
 
-    // Desenhar primeiro as arestas não selecionadas e por último a selecionada (z-order limpo)
-    const orderedIds = Object.keys(edgeGeo).sort((a, b) => (a === activeId ? 1 : b === activeId ? -1 : 0));
+    // Z-order limpo: primeiro não-filtradas, depois contexto suave, por último a seta em foco
+    const orderedIds = Object.keys(edgeGeo).sort((a, b) => {
+      if (a === activeId) return 1;
+      if (b === activeId) return -1;
+      const ma = matchesEdge(byId[a]) ? 1 : 0;
+      const mb = matchesEdge(byId[b]) ? 1 : 0;
+      return ma - mb;
+    });
 
     orderedIds.forEach((eid) => {
       const elo = byId[eid];
       const geo = edgeGeo[eid];
       if (!elo || !geo) return;
-      const matchesFilter = filter === "todos" || elo.forca_tipo === filter;
-      const isSelected = eid === activeId;
+      const isMatch = matchesEdge(elo);
+      const isSelected = eid === activeId && isMatch;
       const col = e12EloColor(elo.forca_tipo);
       const isDashed = elo.forca_tipo === "Refutado/Nulo" || elo.forca_tipo === "Identidade Contábil";
       const dash = elo.forca_tipo === "Refutado/Nulo" ? "7,5" : elo.forca_tipo === "Identidade Contábil" ? "4,3" : "";
-      const opacity = !matchesFilter ? 0.14 : isSelected ? 1 : 0.72;
-      const strokeW = isSelected ? 3.8 : 2.1;
 
-      const pillW = Math.max(88, geo.tag.length * 6.5 + 14);
-      const pillH = 21;
+      // Hierarquia Foco + Contexto (elimina "espaguete" visual!)
+      const hasFocusFilter = Boolean(activeNodeId) || filter !== "todos";
+      const lineOpacity = !isMatch ? 0.08 : isSelected ? 1 : hasFocusFilter ? 0.72 : 0.32;
+      const pillOpacity = !isMatch ? 0.14 : isSelected ? 1 : hasFocusFilter ? 0.92 : 0.72;
+      const strokeW = isSelected ? 3.8 : hasFocusFilter && isMatch ? 2.2 : 1.65;
+
+      const pillW = Math.max(96, geo.tag.length * 6.4 + 18);
+      const pillH = 24;
       const px = clamp(geo.lx - pillW / 2, 6, W - pillW - 6);
       const py = clamp(geo.ly - pillH / 2, 4, H - pillH - 4);
 
-      svg += `<g class="e12-edge" data-elo="${eid}" style="cursor:pointer;opacity:${opacity}">`;
-      // Área clicável invisível mais larga
-      svg += `<path d="${geo.d}" fill="none" stroke="transparent" stroke-width="14"/>`;
-      svg += `<path d="${geo.d}" fill="none" stroke="${col}" stroke-width="${strokeW}" ${isDashed ? `stroke-dasharray="${dash}"` : ""} marker-end="${markerOf(elo.forca_tipo)}" stroke-linecap="round"/>`;
-      svg += `<rect x="${px.toFixed(1)}" y="${py.toFixed(1)}" width="${pillW.toFixed(1)}" height="${pillH}" rx="10.5" fill="${isSelected ? col : "#ffffff"}" stroke="${col}" stroke-width="${isSelected ? 2 : 1.3}"/>`;
-      svg += `<text x="${(px + pillW / 2).toFixed(1)}" y="${(py + 14).toFixed(1)}" text-anchor="middle" font-size="10.1" font-weight="800" fill="${isSelected ? "#ffffff" : col}">${geo.tag}</text>`;
+      svg += `<g class="e12-edge ${isSelected ? "is-selected" : ""}" data-elo="${eid}" tabindex="0" role="button" aria-label="${elo.titulo_elo}" style="cursor:pointer">`;
+      // Área clicável invisível larga
+      svg += `<path d="${geo.d}" fill="none" stroke="transparent" stroke-width="16"/>`;
+      // Halo branco sob a seta selecionada para destacar cruzamentos com clareza
+      if (isSelected) {
+        svg += `<path d="${geo.d}" fill="none" stroke="#ffffff" stroke-width="7.5" stroke-opacity="0.92" stroke-linecap="round"/>`;
+      }
+      svg += `<path d="${geo.d}" fill="none" stroke="${col}" stroke-width="${strokeW}" stroke-opacity="${lineOpacity}" ${isDashed ? `stroke-dasharray="${dash}"` : ""} marker-end="${markerOf(elo.forca_tipo)}" stroke-linecap="round"/>`;
+      svg += `<g opacity="${pillOpacity}">`;
+      svg += `<rect x="${px.toFixed(1)}" y="${py.toFixed(1)}" width="${pillW.toFixed(1)}" height="${pillH}" rx="12" fill="${isSelected ? col : "#ffffff"}" stroke="${col}" stroke-width="${isSelected ? 2 : 1.35}"/>`;
+      svg += `<text x="${(px + pillW / 2).toFixed(1)}" y="${(py + 15.5).toFixed(1)}" text-anchor="middle" font-size="10.4" font-weight="800" fill="${isSelected ? "#ffffff" : col}">${geo.tag}</text>`;
+      svg += `</g>`;
       svg += `</g>`;
     });
 
-    // Desenhar os 6 grandes nós
+    // Desenhar os 6 grandes blocos (AGORA CLICÁVEIS para isolar suas conexões!)
     const selectedElo = byId[activeId];
     Object.entries(nodes).forEach(([nid, nd]) => {
-      const nw = 164;
-      const nh = 54;
+      const nw = 174;
+      const nh = 62;
       const nx = nd.x - nw / 2;
       const ny = nd.y - nh / 2;
+      const isNodeFocus = activeNodeId === nid;
       const isConnected = selectedElo && (selectedElo.no_origem === nid || selectedElo.no_destino === nid);
-      svg += `<g class="e12-node" data-node="${nid}">`;
-      svg += `<rect x="${nx.toFixed(1)}" y="${ny.toFixed(1)}" width="${nw}" height="${nh}" rx="11" fill="#ffffff" stroke="${isConnected ? nd.color : "#c9c3b8"}" stroke-width="${isConnected ? 2.6 : 1.3}"/>`;
-      svg += `<rect x="${nx.toFixed(1)}" y="${ny.toFixed(1)}" width="7" height="${nh}" rx="3" fill="${nd.color}"/>`;
-      svg += `<text x="${(nx + 16).toFixed(1)}" y="${(ny + 23).toFixed(1)}" font-size="11.7" font-weight="800" fill="#182026">${nd.title}</text>`;
-      svg += `<text x="${(nx + 16).toFixed(1)}" y="${(ny + 39).toFixed(1)}" font-size="9.5" fill="#5b6873">${nd.sub}</text>`;
+      const isDimmed = Boolean(activeNodeId) && !isNodeFocus && !elos.some((e) => matchesEdge(e) && (e.no_origem === nid || e.no_destino === nid));
+      const strokeCol = isNodeFocus || isConnected ? nd.color : "#c9c3b8";
+      const strokeW = isNodeFocus ? 3.2 : isConnected ? 2.4 : 1.3;
+      const nodeFill = isNodeFocus ? "#f3fafc" : "#ffffff";
+
+      svg += `<g class="e12-node ${isNodeFocus ? "is-node-focus" : ""}" data-node="${nid}" tabindex="0" role="button" aria-label="Filtrar conexões do bloco ${nd.title}" style="cursor:pointer;opacity:${isDimmed ? 0.42 : 1}">`;
+      svg += `<rect x="${nx.toFixed(1)}" y="${ny.toFixed(1)}" width="${nw}" height="${nh}" rx="12" fill="${nodeFill}" stroke="${strokeCol}" stroke-width="${strokeW}"/>`;
+      svg += `<rect x="${nx.toFixed(1)}" y="${ny.toFixed(1)}" width="7.5" height="${nh}" rx="3.5" fill="${nd.color}"/>`;
+      svg += `<text x="${(nx + 17).toFixed(1)}" y="${(ny + 26).toFixed(1)}" font-size="12.2" font-weight="800" fill="#182026">${nd.title}</text>`;
+      svg += `<text x="${(nx + 17).toFixed(1)}" y="${(ny + 44).toFixed(1)}" font-size="9.8" fill="#5b6873">${nd.sub}</text>`;
       svg += `</g>`;
     });
 
     svg += "</svg>";
     box.innerHTML = svg;
 
+    // Interação nos 6 blocos (clicar isola só as conexões daquele bloco!)
+    box.querySelectorAll(".e12-node").forEach((g) => {
+      const nid = g.getAttribute("data-node");
+      const toggleNode = () => {
+        e12State.selectedNodeId = e12State.selectedNodeId === nid ? null : nid;
+        if (e12State.selectedNodeId) {
+          const vis = elos.filter((e) => (filter === "todos" || e.forca_tipo === filter) && (e.no_origem === nid || e.no_destino === nid));
+          if (vis.length && !vis.some((x) => x.id === e12State.selectedEloId)) {
+            e12State.selectedEloId = vis[0].id;
+          }
+        }
+        renderE12RedeChart();
+        renderE12EloPills();
+        renderE12EloDetail();
+      };
+      g.addEventListener("click", toggleNode);
+      g.addEventListener("keydown", (evt) => {
+        if (evt.key === "Enter" || evt.key === " ") {
+          evt.preventDefault();
+          toggleNode();
+        }
+      });
+    });
+
+    // Interação nas 12 setas/pílulas
     box.querySelectorAll(".e12-edge").forEach((g) => {
       const eid = g.getAttribute("data-elo");
       const elo = byId[eid];
       if (!elo) return;
-      g.addEventListener("click", () => {
+      const selectEdge = () => {
         e12State.selectedEloId = eid;
         renderE12RedeChart();
         renderE12EloPills();
         renderE12EloDetail();
+      };
+      g.addEventListener("click", selectEdge);
+      g.addEventListener("keydown", (evt) => {
+        if (evt.key === "Enter" || evt.key === " ") {
+          evt.preventDefault();
+          selectEdge();
+        }
       });
       g.addEventListener("mousemove", (evt) => {
+        const tipoLbl = citizen
+          ? elo.forca_tipo === "Forte/Positivo"
+            ? "Sobe junto (relação direta)"
+            : elo.forca_tipo === "Forte/Negativo"
+              ? "Puxa para baixo (relação inversa)"
+              : elo.forca_tipo === "Moderado/Condicional"
+                ? "Depende do cenário"
+                : elo.forca_tipo === "Refutado/Nulo"
+                  ? "Mito / Efeito zero nos dados"
+                  : "Apenas contábil (sem alívio real)"
+          : elo.forca_tipo;
         const html = `
-          <div class="tt-head">${elo.id} · ${elo.titulo_elo}</div>
-          <div class="tt-row"><span>Classificação</span><strong>${elo.forca_tipo}</strong></div>
+          <div class="tt-head">${citizen ? elo.titulo_elo : `${elo.id} · ${elo.titulo_elo}`}</div>
+          <div class="tt-row"><span>Tipo de relação</span><strong>${tipoLbl}</strong></div>
           <div class="tt-row"><span>Ator principal</span><strong>${elo.ator_principal}</strong></div>
-          <div style="margin-top:5px;font-size:.75rem;color:#d6e2ea;line-height:1.38">${elo.traducao_cidada}</div>
+          <div style="margin-top:5px;font-size:.76rem;color:#d6e2ea;line-height:1.4">${cleanCitizenE11Text(elo.traducao_cidada)}</div>
           <div style="margin-top:4px;font-size:.71rem;color:#9fc5cf">Clique para fixar e abrir os estudos conectados</div>
         `;
         showTooltip(evt, html);
@@ -5967,7 +6080,12 @@
     if (!wrap || !elos.length) return;
     const citizen = isCitizenMode();
     const filter = e12State.redeFilter;
-    const vis = elos.filter((e) => filter === "todos" || e.forca_tipo === filter);
+    const activeNodeId = e12State.selectedNodeId;
+    const vis = elos.filter((e) => {
+      const okTipo = filter === "todos" || e.forca_tipo === filter;
+      const okNode = !activeNodeId || e.no_origem === activeNodeId || e.no_destino === activeNodeId;
+      return okTipo && okNode;
+    });
     const cleanPill = (s) =>
       String(s || "")
         .replace(/\*{1,3}/g, "")

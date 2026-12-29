@@ -1655,19 +1655,20 @@
               <!-- MODO 1: REDE INTERATIVA DOS 12 ELOS -->
               <div id="e12-rede-wrap">
                 <div class="e12-rede-toolbar">
-                  <div class="pill-group" id="e12-rede-filters" role="group" aria-label="Filtrar elos por força ou tipo">
+                  <div class="pill-group e12-rede-filter-pills" id="e12-rede-filters" role="group" aria-label="Filtrar conexões por tipo de relação">
                     <button type="button" class="pill-btn active" data-tipo="todos">Todos (12)</button>
-                    <button type="button" class="pill-btn" data-tipo="Forte/Positivo">Forte Positivo (5)</button>
-                    <button type="button" class="pill-btn" data-tipo="Forte/Negativo">Forte Negativo (2)</button>
-                    <button type="button" class="pill-btn" data-tipo="Moderado/Condicional">Condicional (3)</button>
-                    <button type="button" class="pill-btn" data-tipo="Refutado/Nulo">Refutado / Zero (1)</button>
-                    <button type="button" class="pill-btn" data-tipo="Identidade Contábil">Contábil (1)</button>
+                    <button type="button" class="pill-btn" data-tipo="Forte/Positivo"><span class="e12-filter-dot is-teal" aria-hidden="true"></span><span class="citizen-only">Sobe junto (5)</span><span class="deep-only">Forte Positivo (5)</span></button>
+                    <button type="button" class="pill-btn" data-tipo="Forte/Negativo"><span class="e12-filter-dot is-coral" aria-hidden="true"></span><span class="citizen-only">Puxa p/ baixo (2)</span><span class="deep-only">Forte Negativo (2)</span></button>
+                    <button type="button" class="pill-btn" data-tipo="Moderado/Condicional"><span class="e12-filter-dot is-amber" aria-hidden="true"></span><span class="citizen-only">Condicional (3)</span><span class="deep-only">Moderado / Condicional (3)</span></button>
+                    <button type="button" class="pill-btn" data-tipo="Refutado/Nulo"><span class="e12-filter-dot is-slate" aria-hidden="true"></span><span class="citizen-only">Mito / Zero (1)</span><span class="deep-only">Refutado / Zero (1)</span></button>
+                    <button type="button" class="pill-btn" data-tipo="Identidade Contábil"><span class="e12-filter-dot is-purple" aria-hidden="true"></span><span class="citizen-only">Só Contábil (1)</span><span class="deep-only">Identidade Contábil (1)</span></button>
                   </div>
                 </div>
-                <div class="chart-legend e12-legend-rich" id="legend-e12-rede"></div>
+                <div class="e12-rede-focus-bar" id="e12-rede-focus-bar" aria-live="polite"></div>
+                <div class="chart-legend e12-legend-rich deep-only" id="legend-e12-rede"></div>
                 <div class="chart-box e12-rede-box" id="chart-e12-rede"></div>
                 <div class="e12-elo-pills-wrap">
-                  <span class="e12-elo-pills-lbl"><span class="citizen-only">Atalho rápido — clique em qualquer conexão para inspecionar:</span><span class="deep-only">Atalho rápido — clique em qualquer elo (<code>E01–E12</code>) para inspecionar:</span></span>
+                  <span class="e12-elo-pills-lbl"><span class="citizen-only">Ou escolha direto uma das conexões abaixo:</span><span class="deep-only">Atalho rápido — clique em qualquer elo (<code>E01–E12</code>) para inspecionar:</span></span>
                   <div class="e12-elo-pills" id="e12-elo-pills"></div>
                 </div>
               </div>
