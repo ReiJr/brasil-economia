@@ -1,6 +1,6 @@
 {
-  "gerado_em_utc": "2026-12-27T09:39:45.894Z",
-  "total_itens": 1939,
+  "gerado_em_utc": "2026-12-29T11:56:00.842Z",
+  "total_itens": 1942,
   "itens": [
     {
       "id": "eco:estudo_01",
@@ -28,6 +28,15 @@
       "subtitulo": "O que explica o excesso de juros no Brasil? Análise de causalidade, projeções locais e comparação internacional.",
       "url": "economia/estudos/superavit-deficit-vs-juros/index.html",
       "keywords": "superavit/deficit vs. juros: brasil e 16 paises o que explica o excesso de juros no brasil? analise de causalidade, projecoes locais e comparacao internacional. economia simulador brasil"
+    },
+    {
+      "id": "eco:estudo_11",
+      "tipo": "estudo",
+      "pilar": "economia",
+      "titulo": "Saídas da Dívida/PIB sem Cortar a Selic (Estudo 11 · Vídeo Dual)",
+      "subtitulo": "9 hipóteses testadas com 114 regressões reais, auditoria do balanço Brasil 2026 (LFT, DVR, Reservas ARA) e 300 mil simulações sem viés sob Fed alto (4,75%), com vídeo 16:9 e 9:16.",
+      "url": "economia/index.html?tab=tab-divida",
+      "keywords": "saidas da divida/pib sem cortar a selic (estudo 11 · video dual) 9 hipoteses testadas com 114 regressoes reais, auditoria do balanco brasil 2026 (lft, dvr, reservas ara) e 300 mil simulacoes sem vies sob fed alto (4,75%), com video 16:9 e 9:16. economia simulador brasil"
     },
     {
       "id": "eco:estudo_06",
@@ -115,9 +124,18 @@
       "tipo": "boletim",
       "pilar": "economia",
       "titulo": "Panorama Brasil Conhece: o retrato auditado dos 3 pilares em 2 minutos",
-      "subtitulo": "Boletim MBC (Panorama Geral do Brasil (3 Pilares)) · Resumo cidadão conectando 67 votações no Congresso, 38 anos de séries econômicas e 729 municípios no Radar de Emendas.",
+      "subtitulo": "Boletim MBC (Panorama Geral do Brasil (3 Pilares)) · Resumo cidadão conectando 63 votações no Congresso, 38 anos de séries econômicas e 729 municípios no Radar de Emendas.",
       "url": "boletins/index.html#boletim_panorama_mbc",
-      "keywords": "boletim explicador escritor panorama geral do brasil (3 pilares) panorama brasil conhece: o retrato auditado dos 3 pilares em 2 minutos resumo cidadao conectando 67 votacoes no congresso, 38 anos de series economicas e 729 municipios no radar de emendas. congresso economia emendas"
+      "keywords": "boletim explicador escritor panorama geral do brasil (3 pilares) panorama brasil conhece: o retrato auditado dos 3 pilares em 2 minutos resumo cidadao conectando 63 votacoes no congresso, 38 anos de series economicas e 729 municipios no radar de emendas. congresso economia emendas"
+    },
+    {
+      "id": "art:artigo_2026-12-28_protecao_bolso_juros",
+      "tipo": "artigo",
+      "pilar": "economia",
+      "titulo": "Spread de 21 pontos percentuais: como proteger o bolso da família no crédito caro",
+      "subtitulo": "Artigo Diário (2026-12-28 · Proteção & Educação Financeira) · Educação financeira cidadã sem promessas mágicas: entenda com gráfico oficial e exemplos simples como inflação, juros compostos e Custo Efetivo Total (CET) pesam no seu orçamento.",
+      "url": "artigos/artigo_2026-12-28_protecao_bolso_juros.html",
+      "keywords": "artigo diario editor 2026-12-28 protecao protecao & educacao financeira spread de 21 pontos percentuais: como proteger o bolso da familia no credito caro educacao financeira cidada sem promessas magicas: entenda com grafico oficial e exemplos simples como inflacao, juros compostos e custo efetivo total (cet) pesam no seu orcamento. qual gasto mensal da sua casa mais subiu nos ultimos 12 meses — e que ajuste pratico ajudaria a proteger melhor sua renda?"
     },
     {
       "id": "art:artigo_2026-12-25_economia_equipe_lula_iv",
@@ -17263,6 +17281,15 @@
       "subtitulo": "Entenda a dinâmica entre resultado primário (RTN), taxa Selic real e dívida bruta (83,7% do PIB) com dados oficiais do Tesouro Nacional e do Banco Central.",
       "url": "economia/fiscal-vs-juros/index.html",
       "keywords": "economia economia fiscal-vs-juros fiscal vs. juros fiscal juros divida publica dbgg primario selic nominal tesouro"
+    },
+    {
+      "id": "mpa:economia:saidas-divida",
+      "tipo": "subtopico",
+      "pilar": "economia",
+      "titulo": "Economia · Saídas da Dívida",
+      "subtitulo": "9 alternativas auditadas com 114 regressões reais e 300.000 simulações sem viés sob Fed alto (4,75%), com vídeo explicativo para Desktop (16:9) e Mobile (9:16).",
+      "url": "economia/saidas-divida/index.html",
+      "keywords": "economia economia saidas-divida saidas da divida saidas divida pib sem cortar selic fed alto residuo brasil lft dvr risco fiscal estudo 11 video"
     },
     {
       "id": "mpa:economia:produtividade",

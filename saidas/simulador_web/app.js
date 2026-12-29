@@ -1465,6 +1465,8 @@
     document.querySelectorAll("#tab-simulador details.sim-disclosure").forEach((d) => {
       d.open = open;
     });
+    const e11Audit = document.getElementById("e11-tech-audit");
+    if (e11Audit) e11Audit.open = open;
   }
 
   function goToHomeQuiz() {
@@ -4690,11 +4692,622 @@
   }
 
   // ========================================================================
+  // 10B. ABA SAÍDAS DA DÍVIDA (ESTUDO 11 v1 + v2 — REALIDADE MATERIAL)
+  // ========================================================================
+  const e11State = {
+    videoMode: "desktop",
+    hypCat: "todas",
+    lens: "EMP_PURA",
+  };
+
+  function jumpToTabAware(alvo) {
+    if (!alvo) return;
+    const linkSub = document.querySelector(`.tabs-bar a.tab-btn[data-tab="${alvo}"]`);
+    if (linkSub && linkSub.getAttribute("href") && alvo !== window.MBC_INITIAL_TAB) {
+      window.location.href = linkSub.getAttribute("href");
+      return;
+    }
+    if (typeof globalSwitchTab === "function") {
+      globalSwitchTab(alvo);
+    }
+  }
+
+  function fixE11MpaMediaPaths() {
+    const linkCss = document.querySelector('link[rel="stylesheet"][href*="styles.css"]');
+    if (!linkCss) return;
+    const href = linkCss.getAttribute("href") || "";
+    const idx = href.indexOf("styles.css");
+    if (idx <= 0) return;
+    const prefix = href.slice(0, idx);
+    ["e11-video-desktop", "e11-video-mobile"].forEach((vidId) => {
+      const vid = document.getElementById(vidId);
+      if (!vid) return;
+      const poster = vid.getAttribute("poster") || "";
+      if (poster.startsWith("midia/")) {
+        vid.setAttribute("poster", prefix + poster);
+      }
+      vid.querySelectorAll("source, track").forEach((node) => {
+        const src = node.getAttribute("src") || "";
+        if (src.startsWith("midia/")) {
+          node.setAttribute("src", prefix + src);
+        }
+      });
+    });
+  }
+
+  function initAbaEstudo11() {
+    const e11 = DATA.estudo11;
+    if (!e11) return;
+
+    fixE11MpaMediaPaths();
+
+    const vidDesktop = document.getElementById("e11-video-desktop");
+    const vidMobile = document.getElementById("e11-video-mobile");
+    const wrapDesktop = document.getElementById("e11-video-wrap-desktop");
+    const wrapMobile = document.getElementById("e11-video-wrap-mobile");
+    const btnDesktop = document.getElementById("btn-e11-vid-desktop");
+    const btnMobile = document.getElementById("btn-e11-vid-mobile");
+    const modeBadge = document.getElementById("e11-vid-mode-badge");
+
+    function setVideoMode(mode, isAuto) {
+      const targetMode = mode === "mobile" ? "mobile" : "desktop";
+      const prevVid = e11State.videoMode === "mobile" ? vidMobile : vidDesktop;
+      const nextVid = targetMode === "mobile" ? vidMobile : vidDesktop;
+      let savedTime = 0;
+      if (prevVid && prevVid !== nextVid) {
+        try {
+          if (!prevVid.paused) prevVid.pause();
+          if (Number.isFinite(prevVid.currentTime) && prevVid.currentTime > 0) {
+            savedTime = prevVid.currentTime;
+          }
+        } catch (_err) {
+          // ignora em ambiente sem mídia carregada
+        }
+      }
+
+      e11State.videoMode = targetMode;
+      if (wrapDesktop) wrapDesktop.classList.toggle("is-hidden", targetMode !== "desktop");
+      if (wrapMobile) wrapMobile.classList.toggle("is-hidden", targetMode !== "mobile");
+      if (btnDesktop) {
+        btnDesktop.classList.toggle("active", targetMode === "desktop");
+        btnDesktop.setAttribute("aria-pressed", targetMode === "desktop" ? "true" : "false");
+      }
+      if (btnMobile) {
+        btnMobile.classList.toggle("active", targetMode === "mobile");
+        btnMobile.setAttribute("aria-pressed", targetMode === "mobile" ? "true" : "false");
+      }
+      if (modeBadge) {
+        const prefix = isAuto ? "Auto" : "Manual";
+        modeBadge.textContent = targetMode === "mobile" ? `${prefix}: Mobile 9:16` : `${prefix}: Desktop 16:9`;
+      }
+
+      if (nextVid && savedTime > 0) {
+        const applySeek = () => {
+          try { nextVid.currentTime = savedTime; } catch (_err) {}
+        };
+        if (nextVid.readyState >= 1) {
+          applySeek();
+        } else {
+          nextVid.addEventListener("loadedmetadata", applySeek, { once: true });
+        }
+      }
+    }
+
+    const initialAutoMode = typeof window !== "undefined" && window.innerWidth < 768 ? "mobile" : "desktop";
+    setVideoMode(initialAutoMode, true);
+
+    if (btnDesktop) btnDesktop.addEventListener("click", () => setVideoMode("desktop", false));
+    if (btnMobile) btnMobile.addEventListener("click", () => setVideoMode("mobile", false));
+
+    // Capítulos clicáveis sincronizados com os vídeos (7 capítulos · 2m25s)
+    const chapBox = document.getElementById("e11-chapters-list");
+    const caps = e11.capitulos_video || [];
+    if (chapBox && caps.length) {
+      chapBox.innerHTML = caps
+        .map(
+          (c, i) => `<button type="button" class="e11-chapter-btn ${i === 0 ? "is-active" : ""}" data-start="${c.start}" data-idx="${c.idx}">
+            <span class="e11-chapter-top">
+              <span class="e11-chapter-time">${c.time_label || "0:00"}</span>
+              <span class="e11-chapter-title">${c.idx}. ${c.titulo}</span>
+            </span>
+            <span class="e11-chapter-summary">${c.fala}</span>
+          </button>`
+        )
+        .join("");
+
+      const highlightChapter = (timeSec) => {
+        let activeIdx = 0;
+        for (let i = 0; i < caps.length; i++) {
+          if (timeSec + 0.15 >= Number(caps[i].start || 0)) activeIdx = i;
+        }
+        chapBox.querySelectorAll(".e11-chapter-btn").forEach((b, i) => {
+          b.classList.toggle("is-active", i === activeIdx);
+        });
+      };
+
+      chapBox.addEventListener("click", (evt) => {
+        const btn = evt.target.closest(".e11-chapter-btn");
+        if (!btn) return;
+        const sec = Number(btn.dataset.start || 0);
+        const activeVid = e11State.videoMode === "mobile" ? vidMobile : vidDesktop;
+        if (activeVid) {
+          const jump = () => {
+            try {
+              activeVid.currentTime = sec;
+              const p = activeVid.play();
+              if (p && typeof p.catch === "function") p.catch(() => {});
+            } catch (_err) {}
+          };
+          if (activeVid.readyState >= 1) jump();
+          else {
+            activeVid.addEventListener("loadedmetadata", jump, { once: true });
+            try { activeVid.load(); } catch (_err) {}
+          }
+          highlightChapter(sec);
+          const card = document.getElementById("e11-video-card");
+          if (card) card.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
+      });
+
+      [vidDesktop, vidMobile].forEach((v) => {
+        if (!v) return;
+        v.addEventListener("timeupdate", () => highlightChapter(v.currentTime || 0));
+      });
+    }
+
+    // Filtros das 9 hipóteses
+    const hypFilters = document.getElementById("e11-hyp-filters");
+    if (hypFilters) {
+      hypFilters.querySelectorAll(".pill-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          hypFilters.querySelectorAll(".pill-btn").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          e11State.hypCat = btn.dataset.cat || "todas";
+          renderE11Hipoteses();
+        });
+      });
+    }
+
+    // Delegação de clique para links internos dentro dos cards dinâmicos das 9 hipóteses
+    const hypGrid = document.getElementById("e11-hyp-grid");
+    if (hypGrid) {
+      hypGrid.addEventListener("click", (evt) => {
+        const btn = evt.target.closest("[data-jump-tab]");
+        if (!btn) return;
+        jumpToTabAware(btn.dataset.jumpTab);
+      });
+    }
+
+    // Seletor de lente dos pacotes (EMP_PURA / HET_PURA / ORT_PURA)
+    const lensBar = document.getElementById("e11-lens-bar");
+    if (lensBar) {
+      lensBar.querySelectorAll(".pill-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          lensBar.querySelectorAll(".pill-btn").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          e11State.lens = btn.dataset.lens || "EMP_PURA";
+          renderE11PacotesChart();
+        });
+      });
+    }
+
+    // Botões CSV do Estudo 11
+    const dlSimV2 = () => {
+      const rows = e11.simulacao_v2 || [];
+      if (!rows.length) return;
+      downloadText("estudo11_v2_simulacao_sem_vies_v1_vs_v2.csv", toCSV(rows, Object.keys(rows[0])), "text/csv;charset=utf-8");
+    };
+    const dlEconE1 = () => {
+      const rows = e11.econometria_risco || [];
+      if (!rows.length) return;
+      downloadText("estudo11_v2_econometria_risco_fiscal_11coefs.csv", toCSV(rows, Object.keys(rows[0])), "text/csv;charset=utf-8");
+    };
+    const btnCsv = document.getElementById("btn-csv-e11");
+    const btnCsvE1 = document.getElementById("btn-csv-e11-e1");
+    const btnCsvE3 = document.getElementById("btn-csv-e11-e3");
+    if (btnCsv) btnCsv.addEventListener("click", dlSimV2);
+    if (btnCsvE3) btnCsvE3.addEventListener("click", dlSimV2);
+    if (btnCsvE1) btnCsvE1.addEventListener("click", dlEconE1);
+
+    renderE11Hipoteses();
+    renderE11ForestPlot();
+    renderE11PacotesChart();
+    renderE11TechAudit();
+  }
+
+  function renderE11Hipoteses() {
+    const grid = document.getElementById("e11-hyp-grid");
+    const list = (DATA.estudo11 && DATA.estudo11.hipoteses_9) || [];
+    if (!grid || !list.length) return;
+
+    const filtered = list.filter((h) => {
+      if (e11State.hypCat === "todas") return true;
+      if (e11State.hypCat === "atalho") return h.categoria === "atalho" || Boolean(h.tem_armadilha);
+      return h.categoria === e11State.hypCat;
+    });
+
+    const badgeTone = {
+      emerald: "badge-emerald",
+      teal: "badge-teal",
+      indigo: "badge-indigo",
+      amber: "badge-amber",
+      coral: "badge-coral",
+    };
+
+    grid.innerHTML = filtered
+      .map((h) => {
+        const dlspCls = h.dlsp_delta_emp <= -3 ? "is-good" : h.dlsp_delta_emp > 10 ? "is-bad" : "";
+        const pibCls = h.pib_delta_emp >= 1 ? "is-good" : h.pib_delta_emp < -1 ? "is-bad" : "";
+        const r40Cls = h.r40_delta_emp >= 1 ? "is-good" : h.r40_delta_emp < -1 ? "is-bad" : "";
+        const trapHtml = h.armadilha_nota
+          ? `<div class="e11-hyp-trap"><strong>⚠️ Alerta de armadilha:</strong> ${h.armadilha_nota}</div>`
+          : "";
+        const linksHtml = (h.links_estudos || [])
+          .map((lk) => `<button type="button" class="e11-hyp-link-btn" data-jump-tab="${lk.tab}">${lk.label}</button>`)
+          .join("");
+
+        return `<article class="e11-hyp-card tone-${h.status_tone || "teal"}">
+          <div class="e11-hyp-top">
+            <span class="e11-hyp-id">${h.id}</span>
+            <span class="badge ${badgeTone[h.status_tone] || "badge-teal"}">${h.status_real}</span>
+          </div>
+          <h4 class="e11-hyp-title">${h.nome}</h4>
+          <div class="e11-hyp-chips" title="Impacto mediano em 2036 vs. Inércia (${h.origem_metrica || "EMP_PURA"})">
+            <div class="e11-chip ${dlspCls}">
+              <span>&Delta; DLSP 2036</span>
+              <strong>${fmtSigned(h.dlsp_delta_emp, 1, " p.p.")}</strong>
+            </div>
+            <div class="e11-chip ${pibCls}">
+              <span>&Delta; PIB 10a</span>
+              <strong>${fmtSigned(h.pib_delta_emp, 1, "%")}</strong>
+            </div>
+            <div class="e11-chip ${r40Cls}">
+              <span>Renda 40%</span>
+              <strong>${fmtSigned(h.r40_delta_emp, 1, "%")}</strong>
+            </div>
+          </div>
+          <p class="e11-hyp-block"><strong>O que é na prática:</strong> ${h.o_que_e}</p>
+          <p class="e11-hyp-block"><strong>Entrega real sem mágica:</strong> ${h.entrega_real}</p>
+          <p class="e11-hyp-block"><strong>Problema / Trava real:</strong> ${h.problema_trava}</p>
+          ${trapHtml}
+          <div class="e11-hyp-links">${linksHtml}</div>
+        </article>`;
+      })
+      .join("");
+  }
+
+  function renderE11ForestPlot() {
+    const box = document.getElementById("chart-e11-risco-fiscal");
+    const rows = (DATA.estudo11 && DATA.estudo11.econometria_risco) || [];
+    if (!box || !rows.length) return;
+
+    renderLegend("legend-e11-risco-fiscal", [
+      { label: "Sem efeito estatístico (ns — fiscal na taxa curta / avançados)", color: "#7f8c96", dot: true },
+      { label: "Fator externo dominante (Juro EUA · US10Y)", color: COLORS.indigo, dot: true },
+      { label: "Risco fiscal comprovado (Curva 10Y · EMBI+ · Câmbio emergentes)", color: COLORS.coral, dot: true },
+    ]);
+
+    const W = 840;
+    const rowH = 31;
+    const m = { top: 26, right: 112, bottom: 42, left: 288 };
+    const H = m.top + rows.length * rowH + m.bottom;
+    const pw = W - m.left - m.right;
+    const ph = rows.length * rowH;
+
+    let xMin = -2.9;
+    let xMax = 2.75;
+    rows.forEach((r) => {
+      if (r.ci_lo < xMin) xMin = Math.floor(r.ci_lo * 2) / 2 - 0.2;
+      if (r.ci_hi > xMax) xMax = Math.ceil(r.ci_hi * 2) / 2 + 0.2;
+    });
+    const xPos = (v) => m.left + ((v - xMin) / (xMax - xMin)) * pw;
+    const xZero = xPos(0);
+
+    const colorOf = (r) => {
+      if (r.sig === "ns") return "#7f8c96";
+      if (r.grupo === "externo") return COLORS.indigo;
+      return COLORS.coral;
+    };
+
+    let svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Forest Plot de 11 coeficientes do risco fiscal real">`;
+
+    // Grid vertical
+    const ticks = [-2.5, -2.0, -1.5, -1.0, -0.5, 0, 0.5, 1.0, 1.5, 2.0, 2.5].filter((t) => t >= xMin && t <= xMax);
+    ticks.forEach((t) => {
+      const x = xPos(t);
+      svg += `<line x1="${x.toFixed(1)}" y1="${m.top}" x2="${x.toFixed(1)}" y2="${m.top + ph}" stroke="${t === 0 ? "#182026" : "#ece9e2"}" stroke-width="${t === 0 ? "1.45" : "1"}" ${t === 0 ? 'stroke-dasharray="4,3"' : ""}/>`;
+      svg += `<text x="${x.toFixed(1)}" y="${H - 22}" text-anchor="middle" font-size="10.2" font-weight="${t === 0 ? "700" : "400"}" fill="${t === 0 ? "#182026" : "#616d78"}">${t > 0 ? "+" : ""}${fmt(t, 1)}</text>`;
+    });
+
+    svg += `<text x="${xZero.toFixed(1)}" y="${m.top - 9}" text-anchor="middle" font-size="9.8" font-weight="700" fill="#182026">ZERO (sem efeito)</text>`;
+    svg += `<text x="${(m.left + pw / 2).toFixed(1)}" y="${H - 5}" text-anchor="middle" font-size="10.2" font-weight="700" fill="#3a4650">Efeito estimado (p.p. ou % com IC 95%) · Dívida escalada em +10 p.p. PIB; Primário e US10Y em +1 p.p.</text>`;
+
+    rows.forEach((r, i) => {
+      const cy = m.top + i * rowH + rowH / 2;
+      const col = colorOf(r);
+      const isSig = r.sig !== "ns";
+      const bgFill = i % 2 === 0 ? "#faf9f6" : "#ffffff";
+
+      // Divisórias sutis entre grupos
+      if (i === 5 || i === 6) {
+        svg += `<line x1="8" y1="${(m.top + i * rowH).toFixed(1)}" x2="${W - 8}" y2="${(m.top + i * rowH).toFixed(1)}" stroke="#d7d2c8" stroke-width="1" stroke-dasharray="3,3"/>`;
+      }
+
+      const xLo = xPos(clamp(r.ci_lo, xMin, xMax));
+      const xHi = xPos(clamp(r.ci_hi, xMin, xMax));
+      const xPt = xPos(r.beta_plot);
+      const isPct = r.unidade.includes("% REER");
+      const valStr = `${fmtSigned(r.beta_plot, 2, isPct ? "%" : "")} ${r.sig}`;
+
+      svg += `<g class="e11-fp-row" data-idx="${i}" style="cursor:pointer">`;
+      svg += `<rect class="e11-fp-bg" x="6" y="${(m.top + i * rowH + 1).toFixed(1)}" width="${W - 12}" height="${rowH - 2}" rx="4" fill="${bgFill}"/>`;
+      svg += `<text x="${m.left - 12}" y="${(cy + 3.8).toFixed(1)}" text-anchor="end" font-size="10.8" font-weight="${isSig ? "700" : "500"}" fill="${isSig ? "#182026" : "#5a6670"}">${r.label}</text>`;
+      // IC 95%
+      svg += `<line x1="${xLo.toFixed(1)}" y1="${cy.toFixed(1)}" x2="${xHi.toFixed(1)}" y2="${cy.toFixed(1)}" stroke="${col}" stroke-width="${isSig ? "2.6" : "1.8"}" stroke-opacity="${isSig ? "0.85" : "0.6"}" stroke-linecap="round"/>`;
+      svg += `<line x1="${xLo.toFixed(1)}" y1="${(cy - 4).toFixed(1)}" x2="${xLo.toFixed(1)}" y2="${(cy + 4).toFixed(1)}" stroke="${col}" stroke-width="1.4" stroke-opacity="0.7"/>`;
+      svg += `<line x1="${xHi.toFixed(1)}" y1="${(cy - 4).toFixed(1)}" x2="${xHi.toFixed(1)}" y2="${(cy + 4).toFixed(1)}" stroke="${col}" stroke-width="1.4" stroke-opacity="0.7"/>`;
+      // Ponto
+      svg += `<circle cx="${xPt.toFixed(1)}" cy="${cy.toFixed(1)}" r="${isSig ? "5.4" : "4.2"}" fill="${col}" stroke="#ffffff" stroke-width="1.6"/>`;
+      // Rótulo direto à direita
+      svg += `<text x="${(W - m.right + 10).toFixed(1)}" y="${(cy + 3.8).toFixed(1)}" text-anchor="start" font-size="10.8" font-weight="${isSig ? "800" : "600"}" fill="${col}">${valStr}</text>`;
+      svg += `</g>`;
+    });
+
+    svg += "</svg>";
+    box.innerHTML = svg;
+
+    box.querySelectorAll(".e11-fp-row").forEach((g) => {
+      const idx = Number(g.getAttribute("data-idx"));
+      const r = rows[idx];
+      const bg = g.querySelector(".e11-fp-bg");
+      g.addEventListener("mousemove", (evt) => {
+        if (bg) bg.setAttribute("fill", "#eef5f7");
+        const isPct = r.unidade.includes("% REER");
+        const html = `
+          <div class="tt-head">${r.label}</div>
+          <div class="tt-row"><span>Efeito exibido (${r.unidade})</span><strong>${fmtSigned(r.beta_plot, 2, isPct ? "%" : " p.p.")} (${r.sig})</strong></div>
+          <div class="tt-row"><span>Coeficiente bruto (&beta; por +1 unidade)</span><strong>${fmtSigned(r.beta_bruto, 4)} (SE ${fmt(r.se_bruto, 4)})</strong></div>
+          <div class="tt-row"><span>p-valor · t-stat</span><strong>p = ${fmt(r.p_valor, 4)} · t = ${fmt(r.t_stat, 2)}</strong></div>
+          <div class="tt-row"><span>Amostra</span><strong>N = ${r.N} (${r.G_paises} ${r.G_paises > 1 ? "países" : "país"}) · ${r.periodo}</strong></div>
+          <div style="margin-top:5px;font-size:.74rem;color:#d6e2ea;line-height:1.35">${r.nota}</div>
+        `;
+        showTooltip(evt, html);
+      });
+      g.addEventListener("mouseleave", () => {
+        if (bg) bg.setAttribute("fill", idx % 2 === 0 ? "#faf9f6" : "#ffffff");
+        hideTooltip();
+      });
+    });
+  }
+
+  function renderE11PacotesChart() {
+    const box = document.getElementById("chart-e11-pacotes");
+    const sumBox = document.getElementById("e11-lens-summary");
+    const all = (DATA.estudo11 && DATA.estudo11.simulacao_v2) || [];
+    if (!box || !all.length) return;
+
+    const lens = e11State.lens;
+    const order = [
+      { id: "C0", short: "C0 · Inércia", sub: "Sem reformas (Fed 4,75%)" },
+      { id: "P_ORT", short: "P_ORT · Ortodoxo", sub: "Fiscal + A7 parc. (sem A8/A9)" },
+      { id: "P_HET_MAT", short: "P_HET · Estrutural", sub: "A1+A2+A3(65%)+A8+A9" },
+      { id: "P_CONV_V2", short: "P_CONV · Convergente", sub: "Combo completo v2" },
+    ];
+    const rows = order.map((o) => {
+      const rec = all.find((r) => r.lente_v2 === lens && r.cenario_id === o.id);
+      return { ...o, rec };
+    }).filter((x) => x.rec);
+
+    if (!rows.length) return;
+
+    // Resumo dinâmico da lente
+    const byId = Object.fromEntries(rows.map((x) => [x.id, x.rec]));
+    const c0 = byId.C0;
+    const pOrt = byId.P_ORT;
+    const pHet = byId.P_HET_MAT;
+    const pConv = byId.P_CONV_V2;
+    if (sumBox && c0 && pOrt && pHet && pConv) {
+      if (lens === "EMP_PURA") {
+        sumBox.innerHTML = `<strong>Lente Dados Reais (EMP_PURA — calibrada nas 114 regressões):</strong> <code>P_ORT</code> e <code>P_HET_MAT</code> empatam na DBGG (<strong>${fmt(pOrt.DBGG_2036_med, 1)}%</strong> vs. <strong>${fmt(pHet.DBGG_2036_med, 1)}%</strong>), mas o estrutural entrega <strong>3× mais PIB</strong> (<strong>+${fmt(pHet.PIB_2036_vs_Inercia_med_pct, 1)}%</strong> vs. +${fmt(pOrt.PIB_2036_vs_Inercia_med_pct, 1)}%) e <strong>4× mais Renda 40%</strong> (+${fmt(pHet.Renda40_2036_vs_Inercia_med_pct, 1)}%). Já <strong>P_CONV_V2</strong> é o único a estabilizar a DBGG em <strong>${fmt(pConv.DBGG_2036_med, 1)}%</strong> (DLSP ${fmt(pConv.DLSP_2036_med, 1)}%) com PIB <strong>+${fmt(pConv.PIB_2036_vs_Inercia_med_pct, 1)}%</strong> e Renda 40% <strong>+${fmt(pConv.Renda40_2036_vs_Inercia_med_pct, 1)}%</strong>.`;
+      } else if (lens === "HET_PURA") {
+        sumBox.innerHTML = `<strong>Lente Heterodoxa Material Pura (HET_PURA — com restrição externa real):</strong> o pacote estrutural <code>P_HET_MAT</code> supera o ortodoxo em dívida (DLSP <strong>${fmt(pHet.DLSP_2036_med, 1)}%</strong> vs. ${fmt(pOrt.DLSP_2036_med, 1)}%) e dispara PIB (<strong>+${fmt(pHet.PIB_2036_vs_Inercia_med_pct, 1)}%</strong>) e Renda 40% (<strong>+${fmt(pHet.Renda40_2036_vs_Inercia_med_pct, 1)}%</strong>). Mesmo aqui, o <strong>P_CONV_V2</strong> vence em solvência (DBGG <strong>${fmt(pConv.DBGG_2036_med, 1)}%</strong>, DLSP <strong>${fmt(pConv.DLSP_2036_med, 1)}%</strong>).`;
+      } else {
+        sumBox.innerHTML = `<strong>Lente Ortodoxa Pura (ORT_PURA — com superávit derrubando Selic curta):</strong> a inércia explode a DBGG a <strong>${fmt(c0.DBGG_2036_med, 1)}%</strong> (Selic real ${fmt(c0.Juro_Real_Politica_2036_med, 1)}%). <code>P_ORT</code> leva vantagem em dívida (DLSP <strong>${fmt(pOrt.DLSP_2036_med, 1)}%</strong>), enquanto <code>P_CONV_V2</code> entrega o maior crescimento (PIB <strong>+${fmt(pConv.PIB_2036_vs_Inercia_med_pct, 1)}%</strong>, Renda 40% <strong>+${fmt(pConv.Renda40_2036_vs_Inercia_med_pct, 1)}%</strong>) com DBGG de <strong>${fmt(pConv.DBGG_2036_med, 1)}%</strong>.`;
+      }
+    }
+
+    renderLegend("legend-e11-pacotes", [
+      { label: "DBGG 2036 (% PIB)", color: COLORS.teal },
+      { label: "DLSP 2036 (% PIB)", color: COLORS.indigo },
+      { label: "PIB 2036 vs. Inércia (%)", color: COLORS.emerald },
+      { label: "Renda 40% Mais Pobres (%)", color: COLORS.amber },
+    ]);
+
+    // SVG Duplo Painel Coordenado (Esquerda: DBGG/DLSP | Direita: PIB/Renda40)
+    const W = 860;
+    const rowH = 68;
+    const topM = 34;
+    const botM = 32;
+    const H = topM + rows.length * rowH + botM;
+
+    const lblX = 148;
+    const leftX0 = 160;
+    const leftW = 300;
+    const rightX0 = 526;
+    const rightW = 282;
+
+    const maxDebt = Math.max(150, ...rows.map((x) => x.rec.DBGG_2036_med)) * 1.1;
+    const maxReal = Math.max(24, ...rows.map((x) => Math.max(x.rec.PIB_2036_vs_Inercia_med_pct, x.rec.Renda40_2036_vs_Inercia_med_pct))) * 1.18;
+
+    const xDebt = (v) => leftX0 + (Math.max(0, v) / maxDebt) * leftW;
+    const xReal = (v) => rightX0 + (Math.max(0, v) / maxReal) * rightW;
+
+    let svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Placar comparativo 2036 de dívida, PIB e renda dos 40% mais pobres">`;
+
+    // Títulos dos 2 painéis
+    svg += `<text x="${leftX0}" y="18" font-size="11.2" font-weight="800" fill="#182026">Dívida em 2036 (% do PIB · menor é melhor)</text>`;
+    svg += `<text x="${rightX0}" y="18" font-size="11.2" font-weight="800" fill="#182026">Lado Real vs. Inércia (10 anos · maior é melhor)</text>`;
+
+    // Grid Painel Esquerdo + linha de referência DBGG 2026 (83,7%)
+    [0, 50, 100, 150].filter((t) => t <= maxDebt).forEach((t) => {
+      const x = xDebt(t);
+      svg += `<line x1="${x.toFixed(1)}" y1="${topM}" x2="${x.toFixed(1)}" y2="${H - botM}" stroke="#ece9e2" stroke-width="1"/>`;
+      svg += `<text x="${x.toFixed(1)}" y="${H - 12}" text-anchor="middle" font-size="9.8" fill="#616d78">${t}%</text>`;
+    });
+    const xRef26 = xDebt(83.7);
+    svg += `<line x1="${xRef26.toFixed(1)}" y1="${topM}" x2="${xRef26.toFixed(1)}" y2="${H - botM}" stroke="${COLORS.coral}" stroke-width="1.3" stroke-dasharray="4,3" opacity="0.8"/>`;
+    svg += `<text x="${(xRef26 + 3).toFixed(1)}" y="${topM + 10}" font-size="9.2" font-weight="700" fill="${COLORS.coral}">2026: 83,7%</text>`;
+
+    // Grid Painel Direito
+    [0, 5, 10, 15, 20, 25].filter((t) => t <= maxReal).forEach((t) => {
+      const x = xReal(t);
+      svg += `<line x1="${x.toFixed(1)}" y1="${topM}" x2="${x.toFixed(1)}" y2="${H - botM}" stroke="#ece9e2" stroke-width="1"/>`;
+      svg += `<text x="${x.toFixed(1)}" y="${H - 12}" text-anchor="middle" font-size="9.8" fill="#616d78">+${t}%</text>`;
+    });
+
+    rows.forEach((item, i) => {
+      const r = item.rec;
+      const y0 = topM + i * rowH;
+      const isWinner = item.id === "P_CONV_V2";
+      const bg = isWinner ? "#f0faf5" : i % 2 === 0 ? "#faf9f6" : "#ffffff";
+      const barH = 17;
+      const yTopBar = y0 + 14;
+      const yBotBar = y0 + 36;
+
+      svg += `<g class="e11-pkg-row" data-idx="${i}" style="cursor:pointer">`;
+      svg += `<rect class="e11-pkg-bg" x="4" y="${y0 + 3}" width="${W - 8}" height="${rowH - 6}" rx="6" fill="${bg}" ${isWinner ? 'stroke="#b4e0cb" stroke-width="1"' : ""}/>`;
+
+      // Rótulo do pacote à esquerda
+      svg += `<text x="${lblX}" y="${y0 + 28}" text-anchor="end" font-size="11.4" font-weight="800" fill="${isWinner ? "#126144" : "#182026"}">${item.short}</text>`;
+      svg += `<text x="${lblX}" y="${y0 + 44}" text-anchor="end" font-size="9.3" fill="#616d78">${item.sub}</text>`;
+
+      // Barras Dívida: DBGG & DLSP
+      const wDbgg = Math.max(2, xDebt(r.DBGG_2036_med) - leftX0);
+      const wDlsp = Math.max(2, xDebt(r.DLSP_2036_med) - leftX0);
+      const dbggCol = item.id === "C0" ? COLORS.coral : COLORS.teal;
+      svg += `<rect x="${leftX0}" y="${yTopBar}" width="${wDbgg.toFixed(1)}" height="${barH}" rx="3" fill="${dbggCol}" opacity="0.92"/>`;
+      svg += `<text x="${(leftX0 + wDbgg + 5).toFixed(1)}" y="${yTopBar + 12.2}" font-size="10.2" font-weight="800" fill="${dbggCol}">${fmt(r.DBGG_2036_med, 1)}%</text>`;
+
+      svg += `<rect x="${leftX0}" y="${yBotBar}" width="${wDlsp.toFixed(1)}" height="${barH}" rx="3" fill="${COLORS.indigo}" opacity="0.88"/>`;
+      svg += `<text x="${(leftX0 + wDlsp + 5).toFixed(1)}" y="${yBotBar + 12.2}" font-size="10.2" font-weight="700" fill="${COLORS.indigo}">${fmt(r.DLSP_2036_med, 1)}%</text>`;
+
+      // Barras Lado Real: PIB & Renda 40%
+      const wPib = Math.max(2, xReal(r.PIB_2036_vs_Inercia_med_pct) - rightX0);
+      const wR40 = Math.max(2, xReal(r.Renda40_2036_vs_Inercia_med_pct) - rightX0);
+      svg += `<rect x="${rightX0}" y="${yTopBar}" width="${wPib.toFixed(1)}" height="${barH}" rx="3" fill="${COLORS.emerald}" opacity="0.92"/>`;
+      svg += `<text x="${(rightX0 + wPib + 5).toFixed(1)}" y="${yTopBar + 12.2}" font-size="10.2" font-weight="800" fill="${COLORS.emerald}">${item.id === "C0" ? "Base (0%)" : fmtSigned(r.PIB_2036_vs_Inercia_med_pct, 1, "%")}</text>`;
+
+      svg += `<rect x="${rightX0}" y="${yBotBar}" width="${wR40.toFixed(1)}" height="${barH}" rx="3" fill="${COLORS.amber}" opacity="0.92"/>`;
+      svg += `<text x="${(rightX0 + wR40 + 5).toFixed(1)}" y="${yBotBar + 12.2}" font-size="10.2" font-weight="800" fill="#a86209">${item.id === "C0" ? "Base (0%)" : fmtSigned(r.Renda40_2036_vs_Inercia_med_pct, 1, "%")}</text>`;
+
+      svg += `</g>`;
+    });
+
+    svg += "</svg>";
+    box.innerHTML = svg;
+
+    box.querySelectorAll(".e11-pkg-row").forEach((g) => {
+      const idx = Number(g.getAttribute("data-idx"));
+      const item = rows[idx];
+      const r = item.rec;
+      const bg = g.querySelector(".e11-pkg-bg");
+      const defBg = item.id === "P_CONV_V2" ? "#f0faf5" : idx % 2 === 0 ? "#faf9f6" : "#ffffff";
+      g.addEventListener("mousemove", (evt) => {
+        if (bg) bg.setAttribute("fill", "#e8f3f6");
+        const html = `
+          <div class="tt-head">${item.short} (${lens})</div>
+          <div class="tt-row"><span>DBGG 2036 [P10–P90]</span><strong>${fmt(r.DBGG_2036_med, 1)}% [${fmt(r.DBGG_2036_P10, 1)}–${fmt(r.DBGG_2036_P90, 1)}%]</strong></div>
+          <div class="tt-row"><span>DLSP 2036 [P10–P90]</span><strong>${fmt(r.DLSP_2036_med, 1)}% [${fmt(r.DLSP_2036_P10, 1)}–${fmt(r.DLSP_2036_P90, 1)}%]</strong></div>
+          <div class="tt-row"><span>PIB 10a · Renda 40%</span><strong>${fmtSigned(r.PIB_2036_vs_Inercia_med_pct, 1, "%")} · ${fmtSigned(r.Renda40_2036_vs_Inercia_med_pct, 1, "%")}</strong></div>
+          <div class="tt-row"><span>Selic Real · Curva 10Y</span><strong>${fmt(r.Juro_Real_Politica_2036_med, 2)}% · ${fmt(r.Juro_Real_Longo_NTNB_2036_med, 2)}%</strong></div>
+          <div class="tt-row"><span>Juros NFSP · Primário · IPCA</span><strong>${fmt(r.Conta_Juros_2036_med, 2)}% · ${fmtSigned(r.Primario_2036_med, 2, "%")} · ${fmt(r.IPCA_2036_med, 2)}%</strong></div>
+          <div class="tt-row"><span>Prob. DLSP &le; 70%</span><strong>${fmt(r.P_DLSP_le_70_pct, 1)}%</strong></div>
+        `;
+        showTooltip(evt, html);
+      });
+      g.addEventListener("mouseleave", () => {
+        if (bg) bg.setAttribute("fill", defBg);
+        hideTooltip();
+      });
+    });
+  }
+
+  function renderE11TechAudit() {
+    const e11 = DATA.estudo11;
+    if (!e11) return;
+
+    const vBox = document.getElementById("e11-v1v2-audit-box");
+    const aud = e11.meta && e11.meta.auditoria_vies_a3;
+    if (vBox && aud) {
+      vBox.innerHTML = `
+        <div class="e11-v1v2-box">
+          <span class="badge badge-amber">Protocolo Anti-Viés · Auditoria v1 vs. v2 em A3 (Renúncias -30% + Progressividade)</span>
+          <h4 style="margin:.45rem 0 .25rem;font-family:var(--font-serif)">Quanto do resultado de A3 na v1 era aritmética real vs. "mágica da Selic"?</h4>
+          <p style="margin:0;font-size:.82rem;color:var(--ink-soft)">
+            Na v1, a lente empírica continha um termo automático de queda da Selic curta por superávit primário (<code>cred_prim_cut = 0,88</code>) — contradizendo as 114 regressões do Bloco E1 (<code>p = 0,965</code>). Ao zerar esse viés na v2 (<code>EMP_PURA</code>), decompomos exatamente o efeito de <code>A3</code>:
+          </p>
+          <div class="e11-v1v2-bar" role="img" aria-label="52,3% aritmética real vs 47,7% viés de Selic mágica">
+            <div class="e11-v1v2-seg-real" style="width:${aud.emp_aritmetica_real_pct}%">52,3% Aritmética Real (-15,71 p.p.)</div>
+            <div class="e11-v1v2-seg-bias" style="width:${aud.emp_vies_pct}%">47,7% Viés Selic Mágica (-14,32 p.p.)</div>
+          </div>
+          <div class="e11-v1v2-stats">
+            <div class="e11-v1v2-stat"><span>&Delta; DLSP 2036 (v1 → v2)</span><strong>${fmtSigned(aud.emp_v1_delta_dlsp, 2)} → ${fmtSigned(aud.emp_v2_delta_dlsp, 2)} p.p.</strong></div>
+            <div class="e11-v1v2-stat"><span>&Delta; Selic Real (v1 → v2)</span><strong>${fmtSigned(aud.emp_v1_delta_selic, 2)} → ${fmtSigned(aud.emp_v2_delta_selic, 2)} p.p.</strong></div>
+            <div class="e11-v1v2-stat"><span>PIB 10a vs. Inércia (v1 → v2)</span><strong>${fmtSigned(aud.emp_v1_pib_pct, 2, "%")} → ${fmtSigned(aud.emp_v2_pib_pct, 2, "%")}</strong></div>
+          </div>
+        </div>`;
+    }
+
+    // Tabela Balanço Brasil 2026
+    const tblBal = document.getElementById("e11-table-balanco");
+    if (tblBal && Array.isArray(e11.balanco_2026)) {
+      tblBal.innerHTML = e11.balanco_2026
+        .map((r) => {
+          const isAlert = String(r.bloco_item).includes("Inflacao_Surpresa_BR") || String(r.bloco_item).includes("DVR");
+          const isHl = String(r.bloco_item).includes("PassThrough_Selic_BR") || String(r.bloco_item).includes("Gastos_Tributarios");
+          return `<tr class="${isAlert ? "row-alert" : isHl ? "row-highlight" : ""}">
+            <td style="white-space:normal;min-width:210px"><strong>${r.descricao}</strong></td>
+            <td><span class="badge ${isAlert ? "badge-coral" : "badge-muted"}">${r.natureza}</span></td>
+            <td class="num">${fmt(r.estoque_ou_base_pct_pib, 2)}%</td>
+            <td class="num">${fmtSigned(r.impacto_real_anualizado_pct_pib, 3)}</td>
+            <td class="num">${fmtSigned(r.impacto_dbgg_imediato_pp, 2)} p.p.</td>
+            <td class="num"><strong>${fmtSigned(r.impacto_dlsp_imediato_pp, 2)} p.p.</strong></td>
+            <td style="white-space:normal;min-width:220px">${r.veredito_auditoria}</td>
+          </tr>`;
+        })
+        .join("");
+    }
+
+    // Tabela 4 Rotas Históricas Materiais
+    const tblRotas = document.getElementById("e11-table-rotas");
+    const rotas = (e11.rotas_historicas && e11.rotas_historicas.consolidado) || [];
+    if (tblRotas && rotas.length) {
+      tblRotas.innerHTML = rotas
+        .map((r) => {
+          const isBra = String(r.rota_material).includes("Rota C");
+          const isRotaB = String(r.rota_material).includes("Rota B");
+          return `<tr class="${isBra ? "row-alert" : isRotaB ? "row-highlight" : ""}">
+            <td style="white-space:normal;min-width:220px"><strong>${r.rota_material}</strong><br/><small style="color:var(--muted)">${r.pais_iso3}</small></td>
+            <td class="num">${fmt(r.duracao_anos, 1)}</td>
+            <td class="num" style="color:${COLORS.emerald};font-weight:800">${fmtSigned(r.delta_divida_pp, 1)} p.p.</td>
+            <td class="num"><strong>${fmt(r.pib_real_medio_pct, 2)}%</strong></td>
+            <td class="num">${fmtSigned(r.primario_medio_pct_pib, 2, "%")}</td>
+            <td class="num" style="color:${r.juro_real_implicito_pct > 4 ? COLORS.coral : COLORS.ink};font-weight:700">${fmtSigned(r.juro_real_implicito_pct, 2, "%")}</td>
+            <td class="num">${r.fbkf_medio_pct_pib !== null ? `${fmt(r.fbkf_medio_pct_pib, 1)}%` : "N/D"}</td>
+            <td class="num">${r.industria_media_pct_pib !== null ? `${fmt(r.industria_media_pct_pib, 1)}%` : "N/D"}</td>
+            <td class="num">${r.exportacoes_medias_pct_pib !== null ? `${fmt(r.exportacoes_medias_pct_pib, 1)}%` : "N/D"}</td>
+          </tr>`;
+        })
+        .join("");
+    }
+  }
+
+  // ========================================================================
   // 11. ABA 7 + SIDEBAR, MENU MOBILE, MODO CIDADÃO/APROFUNDADO E LINKS (?)
   // ========================================================================
   function initGlobalNavigation() {
     document.getElementById("meta-geracao").textContent =
-      `Base embarcada gerada em ${DATA.meta.gerado_em_utc} (100% offline a partir de dados/processed/ e resultados auditados dos Estudos 01–10).`;
+      `Base embarcada gerada em ${DATA.meta.gerado_em_utc} (100% offline a partir de dados/processed/ e resultados auditados dos Estudos 01–11).`;
 
     document.getElementById("btn-dl-json").addEventListener("click", () => {
       downloadText("brasil_economia_dados_completos.json", JSON.stringify(DATA, null, 2), "application/json;charset=utf-8");
@@ -4704,6 +5317,7 @@
     document.getElementById("btn-dl-e06").addEventListener("click", () => document.getElementById("btn-csv-e06-ga").click());
     document.getElementById("btn-dl-e07").addEventListener("click", () => document.getElementById("btn-csv-e07-sc").click());
     document.getElementById("btn-dl-e08").addEventListener("click", () => document.getElementById("btn-csv-e08").click());
+    document.getElementById("btn-dl-e11").addEventListener("click", () => document.getElementById("btn-csv-e11").click());
     document.getElementById("btn-dl-e09").addEventListener("click", () => {
       const e09 = DATA.estudo09 || {};
       const godley = e09.balancos_godley || [];
@@ -4782,7 +5396,8 @@
       if (btn.tagName === "A") return;
       btn.addEventListener("click", () => switchTab(btn.dataset.tab));
     });
-    document.querySelectorAll("[data-jump-tab]").forEach((btn) =>
+    document.querySelectorAll("[data-jump-tab]").forEach((btn) => {
+      if (btn.closest("#e11-hyp-grid")) return;
       btn.addEventListener("click", () => {
         const alvo = btn.dataset.jumpTab;
         const linkSub = document.querySelector(`.tabs-bar a.tab-btn[data-tab="${alvo}"]`);
@@ -4791,8 +5406,8 @@
           return;
         }
         switchTab(alvo);
-      })
-    );
+      });
+    });
 
     // Botões inline (?) que saltam direto para o termo filtrado no Glossário!
     document.querySelectorAll(".gloss-link[data-gloss]").forEach((btn) => {
@@ -4860,6 +5475,7 @@
     initAba1();
     initAba2();
     initAba3Estudo05();
+    initAbaEstudo11();
     initAba4Estudo06();
     initAba5BancoCentral();
     initAba4Mundo();

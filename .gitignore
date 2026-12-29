@@ -23,6 +23,7 @@ escritor/dados/reels/
 dist/mbc/artigos/cards/
 dist/mbc/artigos/reels/
 meio_ambiente/videos/render/
+estudos/*/video_build/
 
 # Arquivos temporários de SO / editores
 .DS_Store

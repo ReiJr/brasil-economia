@@ -1,7 +1,7 @@
 {
   "meta": {
     "projeto": "Brasil Economia — Simulador Web Interativo Aberto",
-    "gerado_em_utc": "2026-12-27T09:39:45.894Z",
+    "gerado_em_utc": "2026-12-29T11:56:00.842Z",
     "fontes": [
       "BCB SGS (Séries 433, 4390, 432, 13521, 10844, 4449, 4481, 4516, 11427, 11752, 13762, 5793, 5760, 20786, 21082, 3546, 27574) & Olinda Focus IPCA 12m",
       "IBGE SIDRA (Contas Nacionais 1846/1621, Contas Econômicas 2072 e PNAD Contínua 6381/4097/8529)",
@@ -9,7 +9,7 @@
       "BIS (WS_CBPOL) / FMI (WEO & PFMH) / World Bank (WDI) / Penn World Table 11.0 (FRED) / OECD MEI (10Y) / Ipeadata (Swap 360d, EMBI+, Salário Mínimo)"
     ],
     "nota_2026": "Os dados de 2026 correspondem ao acumulado oficial em 12 meses até out/nov/dez de 2026 (RTN/BCB/IBGE) sobre PIB 4T até 2026Q3 (preliminar).",
-    "raw_sha256": "2ced2fa58426dc0efcb7844a998342e6584dfb59d839f0b0d63ee53443f12cad"
+    "raw_sha256": "48cc348ff774724a4cbdbee9f455b7cb9286329138008a411412757698189e9f"
   },
   "kpis": {
     "cagr_pib_pc_1990_2024": 1.31,
@@ -67,6 +67,15 @@
       "autodescoberto": false
     },
     {
+      "id": "estudo_11",
+      "titulo": "Saídas da Dívida/PIB sem Cortar a Selic (Estudo 11 · Vídeo Dual)",
+      "aba": "tab-divida",
+      "resumo": "9 hipóteses testadas com 114 regressões reais, auditoria do balanço Brasil 2026 (LFT, DVR, Reservas ARA) e 300 mil simulações sem viés sob Fed alto (4,75%), com vídeo 16:9 e 9:16.",
+      "url": "economia/index.html?tab=tab-divida",
+      "novo": true,
+      "autodescoberto": false
+    },
+    {
       "id": "estudo_06",
       "titulo": "Produtividade, Poupança e Salário Mínimo",
       "aba": "tab-estudo06",
@@ -81,7 +90,7 @@
       "aba": "tab-bc",
       "resumo": "Scorecard das 8 gestões, Regra de Taylor estimada (2002–2026), anatomia de 5 episódios e simulação de 4 modelos de BC até 2036.",
       "url": "economia/index.html?tab=tab-bc",
-      "novo": true,
+      "novo": false,
       "autodescoberto": false
     },
     {

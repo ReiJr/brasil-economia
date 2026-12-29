@@ -3,14 +3,14 @@
 > Portal cívico brasileiro aberto, apartidário e 100% auditável que reúne Economia Brasileira (1989–2026*), Radar de Emendas Parlamentares, Dia Legislativo Federal (Congresso Nacional) e Artigos Cidadãos diários baseados exclusivamente em fontes oficiais (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, TCE-SP, Câmara dos Deputados e Senado Federal).
 
 ## Dados Oficiais Carregados Agora
-- **Atualizado em:** 2026-12-27
-- **Economia (1989–2026*):** DBGG 83.7% do PIB | Juro real ex-post 9.18% | Primário RTN -0.27% PIB | Desocupação 5.1% | 10 estudos auditados (incl. Equipe Trabuco / Lula IV e Estudo 10 · Ponte Empírica Fiscal × Juros) + Projeções 2027–2036 (9 cenários, SFC vs. NK vs. Âncora Empírica)
+- **Atualizado em:** 2026-12-29
+- **Economia (1989–2026*):** DBGG 83.7% do PIB | Juro real ex-post 9.18% | Primário RTN -0.27% PIB | Desocupação 5.1% | 11 estudos auditados (incl. Estudo 10 · Ponte Empírica Fiscal × Juros e Estudo 11 · Saídas da Dívida com vídeo 16:9/9:16) + Projeções 2027–2036
 - **Emendas Parlamentares:** 2.205 emendas | R$ 13,69 bi alocados | 729 municípios | 764 parlamentares | 3.668 lacunas objetivas | 2.391 minutas LAI
 - **Congresso Nacional:** 196 votações auditadas | 12.075 votos nominais | 656 parlamentares | 644 cruzados com Emendas
 
 ## Páginas Principais
 - [Portal Inicial MBC](https://brasilconhece.com.br/): Busca global unificada e visão dos 4 pilares
-- [Diretório Completo de Páginas & Links Diretos](https://brasilconhece.com.br/diretorio/index.html): 398 páginas estáticas dedicadas (8 estudos de Economia, 27 UFs, principais municípios, proposições/votações do Congresso, Top 60 parlamentares e 8 Mitos de Meio Ambiente)
+- [Diretório Completo de Páginas & Links Diretos](https://brasilconhece.com.br/diretorio/index.html): 399 páginas estáticas dedicadas (8 estudos de Economia, 27 UFs, principais municípios, proposições/votações do Congresso, Top 60 parlamentares e 8 Mitos de Meio Ambiente)
 - [Economia Brasileira & Simulador v6.2 (1989–2036)](https://brasilconhece.com.br/economia/index.html): 8 estudos (incl. Equipe Trabuco 2027 e Banco Central), Teste de Perfil, Lente Econômica, Big Numbers e gráficos editoriais
 - [Radar Consultivo de Emendas & Transparência](https://brasilconhece.com.br/emendas/index.html): Consulta por cidade, UF, parlamentar, partido e minutas LAI
 - [Dia Legislativo Federal — Congresso Hoje](https://brasilconhece.com.br/congresso/index.html): Pauta do plenário, votações nominais e cruzamento Votos × Emendas
@@ -29,6 +29,7 @@
 
 ## Artigos Cidadãos Recentes (HTML estático indexável)
 - [A China Não Emite Dívida Porque Poupa 45%? Checagem Profunda China × Brasil (26/12/2026)](https://brasilconhece.com.br/artigos/china-poupanca-divida/): Auditamos 4 afirmações virais com 35 anos de dados oficiais (FMI, Banco Mundial, SAFE, BCB e Fitch): na mesma régua do FMI, a dívida chinesa (102,3% PIB) já supera a do Brasil (96,0%) — e o verdadeiro abismo está nos juros (1,54% vs. 14%+).
+- [Spread de 21 pontos percentuais: como proteger o bolso da família no crédito caro (28/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-28_protecao_bolso_juros.html): Educação financeira cidadã sem promessas mágicas: entenda com gráfico oficial e exemplos simples como inflação, juros compostos e Custo Efetivo Total (CET) pesam no seu orçamento.
 - [Equipe do Trabuco em 2027: o que muda na sua vida se vencer a visão liberal ou a desenvolvimentista? (25/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-25_economia_equipe_lula_iv.html): Com Luiz Carlos Trabuco na Fazenda, nomes liberais-ortodoxos (Samuel Pessôa, Felipe Salto, George Santoro) e uma voz desenvolvimentista (Laura Carvalho) sentam à mesma mesa. Traduzimos o Estudo 08 (v6.2) para o bolso do povo: emprego, comida, parcelas e serviços públicos.
 - [Congresso, Orçamento e Emendas: como as decisões impactam sua cidade e a economia (23/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-23_congresso_pl_plp_pec.html): Na janela oficial de 2026, veja como as votações no Congresso influenciam o orçamento público, os juros e os recursos que chegam aos municípios.
 - [Como proteger o orçamento da família em um país de juros e spread altos (22/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-22_protecao_bolso_juros.html): Educação financeira cidadã sem fórmulas mágicas: entendendo inflação, crédito caro e reserva de emergência a partir dos dados oficiais do BCB e IBGE.
@@ -42,6 +43,7 @@
 - [O Brasil em Números (1989–2026*): Os 5 Nós da Economia](https://brasilconhece.com.br/economia/estudos/brasil-em-numeros-5-nos/): Por que o Brasil cresce devagar há 35 anos mesmo com desemprego no menor nível histórico (5,1%)? Veja os 5 nós
 - [Simulador Macroeconômico 2027–2036 (v6.2 · 9 Cenários)](https://brasilconhece.com.br/economia/estudos/simulador-2027-2036/): Compare 9 caminhos econômicos para o Brasil de 2027 a 2036 sob duas escolas rivais lado a lado (Ortodoxa NK vs
 - [Estudo 10 — Ponte Empírica (Fiscal vs. Juros) × Projeções 2027–2036](https://brasilconhece.com.br/economia/estudos/ponte-empirica-fiscal-juros-2036/): Quando as projeções Ortodoxas e Heterodoxas divergem sobre 2036, o que dizem 27 anos de dados reais do Brasil?
+- [Estudo 11 — Saídas da Dívida/PIB sem Cortar a Selic no Grito (v1 + v2)](https://brasilconhece.com.br/economia/estudos/saidas-da-divida-sem-cortar-selic/): Com DBGG em 83,7% do PIB e juros americanos altos (4,75%), dá para conter a dívida sem cortar a Selic no grito
 - [Estudo 05 — Superávit/Déficit vs. Juros e o Resíduo Brasil](https://brasilconhece.com.br/economia/estudos/superavit-deficit-vs-juros/): Se o governo fizer superávit, os juros caem automaticamente? Testamos essa hipótese em 27 anos do Brasil e em 
 - [Estudo 06 — Produtividade (PTF), Poupança e Salário Mínimo](https://brasilconhece.com.br/economia/estudos/produtividade-poupanca-salario-minimo/): Como a eficiência da economia limita a renda média, de onde vem a poupança nacional e o impacto fiscal e socia
 - [Estudo 07 — Banco Central do Brasil (1989–2026): 8 Gestões e 4 Modelos](https://brasilconhece.com.br/economia/estudos/banco-central-1989-2026/): Do fim da hiperinflação à autonomia formal: scorecard das 8 gestões do Banco Central, Regra de Taylor estimada
@@ -89,6 +91,7 @@
 - **O Brasil em Números (1989–2026): Os 5 Nós da Economia** (https://brasilconhece.com.br/economia/index.html?tab=tab-brasil): Diagnóstico macroeconômico oficial sobre PIB, produtividade, indústria, investimento, juros reais e dívida pública.
 - **Projeções 2027–2036 (Escolas vs. Dados) & Equipe Trabuco** (https://brasilconhece.com.br/economia/index.html?tab=tab-simulador): Lente Econômica visível (Heterodoxa vs. Ortodoxa), 9 planos (incluindo Agenda Samuel Pessôa e Equipe Plural Lula IV), Âncora Empírica do Estudo 05 + 10 (5.000 sorteios) e mapa Fato vs. Premissa.
 - **Superávit/Déficit vs. Juros: Brasil e 16 Países** (https://brasilconhece.com.br/economia/index.html?tab=tab-juros): O que explica o excesso de juros no Brasil? Análise de causalidade, projeções locais e comparação internacional.
+- **Saídas da Dívida/PIB sem Cortar a Selic (Estudo 11 · Vídeo Dual)** (https://brasilconhece.com.br/economia/index.html?tab=tab-divida): 9 hipóteses testadas com 114 regressões reais, auditoria do balanço Brasil 2026 (LFT, DVR, Reservas ARA) e 300 mil simulações sem viés sob Fed alto (4,75%), com vídeo 16:9 e 9:16.
 - **Produtividade, Poupança e Salário Mínimo** (https://brasilconhece.com.br/economia/index.html?tab=tab-estudo06): Growth Accounting em 11 países, decomposição da poupança brasileira e simulações de 5 regras de salário mínimo até 2036.
 - **Banco Central do Brasil (1989–2026): Metas, Regra de Taylor e Futuro** (https://brasilconhece.com.br/economia/index.html?tab=tab-bc): Scorecard das 8 gestões, Regra de Taylor estimada (2002–2026), anatomia de 5 episódios e simulação de 4 modelos de BC até 2036.
 - **Brasil vs. Mundo & O Pós da Austeridade (14 Episódios)** (https://brasilconhece.com.br/economia/index.html?tab=tab-mundo): Estudo de eventos em 14 ajustes fiscais internacionais (1985–2025): quando o ajuste funcionou e quando derrubou o crescimento.
@@ -133,6 +136,26 @@ Auditamos 4 afirmações virais com 35 anos de dados oficiais (FMI, Banco Mundia
 
 **Para refletir:** Se China e Brasil têm praticamente o mesmo déficit nominal (~8,5% PIB), por que o Brasil paga 9× mais juros em % do PIB — e o que realmente muda esse jogo?
 **Nota editorial:** Checagem apartidária com simetria entre escolas (Ortodoxa, Heterodoxa/MMT e Estruturalista) usando séries oficiais do FMI (WEO/Article IV), Banco Mundial (WDI), SAFE/PBoC, BCB, IBGE e agências de rating.
+
+### Spread de 21 pontos percentuais: como proteger o bolso da família no crédito caro (28/12/2026 · Proteção & Educação Financeira)
+URL: https://brasilconhece.com.br/artigos/artigo_2026-12-28_protecao_bolso_juros.html
+
+Educação financeira cidadã sem promessas mágicas: entenda com gráfico oficial e exemplos simples como inflação, juros compostos e Custo Efetivo Total (CET) pesam no seu orçamento.
+
+#### 1. O que é spread bancário — e por que o empréstimo no Brasil pesa tanto
+Você já reparou que o rendimento de uma aplicação segura costuma ser muito menor do que o juro cobrado quando você precisa pegar dinheiro emprestado? Essa diferença gigante tem nome: spread bancário. Nos dados oficiais do Banco Central acompanhados pelo MBC, o spread médio do Brasil ronda 21,0 pontos percentuais, somado a um juro real básico de 9,18%.
+Em linguagem simples: o dinheiro já nasce caro na taxa básica e chega ainda mais caro no balcão por causa de inadimplência, impostos sobre crédito, custos administrativos e concentração bancária. Por isso, entrar no rotativo do cartão ou no cheque especial vira bola de neve rapidamente.
+
+#### 2. Os 3 escudos práticos para proteger a renda da casa (educação financeira)
+1) Mapeie a sua inflação pessoal: o IPCA (Índice Nacional de Preços ao Consumidor Amplo) mede a média do país, mas cada família sente o peso de um jeito — quem gasta mais com alimentos, aluguel e transporte pode sentir uma alta diferente da média. Anotar os 5 maiores gastos fixos do mês revela onde o orçamento está vazando.
+2) Exija sempre o CET (Custo Efetivo Total): antes de parcelar um eletrodoméstico, refinanciar dívida ou assinar um empréstimo, pergunte qual é o CET anual. Ele soma juros, tarifas, IOF e seguros embutidos, evitando cair na armadilha da "parcela que cabe no bolso" mas dobra o preço final.
+3) Monte um colchão de emergência passo a passo: em um país onde 37,5% da força de trabalho está na informalidade, separar um valor mensal — mesmo pequeno no início — para imprevistos médicos ou perda de renda é o que impede a família de recorrer a crédito caro.
+
+#### 3. O que a macroeconomia e o Congresso têm a ver com seu orçamento
+Cuidar das contas de casa é essencial, mas o cidadão também precisa enxergar o quadro maior: leis sobre teto do rotativo, competição bancária, impostos sobre consumo (Reforma Tributária) e equilíbrio fiscal são votadas no Congresso Nacional e afetam diretamente o preço do crédito e da cesta básica.
+
+**Para refletir:** Qual gasto mensal da sua casa mais subiu nos últimos 12 meses — e que ajuste prático ajudaria a proteger melhor sua renda?
+**Nota editorial:** Artigo educativo, consultivo e apartidário do Movimento Brasil Conhece (MBC). Baseado exclusivamente em séries oficiais auditadas (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara e Senado). Não constitui recomendação de investimento nem acusação contra pessoas ou partidos.
 
 ### Equipe do Trabuco em 2027: o que muda na sua vida se vencer a visão liberal ou a desenvolvimentista? (25/12/2026 · Economia & Seu Bolso)
 URL: https://brasilconhece.com.br/artigos/artigo_2026-12-25_economia_equipe_lula_iv.html

@@ -22,6 +22,12 @@ const METADADOS_CURADOS_ECONOMIA = {
     resumo:
       'O que explica o excesso de juros no Brasil? Análise de causalidade, projeções locais e comparação internacional.',
   },
+  'tab-divida': {
+    id: 'estudo_11',
+    titulo: 'Saídas da Dívida/PIB sem Cortar a Selic (Estudo 11 · Vídeo Dual)',
+    resumo:
+      '9 hipóteses testadas com 114 regressões reais, auditoria do balanço Brasil 2026 (LFT, DVR, Reservas ARA) e 300 mil simulações sem viés sob Fed alto (4,75%), com vídeo 16:9 e 9:16.',
+  },
   'tab-estudo06': {
     id: 'estudo_06',
     titulo: 'Produtividade, Poupança e Salário Mínimo',

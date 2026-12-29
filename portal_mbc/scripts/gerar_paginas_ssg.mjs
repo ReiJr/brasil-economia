@@ -414,6 +414,23 @@ function gerarPaginasEconomia({ distDir, sim, dataIso }) {
       fontes: 'Estudo 10 (resultados_estudo10.json · 5.000 sorteios Monte Carlo + Shapley) integrado ao Estudo 05 (BCB SGS, Tesouro RTN, IBGE, BIS, FMI).',
     },
     {
+      slug: 'saidas-da-divida-sem-cortar-selic',
+      titulo: 'Estudo 11 — Saídas da Dívida/PIB sem Cortar a Selic no Grito (v1 + v2)',
+      eyebrow: 'Pilar 1 · Estudo 11 · 114 Regressões + 300 mil Simulações + Vídeo 2m25s',
+      lead: 'Com DBGG em 83,7% do PIB e juros americanos altos (4,75%), dá para conter a dívida sem cortar a Selic no grito? Auditamos 9 saídas reais, 18 episódios em 4 rotas históricas e o balanço Brasil 2026 sem viés.',
+      tabLink: '../../saidas-divida/index.html',
+      ctaLabel: 'Abrir Estudo 11 (Vídeo 16:9/9:16 + 9 Hipóteses) →',
+      kpis: [
+        { valor: '9 hipóteses', rotulo: 'Auditadas sem viés (A1–A9)', sub: 'Estruturais, Fiscais e Atalhos que falham' },
+        { valor: '114 regressões', rotulo: 'Risco Fiscal Direto (E1)', sub: 'Curta = Fed (+2,11) · Longa/Câmbio = Fiscal' },
+        { valor: '-26,2 p.p.', rotulo: 'Rota B Emergentes (1995–25)', sub: 'PIB 5,4% + FBKF 24,1% + Juro real +0,72%' },
+        { valor: '300.000 MC', rotulo: '3 Lentes Descontaminadas', sub: 'EMP_PURA · HET_PURA · ORT_PURA (2036)' },
+      ],
+      ortodoxa: 'Confirma que o risco fiscal cobra preço real no título longo de 10 anos (+0,23 p.p.), no EMBI+ e no câmbio de emergentes (-2,0%), exigindo previsibilidade primária e troca gradual de LFTs por prefixados.',
+      heterodoxa: 'Comprova em 18 episódios internacionais que nenhum grande país reduziu dívida/PIB apenas cortando gasto sem crescer: investimento (FBKF), indústria, crédito e redução do Resíduo Brasil são indispensáveis.',
+      fontes: 'Estudo 11 v1+v2 (Brasil mensal OLS-HAC 2003–2026, Painel 16 países TWFE, Balanço Tesouro/BCB 2026, 18 episódios FMI/WDI, 300 mil sorteios MC).',
+    },
+    {
       slug: 'superavit-deficit-vs-juros',
       titulo: 'Estudo 05 — Superávit/Déficit vs. Juros e o Resíduo Brasil',
       eyebrow: 'Pilar 1 · Estudo 05 · 16 Países (1995–2025)',

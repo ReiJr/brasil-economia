@@ -1,10 +1,10 @@
 {
-  "gerado_em_utc": "2026-12-27T09:39:45.894Z",
+  "gerado_em_utc": "2026-12-29T11:56:00.842Z",
   "aviso_metodologico": "Portal cívico estritamente consultivo, aberto e apartidário. Exibe apenas dados de fontes oficiais com proveniência rastreável, sem emitir acusações ou juízos partidários.",
   "economia": {
     "periodo_historico": "1989–2026*",
     "horizonte_simulador": "2027–2036",
-    "total_estudos": 10,
+    "total_estudos": 11,
     "total_termos_glossario": 52,
     "kpis": {
       "dbgg_2026_out_pct": 83.7,
@@ -18,8 +18,8 @@
     "proveniencia": {
       "fonte_sistema": "BRASIL_ECONOMIA_AUDIT",
       "fonte_url": "saidas/simulador_web/dados_simulador_audit.json",
-      "coletado_em": "2026-12-27T07:44:42Z",
-      "raw_sha256": "2ced2fa58426dc0efcb7844a998342e6584dfb59d839f0b0d63ee53443f12cad"
+      "coletado_em": "2026-12-29T11:25:40Z",
+      "raw_sha256": "48cc348ff774724a4cbdbee9f455b7cb9286329138008a411412757698189e9f"
     }
   },
   "emendas": {

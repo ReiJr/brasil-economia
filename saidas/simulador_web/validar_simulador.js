@@ -45,6 +45,23 @@ assert(D.estudo07 && Array.isArray(D.estudo07.metas_anuais) && D.estudo07.metas_
 assert(D.estudo08 && Array.isArray(D.estudo08.cenarios_def) && D.estudo08.cenarios_def.length === 4 && Array.isArray(D.estudo08.decomposicao_pilares) && D.estudo08.decomposicao_pilares.length >= 24 && Array.isArray(D.estudo08.sensibilidade_mc) && D.estudo08.sensibilidade_mc.length === 8, "Estudo 08 embarcado (Equipe Econômica Lula IV 2027–2036, Decomposição e Monte Carlo)");
 assert(D.estudo09 && Array.isArray(D.estudo09.balancos_godley) && D.estudo09.balancos_godley.length >= 24 && Array.isArray(D.estudo09.moeda_endogena) && D.estudo09.moeda_endogena.length >= 25 && Array.isArray(D.estudo09.shapley_fbkf) && D.estudo09.shapley_fbkf.length >= 4 && Array.isArray(D.estudo09.invest_publico_amplo) && D.estudo09.invest_publico_amplo.length >= 30, "Estudo 09 v2 embarcado (Godley, Moeda Endógena + Passivo BCB 4516, Shapley FBKF e Investimento Público Amplo FGV)");
 assert(D.estudo10 && Array.isArray(D.estudo10.comparacao_9presets) && D.estudo10.comparacao_9presets.length === 9 && Array.isArray(D.estudo10.trajetorias_2026_2036) && D.estudo10.trajetorias_2026_2036.length === 99 && Array.isArray(D.estudo10.decomposicao_divergencia) && D.estudo10.decomposicao_divergencia.length >= 72, "Estudo 10 embarcado (Ponte Empírica Fiscal vs. Juros x Projeções 2027–2036, 9 presets, 99 pts trajetória, Shapley)");
+assert(
+  D.estudo11 &&
+    Array.isArray(D.estudo11.balanco_2026) &&
+    D.estudo11.balanco_2026.length === 13 &&
+    Array.isArray(D.estudo11.econometria_risco) &&
+    D.estudo11.econometria_risco.length === 11 &&
+    D.estudo11.rotas_historicas &&
+    Array.isArray(D.estudo11.rotas_historicas.consolidado) &&
+    D.estudo11.rotas_historicas.consolidado.length === 5 &&
+    Array.isArray(D.estudo11.simulacao_v2) &&
+    D.estudo11.simulacao_v2.length === 30 &&
+    Array.isArray(D.estudo11.hipoteses_9) &&
+    D.estudo11.hipoteses_9.length === 9 &&
+    Array.isArray(D.estudo11.capitulos_video) &&
+    D.estudo11.capitulos_video.length === 7,
+  "Estudo 11 embarcado (Saídas da Dívida v1+v2: 13 itens balanço, 11 coefs E1, 5 rotas E2, 30 linhas simulação v2, 9 hipóteses, 7 capítulos vídeo)"
+);
 
 // 4. Checar integridade de IDs DOM referenciados em app.js
 const htmlIds = new Set([...html.matchAll(/\bid="([^"]+)"/g)].map((m) => m[1]));
@@ -55,7 +72,7 @@ assert(missingIds.length === 0, `Todos os IDs DOM de app.js existem em index.htm
 // 5. Checar abas da navegação vinculadas aos painéis
 const tabButtons = [...html.matchAll(/data-tab="([^"]+)"/g)].map((m) => m[1]);
 const missingTabs = tabButtons.filter((t) => !htmlIds.has(t));
-assert(tabButtons.length === 10 && missingTabs.length === 0, `Todas as ${tabButtons.length} abas de Economia possuem painel correspondente`);
+assert(tabButtons.length === 11 && missingTabs.length === 0, `Todas as ${tabButtons.length} abas de Economia possuem painel correspondente (esperado: 11)`);
 
 // 6. Checar contagem de termos do Glossário (52 termos)
 const glossCount = (appCode.match(/termo:\s*"/g) || []).length;
@@ -73,6 +90,24 @@ assert(
     htmlIds.has("e10-table-body") &&
     html.includes("Projeções 2027–2036"),
   "Componentes Estudo 10 presentes (Quiz na Primeira Página, Projeções 2027–2036, Toggle Âncora Empírica, Teste de Realidade e Dumbbell 9 cenários)"
+);
+assert(
+  [
+    "tab-divida",
+    "e11-video-desktop",
+    "e11-video-mobile",
+    "btn-e11-vid-desktop",
+    "btn-e11-vid-mobile",
+    "e11-hyp-filters",
+    "e11-hyp-grid",
+    "chart-e11-risco-fiscal",
+    "e11-lens-bar",
+    "chart-e11-pacotes",
+    "e11-lens-summary",
+    "e11-table-balanco",
+    "e11-table-rotas",
+  ].every((id) => htmlIds.has(id)),
+  "Componentes Estudo 11 presentes (Aba Saídas da Dívida, Player Dual 16:9 + 9:16, 9 Hipóteses, Forest Plot, Placar 2036 e Tabelas Técnicas)"
 );
 assert(
   htmlIds.has("sim-lens-bar") && htmlIds.has("sim-profile-banner") && htmlIds.has("sim-verdict-strip") && htmlIds.has("chart-sim-main") && htmlIds.has("sim-chart-tabs"),

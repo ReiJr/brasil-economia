@@ -569,7 +569,7 @@ export function gerarPacoteSeoGeo({ distDir, contrato, geradoEm, ssg = null, mpa
     '',
     '## Dados Oficiais Carregados Agora',
     `- **Atualizado em:** ${dataHoje}`,
-    `- **Economia (1989–2026*):** DBGG ${ecoKpis.dbgg_2026_out_pct ?? '—'}% do PIB | Juro real ex-post ${ecoKpis.juro_real_2026_out_pct ?? '—'}% | Primário RTN ${ecoKpis.primario_rtn_2026_pct_pib ?? '—'}% PIB | Desocupação ${ecoKpis.desocupacao_2026_out_pct ?? '—'}% | 10 estudos auditados (incl. Equipe Trabuco / Lula IV e Estudo 10 · Ponte Empírica Fiscal × Juros) + Projeções 2027–2036 (9 cenários, SFC vs. NK vs. Âncora Empírica)`,
+    `- **Economia (1989–2026*):** DBGG ${ecoKpis.dbgg_2026_out_pct ?? '—'}% do PIB | Juro real ex-post ${ecoKpis.juro_real_2026_out_pct ?? '—'}% | Primário RTN ${ecoKpis.primario_rtn_2026_pct_pib ?? '—'}% PIB | Desocupação ${ecoKpis.desocupacao_2026_out_pct ?? '—'}% | 11 estudos auditados (incl. Estudo 10 · Ponte Empírica Fiscal × Juros e Estudo 11 · Saídas da Dívida com vídeo 16:9/9:16) + Projeções 2027–2036`,
     `- **Emendas Parlamentares:** ${fmtNum(resumo.emendas?.total_emendas)} emendas | ${fmtBi(resumo.emendas?.total_alocado)} alocados | ${fmtNum(resumo.emendas?.total_municipios)} municípios | ${fmtNum(resumo.emendas?.total_parlamentares)} parlamentares | ${fmtNum(resumo.emendas?.total_lacunas)} lacunas objetivas | ${fmtNum(resumo.emendas?.total_minutas_lai)} minutas LAI`,
     `- **Congresso Nacional:** ${fmtNum(resumo.congresso?.total_votacoes)} votações auditadas | ${fmtNum(resumo.congresso?.total_votos_individuais)} votos nominais | ${fmtNum(resumo.congresso?.total_parlamentares)} parlamentares | ${fmtNum(resumo.congresso?.total_vinculados_emendas)} cruzados com Emendas`,
     '',

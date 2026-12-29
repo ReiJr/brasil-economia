@@ -1324,7 +1324,7 @@ export function buildPortalMbc() {
   fs.writeFileSync(path.join(PATHS.distDir, 'mbc-nav-manifest.js'), navManifestJs, 'utf8');
 
   // 4. Copiar módulos intactos para dist/mbc/economia e dist/mbc/emendas
-  const extensoesWeb = new Set(['.html', '.css', '.js', '.json', '.svg', '.png', '.jpg', '.webp', '.srt', '.mp3', '.mp4', '.nojekyll']);
+  const extensoesWeb = new Set(['.html', '.css', '.js', '.json', '.svg', '.png', '.jpg', '.webp', '.srt', '.vtt', '.mp3', '.mp4', '.nojekyll']);
   const filtroModulo = (name, _src, isDir) => {
     if (isDir) return name !== 'node_modules' && name !== '__pycache__';
     if (name.startsWith('validar_') || name.startsWith('gerar_')) return false;

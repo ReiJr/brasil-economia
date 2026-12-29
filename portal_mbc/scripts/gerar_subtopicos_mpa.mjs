@@ -58,7 +58,6 @@ export const SUBTOPICOS_MPA_CONFIG = {
         slug: 'simulador',
         tabId: 'tab-simulador',
         label: 'Projeções 2027–2036',
-        badgeHtml: ' <span class="tab-pill-new">Novo</span>',
         title: 'Projeções Econômicas 2027–2036 (Escolas vs. Âncora Empírica · Estudo 10)',
         h1: 'Projeções 2027–2036: compare as 2 escolas com a Âncora Empírica',
         description: 'Teste 9 planos econômicos até 2036 (incluindo Equipe Trabuco 2027) comparando projeções Ortodoxas, Heterodoxas e a Âncora Empírica de 27 anos de dados oficiais (5.000 sorteios).',
@@ -74,6 +73,16 @@ export const SUBTOPICOS_MPA_CONFIG = {
         keywords: 'fiscal juros divida publica dbgg primario selic nominal tesouro',
       },
       {
+        slug: 'saidas-divida',
+        tabId: 'tab-divida',
+        label: 'Saídas da Dívida',
+        badgeHtml: ' <span class="tab-pill-new">Novo</span>',
+        title: 'Saídas para a Dívida/PIB sem Cortar a Selic (Estudo 11 · Realidade Material)',
+        h1: 'Saídas para a Dívida/PIB sem cortar a Selic no grito',
+        description: '9 alternativas auditadas com 114 regressões reais e 300.000 simulações sem viés sob Fed alto (4,75%), com vídeo explicativo para Desktop (16:9) e Mobile (9:16).',
+        keywords: 'saidas divida pib sem cortar selic fed alto residuo brasil lft dvr risco fiscal estudo 11 video',
+      },
+      {
         slug: 'produtividade',
         tabId: 'tab-estudo06',
         label: 'Produtividade & SM',
@@ -86,7 +95,6 @@ export const SUBTOPICOS_MPA_CONFIG = {
         slug: 'banco-central',
         tabId: 'tab-bc',
         label: 'Banco Central',
-        badgeHtml: ' <span class="tab-pill-new">Novo</span>',
         title: 'Banco Central (1989–2026): Copom, Selic, Inflação e Autonomia',
         h1: 'Banco Central (1989–2026): Copom, Selic e inflação',
         description: 'Radiografia apartidária de 37 anos do Banco Central do Brasil: decisões do Copom, juro real ex-post, spread bancário, reservas internacionais e metas de inflação.',
@@ -338,8 +346,8 @@ function renderTabsNavHtml(pilarCfg, activeSlug, isSubpage) {
 }
 
 function ajustarCaminhosRelativosSubpagina(html) {
-  // Ajusta apenas src="..." e href="..." locais (antes de injetar o shell global e o nav de abas)
-  return html.replace(/(\b(?:src|href)=)(["'])([^"'#][^"']*)\2/gi, (full, attr, quote, val) => {
+  // Ajusta apenas src="...", href="..." e poster="..." locais (antes de injetar o shell global e o nav de abas)
+  return html.replace(/(\b(?:src|href|poster)=)(["'])([^"'#][^"']*)\2/gi, (full, attr, quote, val) => {
     if (/^(?:https?:|mailto:|tel:|data:|javascript:|\/)/i.test(val)) {
       return full;
     }

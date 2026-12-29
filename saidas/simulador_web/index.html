@@ -54,9 +54,9 @@
           <span>Menor da série · Conta própria 25,2%</span>
         </div>
         <div class="kpi-box">
-          <strong>10 Estudos</strong>
-          <span class="kpi-box-lbl">Projeções 2036 &amp; Glossário</span>
-          <span>9 cenários + Âncora Empírica + 52 termos</span>
+          <strong>11 Estudos</strong>
+          <span class="kpi-box-lbl">Projeções 2036 &amp; Saídas da Dívida</span>
+          <span>9 hipóteses + Âncora Empírica + 52 termos</span>
         </div>
       </div>
     </div>
@@ -81,8 +81,9 @@
       <button type="button" class="tab-btn" role="tab" data-tab="tab-brasil" aria-selected="false">Brasil em Números</button>
       <button type="button" class="tab-btn" role="tab" data-tab="tab-simulador" aria-selected="false">Projeções 2027–2036</button>
       <button type="button" class="tab-btn" role="tab" data-tab="tab-juros" aria-selected="false">Fiscal vs. Juros</button>
+      <button type="button" class="tab-btn" role="tab" data-tab="tab-divida" aria-selected="false">Saídas da Dívida <span class="tab-pill-new">Novo</span></button>
       <button type="button" class="tab-btn" role="tab" data-tab="tab-estudo06" aria-selected="false">Produtividade &amp; SM</button>
-      <button type="button" class="tab-btn" role="tab" data-tab="tab-bc" aria-selected="false">Banco Central <span class="tab-pill-new">Novo</span></button>
+      <button type="button" class="tab-btn" role="tab" data-tab="tab-bc" aria-selected="false">Banco Central</button>
       <button type="button" class="tab-btn" role="tab" data-tab="tab-mundo" aria-selected="false">Brasil vs. Mundo</button>
       <button type="button" class="tab-btn" role="tab" data-tab="tab-tetos" aria-selected="false">Década dos Tetos</button>
       <button type="button" class="tab-btn" role="tab" data-tab="tab-glossario" aria-selected="false">Glossário (52)</button>
@@ -104,8 +105,8 @@
           </p>
         </div>
         <div class="eco-intro-actions">
-          <button type="button" class="btn btn-primary" data-jump-tab="tab-simulador">Abrir Projeções 2027–2036 →</button>
-          <button type="button" class="btn" data-jump-tab="tab-bc">Abrir Banco Central (Novo)</button>
+          <button type="button" class="btn btn-primary" data-jump-tab="tab-divida">Abrir Saídas da Dívida (Novo) →</button>
+          <button type="button" class="btn" data-jump-tab="tab-simulador">Projeções 2027–2036</button>
         </div>
       </div>
 
@@ -238,9 +239,19 @@
           <span class="eco-topic-cta">Abrir Projeções 2027–2036 →</span>
         </button>
 
-        <button type="button" class="eco-topic-card is-new" data-jump-tab="tab-bc">
+        <button type="button" class="eco-topic-card is-new" data-jump-tab="tab-divida">
           <div class="eco-topic-top">
-            <span class="eco-topic-tag">Estudo 07 · Novo</span>
+            <span class="eco-topic-tag">Estudo 11 · Novo · Vídeo 2m25s</span>
+            <span class="eco-topic-kpi">9 hipóteses · 2036</span>
+          </div>
+          <h4>Saídas da Dívida (Estudo 11)</h4>
+          <p>Dá para conter a dívida de 83,7% do PIB sem cortar a Selic no grito? Veja o vídeo, 114 regressões reais, 9 hipóteses testadas sem viés e o placar 2036.</p>
+          <span class="eco-topic-cta">Explorar Saídas da Dívida →</span>
+        </button>
+
+        <button type="button" class="eco-topic-card" data-jump-tab="tab-bc">
+          <div class="eco-topic-top">
+            <span class="eco-topic-tag">Estudo 07 · 1989–2026</span>
             <span class="eco-topic-kpi">8 gestões BC</span>
           </div>
           <h4>3. Banco Central (1989–2026)</h4>
@@ -1182,6 +1193,307 @@
         </section>
 
         <!-- ================================================================
+             ABA 3B — SAÍDAS DA DÍVIDA (ESTUDO 11 v1 + v2 — NOVO!)
+             ================================================================ -->
+        <section id="tab-divida" class="tab-panel" role="tabpanel">
+          <div class="hero-banner">
+            <div>
+              <h2>Saídas da Dívida: O Que Funciona (e O Que é Ilusão) sem Cortar a Selic no Grito</h2>
+              <p class="citizen-only">
+                A dívida bruta chegou a <strong>83,7% do PIB</strong> e só os juros consomem <strong>8,99% do PIB</strong> por ano — com juros dos EUA altos (<code>4,75%</code>). Testamos <strong>9 saídas reais</strong> nos dados de 24 países e em <strong>300 mil simulações sem viés</strong> para separar o que funciona de verdade dos atalhos que falham.
+              </p>
+              <p class="deep-only">
+                <strong>Estudo 11 v1 + v2 (Realidade Material Sem Viés):</strong> <code>114</code> regressões diretas de risco fiscal (Brasil HAC 12m + Jordà LP + Painel 16 países TWFE), <code>18</code> episódios internacionais em 4 rotas materiais (1995–2025), auditoria contábil do balanço Brasil 2026 (LFT, DVR, Reservas ARA, DGT, PGFN, SPU) e <code>300.000</code> trajetórias Monte Carlo (<code>SEED = 202512</code>, <code>US10Y = 4,75%</code>) em 3 lentes descontaminadas (<code>EMP_PURA</code>, <code>HET_PURA</code>, <code>ORT_PURA</code>).
+              </p>
+            </div>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-jump-tab="tab-simulador">Simular 2027–2036 →</button>
+              <button type="button" class="btn btn-sm deep-only" id="btn-csv-e11">Baixar CSV (Simulação v2)</button>
+            </div>
+          </div>
+
+          <!-- PLAYER RESPONSIVO DUAL (DESKTOP 16:9 + MOBILE 9:16) -->
+          <section class="e11-video-card" id="e11-video-card" aria-labelledby="e11-video-title">
+            <div class="e11-video-head">
+              <div>
+                <span class="e11-video-kicker">Resumo em Vídeo · 2m25s · Legendas em Português</span>
+                <h3 id="e11-video-title">Entenda o Estudo 11 em 2 minutos e meio</h3>
+                <p class="e11-video-sub">Escolha o formato ideal para sua tela — alternamos automaticamente entre Desktop (16:9) e Mobile (9:16).</p>
+              </div>
+              <div class="e11-video-controls">
+                <span class="badge badge-teal" id="e11-vid-mode-badge">Auto: Desktop 16:9</span>
+                <div class="pill-group" role="group" aria-label="Formato do vídeo">
+                  <button type="button" class="pill-btn active" id="btn-e11-vid-desktop" aria-pressed="true">🖥️ Versão Desktop (16:9)</button>
+                  <button type="button" class="pill-btn" id="btn-e11-vid-mobile" aria-pressed="false">📱 Versão Mobile (9:16)</button>
+                </div>
+                <a class="btn btn-sm" href="midia/video_estudo11_divida_mobile_9x16.mp4" download>Baixar 9:16 (WhatsApp) ↓</a>
+              </div>
+            </div>
+
+            <div class="e11-video-stage">
+              <div class="e11-video-wrap e11-video-wrap-desktop" id="e11-video-wrap-desktop">
+                <video id="e11-video-desktop" controls preload="none" playsinline poster="midia/poster_estudo11_desktop.jpg" aria-label="Vídeo explicativo Estudo 11 Saídas da Dívida versão Desktop 16 por 9">
+                  <source src="midia/video_estudo11_divida_desktop_16x9.mp4" type="video/mp4" />
+                  <track kind="subtitles" src="midia/legendas_estudo11_divida.vtt" srclang="pt" label="Português" default />
+                </video>
+              </div>
+
+              <div class="e11-video-wrap e11-video-wrap-mobile is-hidden" id="e11-video-wrap-mobile">
+                <div class="e11-phone-bezel">
+                  <div class="e11-phone-notch" aria-hidden="true"></div>
+                  <video id="e11-video-mobile" controls preload="none" playsinline poster="midia/poster_estudo11_mobile.jpg" aria-label="Vídeo explicativo Estudo 11 Saídas da Dívida versão Mobile 9 por 16">
+                    <source src="midia/video_estudo11_divida_mobile_9x16.mp4" type="video/mp4" />
+                    <track kind="subtitles" src="midia/legendas_estudo11_divida.vtt" srclang="pt" label="Português" default />
+                  </video>
+                </div>
+              </div>
+            </div>
+
+            <details class="sim-disclosure e11-chapters-box" id="e11-chapters-details">
+              <summary>
+                <span>Capítulos do Vídeo &amp; Resumo Acessível (7 trechos clicáveis · 2m25s)</span>
+                <span class="sim-disclosure-hint">Pular para um tema ▾</span>
+              </summary>
+              <div class="sim-disclosure-body">
+                <p class="e11-chapters-intro">Clique em qualquer capítulo abaixo para saltar o vídeo exatamente para aquele ponto — ou leia o resumo falado.</p>
+                <div class="e11-chapters-list" id="e11-chapters-list"></div>
+              </div>
+            </details>
+          </section>
+
+          <!-- BLOCO 1: 3 FATOS PROVADOS PELOS DADOS REAIS (ANTES DE QUALQUER TEORIA) -->
+          <section class="e11-section" aria-labelledby="e11-fatos-title">
+            <div class="e11-section-head">
+              <div>
+                <span class="e11-step-pill">Passo 1 · Antes de qualquer teoria</span>
+                <h3 id="e11-fatos-title" class="section-title" style="margin:.25rem 0 0">3 Fatos Provados pelos Dados Reais</h3>
+                <p class="section-lead" style="margin:.2rem 0 0">O que os números oficiais do Brasil e de 24 países mostram antes de escolher qualquer escola econômica.</p>
+              </div>
+            </div>
+
+            <div class="e11-facts-grid">
+              <article class="e11-fact-card is-teal">
+                <span class="e11-fact-kicker">Fato 1 · Selic não cai só com superávit</span>
+                <div class="e11-fact-big"><span class="citizen-only">Sem efeito direto</span><span class="deep-only">p = 0,965 (ns)</span></div>
+                <p class="e11-fact-text">
+                  Em 20 anos de dados mensais do Brasil e em 9 emergentes, fazer superávit primário <strong>não derruba automaticamente a taxa básica curta</strong>. O peso esmagador na taxa curta vem do juro americano (<code>US10Y: +2,11 p.p.</code>).
+                </p>
+                <button type="button" class="btn btn-sm e11-fact-btn" data-jump-tab="tab-juros">Ver prova em Fiscal vs. Juros →</button>
+              </article>
+
+              <article class="e11-fact-card is-coral">
+                <span class="e11-fact-kicker">Fato 2 · Onde o risco fiscal cobra caro</span>
+                <div class="e11-fact-big"><span class="citizen-only">+0,23 p.p. · -2,0%</span><span class="deep-only">+0,23 p.p.*** · -2,0%***</span></div>
+                <p class="e11-fact-text">
+                  A dívida <strong>cobra preço real sim</strong>, mas na <strong>curva longa de 10 anos</strong> (<code>+0,23 p.p.</code> por +10 p.p. de dívida), no <strong>EMBI+</strong> e no <strong>câmbio de emergentes</strong> (<code>-2,0%</code> por +10 p.p.) — além das LFTs que repassam <code>3,8×</code> mais juros que a OCDE.
+                </p>
+                <button type="button" class="btn btn-sm e11-fact-btn" data-jump-tab="tab-bc">Ver LFTs e BCB em Banco Central →</button>
+              </article>
+
+              <article class="e11-fact-card is-emerald">
+                <span class="e11-fact-kicker">Fato 3 · Como emergentes derrubaram a dívida</span>
+                <div class="e11-fact-big">-26,2 p.p.</div>
+                <p class="e11-fact-text">
+                  Emergentes da Rota B (Índia, Indonésia, Polônia, Turquia) cortaram <code>-26,2 p.p.</code> crescendo <strong>5,4%/ano</strong> com investimento alto (<code>24,1%</code>) e juro real de <strong>+0,72%</strong>. O Brasil (2002–13) fez o triplo de superávit, mas caiu menos por pagar juro real de <strong>+5,25%</strong>.
+                </p>
+                <button type="button" class="btn btn-sm e11-fact-btn" data-jump-tab="tab-mundo">Comparar em Brasil vs. Mundo →</button>
+              </article>
+            </div>
+          </section>
+
+          <!-- BLOCO 2: EXPLORADOR INTERATIVO DAS 9 HIPÓTESES (A1–A9) -->
+          <section class="e11-section" aria-labelledby="e11-hyp-title">
+            <div class="e11-section-head">
+              <div>
+                <span class="e11-step-pill">Passo 2 · Raio-X das 9 Propostas</span>
+                <h3 id="e11-hyp-title" class="section-title" style="margin:.25rem 0 0">Explorador das 9 Hipóteses para Conter a Dívida/PIB</h3>
+                <p class="section-lead" style="margin:.2rem 0 0">Filtre por categoria e veja, em português claro, o que cada proposta faz, quanto entrega <em>sem mágica de Selic</em> e qual é a trava real.</p>
+              </div>
+              <div class="pill-group" id="e11-hyp-filters" role="group" aria-label="Filtrar hipóteses">
+                <button type="button" class="pill-btn active" data-cat="todas">Todas (9)</button>
+                <button type="button" class="pill-btn" data-cat="estrutural">Estruturais &amp; Produtivas (4)</button>
+                <button type="button" class="pill-btn" data-cat="fiscal">Fiscais &amp; Ativos (4)</button>
+                <button type="button" class="pill-btn" data-cat="atalho">Atalhos que Falham (3)</button>
+              </div>
+            </div>
+
+            <div class="e11-hyp-grid" id="e11-hyp-grid"></div>
+          </section>
+
+          <!-- BLOCO 3: GRÁFICO SVG 1 — FOREST PLOT DO RISCO FISCAL (114 REGRESSÕES) -->
+          <section class="e11-section" aria-labelledby="e11-e1-title">
+            <div class="chart-card">
+              <div class="chart-head">
+                <div>
+                  <span class="e11-step-pill">Passo 3 · Evidência Econométrica Direta (Bloco E1)</span>
+                  <h3 id="e11-e1-title" class="chart-title" style="font-size:1.08rem;margin-top:.3rem">Onde o "Risco Fiscal" Aparece vs. NÃO Aparece nos Dados Reais (114 regressões)</h3>
+                  <p class="chart-sub">Efeito estimado com intervalo de confiança de 95% (choques de +10 p.p. de dívida ou +1 p.p. de primário / US10Y). Passe o mouse sobre qualquer ponto para ver <code>&beta;</code>, <code>p-valor</code> e amostra.</p>
+                </div>
+              </div>
+              <div class="chart-takeaway">
+                <strong>Em uma frase:</strong> O fiscal <strong>não</strong> mexe na taxa curta (Selic em cinza, <code>ns</code>), onde manda o juro americano (<code>+2,11***</code>); mas <strong>cobra preço real</strong> no título longo de 10 anos (<code>+0,23***</code>), no EMBI+ e no câmbio de países emergentes (<code>-2,00%***</code>).
+              </div>
+              <div class="chart-legend" id="legend-e11-risco-fiscal"></div>
+              <div class="chart-box" id="chart-e11-risco-fiscal"></div>
+              <div class="chart-source">Fonte: Estudo 11 v2 Bloco E1 (<code>v2_blocoE1_econometria_risco_fiscal_real.csv</code> · Brasil mensal OLS-HAC 12m, 2003–2026 + Painel Internacional 16 países TWFE com erros clusterizados por país). Nota: no WDI, queda do REER = depreciação real da moeda.</div>
+            </div>
+          </section>
+
+          <!-- BLOCO 4: GRÁFICO SVG 2 — PLACAR DOS PACOTES EM 2036 + SELETOR DE LENTE -->
+          <section class="e11-section" aria-labelledby="e11-e3-title">
+            <div class="chart-card">
+              <div class="chart-head">
+                <div>
+                  <span class="e11-step-pill">Passo 4 · Simulação Descontaminada 2027–2036 (10.000 MC · Fed Alto 4,75%)</span>
+                  <h3 id="e11-e3-title" class="chart-title" style="font-size:1.08rem;margin-top:.3rem">Placar 2036: Inércia × Ortodoxo × Heterodoxo Estrutural × Convergente</h3>
+                  <p class="chart-sub">Alterne a lente teórica abaixo e compare <strong>Dívida (DBGG e DLSP 2036)</strong> junto com <strong>Lado Real (PIB e Renda dos 40% Mais Pobres)</strong>.</p>
+                </div>
+                <div class="e11-lens-bar" id="e11-lens-bar" role="group" aria-label="Escolher lente teórica da simulação v2">
+                  <button type="button" class="pill-btn active" data-lens="EMP_PURA">Dados Reais (Padrão)</button>
+                  <button type="button" class="pill-btn" data-lens="HET_PURA">Heterodoxa Pura</button>
+                  <button type="button" class="pill-btn" data-lens="ORT_PURA">Ortodoxa Pura</button>
+                </div>
+              </div>
+
+              <div class="chart-takeaway" id="e11-lens-summary"></div>
+              <div class="chart-legend" id="legend-e11-pacotes"></div>
+              <div class="chart-box" id="chart-e11-pacotes"></div>
+
+              <div class="e11-pacotes-cta">
+                <span class="chart-source" style="margin:0">Fonte: Estudo 11 v2 Bloco E3 (<code>v2_blocoE3_simulacao_sem_vies_v1_vs_v2.csv</code> · 10.000 sorteios MC por cenário sob <code>US10Y = 4,75%</code>; erro contábil máx. <code>1,14e-13</code>).</span>
+                <button type="button" class="btn btn-primary btn-sm" data-jump-tab="tab-simulador">Testar cenários no Simulador 2027–2036 →</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- BLOCO 5: MAPA DE CONEXÕES COM OS ESTUDOS DO PORTAL -->
+          <section class="e11-section" aria-labelledby="e11-conn-title">
+            <div class="e11-section-head">
+              <div>
+                <span class="e11-step-pill">Passo 5 · Continue Explorando no Portal</span>
+                <h3 id="e11-conn-title" class="section-title" style="margin:.25rem 0 0">Navegue pelos Estudos Conectados</h3>
+                <p class="section-lead" style="margin:.2rem 0 0">Cada peça do quebra-cabeça da dívida pública se aprofunda em um estudo auditado do BrasilConhece.</p>
+              </div>
+            </div>
+
+            <div class="e11-conn-grid">
+              <button type="button" class="e11-conn-card" data-jump-tab="tab-juros">
+                <span class="badge badge-coral">Estudo 05</span>
+                <h4>Fiscal vs. Juros</h4>
+                <p>Por que superávit sozinho não derruba a Selic e de onde vem o <strong>Resíduo Brasil</strong> (+4,05 p.p.).</p>
+                <span class="e11-conn-cta">Abrir estudo →</span>
+              </button>
+
+              <button type="button" class="e11-conn-card" data-jump-tab="tab-bc">
+                <span class="badge badge-indigo">Estudo 07</span>
+                <h4>Banco Central</h4>
+                <p>Compromissadas, LFTs, DVR, Reservas Internacionais e os 4 modelos de política monetária até 2036.</p>
+                <span class="e11-conn-cta">Abrir estudo →</span>
+              </button>
+
+              <button type="button" class="e11-conn-card" data-jump-tab="tab-simulador">
+                <span class="badge badge-teal">Estudos 08 &amp; 10</span>
+                <h4>Projeções 2027–2036</h4>
+                <p>Monte seu próprio plano econômico e teste contra a <strong>Âncora Empírica</strong> de 27 anos de dados.</p>
+                <span class="e11-conn-cta">Abrir simulador →</span>
+              </button>
+
+              <button type="button" class="e11-conn-card" data-jump-tab="tab-estudo06">
+                <span class="badge badge-emerald">Estudos 06 &amp; 09</span>
+                <h4>Produtividade &amp; SM</h4>
+                <p>Como fazer o PIB (<code>g</code>) crescer com obras (FGV), eficiência (PTF), Godley e Salário Mínimo.</p>
+                <span class="e11-conn-cta">Abrir estudo →</span>
+              </button>
+
+              <button type="button" class="e11-conn-card" data-jump-tab="tab-mundo">
+                <span class="badge badge-amber">Estudo 03</span>
+                <h4>Brasil vs. Mundo</h4>
+                <p>Como outros países reduziram dívida e o que aconteceu 10 anos depois de 14 grandes ajustes fiscais.</p>
+                <span class="e11-conn-cta">Abrir estudo →</span>
+              </button>
+
+              <button type="button" class="e11-conn-card" data-jump-tab="tab-tetos">
+                <span class="badge badge-muted">Estudo 04</span>
+                <h4>Década dos Tetos</h4>
+                <p>O balanço real de EC 95, PEC da Transição, Arcabouço (LC 200) e os gatilhos da EC 143/2026.</p>
+                <span class="e11-conn-cta">Abrir estudo →</span>
+              </button>
+            </div>
+          </section>
+
+          <div class="deep-cta-banner citizen-only">
+            <p>Quer abrir automaticamente a <strong>Auditoria de Viés v1 vs. v2 (47,7% vs. 52,3%)</strong>, a tabela completa do <strong>Balanço Brasil 2026</strong> e as <strong>4 Rotas Históricas</strong>?</p>
+            <button type="button" class="btn btn-primary btn-sm btn-open-tech">Ativar Modo Técnico →</button>
+          </div>
+
+          <!-- BLOCO 6: CAMADA APROFUNDADA / MODO TÉCNICO (ABERTO AUTOMATICAMENTE NO MODO TÉCNICO) -->
+          <details class="sim-disclosure e11-tech-audit" id="e11-tech-audit">
+            <summary>
+              <span>Auditoria Técnica Completa: Viés v1 vs. v2 (A3), Balanço Brasil 2026 &amp; 4 Rotas Históricas</span>
+              <span class="sim-disclosure-hint">Expandir tabelas auditadas ▾</span>
+            </summary>
+            <div class="sim-disclosure-body">
+              <!-- Auditoria v1 vs v2 de A3 -->
+              <div id="e11-v1v2-audit-box"></div>
+
+              <!-- Tabela 1: Auditoria do Balanço Brasil 2026 -->
+              <div class="table-toolbar" style="margin-top:1.15rem">
+                <div>
+                  <h4 style="margin:0;font-size:.94rem">Auditoria do Balanço Brasil 2026 (LFT, Inflação Surpresa, DVR, Reservas ARA, DGT, PGFN, SPU)</h4>
+                  <p class="section-lead" style="margin:.15rem 0 0;font-size:.78rem">Fonte: <code>bloco2_auditoria_balanco_brasil_2026.csv</code> — separa impacto contábil na DBGG de impacto real na DLSP e na conta de juros.</p>
+                </div>
+                <div style="display:flex;gap:.45rem;flex-wrap:wrap">
+                  <button type="button" class="btn btn-sm" id="btn-csv-e11-e1">CSV Econometria E1</button>
+                  <button type="button" class="btn btn-primary btn-sm" id="btn-csv-e11-e3">CSV Simulação v2 (30 linhas)</button>
+                </div>
+              </div>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Item Auditado</th>
+                      <th>Natureza</th>
+                      <th class="num">Base (% PIB)</th>
+                      <th class="num">Fluxo Real (a.a.)</th>
+                      <th class="num">&Delta; DBGG</th>
+                      <th class="num">&Delta; DLSP</th>
+                      <th>Veredito da Auditoria</th>
+                    </tr>
+                  </thead>
+                  <tbody id="e11-table-balanco"></tbody>
+                </table>
+              </div>
+
+              <!-- Tabela 2: 4 Rotas Históricas Materiais -->
+              <div class="table-toolbar" style="margin-top:1.2rem">
+                <div>
+                  <h4 style="margin:0;font-size:.94rem">4 Rotas Históricas Materiais de Redução da Dívida/PIB (18 Episódios, 1995–2025)</h4>
+                  <p class="section-lead" style="margin:.15rem 0 0;font-size:.78rem">Fonte: <code>v2_blocoE2_rotas_materiais_historicas.csv</code> — médias sobre observações válidas (sem imputação).</p>
+                </div>
+              </div>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Rota Material (Países)</th>
+                      <th class="num">Dur. (a)</th>
+                      <th class="num">&Delta; Dívida</th>
+                      <th class="num">PIB Real</th>
+                      <th class="num">Primário</th>
+                      <th class="num">Juro Real Impl.</th>
+                      <th class="num">FBKF</th>
+                      <th class="num">Indústria</th>
+                      <th class="num">Export. % PIB</th>
+                    </tr>
+                  </thead>
+                  <tbody id="e11-table-rotas"></tbody>
+                </table>
+              </div>
+            </div>
+          </details>
+        </section>
+
+        <!-- ================================================================
              ABA 4 — PRODUTIVIDADE, POUPANÇA & SALÁRIO MÍNIMO (ESTUDO 06 — NOVO!)
              ================================================================ -->
         <section id="tab-estudo06" class="tab-panel" role="tabpanel">
@@ -2083,6 +2395,7 @@
                 <button type="button" class="btn btn-sm" id="btn-dl-e07">CSV Banco Central (Estudo 07)</button>
                 <button type="button" class="btn btn-sm" id="btn-dl-e08">CSV Equipe Lula IV (Estudo 08)</button>
                 <button type="button" class="btn btn-sm" id="btn-dl-e09">CSV Godley, BCB &amp; FGV (Estudo 09)</button>
+                <button type="button" class="btn btn-sm" id="btn-dl-e11">CSV Saídas da Dívida (Estudo 11)</button>
                 <button type="button" class="btn btn-sm" id="btn-dl-episodios">CSV 14 Austeridades</button>
                 <button type="button" class="btn btn-sm" id="btn-dl-tetos">CSV Contrafactuais 2016–2026</button>
               </div>

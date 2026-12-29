@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:08,640
+A dívida bruta do Brasil chegou a oitenta e três vírgula sete por cento do PIB, e só a conta de juros consome quase nove por cento do PIB por ano.
+
+2
+00:00:08,640 --> 00:00:17,280
+Mas com os juros dos Estados Unidos altos em quatro vírgula setenta e cinco por cento, dá para conter essa dívida sem cortar a Selic na canetada?
+
+3
+00:00:17,730 --> 00:00:22,894
+Antes de qualquer teoria, olhamos os dados reais do Brasil e de dezesseis países.
+
+4
+00:00:22,894 --> 00:00:26,638
+Primeiro fato: gerar superávit não derruba a Selic sozinho.
+
+5
+00:00:26,638 --> 00:00:29,607
+o efeito na taxa curta é estatisticamente zero.
+
+6
+00:00:29,607 --> 00:00:39,160
+Segundo fato: o risco fiscal aparece sim, mas na curva longa de dez anos e no dólar, porque nossa moeda é periférica e a conta de capitais é aberta.
+
+7
+00:00:39,610 --> 00:00:42,448
+E dois atalhos muito falados falham no Brasil.
+
+8
+00:00:42,448 --> 00:00:49,449
+Trocar compromissadas do Banco Central por DVR reduz a dívida bruta no papel, mas economiza zero reais de juros.
+
+9
+00:00:49,449 --> 00:00:58,910
+E tentar derreter a dívida com inflação explode tudo: quase setenta e oito por cento da nossa dívida reajusta automaticamente pela Selic ou pelo IPCA.
+
+10
+00:00:59,360 --> 00:01:11,081
+Na história de vinte e quatro países, emergentes como Índia, Indonésia e Polônia derrubaram a dívida em vinte e seis pontos crescendo mais de cinco por cento ao ano com investimento alto e juro real baixo.
+
+11
+00:01:11,081 --> 00:01:18,780
+O Brasil de dois mil e dois a dois mil e treze fez o triplo de superávit, mas caiu menos porque carregou o maior juro real da amostra.
+
+12
+00:01:19,230 --> 00:01:26,852
+Tirando o viés de que superávit baixa a Selic por mágica, nenhuma medida isolada estabiliza a dívida sozinha com o Fed alto.
+
+13
+00:01:26,852 --> 00:01:45,010
+O que funciona é combinar cinco frentes reais: quebrar o Resíduo Brasil, reformar a arquitetura monetária com crédito produtivo para gargalos, crescer com Reforma Tributária e obras, cortar renúncias do topo com justiça tributária, e sair gradualmente das LFTs com escudo externo para o dólar.
+
+14
+00:01:45,460 --> 00:01:54,191
+No placar de dois mil e trinta e seis nos dados reais sem mágica: o pacote só ortodoxo leva a dívida bruta a noventa e sete por cento, crescendo pouco.
+
+15
+00:01:54,191 --> 00:02:02,748
+O pacote heterodoxo estrutural entrega a mesma dívida, mas com três vezes mais PIB e quatro vezes mais renda para os quarenta por cento mais pobres.
+
+16
+00:02:02,748 --> 00:02:12,410
+Já o pacto convergente é o único que estabiliza a dívida perto de oitenta e quatro por cento com PIB quinze por cento maior e renda da base subindo dezoito por cento.
+
+17
+00:02:12,860 --> 00:02:18,845
+A saída não é um dogma único, mas um combo produtivo e financeiro feito sob medida para o Brasil.
+
+18
+00:02:18,845 --> 00:02:25,080
+Explore agora cada uma das nove hipóteses aqui embaixo e navegue pelos estudos conectados no portal.

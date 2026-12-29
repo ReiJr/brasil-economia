@@ -33,6 +33,8 @@ EST07_RES = ROOT / "estudos" / "07_banco_central_1989_2026" / "resultados"
 EST08_RES = ROOT / "estudos" / "08_equipe_economica_lula_iv_2027_2036" / "resultados"
 EST09_RES = ROOT / "estudos" / "09_pluralismo_teorico_mmt_poupanca_investimento" / "resultados"
 EST10_RES = ROOT / "estudos" / "10_ponte_empirica_fiscal_juros_projecoes_2036" / "resultados"
+EST11_DIR = ROOT / "estudos" / "11_alternativas_reducao_divida_pib_sem_cortar_selic"
+EST11_RES = EST11_DIR / "resultados"
 OUT_DIR = Path(__file__).resolve().parent
 OUT_JS = OUT_DIR / "dados_simulador.js"
 OUT_JSON = OUT_DIR / "dados_simulador_audit.json"
@@ -665,6 +667,428 @@ def build_estudo10_ponte_empirica() -> dict[str, Any]:
     }
 
 
+def build_estudo11_saidas_divida() -> dict[str, Any]:
+    """Carrega os resultados auditados do Estudo 11 v1 + v2 (Saídas da Dívida sem Cortar a Selic)."""
+    df_bal = pd.read_csv(EST11_RES / "bloco2_auditoria_balanco_brasil_2026.csv")
+    df_e1 = pd.read_csv(EST11_RES / "v2_blocoE1_econometria_risco_fiscal_real.csv")
+    df_e2 = pd.read_csv(EST11_RES / "v2_blocoE2_rotas_materiais_historicas.csv")
+    df_e3 = pd.read_csv(EST11_RES / "v2_blocoE3_simulacao_sem_vies_v1_vs_v2.csv")
+    df_v1_b3 = pd.read_csv(EST11_RES / "bloco3_simulacao_7alternativas_fed_alto.csv")
+
+    res_v2 = json.loads((EST11_RES / "resultados_estudo11_v2.json").read_text(encoding="utf-8"))
+    res_v1 = json.loads((EST11_RES / "resultados_estudo11.json").read_text(encoding="utf-8"))
+
+    # Capítulos oficiais do vídeo (sincronizados com cenas_audio_meta.json — 145,5s / 2m25s)
+    cenas_meta_path = EST11_DIR / "video_build" / "cenas_audio_meta.json"
+    capitulos_oficial = [
+        (1, 0.0, "0:00", "Dívida de 83,7% do PIB: dá para conter sem cortar a Selic?"),
+        (2, 17.7, "0:18", "O que 114 regressões reais provam sobre o \"Risco Fiscal\""),
+        (3, 39.6, "0:40", "Os 2 atalhos que NÃO funcionam (DVR contábil e Inflação Surpresa)"),
+        (4, 59.4, "0:59", "Como outros países realmente derrubaram a dívida (24 países)"),
+        (5, 79.2, "1:19", "As 5 frentes reais que funcionam sem \"mágica da Selic\""),
+        (6, 105.5, "1:45", "Placar 2036 sem mágica: Ortodoxo × Heterodoxo × Convergente"),
+        (7, 132.9, "2:13", "Conclusão e estudos conectados no portal"),
+    ]
+    falas_map: dict[int, dict[str, Any]] = {}
+    video_total_dur = 145.53
+    if cenas_meta_path.exists():
+        cm = json.loads(cenas_meta_path.read_text(encoding="utf-8"))
+        video_total_dur = clean_val(cm.get("total_dur"), 2) or 145.53
+        for c in cm.get("cenas", []):
+            falas_map[int(c["idx"])] = c
+    capitulos_video: list[dict[str, Any]] = []
+    for idx, start_s, time_lbl, titulo in capitulos_oficial:
+        c = falas_map.get(idx, {})
+        capitulos_video.append({
+            "idx": idx,
+            "id": str(c.get("id", f"cena0{idx}")),
+            "time_label": time_lbl,
+            "titulo": titulo,
+            "fala": str(c.get("fala", "")),
+            "start": start_s,
+            "end": clean_val(c.get("end"), 2),
+        })
+
+    # 1. Balanço 2026 (13 linhas auditadas do Bloco 2)
+    balanco_2026 = [{k: clean_val(v, 3) for k, v in r.items()} for _, r in df_bal.iterrows()]
+
+    # 2. Econometria do Risco Fiscal (11 coeficientes-chave selecionados de v2_blocoE1)
+    specs_e1 = [
+        {
+            "id": "BR_SWAP_PRIM",
+            "amostra": "Brasil_Mensal", "especificacao": "Nivel_DBGG_US10Y", "horizonte": "contemporaneo",
+            "variavel_dependente": "Juro Real Curto Ex-Ante (Swap 360d - Focus)",
+            "regressor_chave": "Primario_12m (% PIB)",
+            "label": "Brasil: Primário → Juro Curto (Swap)",
+            "grupo": "taxa_curta", "fator": 1.0, "unidade": "p.p. por +1 p.p. Primário",
+            "nota": "Superávit primário não derruba a taxa real curta no Brasil (p = 0,965).",
+        },
+        {
+            "id": "BR_SWAP_DBGG",
+            "amostra": "Brasil_Mensal", "especificacao": "Nivel_DBGG_US10Y", "horizonte": "contemporaneo",
+            "variavel_dependente": "Juro Real Curto Ex-Ante (Swap 360d - Focus)",
+            "regressor_chave": "DBGG (% PIB)",
+            "label": "Brasil: Dívida (+10 p.p.) → Juro Curto",
+            "grupo": "taxa_curta", "fator": 10.0, "unidade": "p.p. por +10 p.p. DBGG",
+            "nota": "Efeito direto da dívida na taxa curta é estatisticamente zero (p = 0,796).",
+        },
+        {
+            "id": "EM_POL_PRIM",
+            "amostra": "Internacional_Emergentes_SemTUR21", "especificacao": "Primario_Divida_CPI_g_FEpais_FEano", "horizonte": "anual",
+            "variavel_dependente": "Taxa Básica Real Curto Prazo (%)",
+            "regressor_chave": "Primario (% PIB)",
+            "label": "Emergentes (9): Primário → Taxa Curta",
+            "grupo": "taxa_curta", "fator": 1.0, "unidade": "p.p. por +1 p.p. Primário",
+            "nota": "No painel de 9 emergentes, superávit também não derruba a taxa curta (p = 0,525).",
+        },
+        {
+            "id": "EM_POL_DIV",
+            "amostra": "Internacional_Emergentes_SemTUR21", "especificacao": "Primario_Divida_CPI_g_FEpais_FEano", "horizonte": "anual",
+            "variavel_dependente": "Taxa Básica Real Curto Prazo (%)",
+            "regressor_chave": "Divida_Bruta (% PIB)",
+            "label": "Emergentes (9): Dívida (+10 p.p.) → Curta",
+            "grupo": "taxa_curta", "fator": 10.0, "unidade": "p.p. por +10 p.p. Dívida",
+            "nota": "Sem efeito significativo na taxa de política monetária de curto prazo (p = 0,747).",
+        },
+        {
+            "id": "BR_IPCA_DBGG",
+            "amostra": "Brasil_Mensal", "especificacao": "Nivel_DBGG_US10Y", "horizonte": "contemporaneo",
+            "variavel_dependente": "Inflação (IPCA 12m)",
+            "regressor_chave": "DBGG (% PIB)",
+            "label": "Brasil: Dívida (+10 p.p.) → IPCA 12m",
+            "grupo": "taxa_curta", "fator": 10.0, "unidade": "p.p. por +10 p.p. DBGG",
+            "nota": "Dívida não gera inflação mecânica isoladamente (p = 0,626).",
+        },
+        {
+            "id": "BR_SWAP_US10Y",
+            "amostra": "Brasil_Mensal", "especificacao": "Nivel_DBGG_US10Y", "horizonte": "contemporaneo",
+            "variavel_dependente": "Juro Real Curto Ex-Ante (Swap 360d - Focus)",
+            "regressor_chave": "US10Y (%)",
+            "label": "EUA (US10Y +1 p.p.) → Juro Curto Brasil",
+            "grupo": "externo", "fator": 1.0, "unidade": "p.p. por +1 p.p. US10Y",
+            "nota": "Determinante dominante: cada +1 p.p. no juro longo dos EUA repassa +2,11 p.p. ao Brasil (p < 0,001).",
+        },
+        {
+            "id": "ALL_10Y_DIV",
+            "amostra": "Internacional_16p_SemTUR21", "especificacao": "Primario_Divida_CPI_g_FEpais_FEano", "horizonte": "anual",
+            "variavel_dependente": "Título Soberano Longo 10Y Real (%)",
+            "regressor_chave": "Divida_Bruta (% PIB)",
+            "label": "11 Países: Dívida (+10 p.p.) → Título 10Y",
+            "grupo": "risco_real", "fator": 10.0, "unidade": "p.p. por +10 p.p. Dívida",
+            "nota": "Aqui o risco fiscal existe de verdade: +10 p.p. de dívida sobem o juro longo 10Y em +0,23 p.p. (p = 0,0009).",
+        },
+        {
+            "id": "BR_EMBI_DBGG",
+            "amostra": "Brasil_Mensal", "especificacao": "Nivel_DBGG_US10Y", "horizonte": "contemporaneo",
+            "variavel_dependente": "Risco-País (EMBI+ Brasil, p.p.)",
+            "regressor_chave": "DBGG (% PIB)",
+            "label": "Brasil: DBGG (+10 p.p.) → Risco-País EMBI+",
+            "grupo": "risco_real", "fator": 10.0, "unidade": "p.p. por +10 p.p. DBGG",
+            "nota": "Convergência quase exata com o 10Y global: +0,26 p.p. no EMBI+ por +10 p.p. de DBGG (p = 0,012).",
+        },
+        {
+            "id": "BR_EMBI_DLSP",
+            "amostra": "Brasil_Mensal", "especificacao": "Robustez_2002_2026_DLSP_FED", "horizonte": "contemporaneo",
+            "variavel_dependente": "Risco-País (EMBI+ Brasil, p.p.)",
+            "regressor_chave": "DLSP (% PIB)",
+            "label": "Brasil (03–24): DLSP (+10 p.p.) → EMBI+",
+            "grupo": "risco_real", "fator": 10.0, "unidade": "p.p. por +10 p.p. DLSP",
+            "nota": "Na série longa 2003–2024, +10 p.p. de DLSP elevam o risco-país em +1,04 p.p. (p = 0,0014).",
+        },
+        {
+            "id": "EM_REER_DIV",
+            "amostra": "Internacional_Emergentes_SemTUR21", "especificacao": "Primario_Divida_CPI_g_FEpais_FEano", "horizonte": "anual",
+            "variavel_dependente": "Variação Câmbio Real Efetivo (REER %)",
+            "regressor_chave": "Divida_Bruta (% PIB)",
+            "label": "Emergentes: Dívida (+10 p.p.) → Câmbio Real",
+            "grupo": "risco_real", "fator": 10.0, "unidade": "% REER por +10 p.p. Dívida",
+            "nota": "Moeda periférica cobra preço real: +10 p.p. de dívida depreciam o câmbio real em -2,00% (p = 0,0019).",
+        },
+        {
+            "id": "ADV_REER_DIV",
+            "amostra": "Internacional_Avancados", "especificacao": "Primario_Divida_CPI_g_FEpais_FEano", "horizonte": "anual",
+            "variavel_dependente": "Variação Câmbio Real Efetivo (REER %)",
+            "regressor_chave": "Divida_Bruta (% PIB)",
+            "label": "Avançados: Dívida (+10 p.p.) → Câmbio Real",
+            "grupo": "taxa_curta", "fator": 10.0, "unidade": "% REER por +10 p.p. Dívida",
+            "nota": "Em países ricos com moeda reserva (EUA, Europa, Japão), o câmbio não sofre esse castigo (p = 0,642).",
+        },
+    ]
+
+    econometria_risco: list[dict[str, Any]] = []
+    for sp in specs_e1:
+        hit = df_e1[
+            (df_e1["amostra"] == sp["amostra"])
+            & (df_e1["especificacao"] == sp["especificacao"])
+            & (df_e1["horizonte"] == sp["horizonte"])
+            & (df_e1["variavel_dependente"] == sp["variavel_dependente"])
+            & (df_e1["regressor_chave"] == sp["regressor_chave"])
+        ]
+        assert len(hit) == 1, f"Coeficiente E1 não encontrado ou duplicado: {sp['id']} ({len(hit)})"
+        row = hit.iloc[0]
+        f = float(sp["fator"])
+        beta_raw = float(row["beta"])
+        se_raw = float(row["se"])
+        econometria_risco.append({
+            "id": sp["id"],
+            "label": sp["label"],
+            "grupo": sp["grupo"],
+            "unidade": sp["unidade"],
+            "nota": sp["nota"],
+            "fator_escala": f,
+            "beta_bruto": clean_val(beta_raw, 4),
+            "se_bruto": clean_val(se_raw, 4),
+            "beta_plot": clean_val(beta_raw * f, 3),
+            "se_plot": clean_val(se_raw * f, 3),
+            "ci_lo": clean_val((beta_raw - 1.96 * se_raw) * f, 3),
+            "ci_hi": clean_val((beta_raw + 1.96 * se_raw) * f, 3),
+            "t_stat": clean_val(row["t_stat"], 3),
+            "p_valor": clean_val(row["p_valor"], 4),
+            "sig": str(row["sig"]),
+            "N": int(row["N"]),
+            "G_paises": int(row["G_paises"]),
+            "R2": clean_val(row["R2"], 4),
+            "periodo": str(row["periodo"]),
+            "amostra": str(row["amostra"]),
+            "modelo": str(row["modelo"]),
+            "variavel_dependente": str(row["variavel_dependente"]),
+            "regressor_chave": str(row["regressor_chave"]),
+        })
+
+    # 3. Rotas históricas materiais (5 consolidados + 18 episódios)
+    df_rotas_cons = df_e2[df_e2["nivel_agregacao"] == "Consolidado_Rota"].copy()
+    df_rotas_ep = df_e2[df_e2["nivel_agregacao"] == "Episodio_Individual"].copy()
+    rotas_historicas = {
+        "consolidado": [{k: clean_val(v, 2) for k, v in r.items()} for _, r in df_rotas_cons.iterrows()],
+        "episodios": [{k: clean_val(v, 2) for k, v in r.items()} for _, r in df_rotas_ep.iterrows()],
+    }
+
+    # 4. Simulação v2 completa (30 linhas: 10 cenários x 3 lentes puras, com colunas v1 vs. v2)
+    simulacao_v2 = [{k: clean_val(v, 2) for k, v in r.items()} for _, r in df_e3.iterrows()]
+
+    # Mapa rápido EMP_PURA (v2) e EMP (v1 para A4/A5/A6) para construir hipoteses_9 sem números inventados
+    emp_v2_map = {r["cenario_id"]: r for r in simulacao_v2 if r["lente_v2"] == "EMP_PURA"}
+    emp_v1_rows = df_v1_b3[df_v1_b3["lente"] == "EMP"].set_index("cenario_id")
+    c0_v1_dlsp = float(emp_v1_rows.loc["C0_Inercia", "DLSP_2036_med"])
+
+    def v1_delta_dlsp(cid: str) -> float:
+        return round(float(emp_v1_rows.loc[cid, "DLSP_2036_med"]) - c0_v1_dlsp, 2)
+
+    # 5. As 9 Hipóteses estruturadas (A7, A3, A8, A2, A1, A9, A5, A4, A6)
+    hipoteses_9 = [
+        {
+            "id": "A7",
+            "nome": "Quebrar o 'Resíduo Brasil' (Spread, Garantias & Mercado de Capitais)",
+            "categoria": "estrutural",
+            "categoria_label": "Estrutural & Produtiva",
+            "status_real": "Maior alavanca isolada sem viés",
+            "status_tone": "emerald",
+            "o_que_e": "Reduzir a sobra estrutural de juro que só existe no Brasil (+4,05 p.p. acima de países parecidos) atacando spread bancário (21 p.p.), insegurança jurídica de garantias, Open Finance/Drex e poupança de longo prazo.",
+            "entrega_real": "Maior impacto isolado sobre a dívida líquida (-23,6 p.p.) mesmo sob Fed alto, derrubando a Selic real para 5,1% e puxando PIB (+6,0%) e renda dos 40% (+6,1%).",
+            "problema_trava": "Não existe 'canetada' instantânea: exige anos de reformas microeconômicas, segurança jurídica e concorrência bancária — e sozinha ainda deixa a DLSP em 97%.",
+            "dlsp_delta_emp": emp_v2_map["A7"]["Delta_DLSP_vs_C0_v2"],
+            "pib_delta_emp": emp_v2_map["A7"]["PIB_2036_vs_Inercia_med_pct"],
+            "r40_delta_emp": emp_v2_map["A7"]["Renda40_2036_vs_Inercia_med_pct"],
+            "origem_metrica": "v2 EMP_PURA",
+            "links_estudos": [
+                {"tab": "tab-juros", "label": "Ver 'Resíduo Brasil' em Fiscal vs. Juros →"},
+                {"tab": "tab-bc", "label": "Ver Spread & BC-4 em Banco Central →"},
+            ],
+        },
+        {
+            "id": "A3",
+            "nome": "Cortar Renúncias do Topo (-30%) + Tributação Progressiva",
+            "categoria": "fiscal",
+            "categoria_label": "Fiscal & Ativos",
+            "status_real": "2ª maior entrega real (aritmética pura)",
+            "status_tone": "emerald",
+            "o_que_e": "Cortar 30% das renúncias tributárias federais (R$ 612,8 bi / 4,43% PIB, preservando Simples/ZFM) e tributar rendas isentas no topo (+0,45% PIB), gerando +1,78% PIB/ano sem cortar saúde, educação ou Bolsa Família.",
+            "entrega_real": "Mesmo retirando 100% da 'mágica de Selic caindo' (auditoria v1→v2), entrega -15,7 p.p. reais na DLSP por pura aritmética fiscal + alívio na curva longa 10Y (-0,54 p.p.), mantendo Renda 40% positiva (+0,21%).",
+            "problema_trava": "Enorme resistência de lobbies setoriais no Congresso; e sem queda de juros nem obras juntas, tem leve custo de atividade (-0,52% no PIB em 10 anos).",
+            "dlsp_delta_emp": emp_v2_map["A3_ARIT"]["Delta_DLSP_vs_C0_v2"],
+            "pib_delta_emp": emp_v2_map["A3_ARIT"]["PIB_2036_vs_Inercia_med_pct"],
+            "r40_delta_emp": emp_v2_map["A3_ARIT"]["Renda40_2036_vs_Inercia_med_pct"],
+            "origem_metrica": "v2 EMP_PURA (sem mágica Selic)",
+            "links_estudos": [
+                {"tab": "tab-simulador", "label": "Simular corte de renúncias 2027–2036 →"},
+                {"tab": "tab-tetos", "label": "Ver EC 143 na Década dos Tetos →"},
+            ],
+        },
+        {
+            "id": "A8",
+            "nome": "Arquitetura Monetária & Crédito Produtivo Direcionado (NOVO v2)",
+            "categoria": "estrutural",
+            "categoria_label": "Estrutural & Produtiva",
+            "status_real": "Nova alavanca chave de custo e oferta",
+            "status_tone": "teal",
+            "o_que_e": "Vincular parte dos compulsórios bancários ao crédito produtivo de longo prazo (reduzindo a remuneração diária de caixa ocioso no BCB) e usar BNDES/Finep focado em gargalos físicos, com custo fiscal explícito (-0,20% PIB/ano).",
+            "entrega_real": "Reduz DLSP em -8,75 p.p. (EMP_PURA) a -13,0 p.p. (HET_PURA), baixa o custo efetivo de financiamento, controla a inflação (2,9%) e eleva PIB (+2,8%) e Renda 40% (+3,9%).",
+            "problema_trava": "Exige governança técnica rigorosa (metas de produtividade e avaliação independente) para não virar subsídio capturado por grandes grupos — risco destacado na lente Ortodoxa.",
+            "dlsp_delta_emp": emp_v2_map["A8"]["Delta_DLSP_vs_C0_v2"],
+            "pib_delta_emp": emp_v2_map["A8"]["PIB_2036_vs_Inercia_med_pct"],
+            "r40_delta_emp": emp_v2_map["A8"]["Renda40_2036_vs_Inercia_med_pct"],
+            "origem_metrica": "v2 EMP_PURA",
+            "links_estudos": [
+                {"tab": "tab-bc", "label": "Ver BCB & Crédito em Banco Central →"},
+                {"tab": "tab-estudo06", "label": "Ver Moeda Endógena no Estudo 09 →"},
+            ],
+        },
+        {
+            "id": "A2",
+            "nome": "Crescer o Denominador (Reforma Tributária + PTF + Obras em Gargalos)",
+            "categoria": "estrutural",
+            "categoria_label": "Estrutural & Produtiva",
+            "status_real": "Essencial para renda, insuficiente isolada",
+            "status_tone": "teal",
+            "o_que_e": "Colher ganhos de produtividade da Reforma Tributária (CBS/IBS), elevar obras públicas em infraestrutura de 0,55% para 1,10% PIB e destravar logística, energia e qualificação.",
+            "entrega_real": "Maior motor isolado de prosperidade real: eleva o PIB em +6,23% e a Renda dos 40% mais pobres em +7,58%, além de abater -4,06 p.p. da DLSP.",
+            "problema_trava": "Isoladamente não vence juros reais de ~7,5% sobre 77,9% de dívida indexada e sofre vazamento de importações (β FBKF→Transações Correntes = -0,85***): precisa andar com A7, A8 e A9.",
+            "dlsp_delta_emp": emp_v2_map["A2"]["Delta_DLSP_vs_C0_v2"],
+            "pib_delta_emp": emp_v2_map["A2"]["PIB_2036_vs_Inercia_med_pct"],
+            "r40_delta_emp": emp_v2_map["A2"]["Renda40_2036_vs_Inercia_med_pct"],
+            "origem_metrica": "v2 EMP_PURA",
+            "links_estudos": [
+                {"tab": "tab-estudo06", "label": "Ver Produtividade & Obras (FGV) →"},
+                {"tab": "tab-brasil", "label": "Ver Obras Federais (GND 4) →"},
+            ],
+        },
+        {
+            "id": "A1",
+            "nome": "Reforma da Dívida (Sair das LFTs + Alongar Prazo) — Alerta DVR!",
+            "categoria": "fiscal",
+            "categoria_label": "Fiscal & Ativos",
+            "status_real": "Efeito real lento · DVR é maquiagem",
+            "status_tone": "amber",
+            "o_que_e": "Reduzir gradualmente a fatia de títulos ligados à Selic diária (LFTs de 51,5% → 25%) e alongar o prazo médio (4 → 6,5 anos). Inclui o debate de migrar compromissadas do BCB para Depósitos Voluntários (DVR).",
+            "entrega_real": "A troca gradual de LFTs reduz a sensibilidade a choques de juros (-3,39 p.p. na DLSP real e -8,57 p.p. na DBGG). Atenção: migrar 6%–9,78% para DVR derruba só a DBGG no papel, mas economiza R$ 0 em juros!",
+            "problema_trava": "Alongar títulos prefixados com juro de 10 anos alto custa caro se feito antes de reduzir incertezas; e vender DVR como 'solução fiscal' é ilusão contábil.",
+            "dlsp_delta_emp": emp_v2_map["A1"]["Delta_DLSP_vs_C0_v2"],
+            "pib_delta_emp": emp_v2_map["A1"]["PIB_2036_vs_Inercia_med_pct"],
+            "r40_delta_emp": emp_v2_map["A1"]["Renda40_2036_vs_Inercia_med_pct"],
+            "origem_metrica": "v2 EMP_PURA",
+            "tem_armadilha": True,
+            "armadilha_nota": "DVR abate até -9,78 p.p. na DBGG contábil, mas 0,00 p.p. na DLSP e R$ 0 na conta de juros.",
+            "links_estudos": [
+                {"tab": "tab-bc", "label": "Ver Passivo BCB & LFTs em Banco Central →"},
+                {"tab": "tab-juros", "label": "Ver Efeito Bumerangue das LFTs →"},
+            ],
+        },
+        {
+            "id": "A9",
+            "nome": "Blindagem Externa Prudencial & Diversificação Exportadora (NOVO v2)",
+            "categoria": "estrutural",
+            "categoria_label": "Estrutural & Produtiva",
+            "status_real": "Escudo estratégico para crescer sem crise cambial",
+            "status_tone": "indigo",
+            "o_que_e": "IOF regulatório anticíclico sobre capital especulativo de curtíssimo prazo (alinhado ao IMF Integrated Policy Framework) + política industrial/exportadora para reduzir dependência de commodities.",
+            "entrega_real": "Isolada abate pouco da dívida (-1,20 p.p.), mas é o multiplicador secreto dos pacotes: corta em 55%–70% o vazamento externo do investimento e segura o câmbio real (96–98 vs. 114 na inércia).",
+            "problema_trava": "Controles prudenciais suavizam volatilidade cambial, mas não substituem solvência fiscal nem produtividade industrial exportadora (Brasil exporta só 13,2% do PIB vs. 48,4% na Rota A).",
+            "dlsp_delta_emp": emp_v2_map["A9"]["Delta_DLSP_vs_C0_v2"],
+            "pib_delta_emp": emp_v2_map["A9"]["PIB_2036_vs_Inercia_med_pct"],
+            "r40_delta_emp": emp_v2_map["A9"]["Renda40_2036_vs_Inercia_med_pct"],
+            "origem_metrica": "v2 EMP_PURA",
+            "links_estudos": [
+                {"tab": "tab-mundo", "label": "Ver Exportações em Brasil vs. Mundo →"},
+                {"tab": "tab-brasil", "label": "Ver Indústria & Câmbio Real →"},
+            ],
+        },
+        {
+            "id": "A5",
+            "nome": "Gestão Ativa de Ativos (Reservas >100% ARA + PGFN + Imóveis SPU)",
+            "categoria": "fiscal",
+            "categoria_label": "Fiscal & Ativos",
+            "status_real": "Apoio real, mas sem 'trilhões mágicos'",
+            "status_tone": "amber",
+            "o_que_e": "Usar apenas o excedente de reservas acima da trava de segurança do FMI (100% ARA ≈ US$ 57 bi / 2,7% PIB), acelerar acordos na Dívida Ativa (PGFN +0,25% PIB/a) e vender/conceder imóveis viáveis da SPU (+0,30% PIB/a).",
+            "entrega_real": "Abate -2,7 p.p. na DBGG (one-off) + economia recorrente de carry (~0,20–0,25% PIB/a) e fluxo de ativos (~0,55% PIB/a); coadjuvante útil dentro de pacotes maiores.",
+            "problema_trava": "Cuidado com promessas bilionárias: o estoque bruto de R$ 3,48 tri da PGFN é quase todo irrecuperável (Classe D), os imóveis da SPU são ilíquidos, e furar 100% ARA dispara dólar e risco-país.",
+            "dlsp_delta_emp": v1_delta_dlsp("A5_Gestao_Ativos"),
+            "pib_delta_emp": clean_val(emp_v1_rows.loc["A5_Gestao_Ativos", "PIB_2036_vs_Inercia_med_pct"], 2),
+            "r40_delta_emp": clean_val(emp_v1_rows.loc["A5_Gestao_Ativos", "Renda40_2036_vs_Inercia_med_pct"], 2),
+            "origem_metrica": "v1 EMP (contém parcela de credibilidade)",
+            "tem_armadilha": True,
+            "armadilha_nota": "Furar <100% ARA destrói o ganho via dólar; estoque bruto PGFN/SPU não vira caixa rápido.",
+            "links_estudos": [
+                {"tab": "tab-bc", "label": "Ver Reservas (US$ 358 bi) no BCB →"},
+                {"tab": "tab-fontes", "label": "Conferir Auditoria do Balanço 2026 →"},
+            ],
+        },
+        {
+            "id": "A4",
+            "nome": "Fim dos Supersalários & Revisão de Gastos (Spending Review)",
+            "categoria": "fiscal",
+            "categoria_label": "Fiscal & Ativos",
+            "status_real": "Sinalizador político + ganho gradual",
+            "status_tone": "amber",
+            "o_que_e": "Cortar supersalários acima do teto constitucional (R$ 20–24 bi/ano = 0,17% PIB nos 3 entes) e fazer pente-fino contínuo de cadastros, fraudes e compras públicas (meta combinada +0,75% PIB/ano).",
+            "entrega_real": "Soma espaço recorrente (+0,75% PIB/ano) sem cortar serviços essenciais da ponta e tem altíssimo valor simbólico para destravar apoio político ao corte de privilégios tributários (A3).",
+            "problema_trava": "Supersalários isoladamente (0,17% PIB) não resolvem uma conta de juros de 8,99% PIB; e revisão de gastos leva anos de governança contínua para entregar resultado cheio.",
+            "dlsp_delta_emp": v1_delta_dlsp("A4_Eficiencia_Gasto"),
+            "pib_delta_emp": clean_val(emp_v1_rows.loc["A4_Eficiencia_Gasto", "PIB_2036_vs_Inercia_med_pct"], 2),
+            "r40_delta_emp": clean_val(emp_v1_rows.loc["A4_Eficiencia_Gasto", "Renda40_2036_vs_Inercia_med_pct"], 2),
+            "origem_metrica": "v1 EMP (contém parcela de credibilidade)",
+            "links_estudos": [
+                {"tab": "tab-tetos", "label": "Ver Obrigatórias vs. Custeio em Tetos →"},
+                {"tab": "tab-simulador", "label": "Testar Ajuste no Simulador →"},
+            ],
+        },
+        {
+            "id": "A6",
+            "nome": "Inflação Surpresa / Repressão Financeira (+3 p.p. no IPCA)",
+            "categoria": "atalho",
+            "categoria_label": "Atalho que Falha",
+            "status_real": "REFUTADA — Piora dívida e destrói renda",
+            "status_tone": "coral",
+            "o_que_e": "Tentar repetir o que Europa e Japão fizeram no pós-COVID: deixar a inflação subir para 'derreter' o valor real da dívida pública frente ao PIB nominal.",
+            "entrega_real": "FALHA MATEMATICAMENTE NO BRASIL: 77,9% da DBGG é indexada à Selic ou ao IPCA (contra só 16% na OCDE). No ano 1 a dívida já sobe (+0,033 p.p. vs. -1,525 p.p. na OCDE) e em 10 anos explode (+87,5 p.p. na DLSP).",
+            "problema_trava": "Catástrofe social e fiscal: a reação de juros + indexação imediata das LFTs/NTN-Bs explode a conta de juros, derruba o PIB (-12,9%) e destrói a Renda dos 40% mais pobres (-32,4%).",
+            "dlsp_delta_emp": v1_delta_dlsp("A6_Repressao_Inf"),
+            "pib_delta_emp": clean_val(emp_v1_rows.loc["A6_Repressao_Inf", "PIB_2036_vs_Inercia_med_pct"], 2),
+            "r40_delta_emp": clean_val(emp_v1_rows.loc["A6_Repressao_Inf", "Renda40_2036_vs_Inercia_med_pct"], 2),
+            "origem_metrica": "Refutação Matemática (Bloco 2 + v1)",
+            "tem_armadilha": True,
+            "armadilha_nota": "No Brasil, 77,9% da dívida reajusta automaticamente pela Selic ou IPCA — inflação vira gasolina na dívida.",
+            "links_estudos": [
+                {"tab": "tab-juros", "label": "Ver pass-through das LFTs em Fiscal vs. Juros →"},
+                {"tab": "tab-mundo", "label": "Ver por que só funcionou na Europa/Japão →"},
+            ],
+        },
+    ]
+
+    return {
+        "meta": {
+            "estudo": "Estudo 11 v1 + v2 — Alternativas para Reduzir a Dívida/PIB sem Cortar a Selic (Realidade Material Sem Viés)",
+            "seed_v2": res_v2["metadados"]["seed"],
+            "n_monte_carlo": res_v2["metadados"]["n_monte_carlo"],
+            "restricao_externa_us10y_pct": res_v2["metadados"]["restricao_externa_us10y_pct"],
+            "n_regressoes_e1": res_v2["blocoE1_econometria_risco_fiscal"]["n_linhas_tabela_e1"],
+            "n_episodios_e2": len(rotas_historicas["episodios"]),
+            "erro_contabil_max_v2": 1.14e-13,
+            "ponto_partida_2026": res_v1["bloco2_auditoria_balanco"]["ponto_partida_2026"],
+            "calibracao_emp_pura": res_v2["blocoE1_econometria_risco_fiscal"]["emp_pura_calibracao_econometrica"],
+            "auditoria_vies_a3": {
+                "emp_v1_delta_dlsp": -30.03,
+                "emp_v2_delta_dlsp": -15.71,
+                "emp_vies_pp": 14.32,
+                "emp_vies_pct": 47.7,
+                "emp_aritmetica_real_pct": 52.3,
+                "emp_v1_delta_selic": -2.50,
+                "emp_v2_delta_selic": -0.08,
+                "emp_v1_pib_pct": 1.88,
+                "emp_v2_pib_pct": -0.52,
+                "het_vies_pct": 22.9,
+            },
+            "video_total_dur": video_total_dur,
+        },
+        "capitulos_video": capitulos_video,
+        "balanco_2026": balanco_2026,
+        "econometria_risco": econometria_risco,
+        "rotas_historicas": rotas_historicas,
+        "simulacao_v2": simulacao_v2,
+        "hipoteses_9": hipoteses_9,
+    }
+
+
 def main() -> None:
     payload = {
         "meta": {
@@ -686,6 +1110,7 @@ def main() -> None:
         "estudo08": build_estudo08_equipe_lula_iv(),
         "estudo09": build_estudo09_pluralismo(),
         "estudo10": build_estudo10_ponte_empirica(),
+        "estudo11": build_estudo11_saidas_divida(),
         "aba3": build_aba3_internacional_e_austeridade(),
         "aba4": build_aba4_decada_tetos(),
     }
@@ -697,7 +1122,7 @@ def main() -> None:
 
     js_content = (
         "// ARQUIVO GERADO AUTOMATICAMENTE POR gerar_dados_simulador.py\n"
-        "// Fonte exclusiva: dados/processed/ e resultados auditados dos Estudos 01–09.\n"
+        "// Fonte exclusiva: dados/processed/ e resultados auditados dos Estudos 01–11.\n"
         "// NÃO EDITE MANUALMENTE.\n"
         "(function (root) {\n"
         "  const DATA = " + json_str + ";\n"
@@ -724,6 +1149,7 @@ def main() -> None:
     print(f"  - Estudo 08 (Equipe Lula IV 2027–2036): {len(payload_clean['estudo08']['cenarios_def'])} cenários, {len(payload_clean['estudo08']['trajetorias_2026_2036'])} pts trajetória, {len(payload_clean['estudo08']['decomposicao_pilares'])} decomposições, {len(payload_clean['estudo08']['sensibilidade_mc'])} linhas MC")
     print(f"  - Estudo 09 (Pluralismo/Godley/MMT): {len(payload_clean['estudo09']['balancos_godley'])} anos Godley, {len(payload_clean['estudo09']['moeda_endogena'])} anos moeda endógena, {len(payload_clean['estudo09']['horse_race_fbkf'])} linhas Horse Race FBKF")
     print(f"  - Estudo 10 (Ponte Empírica 2036): {len(payload_clean['estudo10']['comparacao_9presets'])} presets, {len(payload_clean['estudo10']['trajetorias_2026_2036'])} pts trajetória, {len(payload_clean['estudo10']['decomposicao_divergencia'])} linhas Shapley")
+    print(f"  - Estudo 11 (Saídas da Dívida v1+v2): {len(payload_clean['estudo11']['balanco_2026'])} itens balanço, {len(payload_clean['estudo11']['econometria_risco'])} coefs E1, {len(payload_clean['estudo11']['rotas_historicas']['consolidado'])} rotas E2, {len(payload_clean['estudo11']['simulacao_v2'])} cenários E3, {len(payload_clean['estudo11']['hipoteses_9'])} hipóteses")
 
 
 if __name__ == "__main__":

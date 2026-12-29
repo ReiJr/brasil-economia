@@ -3,14 +3,14 @@
 > Portal cívico brasileiro aberto, apartidário e 100% auditável que reúne Economia Brasileira (1989–2026*), Radar de Emendas Parlamentares, Dia Legislativo Federal (Congresso Nacional) e Artigos Cidadãos diários baseados exclusivamente em fontes oficiais (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, TCE-SP, Câmara dos Deputados e Senado Federal).
 
 ## Dados Oficiais Carregados Agora
-- **Atualizado em:** 2026-12-27
-- **Economia (1989–2026*):** DBGG 83.7% do PIB | Juro real ex-post 9.18% | Primário RTN -0.27% PIB | Desocupação 5.1% | 10 estudos auditados (incl. Equipe Trabuco / Lula IV e Estudo 10 · Ponte Empírica Fiscal × Juros) + Projeções 2027–2036 (9 cenários, SFC vs. NK vs. Âncora Empírica)
+- **Atualizado em:** 2026-12-29
+- **Economia (1989–2026*):** DBGG 83.7% do PIB | Juro real ex-post 9.18% | Primário RTN -0.27% PIB | Desocupação 5.1% | 11 estudos auditados (incl. Estudo 10 · Ponte Empírica Fiscal × Juros e Estudo 11 · Saídas da Dívida com vídeo 16:9/9:16) + Projeções 2027–2036
 - **Emendas Parlamentares:** 2.205 emendas | R$ 13,69 bi alocados | 729 municípios | 764 parlamentares | 3.668 lacunas objetivas | 2.391 minutas LAI
 - **Congresso Nacional:** 196 votações auditadas | 12.075 votos nominais | 656 parlamentares | 644 cruzados com Emendas
 
 ## Páginas Principais
 - [Portal Inicial MBC](https://brasilconhece.com.br/): Busca global unificada e visão dos 4 pilares
-- [Diretório Completo de Páginas & Links Diretos](https://brasilconhece.com.br/diretorio/index.html): 398 páginas estáticas dedicadas (8 estudos de Economia, 27 UFs, principais municípios, proposições/votações do Congresso, Top 60 parlamentares e 8 Mitos de Meio Ambiente)
+- [Diretório Completo de Páginas & Links Diretos](https://brasilconhece.com.br/diretorio/index.html): 399 páginas estáticas dedicadas (8 estudos de Economia, 27 UFs, principais municípios, proposições/votações do Congresso, Top 60 parlamentares e 8 Mitos de Meio Ambiente)
 - [Economia Brasileira & Simulador v6.2 (1989–2036)](https://brasilconhece.com.br/economia/index.html): 8 estudos (incl. Equipe Trabuco 2027 e Banco Central), Teste de Perfil, Lente Econômica, Big Numbers e gráficos editoriais
 - [Radar Consultivo de Emendas & Transparência](https://brasilconhece.com.br/emendas/index.html): Consulta por cidade, UF, parlamentar, partido e minutas LAI
 - [Dia Legislativo Federal — Congresso Hoje](https://brasilconhece.com.br/congresso/index.html): Pauta do plenário, votações nominais e cruzamento Votos × Emendas
@@ -29,6 +29,7 @@
 
 ## Artigos Cidadãos Recentes (HTML estático indexável)
 - [A China Não Emite Dívida Porque Poupa 45%? Checagem Profunda China × Brasil (26/12/2026)](https://brasilconhece.com.br/artigos/china-poupanca-divida/): Auditamos 4 afirmações virais com 35 anos de dados oficiais (FMI, Banco Mundial, SAFE, BCB e Fitch): na mesma régua do FMI, a dívida chinesa (102,3% PIB) já supera a do Brasil (96,0%) — e o verdadeiro abismo está nos juros (1,54% vs. 14%+).
+- [Spread de 21 pontos percentuais: como proteger o bolso da família no crédito caro (28/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-28_protecao_bolso_juros.html): Educação financeira cidadã sem promessas mágicas: entenda com gráfico oficial e exemplos simples como inflação, juros compostos e Custo Efetivo Total (CET) pesam no seu orçamento.
 - [Equipe do Trabuco em 2027: o que muda na sua vida se vencer a visão liberal ou a desenvolvimentista? (25/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-25_economia_equipe_lula_iv.html): Com Luiz Carlos Trabuco na Fazenda, nomes liberais-ortodoxos (Samuel Pessôa, Felipe Salto, George Santoro) e uma voz desenvolvimentista (Laura Carvalho) sentam à mesma mesa. Traduzimos o Estudo 08 (v6.2) para o bolso do povo: emprego, comida, parcelas e serviços públicos.
 - [Congresso, Orçamento e Emendas: como as decisões impactam sua cidade e a economia (23/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-23_congresso_pl_plp_pec.html): Na janela oficial de 2026, veja como as votações no Congresso influenciam o orçamento público, os juros e os recursos que chegam aos municípios.
 - [Como proteger o orçamento da família em um país de juros e spread altos (22/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-22_protecao_bolso_juros.html): Educação financeira cidadã sem fórmulas mágicas: entendendo inflação, crédito caro e reserva de emergência a partir dos dados oficiais do BCB e IBGE.
@@ -42,6 +43,7 @@
 - [O Brasil em Números (1989–2026*): Os 5 Nós da Economia](https://brasilconhece.com.br/economia/estudos/brasil-em-numeros-5-nos/): Por que o Brasil cresce devagar há 35 anos mesmo com desemprego no menor nível histórico (5,1%)? Veja os 5 nós
 - [Simulador Macroeconômico 2027–2036 (v6.2 · 9 Cenários)](https://brasilconhece.com.br/economia/estudos/simulador-2027-2036/): Compare 9 caminhos econômicos para o Brasil de 2027 a 2036 sob duas escolas rivais lado a lado (Ortodoxa NK vs
 - [Estudo 10 — Ponte Empírica (Fiscal vs. Juros) × Projeções 2027–2036](https://brasilconhece.com.br/economia/estudos/ponte-empirica-fiscal-juros-2036/): Quando as projeções Ortodoxas e Heterodoxas divergem sobre 2036, o que dizem 27 anos de dados reais do Brasil?
+- [Estudo 11 — Saídas da Dívida/PIB sem Cortar a Selic no Grito (v1 + v2)](https://brasilconhece.com.br/economia/estudos/saidas-da-divida-sem-cortar-selic/): Com DBGG em 83,7% do PIB e juros americanos altos (4,75%), dá para conter a dívida sem cortar a Selic no grito
 - [Estudo 05 — Superávit/Déficit vs. Juros e o Resíduo Brasil](https://brasilconhece.com.br/economia/estudos/superavit-deficit-vs-juros/): Se o governo fizer superávit, os juros caem automaticamente? Testamos essa hipótese em 27 anos do Brasil e em 
 - [Estudo 06 — Produtividade (PTF), Poupança e Salário Mínimo](https://brasilconhece.com.br/economia/estudos/produtividade-poupanca-salario-minimo/): Como a eficiência da economia limita a renda média, de onde vem a poupança nacional e o impacto fiscal e socia
 - [Estudo 07 — Banco Central do Brasil (1989–2026): 8 Gestões e 4 Modelos](https://brasilconhece.com.br/economia/estudos/banco-central-1989-2026/): Do fim da hiperinflação à autonomia formal: scorecard das 8 gestões do Banco Central, Regra de Taylor estimada
