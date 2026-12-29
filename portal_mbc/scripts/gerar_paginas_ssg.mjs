@@ -431,6 +431,23 @@ function gerarPaginasEconomia({ distDir, sim, dataIso }) {
       fontes: 'Estudo 11 (Brasil mensal OLS-HAC 2003–2026, Painel 16 países TWFE, Balanço Tesouro/BCB 2026, 18 episódios FMI/WDI, 300 mil sorteios Monte Carlo).',
     },
     {
+      slug: 'responsabilidades-e-correlacoes-economia',
+      titulo: 'Estudo 12 — Quem Decide a Economia Brasileira & Correlações dos 11 Estudos',
+      eyebrow: 'Pilar 1 · Estudo 12 · Mapa Constitucional (CF/88) + 12 Elos + 6 Atores',
+      lead: 'Quem decide a Selic, a meta de inflação, o orçamento, os tributos e as reformas por lei? Conectamos os 11 estudos econômicos em uma teia empírica (1996–2025) e mapeamos o papel de cada um dos 6 atores institucionais.',
+      tabLink: '../../responsabilidades-acoes/index.html',
+      ctaLabel: 'Abrir Mapa de Responsabilidades & Correlações →',
+      kpis: [
+        { valor: '6 atores', rotulo: 'Mapa Constitucional (CF/88)', sub: 'BCB, Executivo, Congresso, CMN, Judiciário/TCU e Externo' },
+        { valor: '0 saídas', rotulo: 'De um único poder isolado', sub: 'Toda reforma viável exige coordenação de 3 a 6 atores' },
+        { valor: '12 elos', rotulo: 'Teia Empírica (1989–2026*)', sub: 'Conecta os 11 estudos e matriz 10×10 (45 pares)' },
+        { valor: '8 marcos', rotulo: 'Série Histórica Institucional', sub: 'Do Plano Real à LC 179, LC 200 e EC 143/2026' },
+      ],
+      ortodoxa: 'Destaca que a separação entre Banco Central autônomo (LC 179), CMN e regras fiscais aprovadas pelo Congresso protege a estabilidade da moeda e exige previsibilidade fiscal para destravar crédito e investimento privado.',
+      heterodoxa: 'Ressalta que cobrar apenas o Executivo ou apenas o BCB ignora o peso decisivo do Congresso (renúncias e orçamento), do Judiciário/TCU e dos juros externos dos EUA — exigindo coordenação entre política fiscal, monetária e produtiva.',
+      fontes: 'Estudo 12 (CF/88, LC 101, LC 179, Lei 14.185, LC 200, EC 132, EC 143/2026; matriz empírica 1996–2025 sobre IBGE, BCB, Tesouro RTN, FGV IBRE, FMI, PWT 11.0 e FRED).',
+    },
+    {
       slug: 'superavit-deficit-vs-juros',
       titulo: 'Estudo 05 — Superávit/Déficit vs. Juros e o Resíduo Brasil',
       eyebrow: 'Pilar 1 · Estudo 05 · 16 Países (1995–2025)',

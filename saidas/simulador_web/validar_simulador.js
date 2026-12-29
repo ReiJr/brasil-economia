@@ -62,6 +62,25 @@ assert(
     D.estudo11.capitulos_video.length === 7,
   "Estudo 11 embarcado (Saídas da Dívida v1+v2: 13 itens balanço, 11 coefs E1, 5 rotas E2, 30 linhas simulação v2, 9 hipóteses, 7 capítulos vídeo)"
 );
+assert(
+  D.estudo12 &&
+    Array.isArray(D.estudo12.revisao_11_estudos) &&
+    D.estudo12.revisao_11_estudos.length === 11 &&
+    Array.isArray(D.estudo12.elos_12) &&
+    D.estudo12.elos_12.length === 12 &&
+    D.estudo12.matriz_correlacoes &&
+    Array.isArray(D.estudo12.matriz_correlacoes.variaveis) &&
+    D.estudo12.matriz_correlacoes.variaveis.length === 10 &&
+    Array.isArray(D.estudo12.matriz_correlacoes.pares_45) &&
+    D.estudo12.matriz_correlacoes.pares_45.length === 45 &&
+    Array.isArray(D.estudo12.marcos_8) &&
+    D.estudo12.marcos_8.length === 8 &&
+    Array.isArray(D.estudo12.atores_6) &&
+    D.estudo12.atores_6.length === 6 &&
+    Array.isArray(D.estudo12.matriz_acoes_atores) &&
+    D.estudo12.matriz_acoes_atores.length === 10,
+  "Estudo 12 embarcado (Responsabilidades & Ações: 11 estudos revisados, 12 elos, matriz 10x10 / 45 pares, 8 marcos, 6 atores, 10 ações)"
+);
 
 // 4. Checar integridade de IDs DOM referenciados em app.js
 const htmlIds = new Set([...html.matchAll(/\bid="([^"]+)"/g)].map((m) => m[1]));
@@ -72,7 +91,7 @@ assert(missingIds.length === 0, `Todos os IDs DOM de app.js existem em index.htm
 // 5. Checar abas da navegação vinculadas aos painéis
 const tabButtons = [...html.matchAll(/data-tab="([^"]+)"/g)].map((m) => m[1]);
 const missingTabs = tabButtons.filter((t) => !htmlIds.has(t));
-assert(tabButtons.length === 11 && missingTabs.length === 0, `Todas as ${tabButtons.length} abas de Economia possuem painel correspondente (esperado: 11)`);
+assert(tabButtons.length === 12 && missingTabs.length === 0, `Todas as ${tabButtons.length} abas de Economia possuem painel correspondente (esperado: 12)`);
 
 // 6. Checar contagem de termos do Glossário (52 termos)
 const glossCount = (appCode.match(/termo:\s*"/g) || []).length;
@@ -108,6 +127,23 @@ assert(
     "e11-table-rotas",
   ].every((id) => htmlIds.has(id)),
   "Componentes Estudo 11 presentes (Aba Saídas da Dívida, Player Dual 16:9 + 9:16, 9 Hipóteses, Forest Plot, Placar 2036 e Tabelas Técnicas)"
+);
+assert(
+  [
+    "tab-responsabilidades",
+    "e12-actor-tabs",
+    "e12-actor-detail",
+    "e12-viz-mode",
+    "chart-e12-rede",
+    "chart-e12-heatmap",
+    "e12-elo-detail",
+    "e12-matrix-acoes",
+    "e12-studies-filter",
+    "e12-studies-grid",
+    "e12-timeline-table",
+    "btn-dl-e12",
+  ].every((id) => htmlIds.has(id)),
+  "Componentes Estudo 12 presentes (Aba Responsabilidades & Ações, 6 Atores, Teia 12 Elos, Heatmap 10x10, Matriz 10x6, Revisão 11 Estudos, 8 Marcos e CSV)"
 );
 assert(
   htmlIds.has("sim-lens-bar") && htmlIds.has("sim-profile-banner") && htmlIds.has("sim-verdict-strip") && htmlIds.has("chart-sim-main") && htmlIds.has("sim-chart-tabs"),

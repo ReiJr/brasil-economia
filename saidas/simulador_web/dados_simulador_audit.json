@@ -1,7 +1,7 @@
 {
   "meta": {
     "projeto": "Brasil Economia — Simulador Web Interativo Aberto",
-    "gerado_em_utc": "2026-12-29T11:25:40Z",
+    "gerado_em_utc": "2026-12-29T16:52:53Z",
     "fontes": [
       "BCB SGS (Séries 433, 4390, 432, 13521, 10844, 4449, 4481, 4516, 11427, 11752, 13762, 5793, 5760, 20786, 21082, 3546, 27574) & Olinda Focus IPCA 12m",
       "IBGE SIDRA (Contas Nacionais 1846/1621, Contas Econômicas 2072 e PNAD Contínua 6381/4097/8529)",
@@ -31144,6 +31144,4774 @@
             "label": "Ver por que só funcionou na Europa/Japão →"
           }
         ]
+      }
+    ]
+  },
+  "estudo12": {
+    "meta": {
+      "estudo": "Estudo 12 — Revisão Sem Viés dos 11 Estudos, Correlações Empíricas e Matriz Institucional de Quem Decide o Quê",
+      "seed": 202513,
+      "janela_matriz": "1996–2025 (30 anos fechados; N par-a-par documentado)",
+      "n_estudos_revisados": 11,
+      "n_elos": 12,
+      "n_pares_10x10": 45,
+      "n_marcos": 8,
+      "n_atores": 6,
+      "n_acoes": 10,
+      "diagnostico_adf": [
+        {
+          "var_id": "juro_real",
+          "rotulo": "Juro Real Ex-Post (% a.a.)",
+          "n_nivel": 30,
+          "ano_ini": 1996,
+          "ano_fim": 2025,
+          "adf_stat_nivel": -4.394,
+          "adf_crit5_nivel": -2.974,
+          "adf_lag_nivel": 0,
+          "estacionaria_nivel_5pct": true,
+          "adf_stat_diff": -5.996,
+          "adf_crit5_diff": -2.979,
+          "adf_lag_diff": 0,
+          "estacionaria_diff_5pct": true,
+          "ordem_integracao_aparente": "I(0)"
+        },
+        {
+          "var_id": "dbgg",
+          "rotulo": "Dívida Bruta DBGG (% PIB)",
+          "n_nivel": 20,
+          "ano_ini": 2006,
+          "ano_fim": 2025,
+          "adf_stat_nivel": -0.934,
+          "adf_crit5_nivel": -3.046,
+          "adf_lag_nivel": 0,
+          "estacionaria_nivel_5pct": false,
+          "adf_stat_diff": -4.022,
+          "adf_crit5_diff": -3.059,
+          "adf_lag_diff": 0,
+          "estacionaria_diff_5pct": true,
+          "ordem_integracao_aparente": "I(1)"
+        },
+        {
+          "var_id": "juros_nfsp",
+          "rotulo": "Conta de Juros NFSP (% PIB)",
+          "n_nivel": 24,
+          "ano_ini": 2002,
+          "ano_fim": 2025,
+          "adf_stat_nivel": -1.808,
+          "adf_crit5_nivel": -3.009,
+          "adf_lag_nivel": 0,
+          "estacionaria_nivel_5pct": false,
+          "adf_stat_diff": -4.311,
+          "adf_crit5_diff": -3.017,
+          "adf_lag_diff": 0,
+          "estacionaria_diff_5pct": true,
+          "ordem_integracao_aparente": "I(1)"
+        },
+        {
+          "var_id": "primario",
+          "rotulo": "Resultado Primário (% PIB)",
+          "n_nivel": 24,
+          "ano_ini": 2002,
+          "ano_fim": 2025,
+          "adf_stat_nivel": -1.235,
+          "adf_crit5_nivel": -3.009,
+          "adf_lag_nivel": 2,
+          "estacionaria_nivel_5pct": false,
+          "adf_stat_diff": -5.865,
+          "adf_crit5_diff": -3.017,
+          "adf_lag_diff": 1,
+          "estacionaria_diff_5pct": true,
+          "ordem_integracao_aparente": "I(1)"
+        },
+        {
+          "var_id": "inv_publico",
+          "rotulo": "Inv. Público Amplo FGV (% PIB)",
+          "n_nivel": 30,
+          "ano_ini": 1996,
+          "ano_fim": 2025,
+          "adf_stat_nivel": -2.281,
+          "adf_crit5_nivel": -2.974,
+          "adf_lag_nivel": 0,
+          "estacionaria_nivel_5pct": false,
+          "adf_stat_diff": -6.326,
+          "adf_crit5_diff": -2.979,
+          "adf_lag_diff": 0,
+          "estacionaria_diff_5pct": true,
+          "ordem_integracao_aparente": "I(1)"
+        },
+        {
+          "var_id": "fbkf",
+          "rotulo": "Investimento Total FBKF (% PIB)",
+          "n_nivel": 30,
+          "ano_ini": 1996,
+          "ano_fim": 2025,
+          "adf_stat_nivel": -2.243,
+          "adf_crit5_nivel": -2.974,
+          "adf_lag_nivel": 1,
+          "estacionaria_nivel_5pct": false,
+          "adf_stat_diff": -3.866,
+          "adf_crit5_diff": -2.979,
+          "adf_lag_diff": 0,
+          "estacionaria_diff_5pct": true,
+          "ordem_integracao_aparente": "I(1)"
+        },
+        {
+          "var_id": "pib_real",
+          "rotulo": "Crescimento Real do PIB (% a.a.)",
+          "n_nivel": 30,
+          "ano_ini": 1996,
+          "ano_fim": 2025,
+          "adf_stat_nivel": -3.987,
+          "adf_crit5_nivel": -2.974,
+          "adf_lag_nivel": 0,
+          "estacionaria_nivel_5pct": true,
+          "adf_stat_diff": -6.152,
+          "adf_crit5_diff": -2.979,
+          "adf_lag_diff": 1,
+          "estacionaria_diff_5pct": true,
+          "ordem_integracao_aparente": "I(0)"
+        },
+        {
+          "var_id": "industria",
+          "rotulo": "Indústria de Transf. (% VA)",
+          "n_nivel": 30,
+          "ano_ini": 1996,
+          "ano_fim": 2025,
+          "adf_stat_nivel": -1.686,
+          "adf_crit5_nivel": -2.974,
+          "adf_lag_nivel": 1,
+          "estacionaria_nivel_5pct": false,
+          "adf_stat_diff": -3.616,
+          "adf_crit5_diff": -2.979,
+          "adf_lag_diff": 0,
+          "estacionaria_diff_5pct": true,
+          "ordem_integracao_aparente": "I(1)"
+        },
+        {
+          "var_id": "transacoes_correntes",
+          "rotulo": "Transações Correntes (% PIB)",
+          "n_nivel": 30,
+          "ano_ini": 1996,
+          "ano_fim": 2025,
+          "adf_stat_nivel": -1.992,
+          "adf_crit5_nivel": -2.974,
+          "adf_lag_nivel": 0,
+          "estacionaria_nivel_5pct": false,
+          "adf_stat_diff": -4.508,
+          "adf_crit5_diff": -2.979,
+          "adf_lag_diff": 0,
+          "estacionaria_diff_5pct": true,
+          "ordem_integracao_aparente": "I(1)"
+        },
+        {
+          "var_id": "sm_real",
+          "rotulo": "Salário Mínimo Real (R$ const.)",
+          "n_nivel": 30,
+          "ano_ini": 1996,
+          "ano_fim": 2025,
+          "adf_stat_nivel": -1.267,
+          "adf_crit5_nivel": -2.974,
+          "adf_lag_nivel": 0,
+          "estacionaria_nivel_5pct": false,
+          "adf_stat_diff": -3.538,
+          "adf_crit5_diff": -2.979,
+          "adf_lag_diff": 0,
+          "estacionaria_diff_5pct": true,
+          "ordem_integracao_aparente": "I(1)"
+        }
+      ]
+    },
+    "revisao_11_estudos": [
+      {
+        "num": "01",
+        "titulo": "Painel Base, Estacionariedade e Consenso em Produtividade",
+        "aba_portal": "tab-brasil",
+        "aba_label": "Brasil em Números",
+        "fato_provado": "Todas as 6 séries macro (1996–2025) são I(1), evitando correlações espúrias (Indústria × DBGG cai de r = -0,774 em nível para +0,051, p = 0,664 em Δ). PIB médio foi 2,27%, Indústria 0,63% e FBKF 17,87%; choque de produtividade (C3a) foi o único consenso 100% entre SFC e NK.",
+        "vies_ou_autocorrecao": "Autocorreção 01 → 02: sem controles externos (EMBI+, IC-Br, Fed Funds), o câmbio parecia contrair FBKF (-2,69%, p = 0,006) e indústria. O viés de variável omitida foi diagnosticado e corrigido no Estudo 02.",
+        "teve_autocorrecao": true,
+        "veredito_material": "Estabeleceu a régua anti-espúria do projeto e provou consenso em produtividade, mas suas conclusões sobre câmbio exigiam controle do risco-país.",
+        "atores_chave": [
+          "executivo",
+          "congresso",
+          "externo"
+        ],
+        "estudos_conectados": [
+          "02",
+          "06",
+          "08"
+        ]
+      },
+      {
+        "num": "02",
+        "titulo": "Econometria Expandida, Convergência Global, Trabalho & GPU",
+        "aba_portal": "tab-brasil",
+        "aba_label": "Brasil em Números",
+        "fato_provado": "Com EMBI+ controlado (1998–2024), +10% no câmbio real eleva a Indústria (+2,80% a +3,53%, p < 0,025); +1 p.p. no juro amplia o spread (+0,92 p.p.) e o spread derruba FBKF (-5,16% a -6,45%). Brasil ficou em 7º/7 em PTF (-0,83% a.a.), FBKF (18,2%) e Abertura (24,9%). Pós-2017, CLT caiu -3,19 p.p. e conta própria subiu +2,03 p.p. mesmo com desemprego a 5,15%.",
+        "vies_ou_autocorrecao": "Correção CPU → GPU L4 (Agente 3) recalibrou o baseline do Pacote 2 (+4,18 a +7,03 p.p. DBGG) e apontou viés mainstream no ABM (financiamento 100% por dívida sem tributação progressiva nem ganho de PTF).",
+        "teve_autocorrecao": true,
+        "veredito_material": "A estagnação brasileira é simultaneamente de oferta/PTF e de intermediação financeira (spread de 21 p.p.), com câmbio só ajudando a indústria sob risco-país controlado.",
+        "atores_chave": [
+          "executivo",
+          "congresso",
+          "bcb",
+          "externo"
+        ],
+        "estudos_conectados": [
+          "01",
+          "03",
+          "06",
+          "09"
+        ]
+      },
+      {
+        "num": "03",
+        "titulo": "O 'Pós' da Austeridade: 14 Episódios Internacionais e 15 Anos no Brasil",
+        "aba_portal": "tab-mundo",
+        "aba_label": "Brasil vs. Mundo",
+        "fato_provado": "Em 13 ajustes fiscais válidos (1985–2025), a dívida/PIB caiu abaixo do pré-crise em só 3/13 (23,1%: Suécia, Canadá, Irlanda 87). Países com Moeda Própria cresceram +1,94% e preservaram FBKF (+0,33 p.p.) vs. Euro/Fixo (-1,34% PIB, p = 0,0047; -4,60 p.p. FBKF). Brasil 2015–19 cortou obras (GND 4) à metade (0,99%→0,51%) e levou 9 anos para recuperar PIB per capita.",
+        "vies_ou_autocorrecao": "Exclusão obrigatória do outlier Irlanda pós-2015 (Leprechaun Economics) e alerta simétrico sobre colinearidade histórica nos anos 1990 (Reino Unido 2010–16 cortou gasto e ainda subiu dívida +19,9 p.p.).",
+        "teve_autocorrecao": false,
+        "veredito_material": "Austeridade que esmaga obras públicas gera histerese de década; ajustes só destravam crescimento quando preservam investimento, têm válvula cambial e queda crível de juros.",
+        "atores_chave": [
+          "executivo",
+          "congresso",
+          "bcb",
+          "externo"
+        ],
+        "estudos_conectados": [
+          "02",
+          "04",
+          "11"
+        ]
+      },
+      {
+        "num": "04",
+        "titulo": "A Década dos Tetos (2016–2036): EC 95, Transição, LC 200 e EC 143",
+        "aba_portal": "tab-tetos",
+        "aba_label": "Década dos Tetos",
+        "fato_provado": "Painel RTN auditado com erro R$ 0,00 mi. A EC 95 rígida causaria shutdown operacional em 2023 (ou 2024–25 mesmo sem Bolsa Família ampliado). Sem Orçamento de Guerra (2020), a renda dos 40% teria desabado -24% a -27%. Sob LC 200 (2026*), primário caiu a -0,27%, mas juros de 8,99% PIB e obrigatórias (BPC +55,9%) levaram DBGG a 83,70%, disparando gatilho da EC 143/2026 (recém-promulgada em 11/12/2026, com regulamentação e efeitos a partir de 2027).",
+        "vies_ou_autocorrecao": "Ressalva de modelo linear sem sudden stop e preliminaridade de 2026*. Alerta operacional crítico: corte linear de -30% no custeio (cenários 4A/4B) derruba custeio a 0,30%–0,34% PIB (abaixo do piso de 0,51% de 2021).",
+        "teve_autocorrecao": false,
+        "veredito_material": "Nenhuma regra de teto sozinha estabiliza a DBGG com juro real de 9%: sem cortar renúncias e reformar indexações obrigatórias, gatilhos produzem asfixia de serviços sem conter a dívida.",
+        "atores_chave": [
+          "congresso",
+          "executivo",
+          "judiciario"
+        ],
+        "estudos_conectados": [
+          "03",
+          "08",
+          "10",
+          "11"
+        ]
+      },
+      {
+        "num": "05",
+        "titulo": "Superávit/Déficit Primário vs. Juros: Brasil (1999–2026) e 16 Países",
+        "aba_portal": "tab-juros",
+        "aba_label": "Fiscal vs. Juros",
+        "fato_provado": "Nos 15 anos de superávit (1999–2013, primário BCB +2,91%), o juro real ex-ante médio foi 9,03% (ex-post 7,86%). No Brasil, +1 p.p. no juro ex-ante eleva a conta de juros em +0,48 a +0,60 p.p. PIB (p < 0,001). Em 11 países (TWFE), +10 p.p. dívida eleva 10Y em +0,15 p.p. (+0,76 em 4 emergentes), mas 60%–85% do excesso brasileiro é o 'Resíduo Brasil' (+3,3 a +4,1 p.p.).",
+        "vies_ou_autocorrecao": "Corrigiu na origem o viés de +2,44 p.p. do primário FMI no Brasil e excluiu Turquia 2021–24. Limitações registradas: amostra de 4 emergentes no 10Y e 'Resíduo Brasil' como caixa-preta aberta às duas escolas.",
+        "teve_autocorrecao": false,
+        "veredito_material": "Superávit primário isolado não zera o sobrepreço de juros brasileiro (Resíduo Brasil +3,3–4,1 p.p.), mas dívida alta e baixa poupança pressionam juros longos em emergentes.",
+        "atores_chave": [
+          "bcb",
+          "cmn",
+          "executivo",
+          "externo"
+        ],
+        "estudos_conectados": [
+          "07",
+          "09",
+          "10",
+          "11"
+        ]
+      },
+      {
+        "num": "06",
+        "titulo": "Produtividade, Poupança e Salário Mínimo (11 Países & 2036)",
+        "aba_portal": "tab-estudo06",
+        "aba_label": "Produtividade & SM",
+        "fato_provado": "Brasil foi 1º/11 em escolaridade (+1,11 p.p./ano), mas 11º/11 em PTF (-0,87 p.p.) e 10º/11 em patentes por 1% P&D (22,7 vs. 765,3 Coreia). Shift-Share teve Between regressivo (-0,05 em 2015–24). SM subiu +167,2% reais (1995–2026*), ajudou Gini (59,5→50,3) sem elevar desemprego (p = 0,697), mas o bloco fiscal ligado ao piso chegou a 9,87% PIB.",
+        "vies_ou_autocorrecao": "Autocorreção 06 → 09: detectou e desmontou a 'cilada neoclássica' (atribuição imprecisa a Solow no Granger ΔS→ΔFBKF e enquadramento de 'despoupança pública destruindo poupança privada'), reformulada pelo Estudo 09.",
+        "teve_autocorrecao": true,
+        "veredito_material": "Sem elevar eficiência intra-setorial, complexidade e crédito (Motor 4), nem escolaridade nem SM resolvem a estagnação; arrochar consumo popular gera Paradoxo da Parcimônia.",
+        "atores_chave": [
+          "executivo",
+          "congresso",
+          "externo"
+        ],
+        "estudos_conectados": [
+          "02",
+          "04",
+          "09",
+          "11"
+        ]
+      },
+      {
+        "num": "07",
+        "titulo": "Banco Central do Brasil (1989–2026): Metas, Taylor e 4 Modelos",
+        "aba_portal": "tab-bc",
+        "aba_label": "Banco Central",
+        "fato_provado": "18/26 metas ano-calendário cumpridas (1999–2024); Meta Contínua estourou em jun/2025 (5,35%). Regra de Taylor mostra Princípio de Taylor cumprido (φ_π = 5,5–5,8***), mas na Era LC 179 (2021–26) o peso do emprego (φ_y) caiu a ZERO (p > 0,42). Gestão Galípolo operou +1,19 p.p. acima da Taylor histórica com inadimplência recorde (5,10%).",
+        "vies_ou_autocorrecao": "Ressalvas registradas: instrumento fraco para câmbio no 2SLS (F = 4,1), amostras curtas por gestão, escopo parcial de BCB 1839 (corrigido via SGS 4516 no Estudo 09 v2) e dependência de ajuste primário externo no vencedor BC-4.",
+        "teve_autocorrecao": false,
+        "veredito_material": "A autonomia (LC 179) preservou credibilidade anti-inflacionária e o Pix modernizou pagamentos, mas usar Selic única com φ_y ≈ 0 gera custo fiscal e inadimplência insustentáveis — exigindo o modelo integrado BC-4.",
+        "atores_chave": [
+          "bcb",
+          "cmn",
+          "congresso",
+          "executivo"
+        ],
+        "estudos_conectados": [
+          "05",
+          "09",
+          "10",
+          "11"
+        ]
+      },
+      {
+        "num": "08",
+        "titulo": "Agenda Liberal-Ortodoxa e Equipe Econômica Plural de Lula IV (2027–2036)",
+        "aba_portal": "tab-simulador",
+        "aba_label": "Projeções 2027–2036",
+        "fato_provado": "Sob gatilho EC 143 disparado em 2027 (1.000 sorteios MC), há 3 consensos entre escolas rivais: (1) Inércia (L0) explode DBGG (139%–187%); (2) agenda ortodoxa travada no Congresso (L2) destrói PIB (-1,5% a -3,6%) e Renda 40% (-5,3% a -7,2%) com asfixia em 100%; (3) Equipe Plural (L3) vence Inércia em 100% do MC (+6,3% a +10,9% PIB).",
+        "vies_ou_autocorrecao": "Dupla autocorreção (v6.1 → v6.2 → Estudo 10): eliminou viés pró-oferta oculto no SFC (restaurando simetria em L1) e depois auditou os extremos de NK e SFC contra 27 anos de dados no Estudo 10.",
+        "teve_autocorrecao": true,
+        "veredito_material": "O pior inimigo do país em 2027–2030 não é a divergência teórica entre escolas, mas o travamento político no Congresso (L2), que gera asfixia sem crescimento.",
+        "atores_chave": [
+          "executivo",
+          "congresso",
+          "bcb"
+        ],
+        "estudos_conectados": [
+          "04",
+          "10",
+          "11"
+        ]
+      },
+      {
+        "num": "09",
+        "titulo": "Pluralismo Teórico: Godley, Moeda Endógena, Horse Race FBKF e FGV",
+        "aba_portal": "tab-estudo06",
+        "aba_label": "Produtividade & SM",
+        "fato_provado": "Godley (erro 0,00): em 2026*, superávit financeiro privado (+7,15% PIB) espelha juros de 8,99%; auge da FBKF (2010–13) teve SF_priv negativo e déficit externo de -3,2% a -3,9%. M4/Base saltou 10,9x → 36,9x (Passivo BCB SGS 4516 = 13,02% PIB). No Brasil IBGE, ΔS→ΔFBKF é nulo (p = 0,869). No Shapley FBKF, Demanda (36,4%) + Crédito/Juros (28,5%) lideram; Inv. Público FGV caiu 4,72%→2,71% sem crowding-out.",
+        "vies_ou_autocorrecao": "Corrigiu o viés neoclássico do Estudo 06 e incluiu blindagem anti-dogmatismo heterodoxo (identidade ≠ causalidade; consumo do governo e crédito direcionado perdem para Crédito Livre Real; booms >20% esbarram no setor externo). v2 fechou lacuna SGS 4516 + FGV.",
+        "teve_autocorrecao": true,
+        "veredito_material": "Poupança prévia não financia nem precede investimento no Brasil: demanda, crédito livre e alívio do juro real movem a FBKF, mas esbarram na restrição externa acima de 20% do PIB.",
+        "atores_chave": [
+          "bcb",
+          "cmn",
+          "executivo",
+          "externo"
+        ],
+        "estudos_conectados": [
+          "06",
+          "05",
+          "10",
+          "11"
+        ]
+      },
+      {
+        "num": "10",
+        "titulo": "Ponte Empírica: Fiscal vs. Juros × Projeções 2027–2036 (5.000 MC)",
+        "aba_portal": "tab-simulador",
+        "aba_label": "Projeções 2027–2036",
+        "fato_provado": "Com Decomposição Shapley Exata (erro 7e-15): em L1, 114% do juro baixo do NK (2,34% vs. EMP 4,88%) vem de supor evaporação do Resíduo Brasil; em P5, 90% do juro baixo do SFC (5,72% vs. EMP 9,25%) vem de ignorar prêmio emergente, pleno emprego (5,1%) e restrição externa (β FBKF→TC = -0,85***). Só Pacto Híbrido (P6) e Equipe Plural (L3) combinam alto PIB com controle relativo.",
+        "vies_ou_autocorrecao": "5 ressalvas anti-viés contra o próprio EMP (Agente 3): Crítica de Lucas, circularidade parcial do piso 3,10%, viés de Jensen, convexidade >110% e proibição editorial de usar o score médio como 'placar de escolas'.",
+        "teve_autocorrecao": false,
+        "veredito_material": "Desnuda os dois exageros polares do debate — achar que ajuste fiscal sozinho derruba o juro a 2,3% ou que expansão em pleno emprego ignora dívida e contas externas.",
+        "atores_chave": [
+          "executivo",
+          "congresso",
+          "bcb",
+          "externo"
+        ],
+        "estudos_conectados": [
+          "05",
+          "07",
+          "08",
+          "09",
+          "11"
+        ]
+      },
+      {
+        "num": "11",
+        "titulo": "Saídas da Dívida/PIB sem Cortar a Selic (v1 + v2 Realidade Material)",
+        "aba_portal": "tab-divida",
+        "aba_label": "Saídas da Dívida",
+        "fato_provado": "57,2% DBGG na Selic e 77,9% Selic+IPCA → +1 p.p. Selic custa +0,539% PIB/a (3,76× OCDE). Inflação surpresa sobe dívida no Ano 1 (+0,033 p.p.) e DVR zera impacto na DLSP (0,00 p.p.) e juros (R$ 0). 114 regressões reais (v2): fiscal tem efeito ZERO na Selic curta (p = 0,965), mas EXISTE na curva 10Y (+0,23***), EMBI+ (+0,26**) e câmbio real emergente (-2,00%***).",
+        "vies_ou_autocorrecao": "Maior autocorreção do projeto (v1 → v2): detectou e zerou 47,7% de viés artificial de 'Selic mágica' em A3 (EMP), corrigiu SPU/DME, adicionou A8 (crédito produtivo) e A9 (blindagem externa) em 300 mil trajetórias MC.",
+        "teve_autocorrecao": true,
+        "veredito_material": "Sem Selic mágica nem atalho contábil (DVR) ou inflacionário (A6), conter a dívida sob Fed alto exige combinar quebra do Resíduo Brasil (A7), crédito produtivo (A8), blindagem externa (A9), PTF (A2) e corte de privilégios (A3/A4).",
+        "atores_chave": [
+          "bcb",
+          "executivo",
+          "congresso",
+          "cmn",
+          "judiciario",
+          "externo"
+        ],
+        "estudos_conectados": [
+          "03",
+          "04",
+          "05",
+          "07",
+          "09",
+          "10"
+        ]
+      }
+    ],
+    "elos_12": [
+      {
+        "id": "E01",
+        "titulo_elo": "Fed EUA (US10Y) → Juro Real Brasil",
+        "rotulo_curto": "Fed (US10Y) → Juro Real BR (+2,11***)",
+        "origem_bloco": "Setor Externo (Fed / US10Y)",
+        "destino_bloco": "Monetário / Juro Real",
+        "no_origem": "externo",
+        "no_destino": "bc_juros",
+        "estudos_conectados": "05, 07, 10, 11",
+        "estudos_lista": [
+          "05",
+          "07",
+          "10",
+          "11"
+        ],
+        "tabs_relacionadas": [
+          {
+            "tab": "tab-juros",
+            "label": "Fiscal vs. Juros",
+            "estudo": "05"
+          },
+          {
+            "tab": "tab-bc",
+            "label": "Banco Central",
+            "estudo": "07"
+          },
+          {
+            "tab": "tab-simulador",
+            "label": "Projeções 2027–2036",
+            "estudo": "10"
+          },
+          {
+            "tab": "tab-divida",
+            "label": "Saídas da Dívida",
+            "estudo": "11"
+          }
+        ],
+        "metrica_oficial": "β = +0.65*** (p=0.0000, painel 15p/374 obs.); β = +2.11*** (p=0.0000, Swap 360d BR mensal, N=228, R²=0,78)",
+        "coef_principal": 2.1063,
+        "p_valor_ou_tipo": "p < 0,0001 (***)",
+        "forca_tipo": "Forte/Positivo",
+        "ator_principal": "Externo (Fed / Tesouro EUA) + BCB",
+        "atores_ids": [
+          "bcb",
+          "executivo",
+          "externo"
+        ],
+        "visao_ortodoxa": "Taxa livre de risco global define o piso de arbitragem internacional; juros EUA altos exigem prêmio doméstico maior para evitar fuga de capitais e inflação cambial.",
+        "visao_heterodoxa": "Confirma a hierarquia monetária internacional e o ciclo financeiro global; sem controles prudenciais ou diversificação exportadora (A9), o juro doméstico fica refém do Fed.",
+        "traducao_cidada": "Quando os juros sobem nos EUA, o dólar fica mais caro e os juros no Brasil tendem a subir junto, mesmo que o governo brasileiro mude pouco o orçamento.",
+        "fonte_json": "estudos/05_fiscal_vs_juros_brasil_e_mundo/resultados/resultados_estudo05.json; estudos/10_ponte_empirica_fiscal_juros_projecoes_2036/resultados/resultados_estudo10.json; estudos/11_alternativas_reducao_divida_pib_sem_cortar_selic/resultados/resultados_estudo11_v2.json"
+      },
+      {
+        "id": "E02",
+        "titulo_elo": "Superávit Primário → Taxa Básica Curta (Selic / Ex-Ante)",
+        "rotulo_curto": "Superávit → Selic Curta = ZERO (p=0,97)",
+        "origem_bloco": "Fiscal / Resultado Primário",
+        "destino_bloco": "Monetário / Juro Real Curto",
+        "no_origem": "fiscal",
+        "no_destino": "bc_juros",
+        "estudos_conectados": "05, 10, 11",
+        "estudos_lista": [
+          "05",
+          "10",
+          "11"
+        ],
+        "tabs_relacionadas": [
+          {
+            "tab": "tab-juros",
+            "label": "Fiscal vs. Juros",
+            "estudo": "05"
+          },
+          {
+            "tab": "tab-simulador",
+            "label": "Projeções 2027–2036",
+            "estudo": "10"
+          },
+          {
+            "tab": "tab-divida",
+            "label": "Saídas da Dívida",
+            "estudo": "11"
+          }
+        ],
+        "metrica_oficial": "Brasil mensal: β = -0.0068 (p=0.9653, ns, N=228); Painel 16 países TWFE: β = +0.0243 (p=0.7246, ns, N=414); LP Brasil h=8: -0,11 (p=0,82, ns)",
+        "coef_principal": -0.0068,
+        "p_valor_ou_tipo": "p = 0.9653 (ns)",
+        "forca_tipo": "Refutado/Nulo",
+        "ator_principal": "Executivo + Congresso + BCB",
+        "atores_ids": [
+          "bcb",
+          "executivo",
+          "congresso"
+        ],
+        "visao_ortodoxa": "Argumenta que consolidação fiscal crível reduz demanda e r* no médio prazo, mas admite que na prática o sinal no curto prazo é confundido por endogeneidade cíclica e ruído institucional.",
+        "visao_heterodoxa": "Refuta a tese de 'contração fiscal expansionista via queda imediata da Selic': entre 1999–2013 o Brasil fez +2,91% PIB de primário médio com juro real de 7,86% ex-post.",
+        "traducao_cidada": "Cortar gastos ou elevar impostos, sozinho, NÃO faz a Selic despencar automaticamente; o Brasil teve 15 anos de superávit alto e continuou pagando juro real recorde.",
+        "fonte_json": "estudos/05_fiscal_vs_juros_brasil_e_mundo/resultados/resultados_estudo05.json; estudos/10_ponte_empirica_fiscal_juros_projecoes_2036/resultados/resultados_estudo10.json; estudos/11_alternativas_reducao_divida_pib_sem_cortar_selic/resultados/resultados_estudo11_v2.json"
+      },
+      {
+        "id": "E03",
+        "titulo_elo": "Dívida/PIB → Curva Longa (10Y), EMBI+ e Câmbio em Emergentes",
+        "rotulo_curto": "Dívida → 10Y (+0,23***), EMBI+ & Câmbio",
+        "origem_bloco": "Fiscal / Dívida Bruta (DBGG)",
+        "destino_bloco": "Curva Longa / Risco-País / Câmbio",
+        "no_origem": "divida",
+        "no_destino": "externo",
+        "estudos_conectados": "05, 10, 11",
+        "estudos_lista": [
+          "05",
+          "10",
+          "11"
+        ],
+        "tabs_relacionadas": [
+          {
+            "tab": "tab-juros",
+            "label": "Fiscal vs. Juros",
+            "estudo": "05"
+          },
+          {
+            "tab": "tab-simulador",
+            "label": "Projeções 2027–2036",
+            "estudo": "10"
+          },
+          {
+            "tab": "tab-divida",
+            "label": "Saídas da Dívida",
+            "estudo": "11"
+          }
+        ],
+        "metrica_oficial": "Por +10 p.p. Dívida/PIB: +0.23 p.p.*** na curva 10Y real (p=0.0009, 11p/281 obs.); +0.26 p.p.** no EMBI+ BR (p=0.0117, N=212); -2.00%*** no REER emergentes (p=0.0019, 6p/166 obs.)",
+        "coef_principal": 0.231,
+        "p_valor_ou_tipo": "p = 0.0009 (*** 10Y) / 0.0019 (*** REER)",
+        "forca_tipo": "Moderado/Condicional",
+        "ator_principal": "Executivo + Congresso + Mercado/Externo",
+        "atores_ids": [
+          "executivo",
+          "congresso",
+          "externo"
+        ],
+        "visao_ortodoxa": "Valida que a trajetória da dívida importa de verdade nos ativos de longo prazo (NTN-B 10 anos, risco-país e câmbio), impondo restrição intertemporal real a emergentes.",
+        "visao_heterodoxa": "Enfatiza que a elasticidade é moderada (+0,23 p.p. em 10Y por +10 p.p. dívida, não explosiva) e depende do perfil da dívida (moeda local vs. externa) e das reservas.",
+        "traducao_cidada": "Dívida crescendo sem freio não derruba nem dispara a Selic de um dia para o outro, mas encarece os juros longos de 10 anos, eleva o risco-país e desvaloriza o real.",
+        "fonte_json": "estudos/10_ponte_empirica_fiscal_juros_projecoes_2036/resultados/resultados_estudo10.json; estudos/11_alternativas_reducao_divida_pib_sem_cortar_selic/resultados/resultados_estudo11_v2.json"
+      },
+      {
+        "id": "E04",
+        "titulo_elo": "Selic + LFTs (51,5%) → Conta de Juros (% PIB) [Efeito Bumerangue]",
+        "rotulo_curto": "Selic + LFTs → Conta de Juros (+0,54% PIB)",
+        "origem_bloco": "Monetário / Arquitetura da Dívida",
+        "destino_bloco": "Fiscal / Conta de Juros NFSP",
+        "no_origem": "bc_juros",
+        "no_destino": "divida",
+        "estudos_conectados": "05, 07, 10, 11",
+        "estudos_lista": [
+          "05",
+          "07",
+          "10",
+          "11"
+        ],
+        "tabs_relacionadas": [
+          {
+            "tab": "tab-juros",
+            "label": "Fiscal vs. Juros",
+            "estudo": "05"
+          },
+          {
+            "tab": "tab-bc",
+            "label": "Banco Central",
+            "estudo": "07"
+          },
+          {
+            "tab": "tab-simulador",
+            "label": "Projeções 2027–2036",
+            "estudo": "10"
+          },
+          {
+            "tab": "tab-divida",
+            "label": "Saídas da Dívida",
+            "estudo": "11"
+          }
+        ],
+        "metrica_oficial": "Identidade de balanço: +0.539% PIB/ano (+0.509% ano 1) por +1 p.p. Selic (3.76× OCDE); LP HAC BR (h=7 tri): +0.60% PIB*** (p=0.0008)",
+        "coef_principal": 0.539,
+        "p_valor_ou_tipo": "Identidade + LP p = 0.0008 (***)",
+        "forca_tipo": "Forte/Positivo",
+        "ator_principal": "BCB/CMN + Tesouro Nacional (Executivo)",
+        "atores_ids": [
+          "bcb",
+          "executivo",
+          "cmn"
+        ],
+        "visao_ortodoxa": "Reconhece que a alta participação de LFTs (51,5% da DPMFi) e prazo curto (4,0 anos) criam vulnerabilidade fiscal severa, mas defende que só caem com âncora fiscal duradoura.",
+        "visao_heterodoxa": "Mostra a dominância monetária sobre o fiscal: subir a Selic amplia diretamente o déficit nominal e transfere renda rentista ao setor privado (superávit privado de +5,4% a +7,2% PIB em 2025–26*).",
+        "traducao_cidada": "Como mais da metade da dívida brasileira é corrigida pela própria Selic, cada 1 ponto a mais na taxa básica aumenta a despesa com juros em mais de meio ponto do PIB — quase 4 vezes mais que nos países ricos.",
+        "fonte_json": "estudos/05_fiscal_vs_juros_brasil_e_mundo/resultados/resultados_estudo05.json; estudos/10_ponte_empirica_fiscal_juros_projecoes_2036/resultados/resultados_estudo10.json; estudos/11_alternativas_reducao_divida_pib_sem_cortar_selic/resultados/resultados_estudo11.json"
+      },
+      {
+        "id": "E05",
+        "titulo_elo": "Arquitetura Financeira/Spread → Resíduo Brasil",
+        "rotulo_curto": "Spread/Arquitetura → Resíduo Brasil (+4,05 p.p.)",
+        "origem_bloco": "Sistema Financeiro / Spread / Indexação",
+        "destino_bloco": "Monetário / Piso do Juro Real",
+        "no_origem": "divida",
+        "no_destino": "bc_juros",
+        "estudos_conectados": "05, 07, 10, 11",
+        "estudos_lista": [
+          "05",
+          "07",
+          "10",
+          "11"
+        ],
+        "tabs_relacionadas": [
+          {
+            "tab": "tab-juros",
+            "label": "Fiscal vs. Juros",
+            "estudo": "05"
+          },
+          {
+            "tab": "tab-bc",
+            "label": "Banco Central",
+            "estudo": "07"
+          },
+          {
+            "tab": "tab-simulador",
+            "label": "Projeções 2027–2036",
+            "estudo": "10"
+          },
+          {
+            "tab": "tab-divida",
+            "label": "Saídas da Dívida",
+            "estudo": "11"
+          }
+        ],
+        "metrica_oficial": "Sobrepreço doméstico não explicado: +4.05 p.p.*** (critério BCB) / +3.87 p.p.*** (FMI), explicando 80.3%–91.5% do excesso frente a pares; quebra do resíduo (A7) reduz DLSP em -23.6 p.p. até 2036",
+        "coef_principal": 4.05,
+        "p_valor_ou_tipo": "p < 0,0001 (***)",
+        "forca_tipo": "Forte/Positivo",
+        "ator_principal": "Congresso + CMN/BCB + Sistema Financeiro",
+        "atores_ids": [
+          "bcb",
+          "congresso",
+          "cmn",
+          "externo"
+        ],
+        "visao_ortodoxa": "Atribui o sobrepreço à insegurança jurídica de garantias, crédito direcionado segmentado, baixa poupança doméstica e histórico de inflação/indexação.",
+        "visao_heterodoxa": "Atribui o sobrepreço à convenção financeira rentista, concentração bancária, liquidez diária remunerada via LFTs/compromissadas e meta de inflação rígida (3%) sem duplo mandato.",
+        "traducao_cidada": "Mesmo comparando com países de dívida e inflação parecidas, o Brasil cobra cerca de 4 pontos percentuais a mais de juro real por defeitos próprios do seu sistema financeiro e de dívida.",
+        "fonte_json": "estudos/05_fiscal_vs_juros_brasil_e_mundo/resultados/resultados_estudo05.json; estudos/10_ponte_empirica_fiscal_juros_projecoes_2036/resultados/resultados_estudo10.json; estudos/11_alternativas_reducao_divida_pib_sem_cortar_selic/resultados/resultados_estudo11_v2.json"
+      },
+      {
+        "id": "E06",
+        "titulo_elo": "Teto/Regras Fiscais sem Proteção → Investimento Público (GND 4 / FGV)",
+        "rotulo_curto": "Regras sem Proteção → Inv. Público (-2,7 p.p.)",
+        "origem_bloco": "Instituições Fiscais (EC 95 / Rigidez)",
+        "destino_bloco": "Investimento Público (FGV / GND 4)",
+        "no_origem": "fiscal",
+        "no_destino": "investimento",
+        "estudos_conectados": "02, 04, 09",
+        "estudos_lista": [
+          "02",
+          "04",
+          "09"
+        ],
+        "tabs_relacionadas": [
+          {
+            "tab": "tab-brasil",
+            "label": "Brasil em Números",
+            "estudo": "02"
+          },
+          {
+            "tab": "tab-tetos",
+            "label": "Década dos Tetos",
+            "estudo": "04"
+          },
+          {
+            "tab": "tab-estudo06",
+            "label": "Produtividade & SM",
+            "estudo": "09"
+          }
+        ],
+        "metrica_oficial": "Inv. Público Amplo FGV caiu de 4.72% PIB (2010) para 1.94% (2017) e 2.00% (2021), em 2.71% (2025); GND 4 União caiu de 1.15% (2010) para 0.40% (2021) e 0.55% (2026*), com 91.0% de obrigatórias",
+        "coef_principal": -2.721,
+        "p_valor_ou_tipo": "Fato Contábil/Orçamentário",
+        "forca_tipo": "Forte/Negativo",
+        "ator_principal": "Congresso + Executivo",
+        "atores_ids": [
+          "executivo",
+          "congresso"
+        ],
+        "visao_ortodoxa": "Reconhece o estrangulamento de obras, mas aponta que a causa raiz é o crescimento automático das despesas obrigatórias (previdência, BPC, pisos) sem reformas estruturais de custeio.",
+        "visao_heterodoxa": "Aponta erro de desenho das regras fiscais brasileiras (EC 95 e limites sem 'regra de ouro' operacional): ao travar o gasto total sem blindar obras, o ajuste sempre recai sobre o investimento.",
+        "traducao_cidada": "Como mais de 91% do orçamento federal é obrigatório por lei, toda vez que a regra fiscal aperta sem reformar privilégios ou blindar obras, o governo corta justamente estradas, hospitais e infraestrutura.",
+        "fonte_json": "estudos/04_regimes_fiscais_2016_2036/resultados/resultados_estudo04.json; estudos/09_pluralismo_teorico_mmt_poupanca_investimento/resultados/resultados_estudo09.json"
+      },
+      {
+        "id": "E07",
+        "titulo_elo": "Investimento Público → Investimento Privado (Crowding-in Condicional)",
+        "rotulo_curto": "Inv. Público → Inv. Privado (+0,65* pós-2008)",
+        "origem_bloco": "Investimento Público (FGV / GND 4)",
+        "destino_bloco": "Investimento Privado / FBKF",
+        "no_origem": "investimento",
+        "no_destino": "investimento",
+        "estudos_conectados": "02, 04, 09",
+        "estudos_lista": [
+          "02",
+          "04",
+          "09"
+        ],
+        "tabs_relacionadas": [
+          {
+            "tab": "tab-brasil",
+            "label": "Brasil em Números",
+            "estudo": "02"
+          },
+          {
+            "tab": "tab-tetos",
+            "label": "Década dos Tetos",
+            "estudo": "04"
+          },
+          {
+            "tab": "tab-estudo06",
+            "label": "Produtividade & SM",
+            "estudo": "09"
+          }
+        ],
+        "metrica_oficial": "Nível (1995–2025): r = +0.630*** (p=0.0001); Δ simples: r = -0.050 (ns); OLS-HAC pós-2008 c/ crédito e juro (S6): β(ΔInvPub_L1) = +0.65* (p=0.0683) vs. 1997–2025 contemp. (S1): -0.36 (p=0.1139, ns)",
+        "coef_principal": 0.6478,
+        "p_valor_ou_tipo": "p = 0.0683 (* pós-2008) / ns (1997–25)",
+        "forca_tipo": "Moderado/Condicional",
+        "ator_principal": "Executivo (União/Estados/Municípios/Estatais)",
+        "atores_ids": [
+          "executivo"
+        ],
+        "visao_ortodoxa": "Destaca que em primeiras diferenças o efeito médio em 1997–2025 é nulo; obras públicas só atraem capital privado quando selecionadas por gargalos de retorno alto e sem desancorar juros.",
+        "visao_heterodoxa": "Destaca o forte co-movimento histórico (r=+0,63***) e o crowding-in defasado (+0,65* pós-2008) quando controlado pelo crédito e juro real, refutando crowding-out automático no Brasil.",
+        "traducao_cidada": "Obra pública boa (logística, energia, saneamento) ajuda a puxar investimento privado no ano seguinte — mas não funciona no piloto automático se os juros estiverem proibitivos ou o projeto for ruim.",
+        "fonte_json": "estudos/09_pluralismo_teorico_mmt_poupanca_investimento/resultados/resultados_estudo09.json"
+      },
+      {
+        "id": "E08",
+        "titulo_elo": "Investimento (FBKF) → Saldo Externo (Restrição Externa)",
+        "rotulo_curto": "FBKF → Saldo Externo (-0,85***)",
+        "origem_bloco": "Investimento Total (FBKF)",
+        "destino_bloco": "Setor Externo (Transações Correntes)",
+        "no_origem": "investimento",
+        "no_destino": "externo",
+        "estudos_conectados": "09, 10, 11",
+        "estudos_lista": [
+          "09",
+          "10",
+          "11"
+        ],
+        "tabs_relacionadas": [
+          {
+            "tab": "tab-estudo06",
+            "label": "Produtividade & SM",
+            "estudo": "09"
+          },
+          {
+            "tab": "tab-simulador",
+            "label": "Projeções 2027–2036",
+            "estudo": "10"
+          },
+          {
+            "tab": "tab-divida",
+            "label": "Saídas da Dívida",
+            "estudo": "11"
+          }
+        ],
+        "metrica_oficial": "OLS-HAC trimestral (2003Q1–2025Q4, T=92): β(ΔFBKF/PIB → ΔTC/PIB) = -0.85*** (p=0.0000); no auge da FBKF (2010–14) TC atingiu -3,2% a -4,5% PIB, exigindo diversificação exportadora (A9: +2.37% PIB em HET)",
+        "coef_principal": -0.8481,
+        "p_valor_ou_tipo": "p < 0,0001 (***)",
+        "forca_tipo": "Forte/Negativo",
+        "ator_principal": "Executivo (Indústria/Comércio) + BCB + Externo",
+        "atores_ids": [
+          "bcb",
+          "executivo",
+          "externo"
+        ],
+        "visao_ortodoxa": "Explica pela identidade S − I = TC: elevar o investimento sem ampliar a poupança doméstica abre déficit externo, exigindo financiamento estrangeiro e elevando vulnerabilidade cambial.",
+        "visao_heterodoxa": "Explica pela restrição externa estrutural (lei de Thirlwall): como o Brasil desindustrializou bens de capital e insumos, acelerar FBKF dispara importações se não houver política industrial/exportadora (A9).",
+        "traducao_cidada": "Toda vez que o Brasil acelera obras e compra de máquinas, as importações sobem rápido e pioram as contas externas — por isso crescer de forma duradoura exige exportar mais indústria e serviços de maior valor.",
+        "fonte_json": "estudos/09_pluralismo_teorico_mmt_poupanca_investimento/resultados/resultados_estudo09.json; estudos/10_ponte_empirica_fiscal_juros_projecoes_2036/resultados/resultados_estudo10.json; estudos/11_alternativas_reducao_divida_pib_sem_cortar_selic/resultados/resultados_estudo11_v2.json"
+      },
+      {
+        "id": "E09",
+        "titulo_elo": "Indústria / PTF → Crescimento do PIB (Denominador g)",
+        "rotulo_curto": "Indústria/PTF → PIB g (-19,8 p.p. dívida)",
+        "origem_bloco": "Estrutura Produtiva (Indústria / PTF)",
+        "destino_bloco": "Crescimento Real (PIB / Denominador g)",
+        "no_origem": "investimento",
+        "no_destino": "divida",
+        "estudos_conectados": "01, 02, 06, 11",
+        "estudos_lista": [
+          "01",
+          "02",
+          "06",
+          "11"
+        ],
+        "tabs_relacionadas": [
+          {
+            "tab": "tab-brasil",
+            "label": "Brasil em Números",
+            "estudo": "01"
+          },
+          {
+            "tab": "tab-estudo06",
+            "label": "Produtividade & SM",
+            "estudo": "06"
+          },
+          {
+            "tab": "tab-divida",
+            "label": "Saídas da Dívida",
+            "estudo": "11"
+          }
+        ],
+        "metrica_oficial": "PTF Brasil em 76.0 (1990=100; contrib. -0.87 p.p./ano); ΔIndústria × ΔPIB: r = +0.819*** (N=119 tri); em 17 desalavancagens globais, g derrubou -19.8 p.p. (mediana) / -21.7 p.p. (média) da dívida",
+        "coef_principal": 0.8186,
+        "p_valor_ou_tipo": "p < 0,0001 (***)",
+        "forca_tipo": "Forte/Positivo",
+        "ator_principal": "Executivo + Congresso + Setor Privado",
+        "atores_ids": [
+          "executivo",
+          "congresso",
+          "externo"
+        ],
+        "visao_ortodoxa": "Destaca que a estagnação da PTF reflete distorções tributárias (IBS/CBS corrige), baixa abertura comercial, capital humano desigual e má alocação de recursos entre firmas.",
+        "visao_heterodoxa": "Destaca a desindustrialização precoce causada por décadas de juro real extremo e câmbio sobrevalorizado, drenando o setor de maiores encadeamentos tecnológicos e travando o denominador g.",
+        "traducao_cidada": "Sem recuperar produtividade e indústria, o PIB cresce devagar; e no mundo inteiro, fazer o PIB crescer forte foi o principal motor que reduziu a dívida pública em quase 20 pontos do PIB.",
+        "fonte_json": "estudos/01_piloto_painel_base/resultados/resultados_piloto.json; estudos/06_produtividade_poupanca_salario_minimo/resultados/resultados_estudo06.json; estudos/11_alternativas_reducao_divida_pib_sem_cortar_selic/resultados/resultados_estudo11.json"
+      },
+      {
+        "id": "E10",
+        "titulo_elo": "Crédito Bancário Endógeno & Demanda → Investimento (FBKF)",
+        "rotulo_curto": "Crédito Livre & Demanda → FBKF (64,9% Shapley)",
+        "origem_bloco": "Crédito Bancário / Demanda Agregada",
+        "destino_bloco": "Investimento Total (FBKF)",
+        "no_origem": "bc_juros",
+        "no_destino": "investimento",
+        "estudos_conectados": "06, 09",
+        "estudos_lista": [
+          "06",
+          "09"
+        ],
+        "tabs_relacionadas": [
+          {
+            "tab": "tab-estudo06",
+            "label": "Produtividade & SM",
+            "estudo": "06"
+          }
+        ],
+        "metrica_oficial": "Shapley FBKF (2010–26, R²=0,81): Demanda (36.4%) + Crédito/Juros (28.5%) = 64.9% vs. Poupança/Fiscal (15.7%); em ΔFBKF/PIB (R²=0,93), Crédito/Juros lidera com 46.7%; β(Crédito Livre L1) = +0.87*** (p=0.0000)",
+        "coef_principal": 0.8653,
+        "p_valor_ou_tipo": "p < 0,0001 (***)",
+        "forca_tipo": "Forte/Positivo",
+        "ator_principal": "BCB/CMN + Bancos (Públicos/Privados) + Empresas",
+        "atores_ids": [
+          "bcb",
+          "cmn",
+          "externo"
+        ],
+        "visao_ortodoxa": "Pondera que no longo prazo poupança doméstica mais alta reduz a taxa neutra de juros (TWFE 11p: -0,11 p.p.*** em 10Y por +1 p.p. poupança) e evita restrição externa.",
+        "visao_heterodoxa": "Valida a teoria pós-keynesiana da moeda endógena: bancos criam poder de compra via crédito respondendo à demanda esperada; investimento puxa a renda e gera a poupança contábil ex-post.",
+        "traducao_cidada": "Na prática, empresas não esperam 'juntar poupança no cofre' para investir: elas investem quando há demanda por seus produtos e crédito acessível com juro suportável.",
+        "fonte_json": "estudos/06_produtividade_poupanca_salario_minimo/resultados/resultados_estudo06.json; estudos/09_pluralismo_teorico_mmt_poupanca_investimento/resultados/resultados_estudo09.json"
+      },
+      {
+        "id": "E11",
+        "titulo_elo": "Salário Mínimo & Inflação → Renda dos 40% Mais Pobres (e Pressão Fiscal)",
+        "rotulo_curto": "SM & Inflação ↔ Renda 40% & Previdência",
+        "origem_bloco": "Mercado de Trabalho / Inflação",
+        "destino_bloco": "Distribuição de Renda (Base 40%) & Previdência",
+        "no_origem": "trabalho",
+        "no_destino": "fiscal",
+        "estudos_conectados": "06, 08, 10, 11",
+        "estudos_lista": [
+          "06",
+          "08",
+          "10",
+          "11"
+        ],
+        "tabs_relacionadas": [
+          {
+            "tab": "tab-estudo06",
+            "label": "Produtividade & SM",
+            "estudo": "06"
+          },
+          {
+            "tab": "tab-simulador",
+            "label": "Projeções 2027–2036",
+            "estudo": "08"
+          },
+          {
+            "tab": "tab-divida",
+            "label": "Saídas da Dívida",
+            "estudo": "11"
+          }
+        ],
+        "metrica_oficial": "+1% SM Real → +1.30%*** rendimento médio (p=0.0004), desemprego neutro (p=0.70), mas +0.15 p.p.*** PIB no bloco RGPS/BPC; inflação surpresa (A6) destrói -32.4% da renda dos 40% mais pobres vs. +18.1% no Pacto Convergente",
+        "coef_principal": 1.2962,
+        "p_valor_ou_tipo": "p = 0.0004 (***)",
+        "forca_tipo": "Moderado/Condicional",
+        "ator_principal": "Executivo + Congresso + BCB (Inflação)",
+        "atores_ids": [
+          "bcb",
+          "executivo",
+          "congresso"
+        ],
+        "visao_ortodoxa": "Alerta que indexar benefícios previdenciários/assistenciais (9,87% PIB) ao SM acima da produtividade cria pressão fiscal rígida que comprime investimentos e exige juros maiores.",
+        "visao_heterodoxa": "Mostra que o SM real eleva o rendimento do trabalho sem causar desemprego agregado e reduz a informalidade (-0,18 p.p.*), desde que protegido contra inflação (que corrói a base em -32,4% no choque A6).",
+        "traducao_cidada": "O salário mínimo real e o crescimento aumentam a renda dos mais pobres sem gerar desemprego, mas a inflação alta destrói rapidamente esses ganhos — e a indexação automática pressiona a Previdência.",
+        "fonte_json": "estudos/06_produtividade_poupanca_salario_minimo/resultados/resultados_estudo06.json; estudos/08_equipe_economica_lula_iv_2027_2036/resultados/resultados_estudo08.json; estudos/11_alternativas_reducao_divida_pib_sem_cortar_selic/resultados/resultados_estudo11.json; estudos/11_alternativas_reducao_divida_pib_sem_cortar_selic/resultados/resultados_estudo11_v2.json"
+      },
+      {
+        "id": "E12",
+        "titulo_elo": "DVR (Lei 14.185/2021) → DBGG vs. DLSP",
+        "rotulo_curto": "DVR (Lei 14.185) → DBGG -9,8 p.p. | DLSP 0,0",
+        "origem_bloco": "Contabilidade / Instrumentos BCB",
+        "destino_bloco": "Estatística DBGG vs. Solvência DLSP",
+        "no_origem": "divida",
+        "no_destino": "fiscal",
+        "estudos_conectados": "09, 11",
+        "estudos_lista": [
+          "09",
+          "11"
+        ],
+        "tabs_relacionadas": [
+          {
+            "tab": "tab-estudo06",
+            "label": "Produtividade & SM",
+            "estudo": "09"
+          },
+          {
+            "tab": "tab-divida",
+            "label": "Saídas da Dívida",
+            "estudo": "11"
+          }
+        ],
+        "metrica_oficial": "Migração Compromissadas → DVR reduz DBGG em -6.0 a -9.78 p.p. (alinha ao conceito FMI de 73,92%), mas gera 0.00 p.p. na DLSP e R$ 0 de economia em juros",
+        "coef_principal": -9.78,
+        "p_valor_ou_tipo": "Identidade Contábil Exata",
+        "forca_tipo": "Identidade Contábil",
+        "ator_principal": "BCB + Congresso (Lei 14.185/2021)",
+        "atores_ids": [
+          "bcb",
+          "congresso"
+        ],
+        "visao_ortodoxa": "Classifica o uso isolado de DVR como maquiagem estatística se vendido como ajuste fiscal: mercados precificam o passivo consolidado e a conta de juros não cai um centavo.",
+        "visao_heterodoxa": "Reconhece que não economiza juros, mas argumenta que harmoniza a estatística brasileira (DBGG) ao padrão internacional do FMI, evitando penalização artificial em comparações globais.",
+        "traducao_cidada": "Trocar operações compromissadas por Depósitos Voluntários muda o rótulo contábil e faz a dívida bruta 'parecer' até 9,8 pontos menor no papel, mas a dívida líquida e os juros pagos continuam idênticos.",
+        "fonte_json": "estudos/11_alternativas_reducao_divida_pib_sem_cortar_selic/resultados/resultados_estudo11.json"
+      }
+    ],
+    "matriz_correlacoes": {
+      "janela_principal": "1996–2025 (30 anos fechados; N par-a-par documentado)",
+      "contagem_classificacao": {
+        "Sem Relação Linear Direta (ns)": 25,
+        "Tendência Comum / Cautela (só Nível)": 14,
+        "Elo Robusto (Nível + Δ)": 6
+      },
+      "variaveis": [
+        {
+          "id": "juro_real",
+          "rotulo": "Juro Real Ex-Post (% a.a.)",
+          "curto": "Juro Real",
+          "ordem_adf": "I(0)",
+          "n_nivel": 30,
+          "periodo": "1996–2025"
+        },
+        {
+          "id": "dbgg",
+          "rotulo": "Dívida Bruta DBGG (% PIB)",
+          "curto": "Dívida (DBGG)",
+          "ordem_adf": "I(1)",
+          "n_nivel": 20,
+          "periodo": "2006–2025"
+        },
+        {
+          "id": "juros_nfsp",
+          "rotulo": "Conta de Juros NFSP (% PIB)",
+          "curto": "Juros NFSP",
+          "ordem_adf": "I(1)",
+          "n_nivel": 24,
+          "periodo": "2002–2025"
+        },
+        {
+          "id": "primario",
+          "rotulo": "Resultado Primário (% PIB)",
+          "curto": "Primário",
+          "ordem_adf": "I(1)",
+          "n_nivel": 24,
+          "periodo": "2002–2025"
+        },
+        {
+          "id": "inv_publico",
+          "rotulo": "Inv. Público Amplo FGV (% PIB)",
+          "curto": "Inv. Público",
+          "ordem_adf": "I(1)",
+          "n_nivel": 30,
+          "periodo": "1996–2025"
+        },
+        {
+          "id": "fbkf",
+          "rotulo": "Investimento Total FBKF (% PIB)",
+          "curto": "FBKF (% PIB)",
+          "ordem_adf": "I(1)",
+          "n_nivel": 30,
+          "periodo": "1996–2025"
+        },
+        {
+          "id": "pib_real",
+          "rotulo": "Crescimento Real do PIB (% a.a.)",
+          "curto": "PIB Real",
+          "ordem_adf": "I(0)",
+          "n_nivel": 30,
+          "periodo": "1996–2025"
+        },
+        {
+          "id": "industria",
+          "rotulo": "Indústria de Transf. (% VA)",
+          "curto": "Indústria VA",
+          "ordem_adf": "I(1)",
+          "n_nivel": 30,
+          "periodo": "1996–2025"
+        },
+        {
+          "id": "transacoes_correntes",
+          "rotulo": "Transações Correntes (% PIB)",
+          "curto": "Trans. Corr.",
+          "ordem_adf": "I(1)",
+          "n_nivel": 30,
+          "periodo": "1996–2025"
+        },
+        {
+          "id": "sm_real",
+          "rotulo": "Salário Mínimo Real (R$ const.)",
+          "curto": "Sal. Mínimo",
+          "ordem_adf": "I(1)",
+          "n_nivel": 30,
+          "periodo": "1996–2025"
+        }
+      ],
+      "r_nivel": [
+        [
+          1.0,
+          -0.2328,
+          0.6363,
+          0.4479,
+          0.1263,
+          -0.0111,
+          0.0187,
+          0.3924,
+          0.0189,
+          -0.7255
+        ],
+        [
+          -0.2328,
+          1.0,
+          0.2215,
+          -0.7695,
+          -0.7881,
+          -0.7958,
+          -0.404,
+          -0.3084,
+          0.1335,
+          0.7328
+        ],
+        [
+          0.6363,
+          0.2215,
+          1.0,
+          0.1845,
+          -0.3073,
+          -0.3768,
+          -0.0846,
+          0.3343,
+          0.3556,
+          -0.2941
+        ],
+        [
+          0.4479,
+          -0.7695,
+          0.1845,
+          1.0,
+          0.3485,
+          0.4564,
+          0.694,
+          0.6517,
+          0.2791,
+          -0.6881
+        ],
+        [
+          0.1263,
+          -0.7881,
+          -0.3073,
+          0.3485,
+          1.0,
+          0.8538,
+          0.1986,
+          -0.0278,
+          -0.3667,
+          -0.1432
+        ],
+        [
+          -0.0111,
+          -0.7958,
+          -0.3768,
+          0.4564,
+          0.8538,
+          1.0,
+          0.3332,
+          0.0714,
+          -0.3993,
+          -0.2061
+        ],
+        [
+          0.0187,
+          -0.404,
+          -0.0846,
+          0.694,
+          0.1986,
+          0.3332,
+          1.0,
+          0.5758,
+          0.1855,
+          -0.194
+        ],
+        [
+          0.3924,
+          -0.3084,
+          0.3343,
+          0.6517,
+          -0.0278,
+          0.0714,
+          0.5758,
+          1.0,
+          0.6149,
+          -0.5782
+        ],
+        [
+          0.0189,
+          0.1335,
+          0.3556,
+          0.2791,
+          -0.3667,
+          -0.3993,
+          0.1855,
+          0.6149,
+          1.0,
+          -0.0697
+        ],
+        [
+          -0.7255,
+          0.7328,
+          -0.2941,
+          -0.6881,
+          -0.1432,
+          -0.2061,
+          -0.194,
+          -0.5782,
+          -0.0697,
+          1.0
+        ]
+      ],
+      "p_nivel": [
+        [
+          0.0,
+          0.3233,
+          0.0008,
+          0.0282,
+          0.5059,
+          0.9534,
+          0.922,
+          0.0319,
+          0.9209,
+          0.0
+        ],
+        [
+          0.3233,
+          0.0,
+          0.3479,
+          0.0001,
+          0.0,
+          0.0,
+          0.0773,
+          0.1859,
+          0.5748,
+          0.0002
+        ],
+        [
+          0.0008,
+          0.3479,
+          0.0,
+          0.3881,
+          0.1441,
+          0.0696,
+          0.6942,
+          0.1103,
+          0.0881,
+          0.163
+        ],
+        [
+          0.0282,
+          0.0001,
+          0.3881,
+          0.0,
+          0.0951,
+          0.025,
+          0.0002,
+          0.0006,
+          0.1866,
+          0.0002
+        ],
+        [
+          0.5059,
+          0.0,
+          0.1441,
+          0.0951,
+          0.0,
+          0.0,
+          0.2927,
+          0.8841,
+          0.0462,
+          0.4502
+        ],
+        [
+          0.9534,
+          0.0,
+          0.0696,
+          0.025,
+          0.0,
+          0.0,
+          0.072,
+          0.7078,
+          0.0288,
+          0.2746
+        ],
+        [
+          0.922,
+          0.0773,
+          0.6942,
+          0.0002,
+          0.2927,
+          0.072,
+          0.0,
+          0.0009,
+          0.3265,
+          0.3042
+        ],
+        [
+          0.0319,
+          0.1859,
+          0.1103,
+          0.0006,
+          0.8841,
+          0.7078,
+          0.0009,
+          0.0,
+          0.0003,
+          0.0008
+        ],
+        [
+          0.9209,
+          0.5748,
+          0.0881,
+          0.1866,
+          0.0462,
+          0.0288,
+          0.3265,
+          0.0003,
+          0.0,
+          0.7144
+        ],
+        [
+          0.0,
+          0.0002,
+          0.163,
+          0.0002,
+          0.4502,
+          0.2746,
+          0.3042,
+          0.0008,
+          0.7144,
+          0.0
+        ]
+      ],
+      "rho_spearman": [
+        [
+          1.0,
+          -0.0586,
+          0.7107,
+          0.3979,
+          -0.0812,
+          -0.0821,
+          0.0541,
+          0.5564,
+          0.0943,
+          -0.6245
+        ],
+        [
+          -0.0586,
+          1.0,
+          0.1783,
+          -0.6571,
+          -0.7263,
+          -0.7579,
+          -0.3203,
+          -0.206,
+          0.2962,
+          0.812
+        ],
+        [
+          0.7107,
+          0.1783,
+          1.0,
+          0.1558,
+          -0.2053,
+          -0.3545,
+          0.013,
+          0.3706,
+          0.411,
+          -0.1622
+        ],
+        [
+          0.3979,
+          -0.6571,
+          0.1558,
+          1.0,
+          0.3114,
+          0.4897,
+          0.6258,
+          0.7563,
+          0.3083,
+          -0.8376
+        ],
+        [
+          -0.0812,
+          -0.7263,
+          -0.2053,
+          0.3114,
+          1.0,
+          0.8091,
+          0.1239,
+          0.0051,
+          -0.3333,
+          -0.2498
+        ],
+        [
+          -0.0821,
+          -0.7579,
+          -0.3545,
+          0.4897,
+          0.8091,
+          1.0,
+          0.2925,
+          0.1097,
+          -0.4759,
+          -0.4545
+        ],
+        [
+          0.0541,
+          -0.3203,
+          0.013,
+          0.6258,
+          0.1239,
+          0.2925,
+          1.0,
+          0.535,
+          0.1831,
+          -0.1239
+        ],
+        [
+          0.5564,
+          -0.206,
+          0.3706,
+          0.7563,
+          0.0051,
+          0.1097,
+          0.535,
+          1.0,
+          0.4615,
+          -0.5186
+        ],
+        [
+          0.0943,
+          0.2962,
+          0.411,
+          0.3083,
+          -0.3333,
+          -0.4759,
+          0.1831,
+          0.4615,
+          1.0,
+          0.1609
+        ],
+        [
+          -0.6245,
+          0.812,
+          -0.1622,
+          -0.8376,
+          -0.2498,
+          -0.4545,
+          -0.1239,
+          -0.5186,
+          0.1609,
+          1.0
+        ]
+      ],
+      "r_delta": [
+        [
+          1.0,
+          -0.1567,
+          0.2319,
+          -0.0645,
+          0.1388,
+          -0.2942,
+          -0.334,
+          0.0802,
+          0.2025,
+          -0.0244
+        ],
+        [
+          -0.1567,
+          1.0,
+          -0.0319,
+          -0.7577,
+          -0.1161,
+          -0.4742,
+          -0.6614,
+          -0.2795,
+          0.5161,
+          0.1183
+        ],
+        [
+          0.2319,
+          -0.0319,
+          1.0,
+          0.1668,
+          -0.3041,
+          -0.279,
+          -0.2187,
+          0.1092,
+          -0.0226,
+          -0.3123
+        ],
+        [
+          -0.0645,
+          -0.7577,
+          0.1668,
+          1.0,
+          -0.28,
+          0.2531,
+          0.6191,
+          0.2427,
+          -0.3766,
+          -0.2413
+        ],
+        [
+          0.1388,
+          -0.1161,
+          -0.3041,
+          -0.28,
+          1.0,
+          0.5379,
+          0.0074,
+          -0.3016,
+          -0.2614,
+          0.399
+        ],
+        [
+          -0.2942,
+          -0.4742,
+          -0.279,
+          0.2531,
+          0.5379,
+          1.0,
+          0.3908,
+          -0.0203,
+          -0.5062,
+          0.0961
+        ],
+        [
+          -0.334,
+          -0.6614,
+          -0.2187,
+          0.6191,
+          0.0074,
+          0.3908,
+          1.0,
+          0.3119,
+          -0.2352,
+          -0.0973
+        ],
+        [
+          0.0802,
+          -0.2795,
+          0.1092,
+          0.2427,
+          -0.3016,
+          -0.0203,
+          0.3119,
+          1.0,
+          0.2823,
+          -0.4491
+        ],
+        [
+          0.2025,
+          0.5161,
+          -0.0226,
+          -0.3766,
+          -0.2614,
+          -0.5062,
+          -0.2352,
+          0.2823,
+          1.0,
+          -0.1454
+        ],
+        [
+          -0.0244,
+          0.1183,
+          -0.3123,
+          -0.2413,
+          0.399,
+          0.0961,
+          -0.0973,
+          -0.4491,
+          -0.1454,
+          1.0
+        ]
+      ],
+      "p_delta": [
+        [
+          0.0,
+          0.5217,
+          0.287,
+          0.7701,
+          0.4726,
+          0.1213,
+          0.0766,
+          0.6793,
+          0.2922,
+          0.9002
+        ],
+        [
+          0.5217,
+          0.0,
+          0.8969,
+          0.0002,
+          0.6359,
+          0.0402,
+          0.002,
+          0.2465,
+          0.0237,
+          0.6295
+        ],
+        [
+          0.287,
+          0.8969,
+          0.0,
+          0.4468,
+          0.1582,
+          0.1973,
+          0.316,
+          0.6199,
+          0.9184,
+          0.1468
+        ],
+        [
+          0.7701,
+          0.0002,
+          0.4468,
+          0.0,
+          0.1957,
+          0.2439,
+          0.0016,
+          0.2646,
+          0.0765,
+          0.2674
+        ],
+        [
+          0.4726,
+          0.6359,
+          0.1582,
+          0.1957,
+          0.0,
+          0.0026,
+          0.9695,
+          0.1118,
+          0.1708,
+          0.032
+        ],
+        [
+          0.1213,
+          0.0402,
+          0.1973,
+          0.2439,
+          0.0026,
+          0.0,
+          0.0361,
+          0.9166,
+          0.0051,
+          0.62
+        ],
+        [
+          0.0766,
+          0.002,
+          0.316,
+          0.0016,
+          0.9695,
+          0.0361,
+          0.0,
+          0.0995,
+          0.2193,
+          0.6154
+        ],
+        [
+          0.6793,
+          0.2465,
+          0.6199,
+          0.2646,
+          0.1118,
+          0.9166,
+          0.0995,
+          0.0,
+          0.1379,
+          0.0145
+        ],
+        [
+          0.2922,
+          0.0237,
+          0.9184,
+          0.0765,
+          0.1708,
+          0.0051,
+          0.2193,
+          0.1379,
+          0.0,
+          0.4518
+        ],
+        [
+          0.9002,
+          0.6295,
+          0.1468,
+          0.2674,
+          0.032,
+          0.62,
+          0.6154,
+          0.0145,
+          0.4518,
+          0.0
+        ]
+      ],
+      "r_parcial": [
+        [
+          1.0,
+          -0.169,
+          0.5139,
+          0.0274,
+          0.0608,
+          -0.0661,
+          -0.5443,
+          -0.147,
+          0.0152,
+          -0.4496
+        ],
+        [
+          -0.169,
+          1.0,
+          0.5804,
+          -0.7583,
+          -0.7817,
+          -0.8159,
+          -0.3092,
+          -0.148,
+          0.2065,
+          0.7109
+        ],
+        [
+          0.5139,
+          0.5804,
+          1.0,
+          -0.5113,
+          -0.491,
+          -0.6105,
+          -0.6724,
+          -0.3262,
+          0.0839,
+          0.415
+        ],
+        [
+          0.0274,
+          -0.7583,
+          -0.5113,
+          1.0,
+          0.4127,
+          0.5947,
+          0.5866,
+          0.3422,
+          -0.0588,
+          -0.4304
+        ],
+        [
+          0.0608,
+          -0.7817,
+          -0.491,
+          0.4127,
+          1.0,
+          0.8746,
+          0.1722,
+          -0.1043,
+          -0.3725,
+          -0.1374
+        ],
+        [
+          -0.0661,
+          -0.8159,
+          -0.6105,
+          0.5947,
+          0.8746,
+          1.0,
+          0.3448,
+          0.0218,
+          -0.3965,
+          -0.1953
+        ],
+        [
+          -0.5443,
+          -0.3092,
+          -0.6724,
+          0.5866,
+          0.1722,
+          0.3448,
+          1.0,
+          0.4955,
+          0.1961,
+          0.1395
+        ],
+        [
+          -0.147,
+          -0.148,
+          -0.3262,
+          0.3422,
+          -0.1043,
+          0.0218,
+          0.4955,
+          1.0,
+          0.7673,
+          -0.2179
+        ],
+        [
+          0.0152,
+          0.2065,
+          0.0839,
+          -0.0588,
+          -0.3725,
+          -0.3965,
+          0.1961,
+          0.7673,
+          1.0,
+          -0.1594
+        ],
+        [
+          -0.4496,
+          0.7109,
+          0.415,
+          -0.4304,
+          -0.1374,
+          -0.1953,
+          0.1395,
+          -0.2179,
+          -0.1594,
+          1.0
+        ]
+      ],
+      "p_parcial": [
+        [
+          0.0,
+          0.5026,
+          0.0144,
+          0.9037,
+          0.7585,
+          0.7381,
+          0.0028,
+          0.4552,
+          0.9388,
+          0.0164
+        ],
+        [
+          0.5026,
+          0.0,
+          0.0116,
+          0.0003,
+          0.0001,
+          0.0,
+          0.2118,
+          0.5579,
+          0.411,
+          0.0009
+        ],
+        [
+          0.0144,
+          0.0116,
+          0.0,
+          0.015,
+          0.0203,
+          0.0026,
+          0.0006,
+          0.1385,
+          0.7106,
+          0.0548
+        ],
+        [
+          0.9037,
+          0.0003,
+          0.015,
+          0.0,
+          0.0563,
+          0.0035,
+          0.0041,
+          0.1191,
+          0.795,
+          0.0456
+        ],
+        [
+          0.7585,
+          0.0001,
+          0.0203,
+          0.0563,
+          0.0,
+          0.0,
+          0.3809,
+          0.5974,
+          0.0509,
+          0.4856
+        ],
+        [
+          0.7381,
+          0.0,
+          0.0026,
+          0.0035,
+          0.0,
+          0.0,
+          0.0724,
+          0.9123,
+          0.0367,
+          0.3193
+        ],
+        [
+          0.0028,
+          0.2118,
+          0.0006,
+          0.0041,
+          0.3809,
+          0.0724,
+          0.0,
+          0.0073,
+          0.3173,
+          0.4789
+        ],
+        [
+          0.4552,
+          0.5579,
+          0.1385,
+          0.1191,
+          0.5974,
+          0.9123,
+          0.0073,
+          0.0,
+          0.0,
+          0.2653
+        ],
+        [
+          0.9388,
+          0.411,
+          0.7106,
+          0.795,
+          0.0509,
+          0.0367,
+          0.3173,
+          0.0,
+          0.0,
+          0.4178
+        ],
+        [
+          0.0164,
+          0.0009,
+          0.0548,
+          0.0456,
+          0.4856,
+          0.3193,
+          0.4789,
+          0.2653,
+          0.4178,
+          0.0
+        ]
+      ],
+      "n_nivel": [
+        [
+          30,
+          20,
+          24,
+          24,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        [
+          24,
+          20,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24
+        ],
+        [
+          24,
+          20,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24
+        ],
+        [
+          30,
+          20,
+          24,
+          24,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          20,
+          24,
+          24,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          20,
+          24,
+          24,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          20,
+          24,
+          24,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          20,
+          24,
+          24,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          20,
+          24,
+          24,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      ],
+      "classificacao": [
+        [
+          "Diagonal",
+          "Sem Relação Linear Direta (ns)",
+          "Tendência Comum / Cautela (só Nível)",
+          "Tendência Comum / Cautela (só Nível)",
+          "Sem Relação Linear Direta (ns)",
+          "Sem Relação Linear Direta (ns)",
+          "Sem Relação Linear Direta (ns)",
+          "Tendência Comum / Cautela (só Nível)",
+          "Sem Relação Linear Direta (ns)",
+          "Tendência Comum / Cautela (só Nível)"
+        ],
+        [
+          "Sem Relação Linear Direta (ns)",
+          "Diagonal",
+          "Sem Relação Linear Direta (ns)",
+          "Elo Robusto (Nível + Δ)",
+          "Tendência Comum / Cautela (só Nível)",
+          "Elo Robusto (Nível + Δ)",
+          "Sem Relação Linear Direta (ns)",
+          "Sem Relação Linear Direta (ns)",
+          "Sem Relação Linear Direta (ns)",
+          "Tendência Comum / Cautela (só Nível)"
+        ],
+        [
+          "Tendência Comum / Cautela (só Nível)",
+          "Sem Relação Linear Direta (ns)",
+          "Diagonal",
+          "Sem Relação Linear Direta (ns)",
+          "Sem Relação Linear Direta (ns)",
+          "Sem Relação Linear Direta (ns)",
+          "Sem Relação Linear Direta (ns)",
+          "Sem Relação Linear Direta (ns)",
+          "Tendência Comum / Cautela (só Nível)",
+          "Sem Relação Linear Direta (ns)"
+        ],
+        [
+          "Tendência Comum / Cautela (só Nível)",
+          "Elo Robusto (Nível + Δ)",
+          "Sem Relação Linear Direta (ns)",
+          "Diagonal",
+          "Sem Relação Linear Direta (ns)",
+          "Tendência Comum / Cautela (só Nível)",
+          "Elo Robusto (Nível + Δ)",
+          "Tendência Comum / Cautela (só Nível)",
+          "Sem Relação Linear Direta (ns)",
+          "Tendência Comum / Cautela (só Nível)"
+        ],
+        [
+          "Sem Relação Linear Direta (ns)",
+          "Tendência Comum / Cautela (só Nível)",
+          "Sem Relação Linear Direta (ns)",
+          "Sem Relação Linear Direta (ns)",
+          "Diagonal",
+          "Elo Robusto (Nível + Δ)",
+          "Sem Relação Linear Direta (ns)",
+          "Sem Relação Linear Direta (ns)",
+          "Tendência Comum / Cautela (só Nível)",
+          "Sem Relação Linear Direta (ns)"
+        ],
+        [
+          "Sem Relação Linear Direta (ns)",
+          "Elo Robusto (Nível + Δ)",
+          "Sem Relação Linear Direta (ns)",
+          "Tendência Comum / Cautela (só Nível)",
+          "Elo Robusto (Nível + Δ)",
+          "Diagonal",
+          "Sem Relação Linear Direta (ns)",
+          "Sem Relação Linear Direta (ns)",
+          "Elo Robusto (Nível + Δ)",
+          "Tendência Comum / Cautela (só Nível)"
+        ],
+        [
+          "Sem Relação Linear Direta (ns)",
+          "Sem Relação Linear Direta (ns)",
+          "Sem Relação Linear Direta (ns)",
+          "Elo Robusto (Nível + Δ)",
+          "Sem Relação Linear Direta (ns)",
+          "Sem Relação Linear Direta (ns)",
+          "Diagonal",
+          "Tendência Comum / Cautela (só Nível)",
+          "Sem Relação Linear Direta (ns)",
+          "Sem Relação Linear Direta (ns)"
+        ],
+        [
+          "Tendência Comum / Cautela (só Nível)",
+          "Sem Relação Linear Direta (ns)",
+          "Sem Relação Linear Direta (ns)",
+          "Tendência Comum / Cautela (só Nível)",
+          "Sem Relação Linear Direta (ns)",
+          "Sem Relação Linear Direta (ns)",
+          "Tendência Comum / Cautela (só Nível)",
+          "Diagonal",
+          "Tendência Comum / Cautela (só Nível)",
+          "Elo Robusto (Nível + Δ)"
+        ],
+        [
+          "Sem Relação Linear Direta (ns)",
+          "Sem Relação Linear Direta (ns)",
+          "Tendência Comum / Cautela (só Nível)",
+          "Sem Relação Linear Direta (ns)",
+          "Tendência Comum / Cautela (só Nível)",
+          "Elo Robusto (Nível + Δ)",
+          "Sem Relação Linear Direta (ns)",
+          "Tendência Comum / Cautela (só Nível)",
+          "Diagonal",
+          "Sem Relação Linear Direta (ns)"
+        ],
+        [
+          "Tendência Comum / Cautela (só Nível)",
+          "Tendência Comum / Cautela (só Nível)",
+          "Sem Relação Linear Direta (ns)",
+          "Tendência Comum / Cautela (só Nível)",
+          "Sem Relação Linear Direta (ns)",
+          "Tendência Comum / Cautela (só Nível)",
+          "Sem Relação Linear Direta (ns)",
+          "Elo Robusto (Nível + Δ)",
+          "Sem Relação Linear Direta (ns)",
+          "Diagonal"
+        ]
+      ],
+      "pares_45": [
+        {
+          "var_a": "juro_real",
+          "var_b": "dbgg",
+          "rotulo_a": "Juro Real Ex-Post (% a.a.)",
+          "rotulo_b": "Dívida Bruta DBGG (% PIB)",
+          "estudos_a": "05, 07, 10, 11",
+          "estudos_b": "04, 05, 10, 11",
+          "n_nivel": 20,
+          "periodo": "2006–2025",
+          "r_nivel": -0.2328,
+          "p_nivel": 0.3233,
+          "sig_nivel": "ns",
+          "rho_spearman": -0.0586,
+          "r_delta": -0.1567,
+          "p_delta": 0.5217,
+          "sig_delta": "ns",
+          "inversao_sinal": false,
+          "r_parcial": -0.169,
+          "p_parcial": 0.5026,
+          "sig_parcial": "ns",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Sem Relação Linear Direta (ns)",
+          "nota_diagnostica": ""
+        },
+        {
+          "var_a": "juro_real",
+          "var_b": "juros_nfsp",
+          "rotulo_a": "Juro Real Ex-Post (% a.a.)",
+          "rotulo_b": "Conta de Juros NFSP (% PIB)",
+          "estudos_a": "05, 07, 10, 11",
+          "estudos_b": "05, 11",
+          "n_nivel": 24,
+          "periodo": "2002–2025",
+          "r_nivel": 0.6363,
+          "p_nivel": 0.0008,
+          "sig_nivel": "***",
+          "rho_spearman": 0.7107,
+          "r_delta": 0.2319,
+          "p_delta": 0.287,
+          "sig_delta": "ns",
+          "inversao_sinal": false,
+          "r_parcial": 0.5139,
+          "p_parcial": 0.0144,
+          "sig_parcial": "**",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Tendência Comum / Cautela (só Nível)",
+          "nota_diagnostica": ""
+        },
+        {
+          "var_a": "juro_real",
+          "var_b": "primario",
+          "rotulo_a": "Juro Real Ex-Post (% a.a.)",
+          "rotulo_b": "Resultado Primário (% PIB)",
+          "estudos_a": "05, 07, 10, 11",
+          "estudos_b": "04, 05, 10, 11",
+          "n_nivel": 24,
+          "periodo": "2002–2025",
+          "r_nivel": 0.4479,
+          "p_nivel": 0.0282,
+          "sig_nivel": "**",
+          "rho_spearman": 0.3979,
+          "r_delta": -0.0645,
+          "p_delta": 0.7701,
+          "sig_delta": "ns",
+          "inversao_sinal": true,
+          "r_parcial": 0.0274,
+          "p_parcial": 0.9037,
+          "sig_parcial": "ns",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Tendência Comum / Cautela (só Nível)",
+          "nota_diagnostica": "Perde significância ao controlar por IPCA e US10Y"
+        },
+        {
+          "var_a": "juro_real",
+          "var_b": "inv_publico",
+          "rotulo_a": "Juro Real Ex-Post (% a.a.)",
+          "rotulo_b": "Inv. Público Amplo FGV (% PIB)",
+          "estudos_a": "05, 07, 10, 11",
+          "estudos_b": "04, 06, 09",
+          "n_nivel": 30,
+          "periodo": "1996–2025",
+          "r_nivel": 0.1263,
+          "p_nivel": 0.5059,
+          "sig_nivel": "ns",
+          "rho_spearman": -0.0812,
+          "r_delta": 0.1388,
+          "p_delta": 0.4726,
+          "sig_delta": "ns",
+          "inversao_sinal": false,
+          "r_parcial": 0.0608,
+          "p_parcial": 0.7585,
+          "sig_parcial": "ns",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Sem Relação Linear Direta (ns)",
+          "nota_diagnostica": ""
+        },
+        {
+          "var_a": "juro_real",
+          "var_b": "fbkf",
+          "rotulo_a": "Juro Real Ex-Post (% a.a.)",
+          "rotulo_b": "Investimento Total FBKF (% PIB)",
+          "estudos_a": "05, 07, 10, 11",
+          "estudos_b": "06, 09",
+          "n_nivel": 30,
+          "periodo": "1996–2025",
+          "r_nivel": -0.0111,
+          "p_nivel": 0.9534,
+          "sig_nivel": "ns",
+          "rho_spearman": -0.0821,
+          "r_delta": -0.2942,
+          "p_delta": 0.1213,
+          "sig_delta": "ns",
+          "inversao_sinal": false,
+          "r_parcial": -0.0661,
+          "p_parcial": 0.7381,
+          "sig_parcial": "ns",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Sem Relação Linear Direta (ns)",
+          "nota_diagnostica": ""
+        },
+        {
+          "var_a": "juro_real",
+          "var_b": "pib_real",
+          "rotulo_a": "Juro Real Ex-Post (% a.a.)",
+          "rotulo_b": "Crescimento Real do PIB (% a.a.)",
+          "estudos_a": "05, 07, 10, 11",
+          "estudos_b": "01, 06, 11",
+          "n_nivel": 30,
+          "periodo": "1996–2025",
+          "r_nivel": 0.0187,
+          "p_nivel": 0.922,
+          "sig_nivel": "ns",
+          "rho_spearman": 0.0541,
+          "r_delta": -0.334,
+          "p_delta": 0.0766,
+          "sig_delta": "*",
+          "inversao_sinal": true,
+          "r_parcial": -0.5443,
+          "p_parcial": 0.0028,
+          "sig_parcial": "***",
+          "r_pib_i0_vs_diff": -0.141,
+          "p_pib_i0_vs_diff": 0.4657,
+          "sig_apenas_diff": false,
+          "classificacao": "Sem Relação Linear Direta (ns)",
+          "nota_diagnostica": ""
+        },
+        {
+          "var_a": "juro_real",
+          "var_b": "industria",
+          "rotulo_a": "Juro Real Ex-Post (% a.a.)",
+          "rotulo_b": "Indústria de Transf. (% VA)",
+          "estudos_a": "05, 07, 10, 11",
+          "estudos_b": "01, 06, 09",
+          "n_nivel": 30,
+          "periodo": "1996–2025",
+          "r_nivel": 0.3924,
+          "p_nivel": 0.0319,
+          "sig_nivel": "**",
+          "rho_spearman": 0.5564,
+          "r_delta": 0.0802,
+          "p_delta": 0.6793,
+          "sig_delta": "ns",
+          "inversao_sinal": false,
+          "r_parcial": -0.147,
+          "p_parcial": 0.4552,
+          "sig_parcial": "ns",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Tendência Comum / Cautela (só Nível)",
+          "nota_diagnostica": "Perde significância ao controlar por IPCA e US10Y"
+        },
+        {
+          "var_a": "juro_real",
+          "var_b": "transacoes_correntes",
+          "rotulo_a": "Juro Real Ex-Post (% a.a.)",
+          "rotulo_b": "Transações Correntes (% PIB)",
+          "estudos_a": "05, 07, 10, 11",
+          "estudos_b": "09, 11",
+          "n_nivel": 30,
+          "periodo": "1996–2025",
+          "r_nivel": 0.0189,
+          "p_nivel": 0.9209,
+          "sig_nivel": "ns",
+          "rho_spearman": 0.0943,
+          "r_delta": 0.2025,
+          "p_delta": 0.2922,
+          "sig_delta": "ns",
+          "inversao_sinal": false,
+          "r_parcial": 0.0152,
+          "p_parcial": 0.9388,
+          "sig_parcial": "ns",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Sem Relação Linear Direta (ns)",
+          "nota_diagnostica": ""
+        },
+        {
+          "var_a": "juro_real",
+          "var_b": "sm_real",
+          "rotulo_a": "Juro Real Ex-Post (% a.a.)",
+          "rotulo_b": "Salário Mínimo Real (R$ const.)",
+          "estudos_a": "05, 07, 10, 11",
+          "estudos_b": "01, 06, 08",
+          "n_nivel": 30,
+          "periodo": "1996–2025",
+          "r_nivel": -0.7255,
+          "p_nivel": 0.0,
+          "sig_nivel": "***",
+          "rho_spearman": -0.6245,
+          "r_delta": -0.0244,
+          "p_delta": 0.9002,
+          "sig_delta": "ns",
+          "inversao_sinal": false,
+          "r_parcial": -0.4496,
+          "p_parcial": 0.0164,
+          "sig_parcial": "**",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Tendência Comum / Cautela (só Nível)",
+          "nota_diagnostica": ""
+        },
+        {
+          "var_a": "dbgg",
+          "var_b": "juros_nfsp",
+          "rotulo_a": "Dívida Bruta DBGG (% PIB)",
+          "rotulo_b": "Conta de Juros NFSP (% PIB)",
+          "estudos_a": "04, 05, 10, 11",
+          "estudos_b": "05, 11",
+          "n_nivel": 20,
+          "periodo": "2006–2025",
+          "r_nivel": 0.2215,
+          "p_nivel": 0.3479,
+          "sig_nivel": "ns",
+          "rho_spearman": 0.1783,
+          "r_delta": -0.0319,
+          "p_delta": 0.8969,
+          "sig_delta": "ns",
+          "inversao_sinal": true,
+          "r_parcial": 0.5804,
+          "p_parcial": 0.0116,
+          "sig_parcial": "**",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Sem Relação Linear Direta (ns)",
+          "nota_diagnostica": ""
+        },
+        {
+          "var_a": "dbgg",
+          "var_b": "primario",
+          "rotulo_a": "Dívida Bruta DBGG (% PIB)",
+          "rotulo_b": "Resultado Primário (% PIB)",
+          "estudos_a": "04, 05, 10, 11",
+          "estudos_b": "04, 05, 10, 11",
+          "n_nivel": 20,
+          "periodo": "2006–2025",
+          "r_nivel": -0.7695,
+          "p_nivel": 0.0001,
+          "sig_nivel": "***",
+          "rho_spearman": -0.6571,
+          "r_delta": -0.7577,
+          "p_delta": 0.0002,
+          "sig_delta": "***",
+          "inversao_sinal": false,
+          "r_parcial": -0.7583,
+          "p_parcial": 0.0003,
+          "sig_parcial": "***",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Elo Robusto (Nível + Δ)",
+          "nota_diagnostica": ""
+        },
+        {
+          "var_a": "dbgg",
+          "var_b": "inv_publico",
+          "rotulo_a": "Dívida Bruta DBGG (% PIB)",
+          "rotulo_b": "Inv. Público Amplo FGV (% PIB)",
+          "estudos_a": "04, 05, 10, 11",
+          "estudos_b": "04, 06, 09",
+          "n_nivel": 20,
+          "periodo": "2006–2025",
+          "r_nivel": -0.7881,
+          "p_nivel": 0.0,
+          "sig_nivel": "***",
+          "rho_spearman": -0.7263,
+          "r_delta": -0.1161,
+          "p_delta": 0.6359,
+          "sig_delta": "ns",
+          "inversao_sinal": false,
+          "r_parcial": -0.7817,
+          "p_parcial": 0.0001,
+          "sig_parcial": "***",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Tendência Comum / Cautela (só Nível)",
+          "nota_diagnostica": ""
+        },
+        {
+          "var_a": "dbgg",
+          "var_b": "fbkf",
+          "rotulo_a": "Dívida Bruta DBGG (% PIB)",
+          "rotulo_b": "Investimento Total FBKF (% PIB)",
+          "estudos_a": "04, 05, 10, 11",
+          "estudos_b": "06, 09",
+          "n_nivel": 20,
+          "periodo": "2006–2025",
+          "r_nivel": -0.7958,
+          "p_nivel": 0.0,
+          "sig_nivel": "***",
+          "rho_spearman": -0.7579,
+          "r_delta": -0.4742,
+          "p_delta": 0.0402,
+          "sig_delta": "**",
+          "inversao_sinal": false,
+          "r_parcial": -0.8159,
+          "p_parcial": 0.0,
+          "sig_parcial": "***",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Elo Robusto (Nível + Δ)",
+          "nota_diagnostica": ""
+        },
+        {
+          "var_a": "dbgg",
+          "var_b": "pib_real",
+          "rotulo_a": "Dívida Bruta DBGG (% PIB)",
+          "rotulo_b": "Crescimento Real do PIB (% a.a.)",
+          "estudos_a": "04, 05, 10, 11",
+          "estudos_b": "01, 06, 11",
+          "n_nivel": 20,
+          "periodo": "2006–2025",
+          "r_nivel": -0.404,
+          "p_nivel": 0.0773,
+          "sig_nivel": "*",
+          "rho_spearman": -0.3203,
+          "r_delta": -0.6614,
+          "p_delta": 0.002,
+          "sig_delta": "***",
+          "inversao_sinal": false,
+          "r_parcial": -0.3092,
+          "p_parcial": 0.2118,
+          "sig_parcial": "ns",
+          "r_pib_i0_vs_diff": -0.7812,
+          "p_pib_i0_vs_diff": 0.0001,
+          "sig_apenas_diff": true,
+          "classificacao": "Sem Relação Linear Direta (ns)",
+          "nota_diagnostica": "Atenção: significativo em Δ (r_Δ=-0.661, p=0.0020), mas mascarado em nível por quebras de regime"
+        },
+        {
+          "var_a": "dbgg",
+          "var_b": "industria",
+          "rotulo_a": "Dívida Bruta DBGG (% PIB)",
+          "rotulo_b": "Indústria de Transf. (% VA)",
+          "estudos_a": "04, 05, 10, 11",
+          "estudos_b": "01, 06, 09",
+          "n_nivel": 20,
+          "periodo": "2006–2025",
+          "r_nivel": -0.3084,
+          "p_nivel": 0.1859,
+          "sig_nivel": "ns",
+          "rho_spearman": -0.206,
+          "r_delta": -0.2795,
+          "p_delta": 0.2465,
+          "sig_delta": "ns",
+          "inversao_sinal": false,
+          "r_parcial": -0.148,
+          "p_parcial": 0.5579,
+          "sig_parcial": "ns",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Sem Relação Linear Direta (ns)",
+          "nota_diagnostica": ""
+        },
+        {
+          "var_a": "dbgg",
+          "var_b": "transacoes_correntes",
+          "rotulo_a": "Dívida Bruta DBGG (% PIB)",
+          "rotulo_b": "Transações Correntes (% PIB)",
+          "estudos_a": "04, 05, 10, 11",
+          "estudos_b": "09, 11",
+          "n_nivel": 20,
+          "periodo": "2006–2025",
+          "r_nivel": 0.1335,
+          "p_nivel": 0.5748,
+          "sig_nivel": "ns",
+          "rho_spearman": 0.2962,
+          "r_delta": 0.5161,
+          "p_delta": 0.0237,
+          "sig_delta": "**",
+          "inversao_sinal": false,
+          "r_parcial": 0.2065,
+          "p_parcial": 0.411,
+          "sig_parcial": "ns",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": true,
+          "classificacao": "Sem Relação Linear Direta (ns)",
+          "nota_diagnostica": "Atenção: significativo em Δ (r_Δ=+0.516, p=0.0237), mas mascarado em nível por quebras de regime"
+        },
+        {
+          "var_a": "dbgg",
+          "var_b": "sm_real",
+          "rotulo_a": "Dívida Bruta DBGG (% PIB)",
+          "rotulo_b": "Salário Mínimo Real (R$ const.)",
+          "estudos_a": "04, 05, 10, 11",
+          "estudos_b": "01, 06, 08",
+          "n_nivel": 20,
+          "periodo": "2006–2025",
+          "r_nivel": 0.7328,
+          "p_nivel": 0.0002,
+          "sig_nivel": "***",
+          "rho_spearman": 0.812,
+          "r_delta": 0.1183,
+          "p_delta": 0.6295,
+          "sig_delta": "ns",
+          "inversao_sinal": false,
+          "r_parcial": 0.7109,
+          "p_parcial": 0.0009,
+          "sig_parcial": "***",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Tendência Comum / Cautela (só Nível)",
+          "nota_diagnostica": ""
+        },
+        {
+          "var_a": "juros_nfsp",
+          "var_b": "primario",
+          "rotulo_a": "Conta de Juros NFSP (% PIB)",
+          "rotulo_b": "Resultado Primário (% PIB)",
+          "estudos_a": "05, 11",
+          "estudos_b": "04, 05, 10, 11",
+          "n_nivel": 24,
+          "periodo": "2002–2025",
+          "r_nivel": 0.1845,
+          "p_nivel": 0.3881,
+          "sig_nivel": "ns",
+          "rho_spearman": 0.1558,
+          "r_delta": 0.1668,
+          "p_delta": 0.4468,
+          "sig_delta": "ns",
+          "inversao_sinal": false,
+          "r_parcial": -0.5113,
+          "p_parcial": 0.015,
+          "sig_parcial": "**",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Sem Relação Linear Direta (ns)",
+          "nota_diagnostica": ""
+        },
+        {
+          "var_a": "juros_nfsp",
+          "var_b": "inv_publico",
+          "rotulo_a": "Conta de Juros NFSP (% PIB)",
+          "rotulo_b": "Inv. Público Amplo FGV (% PIB)",
+          "estudos_a": "05, 11",
+          "estudos_b": "04, 06, 09",
+          "n_nivel": 24,
+          "periodo": "2002–2025",
+          "r_nivel": -0.3073,
+          "p_nivel": 0.1441,
+          "sig_nivel": "ns",
+          "rho_spearman": -0.2053,
+          "r_delta": -0.3041,
+          "p_delta": 0.1582,
+          "sig_delta": "ns",
+          "inversao_sinal": false,
+          "r_parcial": -0.491,
+          "p_parcial": 0.0203,
+          "sig_parcial": "**",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Sem Relação Linear Direta (ns)",
+          "nota_diagnostica": ""
+        },
+        {
+          "var_a": "juros_nfsp",
+          "var_b": "fbkf",
+          "rotulo_a": "Conta de Juros NFSP (% PIB)",
+          "rotulo_b": "Investimento Total FBKF (% PIB)",
+          "estudos_a": "05, 11",
+          "estudos_b": "06, 09",
+          "n_nivel": 24,
+          "periodo": "2002–2025",
+          "r_nivel": -0.3768,
+          "p_nivel": 0.0696,
+          "sig_nivel": "*",
+          "rho_spearman": -0.3545,
+          "r_delta": -0.279,
+          "p_delta": 0.1973,
+          "sig_delta": "ns",
+          "inversao_sinal": false,
+          "r_parcial": -0.6105,
+          "p_parcial": 0.0026,
+          "sig_parcial": "***",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Sem Relação Linear Direta (ns)",
+          "nota_diagnostica": ""
+        },
+        {
+          "var_a": "juros_nfsp",
+          "var_b": "pib_real",
+          "rotulo_a": "Conta de Juros NFSP (% PIB)",
+          "rotulo_b": "Crescimento Real do PIB (% a.a.)",
+          "estudos_a": "05, 11",
+          "estudos_b": "01, 06, 11",
+          "n_nivel": 24,
+          "periodo": "2002–2025",
+          "r_nivel": -0.0846,
+          "p_nivel": 0.6942,
+          "sig_nivel": "ns",
+          "rho_spearman": 0.013,
+          "r_delta": -0.2187,
+          "p_delta": 0.316,
+          "sig_delta": "ns",
+          "inversao_sinal": false,
+          "r_parcial": -0.6724,
+          "p_parcial": 0.0006,
+          "sig_parcial": "***",
+          "r_pib_i0_vs_diff": -0.119,
+          "p_pib_i0_vs_diff": 0.5885,
+          "sig_apenas_diff": false,
+          "classificacao": "Sem Relação Linear Direta (ns)",
+          "nota_diagnostica": ""
+        },
+        {
+          "var_a": "juros_nfsp",
+          "var_b": "industria",
+          "rotulo_a": "Conta de Juros NFSP (% PIB)",
+          "rotulo_b": "Indústria de Transf. (% VA)",
+          "estudos_a": "05, 11",
+          "estudos_b": "01, 06, 09",
+          "n_nivel": 24,
+          "periodo": "2002–2025",
+          "r_nivel": 0.3343,
+          "p_nivel": 0.1103,
+          "sig_nivel": "ns",
+          "rho_spearman": 0.3706,
+          "r_delta": 0.1092,
+          "p_delta": 0.6199,
+          "sig_delta": "ns",
+          "inversao_sinal": false,
+          "r_parcial": -0.3262,
+          "p_parcial": 0.1385,
+          "sig_parcial": "ns",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Sem Relação Linear Direta (ns)",
+          "nota_diagnostica": ""
+        },
+        {
+          "var_a": "juros_nfsp",
+          "var_b": "transacoes_correntes",
+          "rotulo_a": "Conta de Juros NFSP (% PIB)",
+          "rotulo_b": "Transações Correntes (% PIB)",
+          "estudos_a": "05, 11",
+          "estudos_b": "09, 11",
+          "n_nivel": 24,
+          "periodo": "2002–2025",
+          "r_nivel": 0.3556,
+          "p_nivel": 0.0881,
+          "sig_nivel": "*",
+          "rho_spearman": 0.411,
+          "r_delta": -0.0226,
+          "p_delta": 0.9184,
+          "sig_delta": "ns",
+          "inversao_sinal": true,
+          "r_parcial": 0.0839,
+          "p_parcial": 0.7106,
+          "sig_parcial": "ns",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Tendência Comum / Cautela (só Nível)",
+          "nota_diagnostica": "Perde significância ao controlar por IPCA e US10Y"
+        },
+        {
+          "var_a": "juros_nfsp",
+          "var_b": "sm_real",
+          "rotulo_a": "Conta de Juros NFSP (% PIB)",
+          "rotulo_b": "Salário Mínimo Real (R$ const.)",
+          "estudos_a": "05, 11",
+          "estudos_b": "01, 06, 08",
+          "n_nivel": 24,
+          "periodo": "2002–2025",
+          "r_nivel": -0.2941,
+          "p_nivel": 0.163,
+          "sig_nivel": "ns",
+          "rho_spearman": -0.1622,
+          "r_delta": -0.3123,
+          "p_delta": 0.1468,
+          "sig_delta": "ns",
+          "inversao_sinal": false,
+          "r_parcial": 0.415,
+          "p_parcial": 0.0548,
+          "sig_parcial": "*",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Sem Relação Linear Direta (ns)",
+          "nota_diagnostica": ""
+        },
+        {
+          "var_a": "primario",
+          "var_b": "inv_publico",
+          "rotulo_a": "Resultado Primário (% PIB)",
+          "rotulo_b": "Inv. Público Amplo FGV (% PIB)",
+          "estudos_a": "04, 05, 10, 11",
+          "estudos_b": "04, 06, 09",
+          "n_nivel": 24,
+          "periodo": "2002–2025",
+          "r_nivel": 0.3485,
+          "p_nivel": 0.0951,
+          "sig_nivel": "*",
+          "rho_spearman": 0.3114,
+          "r_delta": -0.28,
+          "p_delta": 0.1957,
+          "sig_delta": "ns",
+          "inversao_sinal": true,
+          "r_parcial": 0.4127,
+          "p_parcial": 0.0563,
+          "sig_parcial": "*",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Sem Relação Linear Direta (ns)",
+          "nota_diagnostica": ""
+        },
+        {
+          "var_a": "primario",
+          "var_b": "fbkf",
+          "rotulo_a": "Resultado Primário (% PIB)",
+          "rotulo_b": "Investimento Total FBKF (% PIB)",
+          "estudos_a": "04, 05, 10, 11",
+          "estudos_b": "06, 09",
+          "n_nivel": 24,
+          "periodo": "2002–2025",
+          "r_nivel": 0.4564,
+          "p_nivel": 0.025,
+          "sig_nivel": "**",
+          "rho_spearman": 0.4897,
+          "r_delta": 0.2531,
+          "p_delta": 0.2439,
+          "sig_delta": "ns",
+          "inversao_sinal": false,
+          "r_parcial": 0.5947,
+          "p_parcial": 0.0035,
+          "sig_parcial": "***",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Tendência Comum / Cautela (só Nível)",
+          "nota_diagnostica": ""
+        },
+        {
+          "var_a": "primario",
+          "var_b": "pib_real",
+          "rotulo_a": "Resultado Primário (% PIB)",
+          "rotulo_b": "Crescimento Real do PIB (% a.a.)",
+          "estudos_a": "04, 05, 10, 11",
+          "estudos_b": "01, 06, 11",
+          "n_nivel": 24,
+          "periodo": "2002–2025",
+          "r_nivel": 0.694,
+          "p_nivel": 0.0002,
+          "sig_nivel": "***",
+          "rho_spearman": 0.6258,
+          "r_delta": 0.6191,
+          "p_delta": 0.0016,
+          "sig_delta": "***",
+          "inversao_sinal": false,
+          "r_parcial": 0.5866,
+          "p_parcial": 0.0041,
+          "sig_parcial": "***",
+          "r_pib_i0_vs_diff": 0.4827,
+          "p_pib_i0_vs_diff": 0.0196,
+          "sig_apenas_diff": false,
+          "classificacao": "Elo Robusto (Nível + Δ)",
+          "nota_diagnostica": "Sensib. PIB já I(0) vs Δ: r=+0.483 (p=0.0196)"
+        },
+        {
+          "var_a": "primario",
+          "var_b": "industria",
+          "rotulo_a": "Resultado Primário (% PIB)",
+          "rotulo_b": "Indústria de Transf. (% VA)",
+          "estudos_a": "04, 05, 10, 11",
+          "estudos_b": "01, 06, 09",
+          "n_nivel": 24,
+          "periodo": "2002–2025",
+          "r_nivel": 0.6517,
+          "p_nivel": 0.0006,
+          "sig_nivel": "***",
+          "rho_spearman": 0.7563,
+          "r_delta": 0.2427,
+          "p_delta": 0.2646,
+          "sig_delta": "ns",
+          "inversao_sinal": false,
+          "r_parcial": 0.3422,
+          "p_parcial": 0.1191,
+          "sig_parcial": "ns",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Tendência Comum / Cautela (só Nível)",
+          "nota_diagnostica": "Perde significância ao controlar por IPCA e US10Y"
+        },
+        {
+          "var_a": "primario",
+          "var_b": "transacoes_correntes",
+          "rotulo_a": "Resultado Primário (% PIB)",
+          "rotulo_b": "Transações Correntes (% PIB)",
+          "estudos_a": "04, 05, 10, 11",
+          "estudos_b": "09, 11",
+          "n_nivel": 24,
+          "periodo": "2002–2025",
+          "r_nivel": 0.2791,
+          "p_nivel": 0.1866,
+          "sig_nivel": "ns",
+          "rho_spearman": 0.3083,
+          "r_delta": -0.3766,
+          "p_delta": 0.0765,
+          "sig_delta": "*",
+          "inversao_sinal": true,
+          "r_parcial": -0.0588,
+          "p_parcial": 0.795,
+          "sig_parcial": "ns",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Sem Relação Linear Direta (ns)",
+          "nota_diagnostica": ""
+        },
+        {
+          "var_a": "primario",
+          "var_b": "sm_real",
+          "rotulo_a": "Resultado Primário (% PIB)",
+          "rotulo_b": "Salário Mínimo Real (R$ const.)",
+          "estudos_a": "04, 05, 10, 11",
+          "estudos_b": "01, 06, 08",
+          "n_nivel": 24,
+          "periodo": "2002–2025",
+          "r_nivel": -0.6881,
+          "p_nivel": 0.0002,
+          "sig_nivel": "***",
+          "rho_spearman": -0.8376,
+          "r_delta": -0.2413,
+          "p_delta": 0.2674,
+          "sig_delta": "ns",
+          "inversao_sinal": false,
+          "r_parcial": -0.4304,
+          "p_parcial": 0.0456,
+          "sig_parcial": "**",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Tendência Comum / Cautela (só Nível)",
+          "nota_diagnostica": ""
+        },
+        {
+          "var_a": "inv_publico",
+          "var_b": "fbkf",
+          "rotulo_a": "Inv. Público Amplo FGV (% PIB)",
+          "rotulo_b": "Investimento Total FBKF (% PIB)",
+          "estudos_a": "04, 06, 09",
+          "estudos_b": "06, 09",
+          "n_nivel": 30,
+          "periodo": "1996–2025",
+          "r_nivel": 0.8538,
+          "p_nivel": 0.0,
+          "sig_nivel": "***",
+          "rho_spearman": 0.8091,
+          "r_delta": 0.5379,
+          "p_delta": 0.0026,
+          "sig_delta": "***",
+          "inversao_sinal": false,
+          "r_parcial": 0.8746,
+          "p_parcial": 0.0,
+          "sig_parcial": "***",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Elo Robusto (Nível + Δ)",
+          "nota_diagnostica": "Contém parcela parte-todo contábil (~15%–23% da FBKF): na regressão limpa, β = +1,08*** descarta crowding-out 1:1, e o efeito indutor sobre o investimento privado (E07) pós-2008 é marginal (p = 0,0683)."
+        },
+        {
+          "var_a": "inv_publico",
+          "var_b": "pib_real",
+          "rotulo_a": "Inv. Público Amplo FGV (% PIB)",
+          "rotulo_b": "Crescimento Real do PIB (% a.a.)",
+          "estudos_a": "04, 06, 09",
+          "estudos_b": "01, 06, 11",
+          "n_nivel": 30,
+          "periodo": "1996–2025",
+          "r_nivel": 0.1986,
+          "p_nivel": 0.2927,
+          "sig_nivel": "ns",
+          "rho_spearman": 0.1239,
+          "r_delta": 0.0074,
+          "p_delta": 0.9695,
+          "sig_delta": "ns",
+          "inversao_sinal": false,
+          "r_parcial": 0.1722,
+          "p_parcial": 0.3809,
+          "sig_parcial": "ns",
+          "r_pib_i0_vs_diff": 0.3054,
+          "p_pib_i0_vs_diff": 0.1072,
+          "sig_apenas_diff": false,
+          "classificacao": "Sem Relação Linear Direta (ns)",
+          "nota_diagnostica": ""
+        },
+        {
+          "var_a": "inv_publico",
+          "var_b": "industria",
+          "rotulo_a": "Inv. Público Amplo FGV (% PIB)",
+          "rotulo_b": "Indústria de Transf. (% VA)",
+          "estudos_a": "04, 06, 09",
+          "estudos_b": "01, 06, 09",
+          "n_nivel": 30,
+          "periodo": "1996–2025",
+          "r_nivel": -0.0278,
+          "p_nivel": 0.8841,
+          "sig_nivel": "ns",
+          "rho_spearman": 0.0051,
+          "r_delta": -0.3016,
+          "p_delta": 0.1118,
+          "sig_delta": "ns",
+          "inversao_sinal": false,
+          "r_parcial": -0.1043,
+          "p_parcial": 0.5974,
+          "sig_parcial": "ns",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Sem Relação Linear Direta (ns)",
+          "nota_diagnostica": ""
+        },
+        {
+          "var_a": "inv_publico",
+          "var_b": "transacoes_correntes",
+          "rotulo_a": "Inv. Público Amplo FGV (% PIB)",
+          "rotulo_b": "Transações Correntes (% PIB)",
+          "estudos_a": "04, 06, 09",
+          "estudos_b": "09, 11",
+          "n_nivel": 30,
+          "periodo": "1996–2025",
+          "r_nivel": -0.3667,
+          "p_nivel": 0.0462,
+          "sig_nivel": "**",
+          "rho_spearman": -0.3333,
+          "r_delta": -0.2614,
+          "p_delta": 0.1708,
+          "sig_delta": "ns",
+          "inversao_sinal": false,
+          "r_parcial": -0.3725,
+          "p_parcial": 0.0509,
+          "sig_parcial": "*",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Tendência Comum / Cautela (só Nível)",
+          "nota_diagnostica": "Perde significância ao controlar por IPCA e US10Y"
+        },
+        {
+          "var_a": "inv_publico",
+          "var_b": "sm_real",
+          "rotulo_a": "Inv. Público Amplo FGV (% PIB)",
+          "rotulo_b": "Salário Mínimo Real (R$ const.)",
+          "estudos_a": "04, 06, 09",
+          "estudos_b": "01, 06, 08",
+          "n_nivel": 30,
+          "periodo": "1996–2025",
+          "r_nivel": -0.1432,
+          "p_nivel": 0.4502,
+          "sig_nivel": "ns",
+          "rho_spearman": -0.2498,
+          "r_delta": 0.399,
+          "p_delta": 0.032,
+          "sig_delta": "**",
+          "inversao_sinal": true,
+          "r_parcial": -0.1374,
+          "p_parcial": 0.4856,
+          "sig_parcial": "ns",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": true,
+          "classificacao": "Sem Relação Linear Direta (ns)",
+          "nota_diagnostica": "Atenção: significativo em Δ (r_Δ=+0.399, p=0.0320), mas mascarado em nível por quebras de regime"
+        },
+        {
+          "var_a": "fbkf",
+          "var_b": "pib_real",
+          "rotulo_a": "Investimento Total FBKF (% PIB)",
+          "rotulo_b": "Crescimento Real do PIB (% a.a.)",
+          "estudos_a": "06, 09",
+          "estudos_b": "01, 06, 11",
+          "n_nivel": 30,
+          "periodo": "1996–2025",
+          "r_nivel": 0.3332,
+          "p_nivel": 0.072,
+          "sig_nivel": "*",
+          "rho_spearman": 0.2925,
+          "r_delta": 0.3908,
+          "p_delta": 0.0361,
+          "sig_delta": "**",
+          "inversao_sinal": false,
+          "r_parcial": 0.3448,
+          "p_parcial": 0.0724,
+          "sig_parcial": "*",
+          "r_pib_i0_vs_diff": 0.6464,
+          "p_pib_i0_vs_diff": 0.0002,
+          "sig_apenas_diff": true,
+          "classificacao": "Sem Relação Linear Direta (ns)",
+          "nota_diagnostica": "Atenção: significativo em Δ (r_Δ=+0.391, p=0.0361), mas mascarado em nível por quebras de regime"
+        },
+        {
+          "var_a": "fbkf",
+          "var_b": "industria",
+          "rotulo_a": "Investimento Total FBKF (% PIB)",
+          "rotulo_b": "Indústria de Transf. (% VA)",
+          "estudos_a": "06, 09",
+          "estudos_b": "01, 06, 09",
+          "n_nivel": 30,
+          "periodo": "1996–2025",
+          "r_nivel": 0.0714,
+          "p_nivel": 0.7078,
+          "sig_nivel": "ns",
+          "rho_spearman": 0.1097,
+          "r_delta": -0.0203,
+          "p_delta": 0.9166,
+          "sig_delta": "ns",
+          "inversao_sinal": true,
+          "r_parcial": 0.0218,
+          "p_parcial": 0.9123,
+          "sig_parcial": "ns",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Sem Relação Linear Direta (ns)",
+          "nota_diagnostica": ""
+        },
+        {
+          "var_a": "fbkf",
+          "var_b": "transacoes_correntes",
+          "rotulo_a": "Investimento Total FBKF (% PIB)",
+          "rotulo_b": "Transações Correntes (% PIB)",
+          "estudos_a": "06, 09",
+          "estudos_b": "09, 11",
+          "n_nivel": 30,
+          "periodo": "1996–2025",
+          "r_nivel": -0.3993,
+          "p_nivel": 0.0288,
+          "sig_nivel": "**",
+          "rho_spearman": -0.4759,
+          "r_delta": -0.5062,
+          "p_delta": 0.0051,
+          "sig_delta": "***",
+          "inversao_sinal": false,
+          "r_parcial": -0.3965,
+          "p_parcial": 0.0367,
+          "sig_parcial": "**",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Elo Robusto (Nível + Δ)",
+          "nota_diagnostica": ""
+        },
+        {
+          "var_a": "fbkf",
+          "var_b": "sm_real",
+          "rotulo_a": "Investimento Total FBKF (% PIB)",
+          "rotulo_b": "Salário Mínimo Real (R$ const.)",
+          "estudos_a": "06, 09",
+          "estudos_b": "01, 06, 08",
+          "n_nivel": 30,
+          "periodo": "1996–2025",
+          "r_nivel": -0.2061,
+          "p_nivel": 0.2746,
+          "sig_nivel": "ns",
+          "rho_spearman": -0.4545,
+          "r_delta": 0.0961,
+          "p_delta": 0.62,
+          "sig_delta": "ns",
+          "inversao_sinal": true,
+          "r_parcial": -0.1953,
+          "p_parcial": 0.3193,
+          "sig_parcial": "ns",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Tendência Comum / Cautela (só Nível)",
+          "nota_diagnostica": "Perde significância ao controlar por IPCA e US10Y"
+        },
+        {
+          "var_a": "pib_real",
+          "var_b": "industria",
+          "rotulo_a": "Crescimento Real do PIB (% a.a.)",
+          "rotulo_b": "Indústria de Transf. (% VA)",
+          "estudos_a": "01, 06, 11",
+          "estudos_b": "01, 06, 09",
+          "n_nivel": 30,
+          "periodo": "1996–2025",
+          "r_nivel": 0.5758,
+          "p_nivel": 0.0009,
+          "sig_nivel": "***",
+          "rho_spearman": 0.535,
+          "r_delta": 0.3119,
+          "p_delta": 0.0995,
+          "sig_delta": "*",
+          "inversao_sinal": false,
+          "r_parcial": 0.4955,
+          "p_parcial": 0.0073,
+          "sig_parcial": "***",
+          "r_pib_i0_vs_diff": 0.0137,
+          "p_pib_i0_vs_diff": 0.9436,
+          "sig_apenas_diff": false,
+          "classificacao": "Tendência Comum / Cautela (só Nível)",
+          "nota_diagnostica": ""
+        },
+        {
+          "var_a": "pib_real",
+          "var_b": "transacoes_correntes",
+          "rotulo_a": "Crescimento Real do PIB (% a.a.)",
+          "rotulo_b": "Transações Correntes (% PIB)",
+          "estudos_a": "01, 06, 11",
+          "estudos_b": "09, 11",
+          "n_nivel": 30,
+          "periodo": "1996–2025",
+          "r_nivel": 0.1855,
+          "p_nivel": 0.3265,
+          "sig_nivel": "ns",
+          "rho_spearman": 0.1831,
+          "r_delta": -0.2352,
+          "p_delta": 0.2193,
+          "sig_delta": "ns",
+          "inversao_sinal": true,
+          "r_parcial": 0.1961,
+          "p_parcial": 0.3173,
+          "sig_parcial": "ns",
+          "r_pib_i0_vs_diff": -0.4676,
+          "p_pib_i0_vs_diff": 0.0105,
+          "sig_apenas_diff": false,
+          "classificacao": "Sem Relação Linear Direta (ns)",
+          "nota_diagnostica": "Sensib. PIB já I(0) vs Δ: r=-0.468 (p=0.0105)"
+        },
+        {
+          "var_a": "pib_real",
+          "var_b": "sm_real",
+          "rotulo_a": "Crescimento Real do PIB (% a.a.)",
+          "rotulo_b": "Salário Mínimo Real (R$ const.)",
+          "estudos_a": "01, 06, 11",
+          "estudos_b": "01, 06, 08",
+          "n_nivel": 30,
+          "periodo": "1996–2025",
+          "r_nivel": -0.194,
+          "p_nivel": 0.3042,
+          "sig_nivel": "ns",
+          "rho_spearman": -0.1239,
+          "r_delta": -0.0973,
+          "p_delta": 0.6154,
+          "sig_delta": "ns",
+          "inversao_sinal": false,
+          "r_parcial": 0.1395,
+          "p_parcial": 0.4789,
+          "sig_parcial": "ns",
+          "r_pib_i0_vs_diff": 0.2216,
+          "p_pib_i0_vs_diff": 0.248,
+          "sig_apenas_diff": false,
+          "classificacao": "Sem Relação Linear Direta (ns)",
+          "nota_diagnostica": ""
+        },
+        {
+          "var_a": "industria",
+          "var_b": "transacoes_correntes",
+          "rotulo_a": "Indústria de Transf. (% VA)",
+          "rotulo_b": "Transações Correntes (% PIB)",
+          "estudos_a": "01, 06, 09",
+          "estudos_b": "09, 11",
+          "n_nivel": 30,
+          "periodo": "1996–2025",
+          "r_nivel": 0.6149,
+          "p_nivel": 0.0003,
+          "sig_nivel": "***",
+          "rho_spearman": 0.4615,
+          "r_delta": 0.2823,
+          "p_delta": 0.1379,
+          "sig_delta": "ns",
+          "inversao_sinal": false,
+          "r_parcial": 0.7673,
+          "p_parcial": 0.0,
+          "sig_parcial": "***",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Tendência Comum / Cautela (só Nível)",
+          "nota_diagnostica": ""
+        },
+        {
+          "var_a": "industria",
+          "var_b": "sm_real",
+          "rotulo_a": "Indústria de Transf. (% VA)",
+          "rotulo_b": "Salário Mínimo Real (R$ const.)",
+          "estudos_a": "01, 06, 09",
+          "estudos_b": "01, 06, 08",
+          "n_nivel": 30,
+          "periodo": "1996–2025",
+          "r_nivel": -0.5782,
+          "p_nivel": 0.0008,
+          "sig_nivel": "***",
+          "rho_spearman": -0.5186,
+          "r_delta": -0.4491,
+          "p_delta": 0.0145,
+          "sig_delta": "**",
+          "inversao_sinal": false,
+          "r_parcial": -0.2179,
+          "p_parcial": 0.2653,
+          "sig_parcial": "ns",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Elo Robusto (Nível + Δ)",
+          "nota_diagnostica": "Perde significância na parcial (p = 0,265) e zera no volume físico real da indústria (r = +0,066, p = 0,73) — efeito de preços relativos (% VA), não contração industrial pelo SM."
+        },
+        {
+          "var_a": "transacoes_correntes",
+          "var_b": "sm_real",
+          "rotulo_a": "Transações Correntes (% PIB)",
+          "rotulo_b": "Salário Mínimo Real (R$ const.)",
+          "estudos_a": "09, 11",
+          "estudos_b": "01, 06, 08",
+          "n_nivel": 30,
+          "periodo": "1996–2025",
+          "r_nivel": -0.0697,
+          "p_nivel": 0.7144,
+          "sig_nivel": "ns",
+          "rho_spearman": 0.1609,
+          "r_delta": -0.1454,
+          "p_delta": 0.4518,
+          "sig_delta": "ns",
+          "inversao_sinal": false,
+          "r_parcial": -0.1594,
+          "p_parcial": 0.4178,
+          "sig_parcial": "ns",
+          "r_pib_i0_vs_diff": null,
+          "p_pib_i0_vs_diff": null,
+          "sig_apenas_diff": false,
+          "classificacao": "Sem Relação Linear Direta (ns)",
+          "nota_diagnostica": ""
+        }
+      ]
+    },
+    "marcos_8": [
+      {
+        "ordem": 1,
+        "periodo": "1989–1994",
+        "n_anos": 6,
+        "marco_institucional": "Pré-Real / Hiperinflação (Planos Collor, Itamar, URV)",
+        "atores_responsaveis": "Executivo + Congresso + BCB",
+        "pib_real_media_pct": 1.68,
+        "ipca_media_pct": 1429.87,
+        "ipca_mediana_pct": 1370.03,
+        "selic_media_pct": 1643.36,
+        "juro_real_expost_media_pct": null,
+        "juro_real_exante_media_pct": null,
+        "primario_bcb_media_pct_pib": null,
+        "n_primario_bcb": 0,
+        "primario_rtn_media_pct_pib": null,
+        "juros_nfsp_media_pct_pib": null,
+        "juros_imf_media_pct_pib": null,
+        "dbgg_fim_bcb_pct_pib": null,
+        "dbgg_delta_periodo_pp": null,
+        "dlsp_fim_bcb_pct_pib": null,
+        "dbgg_fim_imf_pct_pib": null,
+        "fbkf_media_pct_pib": 20.68,
+        "inv_publico_fgv_media_pct_pib": 4.87,
+        "n_inv_publico_fgv": 6,
+        "gnd4_uniao_media_pct_pib": null,
+        "industria_va_media_pct": null,
+        "tc_media_pct_pib": null,
+        "sm_real_fim_brl": 545.21,
+        "desocupacao_media_pct": null,
+        "desocupacao_fim_pct": null,
+        "n_desocupacao_pnadc": 0,
+        "us10y_media_pct": 7.48,
+        "notas_metodologicas": "Hiperinflação pré-jul/1994 impede comparabilidade do juro real ex-post anual; FBKF via série histórica FGV IBRE; DBGG/Primário BCB pós-2002 não existiam.",
+        "atores_ids": [
+          "bcb",
+          "executivo",
+          "congresso"
+        ],
+        "contexto_externo": "Juro EUA alto (US10Y 7,48%) e renegociação da dívida externa (Plano Brady)."
+      },
+      {
+        "ordem": 2,
+        "periodo": "1995–1998",
+        "n_anos": 4,
+        "marco_institucional": "Pós-Plano Real / Âncora Cambial e PROER",
+        "atores_responsaveis": "Executivo + CMN/BCB",
+        "pib_real_media_pct": 2.54,
+        "ipca_media_pct": 9.71,
+        "ipca_mediana_pct": 7.39,
+        "selic_media_pct": 33.51,
+        "juro_real_expost_media_pct": 21.65,
+        "juro_real_exante_media_pct": null,
+        "primario_bcb_media_pct_pib": null,
+        "n_primario_bcb": 0,
+        "primario_rtn_media_pct_pib": 0.47,
+        "juros_nfsp_media_pct_pib": null,
+        "juros_imf_media_pct_pib": 5.81,
+        "dbgg_fim_bcb_pct_pib": null,
+        "dbgg_delta_periodo_pp": null,
+        "dlsp_fim_bcb_pct_pib": null,
+        "dbgg_fim_imf_pct_pib": null,
+        "fbkf_media_pct_pib": 19.15,
+        "inv_publico_fgv_media_pct_pib": 3.66,
+        "n_inv_publico_fgv": 4,
+        "gnd4_uniao_media_pct_pib": null,
+        "industria_va_media_pct": 14.52,
+        "tc_media_pct_pib": -3.23,
+        "sm_real_fim_brl": 686.51,
+        "desocupacao_media_pct": null,
+        "desocupacao_fim_pct": null,
+        "n_desocupacao_pnadc": 0,
+        "us10y_media_pct": 6.16,
+        "notas_metodologicas": "Queda abrupta da inflação sustentada por câmbio administrado e juro real ex-post acima de 21% a.a.; Primário RTN disponível a partir de 1997 (n=2).",
+        "atores_ids": [
+          "bcb",
+          "executivo",
+          "cmn"
+        ],
+        "contexto_externo": "Crises emergentes em sequência (México 95, Ásia 97, Rússia 98) e US10Y em 6,16%."
+      },
+      {
+        "ordem": 3,
+        "periodo": "1999–2002",
+        "n_anos": 4,
+        "marco_institucional": "Tripé Macroeconômico (Dec. 3.088/99) + LRF (LC 101/2000)",
+        "atores_responsaveis": "Executivo + Congresso + CMN/BCB",
+        "pib_real_media_pct": 2.33,
+        "ipca_media_pct": 8.78,
+        "ipca_mediana_pct": 8.31,
+        "selic_media_pct": 19.75,
+        "juro_real_expost_media_pct": 10.24,
+        "juro_real_exante_media_pct": 17.45,
+        "primario_bcb_media_pct_pib": 3.19,
+        "n_primario_bcb": 1,
+        "primario_rtn_media_pct_pib": 1.84,
+        "juros_nfsp_media_pct_pib": 7.61,
+        "juros_imf_media_pct_pib": 8.92,
+        "dbgg_fim_bcb_pct_pib": null,
+        "dbgg_delta_periodo_pp": null,
+        "dlsp_fim_bcb_pct_pib": 59.93,
+        "dbgg_fim_imf_pct_pib": 76.1,
+        "fbkf_media_pct_pib": 17.92,
+        "inv_publico_fgv_media_pct_pib": 2.76,
+        "n_inv_publico_fgv": 4,
+        "gnd4_uniao_media_pct_pib": null,
+        "industria_va_media_pct": 14.83,
+        "tc_media_pct_pib": -3.7,
+        "sm_real_fim_brl": 801.63,
+        "desocupacao_media_pct": null,
+        "desocupacao_fim_pct": null,
+        "n_desocupacao_pnadc": 0,
+        "us10y_media_pct": 5.32,
+        "notas_metodologicas": "Criação da Meta Selic (mar/1999) e metas de inflação; Primário/Juros BCB consolidado começa em 2002 (n=1), por isso reporta-se também Primário RTN (1999–2002, n=4) e Dívida FMI (2002).",
+        "atores_ids": [
+          "bcb",
+          "executivo",
+          "congresso",
+          "cmn"
+        ],
+        "contexto_externo": "Crise argentina, estouro ponto-com e aversão global ao risco (US10Y 5,32%)."
+      },
+      {
+        "ordem": 4,
+        "periodo": "2003–2013",
+        "n_anos": 11,
+        "marco_institucional": "Era do Superávit Primário + Boom Externo + Juro Alto",
+        "atores_responsaveis": "Executivo + BCB + Externo",
+        "pib_real_media_pct": 3.78,
+        "ipca_media_pct": 5.87,
+        "ipca_mediana_pct": 5.9,
+        "selic_media_pct": 13.42,
+        "juro_real_expost_media_pct": 6.99,
+        "juro_real_exante_media_pct": 7.68,
+        "primario_bcb_media_pct_pib": 2.89,
+        "n_primario_bcb": 11,
+        "primario_rtn_media_pct_pib": 2.01,
+        "juros_nfsp_media_pct_pib": 5.91,
+        "juros_imf_media_pct_pib": 7.82,
+        "dbgg_fim_bcb_pct_pib": 51.54,
+        "dbgg_delta_periodo_pp": -3.94,
+        "dlsp_fim_bcb_pct_pib": 30.5,
+        "dbgg_fim_imf_pct_pib": 59.6,
+        "fbkf_media_pct_pib": 18.86,
+        "inv_publico_fgv_media_pct_pib": 3.44,
+        "n_inv_publico_fgv": 11,
+        "gnd4_uniao_media_pct_pib": 0.96,
+        "industria_va_media_pct": 15.51,
+        "tc_media_pct_pib": -1.32,
+        "sm_real_fim_brl": 1401.78,
+        "desocupacao_media_pct": 7.31,
+        "desocupacao_fim_pct": 7.26,
+        "n_desocupacao_pnadc": 2,
+        "us10y_media_pct": 3.55,
+        "notas_metodologicas": "11 anos consecutivos de superávit primário consolidado (+2,89% PIB médio); DBGG BCB inicia em dez/2006 (55,48%→51,54%); PNADc inicia em 2012 (média 2012–13 = 7,31%, sem emenda PME).",
+        "atores_ids": [
+          "bcb",
+          "executivo",
+          "externo"
+        ],
+        "contexto_externo": "Superciclo de commodities / China e liquidez global pós-2008 (US10Y 3,55%)."
+      },
+      {
+        "ordem": 5,
+        "periodo": "2014–2016",
+        "n_anos": 3,
+        "marco_institucional": "Deterioração Fiscal + Choque de Austeridade 2015–16 + Juros Altos",
+        "atores_responsaveis": "Executivo + Congresso + BCB",
+        "pib_real_media_pct": -2.11,
+        "ipca_media_pct": 7.79,
+        "ipca_mediana_pct": 6.41,
+        "selic_media_pct": 12.87,
+        "juro_real_expost_media_pct": 4.62,
+        "juro_real_exante_media_pct": 6.49,
+        "primario_bcb_media_pct_pib": -1.63,
+        "n_primario_bcb": 3,
+        "primario_rtn_media_pct_pib": -1.66,
+        "juros_nfsp_media_pct_pib": 6.75,
+        "juros_imf_media_pct_pib": 9.8,
+        "dbgg_fim_bcb_pct_pib": 69.84,
+        "dbgg_delta_periodo_pp": 18.3,
+        "dlsp_fim_bcb_pct_pib": 46.14,
+        "dbgg_fim_imf_pct_pib": 77.4,
+        "fbkf_media_pct_pib": 17.74,
+        "inv_publico_fgv_media_pct_pib": 3.06,
+        "n_inv_publico_fgv": 3,
+        "gnd4_uniao_media_pct_pib": 0.8,
+        "industria_va_media_pct": 12.24,
+        "tc_media_pct_pib": -3.24,
+        "sm_real_fim_brl": 1435.67,
+        "desocupacao_media_pct": 8.88,
+        "desocupacao_fim_pct": 11.37,
+        "n_desocupacao_pnadc": 3,
+        "us10y_media_pct": 2.17,
+        "notas_metodologicas": "Reversão de superávit para déficit primário, recessão acumulada (-6,7% em 2015–16), salto da DBGG (+18,30 p.p.) e forte queda da FBKF e do investimento público.",
+        "atores_ids": [
+          "bcb",
+          "executivo",
+          "congresso"
+        ],
+        "contexto_externo": "Queda de -18,2% nas commodities (IC-Br) + recessão composta de -6,7% em 2015–16."
+      },
+      {
+        "ordem": 6,
+        "periodo": "2017–2019",
+        "n_anos": 3,
+        "marco_institucional": "Teto de Gastos (EC 95/2016) + Corte Selic pré-COVID",
+        "atores_responsaveis": "Congresso + Executivo + BCB",
+        "pib_real_media_pct": 1.44,
+        "ipca_media_pct": 3.67,
+        "ipca_mediana_pct": 3.75,
+        "selic_media_pct": 7.6,
+        "juro_real_expost_media_pct": 3.65,
+        "juro_real_exante_media_pct": 3.02,
+        "primario_bcb_media_pct_pib": -1.36,
+        "n_primario_bcb": 3,
+        "primario_rtn_media_pct_pib": -1.63,
+        "juros_nfsp_media_pct_pib": 5.49,
+        "juros_imf_media_pct_pib": 8.34,
+        "dbgg_fim_bcb_pct_pib": 74.44,
+        "dbgg_delta_periodo_pp": 4.6,
+        "dlsp_fim_bcb_pct_pib": 54.7,
+        "dbgg_fim_imf_pct_pib": 87.1,
+        "fbkf_media_pct_pib": 15.04,
+        "inv_publico_fgv_media_pct_pib": 2.19,
+        "n_inv_publico_fgv": 3,
+        "gnd4_uniao_media_pct_pib": 0.56,
+        "industria_va_media_pct": 12.24,
+        "tc_media_pct_pib": -2.48,
+        "sm_real_fim_brl": 1481.22,
+        "desocupacao_media_pct": 12.43,
+        "desocupacao_fim_pct": 12.03,
+        "n_desocupacao_pnadc": 3,
+        "us10y_media_pct": 2.46,
+        "notas_metodologicas": "Inflação baixa (3,67%) permitiu corte da Selic até 4,5% fim-2019; crescimento tímido (1,44%), desocupação >12% e mínimo histórico recente de FBKF (15,04%) e Inv. Público FGV (2,19%).",
+        "atores_ids": [
+          "bcb",
+          "executivo",
+          "congresso"
+        ],
+        "contexto_externo": "Fed moderado (US10Y 2,46%) e recuperação externa gradual pós-commodities."
+      },
+      {
+        "ordem": 7,
+        "periodo": "2020–2022",
+        "n_anos": 3,
+        "marco_institucional": "Pandemia + Autonomia BCB (LC 179/2021) + Lei DVR (14.185) + Choque Selic",
+        "atores_responsaveis": "Congresso + Executivo + BCB + Externo",
+        "pib_real_media_pct": 1.5,
+        "ipca_media_pct": 6.79,
+        "ipca_mediana_pct": 5.78,
+        "selic_media_pct": 6.65,
+        "juro_real_expost_media_pct": -0.19,
+        "juro_real_exante_media_pct": 3.29,
+        "primario_bcb_media_pct_pib": -2.42,
+        "n_primario_bcb": 3,
+        "primario_rtn_media_pct_pib": -3.23,
+        "juros_nfsp_media_pct_pib": 4.97,
+        "juros_imf_media_pct_pib": 6.88,
+        "dbgg_fim_bcb_pct_pib": 71.68,
+        "dbgg_delta_periodo_pp": -2.76,
+        "dlsp_fim_bcb_pct_pib": 56.13,
+        "dbgg_fim_imf_pct_pib": 83.9,
+        "fbkf_media_pct_pib": 17.43,
+        "inv_publico_fgv_media_pct_pib": 2.38,
+        "n_inv_publico_fgv": 3,
+        "gnd4_uniao_media_pct_pib": 0.45,
+        "industria_va_media_pct": 13.78,
+        "tc_media_pct_pib": -2.05,
+        "sm_real_fim_brl": 1455.81,
+        "desocupacao_media_pct": 12.16,
+        "desocupacao_fim_pct": 9.51,
+        "n_desocupacao_pnadc": 3,
+        "us10y_media_pct": 1.76,
+        "notas_metodologicas": "Choque pandêmico (primário -9,24% e DBGG 86,94% em 2020) seguido por juro real negativo em 2020–21, choque inflacionário global e ciclo de alta da Selic até 13,75% (DBGG recuou a 71,68% em 2022).",
+        "atores_ids": [
+          "bcb",
+          "executivo",
+          "congresso",
+          "externo"
+        ],
+        "contexto_externo": "Choque pandêmico global, juro zero no Fed (US10Y 1,76%) e inflação mundial pós-2021."
+      },
+      {
+        "ordem": 8,
+        "periodo": "2023–2026*",
+        "n_anos": 4,
+        "marco_institucional": "Arcabouço (LC 200/2023) + Reforma Tributária (EC 132) + Meta Contínua 3% + Fed Alto",
+        "atores_responsaveis": "Congresso + Executivo + CMN/BCB + Externo",
+        "pib_real_media_pct": 2.74,
+        "ipca_media_pct": 4.63,
+        "ipca_mediana_pct": 4.72,
+        "selic_media_pct": 13.25,
+        "juro_real_expost_media_pct": 8.29,
+        "juro_real_exante_media_pct": 8.28,
+        "primario_bcb_media_pct_pib": -0.91,
+        "n_primario_bcb": 4,
+        "primario_rtn_media_pct_pib": -0.8,
+        "juros_nfsp_media_pct_pib": 7.88,
+        "juros_imf_media_pct_pib": 8.21,
+        "dbgg_fim_bcb_pct_pib": 83.7,
+        "dbgg_delta_periodo_pp": 12.02,
+        "dlsp_fim_bcb_pct_pib": 70.0,
+        "dbgg_fim_imf_pct_pib": 93.3,
+        "fbkf_media_pct_pib": 16.55,
+        "inv_publico_fgv_media_pct_pib": 2.8,
+        "n_inv_publico_fgv": 3,
+        "gnd4_uniao_media_pct_pib": 0.54,
+        "industria_va_media_pct": 14.17,
+        "tc_media_pct_pib": -2.39,
+        "sm_real_fim_brl": 1648.45,
+        "desocupacao_media_pct": 6.6,
+        "desocupacao_fim_pct": 5.5,
+        "n_desocupacao_pnadc": 4,
+        "us10y_media_pct": 4.23,
+        "notas_metodologicas": "2026* parcial oficial (IBGE 4T até Q3/2026; BCB/RTN 12m até out–nov/2026; Inv. Público FGV fechado 2023–2025, n=3). Combina desocupação mínima histórica (5,5% média 2026*), primário próximo de -0,4%/-0,5% em 2024–26*, mas conta de juros recorde (7,88% média; 8,99% em 2026*) e DBGG a 83,70%.",
+        "atores_ids": [
+          "bcb",
+          "executivo",
+          "congresso",
+          "cmn",
+          "externo"
+        ],
+        "contexto_externo": "Termos de troca recordes (TTR 111,2) colidindo com Fed alto (US10Y 4,23%–4,76%)."
+      }
+    ],
+    "sensibilidade_2023_2025": {
+      "ordem": 8,
+      "periodo": "2023–2025 (Fechado)",
+      "n_anos": 3,
+      "marco_institucional": "Arcabouço (LC 200/2023) + Reforma Tributária (EC 132) + Meta Contínua 3% + Fed Alto",
+      "atores_responsaveis": "Congresso + Executivo + CMN/BCB + Externo",
+      "pib_real_media_pct": 2.98,
+      "ipca_media_pct": 4.57,
+      "ipca_mediana_pct": 4.62,
+      "selic_media_pct": 12.88,
+      "juro_real_expost_media_pct": 7.82,
+      "juro_real_exante_media_pct": 7.86,
+      "primario_bcb_media_pct_pib": -1.04,
+      "n_primario_bcb": 3,
+      "primario_rtn_media_pct_pib": -0.98,
+      "juros_nfsp_media_pct_pib": 7.51,
+      "juros_imf_media_pct_pib": 8.21,
+      "dbgg_fim_bcb_pct_pib": 78.64,
+      "dbgg_delta_periodo_pp": 6.96,
+      "dlsp_fim_bcb_pct_pib": 65.24,
+      "dbgg_fim_imf_pct_pib": 93.3,
+      "fbkf_media_pct_pib": 16.67,
+      "inv_publico_fgv_media_pct_pib": 2.8,
+      "n_inv_publico_fgv": 3,
+      "gnd4_uniao_media_pct_pib": 0.53,
+      "industria_va_media_pct": 14.36,
+      "tc_media_pct_pib": -2.39,
+      "sm_real_fim_brl": 1606.65,
+      "desocupacao_media_pct": 6.97,
+      "desocupacao_fim_pct": 5.95,
+      "n_desocupacao_pnadc": 3,
+      "us10y_media_pct": 4.15,
+      "notas_metodologicas": "Recorte de sensibilidade apenas com anos calendário fechados (2023–2025), excluindo 2026* parcial.",
+      "atores_ids": [
+        "bcb",
+        "executivo",
+        "congresso",
+        "cmn",
+        "externo"
+      ],
+      "contexto_externo": "Termos de troca fortes + Fed alto (US10Y 4,15%), apenas anos fechados."
+    },
+    "atores_6": [
+      {
+        "id": "bcb",
+        "nome": "Banco Central (BCB)",
+        "nome_completo": "Banco Central do Brasil — Copom & Diretoria Colegiada",
+        "subtitulo": "Define a Selic a cada 45 dias, gere liquidez bancária, reservas em dólar e Pix/Open Finance.",
+        "cor": "indigo",
+        "base_legal": "CF/88 Art. 164 (vedado emprestar ao Tesouro, §1º) e Art. 192 · Lei 4.595/1964 · Dec. 3.088/1999 · LC 179/2021 (Autonomia) · Lei 14.185/2021 (DVR) · Dec. 12.079/2024 (Meta Contínua).",
+        "o_que_decide": [
+          "Fixa a taxa básica de juros (Selic Meta) via Copom a cada ~45 dias para perseguir a meta de inflação definida pelo CMN.",
+          "Gerencia a liquidez bancária diária via operações compromissadas (SGS 4516), Depósitos Voluntários Remunerados (DVR) e compulsórios.",
+          "Administra as Reservas Internacionais (US$ 358–360 bi) e atua no câmbio (leilões e swaps) para suavizar disfuncionalidades.",
+          "Supervisiona bancos (Basileia III, regras macroprudenciais) e opera infraestruturas públicas digitais: Pix, Open Finance e Drex.",
+          "Presta contas por Atas do Copom, Relatório de Política Monetária, Carta Aberta e arguições semestrais no Senado (LC 179, Art. 11)."
+        ],
+        "nao_decide_mitos": [
+          {
+            "mito": "O BCB inventou a meta de inflação de 3%.",
+            "realidade": "FALSO. Quem define a meta e a banda é o CMN (onde o Executivo tem 2 de 3 votos). O BCB é obrigado por lei a perseguir o alvo."
+          },
+          {
+            "mito": "O BCB pode imprimir dinheiro para pagar a dívida ou financiar obras.",
+            "realidade": "PROIBIDO. O Art. 164, §1º da CF/88 veda expressamente empréstimos diretos ou indiretos do BCB ao Tesouro Nacional."
+          },
+          {
+            "mito": "O BCB fixa o spread de 21% ou os juros longos de 10 anos por decreto.",
+            "realidade": "PARCIALMENTE FALSO. O BCB fixa só a Selic overnight e regula concorrência; curva 10Y e spread também refletem risco fiscal, inadimplência (5,10%), garantias judiciais e o Fed (US10Y)."
+          },
+          {
+            "mito": "O BCB escolhe se a dívida pública é em LFT ou prefixado.",
+            "realidade": "FALSO. Quem emite e define o perfil dos títulos da dívida é o Tesouro Nacional (Executivo)."
+          }
+        ],
+        "impactos_estudos": [
+          {
+            "periodo": "1994–1999",
+            "decisao": "PROER, Tripé Macroeconômico e criação do Copom/Metas",
+            "impacto": "Encerrou a hiperinflação, mas inaugurou o piso estrutural de juro real alto (21,7% em 95–98; 10,2% em 99–02).",
+            "tab": "tab-bc",
+            "tab_label": "Banco Central"
+          },
+          {
+            "periodo": "2003–2010",
+            "decisao": "Acumulação de Reservas Internacionais (US$ 38,8 → 288,6 bi)",
+            "impacto": "Blindou o país contra crises externas clássicas (hoje US$ 358–360 bi; 121% ARA).",
+            "tab": "tab-bc",
+            "tab_label": "Banco Central"
+          },
+          {
+            "periodo": "2020–2021",
+            "decisao": "Pix (nov/2020), Autonomia LC 179 e Lei DVR 14.185",
+            "impacto": "Pix modernizou pagamentos e reduziu Base/PIB; sob LC 179, peso do emprego (φ_y) na Taylor caiu a ZERO (p > 0,42).",
+            "tab": "tab-bc",
+            "tab_label": "Banco Central"
+          },
+          {
+            "periodo": "2025–2026*",
+            "decisao": "Meta Contínua 3% + Selic 15%→13,75% (+1,19 p.p. acima da Taylor)",
+            "impacto": "Inadimplência atingiu recorde de 5,10% e conta de juros 8,99% PIB (Efeito Bumerangue: +0,539% PIB por +1 p.p. Selic).",
+            "tab": "tab-divida",
+            "tab_label": "Saídas da Dívida"
+          }
+        ],
+        "alavancas_futuro": [
+          {
+            "acao_id": "A7",
+            "acao_nome": "Quebra do Resíduo Brasil",
+            "papel": "Líder",
+            "cod": "L",
+            "detalhe": "Open Finance, Pix, Drex e agenda de concorrência bancária para derrubar spread."
+          },
+          {
+            "acao_id": "A8",
+            "acao_nome": "Crédito Produtivo & Compulsórios",
+            "papel": "Líder",
+            "cod": "L",
+            "detalhe": "Compulsórios pró-crédito produtivo e regulação macroprudencial (Tinbergen / BC-4)."
+          },
+          {
+            "acao_id": "A5",
+            "acao_nome": "Gestão Ativa de Ativos (Reservas)",
+            "papel": "Líder / Bloqueador",
+            "cod": "L/B",
+            "detalhe": "Guarda das reservas (trava prudencial mínima de 100% ARA do FMI)."
+          },
+          {
+            "acao_id": "A1",
+            "acao_nome": "Gestão do Passivo (LFT/DVR)",
+            "papel": "Corresponsável",
+            "cod": "C",
+            "detalhe": "Operação transparente de liquidez/DVR sem vender alinhamento estatístico como ajuste real."
+          },
+          {
+            "acao_id": "A9",
+            "acao_nome": "Blindagem Externa Prudencial",
+            "papel": "Corresponsável",
+            "cod": "C",
+            "detalhe": "Swaps cambiais, reservas e monitoramento de fluxos de curto prazo."
+          }
+        ],
+        "como_cobrar": {
+          "texto": "Acompanhe Atas do Copom, Relatórios de Política Monetária e as sabatinas semestrais dos dirigentes no Senado Federal (CAE), além de projetos que regulam concorrência bancária e a LC 179.",
+          "fontes_oficiais": [
+            "bcb.gov.br (Atas do Copom, RPM, SGS e Focus)",
+            "Senado Federal (CAE — arguições semestrais LC 179)"
+          ],
+          "links_mbc": [
+            {
+              "label": "Ver pautas e sabatinas no Congresso",
+              "href": "../congresso/index.html",
+              "desc": "Projetos sobre sistema financeiro, spread e LC 179.",
+              "tipo": "pilar"
+            },
+            {
+              "label": "Artigos cidadãos sobre juros & BCB",
+              "href": "../artigos/index.html",
+              "desc": "Explicações apartidárias das decisões do Copom.",
+              "tipo": "pilar"
+            },
+            {
+              "label": "Abrir estudo completo do Banco Central",
+              "tab": "tab-bc",
+              "desc": "Scorecard 1989–2026*, Taylor e 4 modelos BC.",
+              "tipo": "tab"
+            }
+          ]
+        }
+      },
+      {
+        "id": "executivo",
+        "nome": "Executivo & Tesouro",
+        "nome_completo": "Poder Executivo Federal (Presidência, Fazenda, Planejamento, STN, PGFN, RFB, BNDES)",
+        "subtitulo": "Elabora e executa o orçamento, gere a Dívida Pública (STN), arrecada (RFB/PGFN) e executa obras (GND 4).",
+        "cor": "teal",
+        "base_legal": "CF/88 Arts. 84, 61 (§1º, II), 163–169 · LC 101/2000 (LRF) · Lei 13.988/2020 (PGFN) · LC 200/2023 (Arcabouço) · EC 132/2023 + LC 214/2025 · EC 143/2026 (promulgada em 11/12/2026, efeitos a partir de 2027).",
+        "o_que_decide": [
+          "Elabora e envia PPA, LDO e LOA e gerencia a execução bimestral (bloqueios, metas primárias da LC 200 e regulamentação/execução dos gatilhos da EC 143/2026 a partir de 2027).",
+          "Gere a Dívida Pública Federal via Tesouro Nacional (PAF, leilões de LFT vs. NTN-B/prefixados e colchão de liquidez).",
+          "Administra Receita Federal (DGT R$ 612,8 bi, transição CBS), PGFN (transação tributária: R$ 66,1 bi em 2025), SPU e concessões/PPPs.",
+          "Executa obras físicas (GND 4), crédito de desenvolvimento (BNDES/Finep), política industrial/exportadora e revisão cadastral (CMAP).",
+          "Detém maioria no CMN (2 de 3 votos: Fazenda + Planejamento) e indica Presidente e Diretores do BCB (sujeitos ao Senado)."
+        ],
+        "nao_decide_mitos": [
+          {
+            "mito": "O Presidente define a taxa Selic ou pode demitir o presidente do BCB quando quiser.",
+            "realidade": "FALSO. A LC 179/2021 garante autonomia operacional e mandatos fixos não coincidentes; exoneração exige proposta do CMN + maioria absoluta do Senado."
+          },
+          {
+            "mito": "O governo pode cortar renúncias fiscais (R$ 612,8 bi) ou supersalários por decreto.",
+            "realidade": "FALSO. Tributos, revogação de benefícios, previdência/BPC e teto remuneratório exigem lei ou PEC aprovada pelo Congresso."
+          },
+          {
+            "mito": "O Executivo controla livremente 100% do orçamento federal.",
+            "realidade": "FALSO. Mais de 91% da despesa primária é obrigatória por lei/Constituição, e parte crescente das discricionárias está em emendas impositivas."
+          },
+          {
+            "mito": "O Tesouro pode zerar LFTs amanhã na canetada.",
+            "realidade": "FALSO. Forçar venda de prefixados longos sob estresse trava juros altos por anos (lock-in); exige âncora crível e demanda de mercado."
+          }
+        ],
+        "impactos_estudos": [
+          {
+            "periodo": "1999–2013",
+            "decisao": "LRF + 15 anos de superávit primário (+2,91% PIB) e boom de obras (4,72% FGV em 2010)",
+            "impacto": "Reduziu DLSP de 59,9% para 30,5% e puxou PIB (+3,78% a.a.), mas sem derrubar o Resíduo Brasil de juros.",
+            "tab": "tab-juros",
+            "tab_label": "Fiscal vs. Juros"
+          },
+          {
+            "periodo": "2015–2022",
+            "decisao": "Choque fiscal pró-cíclico e compressão de obras federais (GND 4)",
+            "impacto": "GND 4 caiu pela metade (1,15% → 0,40% em 2021–22), contribuindo para 9 anos de recuperação do PIB pc.",
+            "tab": "tab-tetos",
+            "tab_label": "Década dos Tetos"
+          },
+          {
+            "periodo": "2023–2026*",
+            "decisao": "LC 200/2023, Reforma Tributária (EC 132) e Equipe Plural Lula IV (dez/2026)",
+            "impacto": "Primário RTN recuou a -0,27% com receita recorde (18,88%), mas juros de 8,99% levaram DBGG a 83,70%.",
+            "tab": "tab-simulador",
+            "tab_label": "Projeções 2027–2036"
+          }
+        ],
+        "alavancas_futuro": [
+          {
+            "acao_id": "A1",
+            "acao_nome": "Gestão do Passivo (STN)",
+            "papel": "Líder",
+            "cod": "L",
+            "detalhe": "Reduzir LFTs (51,5% → 25%) e alongar prazo médio no PAF sem travar juros no pico."
+          },
+          {
+            "acao_id": "A2",
+            "acao_nome": "Crescimento g (Obras & PPPs)",
+            "papel": "Líder",
+            "cod": "L",
+            "detalhe": "Elevar GND 4 em gargalos físicos, PPPs e implementação limpa da CBS/IBS."
+          },
+          {
+            "acao_id": "A3",
+            "acao_nome": "Corte de Renúncias & Progressividade",
+            "papel": "Líder",
+            "cod": "L",
+            "detalhe": "Elaborar DGT transparente e enviar PL/PEC revogando privilégios tributários."
+          },
+          {
+            "acao_id": "A4",
+            "acao_nome": "Revisão de Gastos & Cadastros",
+            "papel": "Líder",
+            "cod": "L",
+            "detalhe": "CMAP, pente-fino INSS/BPC e envio de projetos contra supersalários."
+          },
+          {
+            "acao_id": "A7",
+            "acao_nome": "Quebra do Resíduo Brasil",
+            "papel": "Líder",
+            "cod": "L",
+            "detalhe": "Âncora fiscal crível + reforma de crédito e contencioso tributário."
+          },
+          {
+            "acao_id": "A9",
+            "acao_nome": "Blindagem Externa & Exportações",
+            "papel": "Líder",
+            "cod": "L",
+            "detalhe": "IOF anticíclico (IMF IPF) + política industrial exportadora (MDIC/BNDES)."
+          }
+        ],
+        "como_cobrar": {
+          "texto": "Acompanhe mensalmente o RTN e o RMD do Tesouro Transparente, o DGT da Receita Federal e o PGFN em Números; cobre execução de obras e transparência de repasses via pedidos LAI.",
+          "fontes_oficiais": [
+            "Tesouro Transparente (RTN, RMD, PAF)",
+            "Portal da Transparência CGU & DGT Receita Federal",
+            "PGFN em Números"
+          ],
+          "links_mbc": [
+            {
+              "label": "Rastrear verbas e gerar minutas LAI",
+              "href": "../emendas/index.html",
+              "desc": "Radar de Emendas + gerador pronto de pedido LAI.",
+              "tipo": "pilar"
+            },
+            {
+              "label": "Ler artigos sobre contas públicas",
+              "href": "../artigos/index.html",
+              "desc": "Cobertura semanal do orçamento e da equipe econômica.",
+              "tipo": "pilar"
+            },
+            {
+              "label": "Simular planos econômicos até 2036",
+              "tab": "tab-simulador",
+              "desc": "Teste Equipe Plural (L3) vs. L1 e L2.",
+              "tipo": "tab"
+            }
+          ]
+        }
+      },
+      {
+        "id": "congresso",
+        "nome": "Congresso Nacional",
+        "nome_completo": "Congresso Nacional — Câmara dos Deputados & Senado Federal",
+        "subtitulo": "Aprova regras fiscais, impostos, corte de renúncias, orçamento/emendas e sabatina a diretoria do BCB.",
+        "cor": "emerald",
+        "base_legal": "CF/88 Arts. 48, 49, 52 (Senado: BCB e limites da dívida), 60 (PECs), 70–71 (Controle Externo + TCU), 163 e 165–166-A (Orçamento e Emendas).",
+        "o_que_decide": [
+          "Aprova todas as regras fiscais constitucionais e legais: LRF, Teto (EC 95), Transição (EC 126), Arcabouço (LC 200) e EC 143/2026 (promulgada em 11/12/2026, com regulamentação e efeitos práticos a partir de 2027).",
+          "Cria, altera ou revoga impostos e renúncias fiscais (DGT R$ 612,8 bi), aprova Reforma Tributária (EC 132 / LC 214) e decide exceções setoriais.",
+          "Define a alocação final da LOA e direciona dezenas de bilhões em emendas parlamentares (individuais, de bancada, comissão e Emendas Pix).",
+          "Legisla sobre previdência, BPC, salário mínimo, supersalários, marco de garantias de crédito e reforma administrativa.",
+          "No Senado: sabatina e aprova/rejeita Presidente e Diretores do BCB (Art. 52, III, d) e fixa limites globais da dívida.",
+          "Delibera sobre propostas cidadãs: Sugestões Legislativas (SUGs no Senado), CLP na Câmara e Iniciativa Popular (Art. 61, §2º)."
+        ],
+        "nao_decide_mitos": [
+          {
+            "mito": "O Congresso pode baixar a Selic por lei ordinária ou revogar decisão do Copom.",
+            "realidade": "FALSO. No marco da LC 179/2021, o Congresso não fixa a Selic nem interfere na política monetária cotidiana."
+          },
+          {
+            "mito": "A dívida pública é culpa exclusiva do Presidente ou do Banco Central.",
+            "realidade": "FALSO. O Estudo 08 prova que o travamento legislativo de reformas e renúncias (cenário L2) dispara a DBGG para 133%–159% PIB e derruba o PIB em ambas as escolas."
+          },
+          {
+            "mito": "Emendas parlamentares são sempre 'gasto fora do orçamento'.",
+            "realidade": "FALSO. Elas integram a LOA dentro dos limites discricionários — o problema auditável real é a fragmentação frente a obras estruturantes (GND 4) e a rastreabilidade."
+          }
+        ],
+        "impactos_estudos": [
+          {
+            "periodo": "2016–2019",
+            "decisao": "EC 95/2016 (Teto), Reforma Trabalhista (2017) e Previdência (EC 103/2019)",
+            "impacto": "Ancorou inflação (3,67%), mas esmagou GND 4 (0,40%) e mudou o trabalho (CLT -3,19 p.p., conta própria +2,03 p.p.).",
+            "tab": "tab-tetos",
+            "tab_label": "Década dos Tetos"
+          },
+          {
+            "periodo": "2020–2021",
+            "decisao": "Orçamento de Guerra (EC 106), Autonomia BCB (LC 179) e DVR (Lei 14.185)",
+            "impacto": "EC 106 salvou -24% a -27% da renda dos 40%; LC 179 blindou o BCB; DVR harmonizou DBGG sem reduzir DLSP.",
+            "tab": "tab-tetos",
+            "tab_label": "Década dos Tetos"
+          },
+          {
+            "periodo": "2023–2026",
+            "decisao": "Arcabouço (LC 200), Reforma Tributária (EC 132/LC 214) e EC 143/2026 (11/12/2026)",
+            "impacto": "EC 132 tem o maior potencial de PTF (+10–20% PIB em 15a se sem exceções); a EC 143/2026 (recém-promulgada em 11/12/2026) depende de regulamentação e produz efeitos práticos a partir de 2027, sob risco de asfixia 4B/L2 se travada.",
+            "tab": "tab-simulador",
+            "tab_label": "Projeções 2027–2036"
+          }
+        ],
+        "alavancas_futuro": [
+          {
+            "acao_id": "A3",
+            "acao_nome": "Corte de Renúncias (DGT) & Progressividade",
+            "papel": "Líder / Bloqueador",
+            "cod": "L/B",
+            "detalhe": "Voto nominal indispensável; 57,5% do DGT exige PEC ou maioria qualificada."
+          },
+          {
+            "acao_id": "A4",
+            "acao_nome": "Supersalários & Revisão de Obrigatórias",
+            "papel": "Líder / Bloqueador",
+            "cod": "L/B",
+            "detalhe": "Sem lei do teto remuneratório e revisão de indexações, ajuste sufoca custeio."
+          },
+          {
+            "acao_id": "A2",
+            "acao_nome": "Reforma Tributária Limpa & Obras",
+            "papel": "Líder / Bloqueador",
+            "cod": "L/B",
+            "detalhe": "Cada exceção aberta na CBS/IBS reduz o ganho de PTF."
+          },
+          {
+            "acao_id": "A7",
+            "acao_nome": "Marco de Garantias & Contencioso",
+            "papel": "Líder / Bloqueador",
+            "cod": "L/B",
+            "detalhe": "Leis para destravar execução de garantias e reduzir spread de 21 p.p."
+          },
+          {
+            "acao_id": "RP",
+            "acao_nome": "Reforma Produtiva (Educação/P&D/Verde)",
+            "papel": "Líder / Bloqueador",
+            "cod": "L/B",
+            "detalhe": "Marcos legais de educação técnica, abertura e transição verde."
+          }
+        ],
+        "como_cobrar": {
+          "texto": "O Congresso é o ator mais diretamente cobrável pelo cidadão no Portal MBC: confira votos nominais em pautas econômicas, rastreie emendas no seu município e proponha projetos de lei participativos.",
+          "fontes_oficiais": [
+            "Dados Abertos Câmara dos Deputados & Senado Federal",
+            "Portal e-Cidadania (SUGs) & CLP da Câmara"
+          ],
+          "links_mbc": [
+            {
+              "label": "Ver como cada deputado e senador votou",
+              "href": "../congresso/index.html",
+              "desc": "Placar de votações nominais e pauta do plenário.",
+              "tipo": "pilar"
+            },
+            {
+              "label": "Rastrear emendas na sua cidade + LAI",
+              "href": "../emendas/index.html",
+              "desc": "Transparência de Emendas Pix, bancada e minutas LAI.",
+              "tipo": "pilar"
+            },
+            {
+              "label": "Propor Lei Participativa (SUG / CLP)",
+              "href": "../pl_participativa/index.html",
+              "desc": "76 SUGs no Senado e oficina guiada de minuta LC 95.",
+              "tipo": "pilar"
+            }
+          ]
+        }
+      },
+      {
+        "id": "cmn",
+        "nome": "CMN",
+        "nome_completo": "Conselho Monetário Nacional (Fazenda + Planejamento + Banco Central)",
+        "subtitulo": "Colegiado de 3 assentos (2 do Executivo + BCB) que fixa a meta de inflação (3,0%) e diretrizes de crédito.",
+        "cor": "amber",
+        "base_legal": "Lei 4.595/1964 (Arts. 2º–4º) · Lei 9.069/1995 · Lei 14.600/2023 (3 assentos) · Dec. 3.088/1999 · Res. CMN 5.091/2023 · Dec. 12.079/2024.",
+        "o_que_decide": [
+          "Define o valor da Meta de Inflação e a banda de tolerância (hoje 3,00% ± 1,50 p.p. em regime contínuo) por maioria dos 3 membros.",
+          "Estabelece diretrizes gerais da política monetária, cambial e de crédito (regras de crédito rural, imobiliário e direcionamento).",
+          "Fixa normas prudenciais estruturais para bancos, fundos de pensão e seguradoras em articulação com BCB e CVM.",
+          "Pode propor exoneração de dirigente do BCB por desempenho insuficiente recorrente (sujeita à maioria absoluta do Senado — LC 179)."
+        ],
+        "nao_decide_mitos": [
+          {
+            "mito": "O CMN fixa a Selic ou dá ordens ao Copom em cada reunião.",
+            "realidade": "FALSO. O CMN define o alvo (meta de inflação); o instrumento (Selic) é prerrogativa autônoma do Copom/BCB."
+          },
+          {
+            "mito": "O BCB decidiu sozinho manter a meta em 3%.",
+            "realidade": "FALSO. A queda de 4,5% para 3,0% (2017–24) e a manutenção na Meta Contínua (2025+) foram votos formais do CMN, onde Fazenda e Planejamento são maioria."
+          },
+          {
+            "mito": "Subir a meta de inflação no CMN derruba os juros reais automaticamente.",
+            "realidade": "FALSO / TRADE-OFF SEVERO. O Estudo 07 mostra que subir a meta sem âncora fiscal com Focus em 5,47% pode desancorar a curva longa e elevar o prêmio de risco."
+          }
+        ],
+        "impactos_estudos": [
+          {
+            "periodo": "1999–2018",
+            "decisao": "Criação do regime de metas e 14 anos de meta central estável em 4,5%",
+            "impacto": "Maior janela de previsibilidade do regime de metas no Brasil (Estudo 07, Fases 4–6).",
+            "tab": "tab-bc",
+            "tab_label": "Banco Central"
+          },
+          {
+            "periodo": "2017–2024",
+            "decisao": "Redução escalonada da meta central de 4,50% até 3,00%",
+            "impacto": "Padrão internacional mais exigente que pares emergentes com choques frequentes de alimentos e serviços.",
+            "tab": "tab-bc",
+            "tab_label": "Banco Central"
+          },
+          {
+            "periodo": "2024–2026*",
+            "decisao": "Res. CMN 5.091/2023 + Decreto 12.079/2024 (Meta Contínua 3,0% ± 1,5 p.p.)",
+            "impacto": "Estreou em jan/2025 com 6 meses acima de 4,5% → Carta Aberta jul/2025 e Selic contracionista prolongada.",
+            "tab": "tab-bc",
+            "tab_label": "Banco Central"
+          }
+        ],
+        "alavancas_futuro": [
+          {
+            "acao_id": "A8",
+            "acao_nome": "Direcionamento de Crédito Produtivo",
+            "papel": "Líder / Corresponsável",
+            "cod": "L/C",
+            "detalhe": "Redesenhar normas de direcionamento de crédito e compulsórios para oferta real."
+          },
+          {
+            "acao_id": "A7",
+            "acao_nome": "Regras do SFN & Redução do Spread",
+            "papel": "Corresponsável",
+            "cod": "C",
+            "detalhe": "Modernizar regulação de garantias, fundos e concorrência bancária."
+          },
+          {
+            "acao_id": "A1",
+            "acao_nome": "Diretrizes de Mercado de Capitais",
+            "papel": "Corresponsável",
+            "cod": "C",
+            "detalhe": "Regras para investidores institucionais alongarem prazos da dívida."
+          },
+          {
+            "acao_id": "A9",
+            "acao_nome": "Diretrizes Cambiais Prudenciais",
+            "papel": "Corresponsável",
+            "cod": "C",
+            "detalhe": "Calibração coordenada de ferramentas prudenciais contra fluxos voláteis."
+          }
+        ],
+        "como_cobrar": {
+          "texto": "Acompanhe as resoluções mensais do CMN nos sites da Fazenda e do BCB e compare no simulador do Estudo 07 o impacto real de metas de 3,0% vs. 3,5% sob coordenação fiscal.",
+          "fontes_oficiais": [
+            "gov.br/fazenda (Comunicados e Atas do CMN)",
+            "bcb.gov.br/estabilidadefinanceira/buscanormas"
+          ],
+          "links_mbc": [
+            {
+              "label": "Comparar 4 modelos de BC (3,0% vs 3,5%)",
+              "tab": "tab-bc",
+              "desc": "Simulação BC-1 a BC-4 até 2036 no Estudo 07.",
+              "tipo": "tab"
+            },
+            {
+              "label": "Ler artigos sobre metas e inflação",
+              "href": "../artigos/index.html",
+              "desc": "Análises cidadãs apartidárias sobre o CMN.",
+              "tipo": "pilar"
+            }
+          ]
+        }
+      },
+      {
+        "id": "judiciario",
+        "nome": "Judiciário & TCU",
+        "nome_completo": "Poder Judiciário (STF, STJ, TRFs) & TCU (Controle Externo — Auxiliar do Legislativo)",
+        "subtitulo": "Guarda da Constituição, precatórios, contencioso, garantias e auditoria de contas. Nota: o TCU é órgão auxiliar do Poder Legislativo (CF/88 Arts. 70–71), agrupado aqui por sua função de controle externo e segurança institucional.",
+        "cor": "purple",
+        "base_legal": "CF/88 Arts. 37 (XI — teto salarial), 70–71 (TCU — órgão auxiliar do Congresso Nacional, NÃO integrante do Poder Judiciário), 92, 99, 100 (Precatórios), 102 (STF) e 105 (STJ) · LC 101/2000 (LRF).",
+        "o_que_decide": [
+          "STF julga a constitucionalidade de leis tributárias, regras fiscais, precatórios (Art. 100), direitos previdenciários e transparência de emendas.",
+          "STJ e Justiça Federal julgam o contencioso tributário bilionário, execução de garantias bancárias/recuperação judicial e ações de BPC/INSS.",
+          "TCU (órgão auxiliar do Poder Legislativo, Arts. 70–71, agrupado aqui pela função de controle externo e segurança institucional) audita Contas do Presidente, LRF/LC 200/EC 143 (efeitos a partir de 2027), renúncias (DGT), obras (GND 4), concessões e SPU.",
+          "Interpretação de verbas indenizatórias fora do teto constitucional incide diretamente sobre os supersalários (R$ 20–24 bi/ano)."
+        ],
+        "nao_decide_mitos": [
+          {
+            "mito": "O STF ou o TCU formulam a política econômica ou decidem a taxa de juros.",
+            "realidade": "FALSO. O Judiciário age sob provocação constitucional/legal e o TCU exerce controle externo de legalidade e economicidade."
+          },
+          {
+            "mito": "Decisões judiciais não têm efeito macroeconômico relevante.",
+            "realidade": "FALSO. A derrubada do sublimite de precatórios gerou quitação de +R$ 103 bi em dez/2023; judicialização contribuiu para BPC +55,9%; e insegurança em garantias/contencioso alimenta o Resíduo Brasil e o spread de 21 p.p."
+          },
+          {
+            "mito": "Apenas o Executivo trava o fim dos supersalários.",
+            "realidade": "FALSO. Exige lei complementar/PEC do Congresso combinada à conformidade administrativa e jurisprudencial do Judiciário e demais Poderes."
+          }
+        ],
+        "impactos_estudos": [
+          {
+            "periodo": "2023",
+            "decisao": "Invalidação do sublimite de precatórios (ECs 113–114) pelo STF",
+            "impacto": "Exigiu quitação extraordinária de +R$ 103,0 bi em dez/2023 (explicando parte do salto de +12,45% da despesa naquele ano).",
+            "tab": "tab-tetos",
+            "tab_label": "Década dos Tetos"
+          },
+          {
+            "periodo": "2021–2026*",
+            "decisao": "Judicialização de BPC/INSS, teses tributárias e transparência de Emendas Pix",
+            "impacto": "BPC cresceu +55,9% reais desde 2021; STF/TCU impuseram rastreabilidade mínima às emendas parlamentares.",
+            "tab": "tab-tetos",
+            "tab_label": "Década dos Tetos"
+          },
+          {
+            "periodo": "2000–2026*",
+            "decisao": "Auditorias TCU sobre DGT, obras paralisadas e imóveis SPU (~742–800 mil)",
+            "impacto": "Evidenciou iliquidez real dos ativos SPU e necessidade de governança rígida para A5, A7 e A8.",
+            "tab": "tab-divida",
+            "tab_label": "Saídas da Dívida"
+          }
+        ],
+        "alavancas_futuro": [
+          {
+            "acao_id": "A7",
+            "acao_nome": "Segurança Jurídica, Garantias & Contencioso",
+            "papel": "Líder / Bloqueador",
+            "cod": "L/B",
+            "detalhe": "Celeridade na execução de garantias e estabilidade de teses tributárias reduzem spread e Resíduo Brasil."
+          },
+          {
+            "acao_id": "A4",
+            "acao_nome": "Teto Constitucional (Supersalários) & BPC",
+            "papel": "Corresponsável / Bloqueador",
+            "cod": "C/B",
+            "detalhe": "Conformidade ao teto do Art. 37, XI e critérios claros em perícias judiciais."
+          },
+          {
+            "acao_id": "A3",
+            "acao_nome": "Corte de Renúncias & Tributação",
+            "papel": "Bloqueador",
+            "cod": "B",
+            "detalhe": "Controle constitucional de imunidades e segurança na revogação de benefícios."
+          },
+          {
+            "acao_id": "A2",
+            "acao_nome": "Obras (GND 4) & Transição CBS/IBS",
+            "papel": "Corresponsável / Bloqueador",
+            "cod": "C/B",
+            "detalhe": "Auditoria preventiva do TCU evita paralisia de obras; STJ/STF estabilizam novo IVA."
+          },
+          {
+            "acao_id": "A5",
+            "acao_nome": "Concessões & Imóveis da SPU",
+            "papel": "Corresponsável / Bloqueador",
+            "cod": "C/B",
+            "detalhe": "Controle do TCU em leilões e destravamento cartorial de imóveis da União."
+          }
+        ],
+        "como_cobrar": {
+          "texto": "Consulte os pareceres anuais do TCU sobre as Contas de Governo, o painel Justiça em Números (CNJ) e as determinações de rastreabilidade de emendas integradas ao Radar do MBC.",
+          "fontes_oficiais": [
+            "portal.tcu.gov.br (Contas de Governo e Acórdãos)",
+            "portal.stf.jus.br & CNJ (Justiça em Números)"
+          ],
+          "links_mbc": [
+            {
+              "label": "Ver cruzamentos TCU/CGU em Emendas",
+              "href": "../emendas/index.html",
+              "desc": "Transparência de repasses e minutas LAI.",
+              "tipo": "pilar"
+            },
+            {
+              "label": "Acompanhar votações sobre teto e garantias",
+              "href": "../congresso/index.html",
+              "desc": "Proposições sobre supersalários e contencioso.",
+              "tipo": "pilar"
+            },
+            {
+              "label": "Ver impacto de precatórios e BPC",
+              "tab": "tab-tetos",
+              "desc": "Auditoria RTN de 2015–2026* no Estudo 04.",
+              "tipo": "tab"
+            }
+          ]
+        }
+      },
+      {
+        "id": "externo",
+        "nome": "Externo & Mercado",
+        "nome_completo": "Fatores Externos (Fed EUA / Comércio) & Sistema Financeiro / Setor Privado",
+        "subtitulo": "Piso global do custo do capital (US10Y), commodities, criação de crédito bancário e 84% da FBKF.",
+        "cor": "coral",
+        "base_legal": "Restrição material externa e economia aberta (CF/88 Art. 170 — livre iniciativa; Art. 192 — SFN; câmbio flutuante sob hierarquia monetária do Dólar).",
+        "o_que_decide": [
+          "Fed e Tesouro dos EUA (FEDFUNDS / US10Y) fixam o piso global do juro: +1 p.p. no US10Y repassa +2,11 p.p.*** ao juro real curto brasileiro.",
+          "Ciclo global de commodities, China e Termos de Troca (IC-Br) movem PIB, exportações e arrecadação brasileira.",
+          "Bancos comerciais criam crédito e depósitos endogenamente (M4/Base = 36,9x; Crédito Livre Real é o nº 1 da FBKF), mas operam com spread de 20,9 p.p.",
+          "Mercado de capitais precifica risco fiscal na curva longa 10Y (+0,23***), no EMBI+ (+0,26**) e no câmbio real (-2,0%***) e define demanda por prefixados (A1).",
+          "Empresas privadas respondem por ~84% da FBKF (14,0% de 16,7% PIB) e pela conversão de P&D em inovação/patentes (22,7 vs. 765,3 Coreia)."
+        ],
+        "nao_decide_mitos": [
+          {
+            "mito": "O 'mercado' define os juros no Brasil por conspiração pura, sem olhar fundamentos.",
+            "realidade": "FALSO. Embora haja concentração bancária e efeito rentista das LFTs, 114 regressões provam que 10Y (p=0,0009), EMBI+ (p=0,012) e câmbio (p=0,002) respondem à dívida e ao Fed."
+          },
+          {
+            "mito": "Se o Brasil fizer tudo certo em casa, fica imune ao Fed e ao ciclo externo.",
+            "realidade": "FALSO. Como emissor de moeda periférica sob US10Y = 4,75%, mesmo o melhor pacto doméstico sente o piso externo e precisa de reservas (≥100% ARA) e diversificação exportadora (A9)."
+          },
+          {
+            "mito": "Só o Estado gera crescimento — ou só o setor privado resolve sem Estado.",
+            "realidade": "FALSO. 84% do investimento físico é privado, mas depende de infraestrutura pública complementar (GND 4), crédito acessível, estabilidade macro e sistema tributário eficiente."
+          }
+        ],
+        "impactos_estudos": [
+          {
+            "periodo": "2003–2011",
+            "decisao": "Superciclo de commodities / China + Fed baixo pós-2008",
+            "impacto": "Puxou PIB (+3,78%), FBKF (20,9% em 2013) e derrubou EMBI+ (827 → 226 bps), mas apreciou câmbio e abriu déficit externo.",
+            "tab": "tab-brasil",
+            "tab_label": "Brasil em Números"
+          },
+          {
+            "periodo": "2010–2026*",
+            "decisao": "Crédito Livre Real + Spread Bancário de ~21 p.p.",
+            "impacto": "+1 p.p. de spread contrai FBKF em -5,2% a -6,5% (Estudo 02); Crédito/Juros + Demanda explicam 64,9% da FBKF (Estudo 09).",
+            "tab": "tab-estudo06",
+            "tab_label": "Produtividade & SM"
+          },
+          {
+            "periodo": "2022–2026*",
+            "decisao": "Ciclo de juros altos do Fed (US10Y 4,2%–4,8%)",
+            "impacto": "Impôs piso elevado global; mesmo no Pacote Convergente (Estudo 11 v2), Fed Alto mantém DBGG estabilizada em 81%–85%.",
+            "tab": "tab-divida",
+            "tab_label": "Saídas da Dívida"
+          }
+        ],
+        "alavancas_futuro": [
+          {
+            "acao_id": "RP",
+            "acao_nome": "Investimento Privado, P&D & Patentes",
+            "papel": "Líder / Corresponsável",
+            "cod": "L/C",
+            "detalhe": "84% da FBKF e inovação empresarial (elevar conversão de P&D em patentes)."
+          },
+          {
+            "acao_id": "A7",
+            "acao_nome": "Quebra do Spread Bancário (21 p.p.)",
+            "papel": "Corresponsável / Bloqueador",
+            "cod": "C/B",
+            "detalhe": "Concentração bancária pode travar repasse de ganhos sem concorrência efetiva."
+          },
+          {
+            "acao_id": "A1",
+            "acao_nome": "Demanda por Títulos Prefixados Longos",
+            "papel": "Bloqueador / Restrição",
+            "cod": "B/R",
+            "detalhe": "Investidores definem preço para sair de LFTs sob restrição do juro dos EUA."
+          },
+          {
+            "acao_id": "A9",
+            "acao_nome": "Diversificação Exportadora",
+            "papel": "Restrição / Corresponsável",
+            "cod": "R/C",
+            "detalhe": "Fed e demanda mundial impõem o limite; empresas precisam ganhar complexidade exportadora."
+          },
+          {
+            "acao_id": "A2",
+            "acao_nome": "Expansão da FBKF Privada",
+            "papel": "Corresponsável",
+            "cod": "C",
+            "detalhe": "Responde a obras públicas complementares (crowding-in), demanda e juros."
+          }
+        ],
+        "como_cobrar": {
+          "texto": "Não se vota no Fed nem no mercado, mas cidadãos podem acompanhar indicadores de concentração bancária (Cade/REB-BCB), monitorar US10Y/EMBI+ e cobrar no Congresso regulação pró-concorrência financeira e abertura produtiva.",
+          "fontes_oficiais": [
+            "FRED St. Louis (FEDFUNDS, DGS10)",
+            "BCB Relatório de Economia Bancária (Spread 20783) & Cade"
+          ],
+          "links_mbc": [
+            {
+              "label": "Ver peso do Fed nas 114 regressões",
+              "tab": "tab-divida",
+              "desc": "Forest Plot do Estudo 11 v2 (US10Y: +2,11***).",
+              "tipo": "tab"
+            },
+            {
+              "label": "Propor leis pró-concorrência e crédito",
+              "href": "../pl_participativa/index.html",
+              "desc": "Oficina de PL Participativa (SUGs / CLP).",
+              "tipo": "pilar"
+            },
+            {
+              "label": "Cobrar pautas econômicas no Congresso",
+              "href": "../congresso/index.html",
+              "desc": "Acompanhe votações de crédito e comércio.",
+              "tipo": "pilar"
+            }
+          ]
+        }
+      }
+    ],
+    "matriz_acoes_atores": [
+      {
+        "id": "A1",
+        "nome": "Gestão do Passivo (LFTs 51%→25% + Prazo + DVR)",
+        "estudos": "05, 07, 11",
+        "tab": "tab-divida",
+        "atores_criticos": "4–5 atores",
+        "n_criticos": 5,
+        "refutada": false,
+        "diagnostico": "STN não desindexa LFTs por decreto: sem âncora fiscal (Executivo + Congresso) e demanda privada, forçar leilões trava juros longos altos (lock-in).",
+        "papeis": {
+          "bcb": {
+            "cod": "C",
+            "nota": "DVR / gestão de liquidez"
+          },
+          "executivo": {
+            "cod": "L",
+            "nota": "STN / PAF / leilões"
+          },
+          "congresso": {
+            "cod": "C",
+            "nota": "Regras fiscais que ancoram curva"
+          },
+          "cmn": {
+            "cod": "C",
+            "nota": "Diretrizes mercado de capitais"
+          },
+          "judiciario": {
+            "cod": "-",
+            "nota": "TCU audita transparência"
+          },
+          "externo": {
+            "cod": "B/R",
+            "nota": "Demanda por prefixados & Fed"
+          }
+        }
+      },
+      {
+        "id": "A2",
+        "nome": "Crescimento do Denominador g (CBS/IBS limpa + GND 4 + PPPs)",
+        "estudos": "02, 06, 09, 11",
+        "tab": "tab-estudo06",
+        "atores_criticos": "5 atores",
+        "n_criticos": 5,
+        "refutada": false,
+        "diagnostico": "Reforma Tributária (EC 132/LC 214) perde PTF se o Congresso abrir exceções ou se obras públicas pararem em má governança e judicialização.",
+        "papeis": {
+          "bcb": {
+            "cod": "C",
+            "nota": "Condições financeiras"
+          },
+          "executivo": {
+            "cod": "L",
+            "nota": "Obras GND 4, PPPs, RFB"
+          },
+          "congresso": {
+            "cod": "L/B",
+            "nota": "Regulamentação & exceções CBS/IBS"
+          },
+          "cmn": {
+            "cod": "-",
+            "nota": "Indireto"
+          },
+          "judiciario": {
+            "cod": "C/B",
+            "nota": "TCU obras; STF/STJ tributário"
+          },
+          "externo": {
+            "cod": "C",
+            "nota": "Investimento privado (84% FBKF)"
+          }
+        }
+      },
+      {
+        "id": "A3",
+        "nome": "Corte de Renúncias (DGT R$ 612,8 bi) & Progressividade",
+        "estudos": "04, 08, 11",
+        "tab": "tab-divida",
+        "atores_criticos": "4 atores",
+        "n_criticos": 4,
+        "refutada": false,
+        "diagnostico": "Executivo não corta renúncias por decreto; 57,5% do DGT têm proteção constitucional/política pesada no Congresso e litigância no STF.",
+        "papeis": {
+          "bcb": {
+            "cod": "-",
+            "nota": "Sem competência tributária"
+          },
+          "executivo": {
+            "cod": "L",
+            "nota": "Proposta PL/PEC + DGT RFB"
+          },
+          "congresso": {
+            "cod": "L/B",
+            "nota": "Voto nominal; veto em 57,5% DGT"
+          },
+          "cmn": {
+            "cod": "-",
+            "nota": "Indireto"
+          },
+          "judiciario": {
+            "cod": "B",
+            "nota": "Imunidades const. & teses STF"
+          },
+          "externo": {
+            "cod": "B",
+            "nota": "Lobbies setoriais / títulos isentos"
+          }
+        }
+      },
+      {
+        "id": "A4",
+        "nome": "Revisão de Gastos, Eficiência & Supersalários (R$ 20–24 bi)",
+        "estudos": "04, 08, 11",
+        "tab": "tab-tetos",
+        "atores_criticos": "3–4 atores",
+        "n_criticos": 3,
+        "refutada": false,
+        "diagnostico": "Sem revisão legal de obrigatórias e supersalários (Congresso + Judiciário + Executivo), o ajuste recai sobre custeio (0,32%) e GND 4 (asfixia 4B).",
+        "papeis": {
+          "bcb": {
+            "cod": "-",
+            "nota": "Indireto"
+          },
+          "executivo": {
+            "cod": "L",
+            "nota": "CMAP, cadastros, PEC/PL"
+          },
+          "congresso": {
+            "cod": "L/B",
+            "nota": "PEC obrigatórias & lei do teto"
+          },
+          "cmn": {
+            "cod": "-",
+            "nota": "Indireto"
+          },
+          "judiciario": {
+            "cod": "C/B",
+            "nota": "Teto salarial, BPC/INSS, TCU"
+          },
+          "externo": {
+            "cod": "-",
+            "nota": "Precifica credibilidade"
+          }
+        }
+      },
+      {
+        "id": "A5",
+        "nome": "Gestão Ativa de Ativos (Reservas >100% ARA + PGFN + SPU)",
+        "estudos": "07, 11",
+        "tab": "tab-divida",
+        "atores_criticos": "5–6 atores",
+        "n_criticos": 6,
+        "refutada": false,
+        "diagnostico": "PGFN funciona no Executivo, mas SPU trava em cartórios/TCU e tocar em reservas (121% ARA) sem consenso BCB+Executivo+âncora dispara risco cambial.",
+        "papeis": {
+          "bcb": {
+            "cod": "L/B",
+            "nota": "Guarda & gestão de reservas"
+          },
+          "executivo": {
+            "cod": "L",
+            "nota": "PGFN, SPU, concessões"
+          },
+          "congresso": {
+            "cod": "C",
+            "nota": "Leis de transação e desestatização"
+          },
+          "cmn": {
+            "cod": "C",
+            "nota": "Política cambial"
+          },
+          "judiciario": {
+            "cod": "C/B",
+            "nota": "TCU leilões/SPU; cartórios"
+          },
+          "externo": {
+            "cod": "R/B",
+            "nota": "Câmbio / prêmio sob Fed alto"
+          }
+        }
+      },
+      {
+        "id": "A6",
+        "nome": "Inflação Surpresa / Repressão Financeira (REFUTADA)",
+        "estudos": "05, 11",
+        "tab": "tab-divida",
+        "atores_criticos": "Todos bloqueiam",
+        "n_criticos": 6,
+        "refutada": true,
+        "diagnostico": "Refutada materialmente: com 77,9% da dívida indexada (LFT+NTN-B), inflação surpresa sobe a dívida no Ano 1 (+0,033 p.p.) e destrói -32,4% da renda dos 40%.",
+        "papeis": {
+          "bcb": {
+            "cod": "B",
+            "nota": "Autonomia LC 179 + Taylor"
+          },
+          "executivo": {
+            "cod": "B",
+            "nota": "Vedação Art. 164 §1º"
+          },
+          "congresso": {
+            "cod": "B",
+            "nota": "Marco legal / rejeição"
+          },
+          "cmn": {
+            "cod": "B",
+            "nota": "Meta de inflação"
+          },
+          "judiciario": {
+            "cod": "B",
+            "nota": "Proteção contratual STF"
+          },
+          "externo": {
+            "cod": "B/R",
+            "nota": "Fuga cambial + 77,9% indexado"
+          }
+        }
+      },
+      {
+        "id": "A7",
+        "nome": "Quebra do Resíduo Brasil (+4,05 → +1,50 p.p. · Spread -6 p.p.)",
+        "estudos": "05, 07, 10, 11",
+        "tab": "tab-divida",
+        "atores_criticos": "6 (Todos!)",
+        "n_criticos": 6,
+        "refutada": false,
+        "diagnostico": "Maior alavanca isolada sem viés (-23,6 p.p. DLSP) e exige TODOS os 6 atores: BCB reduz fricções, Congresso/Judiciário destravam garantias e bancos repassam.",
+        "papeis": {
+          "bcb": {
+            "cod": "L",
+            "nota": "Open Finance, Pix, Drex, concorrência"
+          },
+          "executivo": {
+            "cod": "L",
+            "nota": "Reforma crédito, contencioso, âncora"
+          },
+          "congresso": {
+            "cod": "L/B",
+            "nota": "Marco de garantias, código tributário"
+          },
+          "cmn": {
+            "cod": "C",
+            "nota": "Regras SFN & crédito"
+          },
+          "judiciario": {
+            "cod": "L/B",
+            "nota": "Execução de garantias & contencioso"
+          },
+          "externo": {
+            "cod": "C/B",
+            "nota": "Bancos & spread de 21 p.p."
+          }
+        }
+      },
+      {
+        "id": "A8",
+        "nome": "Arquitetura Monetária & Crédito Produtivo (Compulsórios + BNDES)",
+        "estudos": "07, 09, 11",
+        "tab": "tab-divida",
+        "atores_criticos": "5–6 atores",
+        "n_criticos": 6,
+        "refutada": false,
+        "diagnostico": "Exige coordenação BCB + CMN + Executivo + TCU para evitar captura setorial e garantir que crédito direcionado vire oferta física.",
+        "papeis": {
+          "bcb": {
+            "cod": "L",
+            "nota": "Compulsórios & macroprudencial"
+          },
+          "executivo": {
+            "cod": "L",
+            "nota": "BNDES, Finep, equalização fiscal"
+          },
+          "congresso": {
+            "cod": "C/B",
+            "nota": "Orçamento equalização & TLP"
+          },
+          "cmn": {
+            "cod": "L/C",
+            "nota": "Direcionamento de crédito"
+          },
+          "judiciario": {
+            "cod": "C",
+            "nota": "TCU governança de subsídios"
+          },
+          "externo": {
+            "cod": "C",
+            "nota": "Bancos repassadores e firmas"
+          }
+        }
+      },
+      {
+        "id": "A9",
+        "nome": "Blindagem Externa Prudencial (IOF IPF) & Exportações",
+        "estudos": "02, 09, 10, 11",
+        "tab": "tab-divida",
+        "atores_criticos": "4–5 atores",
+        "n_criticos": 5,
+        "refutada": false,
+        "diagnostico": "IOF anticíclico depende do Executivo/CMN/BCB, mas só corta o vazamento β(FBKF→TC) = -0,85*** junto com indústria exportadora competitiva.",
+        "papeis": {
+          "bcb": {
+            "cod": "C",
+            "nota": "Swaps, reservas, monitor fluxos"
+          },
+          "executivo": {
+            "cod": "L",
+            "nota": "IOF regulatório, MDIC, pol. ind."
+          },
+          "congresso": {
+            "cod": "C",
+            "nota": "Acordos comerciais & marcos legais"
+          },
+          "cmn": {
+            "cod": "C",
+            "nota": "Diretrizes cambiais"
+          },
+          "judiciario": {
+            "cod": "-",
+            "nota": "Indireto"
+          },
+          "externo": {
+            "cod": "R/C",
+            "nota": "Fed, demanda global, cadeias exp."
+          }
+        }
+      },
+      {
+        "id": "RP",
+        "nome": "Reforma Produtiva Transversal (Educação, P&D→Patentes, Verde)",
+        "estudos": "01, 02, 06, 09",
+        "tab": "tab-estudo06",
+        "atores_criticos": "5 atores",
+        "n_criticos": 5,
+        "refutada": false,
+        "diagnostico": "Brasil é 1º/11 em escolaridade mas 11º/11 em PTF e 10º/11 em patentes/P&D: exige União/Estados, Congresso, segurança regulatória e P&D empresarial.",
+        "papeis": {
+          "bcb": {
+            "cod": "C",
+            "nota": "Risco climático (NGFS)"
+          },
+          "executivo": {
+            "cod": "L",
+            "nota": "MEC, MCTI, MDIC, MMA + entes"
+          },
+          "congresso": {
+            "cod": "L/B",
+            "nota": "Reformas educação, abertura, verde"
+          },
+          "cmn": {
+            "cod": "-",
+            "nota": "Indireto"
+          },
+          "judiciario": {
+            "cod": "C",
+            "nota": "Segurança regulatória & ambiental"
+          },
+          "externo": {
+            "cod": "L/C",
+            "nota": "Empresas, P&D privado, cadeias"
+          }
+        }
       }
     ]
   },

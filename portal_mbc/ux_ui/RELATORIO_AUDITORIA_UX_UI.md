@@ -1,7 +1,7 @@
 # Relatório de Auditoria UX/UI & Acessibilidade — Portal MBC
 
-- **Gerado em (UTC):** `2026-12-29T12:36:34.618Z`
-- **Score UX/UI Determinístico:** **100/100** (391/391 critérios aprovados)
+- **Gerado em (UTC):** `2026-12-29T17:14:00.591Z`
+- **Score UX/UI Determinístico:** **100/100** (411/411 critérios aprovados)
 - **Achados abertos:** 0
 
 ## 1. Matriz de Contraste WCAG 2.2 AA
@@ -24,7 +24,7 @@
 - ✅ **[Comunidade & Distribuição]** Link oficial do Facebook (Movimento Brasil Conhece) presente na barra global e na Home
 - ✅ **[Transparência & Contato]** E-mail institucional contato@brasilconhece.com.br visível no portal
 - ✅ **[UI Craft & Alinhamento]** Ícones SVG centralizados matematicamente via inline-flex (barra global + cards)
-- ✅ **[UI Craft & Tipografia]** Negritos inline em cards explicativos preservam fluxo contínuo (display: inline, sem quebras órfãs)
+- ✅ **[UI Craft & Tipografia]** Negritos inline em cards explicativos preservam fluxo contínuo (sem quebras órfãs ou fontes gigantes em prosa)
 - ✅ **[Lei de Hick & Onboarding]** Faixa de 3 jornadas rápidas (30s) e barra de fontes primárias na Home
 - ✅ **[WCAG 1.4.3]** 5/5 pares de cor atingem contraste >= 4.5:1 (WCAG AA)
 
@@ -40,10 +40,12 @@
 - **`economia/index.html`**: 10/10 critérios aprovados ✅
 - **`economia/simulador/index.html`**: 10/10 critérios aprovados ✅
 - **`economia/saidas-divida/index.html`**: 10/10 critérios aprovados ✅
+- **`economia/responsabilidades-acoes/index.html`**: 10/10 critérios aprovados ✅
 - **`economia/banco-central/index.html`**: 10/10 critérios aprovados ✅
 - **`economia/estudos/equipe-economica-trabuco-2027-2036/index.html`**: 10/10 critérios aprovados ✅
 - **`economia/estudos/ponte-empirica-fiscal-juros-2036/index.html`**: 10/10 critérios aprovados ✅
 - **`economia/estudos/saidas-da-divida-sem-cortar-selic/index.html`**: 10/10 critérios aprovados ✅
+- **`economia/estudos/responsabilidades-e-correlacoes-economia/index.html`**: 10/10 critérios aprovados ✅
 - **`emendas/index.html`**: 10/10 critérios aprovados ✅
 - **`emendas/bancada/index.html`**: 10/10 critérios aprovados ✅
 - **`emendas/uf/sp/index.html`**: 10/10 critérios aprovados ✅

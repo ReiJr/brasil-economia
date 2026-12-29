@@ -1467,8 +1467,13 @@
     });
     const e11Audit = document.getElementById("e11-tech-audit");
     if (e11Audit) e11Audit.open = open;
+    const e12Timeline = document.getElementById("e12-timeline-details");
+    if (e12Timeline) e12Timeline.open = open;
     document.querySelectorAll("#e11-hyp-grid details.e11-hyp-details").forEach((d) => {
       d.open = open;
+    });
+    document.querySelectorAll("#e12-studies-grid details.e12-study-bias-details").forEach((d) => {
+      d.open = open || e12State.studiesFilter === "autocorrigidos";
     });
   }
 
@@ -5454,11 +5459,957 @@
   }
 
   // ========================================================================
+  // 10C. ABA RESPONSABILIDADES & AÇÕES (ESTUDO 12 — QUEM DECIDE O QUÊ)
+  // ========================================================================
+  const e12State = {
+    actorId: "bcb",
+    vizMode: "rede",
+    redeFilter: "todos",
+    selectedEloId: "E02",
+    hmMetric: "r_delta",
+    selectedPair: { i: 1, j: 5 }, // DBGG x FBKF (Elo Robusto)
+    matrixActor: "todos",
+    studiesFilter: "todos",
+    studiesQuery: "",
+  };
+
+  function resolveMbcPillarHref(relFromEconomia) {
+    let prefix = "";
+    if (typeof window !== "undefined" && typeof window.MBC_SUBTOPIC_ROOT === "string") {
+      prefix = window.MBC_SUBTOPIC_ROOT;
+    } else {
+      const linkCss = document.querySelector('link[rel="stylesheet"][href*="styles.css"]');
+      const href = linkCss ? linkCss.getAttribute("href") || "" : "";
+      const idx = href.indexOf("styles.css");
+      if (idx > 0) prefix = href.slice(0, idx);
+    }
+    return prefix + relFromEconomia;
+  }
+
+  function e12RoleClass(cod) {
+    const s = String(cod || "-").replace(/\s+/g, "");
+    if (s === "L") return "is-L";
+    if (s === "C") return "is-C";
+    if (s === "B") return "is-B";
+    if (s === "R") return "is-R";
+    if (s === "L/B") return "is-LB";
+    if (s === "L/C") return "is-LC";
+    if (s === "C/B") return "is-CB";
+    if (s === "B/R" || s === "R/B" || s === "R/C") return "is-R";
+    return "is-N";
+  }
+
+  function e12EloColor(forcaTipo) {
+    if (forcaTipo === "Forte/Positivo") return COLORS.teal;
+    if (forcaTipo === "Forte/Negativo") return COLORS.coral;
+    if (forcaTipo === "Moderado/Condicional") return COLORS.amber;
+    if (forcaTipo === "Refutado/Nulo") return "#6b7785";
+    if (forcaTipo === "Identidade Contábil") return COLORS.purple;
+    return COLORS.indigo;
+  }
+
+  function e12EloBadgeClass(forcaTipo) {
+    if (forcaTipo === "Forte/Positivo") return "badge-teal";
+    if (forcaTipo === "Forte/Negativo") return "badge-coral";
+    if (forcaTipo === "Moderado/Condicional") return "badge-amber";
+    if (forcaTipo === "Refutado/Nulo") return "badge-muted";
+    if (forcaTipo === "Identidade Contábil") return "badge-indigo";
+    return "badge-muted";
+  }
+
+  function initAbaEstudo12() {
+    const e12 = DATA.estudo12;
+    if (!e12) return;
+
+    // 1. Seletor dos 6 Atores
+    const actorTabs = document.getElementById("e12-actor-tabs");
+    if (actorTabs) {
+      actorTabs.addEventListener("click", (evt) => {
+        const btn = evt.target.closest("[data-actor]");
+        if (!btn) return;
+        selectE12Actor(btn.dataset.actor, false);
+      });
+    }
+
+    // Delegação dentro do painel do ator (links de estudo + botão saltar para matriz)
+    const actorDetail = document.getElementById("e12-actor-detail");
+    if (actorDetail) {
+      actorDetail.addEventListener("click", (evt) => {
+        const jumpBtn = evt.target.closest("[data-jump-tab]");
+        if (jumpBtn) {
+          jumpToTabAware(jumpBtn.dataset.jumpTab);
+          return;
+        }
+        const matBtn = evt.target.closest("[data-e12-focus-matrix]");
+        if (matBtn) {
+          const aid = matBtn.dataset.e12FocusMatrix;
+          setE12MatrixFilter(aid);
+          const mEl = document.getElementById("e12-matrix-acoes");
+          if (mEl) mEl.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
+    }
+
+    // 2. Toggle Rede 12 Elos vs Heatmap 10x10
+    const vizMode = document.getElementById("e12-viz-mode");
+    const redeWrap = document.getElementById("e12-rede-wrap");
+    const hmWrap = document.getElementById("e12-heatmap-wrap");
+    if (vizMode) {
+      vizMode.addEventListener("click", (evt) => {
+        const btn = evt.target.closest("[data-viz]");
+        if (!btn) return;
+        const mode = btn.dataset.viz === "heatmap" ? "heatmap" : "rede";
+        e12State.vizMode = mode;
+        vizMode.querySelectorAll(".pill-btn").forEach((b) => b.classList.toggle("active", b.dataset.viz === mode));
+        if (redeWrap) redeWrap.classList.toggle("is-hidden", mode !== "rede");
+        if (hmWrap) hmWrap.classList.toggle("is-hidden", mode !== "heatmap");
+        if (mode === "rede") {
+          renderE12RedeChart();
+          renderE12EloDetail();
+        } else {
+          renderE12Heatmap();
+          renderE12PairDetail();
+        }
+      });
+    }
+
+    // Filtros da Rede (Forte Positivo / Negativo / Condicional / Refutado / Contábil)
+    const redeFilters = document.getElementById("e12-rede-filters");
+    if (redeFilters) {
+      redeFilters.addEventListener("click", (evt) => {
+        const btn = evt.target.closest("[data-tipo]");
+        if (!btn) return;
+        e12State.redeFilter = btn.dataset.tipo || "todos";
+        redeFilters.querySelectorAll(".pill-btn").forEach((b) => b.classList.toggle("active", b.dataset.tipo === e12State.redeFilter));
+        const vis = (e12.elos_12 || []).filter((x) => e12State.redeFilter === "todos" || x.forca_tipo === e12State.redeFilter);
+        if (vis.length && !vis.some((x) => x.id === e12State.selectedEloId)) {
+          e12State.selectedEloId = vis[0].id;
+        }
+        renderE12RedeChart();
+        renderE12EloPills();
+        renderE12EloDetail();
+      });
+    }
+
+    // Atalhos de Elo (E01–E12)
+    const eloPills = document.getElementById("e12-elo-pills");
+    if (eloPills) {
+      eloPills.addEventListener("click", (evt) => {
+        const btn = evt.target.closest("[data-elo-id]");
+        if (!btn) return;
+        e12State.selectedEloId = btn.dataset.eloId;
+        renderE12RedeChart();
+        renderE12EloPills();
+        renderE12EloDetail();
+      });
+    }
+
+    // Alternador de métrica do Heatmap (r_delta / r_parcial / r_nivel)
+    const hmMetric = document.getElementById("e12-hm-metric");
+    if (hmMetric) {
+      hmMetric.addEventListener("click", (evt) => {
+        const btn = evt.target.closest("[data-metric]");
+        if (!btn) return;
+        e12State.hmMetric = btn.dataset.metric || "r_delta";
+        hmMetric.querySelectorAll(".pill-btn").forEach((b) => b.classList.toggle("active", b.dataset.metric === e12State.hmMetric));
+        const i1Alert = document.getElementById("e12-hm-i1-alert");
+        if (i1Alert) i1Alert.classList.toggle("is-hidden", e12State.hmMetric !== "r_nivel");
+        renderE12Heatmap();
+        renderE12PairDetail();
+      });
+    }
+
+    // Delegação no painel de detalhes de Elo/Par (saltar para estudo ou ator)
+    const eloDetail = document.getElementById("e12-elo-detail");
+    if (eloDetail) {
+      eloDetail.addEventListener("click", (evt) => {
+        const jumpBtn = evt.target.closest("[data-jump-tab]");
+        if (jumpBtn) {
+          jumpToTabAware(jumpBtn.dataset.jumpTab);
+          return;
+        }
+        const actorBtn = evt.target.closest("[data-e12-jump-actor]");
+        if (actorBtn) {
+          selectE12Actor(actorBtn.dataset.e12JumpActor, true);
+        }
+      });
+    }
+
+    // 3. Filtro da Matriz Ações x Atores
+    const matFilter = document.getElementById("e12-matrix-filter");
+    if (matFilter) {
+      matFilter.addEventListener("click", (evt) => {
+        const btn = evt.target.closest("[data-actor]");
+        if (!btn) return;
+        setE12MatrixFilter(btn.dataset.actor || "todos");
+      });
+    }
+
+    const matWrap = document.getElementById("e12-matrix-acoes");
+    if (matWrap) {
+      matWrap.addEventListener("click", (evt) => {
+        const jumpBtn = evt.target.closest("[data-jump-tab]");
+        if (jumpBtn) jumpToTabAware(jumpBtn.dataset.jumpTab);
+      });
+    }
+
+    // 4. Filtro e Busca da Revisão dos 11 Estudos
+    const stFilter = document.getElementById("e12-studies-filter");
+    if (stFilter) {
+      stFilter.addEventListener("click", (evt) => {
+        const btn = evt.target.closest("[data-filter]");
+        if (!btn) return;
+        e12State.studiesFilter = btn.dataset.filter || "todos";
+        stFilter.querySelectorAll(".pill-btn").forEach((b) => b.classList.toggle("active", b.dataset.filter === e12State.studiesFilter));
+        renderE12StudiesGrid();
+      });
+    }
+
+    const stSearch = document.getElementById("e12-studies-search");
+    if (stSearch) {
+      stSearch.addEventListener("input", (evt) => {
+        e12State.studiesQuery = String(evt.target.value || "").trim();
+        renderE12StudiesGrid();
+      });
+    }
+
+    const stGrid = document.getElementById("e12-studies-grid");
+    if (stGrid) {
+      stGrid.addEventListener("click", (evt) => {
+        const jumpBtn = evt.target.closest("[data-jump-tab]");
+        if (jumpBtn) jumpToTabAware(jumpBtn.dataset.jumpTab);
+      });
+    }
+
+    // 5. Downloads CSV do Estudo 12
+    const dlElos = () => {
+      const rows = e12.elos_12 || [];
+      if (!rows.length) return;
+      const cols = ["id", "titulo_elo", "origem_bloco", "destino_bloco", "estudos_conectados", "metrica_oficial", "coef_principal", "p_valor_ou_tipo", "forca_tipo", "ator_principal", "traducao_cidada"];
+      downloadText("estudo12_12_elos_causais_entre_estudos.csv", toCSV(rows, cols), "text/csv;charset=utf-8");
+    };
+    const dlMarcos = () => {
+      const rows = e12.marcos_8 || [];
+      if (!rows.length) return;
+      const cols = ["ordem", "periodo", "marco_institucional", "atores_responsaveis", "pib_real_media_pct", "ipca_media_pct", "selic_media_pct", "juro_real_expost_media_pct", "primario_bcb_media_pct_pib", "primario_rtn_media_pct_pib", "juros_nfsp_media_pct_pib", "dbgg_fim_bcb_pct_pib", "fbkf_media_pct_pib", "inv_publico_fgv_media_pct_pib", "desocupacao_media_pct", "us10y_media_pct"];
+      downloadText("estudo12_8_marcos_institucionais_1989_2026.csv", toCSV(rows, cols), "text/csv;charset=utf-8");
+    };
+    const btnElos = document.getElementById("btn-csv-e12-elos");
+    const btnMarcos = document.getElementById("btn-csv-e12-marcos");
+    const btnTimeline = document.getElementById("btn-csv-e12-timeline");
+    if (btnElos) btnElos.addEventListener("click", dlElos);
+    if (btnMarcos) btnMarcos.addEventListener("click", dlMarcos);
+    if (btnTimeline) btnTimeline.addEventListener("click", dlMarcos);
+
+    // Renderizações iniciais
+    renderE12ActorDetail();
+    renderE12RedeChart();
+    renderE12EloPills();
+    renderE12EloDetail();
+    renderE12MatrixAcoes();
+    renderE12StudiesGrid();
+    renderE12TimelineTable();
+  }
+
+  function selectE12Actor(actorId, shouldScroll) {
+    if (!actorId) return;
+    e12State.actorId = actorId;
+    const tabs = document.getElementById("e12-actor-tabs");
+    if (tabs) {
+      tabs.querySelectorAll("[data-actor]").forEach((b) => {
+        const on = b.dataset.actor === actorId;
+        b.classList.toggle("active", on);
+        b.setAttribute("aria-selected", on ? "true" : "false");
+      });
+    }
+    renderE12ActorDetail();
+    if (shouldScroll) {
+      const el = document.getElementById("e12-actor-tabs");
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }
+
+  function setE12MatrixFilter(actorId) {
+    e12State.matrixActor = actorId || "todos";
+    const mf = document.getElementById("e12-matrix-filter");
+    if (mf) {
+      mf.querySelectorAll(".pill-btn").forEach((b) => b.classList.toggle("active", b.dataset.actor === e12State.matrixActor));
+    }
+    renderE12MatrixAcoes();
+  }
+
+  function renderE12ActorDetail() {
+    const box = document.getElementById("e12-actor-detail");
+    const atores = (DATA.estudo12 && DATA.estudo12.atores_6) || [];
+    if (!box || !atores.length) return;
+    const a = atores.find((x) => x.id === e12State.actorId) || atores[0];
+
+    box.className = `e12-actor-detail tone-${a.cor || "teal"}`;
+
+    const decideHtml = (a.o_que_decide || []).map((t) => `<li>${t}</li>`).join("");
+    const mitosHtml = (a.nao_decide_mitos || [])
+      .map((m) => `<div class="e12-myth-item"><span class="e12-myth-q">Mito: “${m.mito}”</span><span class="e12-myth-a">${m.realidade}</span></div>`)
+      .join("");
+    const impactosHtml = (a.impactos_estudos || [])
+      .map(
+        (imp) => `<div class="e12-impact-item">
+          <div class="e12-impact-top">
+            <span class="e12-impact-period">${imp.periodo}</span>
+            <button type="button" class="btn btn-sm" data-jump-tab="${imp.tab}">Ver em ${imp.tab_label} →</button>
+          </div>
+          <strong style="font-size:.84rem;color:var(--ink)">${imp.decisao}</strong>
+          <p>${imp.impacto}</p>
+        </div>`
+      )
+      .join("");
+    const citizen = isCitizenMode();
+    const alavancasHtml = (a.alavancas_futuro || [])
+      .map(
+        (al) => `<div class="e12-alavanca-row">
+          <span class="e12-role-chip ${e12RoleClass(al.cod)}" title="${al.papel}">${al.cod}</span>
+          <div><strong>${citizen ? al.acao_nome : `${al.acao_id} · ${al.acao_nome}`}</strong> (${al.papel}) — ${cleanCitizenE11Text(al.detalhe)}</div>
+        </div>`
+      )
+      .join("");
+
+    const cobra = a.como_cobrar || {};
+    const linksHtml = (cobra.links_mbc || [])
+      .map((lk) => {
+        if (lk.tipo === "tab" && lk.tab) {
+          return `<button type="button" class="e12-cobra-link" data-jump-tab="${lk.tab}" title="${lk.desc || ""}">${lk.label} →</button>`;
+        }
+        const safeHref = resolveMbcPillarHref(lk.href || "../congresso/index.html");
+        return `<a class="e12-cobra-link is-pilar" href="${safeHref}" title="${lk.desc || ""}">${lk.label} ↗</a>`;
+      })
+      .join("");
+    const fontesTxt = (cobra.fontes_oficiais || []).join(" · ");
+
+    const tcuNote =
+      a.id === "judiciario"
+        ? `<span class="badge badge-amber" style="margin-left:.35rem">TCU = órgão auxiliar do Legislativo (CF/88 Arts. 70–71)</span>`
+        : "";
+
+    box.innerHTML = `
+      <div class="e12-actor-banner">
+        <div>
+          <span class="badge badge-${a.cor === "purple" ? "indigo" : a.cor || "teal"}">Competência Constitucional &amp; Legal</span>${tcuNote}
+          <h4>${a.nome_completo}</h4>
+          <p>${a.subtitulo}</p>
+        </div>
+        <button type="button" class="btn btn-sm" data-e12-focus-matrix="${a.id}">Ver ${a.nome} na Matriz de Ações ↓</button>
+      </div>
+
+      <div class="e12-legal-strip"><strong>Base Constitucional &amp; Leis Vigentes:</strong> ${a.base_legal}</div>
+
+      <div class="e12-actor-grid">
+        <div class="e12-subpanel is-decide">
+          <h5>✅ O que decide por lei</h5>
+          <ul class="e12-bullet-list">${decideHtml}</ul>
+        </div>
+        <div class="e12-subpanel is-myths">
+          <h5>🚫 O que NÃO decide (mitos comuns)</h5>
+          ${mitosHtml}
+        </div>
+        <div class="e12-subpanel is-history">
+          <h5>🕰️ Decisões passadas medidas nos estudos (1989–2026*)</h5>
+          ${impactosHtml}
+        </div>
+        <div class="e12-subpanel is-future">
+          <h5>🎯 ${citizen ? "Ações de futuro &amp; Como o Cidadão Cobra" : "Ações de futuro (A1–A9) &amp; Como o Cidadão Cobra"}</h5>
+          <div class="e12-alavanca-list">${alavancasHtml}</div>
+          <div class="e12-cobra-box">
+            <p><strong>Como acompanhar e cobrar:</strong> ${cobra.texto || ""}</p>
+            <div class="e12-cobra-links">${linksHtml}</div>
+            ${fontesTxt ? `<p style="margin:.48rem 0 0;font-size:.73rem;color:var(--muted)"><strong>Fontes públicas primárias:</strong> ${fontesTxt}</p>` : ""}
+          </div>
+        </div>
+      </div>`;
+  }
+
+  function renderE12RedeChart() {
+    const box = document.getElementById("chart-e12-rede");
+    const elos = (DATA.estudo12 && DATA.estudo12.elos_12) || [];
+    if (!box || !elos.length) return;
+
+    renderLegend("legend-e12-rede", [
+      { label: "Forte Positivo (5)", color: COLORS.teal },
+      { label: "Forte Negativo (2)", color: COLORS.coral },
+      { label: "Moderado / Condicional (3)", color: COLORS.amber },
+      { label: "Refutado / ZERO (E02)", color: "#6b7785", dashed: true },
+      { label: "Identidade Contábil (E12 · DVR)", color: COLORS.purple, dashed: true },
+    ]);
+
+    const W = 880;
+    const H = 472;
+
+    const nodes = {
+      externo: { x: 140, y: 122, title: "Fed & Externo", sub: "US10Y · Câmbio · Comércio", color: COLORS.coral },
+      bc_juros: { x: 440, y: 98, title: "Banco Central & Juros", sub: "Selic · Taylor · Crédito", color: COLORS.indigo },
+      divida: { x: 740, y: 122, title: "Dívida & Arquitetura", sub: "DBGG 83,7% · LFTs · DVR", color: COLORS.teal },
+      fiscal: { x: 740, y: 350, title: "Fiscal & Regras", sub: "EC 95 · LC 200 · EC 143", color: COLORS.amber },
+      investimento: { x: 440, y: 374, title: "Investimento & Indústria", sub: "FBKF · GND 4 · PTF", color: COLORS.emerald },
+      trabalho: { x: 140, y: 350, title: "Trabalho & Renda 40%", sub: "SM · Inflação · 5,1% Desoc.", color: COLORS.purple },
+    };
+
+    const citizen = isCitizenMode();
+    // Geometria manual limpa (zero colisão entre os 12 rótulos)
+    const edgeGeo = {
+      E01: { d: "M 218,108 Q 292,58 360,90", lx: 286, ly: 74, tag: citizen ? "EUA +2,11 p.p." : "E01 · +2,11***" },
+      E03: { d: "M 692,94 Q 440,4 188,94", lx: 440, ly: 26, tag: citizen ? "Dívida → 10a/Dólar" : "E03 · 10Y/Câmbio" },
+      E04: { d: "M 518,88 Q 598,54 666,102", lx: 596, ly: 66, tag: citizen ? "Juros +0,54% PIB" : "E04 · +0,54% PIB" },
+      E05: { d: "M 664,136 Q 598,166 518,118", lx: 596, ly: 152, tag: citizen ? "Resíduo +4,05 p.p." : "E05 · +4,05 p.p." },
+      E02: { d: "M 676,322 Q 558,236 472,128", lx: 544, ly: 212, tag: citizen ? "Superávit → Selic: Zero" : "E02 · ZERO (ns)" },
+      E12: { d: "M 762,150 Q 828,236 762,322", lx: 794, ly: 238, tag: citizen ? "DVR = Zero real" : "E12 · DVR = 0" },
+      E10: { d: "M 426,128 Q 394,238 426,344", lx: 392, ly: 238, tag: citizen ? "Crédito → Invest." : "E10 · 64,9% FBKF" },
+      E08: { d: "M 382,348 Q 250,262 168,152", lx: 244, ly: 238, tag: citizen ? "Invest. × Externo" : "E08 · -0,85***" },
+      E09: { d: "M 498,348 Q 642,292 718,152", lx: 650, ly: 286, tag: citizen ? "PIB → Menos Dívida" : "E09 · PIB→Dívida" },
+      E07: { d: "M 366,368 C 284,344 316,294 398,346", lx: 306, ly: 334, tag: citizen ? "Obras → Privado" : "E07 · +0,65*" },
+      E06: { d: "M 664,366 Q 596,408 522,384", lx: 598, ly: 398, tag: citizen ? "Teto → Menos Obras" : "E06 · Inv.Pub" },
+      E11: { d: "M 184,378 Q 440,466 696,378", lx: 296, ly: 432, tag: citizen ? "Salário Mín. & IPCA" : "E11 · SM/IPCA" },
+    };
+
+    const filter = e12State.redeFilter;
+    const activeId = e12State.selectedEloId;
+    const byId = Object.fromEntries(elos.map((e) => [e.id, e]));
+
+    let svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Diagrama de rede interativo conectando os 12 elos empíricos dos 11 estudos">`;
+    svg += `<defs>
+      <marker id="e12-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="${COLORS.teal}"/></marker>
+      <marker id="e12-arr-coral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="${COLORS.coral}"/></marker>
+      <marker id="e12-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="${COLORS.amber}"/></marker>
+      <marker id="e12-arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#6b7785"/></marker>
+      <marker id="e12-arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="${COLORS.purple}"/></marker>
+    </defs>`;
+
+    const markerOf = (t) => {
+      if (t === "Forte/Positivo") return "url(#e12-arr-teal)";
+      if (t === "Forte/Negativo") return "url(#e12-arr-coral)";
+      if (t === "Moderado/Condicional") return "url(#e12-arr-amber)";
+      if (t === "Refutado/Nulo") return "url(#e12-arr-slate)";
+      return "url(#e12-arr-purple)";
+    };
+
+    // Desenhar primeiro as arestas não selecionadas e por último a selecionada (z-order limpo)
+    const orderedIds = Object.keys(edgeGeo).sort((a, b) => (a === activeId ? 1 : b === activeId ? -1 : 0));
+
+    orderedIds.forEach((eid) => {
+      const elo = byId[eid];
+      const geo = edgeGeo[eid];
+      if (!elo || !geo) return;
+      const matchesFilter = filter === "todos" || elo.forca_tipo === filter;
+      const isSelected = eid === activeId;
+      const col = e12EloColor(elo.forca_tipo);
+      const isDashed = elo.forca_tipo === "Refutado/Nulo" || elo.forca_tipo === "Identidade Contábil";
+      const dash = elo.forca_tipo === "Refutado/Nulo" ? "7,5" : elo.forca_tipo === "Identidade Contábil" ? "4,3" : "";
+      const opacity = !matchesFilter ? 0.14 : isSelected ? 1 : 0.72;
+      const strokeW = isSelected ? 3.8 : 2.1;
+
+      const pillW = Math.max(88, geo.tag.length * 6.5 + 14);
+      const pillH = 21;
+      const px = clamp(geo.lx - pillW / 2, 6, W - pillW - 6);
+      const py = clamp(geo.ly - pillH / 2, 4, H - pillH - 4);
+
+      svg += `<g class="e12-edge" data-elo="${eid}" style="cursor:pointer;opacity:${opacity}">`;
+      // Área clicável invisível mais larga
+      svg += `<path d="${geo.d}" fill="none" stroke="transparent" stroke-width="14"/>`;
+      svg += `<path d="${geo.d}" fill="none" stroke="${col}" stroke-width="${strokeW}" ${isDashed ? `stroke-dasharray="${dash}"` : ""} marker-end="${markerOf(elo.forca_tipo)}" stroke-linecap="round"/>`;
+      svg += `<rect x="${px.toFixed(1)}" y="${py.toFixed(1)}" width="${pillW.toFixed(1)}" height="${pillH}" rx="10.5" fill="${isSelected ? col : "#ffffff"}" stroke="${col}" stroke-width="${isSelected ? 2 : 1.3}"/>`;
+      svg += `<text x="${(px + pillW / 2).toFixed(1)}" y="${(py + 14).toFixed(1)}" text-anchor="middle" font-size="10.1" font-weight="800" fill="${isSelected ? "#ffffff" : col}">${geo.tag}</text>`;
+      svg += `</g>`;
+    });
+
+    // Desenhar os 6 grandes nós
+    const selectedElo = byId[activeId];
+    Object.entries(nodes).forEach(([nid, nd]) => {
+      const nw = 164;
+      const nh = 54;
+      const nx = nd.x - nw / 2;
+      const ny = nd.y - nh / 2;
+      const isConnected = selectedElo && (selectedElo.no_origem === nid || selectedElo.no_destino === nid);
+      svg += `<g class="e12-node" data-node="${nid}">`;
+      svg += `<rect x="${nx.toFixed(1)}" y="${ny.toFixed(1)}" width="${nw}" height="${nh}" rx="11" fill="#ffffff" stroke="${isConnected ? nd.color : "#c9c3b8"}" stroke-width="${isConnected ? 2.6 : 1.3}"/>`;
+      svg += `<rect x="${nx.toFixed(1)}" y="${ny.toFixed(1)}" width="7" height="${nh}" rx="3" fill="${nd.color}"/>`;
+      svg += `<text x="${(nx + 16).toFixed(1)}" y="${(ny + 23).toFixed(1)}" font-size="11.7" font-weight="800" fill="#182026">${nd.title}</text>`;
+      svg += `<text x="${(nx + 16).toFixed(1)}" y="${(ny + 39).toFixed(1)}" font-size="9.5" fill="#5b6873">${nd.sub}</text>`;
+      svg += `</g>`;
+    });
+
+    svg += "</svg>";
+    box.innerHTML = svg;
+
+    box.querySelectorAll(".e12-edge").forEach((g) => {
+      const eid = g.getAttribute("data-elo");
+      const elo = byId[eid];
+      if (!elo) return;
+      g.addEventListener("click", () => {
+        e12State.selectedEloId = eid;
+        renderE12RedeChart();
+        renderE12EloPills();
+        renderE12EloDetail();
+      });
+      g.addEventListener("mousemove", (evt) => {
+        const html = `
+          <div class="tt-head">${elo.id} · ${elo.titulo_elo}</div>
+          <div class="tt-row"><span>Classificação</span><strong>${elo.forca_tipo}</strong></div>
+          <div class="tt-row"><span>Ator principal</span><strong>${elo.ator_principal}</strong></div>
+          <div style="margin-top:5px;font-size:.75rem;color:#d6e2ea;line-height:1.38">${elo.traducao_cidada}</div>
+          <div style="margin-top:4px;font-size:.71rem;color:#9fc5cf">Clique para fixar e abrir os estudos conectados</div>
+        `;
+        showTooltip(evt, html);
+      });
+      g.addEventListener("mouseleave", hideTooltip);
+    });
+  }
+
+  function renderE12EloPills() {
+    const wrap = document.getElementById("e12-elo-pills");
+    const elos = (DATA.estudo12 && DATA.estudo12.elos_12) || [];
+    if (!wrap || !elos.length) return;
+    const citizen = isCitizenMode();
+    const filter = e12State.redeFilter;
+    const vis = elos.filter((e) => filter === "todos" || e.forca_tipo === filter);
+    const cleanPill = (s) =>
+      String(s || "")
+        .replace(/\*{1,3}/g, "")
+        .replace(/\s*\(p=[^)]+\)/gi, "")
+        .replace(/\s*Shapley/gi, "")
+        .trim();
+    wrap.innerHTML = vis
+      .map((e) => {
+        const on = e.id === e12State.selectedEloId;
+        const col = e12EloColor(e.forca_tipo);
+        const lbl = citizen ? cleanPill(e.rotulo_curto) : `${e.id}: ${e.rotulo_curto}`;
+        return `<button type="button" class="e12-elo-pill ${on ? "active" : ""}" data-elo-id="${e.id}">
+          <span class="e12-elo-pill-dot" style="background:${col}"></span>
+          <span>${lbl}</span>
+        </button>`;
+      })
+      .join("");
+  }
+
+  function renderE12EloDetail() {
+    const box = document.getElementById("e12-elo-detail");
+    const elos = (DATA.estudo12 && DATA.estudo12.elos_12) || [];
+    if (!box || !elos.length) return;
+    const citizen = isCitizenMode();
+    const elo = elos.find((e) => e.id === e12State.selectedEloId) || elos[0];
+    const col = e12EloColor(elo.forca_tipo);
+    box.style.borderLeftColor = col;
+
+    const tabsBtns = (elo.tabs_relacionadas || [])
+      .map((t) => `<button type="button" class="btn btn-sm" data-jump-tab="${t.tab}">Abrir Estudo ${t.estudo} (${t.label}) →</button>`)
+      .join("");
+    const mainActorId = (elo.atores_ids && elo.atores_ids[0]) || "";
+    const actorJump = mainActorId
+      ? `<button type="button" class="btn btn-sm" data-e12-jump-actor="${mainActorId}">Ver competência no Passo 1 ↑</button>`
+      : "";
+
+    const badgeMain = citizen ? elo.forca_tipo : `${elo.id} · ${elo.forca_tipo}`;
+    const metricHtml = citizen
+      ? `<div class="e12-elo-metric"><strong>O que os números mostram:</strong> ${cleanCitizenE11Text(elo.metrica_oficial).replace(/\*{1,3}/g, "")}</div>`
+      : `<div class="e12-elo-metric"><strong>Evidência empírica auditada (${elo.p_valor_ou_tipo}):</strong> ${elo.metrica_oficial}</div>`;
+
+    box.innerHTML = `
+      <div class="e12-elo-detail-head">
+        <div>
+          <span class="badge ${e12EloBadgeClass(elo.forca_tipo)}">${badgeMain}</span>
+          <span class="badge badge-muted" style="margin-left:.3rem">Estudos ${elo.estudos_conectados}</span>
+          <h4>${elo.titulo_elo}</h4>
+        </div>
+        <span style="font-size:.78rem;color:var(--muted);font-weight:700">Ator principal: <strong style="color:var(--ink)">${elo.ator_principal}</strong></span>
+      </div>
+      <div class="e12-elo-citizen"><strong>Em português claro:</strong> ${cleanCitizenE11Text(elo.traducao_cidada)}</div>
+      ${metricHtml}
+      <div class="e12-elo-schools">
+        <div class="e12-elo-school-box is-ort"><strong>Leitura Ortodoxa / Mainstream</strong>${cleanCitizenE11Text(elo.visao_ortodoxa)}</div>
+        <div class="e12-elo-school-box is-het"><strong>Leitura Heterodoxa / Estruturalista</strong>${cleanCitizenE11Text(elo.visao_heterodoxa)}</div>
+      </div>
+      <div class="e12-elo-footer">
+        <div style="display:flex;flex-wrap:wrap;gap:.4rem">${tabsBtns}</div>
+        <div>${actorJump}</div>
+      </div>`;
+  }
+
+  function e12HeatColor(val) {
+    if (val === null || val === undefined || Number.isNaN(val)) return "#f3f1ec";
+    const a = clamp(Math.abs(val), 0, 1);
+    const mix = (c1, c2, t) => Math.round(c1 + (c2 - c1) * t);
+    const base = [250, 248, 244];
+    const target = val >= 0 ? [15, 92, 110] : [200, 62, 59];
+    const t = Math.pow(a, 0.85);
+    return `rgb(${mix(base[0], target[0], t)}, ${mix(base[1], target[1], t)}, ${mix(base[2], target[2], t)})`;
+  }
+
+  function e12SigStars(p) {
+    if (p === null || p === undefined || Number.isNaN(p)) return "";
+    if (p < 0.01) return "***";
+    if (p < 0.05) return "**";
+    if (p < 0.1) return "*";
+    return "";
+  }
+
+  function renderE12Heatmap() {
+    const box = document.getElementById("chart-e12-heatmap");
+    const mat = DATA.estudo12 && DATA.estudo12.matriz_correlacoes;
+    if (!box || !mat || !Array.isArray(mat.variaveis)) return;
+
+    const vars = mat.variaveis;
+    const n = vars.length;
+    const metric = e12State.hmMetric;
+    const rMat = metric === "r_nivel" ? mat.r_nivel : metric === "r_parcial" ? mat.r_parcial : mat.r_delta;
+    const pMat = metric === "r_nivel" ? mat.p_nivel : metric === "r_parcial" ? mat.p_parcial : mat.p_delta;
+    const clsMat = mat.classificacao;
+
+    const cellW = 59;
+    const cellH = 35;
+    const mLeft = 148;
+    const mTop = 104;
+    const W = mLeft + n * cellW + 24;
+    const H = mTop + n * cellH + 26;
+
+    let svg = `<svg viewBox="0 0 ${W} ${H}" style="min-width:680px" role="img" aria-label="Matriz de correlações 10 por 10 da economia brasileira entre 1996 e 2025">`;
+
+    // Rótulos das colunas (topo, rotacionados -34°)
+    vars.forEach((v, j) => {
+      const cx = mLeft + j * cellW + cellW / 2;
+      svg += `<text transform="translate(${cx.toFixed(1)}, ${mTop - 10}) rotate(-34)" text-anchor="start" font-size="10.8" font-weight="700" fill="#182026">${v.curto}</text>`;
+    });
+
+    // Linhas + células
+    for (let i = 0; i < n; i++) {
+      const vy = mTop + i * cellH;
+      const vRow = vars[i];
+      const adfTag = vRow.ordem_adf === "I(0)" ? "I(0)" : "I(1)";
+      svg += `<text x="${mLeft - 10}" y="${(vy + cellH / 2 + 3.5).toFixed(1)}" text-anchor="end" font-size="10.8" font-weight="700" fill="#182026">${vRow.curto} <tspan font-size="8.6" font-weight="600" fill="${adfTag === "I(0)" ? COLORS.emerald : COLORS.muted}">[${adfTag}]</tspan></text>`;
+
+      for (let j = 0; j < n; j++) {
+        const vx = mLeft + j * cellW;
+        const isDiag = i === j;
+        const rVal = rMat[i] ? rMat[i][j] : null;
+        const pVal = pMat[i] ? pMat[i][j] : null;
+        const cls = clsMat[i] ? clsMat[i][j] : "";
+        const isSel =
+          (e12State.selectedPair.i === i && e12State.selectedPair.j === j) ||
+          (e12State.selectedPair.i === j && e12State.selectedPair.j === i);
+
+        if (isDiag) {
+          svg += `<rect x="${vx + 1}" y="${vy + 1}" width="${cellW - 2}" height="${cellH - 2}" rx="4" fill="#eceae4" stroke="#dedad0" stroke-width="1"/>`;
+          svg += `<text x="${(vx + cellW / 2).toFixed(1)}" y="${(vy + cellH / 2 + 3.5).toFixed(1)}" text-anchor="middle" font-size="10" font-weight="700" fill="#7c8791">1,00</text>`;
+          continue;
+        }
+
+        const bg = e12HeatColor(rVal);
+        const darkText = Math.abs(rVal || 0) < 0.48;
+        const txtCol = darkText ? "#182026" : "#ffffff";
+        const stars = e12SigStars(pVal);
+        const isRobusto = cls === "Elo Robusto (Nível + Δ)";
+        const isCautela = metric === "r_nivel" && cls === "Tendência Comum / Cautela (só Nível)";
+        const strokeCol = isSel ? "#182026" : isRobusto ? COLORS.emerald : "#ffffff";
+        const strokeW = isSel ? 2.4 : isRobusto ? 1.8 : 1;
+
+        svg += `<g class="e12-hm-cell" data-i="${i}" data-j="${j}" style="cursor:pointer">`;
+        svg += `<rect x="${vx + 1.2}" y="${vy + 1.2}" width="${cellW - 2.4}" height="${cellH - 2.4}" rx="4.5" fill="${bg}" stroke="${strokeCol}" stroke-width="${strokeW}"/>`;
+        svg += `<text x="${(vx + cellW / 2).toFixed(1)}" y="${(vy + (stars ? 16 : 21)).toFixed(1)}" text-anchor="middle" font-size="10.4" font-weight="800" fill="${txtCol}">${fmtSigned(rVal, 2)}</text>`;
+        if (stars) {
+          svg += `<text x="${(vx + cellW / 2).toFixed(1)}" y="${(vy + 28).toFixed(1)}" text-anchor="middle" font-size="8.8" font-weight="700" fill="${txtCol}" opacity="0.9">${stars}</text>`;
+        }
+        if (isCautela) {
+          svg += `<circle cx="${vx + cellW - 7}" cy="${vy + 7}" r="3.2" fill="${COLORS.amber}" stroke="#ffffff" stroke-width="0.9"/>`;
+        }
+        svg += `</g>`;
+      }
+    }
+
+    svg += `<text x="${mLeft}" y="${H - 6}" font-size="9.5" fill="#616d78">Borda verde = Elo Robusto (Nível + Δ) · Ponto âmbar (em Nível) = Tendência Comum / Cautela I(1) · Clique na célula para auditar.</text>`;
+    svg += "</svg>";
+    box.innerHTML = svg;
+
+    const findPair = (i, j) => {
+      const idA = vars[i].id;
+      const idB = vars[j].id;
+      return (mat.pares_45 || []).find((p) => (p.var_a === idA && p.var_b === idB) || (p.var_a === idB && p.var_b === idA));
+    };
+
+    box.querySelectorAll(".e12-hm-cell").forEach((g) => {
+      const i = Number(g.getAttribute("data-i"));
+      const j = Number(g.getAttribute("data-j"));
+      const pair = findPair(i, j);
+      g.addEventListener("click", () => {
+        e12State.selectedPair = { i, j };
+        renderE12Heatmap();
+        renderE12PairDetail();
+      });
+      g.addEventListener("mousemove", (evt) => {
+        if (!pair) return;
+        const notaTt = pair.nota_diagnostica
+          ? `<div style="margin-top:5px;font-size:.73rem;color:#d6e2ea;line-height:1.36">${pair.nota_diagnostica}</div>`
+          : "";
+        const html = `
+          <div class="tt-head">${vars[i].curto} × ${vars[j].curto}</div>
+          <div class="tt-row"><span>Classificação</span><strong>${pair.classificacao}</strong></div>
+          <div class="tt-row"><span>Primeiras Dif. (&Delta;)</span><strong>r = ${fmtSigned(pair.r_delta, 2)} (${pair.sig_delta})</strong></div>
+          <div class="tt-row"><span>Parcial (IPCA+US10Y)</span><strong>r = ${fmtSigned(pair.r_parcial, 2)} (${pair.sig_parcial})</strong></div>
+          <div class="tt-row"><span>Nível (Pearson)</span><strong>r = ${fmtSigned(pair.r_nivel, 2)} (${pair.sig_nivel}) · N=${pair.n_nivel}</strong></div>
+          ${notaTt}
+        `;
+        showTooltip(evt, html);
+      });
+      g.addEventListener("mouseleave", hideTooltip);
+    });
+  }
+
+  function renderE12PairDetail() {
+    const box = document.getElementById("e12-elo-detail");
+    const mat = DATA.estudo12 && DATA.estudo12.matriz_correlacoes;
+    if (!box || !mat || !Array.isArray(mat.variaveis)) return;
+
+    const vars = mat.variaveis;
+    const { i, j } = e12State.selectedPair;
+    const vA = vars[i];
+    const vB = vars[j];
+    const pair = (mat.pares_45 || []).find(
+      (p) => (p.var_a === vA.id && p.var_b === vB.id) || (p.var_a === vB.id && p.var_b === vA.id)
+    );
+    if (!pair) return;
+
+    const clsBadge =
+      pair.classificacao === "Elo Robusto (Nível + Δ)"
+        ? "badge-emerald"
+        : pair.classificacao === "Tendência Comum / Cautela (só Nível)"
+          ? "badge-amber"
+          : "badge-muted";
+    box.style.borderLeftColor =
+      pair.classificacao === "Elo Robusto (Nível + Δ)"
+        ? COLORS.emerald
+        : pair.classificacao === "Tendência Comum / Cautela (só Nível)"
+          ? COLORS.amber
+          : "#7f8c96";
+
+    const invWarn = pair.inversao_sinal
+      ? `<span class="badge badge-coral" style="margin-left:.35rem">Inverte sinal em &Delta;</span>`
+      : "";
+    const notaTxt = pair.nota_diagnostica
+      ? pair.nota_diagnostica
+      : pair.classificacao === "Elo Robusto (Nível + Δ)"
+        ? "Associação sobrevive tanto em nível quanto em primeiras diferenças (Δ) com o mesmo sinal — ainda assim, lembre: correlação anual não prova causalidade isolada."
+        : pair.classificacao === "Tendência Comum / Cautela (só Nível)"
+          ? "Significativo apenas em nível (séries I(1) com tendência de longo prazo); em variações anuais (Δ) não há co-movimento linear significativo."
+          : "Sem relação linear direta estatisticamente significativa na janela anual.";
+
+    box.innerHTML = `
+      <div class="e12-elo-detail-head">
+        <div>
+          <span class="badge ${clsBadge}">${pair.classificacao}</span>${invWarn}
+          <h4>${pair.rotulo_a} × ${pair.rotulo_b}</h4>
+        </div>
+        <span style="font-size:.78rem;color:var(--muted);font-weight:700">Janela: ${pair.periodo} (N = ${pair.n_nivel} anos)</span>
+      </div>
+      <div class="e12-elo-metric" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:.5rem">
+        <div><small style="color:var(--muted);display:block">Primeiras Dif. (&Delta;)</small><strong>r = ${fmtSigned(pair.r_delta, 3)} (${pair.sig_delta}, p=${fmt(pair.p_delta, 3)})</strong></div>
+        <div><small style="color:var(--muted);display:block">Parcial (IPCA + US10Y)</small><strong>r = ${fmtSigned(pair.r_parcial, 3)} (${pair.sig_parcial}, p=${fmt(pair.p_parcial, 3)})</strong></div>
+        <div><small style="color:var(--muted);display:block">Pearson Nível</small><strong>r = ${fmtSigned(pair.r_nivel, 3)} (${pair.sig_nivel}, p=${fmt(pair.p_nivel, 3)})</strong></div>
+        <div><small style="color:var(--muted);display:block">Spearman (&rho;)</small><strong>&rho; = ${fmtSigned(pair.rho_spearman, 3)}</strong></div>
+      </div>
+      <div class="e12-elo-citizen"><strong>Diagnóstico estatístico:</strong> ${notaTxt}</div>
+      <div class="e12-elo-footer">
+        <span style="font-size:.78rem;color:var(--ink-soft)">Estudos relacionados: <strong>${pair.estudos_a}</strong> e <strong>${pair.estudos_b}</strong></span>
+        <span style="font-size:.76rem;color:var(--muted)">Ordem ADF: ${vA.curto} [${vA.ordem_adf}] · ${vB.curto} [${vB.ordem_adf}]</span>
+      </div>`;
+  }
+
+  function renderE12MatrixAcoes() {
+    const wrap = document.getElementById("e12-matrix-acoes");
+    const rows = (DATA.estudo12 && DATA.estudo12.matriz_acoes_atores) || [];
+    if (!wrap || !rows.length) return;
+
+    const actorCols = [
+      { id: "bcb", label: "BCB" },
+      { id: "executivo", label: "Executivo" },
+      { id: "congresso", label: "Congresso" },
+      { id: "cmn", label: "CMN" },
+      { id: "judiciario", label: "Judiciário / TCU" },
+      { id: "externo", label: "Externo / Mercado" },
+    ];
+    const focus = e12State.matrixActor;
+
+    const filtered = rows.filter((r) => {
+      if (focus === "todos") return true;
+      const cell = r.papeis && r.papeis[focus];
+      return cell && cell.cod && cell.cod !== "-";
+    });
+
+    const thead = `<tr>
+      <th>Ação de Futuro (Estudos 01–11)</th>
+      ${actorCols.map((c) => `<th style="text-align:center" class="${focus === c.id ? "is-col-focus" : ""}">${c.label}</th>`).join("")}
+      <th style="text-align:center">Atores Críticos</th>
+    </tr>`;
+
+    const citizen = isCitizenMode();
+    const tbody = filtered
+      .map((r) => {
+        const clsRow = r.refutada ? "row-alert" : r.id === "A7" ? "row-highlight" : "";
+        const cells = actorCols
+          .map((c) => {
+            const p = (r.papeis && r.papeis[c.id]) || { cod: "-", nota: "" };
+            const isF = focus === c.id;
+            return `<td class="${isF ? "is-col-focus" : ""}">
+              <div class="e12-matrix-cell">
+                <span class="e12-role-chip ${e12RoleClass(p.cod)}">${p.cod === "-" ? "—" : p.cod}</span>
+                ${p.nota && p.cod !== "-" ? `<span class="e12-matrix-note">${cleanCitizenE11Text(p.nota)}</span>` : ""}
+              </div>
+            </td>`;
+          })
+          .join("");
+        const idBadge = citizen ? "" : `<span class="badge ${r.refutada ? "badge-coral" : r.id === "A7" ? "badge-emerald" : "badge-teal"}">${r.id}</span>`;
+        return `<tr class="${clsRow}">
+          <td class="e12-matrix-action-name">
+            <div style="display:flex;align-items:center;gap:.35rem;flex-wrap:wrap;margin-bottom:.15rem">
+              ${idBadge}
+              <button type="button" class="btn btn-sm" style="padding:1px 7px;font-size:.7rem" data-jump-tab="${r.tab}">Ver estudo →</button>
+            </div>
+            <strong>${cleanCitizenE11Text(r.nome)}</strong>
+            <p>${cleanCitizenE11Text(r.diagnostico)}</p>
+          </td>
+          ${cells}
+          <td style="text-align:center;vertical-align:middle">
+            <span class="badge ${r.refutada ? "badge-coral" : r.n_criticos >= 6 ? "badge-emerald" : "badge-indigo"}">${r.atores_criticos}</span>
+          </td>
+        </tr>`;
+      })
+      .join("");
+
+    wrap.innerHTML = `<table class="e12-matrix-table"><thead>${thead}</thead><tbody>${tbody}</tbody></table>`;
+  }
+
+  function renderE12StudiesGrid() {
+    const grid = document.getElementById("e12-studies-grid");
+    const list = (DATA.estudo12 && DATA.estudo12.revisao_11_estudos) || [];
+    if (!grid || !list.length) return;
+
+    const actorNames = {
+      bcb: "BCB",
+      executivo: "Executivo",
+      congresso: "Congresso",
+      cmn: "CMN",
+      judiciario: "Judiciário/TCU",
+      externo: "Externo/Mercado",
+    };
+
+    const q = e12State.studiesQuery.toLowerCase();
+    const f = e12State.studiesFilter;
+
+    const filtered = list.filter((st) => {
+      if (f === "autocorrigidos" && !st.teve_autocorrecao) return false;
+      if (f !== "todos" && f !== "autocorrigidos" && !(st.atores_chave || []).includes(f)) return false;
+      if (!q) return true;
+      const hay = `${st.num} ${st.titulo} ${st.aba_label} ${st.fato_provado} ${st.vies_ou_autocorrecao} ${st.veredito_material}`.toLowerCase();
+      return hay.includes(q);
+    });
+
+    if (!filtered.length) {
+      grid.innerHTML = `<div class="card">Nenhum estudo corresponde ao filtro atual. Tente limpar a busca ou selecionar "Todos (11)".</div>`;
+      return;
+    }
+
+    const citizen = isCitizenMode();
+    const openBias = !citizen || f === "autocorrigidos";
+    grid.innerHTML = filtered
+      .map((st) => {
+        const autoBadge = st.teve_autocorrecao
+          ? `<span class="badge badge-indigo">Autocorreção Auditada</span>`
+          : `<span class="badge badge-muted">Ressalvas Documentadas</span>`;
+        const actorsChips = (st.atores_chave || [])
+          .map((aid) => `<span class="e12-mini-actor">${actorNames[aid] || aid}</span>`)
+          .join("");
+        const fatoTxt = cleanCitizenE11Text(st.fato_provado);
+        const viesTxt = cleanCitizenE11Text(st.vies_ou_autocorrecao);
+        const verdTxt = cleanCitizenE11Text(st.veredito_material);
+        return `<article class="e12-study-card ${st.teve_autocorrecao ? "has-autocorr" : ""}">
+          <div class="e12-study-top">
+            <span class="e12-study-num">Estudo ${st.num}</span>
+            ${autoBadge}
+          </div>
+          <h4>${cleanCitizenE11Text(st.titulo)}</h4>
+          <p class="e12-study-block"><strong>Fato empírico provado:</strong> ${fatoTxt}</p>
+          <div class="e12-study-verdict"><strong>Veredito prático:</strong> ${verdTxt}</div>
+          <details class="e12-study-bias-details"${openBias ? " open" : ""}>
+            <summary>
+              <span>${st.teve_autocorrecao ? "Ver viés corrigido na revisão" : "Ver ressalvas metodológicas"}</span>
+              <span style="font-size:.74rem;opacity:.8">Auditoria ▾</span>
+            </summary>
+            <div class="e12-study-bias-body">${viesTxt}</div>
+          </details>
+          <div class="e12-study-footer">
+            <div class="e12-study-actors">${actorsChips}</div>
+            <button type="button" class="btn btn-primary btn-sm" data-jump-tab="${st.aba_portal}">Abrir ${st.aba_label} →</button>
+          </div>
+        </article>`;
+      })
+      .join("");
+  }
+
+  function renderE12TimelineTable() {
+    const tbody = document.getElementById("e12-timeline-table");
+    const e12 = DATA.estudo12;
+    if (!tbody || !e12 || !Array.isArray(e12.marcos_8)) return;
+
+    const allRows = [...e12.marcos_8];
+    if (e12.sensibilidade_2023_2025) {
+      allRows.push({ ...e12.sensibilidade_2023_2025, _sens: true });
+    }
+
+    const fmtCell = (v, dec = 2, suffix = "", signed = false) => {
+      if (v === null || v === undefined || Number.isNaN(v)) return `<span style="color:var(--muted)">N/D</span>`;
+      return signed ? fmtSigned(v, dec, suffix) : `${fmt(v, dec)}${suffix}`;
+    };
+
+    tbody.innerHTML = allRows
+      .map((m) => {
+        const isCurrent = m.periodo === "2023–2026*";
+        const isSens = Boolean(m._sens);
+        const cls = isCurrent ? "row-highlight" : isSens ? "" : "";
+        const styleRow = isSens ? "background:#f6f5f0;font-style:italic" : "";
+        const primBcb = m.primario_bcb_media_pct_pib;
+        const primRtn = m.primario_rtn_media_pct_pib;
+        const primStr =
+          primBcb !== null && primBcb !== undefined
+            ? `${fmtSigned(primBcb, 2, "%")}${primRtn !== null && primRtn !== undefined ? ` / ${fmtSigned(primRtn, 2, "%")}` : ""}`
+            : primRtn !== null && primRtn !== undefined
+              ? `N/D / ${fmtSigned(primRtn, 2, "%")}`
+              : `<span style="color:var(--muted)">N/D</span>`;
+        const dbggStr =
+          m.dbgg_fim_bcb_pct_pib !== null && m.dbgg_fim_bcb_pct_pib !== undefined
+            ? `<strong>${fmt(m.dbgg_fim_bcb_pct_pib, 1)}%</strong>${m.dbgg_delta_periodo_pp !== null && m.dbgg_delta_periodo_pp !== undefined ? ` <small style="color:${m.dbgg_delta_periodo_pp > 0 ? COLORS.coral : COLORS.emerald}">(${fmtSigned(m.dbgg_delta_periodo_pp, 1)})</small>` : ""}`
+            : `<span style="color:var(--muted)">N/D</span>`;
+
+        const extHtml = m.contexto_externo
+          ? `<br/><small style="color:var(--muted);font-style:normal"><strong>Externo:</strong> ${m.contexto_externo}</small>`
+          : "";
+        return `<tr class="${cls}" style="${styleRow}">
+          <td style="white-space:normal;min-width:240px">
+            <strong>${m.periodo}</strong> — ${m.marco_institucional}${extHtml}
+          </td>
+          <td style="white-space:normal;min-width:155px;font-size:.76rem">${m.atores_responsaveis}</td>
+          <td class="num" style="color:${(m.pib_real_media_pct || 0) < 0 ? COLORS.coral : COLORS.ink};font-weight:700">${fmtCell(m.pib_real_media_pct, 2, "%", true)}</td>
+          <td class="num">${fmtCell(m.ipca_media_pct, 2, "%")}</td>
+          <td class="num">${fmtCell(m.juro_real_expost_media_pct, 2, "%", true)}</td>
+          <td class="num">${primStr}</td>
+          <td class="num" style="font-weight:${(m.juros_nfsp_media_pct_pib || 0) >= 7.5 ? "800" : "400"};color:${(m.juros_nfsp_media_pct_pib || 0) >= 7.5 ? COLORS.coral : "inherit"}">${fmtCell(m.juros_nfsp_media_pct_pib, 2, "%")}</td>
+          <td class="num">${dbggStr}</td>
+          <td class="num">${fmtCell(m.fbkf_media_pct_pib, 2, "%")}</td>
+          <td class="num">${fmtCell(m.inv_publico_fgv_media_pct_pib, 2, "%")}</td>
+          <td class="num">${fmtCell(m.desocupacao_media_pct, 2, "%")}</td>
+        </tr>`;
+      })
+      .join("");
+  }
+
+  // ========================================================================
   // 11. ABA 7 + SIDEBAR, MENU MOBILE, MODO CIDADÃO/APROFUNDADO E LINKS (?)
   // ========================================================================
   function initGlobalNavigation() {
     document.getElementById("meta-geracao").textContent =
-      `Base embarcada gerada em ${DATA.meta.gerado_em_utc} (100% offline a partir de dados/processed/ e resultados auditados dos Estudos 01–11).`;
+      `Base embarcada gerada em ${DATA.meta.gerado_em_utc} (100% offline a partir de dados/processed/ e resultados auditados dos Estudos 01–12).`;
 
     document.getElementById("btn-dl-json").addEventListener("click", () => {
       downloadText("brasil_economia_dados_completos.json", JSON.stringify(DATA, null, 2), "application/json;charset=utf-8");
@@ -5469,6 +6420,12 @@
     document.getElementById("btn-dl-e07").addEventListener("click", () => document.getElementById("btn-csv-e07-sc").click());
     document.getElementById("btn-dl-e08").addEventListener("click", () => document.getElementById("btn-csv-e08").click());
     document.getElementById("btn-dl-e11").addEventListener("click", () => document.getElementById("btn-csv-e11").click());
+    document.getElementById("btn-dl-e12").addEventListener("click", () => {
+      const pares = (DATA.estudo12 && DATA.estudo12.matriz_correlacoes && DATA.estudo12.matriz_correlacoes.pares_45) || [];
+      if (!pares.length) return;
+      const cols = ["var_a", "var_b", "rotulo_a", "rotulo_b", "periodo", "n_nivel", "r_nivel", "p_nivel", "sig_nivel", "rho_spearman", "r_delta", "p_delta", "sig_delta", "r_parcial", "p_parcial", "sig_parcial", "classificacao", "nota_diagnostica"];
+      downloadText("estudo12_correlacoes_45pares_brasil_1996_2025.csv", toCSV(pares, cols), "text/csv;charset=utf-8");
+    });
     document.getElementById("btn-dl-e09").addEventListener("click", () => {
       const e09 = DATA.estudo09 || {};
       const godley = e09.balancos_godley || [];
@@ -5520,6 +6477,13 @@
       renderE11Hipoteses();
       renderE11ForestPlot();
       renderE11PacotesChart();
+      renderE12ActorDetail();
+      renderE12RedeChart();
+      renderE12EloPills();
+      if (e12State.vizMode === "heatmap") renderE12PairDetail();
+      else renderE12EloDetail();
+      renderE12MatrixAcoes();
+      renderE12StudiesGrid();
     }
 
     document.querySelectorAll("#mode-toggle .mode-btn").forEach((btn) => {
@@ -5551,7 +6515,7 @@
       btn.addEventListener("click", () => switchTab(btn.dataset.tab));
     });
     document.querySelectorAll("[data-jump-tab]").forEach((btn) => {
-      if (btn.closest("#e11-hyp-grid")) return;
+      if (btn.closest("#e11-hyp-grid") || btn.closest("#e12-actor-detail") || btn.closest("#e12-elo-detail") || btn.closest("#e12-matrix-acoes") || btn.closest("#e12-studies-grid")) return;
       btn.addEventListener("click", () => {
         const alvo = btn.dataset.jumpTab;
         const linkSub = document.querySelector(`.tabs-bar a.tab-btn[data-tab="${alvo}"]`);
@@ -5630,6 +6594,7 @@
     initAba2();
     initAba3Estudo05();
     initAbaEstudo11();
+    initAbaEstudo12();
     initAba4Estudo06();
     initAba5BancoCentral();
     initAba4Mundo();

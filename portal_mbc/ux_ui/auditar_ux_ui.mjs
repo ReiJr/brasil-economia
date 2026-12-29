@@ -131,10 +131,12 @@ export function auditarPortalUxUi() {
     'economia/index.html',
     'economia/simulador/index.html',
     'economia/saidas-divida/index.html',
+    'economia/responsabilidades-acoes/index.html',
     'economia/banco-central/index.html',
     'economia/estudos/equipe-economica-trabuco-2027-2036/index.html',
     'economia/estudos/ponte-empirica-fiscal-juros-2036/index.html',
     'economia/estudos/saidas-da-divida-sem-cortar-selic/index.html',
+    'economia/estudos/responsabilidades-e-correlacoes-economia/index.html',
     'emendas/index.html',
     'emendas/bancada/index.html',
     'emendas/uf/sp/index.html',
@@ -251,12 +253,17 @@ export function auditarPortalUxUi() {
   );
   const ecoCssPath = path.join(DIST, 'economia', 'styles.css');
   const ecoCss = fs.existsSync(ecoCssPath) ? fs.readFileSync(ecoCssPath, 'utf8') : '';
-  const temStrongBlockEmProsa = /\.e11-fp-guide-item\s+strong\s*\{[^}]*display:\s*block/i.test(ecoCss);
+  const temStrongBlockEmProsa =
+    /\.e11-fp-guide-item\s+strong\s*\{[^}]*display:\s*block/i.test(ecoCss) ||
+    /\.e12-hero-kpi\s+strong\s*\{/i.test(ecoCss) ||
+    /\.e12-elo-school-box\s+strong\s*\{/i.test(ecoCss);
   addGlobal(
     'css_strong_inline_seguro',
-    !temStrongBlockEmProsa && /\.e11-fp-guide-item\s+p\s+strong\s*\{[^}]*display:\s*inline/i.test(ecoCss),
+    !temStrongBlockEmProsa &&
+      /\.e11-fp-guide-item\s+p\s+strong\s*\{[^}]*display:\s*inline/i.test(ecoCss) &&
+      /\.e12-hero-kpi\s+p\s+strong\s*\{/i.test(ecoCss),
     'UI Craft & Tipografia',
-    'Negritos inline em cards explicativos preservam fluxo contínuo (display: inline, sem quebras órfãs)',
+    'Negritos inline em cards explicativos preservam fluxo contínuo (sem quebras órfãs ou fontes gigantes em prosa)',
     'P0'
   );
   addGlobal(

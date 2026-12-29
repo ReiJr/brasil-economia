@@ -1,6 +1,6 @@
 {
-  "gerado_em_utc": "2026-12-29T12:36:30.308Z",
-  "total_itens": 1942,
+  "gerado_em_utc": "2026-12-29T17:13:56.015Z",
+  "total_itens": 1944,
   "itens": [
     {
       "id": "eco:estudo_01",
@@ -37,6 +37,15 @@
       "subtitulo": "9 hipóteses testadas com 114 regressões reais, auditoria do balanço Brasil 2026 (LFT, DVR, Reservas ARA) e 300 mil simulações sem viés sob Fed alto (4,75%), com vídeo 16:9 e 9:16.",
       "url": "economia/index.html?tab=tab-divida",
       "keywords": "saidas da divida/pib sem cortar a selic (estudo 11 · video dual) 9 hipoteses testadas com 114 regressoes reais, auditoria do balanco brasil 2026 (lft, dvr, reservas ara) e 300 mil simulacoes sem vies sob fed alto (4,75%), com video 16:9 e 9:16. economia simulador brasil"
+    },
+    {
+      "id": "eco:estudo_responsabilidades",
+      "tipo": "estudo",
+      "pilar": "economia",
+      "titulo": "Quem decide o quê na Economia Brasileira — e como os 11 estudos se conectam",
+      "subtitulo": "Cobrar o Presidente pela Selic, o Banco Central por renúncias fiscais ou só o Executivo por reformas travadas desperdiça energia cidadã no endereço errado. Veja quem decide o quê por lei , como os 11 estudos se encaixam ",
+      "url": "economia/index.html?tab=tab-responsabilidades",
+      "keywords": "quem decide o que na economia brasileira — e como os 11 estudos se conectam cobrar o presidente pela selic, o banco central por renuncias fiscais ou so o executivo por reformas travadas desperdica energia cidada no endereco errado. veja quem decide o que por lei , como os 11 estudos se encaixam  economia simulador brasil"
     },
     {
       "id": "eco:estudo_06",
@@ -17290,6 +17299,15 @@
       "subtitulo": "9 alternativas auditadas com 114 regressões reais e 300.000 simulações sem viés sob juro externo alto (4,75%), com vídeo explicativo para Desktop (16:9) e Mobile (9:16).",
       "url": "economia/saidas-divida/index.html",
       "keywords": "economia economia saidas-divida saidas da divida saidas divida pib sem cortar selic fed alto residuo brasil lft dvr risco fiscal estudo 11 video"
+    },
+    {
+      "id": "mpa:economia:responsabilidades-acoes",
+      "tipo": "subtopico",
+      "pilar": "economia",
+      "titulo": "Economia · Responsabilidades & Ações",
+      "subtitulo": "Revisão sem viés dos 11 estudos, matriz empírica de correlações (1996–2025) e mapa constitucional de quem decide juros, orçamento, renúncias e reformas (6 atores).",
+      "url": "economia/responsabilidades-acoes/index.html",
+      "keywords": "economia economia responsabilidades-acoes responsabilidades & acoes responsabilidades acoes quem decide politica monetaria fiscal banco central congresso executivo cmn judiciario correlacoes 11 estudos estudo 12"
     },
     {
       "id": "mpa:economia:produtividade",

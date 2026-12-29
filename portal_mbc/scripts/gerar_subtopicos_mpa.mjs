@@ -82,6 +82,15 @@ export const SUBTOPICOS_MPA_CONFIG = {
         keywords: 'saidas divida pib sem cortar selic fed alto residuo brasil lft dvr risco fiscal estudo 11 video',
       },
       {
+        slug: 'responsabilidades-acoes',
+        tabId: 'tab-responsabilidades',
+        label: 'Responsabilidades & Ações',
+        title: 'Responsabilidades & Ações: Quem Decide a Economia & Correlações dos 11 Estudos',
+        h1: 'Responsabilidades & Ações: quem decide a política monetária e fiscal no Brasil',
+        description: 'Revisão sem viés dos 11 estudos, matriz empírica de correlações (1996–2025) e mapa constitucional de quem decide juros, orçamento, renúncias e reformas (6 atores).',
+        keywords: 'responsabilidades acoes quem decide politica monetaria fiscal banco central congresso executivo cmn judiciario correlacoes 11 estudos estudo 12',
+      },
+      {
         slug: 'produtividade',
         tabId: 'tab-estudo06',
         label: 'Produtividade & SM',

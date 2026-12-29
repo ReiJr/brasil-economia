@@ -1,7 +1,7 @@
 {
   "meta": {
     "projeto": "Brasil Economia — Simulador Web Interativo Aberto",
-    "gerado_em_utc": "2026-12-29T12:36:30.308Z",
+    "gerado_em_utc": "2026-12-29T17:13:56.015Z",
     "fontes": [
       "BCB SGS (Séries 433, 4390, 432, 13521, 10844, 4449, 4481, 4516, 11427, 11752, 13762, 5793, 5760, 20786, 21082, 3546, 27574) & Olinda Focus IPCA 12m",
       "IBGE SIDRA (Contas Nacionais 1846/1621, Contas Econômicas 2072 e PNAD Contínua 6381/4097/8529)",
@@ -9,7 +9,7 @@
       "BIS (WS_CBPOL) / FMI (WEO & PFMH) / World Bank (WDI) / Penn World Table 11.0 (FRED) / OECD MEI (10Y) / Ipeadata (Swap 360d, EMBI+, Salário Mínimo)"
     ],
     "nota_2026": "Os dados de 2026 correspondem ao acumulado oficial em 12 meses até out/nov/dez de 2026 (RTN/BCB/IBGE) sobre PIB 4T até 2026Q3 (preliminar).",
-    "raw_sha256": "48cc348ff774724a4cbdbee9f455b7cb9286329138008a411412757698189e9f"
+    "raw_sha256": "12bdd9e7bfd685ea776bb94a822e95c22ec17d83311addd076cd1375b4dc4389"
   },
   "kpis": {
     "cagr_pib_pc_1990_2024": 1.31,
@@ -74,6 +74,15 @@
       "url": "economia/index.html?tab=tab-divida",
       "novo": false,
       "autodescoberto": false
+    },
+    {
+      "id": "estudo_responsabilidades",
+      "titulo": "Quem decide o quê na Economia Brasileira — e como os 11 estudos se conectam",
+      "aba": "tab-responsabilidades",
+      "resumo": "Cobrar o Presidente pela Selic, o Banco Central por renúncias fiscais ou só o Executivo por reformas travadas desperdiça energia cidadã no endereço errado. Veja quem decide o quê por lei , como os 11 estudos se encaixam ",
+      "url": "economia/index.html?tab=tab-responsabilidades",
+      "novo": true,
+      "autodescoberto": true
     },
     {
       "id": "estudo_06",
