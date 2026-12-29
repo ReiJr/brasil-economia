@@ -249,6 +249,16 @@ export function auditarPortalUxUi() {
     'Ícones SVG centralizados matematicamente via inline-flex (barra global + cards)',
     'P1'
   );
+  const ecoCssPath = path.join(DIST, 'economia', 'styles.css');
+  const ecoCss = fs.existsSync(ecoCssPath) ? fs.readFileSync(ecoCssPath, 'utf8') : '';
+  const temStrongBlockEmProsa = /\.e11-fp-guide-item\s+strong\s*\{[^}]*display:\s*block/i.test(ecoCss);
+  addGlobal(
+    'css_strong_inline_seguro',
+    !temStrongBlockEmProsa && /\.e11-fp-guide-item\s+p\s+strong\s*\{[^}]*display:\s*inline/i.test(ecoCss),
+    'UI Craft & Tipografia',
+    'Negritos inline em cards explicativos preservam fluxo contínuo (display: inline, sem quebras órfãs)',
+    'P0'
+  );
   addGlobal(
     'jornadas_rapidas_home',
     homeHtml.includes('journey-band') && homeHtml.includes('trust-sources-row'),

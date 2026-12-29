@@ -1,7 +1,7 @@
 # Relatório de Auditoria UX/UI & Acessibilidade — Portal MBC
 
-- **Gerado em (UTC):** `2026-12-29T12:25:31.738Z`
-- **Score UX/UI Determinístico:** **100/100** (390/390 critérios aprovados)
+- **Gerado em (UTC):** `2026-12-29T12:36:34.618Z`
+- **Score UX/UI Determinístico:** **100/100** (391/391 critérios aprovados)
 - **Achados abertos:** 0
 
 ## 1. Matriz de Contraste WCAG 2.2 AA
@@ -24,6 +24,7 @@
 - ✅ **[Comunidade & Distribuição]** Link oficial do Facebook (Movimento Brasil Conhece) presente na barra global e na Home
 - ✅ **[Transparência & Contato]** E-mail institucional contato@brasilconhece.com.br visível no portal
 - ✅ **[UI Craft & Alinhamento]** Ícones SVG centralizados matematicamente via inline-flex (barra global + cards)
+- ✅ **[UI Craft & Tipografia]** Negritos inline em cards explicativos preservam fluxo contínuo (display: inline, sem quebras órfãs)
 - ✅ **[Lei de Hick & Onboarding]** Faixa de 3 jornadas rápidas (30s) e barra de fontes primárias na Home
 - ✅ **[WCAG 1.4.3]** 5/5 pares de cor atingem contraste >= 4.5:1 (WCAG AA)
 

@@ -1,8 +1,8 @@
 {
-  "gerado_em_utc": "2026-12-29T12:25:31.738Z",
+  "gerado_em_utc": "2026-12-29T12:36:34.618Z",
   "score_ux_ui": 100,
-  "total_checks": 390,
-  "checks_aprovados": 390,
+  "total_checks": 391,
+  "checks_aprovados": 391,
   "total_achados": 0,
   "canais_oficiais": {
     "instagram": "https://www.instagram.com/brasilconhece/",
@@ -2609,6 +2609,12 @@
       "ok": true,
       "categoria": "UI Craft & Alinhamento",
       "detalhe": "Ícones SVG centralizados matematicamente via inline-flex (barra global + cards)"
+    },
+    {
+      "id": "css_strong_inline_seguro",
+      "ok": true,
+      "categoria": "UI Craft & Tipografia",
+      "detalhe": "Negritos inline em cards explicativos preservam fluxo contínuo (display: inline, sem quebras órfãs)"
     },
     {
       "id": "jornadas_rapidas_home",
