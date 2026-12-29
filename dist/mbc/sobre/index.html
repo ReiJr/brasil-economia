@@ -4,43 +4,544 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#0b4f3a" />
-  <meta name="description" content="Metodologia anti-viés, protocolos públicos, API REST aberta (api/v1) e MCP Server somente-leitura do Movimento Brasil Conhece (MBC)." />
+  <meta name="description" content="Conecte o BrasilConhece (MBC) no Antigravity, Claude, ChatGPT, Cursor, VS Code e Gemini CLI via MCP Server (18 tools) e API REST aberta OpenAPI 3.1." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://brasilconhece.com.br/sobre/index.html" />
   <meta property="og:site_name" content="Movimento Brasil Conhece (MBC)" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Protocolos, API Aberta &amp; MCP — Movimento Brasil Conhece (MBC)" />
-  <meta property="og:description" content="Arquitetura aberta, contrato api/v1, llms.txt e servidor MCP do Movimento Brasil Conhece." />
+  <meta property="og:title" content="Protocolos, API Aberta &amp; MCP (18 Tools) — Movimento Brasil Conhece" />
+  <meta property="og:description" content="Guia passo a passo para conectar o MCP oficial do BrasilConhece (18 tools determinísticas) em todas as plataformas de IA." />
   <meta property="og:url" content="https://brasilconhece.com.br/sobre/index.html" />
-  <title>Protocolos, API Aberta &amp; MCP — Movimento Brasil Conhece (MBC)</title>
+  <title>Protocolos, API Aberta &amp; MCP (18 Tools) — Movimento Brasil Conhece (MBC)</title>
   <link rel="icon" type="image/svg+xml" href="../assets/icon.svg" />
   <link rel="manifest" href="../manifest.webmanifest" />
   <link rel="stylesheet" href="../mbc-shell.css" />
   <link rel="stylesheet" href="../mbc-design-system.css" />
   <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .mcp-endpoint-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 14px;
+      margin-top: 18px;
+      padding: 12px 16px;
+      background: rgba(255, 255, 255, 0.11);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-radius: 12px;
+      max-width: 780px;
+    }
+    .mcp-endpoint-lbl {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #cfece0;
+    }
+    .mcp-endpoint-url {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: #ffffff;
+      background: rgba(0, 0, 0, 0.26);
+      padding: 5px 11px;
+      border-radius: 8px;
+      word-break: break-all;
+    }
+    .mcp-copy-btn {
+      border: 1px solid rgba(255, 255, 255, 0.38);
+      background: #ffffff;
+      color: #0b4f3a;
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 7px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      min-height: 36px;
+      transition: background 0.15s ease, transform 0.12s ease;
+    }
+    .mcp-copy-btn:hover { background: #eaf7f1; }
+    .mcp-copy-btn.is-copied { background: #126144; color: #ffffff; border-color: #126144; }
+    .mcp-copy-btn.is-inline {
+      border-color: #b9d4cb;
+      background: #f2f9f6;
+      color: #0b4f3a;
+      padding: 5px 12px;
+      font-size: 0.78rem;
+      min-height: 32px;
+    }
+    .mcp-copy-btn.is-inline:hover { background: #dff1ea; }
+    .mcp-copy-btn.is-inline.is-copied { background: #0b4f3a; color: #ffffff; border-color: #0b4f3a; }
+
+    .mcp-platform-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 16px 0 18px;
+    }
+    .mcp-platform-tab {
+      border: 1.5px solid #cbd5dc;
+      background: #ffffff;
+      color: #18303b;
+      font-weight: 700;
+      font-size: 0.86rem;
+      padding: 9px 15px;
+      border-radius: 999px;
+      cursor: pointer;
+      min-height: 42px;
+      transition: all 0.15s ease;
+    }
+    .mcp-platform-tab:hover { border-color: #0b4f3a; color: #0b4f3a; }
+    .mcp-platform-tab.is-active {
+      background: #0b4f3a;
+      border-color: #0b4f3a;
+      color: #ffffff;
+    }
+    .mcp-platform-panel { display: none; }
+    .mcp-platform-panel.is-active { display: block; }
+
+    .mcp-guide-card {
+      background: #ffffff;
+      border: 1px solid #d7e2e0;
+      border-top: 4px solid #0b4f3a;
+      border-radius: 14px;
+      padding: 22px 24px;
+      box-shadow: 0 4px 16px rgba(11, 79, 58, 0.06);
+    }
+    .mcp-guide-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px 16px;
+      margin-bottom: 14px;
+    }
+    .mcp-guide-head h3 { margin: 0 0 4px; font-size: 1.15rem; color: #102029; }
+    .mcp-guide-head p { margin: 0; font-size: 0.88rem; color: #334752; }
+    .mcp-status-pill {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: #e6f5ee;
+      color: #0b4f3a;
+      border: 1px solid #b6e0cc;
+    }
+    .mcp-steps-list {
+      margin: 0 0 16px;
+      padding-left: 20px;
+      font-size: 0.9rem;
+      color: #213640;
+      line-height: 1.62;
+    }
+    .mcp-steps-list li { margin-bottom: 6px; }
+    .mcp-code-wrap {
+      position: relative;
+      background: #0f1d24;
+      color: #e8f3f0;
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 10px 0 14px;
+      overflow-x: auto;
+    }
+    .mcp-code-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 0.78rem;
+      color: #9ec5ba;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    .mcp-code-wrap pre {
+      margin: 0;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.84rem;
+      line-height: 1.5;
+      white-space: pre;
+    }
+    .mcp-note-box {
+      background: #f5f9f8;
+      border: 1px solid #cce0d9;
+      border-left: 4px solid #0f5c6e;
+      border-radius: 8px;
+      padding: 11px 14px;
+      font-size: 0.86rem;
+      color: #233b44;
+      line-height: 1.52;
+      margin-top: 12px;
+    }
+    .mcp-note-box.is-warn {
+      background: #fffaf0;
+      border-color: #ecd4a7;
+      border-left-color: #b77009;
+      color: #543404;
+    }
+
+    .mcp-tools-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+    .mcp-tool-group {
+      background: #ffffff;
+      border: 1px solid #d7e2e0;
+      border-radius: 12px;
+      padding: 16px 18px;
+    }
+    .mcp-tool-group h4 {
+      margin: 0 0 8px;
+      font-size: 0.94rem;
+      color: #0b4f3a;
+    }
+    .mcp-tool-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-size: 0.83rem;
+      color: #334752;
+    }
+    .mcp-tool-list code {
+      display: inline-block;
+      font-weight: 700;
+      color: #0f3f4c;
+      background: #eef6f7;
+      padding: 1px 6px;
+      border-radius: 5px;
+      margin-bottom: 2px;
+    }
+  </style>
 </head>
 <body>
-  <header class="hero" style="padding:36px 0 40px">
+  <header class="hero" style="padding:36px 0 42px">
     <div class="container">
       <div class="hero-eyebrow">
         <span class="hero-dot" aria-hidden="true"></span>
-        <span>Arquitetura Aberta · Contrato api/v1 · MCP Server Read-Only</span>
+        <span>Arquitetura Aberta · MCP Streamable HTTP · 18 Tools · 5 Pilares</span>
       </div>
-      <h1>Metodologia, API Pública &amp; Integração com IA</h1>
+      <h1>Protocolo, API Aberta &amp; Conexão MCP com IAs</h1>
       <p class="hero-lead" style="margin-bottom:0">
-        O <strong>MBC</strong> separa rigorosamente o núcleo determinístico de dados oficiais da camada de apresentação — permitindo que Web, PWA, futuro App Mobile, ChatGPT e assistentes Gemini consumam exatamente os mesmos números auditados.
+        O <strong>Movimento Brasil Conhece (MBC)</strong> oferece um servidor <strong>MCP público, gratuito e sem login</strong> (somente-leitura) com <strong>18 ferramentas determinísticas</strong> sobre os 5 pilares do portal — para que Antigravity, Claude, ChatGPT, Cursor, VS Code e Gemini CLI consultem exatamente os mesmos números oficiais auditados.
       </p>
+
+      <div class="mcp-endpoint-bar">
+        <span class="mcp-endpoint-lbl">Endpoint MCP Remoto</span>
+        <code class="mcp-endpoint-url" id="mcp-main-url">https://api.brasilconhece.com.br/mcp</code>
+        <button type="button" class="mcp-copy-btn" data-copy-target="mcp-main-url">Copiar URL</button>
+      </div>
     </div>
   </header>
 
   <main id="conteudo-principal">
+    <!-- SEÇÃO 1: GUIA INTERATIVO POR PLATAFORMA DE IA -->
+    <section class="section">
+      <div class="container">
+        <span class="section-kicker">Guia Rápido · Zero Chave de API</span>
+        <h2 style="margin:4px 0 6px">Como conectar o BrasilConhece na sua plataforma de IA</h2>
+        <p style="margin:0;color:var(--ink-soft);max-width:78ch;font-size:0.94rem">
+          Escolha abaixo a plataforma que você usa. Todas acessam o mesmo servidor <strong>Streamable HTTP (spec 2025-06-18)</strong> com 18 tools auditadas, zero rastreamento e zero login obrigatório.
+        </p>
+
+        <div class="mcp-platform-tabs" id="mcp-platform-tabs" role="tablist" aria-label="Escolher plataforma de IA">
+          <button type="button" class="mcp-platform-tab is-active" role="tab" aria-selected="true" data-platform="antigravity">Antigravity (Google)</button>
+          <button type="button" class="mcp-platform-tab" role="tab" aria-selected="false" data-platform="claude">Claude Desktop &amp; Claude.ai</button>
+          <button type="button" class="mcp-platform-tab" role="tab" aria-selected="false" data-platform="chatgpt">ChatGPT (OpenAI)</button>
+          <button type="button" class="mcp-platform-tab" role="tab" aria-selected="false" data-platform="cursor">Cursor &amp; Windsurf</button>
+          <button type="button" class="mcp-platform-tab" role="tab" aria-selected="false" data-platform="vscode">VS Code (Copilot)</button>
+          <button type="button" class="mcp-platform-tab" role="tab" aria-selected="false" data-platform="cli">Claude Code &amp; Gemini CLI</button>
+        </div>
+
+        <!-- TAB 1: ANTIGRAVITY -->
+        <div class="mcp-platform-panel is-active" id="panel-antigravity" role="tabpanel">
+          <div class="mcp-guide-card">
+            <div class="mcp-guide-head">
+              <div>
+                <h3>Antigravity (Google) — Plugin Oficial ou <code>mcp_config.json</code></h3>
+                <p>Por que colar a URL em <em>"Adicionar servidor MCP"</em> não encontra? Esse campo busca apenas servidores do catálogo/registro — para servidores próprios, use uma das duas opções oficiais abaixo.</p>
+              </div>
+              <span class="mcp-status-pill">Streamable HTTP Nativo</span>
+            </div>
+
+            <ol class="mcp-steps-list">
+              <li><strong>Opção A — Global via <code>mcp_config.json</code> (mais rápida):</strong> abra ou crie o arquivo <code>~/.gemini/config/mcp_config.json</code> (no Windows: <code>%USERPROFILE%\.gemini\config\mcp_config.json</code>) e cole o JSON abaixo.</li>
+              <li><strong>Opção B — Como Plugin na aba Plug-ins:</strong> copie a pasta pronta <a href="https://github.com/ReiJr/brasil-economia/tree/main/portal_mbc/plugins/antigravity/brasilconhece" target="_blank" rel="noopener noreferrer"><code>portal_mbc/plugins/antigravity/brasilconhece</code></a> para <code>~/.gemini/config/plugins/brasilconhece/</code> e ative na aba <strong>Plug-ins</strong> (já inclui ícone MBC, <code>mcp_config.json</code> e a Skill de protocolo anti-viés).</li>
+              <li>Se o Antigravity já estiver aberto, reinicie o aplicativo (ou atualize os servidores MCP em <strong>... → MCP Servers</strong>) para carregar as 18 tools.</li>
+            </ol>
+
+            <div class="mcp-code-wrap">
+              <div class="mcp-code-top">
+                <span>~/.gemini/config/mcp_config.json</span>
+                <button type="button" class="mcp-copy-btn is-inline" data-copy-target="code-antigravity">Copiar JSON</button>
+              </div>
+              <pre id="code-antigravity">{
+  "mcpServers": {
+    "brasilconhece": {
+      "serverUrl": "https://api.brasilconhece.com.br/mcp",
+      "tools": {
+        "mbc_resumo_portal": { "eager": true },
+        "mbc_buscar_geral": { "eager": true }
+      }
+    }
+  }
+}</pre>
+            </div>
+
+            <div class="mcp-note-box is-warn">
+              <strong>Atenção ao 1º acesso (cold start):</strong> nosso servidor roda em <em>scale-to-zero</em> no Azure (custo mínimo). Se o servidor estiver dormindo, a primeira conexão pode levar ~15 segundos — depois responde em milissegundos.
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: CLAUDE -->
+        <div class="mcp-platform-panel" id="panel-claude" role="tabpanel" hidden>
+          <div class="mcp-guide-card">
+            <div class="mcp-guide-head">
+              <div>
+                <h3>Claude Desktop &amp; Claude.ai — Conector Remoto ou Config Local</h3>
+                <p>Use sempre o subdomínio <strong><code>api.</code></strong> com o caminho <strong><code>/mcp</code></strong> no final (nunca <code>https://brasilconhece.com.br</code> sem <code>api.</code>).</p>
+              </div>
+              <span class="mcp-status-pill">Spec 2025-06-18</span>
+            </div>
+
+            <ol class="mcp-steps-list">
+              <li><strong>Via Conector Personalizado (Claude.ai / Claude Desktop UI):</strong> vá em <strong>Configurações → Conectores → Adicionar conector personalizado</strong> e informe exatamente a URL <code>https://api.brasilconhece.com.br/mcp</code> (sem OAuth / sem chave).</li>
+              <li><strong>Alternativa 100% estável no Claude Desktop (arquivo JSON):</strong> abra <code>%APPDATA%\Claude\claude_desktop_config.json</code> (Windows) ou <code>~/Library/Application Support/Claude/claude_desktop_config.json</code> (macOS), cole o bloco abaixo e reinicie o Claude Desktop.</li>
+            </ol>
+
+            <div class="mcp-code-wrap">
+              <div class="mcp-code-top">
+                <span>claude_desktop_config.json</span>
+                <button type="button" class="mcp-copy-btn is-inline" data-copy-target="code-claude">Copiar JSON</button>
+              </div>
+              <pre id="code-claude">{
+  "mcpServers": {
+    "brasilconhece": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://api.brasilconhece.com.br/mcp"]
+    }
+  }
+}</pre>
+            </div>
+
+            <div class="mcp-note-box">
+              <strong>Dica:</strong> se clicar em <em>Vincular</em> no conector web e der tempo esgotado na 1ª tentativa (cold start do Azure), basta clicar novamente em seguida com o servidor já acordado.
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 3: CHATGPT -->
+        <div class="mcp-platform-panel" id="panel-chatgpt" role="tabpanel" hidden>
+          <div class="mcp-guide-card">
+            <div class="mcp-guide-head">
+              <div>
+                <h3>ChatGPT (OpenAI) — MCP Connector ou Custom GPT (OpenAPI 3.1)</h3>
+                <p>Funciona tanto pelo protocolo MCP quanto via OpenAPI Actions para publicar um GPT público.</p>
+              </div>
+              <span class="mcp-status-pill">MCP + OpenAPI 3.1</span>
+            </div>
+
+            <ol class="mcp-steps-list">
+              <li><strong>Via MCP Connector (Modo Desenvolvedor / Apps):</strong> em <strong>Configurações → Conectores → Criar</strong>, informe a URL <code>https://api.brasilconhece.com.br/mcp</code> com autenticação <strong>Nenhuma (No auth)</strong>.</li>
+              <li><strong>Via Custom GPT (Actions):</strong> ao criar um GPT, clique em <strong>Criar nova ação → Importar de URL</strong> e cole a especificação OpenAPI abaixo.</li>
+            </ol>
+
+            <div class="mcp-code-wrap">
+              <div class="mcp-code-top">
+                <span>URL OpenAPI 3.1 (ChatGPT Actions)</span>
+                <button type="button" class="mcp-copy-btn is-inline" data-copy-target="code-chatgpt">Copiar URL</button>
+              </div>
+              <pre id="code-chatgpt">https://brasilconhece.com.br/api/v1/openapi.json</pre>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 4: CURSOR & WINDSURF -->
+        <div class="mcp-platform-panel" id="panel-cursor" role="tabpanel" hidden>
+          <div class="mcp-guide-card">
+            <div class="mcp-guide-head">
+              <div>
+                <h3>Cursor &amp; Windsurf — Configuração MCP Nativa</h3>
+                <p>Conexão direta via Streamable HTTP sem instalar nenhum pacote local.</p>
+              </div>
+              <span class="mcp-status-pill">Zero Dependências</span>
+            </div>
+
+            <ol class="mcp-steps-list">
+              <li><strong>Cursor:</strong> crie ou edite <code>~/.cursor/mcp.json</code> (global) ou <code>.cursor/mcp.json</code> (no projeto) e cole o JSON abaixo.</li>
+              <li><strong>Windsurf:</strong> abra <strong>Settings → Cascade → MCP Servers → View raw config</strong> (<code>~/.codeium/windsurf/mcp_config.json</code>) e use <code>serverUrl</code> no lugar de <code>url</code>.</li>
+            </ol>
+
+            <div class="mcp-code-wrap">
+              <div class="mcp-code-top">
+                <span>.cursor/mcp.json</span>
+                <button type="button" class="mcp-copy-btn is-inline" data-copy-target="code-cursor">Copiar JSON</button>
+              </div>
+              <pre id="code-cursor">{
+  "mcpServers": {
+    "brasilconhece": {
+      "url": "https://api.brasilconhece.com.br/mcp"
+    }
+  }
+}</pre>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 5: VS CODE -->
+        <div class="mcp-platform-panel" id="panel-vscode" role="tabpanel" hidden>
+          <div class="mcp-guide-card">
+            <div class="mcp-guide-head">
+              <div>
+                <h3>VS Code (GitHub Copilot Agent Mode)</h3>
+                <p>Suporte nativo a MCP HTTP a partir do VS Code 1.99+.</p>
+              </div>
+              <span class="mcp-status-pill">type: "http"</span>
+            </div>
+
+            <ol class="mcp-steps-list">
+              <li>Crie o arquivo <code>.vscode/mcp.json</code> no seu workspace (ou abra a paleta <code>Ctrl+Shift+P → MCP: Open User Configuration</code>).</li>
+              <li>Cole a configuração abaixo e clique em <strong>Start</strong> acima do bloco no editor.</li>
+            </ol>
+
+            <div class="mcp-code-wrap">
+              <div class="mcp-code-top">
+                <span>.vscode/mcp.json</span>
+                <button type="button" class="mcp-copy-btn is-inline" data-copy-target="code-vscode">Copiar JSON</button>
+              </div>
+              <pre id="code-vscode">{
+  "servers": {
+    "brasilconhece": {
+      "type": "http",
+      "url": "https://api.brasilconhece.com.br/mcp"
+    }
+  }
+}</pre>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 6: CLI (CLAUDE CODE & GEMINI CLI) -->
+        <div class="mcp-platform-panel" id="panel-cli" role="tabpanel" hidden>
+          <div class="mcp-guide-card">
+            <div class="mcp-guide-head">
+              <div>
+                <h3>Claude Code &amp; Gemini CLI — Terminal em 1 Comando</h3>
+                <p>Adicione o servidor remoto direto pela linha de comando.</p>
+              </div>
+              <span class="mcp-status-pill">CLI Nativo</span>
+            </div>
+
+            <div class="mcp-code-wrap">
+              <div class="mcp-code-top">
+                <span>Claude Code (Terminal)</span>
+                <button type="button" class="mcp-copy-btn is-inline" data-copy-target="code-claudecode">Copiar comando</button>
+              </div>
+              <pre id="code-claudecode">claude mcp add --transport http brasilconhece https://api.brasilconhece.com.br/mcp</pre>
+            </div>
+
+            <div class="mcp-code-wrap">
+              <div class="mcp-code-top">
+                <span>Gemini CLI (~/.gemini/settings.json)</span>
+                <button type="button" class="mcp-copy-btn is-inline" data-copy-target="code-geminicli">Copiar JSON</button>
+              </div>
+              <pre id="code-geminicli">{
+  "mcpServers": {
+    "brasilconhece": {
+      "httpUrl": "https://api.brasilconhece.com.br/mcp"
+    }
+  }
+}</pre>
+            </div>
+
+            <div class="mcp-note-box">
+              <strong>Gemini App / Web (usuário comum):</strong> ainda não possui loja pública de MCP; nesses canais o BrasilConhece é descoberto via Google Search, <code>sitemap.xml</code> (450+ URLs), JSON-LD e <code>/llms.txt</code>.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 2: CATÁLOGO DAS 18 TOOLS MCP -->
+    <section class="section section-alt">
+      <div class="container">
+        <span class="section-kicker">Model Context Protocol (v0.2.0)</span>
+        <h2 style="margin:4px 0 6px">18 Tools Determinísticas Disponíveis no MCP</h2>
+        <p style="margin:0;color:var(--ink-soft);font-size:0.92rem">Todas as consultas são 100% somente-leitura, apartidárias e devolvem a fonte pública oficial junto com os números.</p>
+
+        <div class="mcp-tools-grid">
+          <div class="mcp-tool-group">
+            <h4>Geral, Busca &amp; Editorial (5)</h4>
+            <ul class="mcp-tool-list">
+              <li><code>mbc_resumo_portal</code><br/>KPIs ao vivo de todos os 5 pilares.</li>
+              <li><code>mbc_buscar_geral</code><br/>Busca unificada (municípios, parlamentares, estudos e glossário).</li>
+              <li><code>mbc_consultar_glossario</code><br/>Termos sem economês ou juridiquês (81 termos).</li>
+              <li><code>mbc_consultar_boletins</code><br/>Boletins semanais cross-pilar auditados.</li>
+              <li><code>mbc_consultar_artigos</code><br/>Acervo de artigos cidadãos do portal.</li>
+            </ul>
+          </div>
+
+          <div class="mcp-tool-group">
+            <h4>Pilar 1 · Economia — 12 Estudos (3)</h4>
+            <ul class="mcp-tool-list">
+              <li><code>mbc_consultar_economia</code><br/>Séries 1989–2026* (PIB, Selic, IPCA, DBGG, FBKF, desocupação).</li>
+              <li><code>mbc_consultar_saidas_divida</code><br/>Estudo 11: 9 hipóteses, 114 regressões e placar 2036.</li>
+              <li><code>mbc_consultar_responsabilidades_economia</code><br/>Estudo 12: 6 atores da CF/88, 12 elos e matriz 10×6.</li>
+            </ul>
+          </div>
+
+          <div class="mcp-tool-group">
+            <h4>Pilar 2 · Radar de Emendas (2)</h4>
+            <ul class="mcp-tool-list">
+              <li><code>mbc_consultar_emendas</code><br/>2.205 emendas (27 UFs) por estado, cidade, autor ou partido.</li>
+              <li><code>mbc_consultar_lacunas_transparencia</code><br/>Lacunas objetivas de transparência ativa (sem acusação).</li>
+            </ul>
+          </div>
+
+          <div class="mcp-tool-group">
+            <h4>Pilar 3 · Congresso Nacional (5)</h4>
+            <ul class="mcp-tool-list">
+              <li><code>mbc_pauta_congresso_hoje</code><br/>Sessões e itens de pauta do Plenário (Câmara e Senado).</li>
+              <li><code>mbc_votacoes_recentes</code><br/>Placar oficial (Sim/Não/Abstenção) + hash SHA-256.</li>
+              <li><code>mbc_como_votou_parlamentar</code><br/>Votos nominais individuais e alinhamento partidário.</li>
+              <li><code>mbc_perfil_parlamentar_completo</code><br/>Cruzamento verificável de votos nominais × emendas.</li>
+              <li><code>mbc_consultar_comissoes_liderancas</code><br/>Mesas Diretoras e 46 Comissões Permanentes (2026).</li>
+            </ul>
+          </div>
+
+          <div class="mcp-tool-group">
+            <h4>Pilar 4 · Meio Ambiente (1)</h4>
+            <ul class="mcp-tool-list">
+              <li><code>mbc_consultar_meio_ambiente</code><br/>Escala real (ANA, SINISA, INPE, SEEG, IBAMA), mitos vs. verdades, El Niño e Plantio SP.</li>
+            </ul>
+          </div>
+
+          <div class="mcp-tool-group">
+            <h4>Pilar 5 · Propor Lei (2)</h4>
+            <ul class="mcp-tool-list">
+              <li><code>mbc_consultar_sugs_senado</code><br/>76 Sugestões Legislativas (e-Cidadania → CDH) e tramitação.</li>
+              <li><code>mbc_calcular_assinaturas_iniciativa_popular</code><br/>Meta constitucional exata de assinaturas (TSE — Federal e Municipal).</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 3: CONTRATO REST API/V1 & PROTOCOLOS -->
     <section class="section">
       <div class="container">
         <div class="grid-2">
           <div class="card">
             <span class="section-kicker">Contrato de Dados Cívicos</span>
             <h3>Endpoints Estáticos &amp; REST (<code>api/v1</code>)</h3>
-            <p class="card-sub">Gerados automaticamente a cada build a partir dos 3 módulos auditados: Economia, Emendas (SQLite) e Congresso Nacional (SQLite).</p>
+            <p class="card-sub">Gerados automaticamente a cada build a partir dos 5 pilares auditados do Movimento Brasil Conhece.</p>
             <ul class="pulse-list">
               <li>
                 <a class="pulse-item" href="../api/v1/catalog.json">
@@ -56,37 +557,19 @@
               </li>
               <li>
                 <a class="pulse-item" href="../api/v1/economia.json">
-                  <div><strong>/api/v1/economia.json</strong><small>Séries macro 1989–2026*, 7 estudos (incl. Banco Central), Simulador v6 e 46 termos do glossário</small></div>
+                  <div><strong>/api/v1/economia.json</strong><small>Séries macro 1989–2026*, 12 estudos (incl. Saídas da Dívida e Quem Decide) e 52 termos do glossário</small></div>
                   <span class="pulse-val">JSON →</span>
                 </a>
               </li>
               <li>
                 <a class="pulse-item" href="../api/v1/emendas.json">
-                  <div><strong>/api/v1/emendas.json</strong><small>Resumo, UFs, top municípios, parlamentares e lacunas</small></div>
+                  <div><strong>/api/v1/emendas.json</strong><small>2.205 emendas nas 27 UFs, top municípios, parlamentares e lacunas</small></div>
                   <span class="pulse-val">JSON →</span>
                 </a>
               </li>
               <li>
                 <a class="pulse-item" href="../api/v1/congresso.json">
-                  <div><strong>/api/v1/congresso.json</strong><small>Votações nominais, pauta do plenário, temas cidadãos e glossário legislativo</small></div>
-                  <span class="pulse-val">JSON →</span>
-                </a>
-              </li>
-              <li>
-                <a class="pulse-item" href="../api/v1/boletins.json">
-                  <div><strong>/api/v1/boletins.json</strong><small>Boletins cross-pilar (Agente Escritor) ligando Economia, Emendas e Congresso</small></div>
-                  <span class="pulse-val">JSON →</span>
-                </a>
-              </li>
-              <li>
-                <a class="pulse-item" href="../api/v1/artigos.json">
-                  <div><strong>/api/v1/artigos.json</strong><small>Acervo diário de artigos cidadãos (economia, proteção, cidadania e feriados)</small></div>
-                  <span class="pulse-val">JSON →</span>
-                </a>
-              </li>
-              <li>
-                <a class="pulse-item" href="../api/v1/search_index.json">
-                  <div><strong>/api/v1/search_index.json</strong><small>Índice global unificado com deep-links para todos os módulos</small></div>
+                  <div><strong>/api/v1/congresso.json</strong><small>Votações nominais, 46 comissões, pauta do plenário e glossário legislativo</small></div>
                   <span class="pulse-val">JSON →</span>
                 </a>
               </li>
@@ -104,7 +587,7 @@
               </li>
               <li>
                 <a class="pulse-item" href="../sitemap.xml">
-                  <div><strong>/sitemap.xml &amp; /feed.xml</strong><small>Mapa de indexação Google Search + Feed RSS 2.0 dos Artigos</small></div>
+                  <div><strong>/sitemap.xml &amp; /feed.xml</strong><small>Mapa completo de indexação (450+ URLs) + Feed RSS 2.0 dos Artigos</small></div>
                   <span class="pulse-val">SEO / RSS →</span>
                 </a>
               </li>
@@ -112,69 +595,14 @@
           </div>
 
           <div class="card">
-            <span class="section-kicker">Model Context Protocol (MCP)</span>
-            <h3>Protótipo do MCP Server Somente-Leitura</h3>
-            <p class="card-sub">
-              Implementado em Node.js puro (zero dependências externas) em <code>portal_mbc/mcp/server.mjs</code>, com suporte a <strong>stdio</strong> (uso local) e <strong>Streamable HTTP</strong> (<code>POST /mcp</code>).
-            </p>
-            <div class="code-block">12 Tools disponíveis (100% determinísticas):
-• Geral, Busca, Boletins &amp; Artigos:
-  1. mbc_resumo_portal()
-  2. mbc_buscar_geral(termo, pilar?, limite?)
-  3. mbc_consultar_glossario(termo, pilar?)
-  4. mbc_consultar_boletins(tema?, limite?)
-  5. mbc_consultar_artigos(trilha?, termo?, limite?)
-• Economia &amp; Emendas:
-  6. mbc_consultar_economia(ano_inicio?, ano_fim?)
-  7. mbc_consultar_emendas(uf?, municipio?, parlamentar?, partido?, ano?)
-  8. mbc_consultar_lacunas_transparencia(uf?, municipio?, tipo_lacuna?)
-• Congresso &amp; Cruzamento (Votos × Emendas):
-  9. mbc_pauta_congresso_hoje(casa?, limite?)
- 10. mbc_votacoes_recentes(casa?, tema?, apenas_merito?, limite?)
- 11. mbc_como_votou_parlamentar(parlamentar, tema?, limite?)
- 12. mbc_perfil_parlamentar_completo(parlamentar, uf?)</div>
-            <p style="font-size:0.84rem;color:var(--ink-soft);margin:14px 0 6px">
-              <strong>Como chegar no ChatGPT e no Gemini (Android):</strong>
-            </p>
-            <ul style="font-size:0.83rem;color:var(--muted);padding-left:18px;margin:0;line-height:1.6">
-              <li><strong>ChatGPT &amp; Claude:</strong> conectam diretamente via MCP remoto (<code>POST /mcp</code>) ou OpenAPI Actions (<code>openapi.json</code>).</li>
-              <li><strong>Gemini no Android:</strong> integração via assistente embarcado no Web/App Android usando Gemini API com <em>function calling</em> nas mesmas 12 tools determinísticas + Android App Actions na fase Mobile.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-alt">
-      <div class="container">
-        <div class="grid-3">
-          <div class="card">
-            <h3>Protocolo Metodológico Anti-Viés</h3>
-            <p class="card-sub">Pilar 1 — Economia (<code>PROTOCOLO_METODOLOGICO.md</code>)</p>
-            <ul style="font-size:0.86rem;color:var(--ink-soft);padding-left:18px;margin:0;line-height:1.65">
-              <li>Separação explícita entre <strong>Dado Empírico</strong>, <strong>Premissa Teórica</strong> e <strong>Interpretação</strong>.</li>
-              <li>Simetria entre escolas (Ortodoxia/NK vs. Heterodoxia/SFC) com princípio da caridade (<em>steelmanning</em>).</li>
-              <li>Código reproduzível e análise de sensibilidade aberta no simulador.</li>
-            </ul>
-          </div>
-
-          <div class="card">
-            <h3>Protocolo de Transparência &amp; Não-Acusação</h3>
-            <p class="card-sub">Pilar 2 — Emendas (<code>transparencia/PROTOCOLO_TRANSPARENCIA.md</code>)</p>
-            <ul style="font-size:0.86rem;color:var(--ink-soft);padding-left:18px;margin:0;line-height:1.65">
-              <li>Caráter estritamente consultivo: nunca acusa ou classifica pessoas/entidades como irregulares.</li>
-              <li>Proveniência obrigatória (<code>fonte_sistema</code>, <code>fonte_url</code>, <code>coletado_em</code>, <code>raw_sha256</code>).</li>
-              <li>Privacidade LGPD: zero CPFs completos expostos e revisão humana obrigatória antes de protocolar pedidos LAI.</li>
-            </ul>
-          </div>
-
-          <div class="card">
-            <h3>Protocolo Legislativo &amp; Simetria</h3>
-            <p class="card-sub">Pilar 3 — Congresso (<code>legislativo/PROTOCOLO_LEGISLATIVO.md</code>)</p>
-            <ul style="font-size:0.86rem;color:var(--ink-soft);padding-left:18px;margin:0;line-height:1.65">
-              <li>Proibido atribuir notas morais ou ranquear parlamentares como "bons" ou "ruins".</li>
-              <li>Consistência determinística de placares vs. votos nominais com hash <code>SHA-256</code>.</li>
-              <li>Resumos cidadãos exigem citação literal e simetria entre argumentos favoráveis e contrários.</li>
+            <span class="section-kicker">Governança &amp; Blindagem Anti-Viés</span>
+            <h3>Protocolos Públicos Obrigatórios</h3>
+            <p class="card-sub">Os mesmos protocolos regem o portal web e todas as respostas devolvidas via API e MCP.</p>
+            <ul style="font-size:0.88rem;color:var(--ink-soft);padding-left:18px;margin:0;line-height:1.68">
+              <li><strong>Protocolo Econômico Anti-Viés:</strong> separa <em>Dado Empírico</em>, <em>Premissa Teórica</em> e <em>Interpretação</em>, mantendo simetria entre Ortodoxia e Heterodoxia (princípio da caridade).</li>
+              <li><strong>Protocolo de Transparência &amp; Não-Acusação:</strong> caráter estritamente consultivo, proveniência obrigatória (<code>fonte_sistema</code>, <code>fonte_url</code>, <code>raw_sha256</code>) e conformidade LGPD (zero CPFs completos).</li>
+              <li><strong>Protocolo Legislativo &amp; Simetria:</strong> proibido atribuir notas morais ou ranquear parlamentares; placares nominais conferidos por hash <code>SHA-256</code>.</li>
+              <li><strong>Protocolo Ambiental &amp; Participativo:</strong> diferencia escala individual de vetores macro (ANA, INPE, SEEG, SINISA) e exibe os 4 caminhos constitucionais de proposição de leis sem coleta de dados pessoais.</li>
             </ul>
           </div>
         </div>
@@ -196,6 +624,7 @@
     </div>
   </footer>
 
+  <script src="./sobre-mcp.js"></script>
   <script src="../mbc-nav-manifest.js"></script>
   <script src="../mbc-shell.js" data-mbc-module="sobre" data-mbc-root="../"></script>
 </body>

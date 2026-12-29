@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "brasilconhece": {
+      "serverUrl": "https://api.brasilconhece.com.br/mcp",
+      "tools": {
+        "mbc_resumo_portal": {
+          "eager": true
+        },
+        "mbc_buscar_geral": {
+          "eager": true
+        }
+      }
+    }
+  }
+}

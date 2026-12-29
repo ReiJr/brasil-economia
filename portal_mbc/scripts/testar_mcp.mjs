@@ -58,8 +58,8 @@ function runMcpTests() {
         console.log(`OK   : initialize -> ${init.serverInfo.name} v${init.serverInfo.version}`);
 
         const toolsRes = await call('tools/list');
-        if (!Array.isArray(toolsRes.tools) || toolsRes.tools.length !== 15) {
-          throw new Error(`Esperava 15 tools MCP, recebeu ${toolsRes.tools?.length}`);
+        if (!Array.isArray(toolsRes.tools) || toolsRes.tools.length !== 18) {
+          throw new Error(`Esperava 18 tools MCP, recebeu ${toolsRes.tools?.length}`);
         }
         console.log(`OK   : tools/list -> ${toolsRes.tools.map((t) => t.name).join(', ')}`);
 
@@ -155,6 +155,24 @@ function runMcpTests() {
           throw new Error('mbc_calcular_assinaturas_iniciativa_popular retornou valor inválido');
         }
         console.log(`OK   : mbc_calcular_assinaturas_iniciativa_popular(SP) -> mínimo ${calcAssin.assinaturas_minimas_5_pct} assinaturas (5%)`);
+
+        const e11Res = JSON.parse((await call('tools/call', { name: 'mbc_consultar_saidas_divida', arguments: { categoria: 'todas', lente: 'EMP_PURA' } })).content[0].text);
+        if (e11Res.total_hipoteses_retornadas !== 9 || !e11Res.placar_pacotes_2036?.length) {
+          throw new Error('mbc_consultar_saidas_divida falhou');
+        }
+        console.log(`OK   : mbc_consultar_saidas_divida -> ${e11Res.total_hipoteses_retornadas} hipóteses / ${e11Res.placar_pacotes_2036.length} pacotes 2036`);
+
+        const e12Res = JSON.parse((await call('tools/call', { name: 'mbc_consultar_responsabilidades_economia', arguments: { ator: 'bcb' } })).content[0].text);
+        if (!e12Res.atores?.length || e12Res.total_elos_retornados < 1) {
+          throw new Error('mbc_consultar_responsabilidades_economia falhou');
+        }
+        console.log(`OK   : mbc_consultar_responsabilidades_economia(bcb) -> ${e12Res.atores[0].nome} / ${e12Res.total_elos_retornados} elos`);
+
+        const envRes = JSON.parse((await call('tools/call', { name: 'mbc_consultar_meio_ambiente', arguments: { eixo: 'agua' } })).content[0].text);
+        if (!envRes.resumo_kpis || envRes.total_indicadores_retornados < 1) {
+          throw new Error('mbc_consultar_meio_ambiente(agua) falhou');
+        }
+        console.log(`OK   : mbc_consultar_meio_ambiente(agua) -> ${envRes.total_indicadores_retornados} indicador(es) / ${envRes.mitos_e_verdades.length} mito(s)`);
 
         const cat = await call('resources/read', { uri: 'mbc://catalog' });
         if (!cat.contents?.[0]?.text?.includes('Movimento Brasil Conhece')) {

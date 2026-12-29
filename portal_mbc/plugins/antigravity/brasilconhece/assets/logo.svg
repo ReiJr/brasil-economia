@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Movimento Brasil Conhece">
+  <defs>
+    <linearGradient id="mbcBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b4f3a"/>
+      <stop offset="100%" stop-color="#0d3545"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="26" fill="url(#mbcBg)"/>
+  <polygon points="64,18 110,64 64,110 18,64" fill="none" stroke="#e5a928" stroke-width="5.5" stroke-linejoin="round"/>
+  <circle cx="64" cy="64" r="21" fill="#e5a928" fill-opacity="0.16" stroke="#f7f9f8" stroke-width="2.5"/>
+  <text x="64" y="71" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" fill="#ffffff" letter-spacing="1">MBC</text>
+</svg>

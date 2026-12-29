@@ -993,9 +993,9 @@ function construirContratoApi({ sim, radar, cong, meioAmb, plPart, boletins, art
     openapi: '3.1.0',
     info: {
       title: 'Movimento Brasil Conhece (MBC) — Civic Data API',
-      version: '1.0.0',
+      version: '1.1.0',
       description:
-        'API pública somente-leitura com dados oficiais auditados sobre Economia Brasileira, Emendas Parlamentares e Dia Legislativo Federal. Compatível com Web, Mobile, ChatGPT Actions e clientes MCP.',
+        'API pública somente-leitura com dados oficiais auditados sobre Economia Brasileira (12 estudos), Emendas Parlamentares, Congresso Nacional, Meio Ambiente e Propor Lei. Compatível com Web, Mobile, ChatGPT Actions e clientes MCP (18 tools).',
     },
     servers: [
       { url: 'https://api.brasilconhece.com.br', description: 'Produção — Movimento Brasil Conhece (Azure Container Apps — Brazil South)' },
@@ -1053,6 +1053,42 @@ function construirContratoApi({ sim, radar, cong, meioAmb, plPart, boletins, art
             { name: 'ano_fim', in: 'query', schema: { type: 'integer', default: 2026 } },
           ],
           responses: { '200': { description: 'Indicadores macroeconômicos oficiais e fontes' } },
+        },
+      },
+      '/api/v1/economia/saidas-divida': {
+        get: {
+          operationId: 'consultarSaidasDivida',
+          summary: 'Estudo 11: 9 saídas para a Dívida/PIB sem cortar a Selic no grito + placar 2036',
+          parameters: [
+            { name: 'categoria', in: 'query', schema: { type: 'string', enum: ['todas', 'estrutural', 'fiscal', 'atalho'], default: 'todas' } },
+            { name: 'lente', in: 'query', schema: { type: 'string', enum: ['EMP_PURA', 'HET_PURA', 'ORT_PURA'], default: 'EMP_PURA' } },
+            { name: 'termo', in: 'query', schema: { type: 'string' } },
+          ],
+          responses: { '200': { description: 'Hipóteses, placar 2036 e regressões de risco fiscal do Estudo 11' } },
+        },
+      },
+      '/api/v1/economia/responsabilidades': {
+        get: {
+          operationId: 'consultarResponsabilidadesEconomia',
+          summary: 'Estudo 12: Quem decide a economia (6 atores constitucionais, 12 elos e matriz 10×6)',
+          parameters: [
+            { name: 'ator', in: 'query', schema: { type: 'string', enum: ['todos', 'bcb', 'executivo', 'congresso', 'cmn', 'judiciario', 'externo'], default: 'todos' } },
+            { name: 'tipo_elo', in: 'query', schema: { type: 'string' } },
+            { name: 'termo', in: 'query', schema: { type: 'string' } },
+          ],
+          responses: { '200': { description: 'Competências legais, mitos, elos empíricos e matriz de coordenação' } },
+        },
+      },
+      '/api/v1/meio-ambiente': {
+        get: {
+          operationId: 'consultarMeioAmbiente',
+          summary: 'Pilar 4 (Meio Ambiente): indicadores oficiais (ANA, SINISA, INPE, SEEG, IBAMA), mitos vs. verdades, El Niño e Plantio SP',
+          parameters: [
+            { name: 'eixo', in: 'query', schema: { type: 'string', enum: ['todos', 'agua', 'esgoto', 'desmatamento', 'emissoes', 'lixo', 'ibama', 'el_nino', 'plantio_sp'], default: 'todos' } },
+            { name: 'termo', in: 'query', schema: { type: 'string' } },
+            { name: 'incluir_mitos', in: 'query', schema: { type: 'boolean', default: true } },
+          ],
+          responses: { '200': { description: 'Dados ambientais oficiais com proveniência SHA-256' } },
         },
       },
       '/api/v1/congresso/pauta': {

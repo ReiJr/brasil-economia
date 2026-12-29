@@ -1,0 +1,30 @@
+{
+  "name": "brasilconhece",
+  "displayName": "BrasilConhece (MBC)",
+  "version": "0.2.0",
+  "description": "Dados públicos oficiais auditados do Brasil (Economia 12 estudos, Emendas Parlamentares das 27 UFs, Congresso Nacional, Meio Ambiente e Propor Lei) via 18 tools MCP determinísticas e apartidárias.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Qual é a situação atual da dívida pública, dos juros reais e das 9 saídas da dívida no BrasilConhece?",
+    "Quem decide a Selic, a meta de inflação e o orçamento pela Constituição segundo o Estudo 12?",
+    "Consulte as emendas parlamentares para São Paulo (SP) e as votações recentes no Congresso",
+    "Quais são os principais mitos e verdades sobre água, esgoto e desmatamento no Brasil?"
+  ],
+  "author": {
+    "name": "Movimento Brasil Conhece (MBC)",
+    "url": "https://brasilconhece.com.br"
+  },
+  "homepage": "https://brasilconhece.com.br/sobre/",
+  "repository": "https://github.com/ReiJr/brasil-economia",
+  "license": "MIT",
+  "keywords": [
+    "brasil",
+    "dados-abertos",
+    "economia",
+    "congresso",
+    "emendas-parlamentares",
+    "meio-ambiente",
+    "transparencia",
+    "mcp"
+  ]
+}

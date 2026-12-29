@@ -858,6 +858,222 @@ export function consultarComissoesELiderancas({ casa = null, sigla = null, termo
   };
 }
 
+let simuladorEcoCache = null;
+function carregarSimuladorEconomia() {
+  if (simuladorEcoCache) return simuladorEcoCache;
+  const distPath = path.join(ROOT, 'dist', 'mbc', 'economia', 'dados_simulador.js');
+  const srcPath = path.join(ROOT, 'saidas', 'simulador_web', 'dados_simulador.js');
+  const target = fs.existsSync(distPath) ? distPath : srcPath;
+  if (!fs.existsSync(target)) {
+    throw new Error('Base do simulador econômico (dados_simulador.js) não encontrada.');
+  }
+  const code = fs.readFileSync(target, 'utf8');
+  const ctx = { window: {} };
+  vm.createContext(ctx);
+  vm.runInContext(code, ctx);
+  simuladorEcoCache = ctx.window.BRASIL_ECONOMIA_DATA || ctx.window.DADOS_SIMULADOR || Object.values(ctx.window)[0];
+  return simuladorEcoCache;
+}
+
+export function consultarSaidasDivida({ categoria = 'todas', lente = 'EMP_PURA', termo = null } = {}) {
+  const sim = carregarSimuladorEconomia();
+  const e11 = sim?.estudo11;
+  if (!e11) {
+    return { erro: 'Dados do Estudo 11 (Saídas da Dívida) não disponíveis na base embarcada.' };
+  }
+  const cat = String(categoria || 'todas').toLowerCase();
+  const lens = ['EMP_PURA', 'HET_PURA', 'ORT_PURA'].includes(String(lente || '').toUpperCase())
+    ? String(lente).toUpperCase()
+    : 'EMP_PURA';
+  const q = termo ? norm(termo) : null;
+
+  const hipoteses = (e11.hipoteses_9 || []).filter((h) => {
+    if (cat !== 'todas') {
+      if (cat === 'atalho' && !(h.categoria === 'atalho' || h.tem_armadilha)) return false;
+      if (cat !== 'atalho' && h.categoria !== cat) return false;
+    }
+    if (q && !norm(`${h.id} ${h.nome} ${h.o_que_e} ${h.entrega_real} ${h.problema_trava}`).includes(q)) return false;
+    return true;
+  });
+
+  const pacotes = ['C0', 'P_ORT', 'P_HET_MAT', 'P_CONV_V2']
+    .map((id) => (e11.simulacao_v2 || []).find((r) => r.lente_v2 === lens && r.cenario_id === id))
+    .filter(Boolean);
+
+  return {
+    estudo: 'Estudo 11 — Saídas da Dívida/PIB sem Cortar a Selic no Grito',
+    url_portal: 'https://brasilconhece.com.br/economia/saidas-divida/',
+    filtros_aplicados: { categoria: cat, lente: lens, termo: termo || null },
+    fatos_empiricos_chave: {
+      selic_vs_superavit_curta: 'Sem efeito direto comprovado (p = 0,965); juro americano US10Y (+1 p.p.) puxa juro curto brasileiro em +2,11 p.p.',
+      onde_risco_fiscal_cobra: 'Curva longa 10Y (+0,23 p.p. por +10 p.p. dívida), risco-país EMBI+ (+0,26 a +1,04 p.p.) e câmbio real de emergentes (-2,0%).',
+      rota_historica_emergentes: 'Emergentes que reduziram dívida (-26,2 p.p.) combinaram PIB 5,4%/ano, investimento 24,1% e juro real de +0,72%.',
+    },
+    total_hipoteses_retornadas: hipoteses.length,
+    hipoteses: hipoteses.map((h) => ({
+      id: h.id,
+      nome: h.nome,
+      categoria: h.categoria,
+      status: h.status_real,
+      dlsp_2036_delta_pp: h.dlsp_delta_emp,
+      pib_10a_delta_pct: h.pib_delta_emp,
+      renda_40_delta_pct: h.r40_delta_emp,
+      o_que_e: h.o_que_e,
+      entrega_real: h.entrega_real,
+      trava_real: h.problema_trava,
+      alerta_armadilha: h.armadilha_nota || null,
+    })),
+    placar_pacotes_2036: pacotes.map((p) => ({
+      cenario_id: p.cenario_id,
+      lente: p.lente_v2,
+      dbgg_2036_pct_pib: p.DBGG_2036_med,
+      dlsp_2036_pct_pib: p.DLSP_2036_med,
+      pib_10a_vs_inercia_pct: p.PIB_2036_vs_Inercia_med_pct,
+      renda40_vs_inercia_pct: p.Renda40_2036_vs_Inercia_med_pct,
+      selic_real_2036_pct: p.Juro_Real_Politica_2036_med,
+      ipca_2036_pct: p.IPCA_2036_med,
+    })),
+    econometria_risco_fiscal: (e11.econometria_risco || []).map((r) => ({
+      indicador: r.label,
+      grupo: r.grupo,
+      efeito: r.beta_plot,
+      unidade: r.unidade,
+      significancia: r.sig,
+      p_valor: r.p_valor,
+      amostra: `${r.N} obs (${r.G_paises} país/países · ${r.periodo})`,
+    })),
+    aviso_metodologico: AVISO_NAO_ACUSACAO,
+  };
+}
+
+export function consultarResponsabilidadesEconomia({ ator = 'todos', tipo_elo = 'todos', termo = null } = {}) {
+  const sim = carregarSimuladorEconomia();
+  const e12 = sim?.estudo12;
+  if (!e12) {
+    return { erro: 'Dados do Estudo 12 (Responsabilidades & Ações) não disponíveis na base embarcada.' };
+  }
+  const atorNorm = String(ator || 'todos').toLowerCase();
+  const eloNorm = String(tipo_elo || 'todos');
+  const q = termo ? norm(termo) : null;
+
+  const atores = (e12.atores_6 || []).filter((a) => {
+    if (atorNorm !== 'todos' && a.id !== atorNorm) return false;
+    if (q && !norm(`${a.nome} ${a.nome_completo} ${a.subtitulo} ${a.base_legal} ${(a.o_que_decide || []).join(' ')}`).includes(q)) {
+      return false;
+    }
+    return true;
+  });
+
+  const elos = (e12.elos_12 || []).filter((e) => {
+    if (eloNorm !== 'todos' && e.forca_tipo !== eloNorm) return false;
+    if (atorNorm !== 'todos' && !(e.atores_ids || []).includes(atorNorm)) return false;
+    if (q && !norm(`${e.id} ${e.titulo_elo} ${e.traducao_cidada} ${e.metrica_oficial} ${e.ator_principal}`).includes(q)) {
+      return false;
+    }
+    return true;
+  });
+
+  const matrizAcoes = (e12.matriz_acoes_atores || []).filter((r) => {
+    if (atorNorm === 'todos') return true;
+    const p = r.papeis?.[atorNorm];
+    return p && p.cod && p.cod !== '-';
+  });
+
+  return {
+    estudo: 'Estudo 12 — Quem Decide a Economia Brasileira & Correlações dos 11 Estudos',
+    url_portal: 'https://brasilconhece.com.br/economia/responsabilidades-acoes/',
+    filtros_aplicados: { ator: atorNorm, tipo_elo: eloNorm, termo: termo || null },
+    conclusao_institucional: 'Nenhuma saída estrutural viável depende de um único poder isolado: todas exigem entre 3 e 6 atores constitucionais coordenados.',
+    atores: atores.map((a) => ({
+      id: a.id,
+      nome: a.nome_completo,
+      resumo: a.subtitulo,
+      base_legal: a.base_legal,
+      o_que_decide: a.o_que_decide,
+      mitos_comuns: a.nao_decide_mitos,
+      como_cobrar: a.como_cobrar?.texto || null,
+    })),
+    total_elos_retornados: elos.length,
+    elos_empiricos: elos.map((e) => ({
+      id: e.id,
+      titulo: e.titulo_elo,
+      tipo: e.forca_tipo,
+      estudos_conectados: e.estudos_conectados,
+      ator_principal: e.ator_principal,
+      traducao_cidada: e.traducao_cidada,
+      evidencia: e.metrica_oficial,
+      visao_ortodoxa: e.visao_ortodoxa,
+      visao_heterodoxa: e.visao_heterodoxa,
+    })),
+    matriz_acoes: matrizAcoes.map((r) => ({
+      id: r.id,
+      acao: r.nome,
+      atores_criticos: r.atores_criticos,
+      diagnostico: r.diagnostico,
+      papeis: r.papeis,
+    })),
+    aviso_metodologico: AVISO_NAO_ACUSACAO,
+  };
+}
+
+export function consultarMeioAmbiente({ eixo = 'todos', termo = null, incluir_mitos = true } = {}) {
+  const envPath = path.join(ROOT, 'meio_ambiente', 'dados', 'processed', 'conteudo_ambiental.json');
+  if (!fs.existsSync(envPath)) {
+    return { erro: 'Base de Meio Ambiente (conteudo_ambiental.json) não encontrada.' };
+  }
+  const data = JSON.parse(fs.readFileSync(envPath, 'utf8'));
+  const eixoNorm = norm(eixo || 'todos');
+  const q = termo ? norm(termo) : null;
+
+  const indicadores = (data.indicadores || []).filter((ind) => {
+    if (eixoNorm !== 'todos' && eixoNorm !== 'el_nino' && eixoNorm !== 'plantio_sp') {
+      if (!norm(ind.eixo).includes(eixoNorm) && !norm(ind.titulo).includes(eixoNorm)) return false;
+    }
+    if (q && !norm(`${ind.titulo} ${ind.eixo} ${ind.resumo_cidadao} ${ind.vetor_responsavel}`).includes(q)) return false;
+    return true;
+  });
+
+  const mitos = incluir_mitos
+    ? (data.mitos_verdades || []).filter((m) => {
+        if (eixoNorm !== 'todos' && eixoNorm !== 'el_nino' && eixoNorm !== 'plantio_sp') {
+          if (!norm(m.eixo).includes(eixoNorm) && !norm(m.eixo_label).includes(eixoNorm)) return false;
+        }
+        if (q && !norm(`${m.mito_comum} ${m.verdade_curta} ${m.eixo_label} ${m.escala_individual_vs_vetores}`).includes(q)) return false;
+        return true;
+      })
+    : [];
+
+  return {
+    pilar: 'Pilar 4 — Meio Ambiente em Português Claro (Escala Real, El Niño & Plantio SP)',
+    url_portal: 'https://brasilconhece.com.br/meio_ambiente/',
+    filtros_aplicados: { eixo: eixoNorm, termo: termo || null, incluir_mitos: Boolean(incluir_mitos) },
+    resumo_kpis: data.resumo,
+    total_indicadores_retornados: indicadores.length,
+    indicadores: indicadores.slice(0, 18).map((i) => ({
+      id: i.indicador_id,
+      eixo: i.eixo,
+      titulo: i.titulo,
+      valor: i.valor,
+      unidade: i.unidade,
+      periodo: i.periodo,
+      resumo_cidadao: i.resumo_cidadao,
+      fonte: { sistema: i.fonte_sistema, url: i.fonte_url, raw_sha256: i.raw_sha256 },
+    })),
+    mitos_e_verdades: mitos.slice(0, 8).map((m) => ({
+      id: m.id,
+      eixo: m.eixo_label,
+      mito: m.mito_comum,
+      veredito: m.veredito_label,
+      verdade_curta: m.verdade_curta,
+      como_cobrar: m.como_cobrar,
+    })),
+    el_nino: eixoNorm === 'todos' || eixoNorm === 'el_nino' ? { titulo: data.el_nino?.titulo, resumo_3_pontos: data.el_nino?.resumo_3_pontos, url: 'https://brasilconhece.com.br/meio_ambiente/el-nino/' } : null,
+    plantio_sp: eixoNorm === 'todos' || eixoNorm === 'plantio_sp' ? { titulo: data.plantio_sp?.titulo, kpis_sp: data.plantio_sp?.kpis_sp, url: 'https://brasilconhece.com.br/meio_ambiente/plantio-sp/' } : null,
+    fontes_oficiais: (data.fontes_oficiais || []).map((f) => ({ orgao: f.orgao_publicador, titulo: f.titulo_base, url: f.fonte_url, raw_sha256: f.raw_sha256 })),
+    aviso_metodologico: AVISO_NAO_ACUSACAO,
+  };
+}
+
 export function lerProtocoloTexto(tipo) {
   if (tipo === 'transparencia') {
     return fs.readFileSync(path.join(ROOT, 'transparencia', 'PROTOCOLO_TRANSPARENCIA.md'), 'utf8');

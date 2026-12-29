@@ -12,6 +12,8 @@ COPY transparencia/dados/processed/radar_emendas.sqlite ./transparencia/dados/pr
 COPY legislativo/PROTOCOLO_LEGISLATIVO.md ./legislativo/PROTOCOLO_LEGISLATIVO.md
 COPY legislativo/dados/processed/congresso.sqlite ./legislativo/dados/processed/congresso.sqlite
 COPY escritor/PROTOCOLO_ESCRITOR.md ./escritor/PROTOCOLO_ESCRITOR.md
+COPY pl_participativa/dados/processed/conteudo_participativo.json ./pl_participativa/dados/processed/conteudo_participativo.json
+COPY meio_ambiente/dados/processed/conteudo_ambiental.json ./meio_ambiente/dados/processed/conteudo_ambiental.json
 COPY portal_mbc/mcp ./portal_mbc/mcp
 COPY dist/mbc ./dist/mbc
 

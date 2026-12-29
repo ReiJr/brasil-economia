@@ -32,6 +32,9 @@ import {
   consultarArtigos,
   consultarSugsSenado,
   calcularAssinaturasIniciativaPopular,
+  consultarSaidasDivida,
+  consultarResponsabilidadesEconomia,
+  consultarMeioAmbiente,
   lerProtocoloTexto,
 } from './domain_queries.mjs';
 
@@ -97,7 +100,7 @@ function carregarFeatureFlagsRuntime() {
 
 const SERVER_INFO = {
   name: 'movimento-brasil-conhece-mcp',
-  version: '0.1.0',
+  version: '0.2.0',
 };
 
 const SUPPORTED_PROTOCOL_VERSION = '2024-11-05';
@@ -163,7 +166,7 @@ const TOOLS = [
   {
     name: 'mbc_consultar_economia',
     description:
-      'Consulta séries macroeconômicas oficiais do Brasil (1989–2026*: PIB, IPCA, Selic, juro real, DBGG, primário RTN, FBKF, indústria e desocupação) e catálogo dos 7 estudos auditados.',
+      'Consulta séries macroeconômicas oficiais do Brasil (1989–2026*: PIB, IPCA, Selic, juro real, DBGG, primário RTN, FBKF, indústria e desocupação) e catálogo dos 12 estudos auditados.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -318,6 +321,48 @@ const TOOLS = [
       additionalProperties: false,
     },
   },
+  {
+    name: 'mbc_consultar_saidas_divida',
+    description:
+      'Consulta o Estudo 11 (Saídas da Dívida/PIB sem cortar a Selic no grito): 9 hipóteses testadas sem viés, 114 regressões de risco fiscal e placar 2036 dos 4 pacotes (Inércia, Ortodoxo, Estrutural e Combinado/Convergente).',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        categoria: { type: 'string', enum: ['todas', 'estrutural', 'fiscal', 'atalho'], default: 'todas' },
+        lente: { type: 'string', enum: ['EMP_PURA', 'HET_PURA', 'ORT_PURA'], default: 'EMP_PURA', description: 'Lente da simulação 2036 (EMP_PURA = Dados Reais padrão)' },
+        termo: { type: 'string', description: 'Palavra-chave opcional (ex.: spread, renúncias, LFT, DVR, inflação)' },
+      },
+      additionalProperties: false,
+    },
+  },
+  {
+    name: 'mbc_consultar_responsabilidades_economia',
+    description:
+      'Consulta o Estudo 12 (Quem Decide a Economia Brasileira): competências legais dos 6 atores constitucionais (BCB, Executivo, Congresso, CMN, Judiciário/TCU e Externo), 12 elos empíricos entre os 11 estudos e matriz 10 ações × 6 atores.',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        ator: { type: 'string', enum: ['todos', 'bcb', 'executivo', 'congresso', 'cmn', 'judiciario', 'externo'], default: 'todos' },
+        tipo_elo: { type: 'string', enum: ['todos', 'Forte/Positivo', 'Forte/Negativo', 'Moderado/Condicional', 'Refutado/Nulo', 'Identidade Contábil'], default: 'todos' },
+        termo: { type: 'string', description: 'Busca opcional por lei, tema ou elo (ex.: Selic, meta, LC 179, EC 143, spread)' },
+      },
+      additionalProperties: false,
+    },
+  },
+  {
+    name: 'mbc_consultar_meio_ambiente',
+    description:
+      'Consulta dados oficiais do Pilar Meio Ambiente (ANA, SINISA, INPE/PRODES, MapBiomas, SEEG, ABREMA, IBAMA e CEMADEN): escala real de água, esgoto, desmatamento, emissões, lixo, El Niño e Plano de Plantio SP, com mitos vs. verdades e proveniência SHA-256.',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        eixo: { type: 'string', enum: ['todos', 'agua', 'esgoto', 'desmatamento', 'emissoes', 'lixo', 'ibama', 'el_nino', 'plantio_sp'], default: 'todos' },
+        termo: { type: 'string', description: 'Palavra-chave opcional (ex.: irrigação, esgoto, El Niño, plantio, reciclagem)' },
+        incluir_mitos: { type: 'boolean', default: true },
+      },
+      additionalProperties: false,
+    },
+  },
 ];
 
 const RESOURCES = [
@@ -385,6 +430,12 @@ function executarTool(name, args = {}) {
       return consultarSugsSenado(args);
     case 'mbc_calcular_assinaturas_iniciativa_popular':
       return calcularAssinaturasIniciativaPopular(args);
+    case 'mbc_consultar_saidas_divida':
+      return consultarSaidasDivida(args);
+    case 'mbc_consultar_responsabilidades_economia':
+      return consultarResponsabilidadesEconomia(args);
+    case 'mbc_consultar_meio_ambiente':
+      return consultarMeioAmbiente(args);
     default:
       throw Object.assign(new Error(`Ferramenta desconhecida: ${name}`), { code: -32601 });
   }
@@ -669,6 +720,30 @@ function iniciarHttp(port, host = '127.0.0.1') {
         enviarJson(res, 200, consultarEconomia({
           ano_inicio: url.searchParams.get('ano_inicio') || 2015,
           ano_fim: url.searchParams.get('ano_fim') || 2026,
+        }));
+        return;
+      }
+      if (url.pathname === '/api/v1/economia/saidas-divida') {
+        enviarJson(res, 200, consultarSaidasDivida({
+          categoria: url.searchParams.get('categoria') || 'todas',
+          lente: url.searchParams.get('lente') || 'EMP_PURA',
+          termo: url.searchParams.get('termo'),
+        }));
+        return;
+      }
+      if (url.pathname === '/api/v1/economia/responsabilidades') {
+        enviarJson(res, 200, consultarResponsabilidadesEconomia({
+          ator: url.searchParams.get('ator') || 'todos',
+          tipo_elo: url.searchParams.get('tipo_elo') || 'todos',
+          termo: url.searchParams.get('termo'),
+        }));
+        return;
+      }
+      if (url.pathname === '/api/v1/meio-ambiente') {
+        enviarJson(res, 200, consultarMeioAmbiente({
+          eixo: url.searchParams.get('eixo') || 'todos',
+          termo: url.searchParams.get('termo'),
+          incluir_mitos: url.searchParams.get('incluir_mitos') !== 'false',
         }));
         return;
       }
