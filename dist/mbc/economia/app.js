@@ -1467,6 +1467,9 @@
     });
     const e11Audit = document.getElementById("e11-tech-audit");
     if (e11Audit) e11Audit.open = open;
+    document.querySelectorAll("#e11-hyp-grid details.e11-hyp-details").forEach((d) => {
+      d.open = open;
+    });
   }
 
   function goToHomeQuiz() {
@@ -4915,11 +4918,30 @@
     renderE11TechAudit();
   }
 
+  function cleanCitizenE11Text(str) {
+    if (!str || !isCitizenMode()) return str || "";
+    return String(str)
+      .replace(/\s*\(NOVO\s*v\d+\)/gi, "")
+      .replace(/\s*\(auditoria\s*v1\s*→\s*v2\)/gi, " (nos dados reais)")
+      .replace(/\s*\(EMP_PURA\)/gi, " (nos dados reais)")
+      .replace(/\s*\(HET_PURA\)/gi, " (na visão estrutural)")
+      .replace(/\s*\(ORT_PURA\)/gi, " (na visão ortodoxa)")
+      .replace(/\bEMP_PURA\b/g, "Dados Reais")
+      .replace(/\bHET_PURA\b/g, "Visão Estrutural")
+      .replace(/\bORT_PURA\b/g, "Visão Ortodoxa")
+      .replace(/^Nova alavanca\b/i, "Alavanca")
+      .replace(/\bv1\s*→\s*v2\b/gi, "dados reais")
+      .replace(/\s*\(v\d+\)/gi, "")
+      .replace(/\s{2,}/g, " ")
+      .trim();
+  }
+
   function renderE11Hipoteses() {
     const grid = document.getElementById("e11-hyp-grid");
     const list = (DATA.estudo11 && DATA.estudo11.hipoteses_9) || [];
     if (!grid || !list.length) return;
 
+    const citizen = isCitizenMode();
     const filtered = list.filter((h) => {
       if (e11State.hypCat === "todas") return true;
       if (e11State.hypCat === "atalho") return h.categoria === "atalho" || Boolean(h.tem_armadilha);
@@ -4939,26 +4961,37 @@
         const dlspCls = h.dlsp_delta_emp <= -3 ? "is-good" : h.dlsp_delta_emp > 10 ? "is-bad" : "";
         const pibCls = h.pib_delta_emp >= 1 ? "is-good" : h.pib_delta_emp < -1 ? "is-bad" : "";
         const r40Cls = h.r40_delta_emp >= 1 ? "is-good" : h.r40_delta_emp < -1 ? "is-bad" : "";
-        const trapHtml = h.armadilha_nota
-          ? `<div class="e11-hyp-trap"><strong>⚠️ Alerta de armadilha:</strong> ${h.armadilha_nota}</div>`
+        const nomeTxt = cleanCitizenE11Text(h.nome);
+        const statusTxt = cleanCitizenE11Text(h.status_real);
+        const oQueE = cleanCitizenE11Text(h.o_que_e);
+        const entregaReal = cleanCitizenE11Text(h.entrega_real);
+        const problemaTrava = cleanCitizenE11Text(h.problema_trava);
+        const trapNota = cleanCitizenE11Text(h.armadilha_nota);
+        const trapHtml = trapNota
+          ? `<div class="e11-hyp-trap"><strong>⚠️ Atenção:</strong> ${trapNota}</div>`
           : "";
         const linksHtml = (h.links_estudos || [])
           .map((lk) => `<button type="button" class="e11-hyp-link-btn" data-jump-tab="${lk.tab}">${lk.label}</button>`)
           .join("");
+        const kpiLblDlsp = citizen ? "Dívida Líq. 2036" : "&Delta; DLSP 2036";
+        const kpiLblPib = citizen ? "PIB (10 anos)" : "&Delta; PIB 10a";
+        const kpiTitle = citizen
+          ? "Impacto mediano em 2036 comparado a não fazer reformas (nos dados reais)"
+          : `Impacto mediano em 2036 vs. Inércia (${h.origem_metrica || "EMP_PURA"})`;
 
         return `<article class="e11-hyp-card tone-${h.status_tone || "teal"}">
           <div class="e11-hyp-top">
-            <span class="e11-hyp-id">${h.id}</span>
-            <span class="badge ${badgeTone[h.status_tone] || "badge-teal"}">${h.status_real}</span>
+            <span class="e11-hyp-id deep-only">${h.id}</span>
+            <span class="badge ${badgeTone[h.status_tone] || "badge-teal"}">${statusTxt}</span>
           </div>
-          <h4 class="e11-hyp-title">${h.nome}</h4>
-          <div class="e11-hyp-chips" title="Impacto mediano em 2036 vs. Inércia (${h.origem_metrica || "EMP_PURA"})">
+          <h4 class="e11-hyp-title">${nomeTxt}</h4>
+          <div class="e11-hyp-chips" title="${kpiTitle}">
             <div class="e11-chip ${dlspCls}">
-              <span>&Delta; DLSP 2036</span>
+              <span>${kpiLblDlsp}</span>
               <strong>${fmtSigned(h.dlsp_delta_emp, 1, " p.p.")}</strong>
             </div>
             <div class="e11-chip ${pibCls}">
-              <span>&Delta; PIB 10a</span>
+              <span>${kpiLblPib}</span>
               <strong>${fmtSigned(h.pib_delta_emp, 1, "%")}</strong>
             </div>
             <div class="e11-chip ${r40Cls}">
@@ -4966,11 +4999,19 @@
               <strong>${fmtSigned(h.r40_delta_emp, 1, "%")}</strong>
             </div>
           </div>
-          <p class="e11-hyp-block"><strong>O que é na prática:</strong> ${h.o_que_e}</p>
-          <p class="e11-hyp-block"><strong>Entrega real sem mágica:</strong> ${h.entrega_real}</p>
-          <p class="e11-hyp-block"><strong>Problema / Trava real:</strong> ${h.problema_trava}</p>
+          <p class="e11-hyp-block"><strong>O que faz na prática:</strong> ${oQueE}</p>
           ${trapHtml}
-          <div class="e11-hyp-links">${linksHtml}</div>
+          <details class="e11-hyp-details"${citizen ? "" : " open"}>
+            <summary>
+              <span>Ver impacto real, limite e estudos ligados</span>
+              <span class="e11-hyp-details-hint">Detalhes ▾</span>
+            </summary>
+            <div class="e11-hyp-details-body">
+              <p class="e11-hyp-block"><strong>Entrega real sem mágica:</strong> ${entregaReal}</p>
+              <p class="e11-hyp-block"><strong>Trava / Limite real:</strong> ${problemaTrava}</p>
+              ${linksHtml ? `<div class="e11-hyp-links">${linksHtml}</div>` : ""}
+            </div>
+          </details>
         </article>`;
       })
       .join("");
@@ -4981,15 +5022,40 @@
     const rows = (DATA.estudo11 && DATA.estudo11.econometria_risco) || [];
     if (!box || !rows.length) return;
 
-    renderLegend("legend-e11-risco-fiscal", [
-      { label: "Sem efeito estatístico (ns — fiscal na taxa curta / avançados)", color: "#7f8c96", dot: true },
-      { label: "Fator externo dominante (Juro EUA · US10Y)", color: COLORS.indigo, dot: true },
-      { label: "Risco fiscal comprovado (Curva 10Y · EMBI+ · Câmbio emergentes)", color: COLORS.coral, dot: true },
-    ]);
+    const citizen = isCitizenMode();
 
-    const W = 840;
-    const rowH = 31;
-    const m = { top: 26, right: 112, bottom: 42, left: 288 };
+    renderLegend(
+      "legend-e11-risco-fiscal",
+      citizen
+        ? [
+            { label: "Cinza: Não muda nos dados (cruza o zero)", color: "#7f8c96", dot: true },
+            { label: "Azul: Juro dos EUA puxa a Selic no Brasil", color: COLORS.indigo, dot: true },
+            { label: "Vermelho: Dívida cobra preço real (juro longo, risco-país e moeda)", color: COLORS.coral, dot: true },
+          ]
+        : [
+            { label: "Sem efeito estatístico (ns — fiscal na taxa curta / avançados)", color: "#7f8c96", dot: true },
+            { label: "Fator externo dominante (Juro EUA · US10Y)", color: COLORS.indigo, dot: true },
+            { label: "Risco fiscal comprovado (Curva 10Y · EMBI+ · Câmbio emergentes)", color: COLORS.coral, dot: true },
+          ]
+    );
+
+    const citizenLabels = [
+      "Brasil: Superávit → Juro Curto (Selic)",
+      "Brasil: +10 p.p. Dívida → Juro Curto",
+      "9 Emergentes: Superávit → Juro Curto",
+      "9 Emergentes: +10 p.p. Dívida → Juro Curto",
+      "Brasil: +10 p.p. Dívida → Inflação (IPCA)",
+      "Juro dos EUA (+1 p.p.) → Juro Curto no Brasil",
+      "11 Países: +10 p.p. Dívida → Juro Longo (10 anos)",
+      "Brasil: +10 p.p. Dívida Bruta → Risco-País",
+      "Brasil: +10 p.p. Dívida Líquida → Risco-País",
+      "Emergentes: +10 p.p. Dívida → Força da Moeda",
+      "Países Ricos: +10 p.p. Dívida → Força da Moeda",
+    ];
+
+    const W = 870;
+    const rowH = 34;
+    const m = { top: 30, right: citizen ? 142 : 114, bottom: 46, left: citizen ? 316 : 292 };
     const H = m.top + rows.length * rowH + m.bottom;
     const pw = W - m.left - m.right;
     const ph = rows.length * rowH;
@@ -5009,18 +5075,21 @@
       return COLORS.coral;
     };
 
-    let svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Forest Plot de 11 coeficientes do risco fiscal real">`;
+    let svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Gráfico comparativo de onde a dívida pública cobra preço real versus onde não tem efeito nos dados">`;
 
     // Grid vertical
     const ticks = [-2.5, -2.0, -1.5, -1.0, -0.5, 0, 0.5, 1.0, 1.5, 2.0, 2.5].filter((t) => t >= xMin && t <= xMax);
     ticks.forEach((t) => {
       const x = xPos(t);
-      svg += `<line x1="${x.toFixed(1)}" y1="${m.top}" x2="${x.toFixed(1)}" y2="${m.top + ph}" stroke="${t === 0 ? "#182026" : "#ece9e2"}" stroke-width="${t === 0 ? "1.45" : "1"}" ${t === 0 ? 'stroke-dasharray="4,3"' : ""}/>`;
-      svg += `<text x="${x.toFixed(1)}" y="${H - 22}" text-anchor="middle" font-size="10.2" font-weight="${t === 0 ? "700" : "400"}" fill="${t === 0 ? "#182026" : "#616d78"}">${t > 0 ? "+" : ""}${fmt(t, 1)}</text>`;
+      svg += `<line x1="${x.toFixed(1)}" y1="${m.top}" x2="${x.toFixed(1)}" y2="${m.top + ph}" stroke="${t === 0 ? "#182026" : "#ece9e2"}" stroke-width="${t === 0 ? "1.6" : "1"}" ${t === 0 ? 'stroke-dasharray="4,3"' : ""}/>`;
+      svg += `<text x="${x.toFixed(1)}" y="${H - 23}" text-anchor="middle" font-size="10.8" font-weight="${t === 0 ? "700" : "400"}" fill="${t === 0 ? "#182026" : "#616d78"}">${t > 0 ? "+" : ""}${fmt(t, 1)}</text>`;
     });
 
-    svg += `<text x="${xZero.toFixed(1)}" y="${m.top - 9}" text-anchor="middle" font-size="9.8" font-weight="700" fill="#182026">ZERO (sem efeito)</text>`;
-    svg += `<text x="${(m.left + pw / 2).toFixed(1)}" y="${H - 5}" text-anchor="middle" font-size="10.2" font-weight="700" fill="#3a4650">Efeito estimado (p.p. ou % com IC 95%) · Dívida escalada em +10 p.p. PIB; Primário e US10Y em +1 p.p.</text>`;
+    svg += `<text x="${xZero.toFixed(1)}" y="${m.top - 10}" text-anchor="middle" font-size="10.6" font-weight="800" fill="#182026">ZERO (sem efeito)</text>`;
+    const xAxisCaption = citizen
+      ? "Efeito medido nos dados reais (esquerda = cai · zero = não muda · direita = sobe)"
+      : "Efeito estimado (p.p. ou % com IC 95%) · Dívida escalada em +10 p.p. PIB; Primário e US10Y em +1 p.p.";
+    svg += `<text x="${(m.left + pw / 2).toFixed(1)}" y="${H - 5}" text-anchor="middle" font-size="10.8" font-weight="700" fill="#3a4650">${xAxisCaption}</text>`;
 
     rows.forEach((r, i) => {
       const cy = m.top + i * rowH + rowH / 2;
@@ -5037,19 +5106,28 @@
       const xHi = xPos(clamp(r.ci_hi, xMin, xMax));
       const xPt = xPos(r.beta_plot);
       const isPct = r.unidade.includes("% REER");
-      const valStr = `${fmtSigned(r.beta_plot, 2, isPct ? "%" : "")} ${r.sig}`;
+      const rowLabel = citizen ? citizenLabels[i] || r.label : r.label;
+      let valStr;
+      if (citizen) {
+        if (!isSig) valStr = "Sem efeito";
+        else if (isPct) valStr = `${fmtSigned(r.beta_plot, 1, "%")} (moeda)`;
+        else if (r.grupo === "externo") valStr = `${fmtSigned(r.beta_plot, 2, " p.p.")} (forte)`;
+        else valStr = `${fmtSigned(r.beta_plot, 2, " p.p.")} (real)`;
+      } else {
+        valStr = `${fmtSigned(r.beta_plot, 2, isPct ? "%" : "")} ${r.sig}`;
+      }
 
       svg += `<g class="e11-fp-row" data-idx="${i}" style="cursor:pointer">`;
-      svg += `<rect class="e11-fp-bg" x="6" y="${(m.top + i * rowH + 1).toFixed(1)}" width="${W - 12}" height="${rowH - 2}" rx="4" fill="${bgFill}"/>`;
-      svg += `<text x="${m.left - 12}" y="${(cy + 3.8).toFixed(1)}" text-anchor="end" font-size="10.8" font-weight="${isSig ? "700" : "500"}" fill="${isSig ? "#182026" : "#5a6670"}">${r.label}</text>`;
+      svg += `<rect class="e11-fp-bg" x="6" y="${(m.top + i * rowH + 1).toFixed(1)}" width="${W - 12}" height="${rowH - 2}" rx="5" fill="${bgFill}"/>`;
+      svg += `<text x="${m.left - 12}" y="${(cy + 4).toFixed(1)}" text-anchor="end" font-size="11.5" font-weight="${isSig ? "700" : "500"}" fill="${isSig ? "#182026" : "#5a6670"}">${rowLabel}</text>`;
       // IC 95%
-      svg += `<line x1="${xLo.toFixed(1)}" y1="${cy.toFixed(1)}" x2="${xHi.toFixed(1)}" y2="${cy.toFixed(1)}" stroke="${col}" stroke-width="${isSig ? "2.6" : "1.8"}" stroke-opacity="${isSig ? "0.85" : "0.6"}" stroke-linecap="round"/>`;
-      svg += `<line x1="${xLo.toFixed(1)}" y1="${(cy - 4).toFixed(1)}" x2="${xLo.toFixed(1)}" y2="${(cy + 4).toFixed(1)}" stroke="${col}" stroke-width="1.4" stroke-opacity="0.7"/>`;
-      svg += `<line x1="${xHi.toFixed(1)}" y1="${(cy - 4).toFixed(1)}" x2="${xHi.toFixed(1)}" y2="${(cy + 4).toFixed(1)}" stroke="${col}" stroke-width="1.4" stroke-opacity="0.7"/>`;
+      svg += `<line x1="${xLo.toFixed(1)}" y1="${cy.toFixed(1)}" x2="${xHi.toFixed(1)}" y2="${cy.toFixed(1)}" stroke="${col}" stroke-width="${isSig ? "2.8" : "2.0"}" stroke-opacity="${isSig ? "0.88" : "0.62"}" stroke-linecap="round"/>`;
+      svg += `<line x1="${xLo.toFixed(1)}" y1="${(cy - 4.5).toFixed(1)}" x2="${xLo.toFixed(1)}" y2="${(cy + 4.5).toFixed(1)}" stroke="${col}" stroke-width="1.5" stroke-opacity="0.75"/>`;
+      svg += `<line x1="${xHi.toFixed(1)}" y1="${(cy - 4.5).toFixed(1)}" x2="${xHi.toFixed(1)}" y2="${(cy + 4.5).toFixed(1)}" stroke="${col}" stroke-width="1.5" stroke-opacity="0.75"/>`;
       // Ponto
-      svg += `<circle cx="${xPt.toFixed(1)}" cy="${cy.toFixed(1)}" r="${isSig ? "5.4" : "4.2"}" fill="${col}" stroke="#ffffff" stroke-width="1.6"/>`;
+      svg += `<circle cx="${xPt.toFixed(1)}" cy="${cy.toFixed(1)}" r="${isSig ? "5.8" : "4.5"}" fill="${col}" stroke="#ffffff" stroke-width="1.8"/>`;
       // Rótulo direto à direita
-      svg += `<text x="${(W - m.right + 10).toFixed(1)}" y="${(cy + 3.8).toFixed(1)}" text-anchor="start" font-size="10.8" font-weight="${isSig ? "800" : "600"}" fill="${col}">${valStr}</text>`;
+      svg += `<text x="${(W - m.right + 12).toFixed(1)}" y="${(cy + 4).toFixed(1)}" text-anchor="start" font-size="11.5" font-weight="${isSig ? "800" : "600"}" fill="${col}">${valStr}</text>`;
       svg += `</g>`;
     });
 
@@ -5063,7 +5141,16 @@
       g.addEventListener("mousemove", (evt) => {
         if (bg) bg.setAttribute("fill", "#eef5f7");
         const isPct = r.unidade.includes("% REER");
-        const html = `
+        const isSig = r.sig !== "ns";
+        const rowLabel = citizen ? citizenLabels[idx] || r.label : r.label;
+        const html = citizen
+          ? `
+          <div class="tt-head">${rowLabel}</div>
+          <div class="tt-row"><span>Resultado nos dados</span><strong>${isSig ? fmtSigned(r.beta_plot, 2, isPct ? "%" : " p.p.") + " (efeito comprovado)" : "Sem efeito comprovado"}</strong></div>
+          <div class="tt-row"><span>Base analisada</span><strong>${r.G_paises} ${r.G_paises > 1 ? "países" : "país"} · ${r.periodo} (${r.N} observações)</strong></div>
+          <div style="margin-top:5px;font-size:.76rem;color:#d6e2ea;line-height:1.4">${r.nota}</div>
+        `
+          : `
           <div class="tt-head">${r.label}</div>
           <div class="tt-row"><span>Efeito exibido (${r.unidade})</span><strong>${fmtSigned(r.beta_plot, 2, isPct ? "%" : " p.p.")} (${r.sig})</strong></div>
           <div class="tt-row"><span>Coeficiente bruto (&beta; por +1 unidade)</span><strong>${fmtSigned(r.beta_bruto, 4)} (SE ${fmt(r.se_bruto, 4)})</strong></div>
@@ -5086,17 +5173,40 @@
     const all = (DATA.estudo11 && DATA.estudo11.simulacao_v2) || [];
     if (!box || !all.length) return;
 
+    const citizen = isCitizenMode();
     const lens = e11State.lens;
-    const order = [
-      { id: "C0", short: "C0 · Inércia", sub: "Sem reformas (Fed 4,75%)" },
-      { id: "P_ORT", short: "P_ORT · Ortodoxo", sub: "Fiscal + A7 parc. (sem A8/A9)" },
-      { id: "P_HET_MAT", short: "P_HET · Estrutural", sub: "A1+A2+A3(65%)+A8+A9" },
-      { id: "P_CONV_V2", short: "P_CONV · Convergente", sub: "Combo completo v2" },
-    ];
-    const rows = order.map((o) => {
-      const rec = all.find((r) => r.lente_v2 === lens && r.cenario_id === o.id);
-      return { ...o, rec };
-    }).filter((x) => x.rec);
+
+    // Atualiza rótulos dos botões de lente conforme o modo (Cidadão vs. Técnico)
+    const lensBar = document.getElementById("e11-lens-bar");
+    if (lensBar) {
+      const btnMap = citizen
+        ? { EMP_PURA: "Dados Reais (Padrão)", HET_PURA: "Visão Estrutural", ORT_PURA: "Visão Ortodoxa" }
+        : { EMP_PURA: "Dados Reais (EMP_PURA)", HET_PURA: "Heterodoxa (HET_PURA)", ORT_PURA: "Ortodoxa (ORT_PURA)" };
+      lensBar.querySelectorAll(".pill-btn").forEach((b) => {
+        const key = b.dataset.lens;
+        if (btnMap[key]) b.textContent = btnMap[key];
+      });
+    }
+
+    const order = citizen
+      ? [
+          { id: "C0", short: "Sem Reformas (Inércia)", sub: "Tudo igual · juro EUA 4,75%" },
+          { id: "P_ORT", short: "Caminho Ortodoxo", sub: "Ajuste fiscal + menos spread" },
+          { id: "P_HET_MAT", short: "Caminho Estrutural", sub: "Obras + crédito + corte no topo" },
+          { id: "P_CONV_V2", short: "Pacote Combinado", sub: "Convergente: fiscal + crédito + obras" },
+        ]
+      : [
+          { id: "C0", short: "C0 · Inércia", sub: "Sem reformas (Fed 4,75%)" },
+          { id: "P_ORT", short: "P_ORT · Ortodoxo", sub: "Fiscal + A7 parc. (sem A8/A9)" },
+          { id: "P_HET_MAT", short: "P_HET · Estrutural", sub: "A1+A2+A3(65%)+A8+A9" },
+          { id: "P_CONV_V2", short: "P_CONV · Convergente", sub: "Combo completo v2" },
+        ];
+    const rows = order
+      .map((o) => {
+        const rec = all.find((r) => r.lente_v2 === lens && r.cenario_id === o.id);
+        return { ...o, rec };
+      })
+      .filter((x) => x.rec);
 
     if (!rows.length) return;
 
@@ -5107,34 +5217,54 @@
     const pHet = byId.P_HET_MAT;
     const pConv = byId.P_CONV_V2;
     if (sumBox && c0 && pOrt && pHet && pConv) {
-      if (lens === "EMP_PURA") {
-        sumBox.innerHTML = `<strong>Lente Dados Reais (EMP_PURA — calibrada nas 114 regressões):</strong> <code>P_ORT</code> e <code>P_HET_MAT</code> empatam na DBGG (<strong>${fmt(pOrt.DBGG_2036_med, 1)}%</strong> vs. <strong>${fmt(pHet.DBGG_2036_med, 1)}%</strong>), mas o estrutural entrega <strong>3× mais PIB</strong> (<strong>+${fmt(pHet.PIB_2036_vs_Inercia_med_pct, 1)}%</strong> vs. +${fmt(pOrt.PIB_2036_vs_Inercia_med_pct, 1)}%) e <strong>4× mais Renda 40%</strong> (+${fmt(pHet.Renda40_2036_vs_Inercia_med_pct, 1)}%). Já <strong>P_CONV_V2</strong> é o único a estabilizar a DBGG em <strong>${fmt(pConv.DBGG_2036_med, 1)}%</strong> (DLSP ${fmt(pConv.DLSP_2036_med, 1)}%) com PIB <strong>+${fmt(pConv.PIB_2036_vs_Inercia_med_pct, 1)}%</strong> e Renda 40% <strong>+${fmt(pConv.Renda40_2036_vs_Inercia_med_pct, 1)}%</strong>.`;
-      } else if (lens === "HET_PURA") {
-        sumBox.innerHTML = `<strong>Lente Heterodoxa Material Pura (HET_PURA — com restrição externa real):</strong> o pacote estrutural <code>P_HET_MAT</code> supera o ortodoxo em dívida (DLSP <strong>${fmt(pHet.DLSP_2036_med, 1)}%</strong> vs. ${fmt(pOrt.DLSP_2036_med, 1)}%) e dispara PIB (<strong>+${fmt(pHet.PIB_2036_vs_Inercia_med_pct, 1)}%</strong>) e Renda 40% (<strong>+${fmt(pHet.Renda40_2036_vs_Inercia_med_pct, 1)}%</strong>). Mesmo aqui, o <strong>P_CONV_V2</strong> vence em solvência (DBGG <strong>${fmt(pConv.DBGG_2036_med, 1)}%</strong>, DLSP <strong>${fmt(pConv.DLSP_2036_med, 1)}%</strong>).`;
+      if (citizen) {
+        if (lens === "EMP_PURA") {
+          sumBox.innerHTML = `<strong>Leitura pelos Dados Reais (padrão):</strong> Os caminhos <strong>Ortodoxo</strong> e <strong>Estrutural</strong> terminam com dívida bruta quase empatada (<strong>${fmt(pOrt.DBGG_2036_med, 1)}%</strong> vs. <strong>${fmt(pHet.DBGG_2036_med, 1)}%</strong>), mas o Estrutural gera <strong>3× mais PIB</strong> (<strong>+${fmt(pHet.PIB_2036_vs_Inercia_med_pct, 1)}%</strong> vs. +${fmt(pOrt.PIB_2036_vs_Inercia_med_pct, 1)}%) e <strong>4× mais Renda dos 40% mais pobres</strong> (+${fmt(pHet.Renda40_2036_vs_Inercia_med_pct, 1)}%). Já o <strong>Pacote Combinado (Convergente)</strong> é o único a estabilizar a dívida em <strong>${fmt(pConv.DBGG_2036_med, 1)}%</strong> (líquida ${fmt(pConv.DLSP_2036_med, 1)}%) com PIB <strong>+${fmt(pConv.PIB_2036_vs_Inercia_med_pct, 1)}%</strong> e Renda 40% <strong>+${fmt(pConv.Renda40_2036_vs_Inercia_med_pct, 1)}%</strong>.`;
+        } else if (lens === "HET_PURA") {
+          sumBox.innerHTML = `<strong>Leitura pela Visão Estrutural (com limite externo real):</strong> o <strong>Caminho Estrutural</strong> supera o Ortodoxo na dívida líquida (<strong>${fmt(pHet.DLSP_2036_med, 1)}%</strong> vs. ${fmt(pOrt.DLSP_2036_med, 1)}%) e acelera o PIB (<strong>+${fmt(pHet.PIB_2036_vs_Inercia_med_pct, 1)}%</strong>) e a Renda dos 40% mais pobres (<strong>+${fmt(pHet.Renda40_2036_vs_Inercia_med_pct, 1)}%</strong>). Mesmo aqui, o <strong>Pacote Combinado (Convergente)</strong> vence no controle da dívida (<strong>${fmt(pConv.DBGG_2036_med, 1)}%</strong> bruta / <strong>${fmt(pConv.DLSP_2036_med, 1)}%</strong> líquida).`;
+        } else {
+          sumBox.innerHTML = `<strong>Leitura pela Visão Ortodoxa (superávit derrubando a Selic):</strong> ficar sem reformas leva a dívida bruta a <strong>${fmt(c0.DBGG_2036_med, 1)}%</strong> (Selic real de ${fmt(c0.Juro_Real_Politica_2036_med, 1)}%). O <strong>Caminho Ortodoxo</strong> baixa mais a dívida líquida (<strong>${fmt(pOrt.DLSP_2036_med, 1)}%</strong>), enquanto o <strong>Pacote Combinado (Convergente)</strong> entrega o maior crescimento (PIB <strong>+${fmt(pConv.PIB_2036_vs_Inercia_med_pct, 1)}%</strong>, Renda 40% <strong>+${fmt(pConv.Renda40_2036_vs_Inercia_med_pct, 1)}%</strong>) com dívida bruta de <strong>${fmt(pConv.DBGG_2036_med, 1)}%</strong>.`;
+        }
       } else {
-        sumBox.innerHTML = `<strong>Lente Ortodoxa Pura (ORT_PURA — com superávit derrubando Selic curta):</strong> a inércia explode a DBGG a <strong>${fmt(c0.DBGG_2036_med, 1)}%</strong> (Selic real ${fmt(c0.Juro_Real_Politica_2036_med, 1)}%). <code>P_ORT</code> leva vantagem em dívida (DLSP <strong>${fmt(pOrt.DLSP_2036_med, 1)}%</strong>), enquanto <code>P_CONV_V2</code> entrega o maior crescimento (PIB <strong>+${fmt(pConv.PIB_2036_vs_Inercia_med_pct, 1)}%</strong>, Renda 40% <strong>+${fmt(pConv.Renda40_2036_vs_Inercia_med_pct, 1)}%</strong>) com DBGG de <strong>${fmt(pConv.DBGG_2036_med, 1)}%</strong>.`;
+        if (lens === "EMP_PURA") {
+          sumBox.innerHTML = `<strong>Lente Dados Reais (EMP_PURA — calibrada nas 114 regressões):</strong> <code>P_ORT</code> e <code>P_HET_MAT</code> empatam na DBGG (<strong>${fmt(pOrt.DBGG_2036_med, 1)}%</strong> vs. <strong>${fmt(pHet.DBGG_2036_med, 1)}%</strong>), mas o estrutural entrega <strong>3× mais PIB</strong> (<strong>+${fmt(pHet.PIB_2036_vs_Inercia_med_pct, 1)}%</strong> vs. +${fmt(pOrt.PIB_2036_vs_Inercia_med_pct, 1)}%) e <strong>4× mais Renda 40%</strong> (+${fmt(pHet.Renda40_2036_vs_Inercia_med_pct, 1)}%). Já <strong>P_CONV_V2</strong> é o único a estabilizar a DBGG em <strong>${fmt(pConv.DBGG_2036_med, 1)}%</strong> (DLSP ${fmt(pConv.DLSP_2036_med, 1)}%) com PIB <strong>+${fmt(pConv.PIB_2036_vs_Inercia_med_pct, 1)}%</strong> e Renda 40% <strong>+${fmt(pConv.Renda40_2036_vs_Inercia_med_pct, 1)}%</strong>.`;
+        } else if (lens === "HET_PURA") {
+          sumBox.innerHTML = `<strong>Lente Heterodoxa Material Pura (HET_PURA — com restrição externa real):</strong> o pacote estrutural <code>P_HET_MAT</code> supera o ortodoxo em dívida (DLSP <strong>${fmt(pHet.DLSP_2036_med, 1)}%</strong> vs. ${fmt(pOrt.DLSP_2036_med, 1)}%) e dispara PIB (<strong>+${fmt(pHet.PIB_2036_vs_Inercia_med_pct, 1)}%</strong>) e Renda 40% (<strong>+${fmt(pHet.Renda40_2036_vs_Inercia_med_pct, 1)}%</strong>). Mesmo aqui, o <strong>P_CONV_V2</strong> vence em solvência (DBGG <strong>${fmt(pConv.DBGG_2036_med, 1)}%</strong>, DLSP <strong>${fmt(pConv.DLSP_2036_med, 1)}%</strong>).`;
+        } else {
+          sumBox.innerHTML = `<strong>Lente Ortodoxa Pura (ORT_PURA — com superávit derrubando Selic curta):</strong> a inércia explode a DBGG a <strong>${fmt(c0.DBGG_2036_med, 1)}%</strong> (Selic real ${fmt(c0.Juro_Real_Politica_2036_med, 1)}%). <code>P_ORT</code> leva vantagem em dívida (DLSP <strong>${fmt(pOrt.DLSP_2036_med, 1)}%</strong>), enquanto <code>P_CONV_V2</code> entrega o maior crescimento (PIB <strong>+${fmt(pConv.PIB_2036_vs_Inercia_med_pct, 1)}%</strong>, Renda 40% <strong>+${fmt(pConv.Renda40_2036_vs_Inercia_med_pct, 1)}%</strong>) com DBGG de <strong>${fmt(pConv.DBGG_2036_med, 1)}%</strong>.`;
+        }
       }
     }
 
-    renderLegend("legend-e11-pacotes", [
-      { label: "DBGG 2036 (% PIB)", color: COLORS.teal },
-      { label: "DLSP 2036 (% PIB)", color: COLORS.indigo },
-      { label: "PIB 2036 vs. Inércia (%)", color: COLORS.emerald },
-      { label: "Renda 40% Mais Pobres (%)", color: COLORS.amber },
-    ]);
+    renderLegend(
+      "legend-e11-pacotes",
+      citizen
+        ? [
+            { label: "Dívida Bruta 2036 (% PIB)", color: COLORS.teal },
+            { label: "Dívida Líquida 2036 (% PIB)", color: COLORS.indigo },
+            { label: "PIB em 10 anos vs. Inércia (%)", color: COLORS.emerald },
+            { label: "Renda 40% Mais Pobres (%)", color: COLORS.amber },
+          ]
+        : [
+            { label: "DBGG 2036 (% PIB)", color: COLORS.teal },
+            { label: "DLSP 2036 (% PIB)", color: COLORS.indigo },
+            { label: "PIB 2036 vs. Inércia (%)", color: COLORS.emerald },
+            { label: "Renda 40% Mais Pobres (%)", color: COLORS.amber },
+          ]
+    );
 
-    // SVG Duplo Painel Coordenado (Esquerda: DBGG/DLSP | Direita: PIB/Renda40)
-    const W = 860;
-    const rowH = 68;
-    const topM = 34;
-    const botM = 32;
+    // SVG Duplo Painel Coordenado (Esquerda: Dívida | Direita: PIB/Renda40)
+    const W = 880;
+    const rowH = 72;
+    const topM = 52;
+    const botM = 34;
     const H = topM + rows.length * rowH + botM;
 
-    const lblX = 148;
-    const leftX0 = 160;
-    const leftW = 300;
-    const rightX0 = 526;
-    const rightW = 282;
+    const lblX = 192;
+    const leftX0 = 206;
+    const leftW = 278;
+    const rightX0 = 548;
+    const rightW = 266;
 
     const maxDebt = Math.max(150, ...rows.map((x) => x.rec.DBGG_2036_med)) * 1.1;
     const maxReal = Math.max(24, ...rows.map((x) => Math.max(x.rec.PIB_2036_vs_Inercia_med_pct, x.rec.Renda40_2036_vs_Inercia_med_pct))) * 1.18;
@@ -5145,63 +5275,68 @@
     let svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Placar comparativo 2036 de dívida, PIB e renda dos 40% mais pobres">`;
 
     // Títulos dos 2 painéis
-    svg += `<text x="${leftX0}" y="18" font-size="11.2" font-weight="800" fill="#182026">Dívida em 2036 (% do PIB · menor é melhor)</text>`;
-    svg += `<text x="${rightX0}" y="18" font-size="11.2" font-weight="800" fill="#182026">Lado Real vs. Inércia (10 anos · maior é melhor)</text>`;
+    svg += `<text x="${leftX0}" y="18" font-size="11.6" font-weight="800" fill="#182026">Dívida em 2036 (% do PIB · menor é melhor)</text>`;
+    svg += `<text x="${rightX0}" y="18" font-size="11.6" font-weight="800" fill="#182026">Bolso &amp; Economia em 10 anos (maior é melhor)</text>`;
 
-    // Grid Painel Esquerdo + linha de referência DBGG 2026 (83,7%)
+    // Grid Painel Esquerdo + linha de referência Dívida Hoje (2026: 83,7%)
     [0, 50, 100, 150].filter((t) => t <= maxDebt).forEach((t) => {
       const x = xDebt(t);
       svg += `<line x1="${x.toFixed(1)}" y1="${topM}" x2="${x.toFixed(1)}" y2="${H - botM}" stroke="#ece9e2" stroke-width="1"/>`;
-      svg += `<text x="${x.toFixed(1)}" y="${H - 12}" text-anchor="middle" font-size="9.8" fill="#616d78">${t}%</text>`;
+      svg += `<text x="${x.toFixed(1)}" y="${H - 12}" text-anchor="middle" font-size="10.4" fill="#616d78">${t}%</text>`;
     });
-    const xRef26 = xDebt(83.7);
-    svg += `<line x1="${xRef26.toFixed(1)}" y1="${topM}" x2="${xRef26.toFixed(1)}" y2="${H - botM}" stroke="${COLORS.coral}" stroke-width="1.3" stroke-dasharray="4,3" opacity="0.8"/>`;
-    svg += `<text x="${(xRef26 + 3).toFixed(1)}" y="${topM + 10}" font-size="9.2" font-weight="700" fill="${COLORS.coral}">2026: 83,7%</text>`;
 
     // Grid Painel Direito
     [0, 5, 10, 15, 20, 25].filter((t) => t <= maxReal).forEach((t) => {
       const x = xReal(t);
       svg += `<line x1="${x.toFixed(1)}" y1="${topM}" x2="${x.toFixed(1)}" y2="${H - botM}" stroke="#ece9e2" stroke-width="1"/>`;
-      svg += `<text x="${x.toFixed(1)}" y="${H - 12}" text-anchor="middle" font-size="9.8" fill="#616d78">+${t}%</text>`;
+      svg += `<text x="${x.toFixed(1)}" y="${H - 12}" text-anchor="middle" font-size="10.4" fill="#616d78">+${t}%</text>`;
     });
+
+    // Rótulo da linha de referência 2026 (posicionado ACIMA da primeira linha, sem sobreposição!)
+    const xRef26 = xDebt(83.7);
+    svg += `<rect x="${(xRef26 - 52).toFixed(1)}" y="${topM - 22}" width="104" height="17" rx="8" fill="#fdf2f2" stroke="#eab3b2" stroke-width="1"/>`;
+    svg += `<text x="${xRef26.toFixed(1)}" y="${topM - 10}" text-anchor="middle" font-size="9.6" font-weight="800" fill="${COLORS.coral}">Hoje (2026): 83,7%</text>`;
 
     rows.forEach((item, i) => {
       const r = item.rec;
       const y0 = topM + i * rowH;
       const isWinner = item.id === "P_CONV_V2";
       const bg = isWinner ? "#f0faf5" : i % 2 === 0 ? "#faf9f6" : "#ffffff";
-      const barH = 17;
+      const barH = 18;
       const yTopBar = y0 + 14;
-      const yBotBar = y0 + 36;
+      const yBotBar = y0 + 38;
 
       svg += `<g class="e11-pkg-row" data-idx="${i}" style="cursor:pointer">`;
-      svg += `<rect class="e11-pkg-bg" x="4" y="${y0 + 3}" width="${W - 8}" height="${rowH - 6}" rx="6" fill="${bg}" ${isWinner ? 'stroke="#b4e0cb" stroke-width="1"' : ""}/>`;
+      svg += `<rect class="e11-pkg-bg" x="4" y="${y0 + 3}" width="${W - 8}" height="${rowH - 6}" rx="7" fill="${bg}" ${isWinner ? 'stroke="#9fd8bd" stroke-width="1.2"' : ""}/>`;
 
       // Rótulo do pacote à esquerda
-      svg += `<text x="${lblX}" y="${y0 + 28}" text-anchor="end" font-size="11.4" font-weight="800" fill="${isWinner ? "#126144" : "#182026"}">${item.short}</text>`;
-      svg += `<text x="${lblX}" y="${y0 + 44}" text-anchor="end" font-size="9.3" fill="#616d78">${item.sub}</text>`;
+      svg += `<text x="${lblX}" y="${y0 + 29}" text-anchor="end" font-size="12" font-weight="800" fill="${isWinner ? "#126144" : "#182026"}">${item.short}</text>`;
+      svg += `<text x="${lblX}" y="${y0 + 46}" text-anchor="end" font-size="9.8" fill="#55626d">${item.sub}</text>`;
 
       // Barras Dívida: DBGG & DLSP
       const wDbgg = Math.max(2, xDebt(r.DBGG_2036_med) - leftX0);
       const wDlsp = Math.max(2, xDebt(r.DLSP_2036_med) - leftX0);
       const dbggCol = item.id === "C0" ? COLORS.coral : COLORS.teal;
-      svg += `<rect x="${leftX0}" y="${yTopBar}" width="${wDbgg.toFixed(1)}" height="${barH}" rx="3" fill="${dbggCol}" opacity="0.92"/>`;
-      svg += `<text x="${(leftX0 + wDbgg + 5).toFixed(1)}" y="${yTopBar + 12.2}" font-size="10.2" font-weight="800" fill="${dbggCol}">${fmt(r.DBGG_2036_med, 1)}%</text>`;
+      svg += `<rect x="${leftX0}" y="${yTopBar}" width="${wDbgg.toFixed(1)}" height="${barH}" rx="3.5" fill="${dbggCol}" opacity="0.92"/>`;
+      svg += `<text x="${(leftX0 + wDbgg + 6).toFixed(1)}" y="${yTopBar + 13}" font-size="10.8" font-weight="800" fill="${dbggCol}">${fmt(r.DBGG_2036_med, 1)}%</text>`;
 
-      svg += `<rect x="${leftX0}" y="${yBotBar}" width="${wDlsp.toFixed(1)}" height="${barH}" rx="3" fill="${COLORS.indigo}" opacity="0.88"/>`;
-      svg += `<text x="${(leftX0 + wDlsp + 5).toFixed(1)}" y="${yBotBar + 12.2}" font-size="10.2" font-weight="700" fill="${COLORS.indigo}">${fmt(r.DLSP_2036_med, 1)}%</text>`;
+      svg += `<rect x="${leftX0}" y="${yBotBar}" width="${wDlsp.toFixed(1)}" height="${barH}" rx="3.5" fill="${COLORS.indigo}" opacity="0.88"/>`;
+      svg += `<text x="${(leftX0 + wDlsp + 6).toFixed(1)}" y="${yBotBar + 13}" font-size="10.6" font-weight="700" fill="${COLORS.indigo}">${fmt(r.DLSP_2036_med, 1)}%</text>`;
 
       // Barras Lado Real: PIB & Renda 40%
       const wPib = Math.max(2, xReal(r.PIB_2036_vs_Inercia_med_pct) - rightX0);
       const wR40 = Math.max(2, xReal(r.Renda40_2036_vs_Inercia_med_pct) - rightX0);
-      svg += `<rect x="${rightX0}" y="${yTopBar}" width="${wPib.toFixed(1)}" height="${barH}" rx="3" fill="${COLORS.emerald}" opacity="0.92"/>`;
-      svg += `<text x="${(rightX0 + wPib + 5).toFixed(1)}" y="${yTopBar + 12.2}" font-size="10.2" font-weight="800" fill="${COLORS.emerald}">${item.id === "C0" ? "Base (0%)" : fmtSigned(r.PIB_2036_vs_Inercia_med_pct, 1, "%")}</text>`;
+      svg += `<rect x="${rightX0}" y="${yTopBar}" width="${wPib.toFixed(1)}" height="${barH}" rx="3.5" fill="${COLORS.emerald}" opacity="0.92"/>`;
+      svg += `<text x="${(rightX0 + wPib + 6).toFixed(1)}" y="${yTopBar + 13}" font-size="10.8" font-weight="800" fill="${COLORS.emerald}">${item.id === "C0" ? "Base (0%)" : fmtSigned(r.PIB_2036_vs_Inercia_med_pct, 1, "%")}</text>`;
 
-      svg += `<rect x="${rightX0}" y="${yBotBar}" width="${wR40.toFixed(1)}" height="${barH}" rx="3" fill="${COLORS.amber}" opacity="0.92"/>`;
-      svg += `<text x="${(rightX0 + wR40 + 5).toFixed(1)}" y="${yBotBar + 12.2}" font-size="10.2" font-weight="800" fill="#a86209">${item.id === "C0" ? "Base (0%)" : fmtSigned(r.Renda40_2036_vs_Inercia_med_pct, 1, "%")}</text>`;
+      svg += `<rect x="${rightX0}" y="${yBotBar}" width="${wR40.toFixed(1)}" height="${barH}" rx="3.5" fill="${COLORS.amber}" opacity="0.92"/>`;
+      svg += `<text x="${(rightX0 + wR40 + 6).toFixed(1)}" y="${yBotBar + 13}" font-size="10.8" font-weight="800" fill="#a86209">${item.id === "C0" ? "Base (0%)" : fmtSigned(r.Renda40_2036_vs_Inercia_med_pct, 1, "%")}</text>`;
 
       svg += `</g>`;
     });
+
+    // Linha vertical pontilhada de referência 2026 desenhada por cima com sutileza (sem cortar rótulo!)
+    svg += `<line x1="${xRef26.toFixed(1)}" y1="${topM - 4}" x2="${xRef26.toFixed(1)}" y2="${H - botM}" stroke="${COLORS.coral}" stroke-width="1.4" stroke-dasharray="4,3" opacity="0.65" pointer-events="none"/>`;
 
     svg += "</svg>";
     box.innerHTML = svg;
@@ -5214,7 +5349,23 @@
       const defBg = item.id === "P_CONV_V2" ? "#f0faf5" : idx % 2 === 0 ? "#faf9f6" : "#ffffff";
       g.addEventListener("mousemove", (evt) => {
         if (bg) bg.setAttribute("fill", "#e8f3f6");
-        const html = `
+        const lensLabel = citizen
+          ? lens === "EMP_PURA"
+            ? "Dados Reais"
+            : lens === "HET_PURA"
+              ? "Visão Estrutural"
+              : "Visão Ortodoxa"
+          : lens;
+        const html = citizen
+          ? `
+          <div class="tt-head">${item.short} · ${lensLabel}</div>
+          <div class="tt-row"><span>Dívida Bruta em 2036</span><strong>${fmt(r.DBGG_2036_med, 1)}% do PIB</strong></div>
+          <div class="tt-row"><span>Dívida Líquida em 2036</span><strong>${fmt(r.DLSP_2036_med, 1)}% do PIB</strong></div>
+          <div class="tt-row"><span>PIB em 10 anos · Renda 40%</span><strong>${fmtSigned(r.PIB_2036_vs_Inercia_med_pct, 1, "%")} · ${fmtSigned(r.Renda40_2036_vs_Inercia_med_pct, 1, "%")}</strong></div>
+          <div class="tt-row"><span>Selic Real · Inflação (IPCA)</span><strong>${fmt(r.Juro_Real_Politica_2036_med, 2)}% · ${fmt(r.IPCA_2036_med, 2)}%</strong></div>
+          <div class="tt-row"><span>Conta de Juros · Resultado Primário</span><strong>${fmt(r.Conta_Juros_2036_med, 2)}% · ${fmtSigned(r.Primario_2036_med, 2, "%")}</strong></div>
+        `
+          : `
           <div class="tt-head">${item.short} (${lens})</div>
           <div class="tt-row"><span>DBGG 2036 [P10–P90]</span><strong>${fmt(r.DBGG_2036_med, 1)}% [${fmt(r.DBGG_2036_P10, 1)}–${fmt(r.DBGG_2036_P90, 1)}%]</strong></div>
           <div class="tt-row"><span>DLSP 2036 [P10–P90]</span><strong>${fmt(r.DLSP_2036_med, 1)}% [${fmt(r.DLSP_2036_P10, 1)}–${fmt(r.DLSP_2036_P90, 1)}%]</strong></div>
@@ -5366,6 +5517,9 @@
       renderE06SmComparator();
       renderE07BcComparator();
       renderE07BcTraj();
+      renderE11Hipoteses();
+      renderE11ForestPlot();
+      renderE11PacotesChart();
     }
 
     document.querySelectorAll("#mode-toggle .mode-btn").forEach((btn) => {

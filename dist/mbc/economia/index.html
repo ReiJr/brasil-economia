@@ -92,7 +92,7 @@
       <a class="tab-btn" href="brasil-em-numeros/index.html" data-tab="tab-brasil">Brasil em Números</a>
       <a class="tab-btn" href="simulador/index.html" data-tab="tab-simulador">Projeções 2027–2036</a>
       <a class="tab-btn" href="fiscal-vs-juros/index.html" data-tab="tab-juros">Fiscal vs. Juros</a>
-      <a class="tab-btn" href="saidas-divida/index.html" data-tab="tab-divida">Saídas da Dívida <span class="tab-pill-new">Novo</span></a>
+      <a class="tab-btn" href="saidas-divida/index.html" data-tab="tab-divida">Saídas da Dívida</a>
       <a class="tab-btn" href="produtividade/index.html" data-tab="tab-estudo06">Produtividade &amp; SM</a>
       <a class="tab-btn" href="banco-central/index.html" data-tab="tab-bc">Banco Central</a>
       <a class="tab-btn" href="brasil-vs-mundo/index.html" data-tab="tab-mundo">Brasil vs. Mundo</a>
@@ -116,7 +116,7 @@
           </p>
         </div>
         <div class="eco-intro-actions">
-          <button type="button" class="btn btn-primary" data-jump-tab="tab-divida">Abrir Saídas da Dívida (Novo) →</button>
+          <button type="button" class="btn btn-primary" data-jump-tab="tab-divida">Abrir Saídas da Dívida →</button>
           <button type="button" class="btn" data-jump-tab="tab-simulador">Projeções 2027–2036</button>
         </div>
       </div>
@@ -250,9 +250,9 @@
           <span class="eco-topic-cta">Abrir Projeções 2027–2036 →</span>
         </button>
 
-        <button type="button" class="eco-topic-card is-new" data-jump-tab="tab-divida">
+        <button type="button" class="eco-topic-card" data-jump-tab="tab-divida">
           <div class="eco-topic-top">
-            <span class="eco-topic-tag">Estudo 11 · Novo · Vídeo 2m25s</span>
+            <span class="eco-topic-tag">Estudo 11 · Vídeo 2m25s</span>
             <span class="eco-topic-kpi">9 hipóteses · 2036</span>
           </div>
           <h4>Saídas da Dívida (Estudo 11)</h4>
@@ -1336,17 +1336,54 @@
             <div class="chart-card">
               <div class="chart-head">
                 <div>
-                  <span class="e11-step-pill">Passo 3 · Evidência Econométrica Direta (Bloco E1)</span>
-                  <h3 id="e11-e1-title" class="chart-title" style="font-size:1.08rem;margin-top:.3rem">Onde o "Risco Fiscal" Aparece vs. NÃO Aparece nos Dados Reais (114 regressões)</h3>
-                  <p class="chart-sub">Efeito estimado com intervalo de confiança de 95% (choques de +10 p.p. de dívida ou +1 p.p. de primário / US10Y). Passe o mouse sobre qualquer ponto para ver <code>&beta;</code>, <code>p-valor</code> e amostra.</p>
+                  <span class="e11-step-pill"><span class="citizen-only">Passo 3 · Onde a Dívida Pesa nos Dados Reais</span><span class="deep-only">Passo 3 · Evidência Econométrica Direta (Bloco E1)</span></span>
+                  <h3 id="e11-e1-title" class="chart-title" style="font-size:1.12rem;margin-top:.32rem">
+                    <span class="citizen-only">Onde a Dívida Pública Cobra Preço Real (e Onde NÃO Mexe)</span>
+                    <span class="deep-only">Onde o "Risco Fiscal" Aparece vs. NÃO Aparece nos Dados Reais (114 regressões)</span>
+                  </h3>
+                  <p class="chart-sub citizen-only">Cada ponto mostra o efeito real medido em 20 anos de dados do Brasil e de 16 países. Passe o mouse (ou toque no celular) em qualquer linha para ver o detalhe.</p>
+                  <p class="chart-sub deep-only">Efeito estimado com intervalo de confiança de 95% (choques de +10 p.p. de dívida ou +1 p.p. de primário / US10Y). Passe o mouse sobre qualquer ponto para ver <code>&beta;</code>, <code>p-valor</code> e amostra.</p>
                 </div>
               </div>
-              <div class="chart-takeaway">
-                <strong>Em uma frase:</strong> O fiscal <strong>não</strong> mexe na taxa curta (Selic em cinza, <code>ns</code>), onde manda o juro americano (<code>+2,11***</code>); mas <strong>cobra preço real</strong> no título longo de 10 anos (<code>+0,23***</code>), no EMBI+ e no câmbio de países emergentes (<code>-2,00%***</code>).
+
+              <div class="e11-fp-guide citizen-only" aria-label="Guia rápido de leitura do gráfico">
+                <div class="e11-fp-guide-head">
+                  <strong>Como ler este gráfico em 15 segundos</strong>
+                  <span>Cada linha mede quanto um indicador muda quando a dívida (ou o juro dos EUA) sobe</span>
+                </div>
+                <div class="e11-fp-guide-grid">
+                  <div class="e11-fp-guide-item is-gray">
+                    <span class="e11-fp-guide-dot" aria-hidden="true"></span>
+                    <div>
+                      <strong>Cinza (cruza a linha do ZERO)</strong>
+                      <p>Não há efeito comprovado nos dados: fazer superávit sozinho não derruba a taxa Selic curta automaticamente.</p>
+                    </div>
+                  </div>
+                  <div class="e11-fp-guide-item is-blue">
+                    <span class="e11-fp-guide-dot" aria-hidden="true"></span>
+                    <div>
+                      <strong>Azul (Fator Externo · EUA)</strong>
+                      <p>Quando o juro dos EUA sobe +1 ponto, o juro curto no Brasil sobe <strong>+2,11 pontos</strong> — é o que mais puxa a Selic.</p>
+                    </div>
+                  </div>
+                  <div class="e11-fp-guide-item is-red">
+                    <span class="e11-fp-guide-dot" aria-hidden="true"></span>
+                    <div>
+                      <strong>Vermelho (Onde a Dívida Cobra Caro)</strong>
+                      <p>Mais dívida encarece o empréstimo longo de 10 anos (<strong>+0,23 p.p.</strong>), eleva o risco-país e enfraquece a moeda em emergentes (<strong>-2,0%</strong>).</p>
+                    </div>
+                  </div>
+                </div>
               </div>
-              <div class="chart-legend" id="legend-e11-risco-fiscal"></div>
+
+              <div class="chart-takeaway">
+                <span class="citizen-only"><strong>Em uma frase:</strong> O fiscal <strong>não</strong> move a taxa curta (Selic, linhas cinzas), onde manda o juro americano (<strong>+2,11 p.p.</strong>); mas a dívida alta <strong>cobra preço real</strong> no juro longo de 10 anos (<strong>+0,23 p.p.</strong>), no risco-país e na força da moeda em emergentes (<strong>-2,0%</strong>).</span>
+                <span class="deep-only"><strong>Em uma frase:</strong> O fiscal <strong>não</strong> mexe na taxa curta (Selic em cinza, <code>ns</code>), onde manda o juro americano (<code>+2,11***</code>); mas <strong>cobra preço real</strong> no título longo de 10 anos (<code>+0,23***</code>), no EMBI+ e no câmbio de países emergentes (<code>-2,00%***</code>).</span>
+              </div>
+              <div class="chart-legend e11-legend-rich" id="legend-e11-risco-fiscal"></div>
               <div class="chart-box" id="chart-e11-risco-fiscal"></div>
-              <div class="chart-source">Fonte: Estudo 11 v2 Bloco E1 (<code>v2_blocoE1_econometria_risco_fiscal_real.csv</code> · Brasil mensal OLS-HAC 12m, 2003–2026 + Painel Internacional 16 países TWFE com erros clusterizados por país). Nota: no WDI, queda do REER = depreciação real da moeda.</div>
+              <div class="chart-source citizen-only">Fonte: Dados oficiais do Brasil (2003–2026) e painel de 16 países (BCB, Tesouro, FMI, BIS e Banco Mundial). Ative o <strong>Modo Técnico</strong> no topo para ver os coeficientes &beta;, p-valores e arquivos CSV.</div>
+              <div class="chart-source deep-only">Fonte: Estudo 11 v2 Bloco E1 (<code>v2_blocoE1_econometria_risco_fiscal_real.csv</code> · Brasil mensal OLS-HAC 12m, 2003–2026 + Painel Internacional 16 países TWFE com erros clusterizados por país). Nota: no WDI, queda do REER = depreciação real da moeda.</div>
             </div>
           </section>
 
@@ -1355,23 +1392,36 @@
             <div class="chart-card">
               <div class="chart-head">
                 <div>
-                  <span class="e11-step-pill">Passo 4 · Simulação Descontaminada 2027–2036 (10.000 MC · Fed Alto 4,75%)</span>
-                  <h3 id="e11-e3-title" class="chart-title" style="font-size:1.08rem;margin-top:.3rem">Placar 2036: Inércia × Ortodoxo × Heterodoxo Estrutural × Convergente</h3>
-                  <p class="chart-sub">Alterne a lente teórica abaixo e compare <strong>Dívida (DBGG e DLSP 2036)</strong> junto com <strong>Lado Real (PIB e Renda dos 40% Mais Pobres)</strong>.</p>
+                  <span class="e11-step-pill"><span class="citizen-only">Passo 4 · Comparativo de 4 Caminhos até 2036</span><span class="deep-only">Passo 4 · Simulação Descontaminada 2027–2036 (10.000 MC · Fed Alto 4,75%)</span></span>
+                  <h3 id="e11-e3-title" class="chart-title" style="font-size:1.12rem;margin-top:.32rem">
+                    <span class="citizen-only">Placar 2036: O que acontece com a Dívida, o PIB e a Renda em cada caminho?</span>
+                    <span class="deep-only">Placar 2036: Inércia × Ortodoxo × Heterodoxo Estrutural × Convergente</span>
+                  </h3>
+                  <p class="chart-sub citizen-only">Compare os <strong>4 caminhos</strong> olhando ao mesmo tempo para a <strong>Dívida Pública</strong> (esquerda · menor é melhor) e para o <strong>bolso das famílias — PIB e Renda dos 40% mais pobres</strong> (direita · maior é melhor).</p>
+                  <p class="chart-sub deep-only">Alterne a lente teórica abaixo e compare <strong>Dívida (DBGG e DLSP 2036)</strong> junto com <strong>Lado Real (PIB e Renda dos 40% Mais Pobres)</strong>.</p>
                 </div>
-                <div class="e11-lens-bar" id="e11-lens-bar" role="group" aria-label="Escolher lente teórica da simulação v2">
+                <div class="e11-lens-bar" id="e11-lens-bar" role="group" aria-label="Escolher lente de análise da simulação">
                   <button type="button" class="pill-btn active" data-lens="EMP_PURA">Dados Reais (Padrão)</button>
-                  <button type="button" class="pill-btn" data-lens="HET_PURA">Heterodoxa Pura</button>
-                  <button type="button" class="pill-btn" data-lens="ORT_PURA">Ortodoxa Pura</button>
+                  <button type="button" class="pill-btn" data-lens="HET_PURA">Visão Estrutural</button>
+                  <button type="button" class="pill-btn" data-lens="ORT_PURA">Visão Ortodoxa</button>
                 </div>
               </div>
 
+              <div class="e11-conv-explainer citizen-only" role="note" aria-label="Explicação do Pacote Combinado (Convergente)">
+                <div class="e11-conv-badge">Entenda o destaque em verde</div>
+                <h4>O que é o Pacote Combinado (Convergente)?</h4>
+                <p>
+                  Em vez de escolher só um lado do debate — apenas cortar gastos (<strong>Caminho Ortodoxo</strong>) ou apenas investir e dar crédito (<strong>Caminho Estrutural</strong>) —, o <strong>Pacote Combinado (Convergente)</strong> junta as peças que funcionaram nos dados reais das duas escolas: <strong>corte de benefícios tributários no topo + menos juros bancários (spread) + crédito produtivo e obras estratégicas</strong>. Nos dados, é o único caminho que mantém a dívida estável perto de hoje (<strong>84,7%</strong>) enquanto faz a economia (<strong>+15,3%</strong>) e a renda dos 40% mais pobres (<strong>+18,1%</strong>) crescerem forte.
+                </p>
+              </div>
+
               <div class="chart-takeaway" id="e11-lens-summary"></div>
-              <div class="chart-legend" id="legend-e11-pacotes"></div>
+              <div class="chart-legend e11-legend-rich" id="legend-e11-pacotes"></div>
               <div class="chart-box" id="chart-e11-pacotes"></div>
 
               <div class="e11-pacotes-cta">
-                <span class="chart-source" style="margin:0">Fonte: Estudo 11 v2 Bloco E3 (<code>v2_blocoE3_simulacao_sem_vies_v1_vs_v2.csv</code> · 10.000 sorteios MC por cenário sob <code>US10Y = 4,75%</code>; erro contábil máx. <code>1,14e-13</code>).</span>
+                <span class="chart-source citizen-only" style="margin:0">Fonte: 10.000 simulações por cenário sob juros altos nos EUA (4,75%), com base em séries oficiais do BCB, IBGE e Tesouro Nacional.</span>
+                <span class="chart-source deep-only" style="margin:0">Fonte: Estudo 11 v2 Bloco E3 (<code>v2_blocoE3_simulacao_sem_vies_v1_vs_v2.csv</code> · 10.000 sorteios MC por cenário sob <code>US10Y = 4,75%</code>; erro contábil máx. <code>1,14e-13</code>).</span>
                 <button type="button" class="btn btn-primary btn-sm" data-jump-tab="tab-simulador">Testar cenários no Simulador 2027–2036 →</button>
               </div>
             </div>
@@ -1433,14 +1483,14 @@
           </section>
 
           <div class="deep-cta-banner citizen-only">
-            <p>Quer abrir automaticamente a <strong>Auditoria de Viés v1 vs. v2 (47,7% vs. 52,3%)</strong>, a tabela completa do <strong>Balanço Brasil 2026</strong> e as <strong>4 Rotas Históricas</strong>?</p>
+            <p>Quer abrir a <strong>Auditoria Metodológica Completa</strong>, a tabela do <strong>Balanço Brasil 2026</strong>, as <strong>4 Rotas Históricas</strong> e os arquivos CSV?</p>
             <button type="button" class="btn btn-primary btn-sm btn-open-tech">Ativar Modo Técnico →</button>
           </div>
 
           <!-- BLOCO 6: CAMADA APROFUNDADA / MODO TÉCNICO (ABERTO AUTOMATICAMENTE NO MODO TÉCNICO) -->
           <details class="sim-disclosure e11-tech-audit" id="e11-tech-audit">
             <summary>
-              <span>Auditoria Técnica Completa: Viés v1 vs. v2 (A3), Balanço Brasil 2026 &amp; 4 Rotas Históricas</span>
+              <span><span class="citizen-only">Auditoria Técnica &amp; Tabelas Completas: Balanço Brasil 2026 &amp; 4 Rotas Históricas</span><span class="deep-only">Auditoria Técnica Completa: Viés v1 vs. v2 (A3), Balanço Brasil 2026 &amp; 4 Rotas Históricas</span></span>
               <span class="sim-disclosure-hint">Expandir tabelas auditadas ▾</span>
             </summary>
             <div class="sim-disclosure-body">
