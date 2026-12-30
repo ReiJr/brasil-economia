@@ -1,11 +1,11 @@
 {
   "meta": {
-    "atualizado_em_utc": "2026-12-28T11:01:53.111Z",
+    "atualizado_em_utc": "2026-12-30T11:01:57.075Z",
     "versao_schema": "2.0.0",
     "cadencia": "Segunda, Quarta e Sexta-feira às 08h00 BRT (Azure Logic App)",
     "protocolo": "escritor/PROTOCOLO_ESCRITOR.md",
     "agente": "escritor/agentes/04_agente_produtor_multimidia.md",
-    "total_artigos": 9,
+    "total_artigos": 10,
     "trilhas": [
       {
         "id": "economia",
@@ -35,6 +35,266 @@
     "aviso_editorial": "Artigo educativo, consultivo e apartidário do Movimento Brasil Conhece (MBC). Baseado exclusivamente em séries oficiais auditadas (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara e Senado). Não constitui recomendação de investimento nem acusação contra pessoas ou partidos."
   },
   "artigos": [
+    {
+      "id": "artigo_2026-12-30_cidadania_cobrar_eleitos",
+      "data": "2026-12-30",
+      "versao_schema": "2.0.0",
+      "trilha": "cidadania",
+      "trilha_label": "Cidadania Ativa & Cobrança",
+      "titulo": "Do voto ao bairro: como rastrear emendas e cobrar seus eleitos usando a LAI",
+      "subtitulo": "Com 2.205 emendas em 729 cidades e 2.620 votos nominais auditados no MBC, aprenda passo a passo a fiscalizar com serenidade e fatos.",
+      "tempo_leitura_min": 5,
+      "status": "editorial_ia_validado",
+      "origem_redacao": "azure_ai_foundry",
+      "destaques_numericos": [
+        {
+          "valor": "2.205",
+          "rotulo": "Emendas rastreadas",
+          "contexto": "Cobrindo 729 municípios nos 27 estados",
+          "fonte": "CGU / Transferegov"
+        },
+        {
+          "valor": "2.391",
+          "rotulo": "Minutas LAI prontas",
+          "contexto": "Pedidos gratuitos prontos para revisar e protocolar",
+          "fonte": "Radar MBC"
+        },
+        {
+          "valor": "2.620",
+          "rotulo": "Votos nominais auditados",
+          "contexto": "597 parlamentares no Congresso",
+          "fonte": "Câmara / Senado"
+        },
+        {
+          "valor": "20 dias",
+          "rotulo": "Prazo legal da LAI",
+          "contexto": "Prazo oficial de resposta (Lei nº 12.527/2011)",
+          "fonte": "Fala.BR / e-SIC"
+        }
+      ],
+      "grafico_principal": {
+        "tipo": "barras_horizontais",
+        "titulo": "Estados com maior volume repassado no recorte atual de Emendas (R$ milhões)",
+        "subtitulo": "Valores auditados em repasses federais registrados nas bases oficiais CGU e Transferegov",
+        "unidade": " R$ mi",
+        "fonte": "CGU Portal da Transparência & Transferegov · Radar MBC (27 UFs)",
+        "dados": [
+          {
+            "label": "SP (120 mun.)",
+            "valor": 1688.23,
+            "destaque": true,
+            "nota": "329 emendas"
+          },
+          {
+            "label": "AM (23 mun.)",
+            "valor": 744.4,
+            "destaque": false,
+            "nota": "55 emendas"
+          },
+          {
+            "label": "AP (13 mun.)",
+            "valor": 714.55,
+            "destaque": false,
+            "nota": "60 emendas"
+          },
+          {
+            "label": "MA (25 mun.)",
+            "valor": 708.38,
+            "destaque": false,
+            "nota": "80 emendas"
+          },
+          {
+            "label": "MG (53 mun.)",
+            "valor": 705.19,
+            "destaque": false,
+            "nota": "128 emendas"
+          }
+        ]
+      },
+      "secoes": [
+        {
+          "subtitulo": "1. Cidadania não termina na urna: por que acompanhar fatos muda o jogo",
+          "paragrafos": [
+            "A democracia funciona muito melhor quando o eleitor acompanha seus representantes com calma, respeito e documento oficial na mão. Hoje o Portal MBC já cruza 597 parlamentares ativos (deputados federais e senadores), 2.620 votos nominais auditados e 2.205 emendas parlamentares espalhadas por 729 municípios — com 595 parlamentares já conectados entre Votos e Emendas.",
+            "Importante: consultar dados públicos não significa acusar ninguém. Significa verificar se o dinheiro previsto virou obra, medicamento ou serviço na ponta — e pedir esclarecimento formal quando a transparência ativa está incompleta."
+          ]
+        },
+        {
+          "subtitulo": "2. Os 3 canais oficiais gratuitos que todo cidadão tem direito de usar",
+          "paragrafos": [
+            "1) E-mail institucional do gabinete: todo deputado e senador tem canal público oficial no site da Câmara ou do Senado (com link direto no MBC). Uma mensagem educada citando o número exato de um PL/PEC ou o código de uma emenda tem muito mais peso do que comentários soltos em redes sociais.",
+            "2) Lei de Acesso à Informação (LAI — Lei nº 12.527/2011) via Fala.BR ou e-SIC municipal: quando uma prefeitura recebe uma emenda (por exemplo, Transferência Especial / \"Emenda Pix\") e não publica o contrato ou o extrato dos pagamentos no PNCP (Portal Nacional de Contratações Públicas), qualquer brasileiro pode pedir a informação de graça — e o órgão tem até 20 dias para responder.",
+            "3) Câmara de Vereadores e Conselhos Municipais (Saúde, Educação): acompanhar as audiências públicas locais ajuda a checar se o recurso federal empenhado realmente melhorou o atendimento no bairro."
+          ]
+        },
+        {
+          "subtitulo": "3. Como o Portal MBC economiza horas de pesquisa para você",
+          "paragrafos": [
+            "Em vez de abrir 6 sites governamentais diferentes, o Radar de Emendas do MBC já destaca automaticamente 3.668 lacunas de transparência (como emenda sem execução declarada ou sem fornecedor listado) e monta 2.391 minutas prontas de pedido LAI para você revisar, copiar e protocolar no Fala.BR."
+          ]
+        }
+      ],
+      "exemplo_pratico": {
+        "titulo": "Na prática: como fiscalizar uma emenda na sua cidade em 5 minutos",
+        "cenario": "Passo a passo real usando apenas o celular ou computador, sem precisar ser advogado ou contador:",
+        "passos_calculo": [
+          "Passo 1 (1 min): Abra o Radar de Emendas no MBC, filtre pelo seu Estado (UF) e pelo nome do seu Município.",
+          "Passo 2 (2 min): Clique em \"Inspecionar →\" em qualquer emenda da sua cidade para ver valor previsto, empenhado, conta bancária oficial e pagamentos declarados.",
+          "Passo 3 (2 min): Se aparecer uma lacuna (ex.: \"Sem execução declarada\"), clique na aba \"Lacunas de Empenho & LAI\", copie a minuta pronta com o código exato da emenda e protocole gratuitamente no Fala.BR ou no e-SIC da sua prefeitura."
+        ],
+        "conclusao": "Quando o cidadão faz perguntas objetivas com código oficial e prazo legal de 20 dias, a transparência deixa de ser promessa e vira prática."
+      },
+      "infografico_fluxo": {
+        "titulo": "O caminho completo da fiscalização cidadã (zero acusação, 100% fatos)",
+        "etapas": [
+          {
+            "passo": "1",
+            "pilar": "Congresso",
+            "titulo": "Conferir o voto",
+            "descricao": "Veja como deputados e senadores do seu estado votaram em plenário."
+          },
+          {
+            "passo": "2",
+            "pilar": "Emendas",
+            "titulo": "Rastrear na cidade",
+            "descricao": "Filtre seu município entre 729 cidades e clique em Inspecionar."
+          },
+          {
+            "passo": "3",
+            "pilar": "Transparência",
+            "titulo": "Checar lacunas",
+            "descricao": "Identifique se falta relatório de execução, contrato no PNCP ou nota fiscal."
+          },
+          {
+            "passo": "4",
+            "pilar": "Você (LAI)",
+            "titulo": "Protocolar pedido",
+            "descricao": "Use a minuta pronta do MBC no Fala.BR/e-SIC — resposta em até 20 dias."
+          }
+        ]
+      },
+      "debate_economico": null,
+      "dica_cidada": {
+        "titulo": "Exercite sua cidadania em 5 minutos hoje",
+        "passos": [
+          "Busque o nome da sua cidade ou do deputado em quem você votou na barra de Busca Global da Home do MBC.",
+          "Clique em \"Inspecionar →\" em uma emenda do seu estado para ver o rastro completo de repasses e lacunas.",
+          "Confira a aba \"Parlamentares (Votos × Emendas)\" no Congresso para acessar o perfil oficial e os votos nominais recentes."
+        ]
+      },
+      "acoes_no_portal": [
+        {
+          "pilar": "Emendas",
+          "titulo": "Inspecionar Emendas da sua Cidade",
+          "descricao": "Filtre entre 27 UFs e 729 municípios e veja cada repasse detalhado.",
+          "href": "../emendas/index.html",
+          "cta": "Abrir Radar de Emendas"
+        },
+        {
+          "pilar": "Emendas",
+          "titulo": "Minutas LAI Prontas (Fala.BR)",
+          "descricao": "Acesse 2.391 modelos prontos para pedir transparência gratuitamente.",
+          "href": "../emendas/index.html?tab=tab-lai",
+          "cta": "Ver Minutas LAI"
+        },
+        {
+          "pilar": "Congresso",
+          "titulo": "Parlamentares (Votos × Emendas)",
+          "descricao": "Veja os votos nominais e as emendas do representante do seu estado no mesmo lugar.",
+          "href": "../congresso/index.html?tab=tab-parlamentares",
+          "cta": "Consultar Parlamentares"
+        }
+      ],
+      "roteiro_reels": {
+        "duracao_alvo_seg": 37,
+        "voz": "pt-BR-ThalitaMultilingualNeural",
+        "cenas": [
+          {
+            "id": "gancho",
+            "visual": "capa",
+            "titulo_tela": "Para onde foi o dinheiro?",
+            "texto_tela": "Você pode rastrear as emendas da sua cidade e cobrar transparência em 5 minutos — de graça.",
+            "narracao": "Você sabe quanto chegou de emendas parlamentares na sua cidade e se esse dinheiro já foi executado?"
+          },
+          {
+            "id": "grafico",
+            "visual": "grafico",
+            "titulo_tela": "2.205 emendas nos 27 estados",
+            "texto_tela": "Radar MBC cobre 729 municípios e traz 2.391 minutas LAI prontas.",
+            "narracao": "O Radar de Emendas do Movimento Brasil Conhece já rastreia 2.205 emendas em 729 municípios de todos os vinte e sete estados."
+          },
+          {
+            "id": "exemplo",
+            "visual": "exemplo",
+            "titulo_tela": "3 passos com a Lei (LAI)",
+            "texto_tela": "1) Filtre sua cidade · 2) Clique em Inspecionar · 3) Se faltar dado, use a minuta LAI no Fala.BR.",
+            "narracao": "É simples: você filtra sua cidade, clica em Inspecionar e, se faltar prestação de contas, copia a minuta pronta da Lei de Acesso à Informação para enviar no Fala ponto B R. O órgão tem vinte dias para responder."
+          },
+          {
+            "id": "acao",
+            "visual": "fluxo",
+            "titulo_tela": "Votos + Emendas no mesmo lugar",
+            "texto_tela": "Confira também como deputados e senadores do seu estado votaram no Congresso.",
+            "narracao": "Sem acusações nem partidarismo: só dados oficiais para você acompanhar votos e emendas com serenidade."
+          },
+          {
+            "id": "cta",
+            "visual": "cta",
+            "titulo_tela": "brasilconhece.com.br",
+            "texto_tela": "Consulte sua cidade agora · Siga @brasilconhece",
+            "narracao": "Consulte a sua cidade agora em brasil conhece ponto com ponto br e compartilhe com quem mora aí."
+          }
+        ]
+      },
+      "pergunta_reflexao": "Se você pudesse protocolar hoje um único pedido de transparência sobre um serviço ou obra da sua cidade, qual tema escolheria?",
+      "resumo_whatsapp": "🗳️ *Artigo MBC — Rastreie Emendas da sua Cidade em 5 min*\n\n1️⃣ Filtre sua cidade entre 729 municípios\n2️⃣ Clique em \"Inspecionar\" para ver o rastro\n3️⃣ Se faltar transparência, use uma das 2.391 minutas LAI prontas (prazo de 20 dias)\n\nLeia completo + vídeo em brasilconhece.com.br",
+      "links_mbc": [
+        {
+          "label": "Inspecionar Emendas da sua Cidade",
+          "href": "../emendas/index.html"
+        },
+        {
+          "label": "Lacunas & Minutas LAI (Emendas)",
+          "href": "../emendas/index.html?tab=tab-lai"
+        },
+        {
+          "label": "Parlamentares (Votos × Emendas)",
+          "href": "../congresso/index.html?tab=tab-parlamentares"
+        }
+      ],
+      "nota_editorial": "Artigo educativo, consultivo e apartidário do Movimento Brasil Conhece (MBC). Baseado exclusivamente em séries oficiais auditadas (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara e Senado). Não constitui recomendação de investimento nem acusação contra pessoas ou partidos.",
+      "fontes_oficiais": [
+        {
+          "sistema": "BRASIL_ECONOMIA_AUDIT",
+          "descricao": "Séries oficiais IBGE, BCB SGS, Tesouro RTN, BIS, FMI, WDI e PWT 11.0 (1989–2026*)",
+          "url": "saidas/simulador_web/dados_simulador_audit.json",
+          "raw_sha256": "2f727b098d0d4b5ebf2a377c060a8800562f508632c79ccb153b0c3299c22b0d"
+        },
+        {
+          "sistema": "RADAR_EMENDAS_SQLITE",
+          "descricao": "Base SQLite auditada de Emendas Parlamentares (CGU, Transferegov, PNCP, TCE-SP, Receita/BrasilAPI)",
+          "url": "transparencia/dados/processed/radar_emendas.sqlite",
+          "raw_sha256": "8f70028331db0135f2468f29fe9fdb35d5df3e7f5abb04889fe29a84ffd7c9ff"
+        },
+        {
+          "sistema": "CONGRESSO_MBC_SQLITE",
+          "descricao": "Base SQLite auditada do Dia Legislativo Federal (Câmara API v2 e Senado Dados Abertos)",
+          "url": "legislativo/dados/processed/congresso.sqlite",
+          "raw_sha256": "b22f0f888d35d59897a175a3b055c4aec18383f3115f77e3fd7c1f2cdb90c1a8"
+        }
+      ],
+      "midia": {
+        "infografico_rel": "cards/artigo_2026-12-30_cidadania_cobrar_eleitos/infografico.jpg",
+        "slides_rel": [
+          "cards/artigo_2026-12-30_cidadania_cobrar_eleitos/slide_01.jpg",
+          "cards/artigo_2026-12-30_cidadania_cobrar_eleitos/slide_02.jpg",
+          "cards/artigo_2026-12-30_cidadania_cobrar_eleitos/slide_03.jpg",
+          "cards/artigo_2026-12-30_cidadania_cobrar_eleitos/slide_04.jpg"
+        ],
+        "reel_mp4_url": "https://mbcbrprodvmuizfuh.blob.core.windows.net/reels/artigo_2026-12-30_cidadania_cobrar_eleitos.mp4",
+        "reel_poster_rel": "cards/artigo_2026-12-30_cidadania_cobrar_eleitos/reel_poster.jpg"
+      }
+    },
     {
       "id": "artigo_2026-12-28_protecao_bolso_juros",
       "data": "2026-12-28",

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "gerado_em_utc": "2026-12-28T11:01:26.328Z",
+    "gerado_em_utc": "2026-12-30T11:01:32.134Z",
     "versao_schema": "1.0.0",
     "protocolo": "escritor/PROTOCOLO_ESCRITOR.md",
     "modo_geracao": "sintese_deterministica",
@@ -12,7 +12,7 @@
       "id": "boletim_fiscal_congresso_economia",
       "dossie_id": "dossie_fiscal_congresso_economia",
       "tema": "Economia, Impostos & Orçamento",
-      "publicado_em": "2026-12-28T11:01:26.328Z",
+      "publicado_em": "2026-12-30T11:01:32.134Z",
       "status": "sintese_deterministica",
       "origem_redacao": "sintese_deterministica",
       "titulo": "Pauta fiscal no Congresso, juros reais e orçamento: ligando os 3 pilares",
@@ -66,7 +66,7 @@
           "sistema": "BRASIL_ECONOMIA_AUDIT",
           "descricao": "Séries oficiais IBGE, BCB SGS, Tesouro RTN, BIS, FMI, WDI e PWT 11.0 (1989–2026*)",
           "url": "saidas/simulador_web/dados_simulador_audit.json",
-          "raw_sha256": "df34017d28c8bb887b9147d049e85eddf406e20beebbe706429946e5af4a4f9a"
+          "raw_sha256": "2f727b098d0d4b5ebf2a377c060a8800562f508632c79ccb153b0c3299c22b0d"
         },
         {
           "sistema": "RADAR_EMENDAS_SQLITE",
@@ -78,7 +78,7 @@
           "sistema": "CONGRESSO_MBC_SQLITE",
           "descricao": "Base SQLite auditada do Dia Legislativo Federal (Câmara API v2 e Senado Dados Abertos)",
           "url": "legislativo/dados/processed/congresso.sqlite",
-          "raw_sha256": "6642e07db77a0c4cce5a48a9a77b3a29f8369c698ce35f9812aa75cc96283a69"
+          "raw_sha256": "b22f0f888d35d59897a175a3b055c4aec18383f3115f77e3fd7c1f2cdb90c1a8"
         }
       ]
     },
@@ -86,7 +86,7 @@
       "id": "boletim_cruzamento_votos_emendas",
       "dossie_id": "dossie_cruzamento_votos_emendas",
       "tema": "Transparência Parlamentar & Rastreabilidade",
-      "publicado_em": "2026-12-28T11:01:26.328Z",
+      "publicado_em": "2026-12-30T11:01:32.134Z",
       "status": "sintese_deterministica",
       "origem_redacao": "sintese_deterministica",
       "titulo": "Votos nominais e emendas no mesmo cadastro: o que os dados abertos mostram",
@@ -139,7 +139,7 @@
           "sistema": "BRASIL_ECONOMIA_AUDIT",
           "descricao": "Séries oficiais IBGE, BCB SGS, Tesouro RTN, BIS, FMI, WDI e PWT 11.0 (1989–2026*)",
           "url": "saidas/simulador_web/dados_simulador_audit.json",
-          "raw_sha256": "df34017d28c8bb887b9147d049e85eddf406e20beebbe706429946e5af4a4f9a"
+          "raw_sha256": "2f727b098d0d4b5ebf2a377c060a8800562f508632c79ccb153b0c3299c22b0d"
         },
         {
           "sistema": "RADAR_EMENDAS_SQLITE",
@@ -151,7 +151,7 @@
           "sistema": "CONGRESSO_MBC_SQLITE",
           "descricao": "Base SQLite auditada do Dia Legislativo Federal (Câmara API v2 e Senado Dados Abertos)",
           "url": "legislativo/dados/processed/congresso.sqlite",
-          "raw_sha256": "6642e07db77a0c4cce5a48a9a77b3a29f8369c698ce35f9812aa75cc96283a69"
+          "raw_sha256": "b22f0f888d35d59897a175a3b055c4aec18383f3115f77e3fd7c1f2cdb90c1a8"
         }
       ]
     },
@@ -159,7 +159,7 @@
       "id": "boletim_panorama_mbc",
       "dossie_id": "dossie_panorama_mbc",
       "tema": "Panorama Geral do Brasil (3 Pilares)",
-      "publicado_em": "2026-12-28T11:01:26.328Z",
+      "publicado_em": "2026-12-30T11:01:32.134Z",
       "status": "sintese_deterministica",
       "origem_redacao": "sintese_deterministica",
       "titulo": "Panorama Brasil Conhece: o retrato auditado dos 3 pilares em 2 minutos",
@@ -212,7 +212,7 @@
           "sistema": "BRASIL_ECONOMIA_AUDIT",
           "descricao": "Séries oficiais IBGE, BCB SGS, Tesouro RTN, BIS, FMI, WDI e PWT 11.0 (1989–2026*)",
           "url": "saidas/simulador_web/dados_simulador_audit.json",
-          "raw_sha256": "df34017d28c8bb887b9147d049e85eddf406e20beebbe706429946e5af4a4f9a"
+          "raw_sha256": "2f727b098d0d4b5ebf2a377c060a8800562f508632c79ccb153b0c3299c22b0d"
         },
         {
           "sistema": "RADAR_EMENDAS_SQLITE",
@@ -224,7 +224,7 @@
           "sistema": "CONGRESSO_MBC_SQLITE",
           "descricao": "Base SQLite auditada do Dia Legislativo Federal (Câmara API v2 e Senado Dados Abertos)",
           "url": "legislativo/dados/processed/congresso.sqlite",
-          "raw_sha256": "6642e07db77a0c4cce5a48a9a77b3a29f8369c698ce35f9812aa75cc96283a69"
+          "raw_sha256": "b22f0f888d35d59897a175a3b055c4aec18383f3115f77e3fd7c1f2cdb90c1a8"
         }
       ]
     }
