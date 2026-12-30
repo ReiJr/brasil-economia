@@ -1,11 +1,31 @@
 {
   "meta": {
-    "atualizado_em_utc": "2026-12-28T11:06:30.400Z",
+    "atualizado_em_utc": "2026-12-30T11:06:01.597Z",
     "versao_schema": "1.0.0",
     "descricao": "Registro auditável e idempotente de publicações do MBC no Facebook e Instagram.",
-    "total_publicacoes": 6
+    "total_publicacoes": 7
   },
   "publicacoes": [
+    {
+      "artigo_id": "artigo_2026-12-30_cidadania_cobrar_eleitos",
+      "data_artigo": "2026-12-30",
+      "trilha": "cidadania",
+      "titulo": "Do voto ao bairro: como rastrear emendas e cobrar seus eleitos usando a LAI",
+      "url_artigo": "https://brasilconhece.com.br/artigos/artigo_2026-12-30_cidadania_cobrar_eleitos.html",
+      "slides_urls": [
+        "https://brasilconhece.com.br/artigos/cards/artigo_2026-12-30_cidadania_cobrar_eleitos/slide_01.jpg",
+        "https://brasilconhece.com.br/artigos/cards/artigo_2026-12-30_cidadania_cobrar_eleitos/slide_02.jpg",
+        "https://brasilconhece.com.br/artigos/cards/artigo_2026-12-30_cidadania_cobrar_eleitos/slide_03.jpg",
+        "https://brasilconhece.com.br/artigos/cards/artigo_2026-12-30_cidadania_cobrar_eleitos/slide_04.jpg"
+      ],
+      "reel_url": "https://mbcbrprodvmuizfuh.blob.core.windows.net/reels/artigo_2026-12-30_cidadania_cobrar_eleitos.mp4",
+      "fb_post_id": "1471680422700189_122108156709590541",
+      "ig_media_id": "18123126038011291",
+      "fb_video_id": "3144766685867253",
+      "ig_reel_id": "17912708595672457",
+      "ig_username": "brasilconhece",
+      "publicado_em_utc": "2026-12-30T11:06:01.596Z"
+    },
     {
       "artigo_id": "artigo_2026-12-28_protecao_bolso_juros",
       "data_artigo": "2026-12-28",
