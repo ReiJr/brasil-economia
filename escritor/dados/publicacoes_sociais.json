@@ -1,11 +1,31 @@
 {
   "meta": {
-    "atualizado_em_utc": "2026-12-30T11:06:01.597Z",
+    "atualizado_em_utc": "2027-01-01T11:06:26.500Z",
     "versao_schema": "1.0.0",
     "descricao": "Registro auditável e idempotente de publicações do MBC no Facebook e Instagram.",
-    "total_publicacoes": 7
+    "total_publicacoes": 8
   },
   "publicacoes": [
+    {
+      "artigo_id": "artigo_data_civica_2027-01-01",
+      "data_artigo": "2027-01-01",
+      "trilha": "data_civica",
+      "titulo": "Confraternização Universal e Ano-Novo Orçamentário: História e Números do Brasil Atual",
+      "url_artigo": "https://brasilconhece.com.br/artigos/artigo_data_civica_2027-01-01.html",
+      "slides_urls": [
+        "https://brasilconhece.com.br/artigos/cards/artigo_data_civica_2027-01-01/slide_01.jpg",
+        "https://brasilconhece.com.br/artigos/cards/artigo_data_civica_2027-01-01/slide_02.jpg",
+        "https://brasilconhece.com.br/artigos/cards/artigo_data_civica_2027-01-01/slide_03.jpg",
+        "https://brasilconhece.com.br/artigos/cards/artigo_data_civica_2027-01-01/slide_04.jpg"
+      ],
+      "reel_url": "https://mbcbrprodvmuizfuh.blob.core.windows.net/reels/artigo_data_civica_2027-01-01.mp4",
+      "fb_post_id": "1471680422700189_122108822709590541",
+      "ig_media_id": "18146083435530804",
+      "fb_video_id": "1444898310777326",
+      "ig_reel_id": "17989044504014342",
+      "ig_username": "brasilconhece",
+      "publicado_em_utc": "2027-01-01T11:06:26.500Z"
+    },
     {
       "artigo_id": "artigo_2026-12-30_cidadania_cobrar_eleitos",
       "data_artigo": "2026-12-30",
