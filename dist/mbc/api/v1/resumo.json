@@ -1,5 +1,5 @@
 {
-  "gerado_em_utc": "2026-12-29T19:02:31.847Z",
+  "gerado_em_utc": "2027-01-01T21:03:17.714Z",
   "aviso_metodologico": "Portal cívico estritamente consultivo, aberto e apartidário. Exibe apenas dados de fontes oficiais com proveniência rastreável, sem emitir acusações ou juízos partidários.",
   "economia": {
     "periodo_historico": "1989–2026*",
@@ -19,7 +19,7 @@
       "fonte_sistema": "BRASIL_ECONOMIA_AUDIT",
       "fonte_url": "saidas/simulador_web/dados_simulador_audit.json",
       "coletado_em": "2026-12-29T16:52:53Z",
-      "raw_sha256": "12bdd9e7bfd685ea776bb94a822e95c22ec17d83311addd076cd1375b4dc4389"
+      "raw_sha256": "2f727b098d0d4b5ebf2a377c060a8800562f508632c79ccb153b0c3299c22b0d"
     }
   },
   "emendas": {
@@ -53,24 +53,24 @@
       "Câmara dos Deputados",
       "Senado Federal"
     ],
-    "periodo_inicio": "2026-02-09",
+    "periodo_inicio": "2026-11-18",
     "periodo_fim": "2026-12-21",
-    "total_parlamentares": 656,
+    "total_parlamentares": 599,
     "total_sessoes": 219,
-    "total_pauta_itens": 174,
-    "total_proposicoes": 187,
-    "total_votacoes": 196,
-    "total_votacoes_nominais": 60,
-    "total_votos_individuais": 12075,
-    "total_lacunas": 143,
+    "total_pauta_itens": 259,
+    "total_proposicoes": 61,
+    "total_votacoes": 63,
+    "total_votacoes_nominais": 21,
+    "total_votos_individuais": 2620,
+    "total_lacunas": 29,
     "total_minutas_lai": 25,
-    "total_vinculados_emendas": 644,
+    "total_vinculados_emendas": 596,
     "total_termos_glossario": 17,
     "proveniencia": {
       "fonte_sistema": "CONGRESSO_MBC_SQLITE",
       "fonte_url": "saidas/congresso_web/dados_congresso.js",
-      "coletado_em": "2026-12-27T05:30:50.696Z",
-      "raw_sha256": "7d317e16a592273f32e2c318eb9b8132c8f3d45057286c4eb3edfdf8ce8f2621"
+      "coletado_em": "2027-01-01T21:01:35.953Z",
+      "raw_sha256": "52de58feb99530a35d2c40383bbbedcc207c6c39cfb797a4d882826364ca7755"
     }
   },
   "pilares_extras": [

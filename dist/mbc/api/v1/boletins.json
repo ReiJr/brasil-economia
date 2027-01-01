@@ -1,20 +1,20 @@
 {
   "meta": {
-    "gerado_em_utc": "2026-12-28T11:01:26.328Z",
+    "gerado_em_utc": "2027-01-01T21:01:48.815Z",
     "versao_schema": "1.0.0",
     "protocolo": "escritor/PROTOCOLO_ESCRITOR.md",
     "modo_geracao": "sintese_deterministica",
     "total_boletins": 3,
     "aviso_editorial": "Síntese estritamente consultiva, apartidária e auditável (Movimento Brasil Conhece). Todos os números vêm diretamente das bases oficiais do IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara e Senado. A presença conjunta de votos nominais e emendas parlamentares na mesma plataforma tem caráter informativo e NÃO estabelece nexo causal nem constitui acusação.",
-    "total_semanais": 1,
-    "raw_sha256": "73de73838371f4af182cd5fabace69695f303f499f2271d584fb01417bfdcca7"
+    "total_semanais": 2,
+    "raw_sha256": "1df374f7c902db7c1fe4b93dd7549396313718c30d1e7816bad5ca1b7f27124a"
   },
   "boletins": [
     {
       "id": "boletim_fiscal_congresso_economia",
       "dossie_id": "dossie_fiscal_congresso_economia",
       "tema": "Economia, Impostos & Orçamento",
-      "publicado_em": "2026-12-28T11:01:26.328Z",
+      "publicado_em": "2027-01-01T21:01:48.815Z",
       "status": "sintese_deterministica",
       "origem_redacao": "sintese_deterministica",
       "titulo": "Pauta fiscal no Congresso, juros reais e orçamento: ligando os 3 pilares",
@@ -68,7 +68,7 @@
           "sistema": "BRASIL_ECONOMIA_AUDIT",
           "descricao": "Séries oficiais IBGE, BCB SGS, Tesouro RTN, BIS, FMI, WDI e PWT 11.0 (1989–2026*)",
           "url": "saidas/simulador_web/dados_simulador_audit.json",
-          "raw_sha256": "df34017d28c8bb887b9147d049e85eddf406e20beebbe706429946e5af4a4f9a"
+          "raw_sha256": "2f727b098d0d4b5ebf2a377c060a8800562f508632c79ccb153b0c3299c22b0d"
         },
         {
           "sistema": "RADAR_EMENDAS_SQLITE",
@@ -80,7 +80,7 @@
           "sistema": "CONGRESSO_MBC_SQLITE",
           "descricao": "Base SQLite auditada do Dia Legislativo Federal (Câmara API v2 e Senado Dados Abertos)",
           "url": "legislativo/dados/processed/congresso.sqlite",
-          "raw_sha256": "6642e07db77a0c4cce5a48a9a77b3a29f8369c698ce35f9812aa75cc96283a69"
+          "raw_sha256": "05ffa5b3924b6be26a324cedc494645054682b3e4b5011f34064fd704a9b71e6"
         }
       ]
     },
@@ -88,11 +88,11 @@
       "id": "boletim_cruzamento_votos_emendas",
       "dossie_id": "dossie_cruzamento_votos_emendas",
       "tema": "Transparência Parlamentar & Rastreabilidade",
-      "publicado_em": "2026-12-28T11:01:26.328Z",
+      "publicado_em": "2027-01-01T21:01:48.815Z",
       "status": "sintese_deterministica",
       "origem_redacao": "sintese_deterministica",
       "titulo": "Votos nominais e emendas no mesmo cadastro: o que os dados abertos mostram",
-      "subtitulo": "O MBC já vincula 595 parlamentares entre Câmara/Senado e o Radar de Emendas usando chave oficial única — sem juízo moral nem acusações.",
+      "subtitulo": "O MBC já vincula 596 parlamentares entre Câmara/Senado e o Radar de Emendas usando chave oficial única — sem juízo moral nem acusações.",
       "pilares": [
         "congresso",
         "emendas",
@@ -101,9 +101,9 @@
       "blocos": {
         "congresso": {
           "titulo": "1. Cadastro Único do Parlamento (Câmara + Senado)",
-          "texto": "A base legislativa reúne 597 parlamentares ativos com identificadores oficiais da Câmara e do Senado. Deste total, 595 já estão vinculados deterministicamente ao Radar de Emendas, sendo 463 com emendas ativas no recorte e 446 com votos nominais e emendas consultáveis no mesmo perfil.",
+          "texto": "A base legislativa reúne 599 parlamentares ativos com identificadores oficiais da Câmara e do Senado. Deste total, 596 já estão vinculados deterministicamente ao Radar de Emendas, sendo 464 com emendas ativas no recorte e 446 com votos nominais e emendas consultáveis no mesmo perfil.",
           "destaques": [
-            "595 parlamentares com ponte canônica Congresso × Emendas",
+            "596 parlamentares com ponte canônica Congresso × Emendas",
             "446 com votos nominais e emendas na mesma tela"
           ],
           "link_portal": "../congresso/index.html?tab=tab-parlamentares"
@@ -134,14 +134,14 @@
           "link_portal": "../congresso/index.html?tab=tab-lai"
         }
       },
-      "resumo_whatsapp": "🔎 *Boletim MBC — Votos × Emendas com Dados Abertos*\n\n✅ 595 parlamentares já conectados entre Congresso e Radar de Emendas pelo cadastro oficial.\n📋 2.416 minutas LAI prontas para revisão cidadã onde faltam dados públicos.\nℹ️ Ferramenta 100% consultiva e apartidária: fatos oficiais com link primário, sem acusações.",
+      "resumo_whatsapp": "🔎 *Boletim MBC — Votos × Emendas com Dados Abertos*\n\n✅ 596 parlamentares já conectados entre Congresso e Radar de Emendas pelo cadastro oficial.\n📋 2.416 minutas LAI prontas para revisão cidadã onde faltam dados públicos.\nℹ️ Ferramenta 100% consultiva e apartidária: fatos oficiais com link primário, sem acusações.",
       "nota_nao_acusacao": "Síntese estritamente consultiva, apartidária e auditável (Movimento Brasil Conhece). Todos os números vêm diretamente das bases oficiais do IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara e Senado. A presença conjunta de votos nominais e emendas parlamentares na mesma plataforma tem caráter informativo e NÃO estabelece nexo causal nem constitui acusação.",
       "fontes_oficiais": [
         {
           "sistema": "BRASIL_ECONOMIA_AUDIT",
           "descricao": "Séries oficiais IBGE, BCB SGS, Tesouro RTN, BIS, FMI, WDI e PWT 11.0 (1989–2026*)",
           "url": "saidas/simulador_web/dados_simulador_audit.json",
-          "raw_sha256": "df34017d28c8bb887b9147d049e85eddf406e20beebbe706429946e5af4a4f9a"
+          "raw_sha256": "2f727b098d0d4b5ebf2a377c060a8800562f508632c79ccb153b0c3299c22b0d"
         },
         {
           "sistema": "RADAR_EMENDAS_SQLITE",
@@ -153,7 +153,7 @@
           "sistema": "CONGRESSO_MBC_SQLITE",
           "descricao": "Base SQLite auditada do Dia Legislativo Federal (Câmara API v2 e Senado Dados Abertos)",
           "url": "legislativo/dados/processed/congresso.sqlite",
-          "raw_sha256": "6642e07db77a0c4cce5a48a9a77b3a29f8369c698ce35f9812aa75cc96283a69"
+          "raw_sha256": "05ffa5b3924b6be26a324cedc494645054682b3e4b5011f34064fd704a9b71e6"
         }
       ]
     },
@@ -161,7 +161,7 @@
       "id": "boletim_panorama_mbc",
       "dossie_id": "dossie_panorama_mbc",
       "tema": "Panorama Geral do Brasil (3 Pilares)",
-      "publicado_em": "2026-12-28T11:01:26.328Z",
+      "publicado_em": "2027-01-01T21:01:48.815Z",
       "status": "sintese_deterministica",
       "origem_redacao": "sintese_deterministica",
       "titulo": "Panorama Brasil Conhece: o retrato auditado dos 3 pilares em 2 minutos",
@@ -174,7 +174,7 @@
       "blocos": {
         "congresso": {
           "titulo": "1. Pulso do Congresso Nacional",
-          "texto": "Entre 2026-11-18 e 2026-12-21, o MBC auditou 38 sessões plenárias, 259 itens de pauta e 63 votações (21 nominais, somando 2.620 votos individuais com hash SHA-256).",
+          "texto": "Entre 2026-11-18 e 2026-12-21, o MBC auditou 39 sessões plenárias, 259 itens de pauta e 63 votações (21 nominais, somando 2.620 votos individuais com hash SHA-256).",
           "destaques": [
             "2.620 votos individuais conferidos contra o placar oficial",
             "259 itens de pauta indexados"
@@ -214,7 +214,7 @@
           "sistema": "BRASIL_ECONOMIA_AUDIT",
           "descricao": "Séries oficiais IBGE, BCB SGS, Tesouro RTN, BIS, FMI, WDI e PWT 11.0 (1989–2026*)",
           "url": "saidas/simulador_web/dados_simulador_audit.json",
-          "raw_sha256": "df34017d28c8bb887b9147d049e85eddf406e20beebbe706429946e5af4a4f9a"
+          "raw_sha256": "2f727b098d0d4b5ebf2a377c060a8800562f508632c79ccb153b0c3299c22b0d"
         },
         {
           "sistema": "RADAR_EMENDAS_SQLITE",
@@ -226,20 +226,347 @@
           "sistema": "CONGRESSO_MBC_SQLITE",
           "descricao": "Base SQLite auditada do Dia Legislativo Federal (Câmara API v2 e Senado Dados Abertos)",
           "url": "legislativo/dados/processed/congresso.sqlite",
-          "raw_sha256": "6642e07db77a0c4cce5a48a9a77b3a29f8369c698ce35f9812aa75cc96283a69"
+          "raw_sha256": "05ffa5b3924b6be26a324cedc494645054682b3e4b5011f34064fd704a9b71e6"
         }
       ]
     }
   ],
   "semanal": {
     "meta": {
-      "gerado_em_utc": "2026-12-27T03:38:02.803Z",
+      "gerado_em_utc": "2027-01-01T21:01:48.738Z",
       "cadencia": "Sexta-feira às 18:00 BRT (E. South America Standard Time)",
-      "total_edicoes": 1,
+      "total_edicoes": 2,
       "versao_schema": "2.0.0-semanal-5pilares",
-      "raw_sha256": "a045e02fe3bbd7556086ca79ef47b3b29fffdcf660b7be7d805912cf4bee86e5"
+      "raw_sha256": "07796e56f110a5403088f13b16933244abcfbc1b24392c5bb0d4df5bd9f41c2a"
     },
     "edicoes": [
+      {
+        "id": "boletim_semanal_2026_S53",
+        "semana_codigo": "2026_S53",
+        "semana_rotulo": "Semana 53/2026",
+        "data_publicacao": "2027-01-01",
+        "gerado_em_utc": "2027-01-01T21:01:44.124Z",
+        "origem": "agente_boletim_semanal_ia_gpt-4.1-mini",
+        "status": "publicado",
+        "titulo": "Resumo Semanal dos 5 Pilares — Semana 53/2026",
+        "subtitulo": "Economia, Emendas (27 UFs), Congresso, Meio Ambiente e Propor Lei em 2 minutos de leitura ou 1 minuto de vídeo — pronto para encaminhar no WhatsApp.",
+        "blocos_pilares": [
+          {
+            "pilar": "Economia",
+            "cor": "emerald",
+            "numero_destaque": "9,18% juro real",
+            "rotulo_numero": "DBGG 83,7% PIB · Desemprego 5,1%",
+            "titulo": "Juros no centro do debate + Checagem China × Brasil",
+            "resumo": "Com juro real em 9,18% e desemprego em 5,1% (IBGE), a semana trouxe o Estudo 09 (Godley, BCB e FGV) e a checagem China × Brasil mostrando que a dívida chinesa (102,3% FMI) já supera a brasileira, mas com juros 9× menores.",
+            "href": "../artigos/china-poupanca-divida/index.html",
+            "cta": "Ler checagem China × Brasil →",
+            "metricas_grafico": [
+              {
+                "label": "Juro Real BR",
+                "valor": 9.18,
+                "max": 15,
+                "sufixo": "%"
+              },
+              {
+                "label": "Desemprego",
+                "valor": 5.1,
+                "max": 15,
+                "sufixo": "%"
+              },
+              {
+                "label": "Conta Juros/PIB",
+                "valor": 8.99,
+                "max": 15,
+                "sufixo": "%"
+              }
+            ]
+          },
+          {
+            "pilar": "Emendas (27 UFs)",
+            "cor": "blue",
+            "numero_destaque": "R$ 13,69 bi",
+            "rotulo_numero": "2.205 emendas em 729 cidades",
+            "titulo": "99,4% empenhado, 57,4% executado na ponta",
+            "resumo": "O Radar Nacional cobre os 27 estados com filtros por área e modalidade (Pix, Finalidade, Bancada e SUS). Do total previsto (R$ 13,69 bi), 99,4% foi empenhado e 57,4% tem execução declarada.",
+            "href": "../emendas/index.html",
+            "cta": "Consultar minha cidade →",
+            "metricas_grafico": [
+              {
+                "label": "Empenhado SIAFI",
+                "valor": 99.4,
+                "max": 100,
+                "sufixo": "%"
+              },
+              {
+                "label": "Executado Ponta",
+                "valor": 57.4,
+                "max": 100,
+                "sufixo": "%"
+              }
+            ]
+          },
+          {
+            "pilar": "Congresso",
+            "cor": "gold",
+            "numero_destaque": "63 votações",
+            "rotulo_numero": "2.620 votos nominais auditados",
+            "titulo": "Em pauta: PL 805/2024, PL 5086/2026, PL 6059/2026",
+            "resumo": "Entre as deliberações mais recentes estão PL 805/2024 (Câmara), PL 5086/2026 (Câmara), PL 6059/2026 (Câmara). Você pode cruzar diretamente como cada deputado ou senador votou com as emendas que destinou.",
+            "href": "../congresso/index.html",
+            "cta": "Ver placares no Congresso →",
+            "itens_destaque": [
+              {
+                "id": "PL 805/2024",
+                "casa": "Câmara",
+                "data": "2026-12-21",
+                "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para coibir ",
+                "placar": "Simbólica"
+              },
+              {
+                "id": "PL 5086/2026",
+                "casa": "Câmara",
+                "data": "2026-12-21",
+                "ementa": "Dispõe sobre o regime jurídico específico das associações civis sem fins lucrativos de utilidad",
+                "placar": "Simbólica"
+              },
+              {
+                "id": "PL 6059/2026",
+                "casa": "Câmara",
+                "data": "2026-12-21",
+                "ementa": "Dispõe sobre medidas de prevenção e segurança para a prática de atividades físicas em academias",
+                "placar": "Simbólica"
+              }
+            ]
+          },
+          {
+            "pilar": "Meio Ambiente",
+            "cor": "teal",
+            "numero_destaque": "33,65% verde urbano",
+            "rotulo_numero": "8 Mitos & Verdades · 3 Vídeos Narrados",
+            "titulo": "El Niño e arborização urbana contra ilhas de calor",
+            "resumo": "Enquanto a média total de São Paulo marca 48% de verde por conta dos mananciais, a zona urbana onde a população vive cai para 33,65%. Veja os vídeos sobre El Niño e como cobrar plantio na sua cidade.",
+            "href": "../meio_ambiente/el-nino.html",
+            "cta": "Assistir El Niño & Plantio →",
+            "metricas_grafico": [
+              {
+                "label": "Média SP (c/ mananciais)",
+                "valor": 48,
+                "max": 60,
+                "sufixo": "%"
+              },
+              {
+                "label": "Zona Urbana Real",
+                "valor": 33.65,
+                "max": 60,
+                "sufixo": "%"
+              }
+            ]
+          },
+          {
+            "pilar": "Propor Lei",
+            "cor": "purple",
+            "numero_destaque": "78 SUGs · 16 viraram PL",
+            "rotulo_numero": "61 em tramitação na CDH do Senado",
+            "titulo": "Destaque: SUG 26/2026 virou Projeto de Lei",
+            "resumo": "No e-Cidadania, o voto decisivo está na fase de Ideia Legislativa (20.000 apoios em 4 meses → vira SUG). Acompanhe as 78 SUGs ao vivo (como SUG 26/2026) ou monte sua minuta LC 95/98 no portal.",
+            "href": "../pl_participativa/rastreador/index.html",
+            "cta": "Abrir Rastreador & Construtor →",
+            "metricas_grafico": [
+              {
+                "label": "SUGs Monitoradas",
+                "valor": 78,
+                "max": 80,
+                "sufixo": ""
+              },
+              {
+                "label": "Em Tramitação CDH",
+                "valor": 61,
+                "max": 80,
+                "sufixo": ""
+              },
+              {
+                "label": "Viraram PL / Aprov.",
+                "valor": 16,
+                "max": 80,
+                "sufixo": ""
+              }
+            ]
+          }
+        ],
+        "resumo_whatsapp": "🇧🇷 *Boletim Semanal MBC — Semana 53/2026 (5 Pilares em 2 min)*\n\n📊 *Economia:* Juro real em 9,18% | DBGG 83,7% PIB | Nova checagem China × Brasil (juros 1,54% vs 14%+).\n🗺️ *Emendas (27 UFs):* R$ 13,69 bi em 729 cidades (57,4% executado na ponta).\n🏛️ *Congresso:* 63 votações e 2.620 votos nominais auditados.\n🌳 *Meio Ambiente:* Vídeos sobre El Niño e cobertura verde urbana (33,65% em SP).\n⚖️ *Propor Lei:* 78 SUGs do Senado monitoradas (16 viraram PL) + Construtor de Minuta & Calculadora TSE.\n\n▶ Assista ao vídeo e leia o resumo completo (100% gratuito e apartidário):\nhttps://brasilconhece.com.br/boletins/",
+        "legenda_redes": "🇧🇷 Resumo Semanal dos 5 Pilares do Brasil (Semana 53/2026) em 1 minuto — 100% dados oficiais (IBGE, BCB, CGU, Congresso, INPE, Senado e TSE), sem partido e sem acusações.\n\nAcesse o painel interativo e os dados abertos em brasilconhece.com.br/boletins/\n\n#BrasilConhece #DadosPublicos #Economia #Congresso #Transparencia #Cidadania",
+        "video": {
+          "arquivo_local": "escritor/dados/reels/boletim_semanal_2026_S53.mp4",
+          "poster_local": "portal_mbc/web/boletins/posters/boletim_semanal_2026_S53_poster.jpg",
+          "poster_rel": "posters/boletim_semanal_2026_S53_poster.jpg",
+          "mp4_url": "https://mbcbrprodvmuizfuh.blob.core.windows.net/reels/boletim_semanal_2026_S53.mp4",
+          "duracao_alvo_seg": 58,
+          "formato": "1080x1920 (9:16 HD · Motion Graphics 2.0 · Voz Neural PT-BR)",
+          "cenas": [
+            {
+              "id": "c1_abertura",
+              "pilar": "RESUMO DA SEMANA",
+              "tipo_visual": "abertura",
+              "titulo_tela": "Brasil em 1 Minuto · Semana 53/2026",
+              "subtitulo_tela": "5 Pilares Oficiais · Zero Partido · 100% Auditável",
+              "big_number": "5 PILARES",
+              "big_label": "Economia · Emendas · Congresso · Clima · Propor Lei",
+              "narracao": "Confira o Resumo Semanal do Movimento Brasil Conhece! Em menos de um minuto, os cinco fatos oficiais que marcaram a semana no Brasil, direto das fontes públicas."
+            },
+            {
+              "id": "c2_economia",
+              "pilar": "1 · ECONOMIA",
+              "tipo_visual": "barras_eco",
+              "titulo_tela": "Juros no Centro + China × Brasil",
+              "subtitulo_tela": "FMI, Banco Mundial, BCB e IBGE",
+              "big_number": "9,18%",
+              "big_label": "Juro real oficial · DBGG 83,7% PIB",
+              "barras": [
+                {
+                  "label": "Juro Real BR",
+                  "val": 9.18,
+                  "max": 15,
+                  "txt": "9,18%"
+                },
+                {
+                  "label": "Juros / PIB",
+                  "val": 8.99,
+                  "max": 15,
+                  "txt": "8,99%"
+                },
+                {
+                  "label": "Desemprego",
+                  "val": 5.1,
+                  "max": 15,
+                  "txt": "5,1%"
+                }
+              ],
+              "narracao": "Na Economia, o juro real está em 9,18% e o desemprego em 5,1%. A comparação com a China revela que os juros aqui são muito mais altos: 14% contra 1,5% lá."
+            },
+            {
+              "id": "c3_emendas",
+              "pilar": "2 · EMENDAS (27 UFs)",
+              "tipo_visual": "barras_emendas",
+              "titulo_tela": "R$ 13,69 bi em 729 Cidades",
+              "subtitulo_tela": "Cobertura Nacional · CGU, SIAFI e Transferegov",
+              "big_number": "R$ 13,69 bi",
+              "big_label": "2.205 emendas parlamentares rastreadas",
+              "barras": [
+                {
+                  "label": "Empenhado SIAFI",
+                  "val": 99.4,
+                  "max": 100,
+                  "txt": "99,4%"
+                },
+                {
+                  "label": "Executado Ponta",
+                  "val": 57.4,
+                  "max": 100,
+                  "txt": "57,4%"
+                }
+              ],
+              "narracao": "No Radar de Emendas, rastreamos R$ 13,69 bilhões em 729 cidades dos 27 estados. 99% já foram empenhados, mas apenas 57% têm execução declarada até agora."
+            },
+            {
+              "id": "c4_congresso",
+              "pilar": "3 · CONGRESSO",
+              "tipo_visual": "lista_congresso",
+              "titulo_tela": "63 Votações Auditadas",
+              "subtitulo_tela": "Câmara dos Deputados & Senado Federal",
+              "big_number": "2.620",
+              "big_label": "Votos nominais ligados a emendas",
+              "itens": [
+                "PL 805/2024 (Câmara) · Simbólica",
+                "PL 5086/2026 (Câmara) · Simbólica",
+                "PL 6059/2026 (Câmara) · Simbólica"
+              ],
+              "narracao": "No Congresso, monitoramos 196 votações e mais de 12 mil votos nominais. No portal, você confere o placar claro e cruza como seu deputado votou e suas emendas."
+            },
+            {
+              "id": "c5_ambiente",
+              "pilar": "4 · MEIO AMBIENTE",
+              "tipo_visual": "barras_ambiente",
+              "titulo_tela": "El Niño & Sombra nas Cidades",
+              "subtitulo_tela": "IBGE, INPE, ANA e GeoSampa",
+              "big_number": "33,65%",
+              "big_label": "Cobertura verde na zona urbana de SP",
+              "barras": [
+                {
+                  "label": "Média SP (c/ mananciais)",
+                  "val": 48,
+                  "max": 60,
+                  "txt": "48,0%"
+                },
+                {
+                  "label": "Zona Urbana Real",
+                  "val": 33.65,
+                  "max": 60,
+                  "txt": "33,65%"
+                }
+              ],
+              "narracao": "Em Meio Ambiente, o El Niño agrava as ilhas de calor: São Paulo tem só 33,6% de cobertura verde urbana. No portal, vídeos e roteiros ajudam a cobrar mais arborização."
+            },
+            {
+              "id": "c6_propor_lei",
+              "pilar": "5 · PROPOR LEI + CTA",
+              "tipo_visual": "funil_pl",
+              "titulo_tela": "Da Ideia Cidadã ao Projeto de Lei",
+              "subtitulo_tela": "brasilconhece.com.br/boletins/",
+              "big_number": "16 viraram PL",
+              "big_label": "78 SUGs do Senado monitoradas ao vivo",
+              "barras": [
+                {
+                  "label": "SUGs na CDH",
+                  "val": 78,
+                  "max": 80,
+                  "txt": "78"
+                },
+                {
+                  "label": "Em Tramitação",
+                  "val": 61,
+                  "max": 80,
+                  "txt": "61"
+                },
+                {
+                  "label": "Viraram PL",
+                  "val": 16,
+                  "max": 80,
+                  "txt": "16"
+                }
+              ],
+              "narracao": "Em Propor Lei, acompanhe 76 sugestões populares no Senado, com 16 já virando projetos. Acesse brasilconhece.com.br, compartilhe e cobre com dados oficiais."
+            }
+          ],
+          "duracao_real_seg": 74.9
+        },
+        "fontes_oficiais": [
+          {
+            "sistema": "SIMULADOR_ECONOMIA_MBC",
+            "descricao": "Séries IBGE, BCB, Tesouro e Estudos 01–09",
+            "raw_sha256": "93390df9b3495e2591c85a16d037a15e28b3f434bf3db5a80403aa047c826aa7"
+          },
+          {
+            "sistema": "RADAR_EMENDAS_MBC",
+            "descricao": "CGU, Transferegov, SIAFI, PNCP e TCE-SP (27 UFs)",
+            "raw_sha256": "69f4680722c7a430d37320f07335cf445097ce040259fb6ccb8a165d1aae7ebb"
+          },
+          {
+            "sistema": "CONGRESSO_DADOS_ABERTOS",
+            "descricao": "Câmara dos Deputados & Senado Federal",
+            "raw_sha256": "52de58feb99530a35d2c40383bbbedcc207c6c39cfb797a4d882826364ca7755"
+          },
+          {
+            "sistema": "MEIO_AMBIENTE_MBC",
+            "descricao": "IBGE, INPE, ANA, SVMA/GeoSampa",
+            "raw_sha256": "61046ac4ae36075dad2187aa665280750795f596b49755010b87bfcb84bdb3ff"
+          },
+          {
+            "sistema": "PL_PARTICIPATIVA_SENADO_TSE",
+            "descricao": "API Senado (SUGs CDH) + Base TSE",
+            "raw_sha256": "42491318f5eef99851160edf6c52b8c5cf4e6dda4ae10cb85abb7d7ebbadcf99"
+          }
+        ]
+      },
       {
         "id": "boletim_semanal_2026_S52",
         "semana_codigo": "2026_S52",

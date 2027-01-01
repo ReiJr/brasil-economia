@@ -3,14 +3,14 @@
 > Portal cívico brasileiro aberto, apartidário e 100% auditável que reúne Economia Brasileira (1989–2026*), Radar de Emendas Parlamentares, Dia Legislativo Federal (Congresso Nacional) e Artigos Cidadãos diários baseados exclusivamente em fontes oficiais (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, TCE-SP, Câmara dos Deputados e Senado Federal).
 
 ## Dados Oficiais Carregados Agora
-- **Atualizado em:** 2026-12-29
+- **Atualizado em:** 2027-01-01
 - **Economia (1989–2026*):** DBGG 83.7% do PIB | Juro real ex-post 9.18% | Primário RTN -0.27% PIB | Desocupação 5.1% | 11 estudos auditados (incl. Estudo 10 · Ponte Empírica Fiscal × Juros e Estudo 11 · Saídas da Dívida com vídeo 16:9/9:16) + Projeções 2027–2036
 - **Emendas Parlamentares:** 2.205 emendas | R$ 13,69 bi alocados | 729 municípios | 764 parlamentares | 3.668 lacunas objetivas | 2.391 minutas LAI
-- **Congresso Nacional:** 196 votações auditadas | 12.075 votos nominais | 656 parlamentares | 644 cruzados com Emendas
+- **Congresso Nacional:** 63 votações auditadas | 2.620 votos nominais | 599 parlamentares | 596 cruzados com Emendas
 
 ## Páginas Principais
 - [Portal Inicial MBC](https://brasilconhece.com.br/): Busca global unificada e visão dos 4 pilares
-- [Diretório Completo de Páginas & Links Diretos](https://brasilconhece.com.br/diretorio/index.html): 400 páginas estáticas dedicadas (8 estudos de Economia, 27 UFs, principais municípios, proposições/votações do Congresso, Top 60 parlamentares e 8 Mitos de Meio Ambiente)
+- [Diretório Completo de Páginas & Links Diretos](https://brasilconhece.com.br/diretorio/index.html): 269 páginas estáticas dedicadas (8 estudos de Economia, 27 UFs, principais municípios, proposições/votações do Congresso, Top 60 parlamentares e 8 Mitos de Meio Ambiente)
 - [Economia Brasileira & Simulador v6.2 (1989–2036)](https://brasilconhece.com.br/economia/index.html): 8 estudos (incl. Equipe Trabuco 2027 e Banco Central), Teste de Perfil, Lente Econômica, Big Numbers e gráficos editoriais
 - [Radar Consultivo de Emendas & Transparência](https://brasilconhece.com.br/emendas/index.html): Consulta por cidade, UF, parlamentar, partido e minutas LAI
 - [Dia Legislativo Federal — Congresso Hoje](https://brasilconhece.com.br/congresso/index.html): Pauta do plenário, votações nominais e cruzamento Votos × Emendas
@@ -29,6 +29,8 @@
 
 ## Artigos Cidadãos Recentes (HTML estático indexável)
 - [A China Não Emite Dívida Porque Poupa 45%? Checagem Profunda China × Brasil (26/12/2026)](https://brasilconhece.com.br/artigos/china-poupanca-divida/): Auditamos 4 afirmações virais com 35 anos de dados oficiais (FMI, Banco Mundial, SAFE, BCB e Fitch): na mesma régua do FMI, a dívida chinesa (102,3% PIB) já supera a do Brasil (96,0%) — e o verdadeiro abismo está nos juros (1,54% vs. 14%+).
+- [Confraternização Universal e Ano-Novo Orçamentário: História e Números do Brasil Atual (01/01/2027)](https://brasilconhece.com.br/artigos/artigo_data_civica_2027-01-01.html): Conheça a origem desta data, o retrato oficial do Brasil em 2026 e como exercer cidadania com dados reais.
+- [Do voto ao bairro: como rastrear emendas e cobrar seus eleitos usando a LAI (30/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-30_cidadania_cobrar_eleitos.html): Com 2.205 emendas em 729 cidades e 2.620 votos nominais auditados no MBC, aprenda passo a passo a fiscalizar com serenidade e fatos.
 - [Spread de 21 pontos percentuais: como proteger o bolso da família no crédito caro (28/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-28_protecao_bolso_juros.html): Educação financeira cidadã sem promessas mágicas: entenda com gráfico oficial e exemplos simples como inflação, juros compostos e Custo Efetivo Total (CET) pesam no seu orçamento.
 - [Equipe do Trabuco em 2027: o que muda na sua vida se vencer a visão liberal ou a desenvolvimentista? (25/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-25_economia_equipe_lula_iv.html): Com Luiz Carlos Trabuco na Fazenda, nomes liberais-ortodoxos (Samuel Pessôa, Felipe Salto, George Santoro) e uma voz desenvolvimentista (Laura Carvalho) sentam à mesma mesa. Traduzimos o Estudo 08 (v6.2) para o bolso do povo: emprego, comida, parcelas e serviços públicos.
 - [Congresso, Orçamento e Emendas: como as decisões impactam sua cidade e a economia (23/12/2026)](https://brasilconhece.com.br/artigos/artigo_2026-12-23_congresso_pl_plp_pec.html): Na janela oficial de 2026, veja como as votações no Congresso influenciam o orçamento público, os juros e os recursos que chegam aos municípios.
@@ -119,16 +121,16 @@
 ## Votações Recentes Auditadas no Congresso Nacional
 - **PL 805/2024 (Câmara, 2026-12-21)**: Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para coibir a obsolescência programada e regular o direito ao reparo | Placar: Simbólica
 - **PL 805/2024 (Câmara, 2026-12-21)**: Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para coibir a obsolescência programada e regular o direito ao reparo | Placar: Simbólica
+- **PL 805/2024 (Câmara, 2026-12-21)**: Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para coibir a obsolescência programada e regular o direito ao reparo | Placar: Simbólica
+- **PL 805/2024 (Câmara, 2026-12-21)**: Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para coibir a obsolescência programada e regular o direito ao reparo | Placar: Simbólica
+- **PL 5086/2026 (Câmara, 2026-12-21)**: Dispõe sobre o regime jurídico específico das associações civis sem fins lucrativos de utilidade pública que instituam sistemas de beneficência e assistência mútua de interesse social. | Placar: Simbólica
 - **PL 5086/2026 (Câmara, 2026-12-21)**: Dispõe sobre o regime jurídico específico das associações civis sem fins lucrativos de utilidade pública que instituam sistemas de beneficência e assistência mútua de interesse social. | Placar: Simbólica
 - **PL 6059/2026 (Câmara, 2026-12-21)**: Dispõe sobre medidas de prevenção e segurança para a prática de atividades físicas em academias de ginástica, centros de treinamento físico e estabelecimentos similares. | Placar: Simbólica
-- **PRC 63/2026 (Câmara, 2026-12-21)**: Altera o Regimento Interno da Câmara dos Deputados para dispor sobre o procedimento de elaboração e apreciação da redação final e da redação do vencido das proposições. | Placar: Simbólica
-- **PL 5294/2025 (Câmara, 2026-12-17)**: Institui a Política Nacional de Tecnologia e Inovação Social, define suas diretrizes e objetivos, estabelece atribuições para instituições de ciência e tecnologia, cria o Comitê Técnico de Avaliação de Conformidade, disciplina mecanismos de compras públicas e o regime de propriedade intelectual, e dá outras providências. | Placar: Simbólica
-- **PL 6147/2026 (Câmara, 2026-12-17)**: Altera o Decreto-Lei n.º 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir o uso de capacete de motociclista que dificulte a identificação do agente como causa especial de aumento de pena no crime de roubo. | Placar: Simbólica
-- **MPV 1393/2026 (Câmara, 2026-12-17)**: Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências. | Placar: Simbólica
-- **PL 6124/2026 (Câmara, 2026-12-17)**: Altera a Lei nº 9.503, de 1997, que institui o Código de Trânsito Brasileiro, para permitir a circulação de tratores e máquinas agrícolas, sob condições específicas. | Placar: Simbólica
-- **PL 5808/2026 (Câmara, 2026-12-17)**: Altera o Anexo III da Lei nº 10.356, de 27 de dezembro de 2001, que dispõe sobre o Quadro de Pessoal e o Plano de Carreira do Tribunal de Contas da União e dá outras providências. | Placar: Simbólica
-- **PRC 71/2025 (Câmara, 2026-12-16)**: Cria a Bancada Cristã da Câmara dos Deputados e dá outras providências | Placar: Simbólica
-- **PL 657/2025 (Câmara, 2026-12-16)**: Altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial. | Placar: Simbólica
+- **PL 6059/2026 (Câmara, 2026-12-21)**: Dispõe sobre medidas de prevenção e segurança para a prática de atividades físicas em academias de ginástica, centros de treinamento físico e estabelecimentos similares. | Placar: Simbólica
+- **PL 8132/2014 (Câmara, 2026-12-21)**: Dispõe sobre a criação de 82 (oitenta e dois) cargos de Juiz de Tribunal Regional Federal; altera a composição quantitativa dos Tribunais Regionais Federais da 1ª, 2ª, 3ª, 4ª e 5ª Regiões; cria cargos de provimento efetivo e em comissão e funções comissionadas nos seus Quadros de Pessoal; e estabelece normas de funcionamento. | Placar: Simbólica
+- **PL 8132/2014 (Câmara, 2026-12-21)**: Dispõe sobre a criação de 82 (oitenta e dois) cargos de Juiz de Tribunal Regional Federal; altera a composição quantitativa dos Tribunais Regionais Federais da 1ª, 2ª, 3ª, 4ª e 5ª Regiões; cria cargos de provimento efetivo e em comissão e funções comissionadas nos seus Quadros de Pessoal; e estabelece normas de funcionamento. | Placar: Simbólica
+- **PLP 226/2025 (Câmara, 2026-12-21)**: Altera a Lei Complementar n.º 210, de 25 de novembro de 2024, que dispõe sobre a proposição e a execução de emendas parlamentares na lei orçamentária anual; e dá outras providências. | Placar: Simbólica
+- **PLP 226/2025 (Câmara, 2026-12-21)**: Altera a Lei Complementar n.º 210, de 25 de novembro de 2024, que dispõe sobre a proposição e a execução de emendas parlamentares na lei orçamentária anual; e dá outras providências. | Placar: Sim 400 × 13 Não
 
 ## Acervo Integral de Artigos Cidadãos Diários
 ### A China Não Emite Dívida Porque Poupa 45%? Checagem Profunda China × Brasil (26/12/2026 · Economia & Seu Bolso)
@@ -138,6 +140,48 @@ Auditamos 4 afirmações virais com 35 anos de dados oficiais (FMI, Banco Mundia
 
 **Para refletir:** Se China e Brasil têm praticamente o mesmo déficit nominal (~8,5% PIB), por que o Brasil paga 9× mais juros em % do PIB — e o que realmente muda esse jogo?
 **Nota editorial:** Checagem apartidária com simetria entre escolas (Ortodoxa, Heterodoxa/MMT e Estruturalista) usando séries oficiais do FMI (WEO/Article IV), Banco Mundial (WDI), SAFE/PBoC, BCB, IBGE e agências de rating.
+
+### Confraternização Universal e Ano-Novo Orçamentário: História e Números do Brasil Atual (01/01/2027 · Datas Históricas & Reflexão)
+URL: https://brasilconhece.com.br/artigos/artigo_data_civica_2027-01-01.html
+
+Conheça a origem desta data, o retrato oficial do Brasil em 2026 e como exercer cidadania com dados reais.
+
+#### 1. Contexto histórico: por que esta data entrou no calendário do Brasil
+Além de ser um marco mundial de paz e fraternidade, o dia 1º de janeiro inaugura oficialmente o exercício financeiro anual da União, dos estados e dos municípios, por meio da Lei Orçamentária Anual (LOA). É também a data em que entra em vigor o novo salário mínimo, que impacta diretamente o orçamento das famílias brasileiras.
+Muitas vezes, feriados nacionais são vistos apenas como dias de descanso. Porém, cada marco do calendário brasileiro reflete conquistas históricas e decisões institucionais que moldam direitos, a estabilidade da moeda e a organização dos serviços públicos, afetando o cotidiano de milhões de brasileiros.
+
+#### 2. Da história ao presente: o Brasil nos números oficiais de hoje
+O início do ano marca o momento em que o orçamento aprovado pelo Congresso Nacional começa a ser executado na prática. É a hora em que o cidadão pode planejar seu ano acompanhando metas fiscais, inflação, emprego e qualidade dos serviços públicos.
+Os dados oficiais mais recentes mostram avanços importantes, como a taxa de desocupação em 5,1%, o menor nível da série recente, e o rendimento médio real de R$ 3.791. Por outro lado, o país ainda enfrenta desafios, como juros reais elevados em 9,18% e uma Dívida Bruta do Governo Geral (DBGG) de 83,7% do Produto Interno Bruto (PIB).
+Além disso, a transparência e o controle social são fundamentais: existem 2.205 emendas parlamentares federais destinadas a 729 municípios, com 63 votações recentes auditadas no Congresso, que impactam diretamente a vida local.
+
+#### 3. Como Economia, Congresso e sua Cidade se encontram nesta reflexão
+As grandes decisões históricas do Brasil sempre foram resultado da interação entre três engrenagens fundamentais: a Economia, que trata da arrecadação e gasto do dinheiro público; o Congresso Nacional, que aprova leis e orçamentos; e as Emendas Parlamentares, que direcionam recursos para municípios e serviços públicos.
+Quando o cidadão entende essas conexões com base em dados oficiais, sem depender de boatos ou opiniões partidárias, o debate público se torna mais maduro, pacífico e eficiente. Isso fortalece a democracia e melhora a qualidade de vida nas cidades.
+O Portal Movimento Brasil Conhece (MBC) oferece ferramentas para acompanhar essas informações, permitindo que você saiba quanto de recursos federais chegou à sua cidade, como seus representantes votaram e qual o impacto dessas decisões no seu dia a dia.
+
+**Para refletir:** Quais prioridades de saúde, educação ou infraestrutura você gostaria de acompanhar no orçamento da sua cidade ao longo deste novo ano?
+**Nota editorial:** Artigo educativo, consultivo e apartidário do Movimento Brasil Conhece (MBC). Baseado exclusivamente em séries oficiais auditadas (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara e Senado). Não constitui recomendação de investimento nem acusação contra pessoas ou partidos.
+
+### Do voto ao bairro: como rastrear emendas e cobrar seus eleitos usando a LAI (30/12/2026 · Cidadania Ativa & Cobrança)
+URL: https://brasilconhece.com.br/artigos/artigo_2026-12-30_cidadania_cobrar_eleitos.html
+
+Com 2.205 emendas em 729 cidades e 2.620 votos nominais auditados no MBC, aprenda passo a passo a fiscalizar com serenidade e fatos.
+
+#### 1. Cidadania não termina na urna: por que acompanhar fatos muda o jogo
+A democracia funciona muito melhor quando o eleitor acompanha seus representantes com calma, respeito e documento oficial na mão. Hoje o Portal MBC já cruza 597 parlamentares ativos (deputados federais e senadores), 2.620 votos nominais auditados e 2.205 emendas parlamentares espalhadas por 729 municípios — com 595 parlamentares já conectados entre Votos e Emendas.
+Importante: consultar dados públicos não significa acusar ninguém. Significa verificar se o dinheiro previsto virou obra, medicamento ou serviço na ponta — e pedir esclarecimento formal quando a transparência ativa está incompleta.
+
+#### 2. Os 3 canais oficiais gratuitos que todo cidadão tem direito de usar
+1) E-mail institucional do gabinete: todo deputado e senador tem canal público oficial no site da Câmara ou do Senado (com link direto no MBC). Uma mensagem educada citando o número exato de um PL/PEC ou o código de uma emenda tem muito mais peso do que comentários soltos em redes sociais.
+2) Lei de Acesso à Informação (LAI — Lei nº 12.527/2011) via Fala.BR ou e-SIC municipal: quando uma prefeitura recebe uma emenda (por exemplo, Transferência Especial / "Emenda Pix") e não publica o contrato ou o extrato dos pagamentos no PNCP (Portal Nacional de Contratações Públicas), qualquer brasileiro pode pedir a informação de graça — e o órgão tem até 20 dias para responder.
+3) Câmara de Vereadores e Conselhos Municipais (Saúde, Educação): acompanhar as audiências públicas locais ajuda a checar se o recurso federal empenhado realmente melhorou o atendimento no bairro.
+
+#### 3. Como o Portal MBC economiza horas de pesquisa para você
+Em vez de abrir 6 sites governamentais diferentes, o Radar de Emendas do MBC já destaca automaticamente 3.668 lacunas de transparência (como emenda sem execução declarada ou sem fornecedor listado) e monta 2.391 minutas prontas de pedido LAI para você revisar, copiar e protocolar no Fala.BR.
+
+**Para refletir:** Se você pudesse protocolar hoje um único pedido de transparência sobre um serviço ou obra da sua cidade, qual tema escolheria?
+**Nota editorial:** Artigo educativo, consultivo e apartidário do Movimento Brasil Conhece (MBC). Baseado exclusivamente em séries oficiais auditadas (IBGE, BCB, Tesouro Nacional, CGU, Transferegov, PNCP, Câmara e Senado). Não constitui recomendação de investimento nem acusação contra pessoas ou partidos.
 
 ### Spread de 21 pontos percentuais: como proteger o bolso da família no crédito caro (28/12/2026 · Proteção & Educação Financeira)
 URL: https://brasilconhece.com.br/artigos/artigo_2026-12-28_protecao_bolso_juros.html

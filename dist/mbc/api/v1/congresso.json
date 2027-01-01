@@ -2,29 +2,29 @@
   "status": "ativo",
   "versao_contrato": "1.0.0",
   "meta": {
-    "gerado_em": "2026-12-27T05:30:50.696Z",
+    "gerado_em": "2027-01-01T21:01:35.953Z",
     "protocolo": "legislativo/PROTOCOLO_LEGISLATIVO.md",
     "aviso_metodologico": "Ferramenta estritamente consultiva e apartidária (Movimento Brasil Conhece). Exibe dados oficiais da Câmara dos Deputados e do Senado Federal com proveniência rastreável e hashes SHA-256, sem atribuição de notas morais ou juízos partidários.",
-    "gerado_em_utc": "2026-12-29T19:02:31.847Z",
-    "raw_sha256": "7d317e16a592273f32e2c318eb9b8132c8f3d45057286c4eb3edfdf8ce8f2621"
+    "gerado_em_utc": "2027-01-01T21:03:17.714Z",
+    "raw_sha256": "52de58feb99530a35d2c40383bbbedcc207c6c39cfb797a4d882826364ca7755"
   },
   "resumo": {
-    "total_parlamentares": 656,
-    "total_deputados": 563,
-    "total_senadores": 93,
+    "total_parlamentares": 599,
+    "total_deputados": 515,
+    "total_senadores": 84,
     "total_sessoes": 219,
-    "total_pauta_itens": 174,
-    "total_proposicoes": 187,
-    "total_votacoes": 196,
+    "total_pauta_itens": 259,
+    "total_proposicoes": 61,
+    "total_votacoes": 63,
     "total_votacoes_ano_2026": 2223,
-    "total_votacoes_nominais": 60,
-    "total_votacoes_principais": 177,
-    "total_votos_individuais": 12075,
-    "total_orientacoes": 12,
-    "total_lacunas": 143,
+    "total_votacoes_nominais": 21,
+    "total_votacoes_principais": 20,
+    "total_votos_individuais": 2620,
+    "total_orientacoes": 3,
+    "total_lacunas": 29,
     "total_minutas_lai": 25,
-    "total_vinculados_emendas": 644,
-    "total_com_emendas_ativas": 473,
+    "total_vinculados_emendas": 596,
+    "total_com_emendas_ativas": 464,
     "total_temas_ativos": 11,
     "total_liderancas_mesa": 22,
     "total_comissoes": 46,
@@ -32,7 +32,7 @@
     "total_comissoes_senado": 16,
     "total_sessoes_comissoes_2026": 1598,
     "total_votacoes_comissoes_2026": 5389,
-    "periodo_inicio": "2026-02-09",
+    "periodo_inicio": "2026-11-18",
     "periodo_fim": "2026-12-21"
   },
   "resumo_temas": [
@@ -41,80 +41,103 @@
       "label": "Administração Pública & Política",
       "cor": "#334155",
       "bg": "#f1f5f9",
-      "total_votacoes": 66
-    },
-    {
-      "id": "economia_fiscal",
-      "label": "Economia, Impostos & Orçamento",
-      "cor": "#b8790a",
-      "bg": "#fdf4df",
-      "total_votacoes": 39
-    },
-    {
-      "id": "relacoes_exteriores_defesa",
-      "label": "Relações Exteriores & Defesa",
-      "cor": "#0369a1",
-      "bg": "#e0f2fe",
-      "total_votacoes": 35
-    },
-    {
-      "id": "direitos_consumidor",
-      "label": "Direitos, Cidadania & Consumidor",
-      "cor": "#6d28d9",
-      "bg": "#f5f3ff",
-      "total_votacoes": 30
-    },
-    {
-      "id": "seguranca_justica",
-      "label": "Segurança Pública & Justiça",
-      "cor": "#991b1b",
-      "bg": "#fef2f2",
-      "total_votacoes": 28
-    },
-    {
-      "id": "trabalho_previdencia",
-      "label": "Trabalho, Previdência & Assistência",
-      "cor": "#7c2d12",
-      "bg": "#fff7ed",
-      "total_votacoes": 26
-    },
-    {
-      "id": "saude",
-      "label": "Saúde",
-      "cor": "#0f766e",
-      "bg": "#e6f7f5",
-      "total_votacoes": 26
+      "total_votacoes": 22
     },
     {
       "id": "infraestrutura_cidades",
       "label": "Infraestrutura, Transporte & Cidades",
       "cor": "#1d4ed8",
       "bg": "#eff6ff",
-      "total_votacoes": 23
+      "total_votacoes": 17
     },
     {
-      "id": "educacao_ciencia",
-      "label": "Educação, Ciência & Cultura",
-      "cor": "#4338ca",
-      "bg": "#eef2ff",
-      "total_votacoes": 19
+      "id": "economia_fiscal",
+      "label": "Economia, Impostos & Orçamento",
+      "cor": "#b8790a",
+      "bg": "#fdf4df",
+      "total_votacoes": 14
+    },
+    {
+      "id": "direitos_consumidor",
+      "label": "Direitos, Cidadania & Consumidor",
+      "cor": "#6d28d9",
+      "bg": "#f5f3ff",
+      "total_votacoes": 13
+    },
+    {
+      "id": "trabalho_previdencia",
+      "label": "Trabalho, Previdência & Assistência",
+      "cor": "#7c2d12",
+      "bg": "#fff7ed",
+      "total_votacoes": 11
     },
     {
       "id": "meio_ambiente_agro",
       "label": "Meio Ambiente, Agro & Energia",
       "cor": "#15803d",
       "bg": "#dcfce7",
-      "total_votacoes": 19
+      "total_votacoes": 7
     },
     {
       "id": "rito_outros",
       "label": "Rito Legislativo / Outros Temas",
       "cor": "#475569",
       "bg": "#eef3f0",
-      "total_votacoes": 19
+      "total_votacoes": 6
+    },
+    {
+      "id": "saude",
+      "label": "Saúde",
+      "cor": "#0f766e",
+      "bg": "#e6f7f5",
+      "total_votacoes": 5
+    },
+    {
+      "id": "educacao_ciencia",
+      "label": "Educação, Ciência & Cultura",
+      "cor": "#4338ca",
+      "bg": "#eef2ff",
+      "total_votacoes": 5
+    },
+    {
+      "id": "seguranca_justica",
+      "label": "Segurança Pública & Justiça",
+      "cor": "#991b1b",
+      "bg": "#fef2f2",
+      "total_votacoes": 5
+    },
+    {
+      "id": "relacoes_exteriores_defesa",
+      "label": "Relações Exteriores & Defesa",
+      "cor": "#0369a1",
+      "bg": "#e0f2fe",
+      "total_votacoes": 1
     }
   ],
   "votacoes_recentes": [
+    {
+      "votacao_id": "camara_vot:2655687-35",
+      "casa": "camara",
+      "data_dia": "2026-12-21",
+      "tipo_votacao": "simbolica",
+      "eh_votacao_principal": false,
+      "resultado_texto": "Aprovada",
+      "placar_sim": 0,
+      "placar_nao": 0,
+      "placar_abstencao": 0,
+      "placar_obstrucao": 0,
+      "proposicao": "PL 805/2024",
+      "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para coibir a obsolescência programada e regular o direito ao reparo",
+      "temas_cidadaos": [
+        {
+          "id": "direitos_consumidor",
+          "label": "Direitos, Cidadania & Consumidor",
+          "cor": "#6d28d9",
+          "bg": "#f5f3ff"
+        }
+      ],
+      "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2655687-35"
+    },
     {
       "votacao_id": "camara_vot:2655687-32",
       "casa": "camara",
@@ -139,6 +162,29 @@
       "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2655687-32"
     },
     {
+      "votacao_id": "camara_vot:2655687-30",
+      "casa": "camara",
+      "data_dia": "2026-12-21",
+      "tipo_votacao": "simbolica",
+      "eh_votacao_principal": false,
+      "resultado_texto": "Rejeitada",
+      "placar_sim": 0,
+      "placar_nao": 0,
+      "placar_abstencao": 0,
+      "placar_obstrucao": 0,
+      "proposicao": "PL 805/2024",
+      "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para coibir a obsolescência programada e regular o direito ao reparo",
+      "temas_cidadaos": [
+        {
+          "id": "direitos_consumidor",
+          "label": "Direitos, Cidadania & Consumidor",
+          "cor": "#6d28d9",
+          "bg": "#f5f3ff"
+        }
+      ],
+      "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2655687-30"
+    },
+    {
       "votacao_id": "camara_vot:2655687-28",
       "casa": "camara",
       "data_dia": "2026-12-21",
@@ -160,6 +206,35 @@
         }
       ],
       "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2655687-28"
+    },
+    {
+      "votacao_id": "camara_vot:2643842-36",
+      "casa": "camara",
+      "data_dia": "2026-12-21",
+      "tipo_votacao": "simbolica",
+      "eh_votacao_principal": false,
+      "resultado_texto": "Aprovada",
+      "placar_sim": 0,
+      "placar_nao": 0,
+      "placar_abstencao": 0,
+      "placar_obstrucao": 0,
+      "proposicao": "PL 5086/2026",
+      "ementa": "Dispõe sobre o regime jurídico específico das associações civis sem fins lucrativos de utilidade pública que instituam sistemas de beneficência e assistência mútua de interesse social.",
+      "temas_cidadaos": [
+        {
+          "id": "trabalho_previdencia",
+          "label": "Trabalho, Previdência & Assistência",
+          "cor": "#7c2d12",
+          "bg": "#fff7ed"
+        },
+        {
+          "id": "saude",
+          "label": "Saúde",
+          "cor": "#0f766e",
+          "bg": "#e6f7f5"
+        }
+      ],
+      "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2643842-36"
     },
     {
       "votacao_id": "camara_vot:2643842-33",
@@ -191,6 +266,35 @@
       "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2643842-33"
     },
     {
+      "votacao_id": "camara_vot:2661182-21",
+      "casa": "camara",
+      "data_dia": "2026-12-21",
+      "tipo_votacao": "simbolica",
+      "eh_votacao_principal": false,
+      "resultado_texto": "Aprovada",
+      "placar_sim": 0,
+      "placar_nao": 0,
+      "placar_abstencao": 0,
+      "placar_obstrucao": 0,
+      "proposicao": "PL 6059/2026",
+      "ementa": "Dispõe sobre medidas de prevenção e segurança para a prática de atividades físicas em academias de ginástica, centros de treinamento físico e estabelecimentos similares.",
+      "temas_cidadaos": [
+        {
+          "id": "saude",
+          "label": "Saúde",
+          "cor": "#0f766e",
+          "bg": "#e6f7f5"
+        },
+        {
+          "id": "educacao_ciencia",
+          "label": "Educação, Ciência & Cultura",
+          "cor": "#4338ca",
+          "bg": "#eef2ff"
+        }
+      ],
+      "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2661182-21"
+    },
+    {
       "votacao_id": "camara_vot:2661182-18",
       "casa": "camara",
       "data_dia": "2026-12-21",
@@ -220,6 +324,174 @@
       "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2661182-18"
     },
     {
+      "votacao_id": "camara_vot:796251-129",
+      "casa": "camara",
+      "data_dia": "2026-12-21",
+      "tipo_votacao": "simbolica",
+      "eh_votacao_principal": false,
+      "resultado_texto": "Aprovada",
+      "placar_sim": 0,
+      "placar_nao": 0,
+      "placar_abstencao": 0,
+      "placar_obstrucao": 0,
+      "proposicao": "PL 8132/2014",
+      "ementa": "Dispõe sobre a criação de 82 (oitenta e dois) cargos de Juiz de Tribunal Regional Federal; altera a composição quantitativa dos Tribunais Regionais Federais da 1ª, 2ª, 3ª, 4ª e 5ª Regiões; cria cargos de provimento efetivo e em comissão e funções comissionadas nos seus Quadros de Pessoal; e estabelece normas de funcionamento.",
+      "temas_cidadaos": [
+        {
+          "id": "administracao_politica",
+          "label": "Administração Pública & Política",
+          "cor": "#334155",
+          "bg": "#f1f5f9"
+        },
+        {
+          "id": "seguranca_justica",
+          "label": "Segurança Pública & Justiça",
+          "cor": "#991b1b",
+          "bg": "#fef2f2"
+        }
+      ],
+      "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=796251-129"
+    },
+    {
+      "votacao_id": "camara_vot:796251-124",
+      "casa": "camara",
+      "data_dia": "2026-12-21",
+      "tipo_votacao": "simbolica",
+      "eh_votacao_principal": false,
+      "resultado_texto": "Aprovada",
+      "placar_sim": 0,
+      "placar_nao": 0,
+      "placar_abstencao": 0,
+      "placar_obstrucao": 0,
+      "proposicao": "PL 8132/2014",
+      "ementa": "Dispõe sobre a criação de 82 (oitenta e dois) cargos de Juiz de Tribunal Regional Federal; altera a composição quantitativa dos Tribunais Regionais Federais da 1ª, 2ª, 3ª, 4ª e 5ª Regiões; cria cargos de provimento efetivo e em comissão e funções comissionadas nos seus Quadros de Pessoal; e estabelece normas de funcionamento.",
+      "temas_cidadaos": [
+        {
+          "id": "administracao_politica",
+          "label": "Administração Pública & Política",
+          "cor": "#334155",
+          "bg": "#f1f5f9"
+        },
+        {
+          "id": "seguranca_justica",
+          "label": "Segurança Pública & Justiça",
+          "cor": "#991b1b",
+          "bg": "#fef2f2"
+        }
+      ],
+      "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=796251-124"
+    },
+    {
+      "votacao_id": "camara_vot:2579088-33",
+      "casa": "camara",
+      "data_dia": "2026-12-21",
+      "tipo_votacao": "simbolica",
+      "eh_votacao_principal": false,
+      "resultado_texto": "Aprovada",
+      "placar_sim": 0,
+      "placar_nao": 0,
+      "placar_abstencao": 0,
+      "placar_obstrucao": 0,
+      "proposicao": "PLP 226/2025",
+      "ementa": "Altera a Lei Complementar n.º 210, de 25 de novembro de 2024, que dispõe sobre a proposição e a execução de emendas parlamentares na lei orçamentária anual; e dá outras providências.",
+      "temas_cidadaos": [
+        {
+          "id": "economia_fiscal",
+          "label": "Economia, Impostos & Orçamento",
+          "cor": "#b8790a",
+          "bg": "#fdf4df"
+        },
+        {
+          "id": "administracao_politica",
+          "label": "Administração Pública & Política",
+          "cor": "#334155",
+          "bg": "#f1f5f9"
+        }
+      ],
+      "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2579088-33"
+    },
+    {
+      "votacao_id": "camara_vot:2579088-31",
+      "casa": "camara",
+      "data_dia": "2026-12-21",
+      "tipo_votacao": "nominal",
+      "eh_votacao_principal": false,
+      "resultado_texto": "Registrada",
+      "placar_sim": 400,
+      "placar_nao": 13,
+      "placar_abstencao": 1,
+      "placar_obstrucao": 0,
+      "proposicao": "PLP 226/2025",
+      "ementa": "Altera a Lei Complementar n.º 210, de 25 de novembro de 2024, que dispõe sobre a proposição e a execução de emendas parlamentares na lei orçamentária anual; e dá outras providências.",
+      "temas_cidadaos": [
+        {
+          "id": "economia_fiscal",
+          "label": "Economia, Impostos & Orçamento",
+          "cor": "#b8790a",
+          "bg": "#fdf4df"
+        },
+        {
+          "id": "administracao_politica",
+          "label": "Administração Pública & Política",
+          "cor": "#334155",
+          "bg": "#f1f5f9"
+        }
+      ],
+      "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2579088-31"
+    },
+    {
+      "votacao_id": "camara_vot:2579088-28",
+      "casa": "camara",
+      "data_dia": "2026-12-21",
+      "tipo_votacao": "nominal",
+      "eh_votacao_principal": false,
+      "resultado_texto": "Aprovada",
+      "placar_sim": 385,
+      "placar_nao": 6,
+      "placar_abstencao": 1,
+      "placar_obstrucao": 0,
+      "proposicao": "PLP 226/2025",
+      "ementa": "Altera a Lei Complementar n.º 210, de 25 de novembro de 2024, que dispõe sobre a proposição e a execução de emendas parlamentares na lei orçamentária anual; e dá outras providências.",
+      "temas_cidadaos": [
+        {
+          "id": "economia_fiscal",
+          "label": "Economia, Impostos & Orçamento",
+          "cor": "#b8790a",
+          "bg": "#fdf4df"
+        },
+        {
+          "id": "administracao_politica",
+          "label": "Administração Pública & Política",
+          "cor": "#334155",
+          "bg": "#f1f5f9"
+        }
+      ],
+      "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2579088-28"
+    },
+    {
+      "votacao_id": "camara_vot:2667396-16",
+      "casa": "camara",
+      "data_dia": "2026-12-21",
+      "tipo_votacao": "simbolica",
+      "eh_votacao_principal": false,
+      "resultado_texto": "Aprovada",
+      "placar_sim": 0,
+      "placar_nao": 0,
+      "placar_abstencao": 0,
+      "placar_obstrucao": 0,
+      "proposicao": "PRC 63/2026",
+      "ementa": "Altera o Regimento Interno da Câmara dos Deputados para dispor sobre o procedimento de elaboração e apreciação da redação final e da redação do vencido das proposições.",
+      "temas_cidadaos": [
+        {
+          "id": "administracao_politica",
+          "label": "Administração Pública & Política",
+          "cor": "#334155",
+          "bg": "#f1f5f9"
+        }
+      ],
+      "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2667396-16"
+    },
+    {
       "votacao_id": "camara_vot:2667396-14",
       "casa": "camara",
       "data_dia": "2026-12-21",
@@ -243,157 +515,18 @@
       "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2667396-14"
     },
     {
-      "votacao_id": "camara_vot:2573623-54",
+      "votacao_id": "camara_vot:2667398-7",
       "casa": "camara",
-      "data_dia": "2026-12-17",
+      "data_dia": "2026-12-21",
       "tipo_votacao": "simbolica",
-      "eh_votacao_principal": true,
+      "eh_votacao_principal": false,
       "resultado_texto": "Aprovada",
       "placar_sim": 0,
       "placar_nao": 0,
       "placar_abstencao": 0,
       "placar_obstrucao": 0,
-      "proposicao": "PL 5294/2025",
-      "ementa": "Institui a Política Nacional de Tecnologia e Inovação Social, define suas diretrizes e objetivos, estabelece atribuições para instituições de ciência e tecnologia, cria o Comitê Técnico de Avaliação de Conformidade, disciplina mecanismos de compras públicas e o regime de propriedade intelectual, e dá outras providências.",
-      "temas_cidadaos": [
-        {
-          "id": "educacao_ciencia",
-          "label": "Educação, Ciência & Cultura",
-          "cor": "#4338ca",
-          "bg": "#eef2ff"
-        },
-        {
-          "id": "trabalho_previdencia",
-          "label": "Trabalho, Previdência & Assistência",
-          "cor": "#7c2d12",
-          "bg": "#fff7ed"
-        }
-      ],
-      "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2573623-54"
-    },
-    {
-      "votacao_id": "camara_vot:2662557-16",
-      "casa": "camara",
-      "data_dia": "2026-12-17",
-      "tipo_votacao": "simbolica",
-      "eh_votacao_principal": true,
-      "resultado_texto": "Aprovada",
-      "placar_sim": 0,
-      "placar_nao": 0,
-      "placar_abstencao": 0,
-      "placar_obstrucao": 0,
-      "proposicao": "PL 6147/2026",
-      "ementa": "Altera o Decreto-Lei n.º 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir o uso de capacete de motociclista que dificulte a identificação do agente como causa especial de aumento de pena no crime de roubo.",
-      "temas_cidadaos": [
-        {
-          "id": "seguranca_justica",
-          "label": "Segurança Pública & Justiça",
-          "cor": "#991b1b",
-          "bg": "#fef2f2"
-        }
-      ],
-      "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2662557-16"
-    },
-    {
-      "votacao_id": "camara_vot:2647154-70",
-      "casa": "camara",
-      "data_dia": "2026-12-17",
-      "tipo_votacao": "simbolica",
-      "eh_votacao_principal": true,
-      "resultado_texto": "Rejeitada",
-      "placar_sim": 0,
-      "placar_nao": 0,
-      "placar_abstencao": 0,
-      "placar_obstrucao": 0,
-      "proposicao": "MPV 1393/2026",
-      "ementa": "Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências.",
-      "temas_cidadaos": [
-        {
-          "id": "economia_fiscal",
-          "label": "Economia, Impostos & Orçamento",
-          "cor": "#b8790a",
-          "bg": "#fdf4df"
-        },
-        {
-          "id": "direitos_consumidor",
-          "label": "Direitos, Cidadania & Consumidor",
-          "cor": "#6d28d9",
-          "bg": "#f5f3ff"
-        }
-      ],
-      "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2647154-70"
-    },
-    {
-      "votacao_id": "camara_vot:2155928-62",
-      "casa": "camara",
-      "data_dia": "2026-12-17",
-      "tipo_votacao": "simbolica",
-      "eh_votacao_principal": true,
-      "resultado_texto": "Rejeitada",
-      "placar_sim": 0,
-      "placar_nao": 0,
-      "placar_abstencao": 0,
-      "placar_obstrucao": 0,
-      "proposicao": "PL 6124/2026",
-      "ementa": "Altera a Lei nº 9.503, de 1997, que institui o Código de Trânsito Brasileiro, para permitir a circulação de tratores e máquinas agrícolas, sob condições específicas.",
-      "temas_cidadaos": [
-        {
-          "id": "infraestrutura_cidades",
-          "label": "Infraestrutura, Transporte & Cidades",
-          "cor": "#1d4ed8",
-          "bg": "#eff6ff"
-        },
-        {
-          "id": "meio_ambiente_agro",
-          "label": "Meio Ambiente, Agro & Energia",
-          "cor": "#15803d",
-          "bg": "#dcfce7"
-        }
-      ],
-      "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2155928-62"
-    },
-    {
-      "votacao_id": "camara_vot:2652176-28",
-      "casa": "camara",
-      "data_dia": "2026-12-17",
-      "tipo_votacao": "simbolica",
-      "eh_votacao_principal": true,
-      "resultado_texto": "Aprovada",
-      "placar_sim": 0,
-      "placar_nao": 0,
-      "placar_abstencao": 0,
-      "placar_obstrucao": 0,
-      "proposicao": "PL 5808/2026",
-      "ementa": "Altera o Anexo III da Lei nº 10.356, de 27 de dezembro de 2001, que dispõe sobre o Quadro de Pessoal e o Plano de Carreira do Tribunal de Contas da União e dá outras providências.",
-      "temas_cidadaos": [
-        {
-          "id": "economia_fiscal",
-          "label": "Economia, Impostos & Orçamento",
-          "cor": "#b8790a",
-          "bg": "#fdf4df"
-        },
-        {
-          "id": "administracao_politica",
-          "label": "Administração Pública & Política",
-          "cor": "#334155",
-          "bg": "#f1f5f9"
-        }
-      ],
-      "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2652176-28"
-    },
-    {
-      "votacao_id": "camara_vot:2561480-42",
-      "casa": "camara",
-      "data_dia": "2026-12-16",
-      "tipo_votacao": "simbolica",
-      "eh_votacao_principal": true,
-      "resultado_texto": "Aprovada",
-      "placar_sim": 0,
-      "placar_nao": 0,
-      "placar_abstencao": 0,
-      "placar_obstrucao": 0,
-      "proposicao": "PRC 71/2025",
-      "ementa": "Cria a Bancada Cristã da Câmara dos Deputados e dá outras providências",
+      "proposicao": "PRC 63/2026",
+      "ementa": "Altera o Regimento Interno da Câmara dos Deputados para dispor sobre o procedimento de elaboração e apreciação da redação final e da redação do vencido das proposições.",
       "temas_cidadaos": [
         {
           "id": "administracao_politica",
@@ -402,125 +535,21 @@
           "bg": "#f1f5f9"
         }
       ],
-      "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2561480-42"
+      "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2667398-7"
     },
     {
-      "votacao_id": "camara_vot:2485273-69",
+      "votacao_id": "camara_vot:2667255-7",
       "casa": "camara",
-      "data_dia": "2026-12-16",
+      "data_dia": "2026-12-21",
       "tipo_votacao": "simbolica",
-      "eh_votacao_principal": true,
+      "eh_votacao_principal": false,
       "resultado_texto": "Aprovada",
       "placar_sim": 0,
       "placar_nao": 0,
       "placar_abstencao": 0,
       "placar_obstrucao": 0,
-      "proposicao": "PL 657/2025",
-      "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial.",
-      "temas_cidadaos": [
-        {
-          "id": "saude",
-          "label": "Saúde",
-          "cor": "#0f766e",
-          "bg": "#e6f7f5"
-        },
-        {
-          "id": "direitos_consumidor",
-          "label": "Direitos, Cidadania & Consumidor",
-          "cor": "#6d28d9",
-          "bg": "#f5f3ff"
-        }
-      ],
-      "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2485273-69"
-    },
-    {
-      "votacao_id": "camara_vot:2624348-55",
-      "casa": "camara",
-      "data_dia": "2026-12-16",
-      "tipo_votacao": "simbolica",
-      "eh_votacao_principal": true,
-      "resultado_texto": "Aprovada",
-      "placar_sim": 0,
-      "placar_nao": 0,
-      "placar_abstencao": 0,
-      "placar_obstrucao": 0,
-      "proposicao": "PL 2366/2026",
-      "ementa": "Esta Lei dispõe sobre procedimentos de investigação digital e interação entre órgãos públicos e empresas privadas na repressão a crimes",
-      "temas_cidadaos": [
-        {
-          "id": "educacao_ciencia",
-          "label": "Educação, Ciência & Cultura",
-          "cor": "#4338ca",
-          "bg": "#eef2ff"
-        },
-        {
-          "id": "seguranca_justica",
-          "label": "Segurança Pública & Justiça",
-          "cor": "#991b1b",
-          "bg": "#fef2f2"
-        }
-      ],
-      "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2624348-55"
-    },
-    {
-      "votacao_id": "camara_vot:2639692-60",
-      "casa": "camara",
-      "data_dia": "2026-12-16",
-      "tipo_votacao": "simbolica",
-      "eh_votacao_principal": true,
-      "resultado_texto": "Aprovada",
-      "placar_sim": 0,
-      "placar_nao": 0,
-      "placar_abstencao": 0,
-      "placar_obstrucao": 0,
-      "proposicao": null,
-      "ementa": null,
-      "temas_cidadaos": [
-        {
-          "id": "rito_outros",
-          "label": "Rito Legislativo / Outros Temas",
-          "cor": "#475569",
-          "bg": "#eef3f0"
-        }
-      ],
-      "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2639692-60"
-    },
-    {
-      "votacao_id": "camara_vot:2639692-58",
-      "casa": "camara",
-      "data_dia": "2026-12-16",
-      "tipo_votacao": "nominal",
-      "eh_votacao_principal": true,
-      "resultado_texto": "Aprovada",
-      "placar_sim": 245,
-      "placar_nao": 206,
-      "placar_abstencao": 2,
-      "placar_obstrucao": 0,
-      "proposicao": null,
-      "ementa": null,
-      "temas_cidadaos": [
-        {
-          "id": "rito_outros",
-          "label": "Rito Legislativo / Outros Temas",
-          "cor": "#475569",
-          "bg": "#eef3f0"
-        }
-      ],
-      "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2639692-58"
-    },
-    {
-      "votacao_id": "camara_vot:2611658-34",
-      "casa": "camara",
-      "data_dia": "2026-12-16",
-      "tipo_votacao": "simbolica",
-      "eh_votacao_principal": true,
-      "resultado_texto": "Aprovada",
-      "placar_sim": 0,
-      "placar_nao": 0,
-      "placar_abstencao": 0,
-      "placar_obstrucao": 0,
-      "proposicao": "PL 1381/2026",
-      "ementa": "Institui o Dia Nacional do Ceará e do Cearense e da Cearense.",
+      "proposicao": "PL 805/2024",
+      "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para coibir a obsolescência programada e regular o direito ao reparo",
       "temas_cidadaos": [
         {
           "id": "direitos_consumidor",
@@ -529,117 +558,94 @@
           "bg": "#f5f3ff"
         }
       ],
-      "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2611658-34"
+      "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2667255-7"
     },
     {
-      "votacao_id": "camara_vot:2443767-67",
+      "votacao_id": "camara_vot:2631311-58",
       "casa": "camara",
-      "data_dia": "2026-12-16",
+      "data_dia": "2026-12-17",
       "tipo_votacao": "simbolica",
-      "eh_votacao_principal": true,
-      "resultado_texto": "Aprovada",
-      "placar_sim": 0,
-      "placar_nao": 0,
-      "placar_abstencao": 0,
-      "placar_obstrucao": 0,
-      "proposicao": "PL 2616/2024",
-      "ementa": "Altera o art. 127 da Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para dispor sobre a perda dos dias remidos.",
-      "temas_cidadaos": [
-        {
-          "id": "seguranca_justica",
-          "label": "Segurança Pública & Justiça",
-          "cor": "#991b1b",
-          "bg": "#fef2f2"
-        },
-        {
-          "id": "direitos_consumidor",
-          "label": "Direitos, Cidadania & Consumidor",
-          "cor": "#6d28d9",
-          "bg": "#f5f3ff"
-        }
-      ],
-      "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2443767-67"
-    },
-    {
-      "votacao_id": "camara_vot:2331573-117",
-      "casa": "camara",
-      "data_dia": "2026-12-16",
-      "tipo_votacao": "simbolica",
-      "eh_votacao_principal": true,
+      "eh_votacao_principal": false,
       "resultado_texto": "Rejeitada",
       "placar_sim": 0,
       "placar_nao": 0,
       "placar_abstencao": 0,
       "placar_obstrucao": 0,
-      "proposicao": "PL 1922/2022",
-      "ementa": "Altera a Lei n.º 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para garantir o acesso à água potável e ao esgotamento sanitário como direitos humanos, e dá outras providências.",
+      "proposicao": "PL 3024/2026",
+      "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
       "temas_cidadaos": [
-        {
-          "id": "meio_ambiente_agro",
-          "label": "Meio Ambiente, Agro & Energia",
-          "cor": "#15803d",
-          "bg": "#dcfce7"
-        },
         {
           "id": "infraestrutura_cidades",
           "label": "Infraestrutura, Transporte & Cidades",
           "cor": "#1d4ed8",
           "bg": "#eff6ff"
-        }
-      ],
-      "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2331573-117"
-    },
-    {
-      "votacao_id": "senado_vot:7136",
-      "casa": "senado",
-      "data_dia": "2026-12-16",
-      "tipo_votacao": "nominal",
-      "eh_votacao_principal": true,
-      "resultado_texto": "Aprovada",
-      "placar_sim": 48,
-      "placar_nao": 8,
-      "placar_abstencao": 0,
-      "placar_obstrucao": 0,
-      "proposicao": "PLP 342/2026",
-      "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para estender o diferimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) às operações com produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura realizadas entre contribuintes sujeitos ao regime regular e para assegurar a manutenção dos créditos do fornecedor nas operações com diferimento.",
-      "temas_cidadaos": [
-        {
-          "id": "economia_fiscal",
-          "label": "Economia, Impostos & Orçamento",
-          "cor": "#b8790a",
-          "bg": "#fdf4df"
         },
         {
-          "id": "meio_ambiente_agro",
-          "label": "Meio Ambiente, Agro & Energia",
-          "cor": "#15803d",
-          "bg": "#dcfce7"
+          "id": "administracao_politica",
+          "label": "Administração Pública & Política",
+          "cor": "#334155",
+          "bg": "#f1f5f9"
         }
       ],
-      "url_oficial": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176875"
+      "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2631311-58"
     },
     {
-      "votacao_id": "senado_vot:7135",
-      "casa": "senado",
-      "data_dia": "2026-12-16",
-      "tipo_votacao": "nominal",
-      "eh_votacao_principal": true,
-      "resultado_texto": "Aprovada",
-      "placar_sim": 53,
+      "votacao_id": "camara_vot:2631311-55",
+      "casa": "camara",
+      "data_dia": "2026-12-17",
+      "tipo_votacao": "simbolica",
+      "eh_votacao_principal": false,
+      "resultado_texto": "Registrada",
+      "placar_sim": 0,
       "placar_nao": 0,
       "placar_abstencao": 0,
       "placar_obstrucao": 0,
-      "proposicao": "PLP 150/2022",
-      "ementa": "Institui a Política Nacional de Bioeconomia; e altera as Leis nºs 10.177, de 12 de janeiro de 2001, 12.187, de 29 de dezembro de 2009; e 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos), e as Leis Complementares nºs 124, de 3 de janeiro de 2007, 125, de 3 de janeiro de 2007, e 129, de 8 de janeiro de 2009.",
+      "proposicao": "PL 3024/2026",
+      "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
       "temas_cidadaos": [
         {
-          "id": "economia_fiscal",
-          "label": "Economia, Impostos & Orçamento",
-          "cor": "#b8790a",
-          "bg": "#fdf4df"
+          "id": "infraestrutura_cidades",
+          "label": "Infraestrutura, Transporte & Cidades",
+          "cor": "#1d4ed8",
+          "bg": "#eff6ff"
+        },
+        {
+          "id": "administracao_politica",
+          "label": "Administração Pública & Política",
+          "cor": "#334155",
+          "bg": "#f1f5f9"
         }
       ],
-      "url_oficial": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177004"
+      "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2631311-55"
+    },
+    {
+      "votacao_id": "camara_vot:2631311-53",
+      "casa": "camara",
+      "data_dia": "2026-12-17",
+      "tipo_votacao": "simbolica",
+      "eh_votacao_principal": false,
+      "resultado_texto": "Rejeitada",
+      "placar_sim": 0,
+      "placar_nao": 0,
+      "placar_abstencao": 0,
+      "placar_obstrucao": 0,
+      "proposicao": "PL 3024/2026",
+      "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
+      "temas_cidadaos": [
+        {
+          "id": "infraestrutura_cidades",
+          "label": "Infraestrutura, Transporte & Cidades",
+          "cor": "#1d4ed8",
+          "bg": "#eff6ff"
+        },
+        {
+          "id": "administracao_politica",
+          "label": "Administração Pública & Política",
+          "cor": "#334155",
+          "bg": "#f1f5f9"
+        }
+      ],
+      "url_oficial": "https://www.camara.leg.br/presenca-comissoes/votacao-portal?reuniao=&itemVotacao=2631311-53"
     }
   ],
   "glossario": [
